@@ -1,0 +1,6269 @@
+{
+  "resumen": {
+    "carpeta_auditada": "data",
+    "total_archivos_auditados": 328,
+    "total_teoria": 164,
+    "total_problemas": 164,
+    "estados": {
+      "V2_OK": 311,
+      "V2_CON_ADVERTENCIAS": 17
+    },
+    "bloques_html_custom_v1": 0,
+    "archivos_con_html_crudo": 0,
+    "archivos_con_textcolor": 0,
+    "preguntas_v1": 0,
+    "preguntas_v2": 2002,
+    "ids_duplicados_globales": {},
+    "carpetas_no_en_temario": []
+  },
+  "por_materia": {
+    "artes": {
+      "V2_OK": 10,
+      "archivos": 20,
+      "html_custom": 0,
+      "V2_CON_ADVERTENCIAS": 10,
+      "preg_v2": 40
+    },
+    "ciencias": {
+      "V2_OK": 64,
+      "archivos": 64,
+      "html_custom": 0,
+      "preg_v2": 177
+    },
+    "historia": {
+      "V2_OK": 19,
+      "archivos": 26,
+      "html_custom": 0,
+      "preg_v2": 58,
+      "V2_CON_ADVERTENCIAS": 7
+    },
+    "ingles": {
+      "V2_OK": 22,
+      "archivos": 22,
+      "html_custom": 0,
+      "preg_v2": 165
+    },
+    "lenguaje": {
+      "V2_OK": 56,
+      "archivos": 56,
+      "html_custom": 0,
+      "preg_v2": 140
+    },
+    "matematicas": {
+      "V2_OK": 118,
+      "archivos": 118,
+      "html_custom": 0,
+      "preg_v2": 1257
+    },
+    "sociales": {
+      "V2_OK": 22,
+      "archivos": 22,
+      "html_custom": 0,
+      "preg_v2": 165
+    }
+  },
+  "indice_y_temarios": [],
+  "archivos": [
+    {
+      "archivo": "data/artes/dinamicas/cine/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 3,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "cine-la-ilusion-del-movimiento",
+        "fotografia-escribir-con-luz",
+        "lenguaje-cinematografico-los-planos"
+      ]
+    },
+    {
+      "archivo": "data/artes/dinamicas/danza_teatro/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 3,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "el-teatro-la-vida-en-un-escenario",
+        "la-danza-poesia-en-movimiento",
+        "tipos-de-danza"
+      ]
+    },
+    {
+      "archivo": "data/artes/dinamicas/literatura_arte/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 3,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "el-arte-de-la-palabra-verso-y-prosa",
+        "figuras-retoricas-pintar-con-ideas",
+        "la-rima-el-eco"
+      ]
+    },
+    {
+      "archivo": "data/artes/dinamicas/musica/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 3,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "familias-de-instrumentos",
+        "las-cualidades-del-sonido",
+        "los-3-elementos-de-la-musica"
+      ]
+    },
+    {
+      "archivo": "data/artes/historia_arte/antiguo/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 3,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "arquitectura-griega-los-3-ordenes",
+        "grecia-la-obsesion-por-la-perfeccion",
+        "roma-los-ingenieros-del-mundo"
+      ]
+    },
+    {
+      "archivo": "data/artes/historia_arte/moderno/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 3,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "las-vanguardias-s-xx-rompiendo-las-reglas",
+        "los-tres-grandes",
+        "muralismo-mexicano-arte-para-el-pueblo"
+      ]
+    },
+    {
+      "archivo": "data/artes/historia_arte/renacimiento/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 3,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "el-barroco-s-xvii-luz-y-drama",
+        "el-renacimiento-s-xv-xvi-el-despertar",
+        "neoclasico-s-xviii-xix-la-razon"
+      ]
+    },
+    {
+      "archivo": "data/artes/plasticas/escultura/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 3,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "arquitectura-belleza-y-utilidad",
+        "escultura-quitar-o-poner",
+        "tipos-de-volumen"
+      ]
+    },
+    {
+      "archivo": "data/artes/plasticas/pintura/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 3,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "acuarela-y-acrilico-agua-y-plastico",
+        "el-fresco-pintura-en-el-muro",
+        "el-oleo-el-rey-del-realismo"
+      ]
+    },
+    {
+      "archivo": "data/artes/plasticas/teoria_color/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 3,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "composicion-la-regla-de-los-tercios",
+        "el-circulo-cromatico-modelo-ryb",
+        "temperatura-del-color"
+      ]
+    },
+    {
+      "archivo": "data/ciencias/biologia/celula/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 5,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "celula-animal-vs-vegetal",
+        "organelos-clave-la-fabrica",
+        "procariota-vs-eucariota",
+        "teoria-celular",
+        "transporte-celular"
+      ]
+    },
+    {
+      "archivo": "data/ciencias/biologia/cuerpo_humano/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 9,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "aparato-reproductor-femenino-detalle",
+        "aparato-reproductor-masculino-detalle",
+        "el-sistema-nervioso",
+        "nutricion-vision-general",
+        "sistema-circulatorio-detalle",
+        "sistema-digestivo-detalle",
+        "sistema-endocrino-hormonas",
+        "sistema-excretor-detalle",
+        "sistema-respiratorio-detalle"
+      ]
+    },
+    {
+      "archivo": "data/ciencias/biologia/evolucion/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 4,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "evidencias-anatomicas",
+        "lamarck-vs-darwin",
+        "origen-de-la-vida-quimiosintetica",
+        "teoria-sintetica-neodarwinismo"
+      ]
+    },
+    {
+      "archivo": "data/ciencias/biologia/genetica/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 5,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "acidos-nucleicos-adn-vs-arn",
+        "conceptos-basicos",
+        "genotipo-vs-fenotipo",
+        "leyes-de-mendel",
+        "tipos-de-herencia"
+      ]
+    },
+    {
+      "archivo": "data/ciencias/biologia/metabolismo/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 5,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "atp-y-enzimas",
+        "fermentacion-anaerobia",
+        "fotosintesis-plantas",
+        "respiracion-aerobia-con-oxigeno",
+        "tipos-de-metabolismo"
+      ]
+    },
+    {
+      "archivo": "data/ciencias/biologia/reproduccion/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 4,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "desarrollo-embrionario",
+        "el-ciclo-celular",
+        "fases-de-la-mitosis-pmat",
+        "mitosis-vs-meiosis"
+      ]
+    },
+    {
+      "archivo": "data/ciencias/biologia/taxonomia/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 4,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "la-jerarquia-taxonomica",
+        "los-3-dominios-carl-woese",
+        "los-5-reinos-de-la-vida",
+        "nomenclatura-binomial"
+      ]
+    },
+    {
+      "archivo": "data/ciencias/ecologia/ciclos/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 4,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "el-ciclo-del-agua-hidrologico",
+        "el-ciclo-del-carbono",
+        "el-ciclo-del-nitrogeno",
+        "que-es-un-ciclo-biogeoquimico"
+      ]
+    },
+    {
+      "archivo": "data/ciencias/ecologia/ecosistemas/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 10,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "biomas-terrestres-vision-general",
+        "bosque-templado-deciduo",
+        "cadena-trofica-energia",
+        "desierto",
+        "factores-del-ecosistema",
+        "niveles-de-organizacion",
+        "pastizal-sabana",
+        "relaciones-ecologicas",
+        "selva-tropical-humeda",
+        "tundra-el-desierto-helado"
+      ]
+    },
+    {
+      "archivo": "data/ciencias/ecologia/impacto_ambiental/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 9,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "cambio-climatico-global",
+        "contaminacion-ambiental",
+        "desarrollo-sustentable",
+        "h-destruccion-del-habitat",
+        "i-especies-invasoras",
+        "o-sobreexplotacion-overharvesting",
+        "p-contaminacion-y-poblacion",
+        "perdida-de-biodiversidad-hippo",
+        "recursos-naturales"
+      ]
+    },
+    {
+      "archivo": "data/ciencias/fisica/cinematica/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 8,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "caida-libre-practica",
+        "caida-libre-teoria",
+        "conceptos-basicos-teoria",
+        "las-3-formulas-sagradas-del-mrua",
+        "mru-practica",
+        "mru-velocidad-constante-teoria",
+        "mrua-aceleracion-teoria",
+        "mrua-practica"
+      ]
+    },
+    {
+      "archivo": "data/ciencias/fisica/dinamica/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 8,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "1a-ley-inercia-la-ley-de-la-pereza",
+        "2a-ley-la-ecuacion-maestra",
+        "3a-ley-accion-y-reaccion",
+        "diagrama-de-cuerpo-libre-dcl",
+        "el-elenco-de-fuerzas",
+        "friccion-la-resistencia",
+        "la-pregunta-del-millon-por-que-se-mueve",
+        "masa-vs-peso-el-error-clasico"
+      ]
+    },
+    {
+      "archivo": "data/ciencias/fisica/electricidad/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 8,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "campo-electrico-e",
+        "carga-electrica-y-ley-de-coulomb",
+        "circuitos-en-paralelo",
+        "circuitos-en-serie",
+        "corriente-electrica-i",
+        "ley-de-ohm-la-sagrada",
+        "potencia-electrica-p",
+        "resistividad-la-constitucion-del-cable"
+      ]
+    },
+    {
+      "archivo": "data/ciencias/fisica/electromagnetismo/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 7,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "el-experimento-de-oersted-1820",
+        "el-transformador",
+        "las-ecuaciones-de-maxwell",
+        "ley-de-faraday-induccion",
+        "ley-de-lenz-el-signo-menos",
+        "regla-de-la-mano-derecha",
+        "tipos-de-transformador"
+      ]
+    },
+    {
+      "archivo": "data/ciencias/fisica/energia/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 7,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "conservacion-de-la-energia",
+        "energia-cinetica-e-c",
+        "energia-potencial-e-p",
+        "potencia-mecanica-p",
+        "potencia-y-velocidad",
+        "signos-del-trabajo",
+        "trabajo-mecanico-w"
+      ]
+    },
+    {
+      "archivo": "data/ciencias/fisica/estatica/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 7,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "1a-condicion-de-equilibrio-traslacion",
+        "2a-condicion-de-equilibrio-rotacion",
+        "estrategia-para-resolver-problemas",
+        "formula-del-torque",
+        "que-es-la-estatica",
+        "signos-del-torque-convencion",
+        "torque-o-momento-el-giro"
+      ]
+    },
+    {
+      "archivo": "data/ciencias/fisica/fisica_moderna/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 8,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "dualidad-onda-particula-de-broglie",
+        "efecto-fotoelectrico",
+        "equivalencia-masa-energia",
+        "principio-de-incertidumbre-de-heisenberg",
+        "relatividad-contraccion-de-longitud",
+        "relatividad-especial-dilatacion-del-tiempo",
+        "teoria-cuantica-de-planck",
+        "vida-media-radioactividad"
+      ]
+    },
+    {
+      "archivo": "data/ciencias/fisica/hidraulica/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 7,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "densidad-rho",
+        "hidrodinamica-ecuacion-de-continuidad",
+        "presion-hidrostatica-p-h",
+        "presion-p",
+        "principio-de-arquimedes-empuje",
+        "principio-de-bernoulli-concepto",
+        "principio-de-pascal-prensa-hidraulica"
+      ]
+    },
+    {
+      "archivo": "data/ciencias/fisica/intro_vectores/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 8,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "conversion-de-unidades-practica",
+        "conversion-de-unidades-teoria",
+        "descomposicion-vectorial-practica",
+        "descomposicion-vectorial-teoria",
+        "escalares-vs-vectores-teoria",
+        "sistema-internacional-si-teoria",
+        "vector-resultante-practica",
+        "vector-resultante-teoria"
+      ]
+    },
+    {
+      "archivo": "data/ciencias/fisica/magnetismo/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 7,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "campo-magnetico-b",
+        "clasificacion-de-materiales",
+        "dominios-magneticos",
+        "el-origen-del-magnetismo",
+        "flujo-magnetico-phi",
+        "magnetismo-terrestre",
+        "polos-magneticos"
+      ]
+    },
+    {
+      "archivo": "data/ciencias/fisica/ondas/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 7,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "anatomia-matematica",
+        "cualidades-del-sonido",
+        "el-efecto-doppler",
+        "fenomenos-ondulatorios",
+        "naturaleza-de-las-ondas",
+        "resonancia",
+        "velocidad-de-propagacion"
+      ]
+    },
+    {
+      "archivo": "data/ciencias/fisica/optica/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 8,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "lentes-convergentes-vs-divergentes",
+        "naturaleza-de-la-luz",
+        "optica-fisica-interferencia-y-difraccion",
+        "polarizacion",
+        "reflexion-espejos",
+        "reflexion-interna-total-fibra-optica",
+        "refraccion-y-ley-de-snell",
+        "tipos-de-imagenes-real-vs-virtual"
+      ]
+    },
+    {
+      "archivo": "data/ciencias/fisica/termodinamica/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 6,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "calor-especifico-c-e",
+        "calor-vs-temperatura-no-son-lo-mismo",
+        "dilatacion-termica",
+        "escalas-de-temperatura",
+        "formulas-de-conversion",
+        "transmision-del-calor"
+      ]
+    },
+    {
+      "archivo": "data/ciencias/quimica/enlaces/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 5,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "fuerzas-intermoleculares",
+        "geometria-molecular-trpecv",
+        "la-regla-del-octeto-lewis",
+        "polaridad-de-la-molecula",
+        "tipos-de-enlace-intramolecular"
+      ]
+    },
+    {
+      "archivo": "data/ciencias/quimica/equilibrio/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 5,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "constante-de-equilibrio-k-eq",
+        "equilibrio-quimico-rightleftharpoons",
+        "factores-que-afectan-la-velocidad",
+        "principio-de-le-chatelier",
+        "teoria-de-colisiones"
+      ]
+    },
+    {
+      "archivo": "data/ciencias/quimica/estequiometria/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 5,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "la-ecuacion-quimica-coeficientes",
+        "ley-de-lavoisier-balanceo",
+        "masa-molar-mm",
+        "que-es-un-mol",
+        "reactivo-limitante"
+      ]
+    },
+    {
+      "archivo": "data/ciencias/quimica/gases/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 7,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "condiciones-estandar-tpn",
+        "la-regla-de-oro-kelvin",
+        "ley-de-boyle-presion-volumen",
+        "ley-de-charles-volumen-temperatura",
+        "ley-de-gay-lussac-presion-temperatura",
+        "ley-de-los-gases-ideales",
+        "teoria-cinetica-molecular"
+      ]
+    },
+    {
+      "archivo": "data/ciencias/quimica/materia/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 6,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "cambios-de-estado",
+        "clasificacion-de-la-materia",
+        "estados-de-agregacion",
+        "estructura-actual-a-y-z",
+        "evolucion-del-atomo",
+        "que-es-la-materia"
+      ]
+    },
+    {
+      "archivo": "data/ciencias/quimica/nomenclatura/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 7,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "acidos-empiezan-con-h",
+        "hidroxidos-o-bases-el-grupo-oh",
+        "los-3-sistemas-de-nombres",
+        "numeros-de-oxidacion",
+        "oxidos-oxigeno-alguien",
+        "sales-metal-no-metal",
+        "tabla-de-sufijos-tradicional"
+      ]
+    },
+    {
+      "archivo": "data/ciencias/quimica/organica/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 5,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "el-carbono-y-la-hibridacion",
+        "grupos-funcionales-oxigenados",
+        "grupos-nitrogenados",
+        "hidrocarburos-cadenas-c-h",
+        "isomeria"
+      ]
+    },
+    {
+      "archivo": "data/ciencias/quimica/soluciones/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 6,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "componentes-de-una-solucion",
+        "concentracion-molaridad-m",
+        "la-escala-de-ph",
+        "neutralizacion",
+        "relacion-ph-y-poh",
+        "teorias-acido-base"
+      ]
+    },
+    {
+      "archivo": "data/ciencias/quimica/tabla_periodica/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 6,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "bloques-cuanticos-s-p-d-f",
+        "electronegatividad-la-ambicion",
+        "energia-de-ionizacion",
+        "familias-clave",
+        "la-ley-periodica",
+        "radio-atomico-tamano"
+      ]
+    },
+    {
+      "archivo": "data/historia/historia_mexico/contemporaneo/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 6,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "cardenismo-1934-1940-el-tata-lazaro",
+        "el-fin-del-sueno-movimiento-del-68",
+        "el-maximato-1928-1934-el-poder-detras-del-",
+        "el-milagro-mexicano-1940-1970-anos-dorados",
+        "la-docena-tragica-1970-1982-populismo-y-cr",
+        "neoliberalismo-y-tecnocracia-1982-2000"
+      ]
+    },
+    {
+      "archivo": "data/historia/historia_mexico/independencia/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 6,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "antecedentes-y-causas-el-polvorin",
+        "el-giro-de-1820-por-que-ganaron-al-final",
+        "etapa-1-inicio-sep-1810-jul-1811",
+        "etapa-2-organizacion-1811-1815",
+        "etapa-3-resistencia-1815-1820",
+        "etapa-4-consumacion-1821"
+      ]
+    },
+    {
+      "archivo": "data/historia/historia_mexico/prehispanico/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 8,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "cultura-maya-los-sabios",
+        "cultura-mexica-el-imperio-azteca",
+        "cultura-mixteca-los-orfebres",
+        "cultura-olmeca-cultura-madre",
+        "cultura-teotihuacana-ciudad-de-los-dioses",
+        "cultura-tolteca-los-guerreros",
+        "cultura-zapoteca-pueblo-de-las-nubes",
+        "horizontes-culturales-el-mapa-del-tiempo"
+      ]
+    },
+    {
+      "archivo": "data/historia/historia_mexico/revolucion/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 6,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "antecedentes-el-porfiriato-el-villano",
+        "el-juego-de-tronos-mexicano-final",
+        "etapa-maderista-el-inicio-1910-1913",
+        "la-constitucion-de-1917-el-triunfo",
+        "la-decena-tragica-y-huerta-el-usurpador",
+        "la-guerra-de-facciones-todos-contra-todos-"
+      ]
+    },
+    {
+      "archivo": "data/historia/historia_mexico/siglo_xix/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 7,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "el-ascenso-de-porfirio-diaz-1867-1876",
+        "el-gran-debate-liberales-vs-conservadores",
+        "el-primer-imperio-iturbide-un-sueno-breve",
+        "el-trauma-nacional-la-perdida-de-territori",
+        "la-guerra-de-reforma-1858-1861",
+        "la-revolucion-de-ayutla-y-las-leyes-de-ref",
+        "segunda-intervencion-francesa-y-segundo-im"
+      ]
+    },
+    {
+      "archivo": "data/historia/historia_mexico/virreinato/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 7,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "conquista-espiritual-la-iglesia",
+        "economia-plata-y-monopolio",
+        "estructura-politica-obedezco-pero-no-cumpl",
+        "la-caida-de-tenochtitlan-13-agosto-1521",
+        "la-ruta-de-cortes-1519-el-camino-a-la-guer",
+        "reformas-borbonicas-finales-s-xviii",
+        "sociedad-de-castas-limpieza-de-sangre"
+      ]
+    },
+    {
+      "archivo": "data/historia/historia_universal/actualidad/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 4,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "el-nuevo-orden-mundial-unipolaridad",
+        "el-terrorismo-y-el-11-de-septiembre",
+        "globalizacion-y-neoliberalismo",
+        "la-revolucion-digital"
+      ]
+    },
+    {
+      "archivo": "data/historia/historia_universal/entreguerras/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 3,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "el-ascenso-de-los-totalitarismos",
+        "la-revolucion-rusa-y-la-urss-1917-1922",
+        "los-felices-anos-20-y-el-crack-del-29"
+      ]
+    },
+    {
+      "archivo": "data/historia/historia_universal/guerra_fria/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 5,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "conflictos-calientes-proxy-wars",
+        "el-fin-la-caida-1989-1991",
+        "el-mundo-bipolar-azul-o-rojo",
+        "el-simbolo-el-muro-de-berlin-1961-1989",
+        "la-carrera-espacial-la-pelea-por-el-cielo"
+      ]
+    },
+    {
+      "archivo": "data/historia/historia_universal/renacimiento/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 5,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "el-fin-de-la-edad-media-1453-y-1492",
+        "el-renacimiento-el-despertar",
+        "la-edad-media-s-v-xv-el-sistema-feudal",
+        "la-reforma-protestante-1517",
+        "la-revolucion-tecnologica-la-imprenta"
+      ]
+    },
+    {
+      "archivo": "data/historia/historia_universal/revoluciones/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 5,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "independencia-de-las-13-colonias-1776",
+        "la-era-napoleonica-1799-1815",
+        "la-ilustracion-el-siglo-de-las-luces",
+        "revolucion-francesa-1789-el-gran-cambio",
+        "revolucion-industrial-s-xviii-xix"
+      ]
+    },
+    {
+      "archivo": "data/historia/historia_universal/ww1/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 5,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "el-detonante-la-chispa",
+        "el-fin-tratado-de-versalles-1919",
+        "el-imperialismo-finales-s-xix",
+        "guerra-de-trincheras-1915-1917",
+        "la-paz-armada-y-las-alianzas"
+      ]
+    },
+    {
+      "archivo": "data/historia/historia_universal/ww2/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 6,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "1941-el-ano-que-cambio-todo",
+        "consecuencias-un-nuevo-orden",
+        "el-contraataque-y-el-fin-en-europa-1944-19",
+        "el-fin-en-el-pacifico-la-era-atomica",
+        "el-inicio-la-guerra-relampago-1939",
+        "los-equipos-eje-vs-aliados"
+      ]
+    },
+    {
+      "archivo": "data/ingles/grammar_basics/articles_plurals/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 2,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "articulos-indefinidos-a-vs-an",
+        "plurales-regulares-e-irregulares"
+      ]
+    },
+    {
+      "archivo": "data/ingles/grammar_basics/possessives/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 2,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "demonstratives-this-that",
+        "posesivos-adjetivos-vs-pronombres"
+      ]
+    },
+    {
+      "archivo": "data/ingles/grammar_basics/to_be/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 3,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "estructura-negativa-e-interrogativa",
+        "subject-pronouns-los-sujetos",
+        "verb-to-be-ser-o-estar"
+      ]
+    },
+    {
+      "archivo": "data/ingles/intermediate/connectors/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 2,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "conectores-causa-consecuencia-condicion",
+        "conectores-contraste-y-adicion"
+      ]
+    },
+    {
+      "archivo": "data/ingles/intermediate/phrasal_verbs/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 2,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "phrasal-verbs-esenciales-examen",
+        "que-son-y-estructura-phrasal-verbs"
+      ]
+    },
+    {
+      "archivo": "data/ingles/tenses/future/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 2,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "going-to-futuro-planeado",
+        "will-futuro-incierto-espontaneo"
+      ]
+    },
+    {
+      "archivo": "data/ingles/tenses/past/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 2,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "el-auxiliar-did",
+        "verbos-regulares-e-irregulares"
+      ]
+    },
+    {
+      "archivo": "data/ingles/tenses/present/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 3,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "claves-para-el-examen-keywords",
+        "present-continuous-ahora-mismo",
+        "simple-present-rutinas"
+      ]
+    },
+    {
+      "archivo": "data/ingles/vocabulary/cognates/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 2,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "otros-falsos-amigos-comunes",
+        "que-son-los-falsos-cognados"
+      ]
+    },
+    {
+      "archivo": "data/ingles/vocabulary/questions/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 2,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "las-wh-words",
+        "prepositions-of-place-in-on-at"
+      ]
+    },
+    {
+      "archivo": "data/ingles/vocabulary/reading/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 2,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "scanning-busqueda-especifica",
+        "skimming-lectura-rapida"
+      ]
+    },
+    {
+      "archivo": "data/lenguaje/comprension/analisis_lectura/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 4,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "como-poner-un-titulo",
+        "inferencia-leer-entre-lineas",
+        "jerarquia-del-texto-el-jefe-y-los-empleado",
+        "resumen-vs-sintesis"
+      ]
+    },
+    {
+      "archivo": "data/lenguaje/comprension/investigacion_fichas/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 4,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "bibliografica-vs-hemerografica",
+        "citas-apa-en-el-texto",
+        "fichas-de-trabajo-contenido",
+        "la-formula-de-referencia-apa"
+      ]
+    },
+    {
+      "archivo": "data/lenguaje/comprension/propiedades_texto/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 4,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "adecuacion-el-traje-correcto",
+        "coherencia-el-hilo-logico",
+        "cohesion-el-pegamento",
+        "el-triangulo-sagrado-del-texto"
+      ]
+    },
+    {
+      "archivo": "data/lenguaje/comprension/prototipos_textuales/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 5,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "el-quinto-elemento-el-dialogo",
+        "exposicion-vs-argumentacion",
+        "los-4-grandes-prototipos",
+        "narracion-vs-descripcion",
+        "textos-hibridos-la-mezcla-real"
+      ]
+    },
+    {
+      "archivo": "data/lenguaje/comprension/tipos_texto/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 4,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "diferencias-clave-cientifico-vs-periodisti",
+        "otros-tipos-importantes-funcional-y-litera",
+        "textos-cientificos-la-verdad",
+        "textos-periodisticos-la-actualidad"
+      ]
+    },
+    {
+      "archivo": "data/lenguaje/comunicacion/circuito_habla/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 5,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "contexto-y-referente",
+        "definicion-del-proceso-comunicativo",
+        "el-como-y-el-por-donde-codigo-y-canal",
+        "los-protagonistas-emisor-y-receptor",
+        "ruido-y-barreras-de-comunicacion"
+      ]
+    },
+    {
+      "archivo": "data/lenguaje/comunicacion/funciones_lenguaje/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 6,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "fatica-y-metalinguistica",
+        "funcion-apelativa-conativa",
+        "funcion-emotiva-sintomatica",
+        "funcion-poetica-estetica",
+        "funcion-referencial-informativa",
+        "que-son-las-funciones-del-lenguaje"
+      ]
+    },
+    {
+      "archivo": "data/lenguaje/comunicacion/intencion/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 4,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "clasificacion-de-intenciones",
+        "explicita-vs-implicita",
+        "intencion-de-advertencia-prescriptiva",
+        "que-es-la-intencion-comunicativa"
+      ]
+    },
+    {
+      "archivo": "data/lenguaje/comunicacion/variaciones_lengua/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 5,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "calo",
+        "dialecto-regionalismo",
+        "idiolecto-y-norma",
+        "jerga-argot-profesional",
+        "la-lengua-no-es-estatica"
+      ]
+    },
+    {
+      "archivo": "data/lenguaje/gramatica/categorias_gramaticales/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 4,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "adverbio-vs-preposicion",
+        "el-mapa-de-las-palabras",
+        "el-verbo-la-accion",
+        "sustantivo-y-adjetivo"
+      ]
+    },
+    {
+      "archivo": "data/lenguaje/gramatica/complementos_oracion/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 5,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "analisis-sintactico-visual",
+        "complementos-circunstanciales-cc",
+        "diferencia-clave-od-vs-oi",
+        "objeto-directo-od",
+        "objeto-indirecto-oi"
+      ]
+    },
+    {
+      "archivo": "data/lenguaje/gramatica/oraciones_compuestas/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 5,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "coordinadas-independientes",
+        "simple-o-compuesta",
+        "subordinadas-dependientes",
+        "tipos-de-coordinadas",
+        "tipos-de-subordinadas"
+      ]
+    },
+    {
+      "archivo": "data/lenguaje/gramatica/sintaxis_simple/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 4,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "analisis-de-nucleos-ns-y-np",
+        "el-predicado-y-su-nucleo",
+        "la-ecuacion-de-la-oracion",
+        "tipos-de-sujeto"
+      ]
+    },
+    {
+      "archivo": "data/lenguaje/gramatica/vicios_lenguaje/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 5,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "anfibologia-doble-sentido",
+        "barbarismo-el-salvaje",
+        "cacofonia-mal-sonido",
+        "pleonasmo-redundancia",
+        "solecismo-error-de-reglas"
+      ]
+    },
+    {
+      "archivo": "data/lenguaje/literatura/analisis_lirico/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 5,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "anatomia-del-poema",
+        "clasificacion-metrica",
+        "la-regla-de-oro-la-sinalefa",
+        "ley-del-acento-final-paso-a-paso",
+        "tipos-de-rima"
+      ]
+    },
+    {
+      "archivo": "data/lenguaje/literatura/analisis_narrativo/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 3,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "el-narrador-la-voz-que-cuenta",
+        "el-tiempo-jugar-con-el-reloj",
+        "los-personajes-jerarquia"
+      ]
+    },
+    {
+      "archivo": "data/lenguaje/literatura/corrientes_literarias/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 5,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "el-gran-pendulo-cabeza-o-corazon",
+        "el-orgullo-latino-modernismo-y-boom",
+        "neoclasicismo-vs-romanticismo-s-xviii-xix",
+        "realismo-s-xix",
+        "renacimiento-vs-barroco-s-xvi-xvii"
+      ]
+    },
+    {
+      "archivo": "data/lenguaje/literatura/figuras_retoricas/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 5,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "antitesis-y-oximoron-contraste",
+        "hiperbaton-el-desorden",
+        "hiperbole-la-exageracion",
+        "metafora-vs-simil-comparacion",
+        "prosopopeya-personificacion"
+      ]
+    },
+    {
+      "archivo": "data/lenguaje/literatura/generos_literarios/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 3,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "los-3-generos-mayores-aristoteles",
+        "subgeneros-dramaticos-actuar",
+        "subgeneros-narrativos-contar"
+      ]
+    },
+    {
+      "archivo": "data/lenguaje/ortografia/acento_diacritico/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 4,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "acento-enfatico-interrogativo",
+        "la-trampa-de-la-pregunta-indirecta",
+        "los-8-monosilabos-de-oro",
+        "que-es-la-tilde-diacritica"
+      ]
+    },
+    {
+      "archivo": "data/lenguaje/ortografia/acentuacion_general/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 5,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "acento-vs-tilde",
+        "esdrujulas-y-sobresdrujulas",
+        "la-tabla-sega",
+        "reglas-de-las-agudas",
+        "reglas-de-las-graves"
+      ]
+    },
+    {
+      "archivo": "data/lenguaje/ortografia/grafias_dificiles/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 5,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "c-s-y-z-las-reglas-clave",
+        "el-triangulo-de-la-muerte-ha-a-ah",
+        "guerra-de-sonidos-g-vs-j",
+        "reglas-de-la-h-la-muda",
+        "reglas-de-oro-b-vs-v"
+      ]
+    },
+    {
+      "archivo": "data/lenguaje/ortografia/mayusculas/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 4,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "cargos-y-titulos",
+        "dias-y-meses-ojo",
+        "nombres-propios-vs-comunes",
+        "titulos-de-obras-libros-cine"
+      ]
+    },
+    {
+      "archivo": "data/lenguaje/ortografia/puntuacion/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 4,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "dos-puntos",
+        "el-punto-y-coma-el-incomprendido",
+        "la-coma-criminal-prohibida",
+        "la-coma-usos-clave"
+      ]
+    },
+    {
+      "archivo": "data/lenguaje/semantica/analogias/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 3,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "el-secreto-la-frase-puente",
+        "estrategia-roc-los-3-filtros",
+        "tipos-clasicos-de-analogias"
+      ]
+    },
+    {
+      "archivo": "data/lenguaje/semantica/denotacion_connotacion/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 3,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "connotacion-la-interpretacion",
+        "denotacion-la-realidad",
+        "tabla-comparativa-mismo-termino-distinto-s"
+      ]
+    },
+    {
+      "archivo": "data/lenguaje/semantica/homonimos_paronimos/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 4,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "el-gran-mapa-homonimos",
+        "homofonos-sonido",
+        "homografos-escritura",
+        "paronimos-los-falsos-amigos"
+      ]
+    },
+    {
+      "archivo": "data/lenguaje/semantica/sinonimos_antonimos/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 3,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "antonimos-la-guerra-de-los-opuestos",
+        "el-contexto-manda-polisemia",
+        "sinonimos-gemelos-o-primos"
+      ]
+    },
+    {
+      "archivo": "data/matematicas/algebra/cuadraticas/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 3,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "el-discriminante-el-oraculo",
+        "la-formula-general-la-chicharronera",
+        "que-es-una-cuadratica"
+      ]
+    },
+    {
+      "archivo": "data/matematicas/algebra/desigualdades/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 3,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "intervalos-el-idioma-final",
+        "la-regla-de-oro-peligro",
+        "que-es-una-inecuacion"
+      ]
+    },
+    {
+      "archivo": "data/matematicas/algebra/exponentes/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 4,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "anatomia-de-una-potencia",
+        "casos-especiales-memorizalos",
+        "distributiva-cuidado",
+        "las-reglas-de-oro-misma-base"
+      ]
+    },
+    {
+      "archivo": "data/matematicas/algebra/factorizacion/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 4,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "diferencia-de-cuadrados-gemelos",
+        "factor-comun-el-vampiro",
+        "que-es-factorizar",
+        "trinomios-el-juego-de-los-numeros"
+      ]
+    },
+    {
+      "archivo": "data/matematicas/algebra/fracciones/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 4,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "multiplicacion-y-division",
+        "regla-de-oro-vida-o-muerte",
+        "simplificacion-paso-a-paso",
+        "suma-y-resta-el-jefe-final"
+      ]
+    },
+    {
+      "archivo": "data/matematicas/algebra/lenguaje/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 4,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "diccionario-espanol-matematico",
+        "modelado-matematico",
+        "por-que-usamos-letras",
+        "valor-numerico-sustitucion"
+      ]
+    },
+    {
+      "archivo": "data/matematicas/algebra/lineales/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 4,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "ejemplo-paso-a-paso",
+        "la-verificacion-la-prueba",
+        "operaciones-inversas-el-peaje",
+        "que-es-una-ecuacion"
+      ]
+    },
+    {
+      "archivo": "data/matematicas/algebra/matrices/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 3,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "el-determinante-el-cruce",
+        "que-es-una-matriz",
+        "suma-gemelo-con-gemelo"
+      ]
+    },
+    {
+      "archivo": "data/matematicas/algebra/polinomios/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 7,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "anatomia-de-un-polinomio",
+        "division-larga-el-ciclo-infinito",
+        "division-larga-paso-a-paso",
+        "multiplicacion-todos-contra-todos",
+        "ruffini-el-atajo-maestro",
+        "suma-y-resta-familias",
+        "y-si-sobra-residuo"
+      ]
+    },
+    {
+      "archivo": "data/matematicas/algebra/productos/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 5,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "binomio-al-cuadrado-el-rey",
+        "binomio-al-cubo-el-grande",
+        "binomios-conjugados-gemelos",
+        "que-son",
+        "termino-comun-stevin"
+      ]
+    },
+    {
+      "archivo": "data/matematicas/algebra/sistemas/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 3,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "metodo-de-suma-y-resta-eliminacion",
+        "metodo-de-sustitucion-la-inyeccion",
+        "que-es-un-sistema"
+      ]
+    },
+    {
+      "archivo": "data/matematicas/aritmetica/clasificacion/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 8,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "cuidado-impar-no-es-primo",
+        "el-universo-de-los-numeros",
+        "numeros-enteros-z",
+        "numeros-irracionales-ii",
+        "numeros-naturales-n",
+        "numeros-racionales-q",
+        "primos-vs-compuestos",
+        "reales-r-vs-complejos-c"
+      ]
+    },
+    {
+      "archivo": "data/matematicas/aritmetica/complejos/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 4,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "ciclo-potencias",
+        "estructura-complejo",
+        "suma-resta",
+        "unidad-imaginaria"
+      ]
+    },
+    {
+      "archivo": "data/matematicas/aritmetica/fracciones/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 6,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "anatomia-de-una-fraccion",
+        "clasificacion-y-magnitud",
+        "conversion-exacta-y-periodica",
+        "de-decimal-a-fraccion",
+        "el-conjunto-racional-q",
+        "fracciones-equivalentes"
+      ]
+    },
+    {
+      "archivo": "data/matematicas/aritmetica/jerarquia/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 5,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "ejemplo-maestro-boss-level",
+        "la-regla-del-empate",
+        "multiplicacion-implicita",
+        "por-que-existe-un-orden",
+        "tabla-maestra-pemdas"
+      ]
+    },
+    {
+      "archivo": "data/matematicas/aritmetica/notacion_cientifica/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 4,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "la-regla-de-oro-1-a-10",
+        "moviendo-el-punto-decimal",
+        "para-que-sirve",
+        "prefijos-de-ingenieria"
+      ]
+    },
+    {
+      "archivo": "data/matematicas/aritmetica/porcentajes/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 5,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "bonus-descuentos-reales",
+        "como-calcularlo-rapido",
+        "la-trinidad-fraccion-decimal",
+        "que-es-un-porcentaje",
+        "variacion-y-error-porcentual"
+      ]
+    },
+    {
+      "archivo": "data/matematicas/aritmetica/propiedades/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 8,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "axioma-de-distributividad",
+        "axioma-de-tricotomia-orden",
+        "axiomas-de-asociatividad",
+        "axiomas-de-cerradura-clausura",
+        "axiomas-de-conmutatividad",
+        "axiomas-de-identidad-neutros",
+        "axiomas-de-inversos",
+        "estructura-de-campo"
+      ]
+    },
+    {
+      "archivo": "data/matematicas/aritmetica/proporcionalidad/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 4,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "la-regla-de-tres-el-metodo",
+        "los-dos-tipos-de-relacion",
+        "que-es-la-proporcionalidad",
+        "vision-universitaria-graficas"
+      ]
+    },
+    {
+      "archivo": "data/matematicas/aritmetica/radicacion/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 4,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "anatomia-radical",
+        "exponente-fraccionario",
+        "que-es-una-raiz",
+        "simplificacion-de-raices"
+      ]
+    },
+    {
+      "archivo": "data/matematicas/aritmetica/sucesiones/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 4,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "el-truco-del-termino-general-aritmetica",
+        "que-es-una-sucesion",
+        "sucesion-aritmetica-la-escalera",
+        "sucesion-geometrica-el-virus"
+      ]
+    },
+    {
+      "archivo": "data/matematicas/calculo_diferencial/aplicaciones_1/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 3,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "ecuacion-de-la-recta-tangente",
+        "linealizacion-la-lupa-de-aproximacion",
+        "regla-de-l-hopital-el-rescate"
+      ]
+    },
+    {
+      "archivo": "data/matematicas/calculo_diferencial/aplicaciones_2/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 3,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "criterio-de-la-primera-derivada",
+        "criterio-de-la-segunda-derivada",
+        "optimizacion-la-receta-maestra"
+      ]
+    },
+    {
+      "archivo": "data/matematicas/calculo_diferencial/derivada_def/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 4,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "de-promedio-a-instantaneo-la-definicion",
+        "ejemplo-real-derivar-f-x-x-2",
+        "interpretacion-geometrica",
+        "notacion-los-apodos"
+      ]
+    },
+    {
+      "archivo": "data/matematicas/calculo_diferencial/implicita/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 3,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "ejemplo-practico-los-3-pasos",
+        "explicita-vs-implicita",
+        "la-regla-de-oro-la-marca-del-crimen"
+      ]
+    },
+    {
+      "archivo": "data/matematicas/calculo_diferencial/limites/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 3,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "el-concepto-intuitivo",
+        "indeterminacion-frac-0-0-el-hueco",
+        "limites-al-infinito-infty"
+      ]
+    },
+    {
+      "archivo": "data/matematicas/calculo_diferencial/reglas/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 4,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "regla-de-la-constante",
+        "regla-de-la-potencia",
+        "regla-del-cociente-division",
+        "regla-del-producto-multiplicacion"
+      ]
+    },
+    {
+      "archivo": "data/matematicas/calculo_diferencial/trascendentes/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 3,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "exponenciales-e-u-vs-a-u",
+        "logaritmicas-ln-vs-log-a",
+        "trigonometricas-seno-coseno-tangente"
+      ]
+    },
+    {
+      "archivo": "data/matematicas/calculo_integral/aplicaciones/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 12,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "area-ejecucion",
+        "area-el-problema",
+        "area-planteamiento",
+        "posicion-ejecucion",
+        "posicion-el-problema",
+        "posicion-planteamiento",
+        "trabajo-ejecucion",
+        "trabajo-fisica-el-problema",
+        "trabajo-planteamiento",
+        "volumen-ejecucion",
+        "volumen-el-problema",
+        "volumen-planteamiento"
+      ]
+    },
+    {
+      "archivo": "data/matematicas/calculo_integral/definida/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 3,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "el-signo-del-area-montanas-y-valles",
+        "propiedades-clave-los-atajos",
+        "teorema-fundamental-del-calculo"
+      ]
+    },
+    {
+      "archivo": "data/matematicas/calculo_integral/indefinida/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 3,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "el-misterio-de-la-constante-c",
+        "que-es-integrar",
+        "reglas-basicas-de-integracion"
+      ]
+    },
+    {
+      "archivo": "data/matematicas/calculo_integral/metodos/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 4,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "cambio-de-variable-sustitucion",
+        "fracciones-parciales",
+        "integracion-por-partes",
+        "sustitucion-trigonometrica"
+      ]
+    },
+    {
+      "archivo": "data/matematicas/funciones/algebraicas/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 3,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "funciones-polinomiales",
+        "funciones-racionales",
+        "reglas-de-las-asintotas"
+      ]
+    },
+    {
+      "archivo": "data/matematicas/funciones/basicos/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 3,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "evaluacion-de-funciones",
+        "prueba-de-la-recta-vertical",
+        "que-es-una-funcion"
+      ]
+    },
+    {
+      "archivo": "data/matematicas/funciones/dominio_rango/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 6,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "clasificacion-de-funciones-mapeos",
+        "definiciones-clave-la-fiesta",
+        "ejemplo-practico-calculo-de-dominio",
+        "ejemplo-practico-calculo-de-rango",
+        "intervalos-de-crecimiento",
+        "las-reglas-de-oro-restricciones"
+      ]
+    },
+    {
+      "archivo": "data/matematicas/funciones/inversa/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 4,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "ejemplo-practico-despeje",
+        "la-grafica-el-espejo",
+        "metodo-algebraico-la-receta",
+        "que-es-la-inversa-f-1"
+      ]
+    },
+    {
+      "archivo": "data/matematicas/funciones/operaciones/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 3,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "composicion-de-funciones-f-circ-g",
+        "ejemplo-practico-la-insercion",
+        "operaciones-aritmeticas"
+      ]
+    },
+    {
+      "archivo": "data/matematicas/funciones/transformaciones/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 3,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "desplazamientos-traslaciones",
+        "estiramiento-y-compresion",
+        "reflexiones-el-espejo"
+      ]
+    },
+    {
+      "archivo": "data/matematicas/funciones/trascendentes/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 3,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "funcion-exponencial",
+        "funcion-logaritmica-la-inversa",
+        "leyes-de-los-logaritmos"
+      ]
+    },
+    {
+      "archivo": "data/matematicas/geometria_analitica/circunferencia/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 4,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "conversiones-ida-y-vuelta",
+        "definicion-analitica",
+        "ecuacion-canonica-ordinaria",
+        "ecuacion-general"
+      ]
+    },
+    {
+      "archivo": "data/matematicas/geometria_analitica/elipse/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 5,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "conversiones-doble-cuadrado",
+        "definicion-y-elementos-base",
+        "ecuacion-ordinaria-canonica",
+        "excentricidad-e",
+        "la-ecuacion-general"
+      ]
+    },
+    {
+      "archivo": "data/matematicas/geometria_analitica/hiperbola/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 5,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "conversiones-cuidado-con-el-menos",
+        "definicion-y-elementos",
+        "ecuacion-canonica-manda-el-positivo",
+        "ecuacion-general",
+        "las-asintotas"
+      ]
+    },
+    {
+      "archivo": "data/matematicas/geometria_analitica/parabola/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 4,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "conversiones-ida-y-vuelta",
+        "definicion-y-elementos-base",
+        "ecuacion-general",
+        "ecuacion-ordinaria-canonica"
+      ]
+    },
+    {
+      "archivo": "data/matematicas/geometria_analitica/plano_cartesiano/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 3,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "coordenadas-y-cuadrantes",
+        "distancia-entre-dos-puntos",
+        "punto-medio"
+      ]
+    },
+    {
+      "archivo": "data/matematicas/geometria_analitica/recta/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 4,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "conversiones-el-arte-de-despejar",
+        "ecuacion-general",
+        "ecuacion-ordinaria-y-mx-b",
+        "la-pendiente-m"
+      ]
+    },
+    {
+      "archivo": "data/matematicas/geometria_trigonometria/angulos/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 3,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "clasificacion-por-apertura",
+        "paralelas-y-transversal",
+        "parejas-de-angulos-reglas-de-oro"
+      ]
+    },
+    {
+      "archivo": "data/matematicas/geometria_trigonometria/areas/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 3,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "la-esfera",
+        "la-regla-de-las-puntas",
+        "la-regla-de-los-prismas"
+      ]
+    },
+    {
+      "archivo": "data/matematicas/geometria_trigonometria/circulo/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 3,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "angulos-en-el-circulo",
+        "circulo-o-circunferencia",
+        "lineas-importantes"
+      ]
+    },
+    {
+      "archivo": "data/matematicas/geometria_trigonometria/identidades/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 5,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "angulo-doble-el-clon",
+        "angulos-negativos-paridad",
+        "identidades-de-cociente",
+        "identidades-reciprocas",
+        "la-identidad-pitagorica"
+      ]
+    },
+    {
+      "archivo": "data/matematicas/geometria_trigonometria/leyes_trig/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 3,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "ley-de-cosenos-el-sandwich",
+        "ley-de-senos-las-parejas",
+        "triangulos-oblicuangulos"
+      ]
+    },
+    {
+      "archivo": "data/matematicas/geometria_trigonometria/poligonos/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 3,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "clasificacion-por-lados",
+        "diagonales-y-angulos-exteriores",
+        "suma-de-angulos-internos"
+      ]
+    },
+    {
+      "archivo": "data/matematicas/geometria_trigonometria/semejanza/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 3,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "congruencia-vs-semejanza",
+        "criterios-de-semejanza",
+        "teorema-de-tales"
+      ]
+    },
+    {
+      "archivo": "data/matematicas/geometria_trigonometria/triangulos/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 3,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "la-regla-de-oro-180",
+        "lineas-y-puntos-notables",
+        "teorema-de-pitagoras"
+      ]
+    },
+    {
+      "archivo": "data/matematicas/geometria_trigonometria/trigonometria/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 3,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "las-reciprocas-inversas",
+        "radianes-vs-grados",
+        "soh-cah-toa"
+      ]
+    },
+    {
+      "archivo": "data/matematicas/probabilidad_estadistica/conjuntos/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 7,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "casos-especiales-vacio",
+        "el-escenario-universo",
+        "operacion-complemento-lo-ajeno",
+        "operacion-diferencia-la-resta",
+        "operacion-interseccion-el-cruce",
+        "operacion-union-la-suma",
+        "relacion-subconjunto"
+      ]
+    },
+    {
+      "archivo": "data/matematicas/probabilidad_estadistica/conteo/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 7,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "combinacion-definicion",
+        "combinacion-practica",
+        "el-factorial-herramienta-base",
+        "permutacion-definicion",
+        "permutacion-practica",
+        "principio-multiplicativo-practica",
+        "principio-multiplicativo-teoria"
+      ]
+    },
+    {
+      "archivo": "data/matematicas/probabilidad_estadistica/distribuciones/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 5,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "binomial-discreta-concepto",
+        "dist-normal-gauss-teoria",
+        "estandarizacion-z-practica",
+        "estandarizacion-z-teoria",
+        "variables-aleatorias-teoria"
+      ]
+    },
+    {
+      "archivo": "data/matematicas/probabilidad_estadistica/estadistica/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 14,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "desv-estandar-definicion",
+        "desv-estandar-practica",
+        "graficas-barras",
+        "graficas-histograma",
+        "media-definicion",
+        "media-practica",
+        "mediana-definicion",
+        "mediana-practica",
+        "moda-definicion",
+        "moda-practica",
+        "rango-definicion",
+        "rango-practica",
+        "varianza-definicion",
+        "varianza-practica"
+      ]
+    },
+    {
+      "archivo": "data/matematicas/probabilidad_estadistica/probabilidad_clasica/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 10,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "producto-dependientes-practica",
+        "producto-independientes-practica",
+        "regla-de-la-suma-o-teoria",
+        "regla-de-la-suma-practica",
+        "regla-de-laplace-practica",
+        "regla-de-laplace-teoria",
+        "regla-del-complemento-practica",
+        "regla-del-complemento-teoria",
+        "regla-del-producto-y-teoria",
+        "teorema-de-bayes-teoria"
+      ]
+    },
+    {
+      "archivo": "data/sociales/civismo/derechos/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 3,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "la-defensa-cndh",
+        "las-garantias-individuales-parte-dogmatica",
+        "que-son-los-derechos-humanos"
+      ]
+    },
+    {
+      "archivo": "data/sociales/civismo/estado/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 3,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "forma-de-gobierno-el-nombre-completo",
+        "la-constitucion-la-ley-suprema",
+        "la-division-de-poderes-el-contrapeso"
+      ]
+    },
+    {
+      "archivo": "data/sociales/civismo/valores/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 3,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "etica-o-moral-no-son-lo-mismo",
+        "la-democracia-mas-que-votar",
+        "los-valores-fundamentales"
+      ]
+    },
+    {
+      "archivo": "data/sociales/filosofia/etica_filosofica/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 4,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "aristoteles-eudemonismo-felicidad",
+        "epicuro-hedonismo-placer",
+        "immanuel-kant-formalismo-el-deber",
+        "utilitarismo-bentham-y-stuart-mill"
+      ]
+    },
+    {
+      "archivo": "data/sociales/filosofia/intro_filosofia/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 3,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "el-origen-del-mito-al-logos",
+        "las-ramas-de-la-filosofia-el-mapa",
+        "los-tres-grandes-s-p-a"
+      ]
+    },
+    {
+      "archivo": "data/sociales/filosofia/logica/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 3,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "estructura-del-argumento",
+        "las-falacias-trampas-mentales",
+        "tipos-de-argumentos-deductivo-vs-inductivo"
+      ]
+    },
+    {
+      "archivo": "data/sociales/geografia/economia/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 4,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "centro-y-periferia",
+        "globalizacion-y-bloques-economicos",
+        "los-sectores-economicos-la-escalera-del-va",
+        "medir-la-riqueza-pib-vs-idh"
+      ]
+    },
+    {
+      "archivo": "data/sociales/geografia/fisica/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 4,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "capas-de-la-tierra-el-huevo-duro",
+        "clima-vs-estado-del-tiempo",
+        "sismicidad-en-mexico",
+        "tectonica-de-placas-por-que-tiembla"
+      ]
+    },
+    {
+      "archivo": "data/sociales/geografia/fundamentos/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 3,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "coordenadas-geograficas-el-gps-del-papel",
+        "husos-horarios-viajando-en-el-tiempo",
+        "los-mapas-y-la-escala"
+      ]
+    },
+    {
+      "archivo": "data/sociales/geografia/poblacion/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 4,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "explosion-demografica-somos-demasiados",
+        "indicadores-demograficos",
+        "migracion-el-movimiento-humano",
+        "urbanizacion-del-campo-a-la-ciudad"
+      ]
+    },
+    {
+      "archivo": "data/sociales/geografia/politica/teoria.json",
+      "tipo": "teoria",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "secciones": 4,
+        "bloques_html_custom": 0,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0
+      },
+      "seccion_ids": [
+        "cambios-en-el-mapa-finales-del-s-xx",
+        "conflictos-actuales",
+        "el-estado-nacion-y-sus-elementos",
+        "fronteras-de-mexico"
+      ]
+    },
+    {
+      "archivo": "data/artes/dinamicas/cine/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_CON_ADVERTENCIAS",
+      "errores": [],
+      "advertencias": [
+        "Solo 4 pregunta(s) para modo admisión (mínimo 5)."
+      ],
+      "metricas": {
+        "total_preguntas": 4,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": false
+      }
+    },
+    {
+      "archivo": "data/artes/dinamicas/danza_teatro/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_CON_ADVERTENCIAS",
+      "errores": [],
+      "advertencias": [
+        "Solo 4 pregunta(s) para modo admisión (mínimo 5)."
+      ],
+      "metricas": {
+        "total_preguntas": 4,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": false
+      }
+    },
+    {
+      "archivo": "data/artes/dinamicas/literatura_arte/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_CON_ADVERTENCIAS",
+      "errores": [],
+      "advertencias": [
+        "Solo 4 pregunta(s) para modo admisión (mínimo 5)."
+      ],
+      "metricas": {
+        "total_preguntas": 4,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": false
+      }
+    },
+    {
+      "archivo": "data/artes/dinamicas/musica/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_CON_ADVERTENCIAS",
+      "errores": [],
+      "advertencias": [
+        "Solo 4 pregunta(s) para modo admisión (mínimo 5)."
+      ],
+      "metricas": {
+        "total_preguntas": 4,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": false
+      }
+    },
+    {
+      "archivo": "data/artes/historia_arte/antiguo/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_CON_ADVERTENCIAS",
+      "errores": [],
+      "advertencias": [
+        "Solo 4 pregunta(s) para modo admisión (mínimo 5)."
+      ],
+      "metricas": {
+        "total_preguntas": 4,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": false
+      }
+    },
+    {
+      "archivo": "data/artes/historia_arte/moderno/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_CON_ADVERTENCIAS",
+      "errores": [],
+      "advertencias": [
+        "Solo 4 pregunta(s) para modo admisión (mínimo 5)."
+      ],
+      "metricas": {
+        "total_preguntas": 4,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": false
+      }
+    },
+    {
+      "archivo": "data/artes/historia_arte/renacimiento/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_CON_ADVERTENCIAS",
+      "errores": [],
+      "advertencias": [
+        "Solo 4 pregunta(s) para modo admisión (mínimo 5)."
+      ],
+      "metricas": {
+        "total_preguntas": 4,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": false
+      }
+    },
+    {
+      "archivo": "data/artes/plasticas/escultura/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_CON_ADVERTENCIAS",
+      "errores": [],
+      "advertencias": [
+        "Solo 4 pregunta(s) para modo admisión (mínimo 5)."
+      ],
+      "metricas": {
+        "total_preguntas": 4,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": false
+      }
+    },
+    {
+      "archivo": "data/artes/plasticas/pintura/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_CON_ADVERTENCIAS",
+      "errores": [],
+      "advertencias": [
+        "Solo 4 pregunta(s) para modo admisión (mínimo 5)."
+      ],
+      "metricas": {
+        "total_preguntas": 4,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": false
+      }
+    },
+    {
+      "archivo": "data/artes/plasticas/teoria_color/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_CON_ADVERTENCIAS",
+      "errores": [],
+      "advertencias": [
+        "Solo 4 pregunta(s) para modo admisión (mínimo 5)."
+      ],
+      "metricas": {
+        "total_preguntas": 4,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": false
+      }
+    },
+    {
+      "archivo": "data/ciencias/biologia/celula/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 5,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/ciencias/biologia/cuerpo_humano/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 5,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/ciencias/biologia/evolucion/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 5,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/ciencias/biologia/genetica/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 5,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/ciencias/biologia/metabolismo/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 5,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/ciencias/biologia/reproduccion/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 5,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/ciencias/biologia/taxonomia/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 5,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/ciencias/ecologia/ciclos/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 5,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/ciencias/ecologia/ecosistemas/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 5,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/ciencias/ecologia/impacto_ambiental/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 5,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/ciencias/fisica/cinematica/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 6,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/ciencias/fisica/dinamica/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 7,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/ciencias/fisica/electricidad/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 6,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/ciencias/fisica/electromagnetismo/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 6,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/ciencias/fisica/energia/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 7,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/ciencias/fisica/estatica/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 6,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/ciencias/fisica/fisica_moderna/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 6,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/ciencias/fisica/hidraulica/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 6,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/ciencias/fisica/intro_vectores/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 8,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/ciencias/fisica/magnetismo/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 5,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/ciencias/fisica/ondas/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 6,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/ciencias/fisica/optica/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 6,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/ciencias/fisica/termodinamica/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 7,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/ciencias/quimica/enlaces/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 5,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/ciencias/quimica/equilibrio/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 5,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/ciencias/quimica/estequiometria/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 5,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/ciencias/quimica/gases/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 5,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/ciencias/quimica/materia/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 5,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/ciencias/quimica/nomenclatura/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 5,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/ciencias/quimica/organica/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 5,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/ciencias/quimica/soluciones/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 5,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/ciencias/quimica/tabla_periodica/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 5,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/historia/historia_mexico/contemporaneo/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 5,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/historia/historia_mexico/independencia/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 5,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/historia/historia_mexico/prehispanico/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 5,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/historia/historia_mexico/revolucion/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 5,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/historia/historia_mexico/siglo_xix/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 5,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/historia/historia_mexico/virreinato/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 5,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/historia/historia_universal/actualidad/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_CON_ADVERTENCIAS",
+      "errores": [],
+      "advertencias": [
+        "Solo 4 pregunta(s) para modo admisión (mínimo 5)."
+      ],
+      "metricas": {
+        "total_preguntas": 4,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": false
+      }
+    },
+    {
+      "archivo": "data/historia/historia_universal/entreguerras/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_CON_ADVERTENCIAS",
+      "errores": [],
+      "advertencias": [
+        "Solo 4 pregunta(s) para modo admisión (mínimo 5)."
+      ],
+      "metricas": {
+        "total_preguntas": 4,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": false
+      }
+    },
+    {
+      "archivo": "data/historia/historia_universal/guerra_fria/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_CON_ADVERTENCIAS",
+      "errores": [],
+      "advertencias": [
+        "Solo 4 pregunta(s) para modo admisión (mínimo 5)."
+      ],
+      "metricas": {
+        "total_preguntas": 4,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": false
+      }
+    },
+    {
+      "archivo": "data/historia/historia_universal/renacimiento/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_CON_ADVERTENCIAS",
+      "errores": [],
+      "advertencias": [
+        "Solo 4 pregunta(s) para modo admisión (mínimo 5)."
+      ],
+      "metricas": {
+        "total_preguntas": 4,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": false
+      }
+    },
+    {
+      "archivo": "data/historia/historia_universal/revoluciones/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_CON_ADVERTENCIAS",
+      "errores": [],
+      "advertencias": [
+        "Solo 4 pregunta(s) para modo admisión (mínimo 5)."
+      ],
+      "metricas": {
+        "total_preguntas": 4,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": false
+      }
+    },
+    {
+      "archivo": "data/historia/historia_universal/ww1/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_CON_ADVERTENCIAS",
+      "errores": [],
+      "advertencias": [
+        "Solo 4 pregunta(s) para modo admisión (mínimo 5)."
+      ],
+      "metricas": {
+        "total_preguntas": 4,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": false
+      }
+    },
+    {
+      "archivo": "data/historia/historia_universal/ww2/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_CON_ADVERTENCIAS",
+      "errores": [],
+      "advertencias": [
+        "Solo 4 pregunta(s) para modo admisión (mínimo 5)."
+      ],
+      "metricas": {
+        "total_preguntas": 4,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": false
+      }
+    },
+    {
+      "archivo": "data/ingles/grammar_basics/articles_plurals/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 15,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/ingles/grammar_basics/possessives/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 15,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/ingles/grammar_basics/to_be/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 15,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/ingles/intermediate/connectors/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 15,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/ingles/intermediate/phrasal_verbs/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 15,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/ingles/tenses/future/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 15,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/ingles/tenses/past/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 15,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/ingles/tenses/present/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 15,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/ingles/vocabulary/cognates/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 15,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/ingles/vocabulary/questions/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 15,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/ingles/vocabulary/reading/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 15,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/lenguaje/comprension/analisis_lectura/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 5,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/lenguaje/comprension/investigacion_fichas/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 5,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/lenguaje/comprension/propiedades_texto/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 5,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/lenguaje/comprension/prototipos_textuales/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 5,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/lenguaje/comprension/tipos_texto/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 5,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/lenguaje/comunicacion/circuito_habla/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 5,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/lenguaje/comunicacion/funciones_lenguaje/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 5,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/lenguaje/comunicacion/intencion/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 5,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/lenguaje/comunicacion/variaciones_lengua/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 5,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/lenguaje/gramatica/categorias_gramaticales/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 5,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/lenguaje/gramatica/complementos_oracion/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 5,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/lenguaje/gramatica/oraciones_compuestas/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 5,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/lenguaje/gramatica/sintaxis_simple/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 5,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/lenguaje/gramatica/vicios_lenguaje/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 5,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/lenguaje/literatura/analisis_lirico/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 5,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/lenguaje/literatura/analisis_narrativo/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 5,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/lenguaje/literatura/corrientes_literarias/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 5,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/lenguaje/literatura/figuras_retoricas/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 5,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/lenguaje/literatura/generos_literarios/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 5,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/lenguaje/ortografia/acento_diacritico/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 5,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/lenguaje/ortografia/acentuacion_general/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 5,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/lenguaje/ortografia/grafias_dificiles/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 5,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/lenguaje/ortografia/mayusculas/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 5,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/lenguaje/ortografia/puntuacion/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 5,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/lenguaje/semantica/analogias/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 5,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/lenguaje/semantica/denotacion_connotacion/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 5,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/lenguaje/semantica/homonimos_paronimos/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 5,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/lenguaje/semantica/sinonimos_antonimos/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 5,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/matematicas/algebra/cuadraticas/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 25,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/matematicas/algebra/desigualdades/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 20,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/matematicas/algebra/exponentes/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 15,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/matematicas/algebra/factorizacion/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 25,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/matematicas/algebra/fracciones/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 24,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/matematicas/algebra/lenguaje/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 13,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/matematicas/algebra/lineales/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 25,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/matematicas/algebra/matrices/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 18,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/matematicas/algebra/polinomios/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 28,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/matematicas/algebra/productos/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 23,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/matematicas/algebra/sistemas/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 23,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/matematicas/aritmetica/clasificacion/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 172,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/matematicas/aritmetica/complejos/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 9,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/matematicas/aritmetica/fracciones/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 18,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/matematicas/aritmetica/jerarquia/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 186,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/matematicas/aritmetica/notacion_cientifica/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 14,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/matematicas/aritmetica/porcentajes/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 15,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/matematicas/aritmetica/propiedades/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 185,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/matematicas/aritmetica/proporcionalidad/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 13,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/matematicas/aritmetica/radicacion/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 13,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/matematicas/aritmetica/sucesiones/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 17,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/matematicas/calculo_diferencial/aplicaciones_1/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 7,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/matematicas/calculo_diferencial/aplicaciones_2/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 10,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/matematicas/calculo_diferencial/derivada_def/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 5,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/matematicas/calculo_diferencial/implicita/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 6,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/matematicas/calculo_diferencial/limites/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 10,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/matematicas/calculo_diferencial/reglas/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 9,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/matematicas/calculo_diferencial/trascendentes/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 10,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/matematicas/calculo_integral/aplicaciones/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 15,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/matematicas/calculo_integral/definida/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 10,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/matematicas/calculo_integral/indefinida/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 10,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/matematicas/calculo_integral/metodos/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 25,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/matematicas/funciones/algebraicas/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 8,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/matematicas/funciones/basicos/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 9,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/matematicas/funciones/dominio_rango/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 8,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/matematicas/funciones/inversa/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 6,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/matematicas/funciones/operaciones/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 6,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/matematicas/funciones/transformaciones/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 6,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/matematicas/funciones/trascendentes/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 8,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/matematicas/geometria_analitica/circunferencia/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 8,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/matematicas/geometria_analitica/elipse/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 8,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/matematicas/geometria_analitica/hiperbola/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 8,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/matematicas/geometria_analitica/parabola/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 8,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/matematicas/geometria_analitica/plano_cartesiano/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 10,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/matematicas/geometria_analitica/recta/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 10,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/matematicas/geometria_trigonometria/angulos/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 12,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/matematicas/geometria_trigonometria/areas/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 13,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/matematicas/geometria_trigonometria/circulo/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 13,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/matematicas/geometria_trigonometria/identidades/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 13,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/matematicas/geometria_trigonometria/leyes_trig/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 10,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/matematicas/geometria_trigonometria/poligonos/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 12,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/matematicas/geometria_trigonometria/semejanza/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 7,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/matematicas/geometria_trigonometria/triangulos/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 22,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/matematicas/geometria_trigonometria/trigonometria/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 15,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/matematicas/probabilidad_estadistica/conjuntos/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 12,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/matematicas/probabilidad_estadistica/conteo/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 7,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/matematicas/probabilidad_estadistica/distribuciones/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 6,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/matematicas/probabilidad_estadistica/estadistica/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 7,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/matematicas/probabilidad_estadistica/probabilidad_clasica/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 7,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/sociales/civismo/derechos/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 15,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/sociales/civismo/estado/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 15,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/sociales/civismo/valores/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 15,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/sociales/filosofia/etica_filosofica/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 15,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/sociales/filosofia/intro_filosofia/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 15,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/sociales/filosofia/logica/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 15,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/sociales/geografia/economia/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 15,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/sociales/geografia/fisica/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 15,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/sociales/geografia/fundamentos/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 15,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/sociales/geografia/poblacion/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 15,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    },
+    {
+      "archivo": "data/sociales/geografia/politica/problemas.json",
+      "tipo": "problemas",
+      "estado": "V2_OK",
+      "errores": [],
+      "advertencias": [],
+      "metricas": {
+        "total_preguntas": 15,
+        "ocurrencias_html": 0,
+        "ocurrencias_textcolor": 0,
+        "ocurrencias_doble_dolar": 0,
+        "imagenes_faltantes": 0,
+        "apto_escolar_min3": true,
+        "apto_admision_min5": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,267 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "cien-quimica-gases",
+    "materia": "Ciencias Experimentales",
+    "bloque": "Química",
+    "tema": "Comportamiento de los Gases Ideales",
+    "niveles": [
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": []
+  },
+  "secciones": [
+    {
+      "id": "teoria-cinetica-molecular",
+      "titulo": "Teoría Cinética Molecular",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "¿Qué es un gas realmente? Son partículas libres chocando contra todo."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "titulo": "Postulados Clave",
+          "texto": "1. Las partículas están muy separadas (el gas es mayormente vacío).\n2. Se mueven en línea recta y al azar.\n3. **Presión:** Es la fuerza de los choques de las partículas contra las paredes del recipiente. Más choques = Más presión."
+        }
+      ]
+    },
+    {
+      "id": "la-regla-de-oro-kelvin",
+      "titulo": "La Regla de Oro (Kelvin)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "En gases, el 0°C no es 'cero' real. Debemos usar la escala absoluta."
+        },
+        {
+          "tipo": "formula",
+          "latex": "K = ^\\circ C + 273",
+          "tono": "principal"
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "0 K (Cero Absoluto)",
+              "descripcion": "Las moléculas se detienen por completo.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "273 K",
+              "descripcion": "Es el punto de congelación del agua (0°C).",
+              "tono": "principal"
+            }
+          ],
+          "titulo": "¡NUNCA uses Celsius en las fórmulas!"
+        }
+      ]
+    },
+    {
+      "id": "ley-de-boyle-presion-volumen",
+      "titulo": "Ley de Boyle (Presión-Volumen)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Temperatura constante ($T=cte$). Imagina una jeringa tapada."
+        },
+        {
+          "tipo": "formula",
+          "latex": "P_1 V_1 = P_2 V_2",
+          "tono": "principal"
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "titulo": "Relación Inversa",
+          "texto": "Si aprietas el gas (menor Volumen), las partículas chocan más (mayor Presión).\n$\\downarrow$ Volumen = $\\uparrow$ Presión."
+        }
+      ]
+    },
+    {
+      "id": "ley-de-charles-volumen-temperatura",
+      "titulo": "Ley de Charles (Volumen-Temperatura)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Presión constante ($P=cte$). Imagina un globo al sol."
+        },
+        {
+          "tipo": "formula",
+          "latex": "\\frac{V_1}{T_1} = \\frac{V_2}{T_2}",
+          "tono": "principal"
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "titulo": "Relación Directa",
+          "texto": "Si calientas el gas, las partículas se mueven más rápido y empujan las paredes, expandiendo el globo.\n$\\uparrow$ Temperatura = $\\uparrow$ Volumen."
+        }
+      ]
+    },
+    {
+      "id": "ley-de-gay-lussac-presion-temperatura",
+      "titulo": "Ley de Gay-Lussac (Presión-Temperatura)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Volumen constante ($V=cte$). Imagina una olla exprés."
+        },
+        {
+          "tipo": "formula",
+          "latex": "\\frac{P_1}{T_1} = \\frac{P_2}{T_2}",
+          "tono": "principal"
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "titulo": "Relación Directa",
+          "texto": "Si calientas un tanque rígido, las partículas golpean más fuerte.\n$\\uparrow$ Temperatura = $\\uparrow$ Presión.\n¡Peligro de explosión!"
+        }
+      ]
+    },
+    {
+      "id": "ley-de-los-gases-ideales",
+      "titulo": "Ley de los Gases Ideales",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La ecuación que une todo. Funciona para cualquier estado estático."
+        },
+        {
+          "tipo": "formula",
+          "latex": "PV = nRT",
+          "tono": "principal"
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "$P$",
+              "descripcion": "Presión (atm).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "$V$",
+              "descripcion": "Volumen (Litros).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "$n$",
+              "descripcion": "Moles.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "$T$",
+              "descripcion": "Temperatura (Kelvin).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "$R$",
+              "descripcion": "Constante ($0.082 \\, \\frac{atm \\cdot L}{mol \\cdot K}$).",
+              "tono": "principal"
+            }
+          ]
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "Mnemotecnia: Pancho Villa no Reprobó Termodinámica."
+        }
+      ]
+    },
+    {
+      "id": "condiciones-estandar-tpn",
+      "titulo": "Condiciones Estándar (TPN)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "A veces el problema dice 'a condiciones estándar' y no da datos. Debes saber esto de memoria."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Presión",
+              "descripcion": "1 atm.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Temperatura",
+              "descripcion": "0°C (273 K).",
+              "tono": "principal"
+            }
+          ]
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "**Dato Útil:**\nA TPN, 1 mol de CUALQUIER gas ocupa siempre **22.4 Litros**."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+[
+  {
+    "id": "quim-nom-01",
+    "nivel": "básico",
+    "tema": "Números de Oxidación",
+    "pregunta": "En el Permanganato de Potasio ($KMnO_4$), ¿cuál es el número de oxidación del Manganeso ($Mn$)?",
+    "opciones": [
+      "+2",
+      "+4",
+      "+7",
+      "-1"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-practice'><b style='color:#3498DB;'>Suma Cero:</b><br>$\\bullet$ Potasio ($K$): $+1$ (Gpo 1).<br>$\\bullet$ Oxígeno ($O$): $-2 \\times 4 = -8$.<br>Para que la suma sea 0:<br>$$ (+1) + Mn + (-8) = 0 $$<br>$$ Mn - 7 = 0 \\to Mn = +7 $$</div>"
+  },
+  {
+    "id": "quim-nom-02",
+    "nivel": "básico",
+    "tema": "Identificación de Funciones",
+    "pregunta": "¿Cuál de los siguientes compuestos es un Hidróxido (Base)?",
+    "opciones": [
+      "$H_2SO_4$",
+      "$NaCl$",
+      "$Al(OH)_3$",
+      "$CO_2$"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-theory'><b style='color:#3498DB;'>La Huella del Hidróxido:</b><br>Busca siempre el grupo <b>(OH)</b> al final unido a un metal.<br>$\\bullet$ $H_2SO_4$: Empieza con H $\\to$ Ácido.<br>$\\bullet$ $NaCl$: Metal + No Metal $\\to$ Sal.<br>$\\bullet$ $Al(OH)_3$: Tiene OH $\\to$ <b style='color:#2ECC71;'>Base</b>.</div>"
+  },
+  {
+    "id": "quim-nom-03",
+    "nivel": "intermedio",
+    "tema": "Nomenclatura Stock",
+    "pregunta": "El Hierro tiene valencias +2 y +3. ¿Cómo se llama el compuesto $Fe_2O_3$ según el sistema Stock?",
+    "opciones": [
+      "Óxido de Hierro (II)",
+      "Óxido de Hierro (III)",
+      "Trióxido de dihierro",
+      "Óxido Férrico"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-practice'><b>Calculamos la valencia:</b><br>El Oxígeno siempre es $-2$. Hay 3 oxígenos $\\to -6$.<br>Para neutralizar $-6$, los 2 hierros deben sumar $+6$.<br>$$ +6 / 2 = +3 $$<br>El Hierro usa valencia 3 $\\to$ <b>Óxido de Hierro (III)</b>.</div>"
+  },
+  {
+    "id": "quim-nom-04",
+    "nivel": "avanzado",
+    "tema": "Nomenclatura Tradicional (Sales)",
+    "pregunta": "Si el Ácido Sulfúr<b>ico</b> ($H_2SO_4$) pierde sus hidrógenos y se une al Sodio, ¿cómo se llama la sal resultante?",
+    "opciones": [
+      "Sulfuro de Sodio",
+      "Sulfito de Sodio",
+      "Sulfato de Sodio",
+      "Persulfato de Sodio"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-theory'><b style='color:#F1C40F;'>Regla del 'Plato Rico':</b><br>Cuando un ácido se convierte en sal, cambiamos su terminación:<br>$\\bullet$ Oso $\\to$ ito.<br>$\\bullet$ <b>Ico</b> $\\to$ <b style='color:#3498DB;'>Ato</b>.<br>Sulfúr<b>ico</b> $\\to$ Sulf<b>ato</b> de Sodio.</div>"
+  },
+  {
+    "id": "quim-nom-05",
+    "nivel": "avanzado",
+    "tema": "Anhídridos",
+    "pregunta": "El Cloro tiene valencias +1, +3, +5, +7. ¿Cuál es la fórmula del Anhídrido Perclórico?",
+    "opciones": [
+      "$Cl_2O$",
+      "$Cl_2O_3$",
+      "$Cl_2O_5$",
+      "$Cl_2O_7$"
+    ],
+    "correcta": 3,
+    "explicacion": "<div class='example-card is-practice'><b style='color:#E74C3C;'>Per...ico = Máxima Valencia:</b><br>El Cloro usa su valencia más alta (+7).<br>El Oxígeno usa -2.<br>Cruzamos las valencias (el 7 del Cl pasa al O, y el 2 del O pasa al Cl):<br>$$ Cl^{+7} \\, O^{-2} \\to Cl_2O_7 $$</div>"
+  }
+]

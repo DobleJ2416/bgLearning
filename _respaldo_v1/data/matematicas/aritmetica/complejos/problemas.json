@@ -1,0 +1,94 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "mat-arit-complejos",
+  "preguntas": [
+    {
+      "id": "mat-arit-complejos-01",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": ["prepa", "uni"],
+      "modos": ["escolar", "admision"],
+      "subtema": "Definición de i",
+      "seccionTeoriaId": "unidad-imaginaria",
+      "enunciado": {
+        "texto": "¿A qué equivale el valor de $i^2$?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "1", "esFormula": true },
+        { "id": "b", "texto": "-1", "esFormula": true },
+        { "id": "c", "texto": "0", "esFormula": true },
+        { "id": "d", "texto": "i", "esFormula": true }
+      ],
+      "correcta": "b",
+      "pista": "Recuerda que $i$ nace de la raíz cuadrada de un número negativo.",
+      "explicacion": {
+        "texto": "Por definición, $i = \\sqrt{-1}$. Al elevarla al cuadrado, la raíz se cancela.",
+        "formula": "i^2 = (\\sqrt{-1})^2 = -1"
+      }
+    },
+    {
+      "id": "mat-arit-complejos-04",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": ["prepa", "uni"],
+      "modos": ["escolar", "admision"],
+      "subtema": "Suma de complejos",
+      "seccionTeoriaId": "suma-resta",
+      "enunciado": {
+        "texto": "Realiza la siguiente suma de números complejos:",
+        "formula": "(3 + 2i) + (5 - i)",
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "8 + i", "esFormula": true },
+        { "id": "b", "texto": "8 + 3i", "esFormula": true },
+        { "id": "c", "texto": "2 + i", "esFormula": true },
+        { "id": "d", "texto": "8 - i", "esFormula": true }
+      ],
+      "correcta": "a",
+      "pista": "Agrupa primero los números sin $i$ y después los coeficientes de $i$.",
+      "explicacion": {
+        "texto": "Sumamos reales con reales e imaginarios con imaginarios.",
+        "pasos": [
+          "Reales: $3 + 5 = 8$",
+          "Imaginarios: $2i - i = i$"
+        ],
+        "formula": "(3 + 5) + (2 - 1)i = 8 + i"
+      }
+    },
+    {
+      "id": "mat-arit-complejos-06",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": ["uni"],
+      "modos": ["escolar", "admision"],
+      "subtema": "Potencias de i",
+      "seccionTeoriaId": "ciclo-potencias",
+      "enunciado": {
+        "texto": "¿A cuánto equivale $i^4$?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "i", "esFormula": true },
+        { "id": "b", "texto": "-1", "esFormula": true },
+        { "id": "c", "texto": "-i", "esFormula": true },
+        { "id": "d", "texto": "1", "esFormula": true }
+      ],
+      "correcta": "d",
+      "pista": "Puedes reescribir $i^4$ como $(i^2)(i^2)$.",
+      "explicacion": {
+        "texto": "Las potencias de $i$ siguen un ciclo de 4 valores que se repite indefinidamente.",
+        "pasos": [
+          "$i^1 = i$",
+          "$i^2 = -1$",
+          "$i^3 = -i$",
+          "$i^4 = 1$"
+        ],
+        "formula": "i^4 = i^2 \\cdot i^2 = (-1)(-1) = 1"
+      }
+    }
+  ]
+}

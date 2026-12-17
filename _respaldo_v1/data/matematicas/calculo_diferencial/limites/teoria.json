@@ -1,0 +1,52 @@
+{
+  "meta": {
+    "uuid": "calc-limites-001",
+    "bloque": "Cálculo Diferencial",
+    "tema": "Límites y Continuidad (Visual Pro)",
+    "video_info": {
+      "url": "https://youtu.be/dummy",
+      "id_youtube": "dummy",
+      "duracion": "15 min"
+    },
+    "tags": ["limites", "indeterminacion", "factorizacion", "infinito", "asintotas"]
+  },
+  "contenido": [
+    {
+      "id": "lim-01",
+      "orden": 1,
+      "tipo_visual": "html_custom",
+      "titulo": "1. El Concepto Intuitivo",
+      "texto": "Un límite no pregunta '¿dónde estás?', sino <b>'¿hacia dónde vas?'</b>. Es observar a qué altura (y) se acerca la gráfica cuando la variable se acerca muchísimo a un número, ¡sin importar si realmente lo toca!",
+      "niveles": ["prepa", "uni"],
+      "contenido_html": "<div class='example-card is-theory' style='padding:20px;'><div class='hero-math-box' style='background:var(--surface); border:1px solid var(--border-color); padding:15px; margin-bottom:15px;'><div class='hero-formula' style='font-size:1.5rem;'>$$\\lim_{x \\to c} f(x) = L$$</div></div><div style='text-align:center; font-size:0.95rem; margin-top:10px;'>Se lee: <i>\"El límite de f(x) cuando x tiende a c, es igual a L\"</i>.</div></div>",
+      "puntos_clave": [
+        "El límite existe si te acercas a la misma altura tanto por la izquierda como por la derecha.",
+        "¡El punto real puede estar vacío (un hueco) y el límite aún así existir!"
+      ]
+    },
+    {
+      "id": "lim-02",
+      "orden": 2,
+      "tipo_visual": "html_custom",
+      "titulo": "2. Indeterminación $\\frac{0}{0}$ (El Hueco)",
+      "texto": "Si al evaluar directo te da cero entre cero, la matemática te está gritando: <i>'¡Hay un hueco en la gráfica, pero el límite sí existe! Tienes que reparar la función'</i>.",
+      "niveles": ["prepa", "uni"],
+      "contenido_html": "<div class='example-card is-definition' style='padding:15px;'><div style='text-align:center; margin-bottom:15px; font-family:monospace; font-size:1.2rem; background:var(--surface); padding:10px; border-radius:8px;'>$$\\lim_{x \\to 2} \\frac{x^2 + x - 6}{x - 2}$$</div><div style='display:flex; flex-direction:row; align-items:stretch; justify-content:center; flex-wrap:nowrap; gap:10px; width:100%;'><div class='box-result' style='flex:1; border-color:var(--wrong); background:rgba(231, 76, 60, 0.05); text-align:left;'><div style='font-weight:900; color:var(--wrong); margin-bottom:10px; text-align:center;'>1. El Problema (Evaluar)</div><div style='font-family:monospace; font-size:1.1rem; text-align:center; margin-bottom:10px;'>$$\\frac{(2)^2 + (2) - 6}{2 - 2}$$</div><div style='font-family:monospace; font-size:1.2rem; text-align:center; font-weight:bold; color:var(--wrong);'>$$\\frac{0}{0}$$</div><div style='font-size:0.8rem; text-align:center; margin-top:5px;'>¡Error! Hay que reparar.</div></div><div class='box-result' style='flex:1; border-color:var(--success); background:rgba(46, 204, 113, 0.05); text-align:left;'><div style='font-weight:900; color:var(--success); margin-bottom:10px; text-align:center;'>2. La Solución (Factorizar)</div><div style='font-family:monospace; font-size:1rem; text-align:center; margin-bottom:5px;'>$$\\lim_{x \\to 2} \\frac{\\mathbf{\\textcolor{#E74C3C}{(x-2)}}(x+3)}{\\mathbf{\\textcolor{#E74C3C}{(x-2)}}}$$</div><div style='font-size:0.8rem; text-align:center; margin-bottom:5px;'>Cancelamos al culpable y evaluamos:</div><div style='font-family:monospace; font-size:1.2rem; text-align:center; font-weight:bold; color:var(--success);'>$$2 + 3 = 5$$</div></div></div></div>",
+      "puntos_clave": [
+        "La indeterminación $\\frac{0}{0}$ casi siempre se cura factorizando (diferencias de cuadrados, trinomios) o multiplicando por el conjugado si hay raíces."
+      ]
+    },
+    {
+      "id": "lim-03",
+      "orden": 3,
+      "tipo_visual": "html_custom",
+      "titulo": "3. Límites al Infinito ($\\infty$)",
+      "texto": "Aquí preguntamos: '¿Hacia dónde va la gráfica si camino infinitamente hacia la derecha?'. Es exactamente la misma <b>Guerra de Grados</b> que vimos en las asíntotas horizontales.",
+      "niveles": ["prepa", "uni"],
+      "contenido_html": "<div class='example-card is-engineering' style='padding:15px;'><div style='margin-bottom:10px; text-align:center; font-size:0.9rem;'>Compara el exponente mayor de Arriba (n) vs Abajo (m):</div><div class='modern-table-wrapper'><table class='modern-table'><thead><tr><th>Condición</th><th>¿Quién gana?</th><th>Resultado del Límite</th></tr></thead><tbody><tr><td><strong style='font-size:1.1rem;'>$n < m$</strong></td><td>Gana Abajo</td><td><strong style='color:var(--primary); font-size:1.2rem;'>$0$</strong> (Se aplasta al eje X)</td></tr><tr><td><strong style='font-size:1.1rem;'>$n = m$</strong></td><td>Empate</td><td><strong style='color:var(--success); font-size:1.2rem;'>$\\frac{a}{b}$</strong> (Divides sus coeficientes)</td></tr><tr><td><strong style='font-size:1.1rem;'>$n > m$</strong></td><td>Gana Arriba</td><td><strong style='color:var(--wrong); font-size:1.2rem;'>$\\infty$</strong> (Se dispara sin control)</td></tr></tbody></table></div></div>",
+      "puntos_clave": [
+        "Ejemplo de Empate: $\\lim_{x \\to \\infty} \\frac{6x^2}{3x^2} = \\frac{6}{3} = 2$."
+      ]
+    }
+  ]
+}

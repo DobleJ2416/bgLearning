@@ -1,0 +1,414 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "hist-historia-mex-prehispanico",
+    "materia": "Historia",
+    "bloque": "Historia de México",
+    "tema": "Culturas Mesoamericanas: Cronología y Análisis Profundo",
+    "niveles": [
+      "secundaria",
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": []
+  },
+  "secciones": [
+    {
+      "id": "horizontes-culturales-el-mapa-del-tiempo",
+      "titulo": "Horizontes Culturales: El Mapa del Tiempo",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Para entender las fechas, primero debemos dividir el tiempo en tres grandes eras."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Horizonte",
+            "Periodo",
+            "Características"
+          ],
+          "filas": [
+            [
+              "Preclásico",
+              "2500 a.C. - 200 d.C.",
+              "Sedentarismo, aldeas agrícolas, culto al jaguar. Inicio de la escritura."
+            ],
+            [
+              "Clásico",
+              "200 d.C. - 900 d.C.",
+              "Esplendor urbano, Teocracia (gobiernan sacerdotes), grandes pirámides."
+            ],
+            [
+              "Posclásico",
+              "900 d.C. - 1521 d.C.",
+              "Militarismo, sacrificios masivos, imperios tributarios y metalurgia (oro)."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cultura-olmeca-cultura-madre",
+      "titulo": "Cultura Olmeca (Cultura Madre)",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Los iniciadores de la civilización en Mesoamérica."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "🗿 Olmecas\n1200 a.C. - 400 a.C."
+        },
+        {
+          "tipo": "pasos",
+          "lista": [
+            {
+              "titulo": "Ubicación",
+              "detalle": "Golfo de México (Sur de Veracruz y Tabasco). Selva húmeda.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Centros Ceremoniales",
+              "detalle": "San Lorenzo (el más antiguo), La Venta (el más importante), Tres Zapotes.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Aportaciones",
+              "detalle": "- Cabezas Colosales (retratos de gobernantes).\n- Primer calendario y sistema de escritura.\n- Juego de Pelota.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Religión",
+              "detalle": "Culto al Jaguar (asociado a la tierra y la lluvia).",
+              "tono": "principal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cultura-zapoteca-pueblo-de-las-nubes",
+      "titulo": "Cultura Zapoteca (Pueblo de las Nubes)",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Dominaron los valles de Oaxaca durante el periodo Clásico."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "⛰️ Zapotecas\n500 a.C. - 800 d.C."
+        },
+        {
+          "tipo": "pasos",
+          "lista": [
+            {
+              "titulo": "Ubicación",
+              "detalle": "Valles Centrales de Oaxaca.",
+              "tono": "definicion"
+            },
+            {
+              "titulo": "Capital",
+              "detalle": "Monte Albán (construida aplanando la cima de una montaña).",
+              "tono": "definicion"
+            },
+            {
+              "titulo": "Gobierno",
+              "detalle": "Teocrático (Sacerdotes-Reyes).",
+              "tono": "definicion"
+            },
+            {
+              "titulo": "Aportaciones",
+              "detalle": "- Sistema de escritura glífica (Estelas de los Danzantes).\n- Urnas funerarias muy decoradas (culto a los muertos).",
+              "tono": "definicion"
+            },
+            {
+              "titulo": "Dios Principal",
+              "detalle": "Pitao Cocijo (Lluvia/Trueno).",
+              "tono": "definicion"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cultura-teotihuacana-ciudad-de-los-dioses",
+      "titulo": "Cultura Teotihuacana (Ciudad de los Dioses)",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La metrópoli más grande y poderosa del periodo Clásico. Su influencia fue total."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "truco",
+          "texto": "🌞 Teotihuacán\n150 a.C. - 650 d.C."
+        },
+        {
+          "tipo": "pasos",
+          "lista": [
+            {
+              "titulo": "Ubicación",
+              "detalle": "Altiplano Central (Estado de México).",
+              "tono": "alerta"
+            },
+            {
+              "titulo": "Economía",
+              "detalle": "Monopolio de la **Obsidiana** (vidrio volcánico) y extensas redes de comercio.",
+              "tono": "alerta"
+            },
+            {
+              "titulo": "Arquitectura",
+              "detalle": "Urbanismo cuadriculado y estilo **Talud-Tablero**.",
+              "tono": "alerta"
+            },
+            {
+              "titulo": "Dioses",
+              "detalle": "Quetzalcóatl (Serpiente Emplumada), Tláloc (Lluvia), Huehuetéotl (Fuego).",
+              "tono": "alerta"
+            },
+            {
+              "titulo": "Colapso",
+              "detalle": "Fue incendiada y saqueada hacia el 650 d.C., posiblemente por rebeliones internas o invasiones norteñas.",
+              "tono": "alerta"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cultura-maya-los-sabios",
+      "titulo": "Cultura Maya (Los Sabios)",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Desarrollaron el conocimiento científico más avanzado de América."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "🐆 Mayas\nClásico (250-900 d.C.)"
+        },
+        {
+          "tipo": "pasos",
+          "lista": [
+            {
+              "titulo": "Ubicación",
+              "detalle": "Selva (Chiapas, Yucatán, Guatemala, Honduras).",
+              "tono": "exito"
+            },
+            {
+              "titulo": "Organización",
+              "detalle": "Ciudades-Estado independientes (guerra constante entre ellas). Ej: Tikal, Palenque, Calakmul.",
+              "tono": "exito"
+            },
+            {
+              "titulo": "Ciencia",
+              "detalle": "- Invención del **Cero**.\n- Calendario de Cuenta Larga (más preciso que el gregoriano).\n- Astronomía avanzada (eclipses, ciclos de Venus).",
+              "tono": "exito"
+            },
+            {
+              "titulo": "Dioses",
+              "detalle": "Kukulkán (Viento), Chaac (Lluvia), Itzamná (Sabiduría).",
+              "tono": "exito"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cultura-tolteca-los-guerreros",
+      "titulo": "Cultura Tolteca (Los Guerreros)",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Marcan el inicio del Posclásico y la era del militarismo."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "🛡️ Toltecas\n900 d.C. - 1150 d.C."
+        },
+        {
+          "tipo": "pasos",
+          "lista": [
+            {
+              "titulo": "Ubicación",
+              "detalle": "Tula, Hidalgo.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Aportaciones",
+              "detalle": "- Los **Atlantes de Tula** (Guerreros colosales).\n- Figura del **Chac Mool** (piedra de sacrificios).\n- Introducen la metalurgia (aunque básica).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Leyenda",
+              "detalle": "Su rey Ce Ácatl Topiltzin Quetzalcóatl fue exiliado y prometió regresar (mito clave para la Conquista).",
+              "tono": "principal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cultura-mixteca-los-orfebres",
+      "titulo": "Cultura Mixteca (Los Orfebres)",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Sucedieron a los Zapotecas en Oaxaca durante el Posclásico."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "truco",
+          "texto": "💍 Mixtecas\n900 d.C. - 1521 d.C."
+        },
+        {
+          "tipo": "pasos",
+          "lista": [
+            {
+              "titulo": "Ubicación",
+              "detalle": "La Mixteca (Oaxaca, Puebla, Guerrero).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Centros",
+              "detalle": "Mitla (Ciudad de los Muertos) y Tututepec.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Aportaciones",
+              "detalle": "- Maestros de la **Orfebrería** (trabajo en oro y plata).\n- Elaboración de **Códices** históricos (piel de venado) que narran dinastías (Ej: Códice Nuttall).",
+              "tono": "principal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cultura-mexica-el-imperio-azteca",
+      "titulo": "Cultura Mexica (El Imperio Azteca)",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La civilización dominante a la llegada de los españoles."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "advertencia",
+          "texto": "🦅 Mexicas\n1325 d.C. - 1521 d.C."
+        },
+        {
+          "tipo": "pasos",
+          "lista": [
+            {
+              "titulo": "Capital",
+              "detalle": "México-Tenochtitlan (Islote en el Lago de Texcoco).",
+              "tono": "alerta"
+            },
+            {
+              "titulo": "Gobierno",
+              "detalle": "Tlatoani (Emperador) + Cihuacóatl (Consejero).",
+              "tono": "alerta"
+            },
+            {
+              "titulo": "Economía",
+              "detalle": "- Agricultura: **Chinampas** (alta tecnología agrícola).\n- Comercio: Mercado de Tlatelolco.\n- Guerra: Cobro de **Tributos** a pueblos sometidos.",
+              "tono": "alerta"
+            },
+            {
+              "titulo": "Religión",
+              "detalle": "\"Pueblo del Sol\". Huitzilopochtli (Guerra) exigía corazones humanos para que el sol saliera a diario.",
+              "tono": "alerta"
+            },
+            {
+              "titulo": "Fin",
+              "detalle": "Caída de Tenochtitlan el **13 de agosto de 1521** ante Hernán Cortés.",
+              "tono": "alerta"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

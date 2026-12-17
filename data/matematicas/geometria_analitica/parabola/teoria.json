@@ -1,0 +1,208 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "mate-geometria-an-parabola",
+    "materia": "Matemáticas",
+    "bloque": "Geom. Analítica",
+    "tema": "La Parábola (Visual Pro)",
+    "niveles": [
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": [
+      "vertice",
+      "foco",
+      "ecuacion-ordinaria",
+      "ecuacion-general",
+      "completar-cuadrado"
+    ]
+  },
+  "secciones": [
+    {
+      "id": "definicion-y-elementos-base",
+      "titulo": "Definición y Elementos Base",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Es el lugar geométrico donde todo punto en la curva está exactamente a la misma distancia de un Foco y de una Directriz."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "📌",
+              "descripcion": "Vértice (V)",
+              "tono": "principal",
+              "ejemplo": "La curva máxima (la 'puntita')."
+            },
+            {
+              "titulo": "🔥",
+              "descripcion": "Foco (F)",
+              "tono": "exito",
+              "ejemplo": "El punto que vive 'adentro'."
+            },
+            {
+              "titulo": "🪞",
+              "descripcion": "Directriz (D)",
+              "tono": "principal",
+              "ejemplo": "La recta espejo 'detrás' de la curva."
+            },
+            {
+              "titulo": "📏",
+              "descripcion": "Parámetro (p)",
+              "tono": "alerta",
+              "ejemplo": "Distancia sagrada: $V \\to F = p$ y $V \\to D = p$."
+            },
+            {
+              "titulo": "↔️",
+              "descripcion": "Lado Recto (LR)",
+              "tono": "principal",
+              "ejemplo": "Anchura de la campana. Fórmula: $LR = |4p|$."
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "El parámetro $p$ siempre es la distancia desde el vértice. ¡Es tu regla de medir principal!"
+      ]
+    },
+    {
+      "id": "ecuacion-ordinaria-canonica",
+      "titulo": "Ecuación Ordinaria (Canónica)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Nos dice dónde está el Vértice $(h, k)$ y hacia dónde abre. El truco maestro: Mira quién es la variable **Lineal (sin exponente)**, porque esa manda la dirección."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Apertura",
+            "La que manda (Lineal)",
+            "Ecuación Ordinaria"
+          ],
+          "filas": [
+            [
+              "**Vertical ↕️**",
+              "La $\\mathbf{y}$",
+              "$(x - \\mathbf{h})^2 = \\mathbf{4p}(y - \\mathbf{k})$"
+            ],
+            [
+              "**Horizontal ↔️**",
+              "La $\\mathbf{x}$",
+              "$(y - \\mathbf{k})^2 = \\mathbf{4p}(x - \\mathbf{h})$"
+            ]
+          ]
+        }
+      ],
+      "puntosClave": [
+        "Si la variable lineal es positiva ($+4p$), abre hacia los positivos (Arriba o Derecha).",
+        "Si la variable lineal es negativa ($-4p$), abre hacia los negativos (Abajo o Izquierda)."
+      ]
+    },
+    {
+      "id": "ecuacion-general",
+      "titulo": "Ecuación General",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Es la ecuación desarrollada e igualada a cero. La firma visual de una parábola es que **SOLO UNA** variable está elevada al cuadrado."
+        },
+        {
+          "tipo": "formula",
+          "latex": "\\begin{aligned} \\text{Vertical:} &\\quad \\mathbf{A}x^2 + Dx + Ey + F = 0 \\\\[0.5em] \\text{Horizontal:} &\\quad \\mathbf{C}y^2 + Dx + Ey + F = 0 \\end{aligned}",
+          "tono": "principal"
+        },
+        {
+          "tipo": "formula",
+          "latex": "x^2",
+          "tono": "principal",
+          "etiqueta": "La Clave de Oro",
+          "nota": "Si ves pero NO hay , es una parábola vertical. Si ves pero NO hay , es una parábola horizontal."
+        }
+      ],
+      "puntosClave": [
+        "A diferencia de la circunferencia (donde $x^2$ y $y^2$ siempre aparecen juntas con el mismo coeficiente), la parábola es 'coja', le falta uno de los cuadrados."
+      ]
+    },
+    {
+      "id": "conversiones-ida-y-vuelta",
+      "titulo": "Conversiones (Ida y Vuelta)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "A diferencia de la circunferencia, aquí **solo completas un cuadrado**. Mira cómo 'empacar' y 'desempacar' una parábola vertical:"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "A Ordinaria (Completar Cuadrado)",
+            "A General (Desarrollar)"
+          ],
+          "filas": [
+            [
+              "1. Tienes la General: $x^2-6x-8y+25=0$",
+              "1. Tienes la Ordinaria: $(x-3)^2=8(y-2)$"
+            ],
+            [
+              "2. Letras al cuadrado de un lado, el resto al otro: $x^2-6x = 8y-25$",
+              "2. Desarrolla el binomio y multiplica la derecha: $x^2-6x+9 = 8y-16$"
+            ],
+            [
+              "3. Completa sumando la (mitad)2 a ambos lados: $x^2-6x\\mathbf{+9} = 8y-25\\mathbf{+9}$",
+              "3. Pasa todo a la izquierda igualando a cero: $x^2-6x-8y+9+16 = 0$"
+            ],
+            [
+              "4. Factoriza izquierda y simplifica derecha: $(x-3)^2 = 8y-16$",
+              "4. Simplifica: $x^2-6x-8y+25=0$"
+            ],
+            [
+              "5. Factoriza la letra lineal (saca el 8): $(x-3)^2 = 8(y-2)$"
+            ]
+          ]
+        }
+      ],
+      "puntosClave": [
+        "Hacia Ordinaria: El paso 5 es CRÍTICO. Tienes que forzar la factorización del lado derecho para que la letra (en este caso la $y$) quede completamente sola dentro del paréntesis.",
+        "Del resultado $(x-3)^2 = 8(y-2)$, deducimos que el Vértice es $(3, 2)$ y $4p = 8$, por lo tanto $p = 2$."
+      ]
+    }
+  ]
+}

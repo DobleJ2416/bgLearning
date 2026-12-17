@@ -1,0 +1,130 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "mate-geometria-tr-leyes-trig",
+    "materia": "Matemáticas",
+    "bloque": "Geom. y Trigonometría",
+    "tema": "Ley de Senos y Cosenos (Visual)",
+    "niveles": [
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": [
+      "senos",
+      "cosenos",
+      "oblicuangulos",
+      "triangulos"
+    ]
+  },
+  "secciones": [
+    {
+      "id": "triangulos-oblicuangulos",
+      "titulo": "Triángulos Oblicuángulos",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Son triángulos que **NO** tienen un ángulo de $90^\\circ$. Aquí Pitágoras no te puede salvar, así que resolvemos conectando parejas (Lado vs Ángulo opuesto):"
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "A ↔ a",
+              "descripcion": "Ángulo A mira al lado a",
+              "tono": "alerta"
+            },
+            {
+              "titulo": "B ↔ b",
+              "descripcion": "Ángulo B mira al lado b",
+              "tono": "principal"
+            },
+            {
+              "titulo": "C ↔ c",
+              "descripcion": "Ángulo C mira al lado c",
+              "tono": "exito"
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "Regla de oro: El lado minúscula siempre está **exactamente enfrente** de su ángulo Mayúscula."
+      ]
+    },
+    {
+      "id": "ley-de-senos-las-parejas",
+      "titulo": "Ley de Senos (Las Parejas)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Úsala cuando conozcas una 'pareja completa' (un lado y su ángulo opuesto) y quieras encontrar un dato de otra pareja."
+        },
+        {
+          "tipo": "formula",
+          "latex": "\\frac{\\mathbf{a}}{\\sin \\mathbf{A}} = \\frac{\\mathbf{b}}{\\sin \\mathbf{B}} = \\frac{\\mathbf{c}}{\\sin \\mathbf{C}}",
+          "tono": "principal",
+          "etiqueta": "Proporción Directa"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Es como una regla de tres. Solo necesitas usar **dos partes** de la fórmula a la vez (ejemplo: solo las rojas y azules)."
+        }
+      ],
+      "puntosClave": [
+        "Es una proporción simple: Lado dividido entre el Seno de su ángulo opuesto.",
+        "Se usa principalmente en los casos L-L-A (Lado-Lado-Ángulo) o A-A-L."
+      ]
+    },
+    {
+      "id": "ley-de-cosenos-el-sandwich",
+      "titulo": "Ley de Cosenos (El Sándwich)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Úsala cuando tengas los 'lados del pan' y el 'ángulo del jamón' (L-A-L). Fíjate en el patrón: empieza con un lado y termina con su mismo ángulo."
+        },
+        {
+          "tipo": "formula",
+          "latex": "\\begin{aligned} \\mathbf{a}^2 &= b^2 + c^2 - 2bc \\cos \\mathbf{A} \\\\[0.5em] \\mathbf{b}^2 &= a^2 + c^2 - 2ac \\cos \\mathbf{B} \\\\[0.5em] \\mathbf{c}^2 &= a^2 + b^2 - 2ab \\cos \\mathbf{C} \\end{aligned}",
+          "tono": "principal"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los ExtremosLa letra inicial (lado minúscula) siempre hace pareja con la letra final (Ángulo mayúscula).\nEl CentroLo de en medio son siempre los **otros dos lados**, como un Pitágoras extendido."
+        }
+      ],
+      "puntosClave": [
+        "Identifica el 'Sándwich' (LAL): Conoces dos lados y el ángulo que se forma **exactamente entre ellos**.",
+        "También sirve para el caso L-L-L (cuando conoces los 3 lados y quieres encontrar un ángulo despejando)."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,431 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "mate-calculo-dife-reglas",
+  "preguntas": [
+    {
+      "id": "mate-calculo-dife-reglas-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Regla de la Potencia",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Deriva la función:",
+        "formula": "f(x) = 3x^4 - 2x^2 + 5",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "12x³ - 4x",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "12x³ - 2x",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "3x³ - 2x",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "4x³ - 2x",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Multiplica el coeficiente por el exponente y resta uno al grado:\n$\\bullet \\ 3(\\mathbf{4}x^3) = 12x^3$\n$\\bullet \\ -2(\\mathbf{2}x^1) = -4x$\n$\\bullet \\ 5 \\to \\mathbf{0}$ (Constante muere)."
+      }
+    },
+    {
+      "id": "mate-calculo-dife-reglas-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Derivada de Constante (Trampa)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál es la derivada de $f(x) = \\pi^2$?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "0",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "2π",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "π",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "1",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "¡Cuidado! $\\pi$ es un número ($3.14...$), no una variable.\n$\\pi^2$ sigue siendo un **número constante**, y la derivada de cualquier número es $\\mathbf{0}$."
+      }
+    },
+    {
+      "id": "mate-calculo-dife-reglas-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Derivada de Raíz",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál es la derivada de $f(x) = \\sqrt{x}$?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "\\frac{1}{2\\sqrt{x}}",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "\\frac{1}{\\sqrt{x}}",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "\\frac{x}{2}",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "2\\sqrt{x}",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "1. Reescribe como exponente: $x^{1/2}$\n2. Deriva (baja y resta): $\\frac{1}{2}x^{-1/2}$\n3. Acomoda: $\\frac{1}{2x^{1/2}} = \\mathbf{\\frac{1}{2\\sqrt{x}}}$"
+      }
+    },
+    {
+      "id": "mate-calculo-dife-reglas-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Exponente Negativo",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Deriva la función $f(x) = \\frac{1}{x^3}$",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "\\frac{-3}{x^4}",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "\\frac{3}{x^2}",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "\\frac{-3}{x^2}",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "\\frac{1}{3x^2}",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "1. Sube la x: $x^{-3}$\n2. Deriva: $\\mathbf{-3}x^{-4}$\n3. Baja la x (exponente positivo): $\\mathbf{\\frac{-3}{x^4}}$"
+      }
+    },
+    {
+      "id": "mate-calculo-dife-reglas-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Regla del Producto",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Deriva $h(x) = x \\cdot \\sin(x)$",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "\\sin(x) + x\\cos(x)",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "\\cos(x)",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "x\\cos(x)",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "\\sin(x) - x\\cos(x)",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Aplica $u'v + uv'$:\nDerivada del 1º ($1$) por el 2º ($\\sin x$) **MÁS** el 1º ($x$) por derivada del 2º ($\\cos x$).\nResultado: $\\mathbf{\\sin(x) + x\\cos(x)}$"
+      }
+    },
+    {
+      "id": "mate-calculo-dife-reglas-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Fórmula Cociente",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Selecciona la fórmula correcta para derivar $(\\frac{f}{g})'$",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "\\frac{f'g - fg'}{g^2}",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "\\frac{f'g + fg'}{g^2}",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "\\frac{f'}{g'}",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "f'g - fg'",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Recuerda el signo **MENOS** y el denominador al cuadrado:",
+        "formula": "\\frac{(\\text{Derivada Arriba} \\cdot \\text{Abajo}) - (\\text{Arriba} \\cdot \\text{Derivada Abajo})}{\\text{Abajo}^2}"
+      }
+    },
+    {
+      "id": "mate-calculo-dife-reglas-007",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Aplicación Cociente",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Calcula la derivada de $f(x) = \\frac{x}{x + 1}$",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "\\frac{1}{(x + 1)^2}",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "\\frac{x}{(x + 1)^2}",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "\\frac{-1}{(x + 1)^2}",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "1",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Aplicando la fórmula:",
+        "formula": "\\frac{(1)(x+1) - (x)(1)}{(x+1)^2} = \\frac{x+1-x}{(x+1)^2} = \\mathbf{\\frac{1}{(x+1)^2}}"
+      }
+    },
+    {
+      "id": "mate-calculo-dife-reglas-008",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Regla de la Cadena (Básica)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Deriva $y = (5x - 2)^3$",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "15(5x - 2)^2",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "3(5x - 2)^2",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "15(5x - 2)^3",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "5(5x - 2)^2",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Deriva afuera y multiplica por adentro:\n1. Afuera (Potencia): $3(5x-2)^2$\n2. Adentro (Chain): Multiplica por $\\mathbf{5}$\nTotal: $3 \\cdot 5 (5x-2)^2 = \\mathbf{15(5x-2)^2}$"
+      }
+    },
+    {
+      "id": "mate-calculo-dife-reglas-009",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Polinomio Simple",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Deriva $f(x) = x^3 - 4x + 7$",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "3x^2 - 4",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "3x^2",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "3x - 4",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "x^2 - 4",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Directo:\n$x^3 \\to 3x^2$\n$-4x \\to -4$\n$+7 \\to 0$\nResultado: $\\mathbf{3x^2 - 4}$"
+      }
+    }
+  ]
+}

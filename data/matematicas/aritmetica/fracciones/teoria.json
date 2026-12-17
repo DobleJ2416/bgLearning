@@ -1,0 +1,273 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "mate-aritmetica-fracciones",
+    "materia": "Matemáticas",
+    "bloque": "Aritmética",
+    "tema": "Fracciones y Decimales",
+    "niveles": [
+      "secundaria",
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": {
+      "youtubeId": "y2VNh9_352k",
+      "duracionMin": 5,
+      "titulo": "Fracciones y Decimales"
+    },
+    "tags": [
+      "fracciones",
+      "decimales",
+      "fundamentos"
+    ]
+  },
+  "secciones": [
+    {
+      "id": "anatomia-de-una-fraccion",
+      "titulo": "Anatomía de una Fracción",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Una fracción es una división sin resolver. Es la forma más precisa de expresar partes de un objeto incompleto."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "$\\frac{a}{b}$\nEstructura Básica"
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Numerador",
+              "descripcion": "Partes que tomas",
+              "tono": "principal",
+              "ejemplo": "$a$"
+            },
+            {
+              "titulo": "Denominador",
+              "descripcion": "Partes totales",
+              "tono": "principal",
+              "ejemplo": "$b$"
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "El denominador nunca puede ser cero ($b \\neq 0$).",
+        "Es como cortar un pastel: abajo dices en cuántos trozos lo cortas, arriba cuántos te comes."
+      ]
+    },
+    {
+      "id": "clasificacion-y-magnitud",
+      "titulo": "Clasificación y Magnitud",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Solo con ver los números, puedes saber si la fracción vale más o menos que 1 entero."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Propia",
+              "descripcion": "$a < b$\n< 1",
+              "tono": "exito"
+            },
+            {
+              "titulo": "Impropia",
+              "descripcion": "$a \\geq b$\n≥ 1",
+              "tono": "alerta"
+            },
+            {
+              "titulo": "Mixta",
+              "descripcion": "$C \\frac{a}{b}$\nEntero+",
+              "tono": "principal"
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "Las fracciones mixtas son otra forma de escribir las impropias."
+      ]
+    },
+    {
+      "id": "fracciones-equivalentes",
+      "titulo": "Fracciones Equivalentes",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Aunque los números cambien, el valor es el mismo. Es como cortar una pizza en 4 trozos o en 8: comes la misma cantidad."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Amplificación (x2)"
+        },
+        {
+          "tipo": "formula",
+          "latex": "\\frac{1}{2} = \\frac{2}{4} = \\frac{4}{8}",
+          "tono": "definicion"
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Concepto",
+              "descripcion": "Simplificar\nDividir hasta el mínimo",
+              "tono": "exito"
+            },
+            {
+              "titulo": "Concepto",
+              "descripcion": "Amplificar\nMultiplicar ambos",
+              "tono": "principal"
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "Simplificar: Es dividir arriba y abajo por el mismo número hasta que ya no se pueda.",
+        "Amplificar: Multiplicar arriba y abajo para igualar denominadores."
+      ]
+    },
+    {
+      "id": "conversion-exacta-y-periodica",
+      "titulo": "Conversión Exacta y Periódica 🔄",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Todo racional se convierte en decimal dividiendo. La clave es ver si el ciclo termina o se repite por siempre."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Tipo",
+            "Fracción",
+            "Decimal"
+          ],
+          "filas": [
+            [
+              "**Exacto**",
+              "$\\frac{1}{4}$",
+              {
+                "texto": "0.25",
+                "etiquetaTono": "exito"
+              }
+            ],
+            [
+              "**P. Puro**",
+              "$\\frac{1}{3}$",
+              {
+                "texto": "0.333...",
+                "etiquetaTono": "alerta"
+              }
+            ],
+            [
+              "**P. Mixto**",
+              "$\\frac{1}{6}$",
+              {
+                "texto": "0.166...",
+                "etiquetaTono": "info"
+              }
+            ]
+          ]
+        }
+      ],
+      "puntosClave": [
+        "Exacto: El residuo llega a cero.",
+        "Periódico: El residuo se empieza a repetir infinitamente."
+      ]
+    },
+    {
+      "id": "de-decimal-a-fraccion",
+      "titulo": "De Decimal a Fracción",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "El camino inverso. Escribimos el número sobre una potencia de 10 (10, 100, 1000) según cuantos decimales tenga."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "0.75\n⬇\n2 decimales = 2 ceros\n\n$\\frac{75}{100}$\nSimplificado (÷25): $\\frac{3}{4}$"
+        }
+      ],
+      "puntosClave": [
+        "1 decimal = sobre 10",
+        "2 decimales = sobre 100",
+        "3 decimales = sobre 1000"
+      ]
+    },
+    {
+      "id": "el-conjunto-racional-q",
+      "titulo": "El Conjunto Racional (ℚ)",
+      "niveles": [
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Definición formal para ingeniería. Los racionales son densos: siempre puedes encontrar un número en medio de otros dos."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "ℚ\nNotación de Conjuntos\n$\\mathbb{Q} = \\left\\{ \\frac{p}{q} \\mid p, q \\in \\mathbb{Z}, q \\neq 0 \\right\\}$\n\"Todo número que puede escribirse como cociente de dos enteros\""
+        }
+      ],
+      "puntosClave": [
+        "Propiedad de Densidad: Entre $\\frac{1}{2}$ y $\\frac{1}{3}$ hay infinitos números racionales.",
+        "Cierre: Sumar dos racionales siempre da otro racional."
+      ]
+    }
+  ]
+}

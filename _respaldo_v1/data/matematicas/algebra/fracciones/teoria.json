@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "uuid": "alg-fracciones-alg-001",
+    "bloque": "Álgebra",
+    "tema": "Fracciones Algebraicas",
+    "video_info": {
+      "url": "https://youtu.be/51-w0dJt2eQ",
+      "id_youtube": "51-w0dJt2eQ",
+      "duracion": "11 min"
+    },
+    "tags": ["simplificacion", "mcm", "racionales"]
+  },
+  "contenido": [
+    {
+      "id": "frac-01",
+      "orden": 1,
+      "tipo_visual": "html_custom",
+      "titulo": "1. Regla de Oro (Vida o Muerte 💀)",
+      "texto": "Solo puedes tachar (cancelar) factores que se estén MULTIPLICANDO. Si hay una suma (+) o resta (-) fuera de paréntesis, ¡prohibido tocar!",
+      "niveles": ["secundaria", "prepa"],
+      "contenido_html": "<div class='example-card is-theory' style='padding:20px;'><div class='custom-grid-row'><div class='box-result' style='border-color:var(--success); background:rgba(46, 204, 113, 0.05);'><div style='font-weight:900; color:var(--success); margin-bottom:5px;'>✅ SÍ SE VALE</div><div style='font-size:0.8rem; margin-bottom:10px;'>Paréntesis idénticos multiplicando.</div><div class='hero-formula' style='font-size:1.1rem;'>$$ \\frac{\\mathbf{(x+1)}(x-1)}{\\mathbf{(x+1)}} = x - 1 $$</div></div><div class='box-result' style='border-color:var(--wrong); background:rgba(231, 76, 60, 0.05);'><div style='font-weight:900; color:var(--wrong); margin-bottom:5px;'>🚫 NO SE VALE</div><div style='font-size:0.8rem; margin-bottom:10px;'>Sumas sueltas (El + es candado).</div><div class='hero-formula' style='font-size:1.1rem; color:var(--wrong);'>$$ \\frac{x^2 + 5}{x} \\neq x + 5 $$</div></div></div></div>",
+      "puntos_clave": [
+        "Piensa en los paréntesis como cajas cerradas.",
+        "Solo cancelas si la caja de arriba es IDÉNTICA a la de abajo."
+      ]
+    },
+    {
+      "id": "frac-02",
+      "orden": 2,
+      "tipo_visual": "html_custom",
+      "titulo": "2. Simplificación (Paso a Paso)",
+      "texto": "No puedes simplificar directo. La regla es: Primero FACTORIZA todo lo que puedas, luego elimina los gemelos.",
+      "niveles": ["prepa"],
+      "contenido_html": "<div class='example-card is-engineering' style='padding:20px;'><div style='text-align:center; font-weight:bold; margin-bottom:15px;'>Simplificar $$ \\frac{x^2 - 9}{x + 3} $$</div><div style='display:flex; flex-direction:column; gap:10px;'><div style='display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid var(--border-color); padding-bottom:5px;'><span style='font-size:0.9rem;'>1. Factorizar Arriba:</span><span style='font-family:monospace;'>$$ x^2-9 \\to (x+3)(x-3) $$</span></div><div style='display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid var(--border-color); padding-bottom:5px;'><span style='font-size:0.9rem;'>2. Reescribir:</span><span style='font-family:monospace;'>$$ \\frac{\\mathbf{\\textcolor{#4A90E2}{(x+3)}}(x-3)}{\\mathbf{\\textcolor{#4A90E2}{x+3}}} $$</span></div><div style='display:flex; justify-content:space-between; align-items:center;'><span style='font-size:0.9rem;'>3. Cancelar:</span><span style='font-family:monospace; font-weight:bold; color:var(--success);'>Resultado: $$ x - 3 $$</span></div></div><div style='margin-top:10px; font-size:0.8rem; text-align:center; color:var(--text-light);'>Adiós al término azul repetido.</div></div>",
+      "puntos_clave": [
+        "Identificamos una Diferencia de Cuadrados arriba (\\( x^2-9 \\)).",
+        "El término \\( (x+3) \\) se va completo, como un bloque."
+      ]
+    },
+    {
+      "id": "frac-03",
+      "orden": 3,
+      "tipo_visual": "html_custom",
+      "titulo": "3. Multiplicación y División",
+      "texto": "Siguen la misma lógica que las fracciones numéricas. En división, aplicamos el truco de 'voltear'.",
+      "niveles": ["secundaria", "prepa"],
+      "contenido_html": "<div class='example-card is-definition' style='padding:15px;'><div class='modern-table-wrapper'><table class='modern-table'><thead><tr><th>Operación</th><th>Método</th><th>Fórmula</th></tr></thead><tbody><tr><td><strong style='color:var(--primary);'>Multiplicación</strong></td><td><span class='pill-tag pill-blue'>Directo (→)</span></td><td>$$ \\frac{A \\cdot C}{B \\cdot D} $$</td></tr><tr><td><strong style='color:var(--accent);'>División</strong></td><td><span class='pill-tag pill-yellow'>Cruzado (⤨)</span></td><td>$$ \\frac{A \\cdot D}{B \\cdot C} $$</td></tr></tbody></table></div><div style='margin-top:15px; font-size:0.85rem; text-align:center;'><strong>Tip Pro:</strong> En división, voltea la segunda fracción y multiplica normal.</div></div>",
+      "puntos_clave": [
+        "Factoriza ANTES de multiplicar. Si multiplicas todo primero, te quedarán polinomios gigantes imposibles de simplificar."
+      ]
+    },
+    {
+      "id": "frac-04",
+      "orden": 4,
+      "tipo_visual": "html_custom",
+      "titulo": "4. Suma y Resta (El Jefe Final)",
+      "texto": "Aquí NO es directo. Necesitas un denominador común. Es como sumar manzanas con peras: necesitas convertirlas a frutas primero.",
+      "niveles": ["prepa"],
+      "contenido_html": "<div class='example-card is-theory' style='padding:20px;'><div style='text-align:center; margin-bottom:20px;'>$$ \\frac{3}{x} + \\frac{2}{y} \\neq \\frac{5}{x+y} $$ <span style='color:var(--wrong); font-weight:bold;'>(¡ERROR!)</span></div><div class='hero-math-box' style='background:var(--surface); border:1px dashed var(--border-color); padding:15px; margin-bottom:20px;'><div style='font-size:0.9rem; margin-bottom:5px; text-transform:uppercase; letter-spacing:1px;'>Método Carita Feliz</div><div class='hero-formula' style='font-size:1.5rem;'>$$ \\frac{3y + 2x}{xy} $$</div></div><div style='display:flex; flex-direction:column; gap:10px; font-size:0.95rem;'><div style='display:flex; align-items:center; gap:10px;'><div style='background:var(--primary); color:white; width:24px; height:24px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-weight:bold; font-size:0.8rem;'>1</div><div>Multiplica denominadores: <span style='font-family:monospace; font-weight:bold;'>\\( xy \\)</span></div></div><div style='display:flex; align-items:center; gap:10px;'><div style='background:var(--accent); color:var(--text-on-accent); width:24px; height:24px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-weight:bold; font-size:0.8rem;'>2</div><div>Multiplica cruzado: <span style='font-family:monospace; font-weight:bold;'>\\( 3 \\cdot y \\)</span> y <span style='font-family:monospace; font-weight:bold;'>\\( 2 \\cdot x \\)</span></div></div></div></div>",
+      "puntos_clave": [
+        "Si los denominadores son polinomios (ej: \\( x+1 \\) y \\( x-1 \\)), el MCM es su multiplicación: \\( (x+1)(x-1) \\)."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "bloque": "Probabilidad y Estadística",
+    "tema": "Teoría de Conjuntos (Corregido)"
+  },
+  "contenido": [
+    {
+      "titulo": "1.1 El Escenario: Universo",
+      "texto": "Antes de empezar, necesitamos un marco de referencia que contenga todo.",
+      "formula": "<div class='examples-container'><div class='example-card is-correct'><b>Símbolo:</b> $U$<br><br><b>Significado:</b><br>Es el rectángulo gigante que encierra a todos los demás conjuntos. Nada existe fuera de él.</div></div>"
+    },
+    {
+      "titulo": "1.2 Casos Especiales: Vacío",
+      "texto": "¿Qué pasa si un conjunto no tiene elementos? (Ej: 'Perros que vuelan').",
+      "formula": "<div class='examples-container'><div class='example-card is-wrong'><b>Símbolo:</b> $\\emptyset$ (o $\\{\\}$)<br><br><b>Significado:</b><br>El 'Conjunto Fantasma'. Existe, pero no tiene nada adentro.</div></div>"
+    },
+    {
+      "titulo": "1.3 Relación: Subconjunto",
+      "texto": "Cuando un grupo pequeño es parte de uno más grande (Ej: 'Gatos' dentro de 'Animales').",
+      "formula": "<div class='examples-container'><div class='example-card is-correct'><b>Símbolo:</b> $A \\subset B$<br><br><b>Significado:</b><br>El conjunto $A$ vive totalmente <b>dentro</b> del círculo de $B$.</div></div>"
+    },
+    {
+      "titulo": "2.1 Operación: Unión (La Suma)",
+      "texto": "Imagina que vacías dos bolsas de canicas en una sola caja.",
+      "formula": "<div class='examples-container'><div class='example-card is-correct'><b>Símbolo:</b> $A \\cup B$<br><br><b>Acción:</b><br>Juntas <b>TODO</b> lo de $A$ más <b>TODO</b> lo de $B$.<br>(Palabra clave: 'O').</div></div>"
+    },
+    {
+      "titulo": "2.2 Operación: Intersección (El Cruce)",
+      "texto": "Buscamos solo lo que se repite en ambos grupos.",
+      "formula": "<div class='examples-container'><div class='example-card is-correct'><b>Símbolo:</b> $A \\cap B$<br><br><b>Acción:</b><br>Es la zona central donde los círculos se solapan.<br>(Palabra clave: 'Y').</div></div>"
+    },
+    {
+      "titulo": "3.1 Operación: Diferencia (La Resta)",
+      "texto": "Tener elementos de un lado, pero prohibir los del otro.",
+      "formula": "<div class='examples-container'><div class='example-card is-correct'><b>Símbolo:</b> $A - B$<br><br><b>Acción:</b><br>Tomas el círculo $A$ y le das un 'mordisco' quitándole todo lo que toque a $B$.</div></div>"
+    },
+    {
+      "titulo": "3.2 Operación: Complemento (Lo Ajeno)",
+      "texto": "Todo lo que le falta a tu conjunto para ser el Universo entero.",
+      "formula": "<div class='examples-container'><div class='example-card is-correct'><b>Símbolo:</b> $A^c$ (o $A'$)<br><br><b>Acción:</b><br>Es todo lo que está <b>FUERA</b> del círculo de $A$. (El exterior).</div></div>"
+    }
+  ]
+}

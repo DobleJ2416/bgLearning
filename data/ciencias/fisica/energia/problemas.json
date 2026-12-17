@@ -1,0 +1,348 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "cien-fisica-energia",
+  "preguntas": [
+    {
+      "id": "cien-fisica-energia-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Concepto de Trabajo",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Un hombre empuja una pared con una fuerza de $500 \\text{ N}$ durante 1 hora, pero la pared no se mueve. ¿Cuánto trabajo realizó?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "500 Joules",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "0 Joules",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Depende del cansancio",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "180000 Joules",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Fórmula:¡Trampa Física!**\nAunque el hombre se canse, si el objeto **NO se mueve** ($d=0$), el trabajo físico es matemáticamente **CERO**.",
+        "formula": "W = F \\cdot d"
+      }
+    },
+    {
+      "id": "cien-fisica-energia-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Cálculo de Trabajo",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Arrastras una caja aplicando una fuerza de $20 \\text{ N}$ a lo largo de $5 \\text{ m}$ en la misma dirección del movimiento. ¿Cuánto trabajo hiciste?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "4 Joules",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "100 Joules",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "25 Joules",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "0 Joules",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Sustitución directa:**\nComo la fuerza y el movimiento van igual ($\\cos 0^{\\circ} = 1$):\nResultado: **100 J**",
+        "formula": "W = 20 \\text{ N} \\cdot 5 \\text{ m}"
+      }
+    },
+    {
+      "id": "cien-fisica-energia-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Energía Cinética",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Un auto de $1000 \\text{ kg}$ viaja a $20 \\text{ m/s}$. ¿Cuál es su energía cinética?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "20,000 J",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "200,000 J",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "400,000 J",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "10,000 J",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "$E_c = \\frac{1}{2} m v^2$\nNo olvides elevar la velocidad al cuadrado primero:\n$E_c = 0.5 \\cdot 1000 \\cdot (20)^2$\nResultado: **200,000 J**",
+        "formula": "E_c = 500 \\cdot 400"
+      }
+    },
+    {
+      "id": "cien-fisica-energia-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Energía Potencial",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Levantas una pesa de $10 \\text{ kg}$ a una altura de $2 \\text{ m}$. ¿Cuánta energía potencial ganó? ($g=9.8 \\text{ m/s}^2$)",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "19.6 J",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "196 J",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "20 J",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "98 J",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "$E_p = m \\cdot g \\cdot h$\nMultiplicamos masa, gravedad y altura:\n$E_p = 10 \\cdot 9.8 \\cdot 2$\nResultado: **196 J**",
+        "formula": "E_p = 98 \\cdot 2"
+      }
+    },
+    {
+      "id": "cien-fisica-energia-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Conservación de Energía",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Dejas caer una pelota desde un edificio. Mientras va cayendo, ¿qué pasa con sus energías?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Gana Potencial y pierde Cinética",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Pierde Potencial y gana Cinética",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Ambas aumentan",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "La energía total disminuye",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Transformación:**\nAl caer, pierde altura (pierde $E_p$ ), pero gana velocidad (gana $E_c$ ).\nLa energía no desaparece, solo se cambia de 'altura' a 'velocidad'."
+      }
+    },
+    {
+      "id": "cien-fisica-energia-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Cálculo de Potencia",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Una grúa realiza un trabajo de $5000 \\text{ J}$ en $10 \\text{ segundos}$. ¿Cuál es su potencia?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "50,000 Watts",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "500 Watts",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "50 Watts",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "5 Watts",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Fórmula:** $P = \\frac{W}{t}$\nDividimos el trabajo entre el tiempo:\nResultado: **500 W**",
+        "formula": "P = \\frac{5000}{10}"
+      }
+    },
+    {
+      "id": "cien-fisica-energia-007",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Potencia y Velocidad",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Un motor aplica una fuerza constante de $300 \\text{ N}$ para mantener un auto moviéndose a $20 \\text{ m/s}$. ¿Qué potencia desarrolla?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "6000 W",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "15 W",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "60 W",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "1500 W",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Cuando tenemos fuerza y velocidad constante, usamos:\n$P = F \\cdot v$\nResultado: **6000 Watts**",
+        "formula": "P = 300 \\cdot 20"
+      }
+    }
+  ]
+}

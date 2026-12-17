@@ -1,0 +1,100 @@
+[
+  {
+    "id": "fis-din-01",
+    "nivel": "básico",
+    "tema": "1ª Ley (Inercia)",
+    "pregunta": "Vas en un autobús y este frena bruscamente. Tú sales impulsado hacia adelante. ¿Por qué ocurre esto?",
+    "opciones": [
+      "Porque una fuerza fantasma te empujó",
+      "Por tu Inercia: tu cuerpo quiere seguir moviéndose",
+      "Por la fuerza de gravedad",
+      "Por la fricción del asiento"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><div style='margin-bottom:8px;'><b style='color:#3498DB;'>Ley de la Inercia:</b></div>Tu cuerpo llevaba velocidad. Aunque el autobús se detenga, tu masa 'se resiste' a cambiar de estado.<br><br><div style='background:rgba(231, 76, 60, 0.1); padding:5px; border-radius:4px; border-left:3px solid #E74C3C;'><b style='color:#E74C3C;'>Física vs Intuición:</b><br>No hay ninguna fuerza empujándote adelante. Es tu propio cuerpo que <b>se niega a frenar</b>.</div></div>"
+  },
+  {
+    "id": "fis-din-02",
+    "nivel": "básico",
+    "tema": "2ª Ley: Cálculo Básico",
+    "pregunta": "¿Qué fuerza se necesita para acelerar un bloque de $10 \\text{ kg}$ a una tasa de $5 \\text{ m/s}^2$?",
+    "opciones": [
+      "50 N",
+      "2 N",
+      "15 N",
+      "500 N"
+    ],
+    "correcta": 0,
+    "explicacion": "<div class='example-card is-practice'><div style='text-align:center; margin-bottom:8px;'><b>Fórmula:</b> $$ F = m \\cdot a $$</div>Sustituimos los datos:<br>$$ F = 10 \\text{ kg} \\cdot 5 \\text{ m/s}^2 $$<br><div style='border-top:1px solid rgba(150,150,150,0.3); padding-top:5px; margin-top:5px;'> Resultado: <b style='color:#2ECC71; font-size:1.1em;'>50 N</b></div></div>"
+  },
+  {
+    "id": "fis-din-03",
+    "nivel": "intermedio",
+    "tema": "Masa vs Peso",
+    "pregunta": "Un astronauta viaja a la Luna. ¿Qué le pasa a su masa y a su peso?",
+    "opciones": [
+      "Su masa cambia, su peso es igual",
+      "Ambos cambian (son menores)",
+      "Su masa es la misma, su peso disminuye",
+      "Ambos aumentan"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-theory'><b style='color:#3498DB;'>Análisis:</b><br>$\\bullet$ <b>Masa:</b> Cantidad de átomos. (Invariable).<br>$\\bullet$ <b>Peso:</b> Fuerza de gravedad ($w=mg$).<br><br><div style='background:rgba(245, 166, 35, 0.1); padding:5px; border-radius:4px; border-left:3px solid #F5A623;'><b style='color:#F5A623;'>⚠ OJO:</b><br>Como la Luna es pequeña, tiene menos gravedad ($g$). Pesas menos, pero <b>eres la misma persona</b> (misma masa).</div></div>"
+  },
+  {
+    "id": "fis-din-04",
+    "nivel": "intermedio",
+    "tema": "3ª Ley (Acción-Reacción)",
+    "pregunta": "Un camión choca contra un mosquito. ¿Quién recibe una fuerza de mayor magnitud?",
+    "opciones": [
+      "El mosquito (se destroza)",
+      "El camión (es más fuerte)",
+      "Ambos reciben EXACTAMENTE la misma fuerza",
+      "Depende de la velocidad"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-theory'><div style='text-align:center; margin-bottom:8px;'>$$ F_{\\text{camión}} = -F_{\\text{mosquito}} $$</div><b>La 3ª Ley no perdona:</b><br>Las fuerzas son idénticas.<br><br><b style='color:#E74C3C;'>¿Por qué se destroza el mosquito?</b><br>Porque al tener poquita masa, esa fuerza le provoca una <b>aceleración brutal</b> ($a=F/m$). El camión ni la siente.</div>"
+  },
+  {
+    "id": "fis-din-05",
+    "nivel": "intermedio",
+    "tema": "Cálculo de Peso",
+    "pregunta": "Si tu masa es de $60 \\text{ kg}$, ¿cuál es tu peso aproximado en la Tierra? ($g=9.8 \\text{ m/s}^2$)",
+    "opciones": [
+      "60 N",
+      "600 kg",
+      "588 N",
+      "6 N"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-practice'><div style='margin-bottom:8px;'><b>Fórmula del Peso:</b><br>$$ w = m \\cdot g $$</div>$$ w = 60 \\cdot 9.8 $$<br><div style='border-top:1px solid rgba(150,150,150,0.3); padding-top:5px; margin-top:5px;'> Resultado: <b style='color:#2ECC71; font-size:1.1em;'>588 N</b></div></div>"
+  },
+  {
+    "id": "fis-din-06",
+    "nivel": "avanzado",
+    "tema": "Despeje de 2ª Ley",
+    "pregunta": "Aplicamos una fuerza de $100 \\text{ N}$ a un objeto y este acelera a $4 \\text{ m/s}^2$. ¿Cuál es la masa del objeto?",
+    "opciones": [
+      "400 kg",
+      "25 kg",
+      "96 kg",
+      "0.04 kg"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-practice'><b style='color:#3498DB;'>Despeje Algebraico:</b><br>Sabemos que $F = m \\cdot a$.<br>Queremos la masa, así que pasamos la $a$ dividiendo:<br>$$ m = \\frac{F}{a} = \\frac{100}{4} $$<br><div style='border-top:1px solid rgba(150,150,150,0.3); padding-top:5px; margin-top:5px;'> Resultado: <b style='color:#2ECC71; font-size:1.1em;'>25 kg</b></div></div>"
+  },
+  {
+    "id": "fis-din-07",
+    "nivel": "avanzado",
+    "tema": "Fuerza de Fricción",
+    "pregunta": "Arrastras una caja. La fuerza Normal es de $200 \\text{ N}$ y el coeficiente de fricción ($\\mu$) es $0.4$. ¿Cuánto vale la fricción?",
+    "opciones": [
+      "80 N",
+      "500 N",
+      "200.4 N",
+      "0.002 N"
+    ],
+    "correcta": 0,
+    "explicacion": "<div class='example-card is-practice'><b>Fórmula:</b> $$ f_r = \\mu \\cdot N $$<br>Simplemente multiplicamos la rugosidad por la fuerza normal:<br>$$ f_r = 0.4 \\cdot 200 $$<br><div style='border-top:1px solid rgba(150,150,150,0.3); padding-top:5px; margin-top:5px;'> Fricción: <b style='color:#2ECC71; font-size:1.1em;'>80 N</b></div></div>"
+  }
+]

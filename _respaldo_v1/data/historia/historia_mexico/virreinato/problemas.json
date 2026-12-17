@@ -1,0 +1,72 @@
+[
+  {
+    "id": "hist-vir-01",
+    "nivel": "básico",
+    "tema": "Caída de Tenochtitlan",
+    "pregunta": "¿En qué fecha cayó la ciudad de México-Tenochtitlan ante las tropas de Hernán Cortés, marcando el fin del imperio mexica?",
+    "opciones": [
+      "12 de Octubre de 1492",
+      "16 de Septiembre de 1810",
+      "13 de Agosto de 1521",
+      "5 de Mayo de 1862"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #C0392B; padding-left:10px; background:rgba(192, 57, 43, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#C0392B; font-weight:bold; margin-bottom:5px;'>📅 Pista: Siglo XVI</div><div style='font-size:0.9em;'>Tras meses de sitio, hambre y viruela, el último Tlatoani, <b>Cuauhtémoc</b>, se rindió el <b>13 de agosto de 1521</b>. Esta fecha marca el nacimiento de la Nueva España.</div></div></div>"
+  },
+  {
+    "id": "hist-vir-02",
+    "nivel": "básico",
+    "tema": "Sistema de Castas",
+    "pregunta": "En la jerarquía social de la Nueva España, ¿cómo se les llamaba a los hijos de españoles nacidos en América?",
+    "opciones": [
+      "Mestizos",
+      "Criollos",
+      "Peninsulares",
+      "Mulatos"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #2ECC71; padding-left:10px; background:rgba(46, 204, 113, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#27AE60; font-weight:bold; margin-bottom:5px;'>🎩 Pista: Ricos pero sin Poder</div><div style='font-size:0.9em;'>Los <b>Criollos</b> eran \"españoles de segunda\". Tenían dinero y educación, pero la Corona no les dejaba ocupar los cargos más altos (Virrey, Obispo), reservados solo para los Peninsulares. Este resentimiento causó la Independencia.</div></div></div>"
+  },
+  {
+    "id": "hist-vir-03",
+    "nivel": "intermedio",
+    "tema": "Instituciones Coloniales",
+    "pregunta": "¿Qué institución, ubicada en España, se encargaba de elaborar las leyes y nombrar funcionarios para las colonias americanas?",
+    "opciones": [
+      "La Real Audiencia",
+      "El Virreinato",
+      "El Real Consejo de Indias",
+      "La Santa Inquisición"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #F39C12; padding-left:10px; background:rgba(241, 196, 15, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#D35400; font-weight:bold; margin-bottom:5px;'>👑 Pista: El Cerebro del Rey</div><div style='font-size:0.9em;'>El Rey no podía hacerlo todo solo. El <b>Real Consejo de Indias</b> era su brazo derecho administrativo y legislativo para América. La Real Audiencia, en cambio, estaba EN México y era un tribunal de justicia.</div></div></div>"
+  },
+  {
+    "id": "hist-vir-04",
+    "nivel": "intermedio",
+    "tema": "Reformas Borbónicas",
+    "pregunta": "¿Cuál fue el objetivo principal de las <b>Reformas Borbónicas</b> implementadas por el rey Carlos III a finales del siglo XVIII?",
+    "opciones": [
+      "Darle la independencia a México.",
+      "Centralizar el poder y aumentar la recaudación económica para la Corona.",
+      "Permitir el libre culto religioso.",
+      "Restituir las tierras a los indígenas."
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #8E44AD; padding-left:10px; background:rgba(142, 68, 173, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#8E44AD; font-weight:bold; margin-bottom:5px;'>💰 Pista: Exprimir la Colonia</div><div style='font-size:0.9em;'>España estaba en crisis y necesitaba dinero. Las reformas buscaron retomar el control total, quitando poder a los criollos y a la Iglesia (expulsión de Jesuitas) y aumentando impuestos. Fueron muy impopulares.</div></div></div>"
+  },
+  {
+    "id": "hist-vir-05",
+    "nivel": "avanzado",
+    "tema": "Economía Novohispana",
+    "pregunta": "¿Qué actividad económica fue el motor principal de la Nueva España y la razón del surgimiento de ciudades como Guanajuato y Zacatecas?",
+    "opciones": [
+      "La Agricultura (Maíz)",
+      "La Ganadería",
+      "La Industria Textil",
+      "La Minería (Plata)"
+    ],
+    "correcta": 3,
+    "explicacion": "<div class='example-card is-practice'><div style='border-left:4px solid #7F8C8D; padding-left:10px; background:rgba(127, 140, 141, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#7F8C8D; font-weight:bold; margin-bottom:5px;'>⛏️ Pista: Metales Preciosos</div><div style='font-size:0.9em;'>La Corona Española estaba obsesionada con los metales. La <b>Minería</b> de plata fue la actividad que generó más riqueza, desarrolló caminos (Camino Real de Tierra Adentro) y fundó las ciudades más ricas del norte.</div></div></div>"
+  }
+]

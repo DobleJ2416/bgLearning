@@ -1,0 +1,479 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "ingl-intermediate-phrasal-verbs",
+  "preguntas": [
+    {
+      "id": "ingl-intermediate-phrasal-verbs-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Give Up",
+      "seccionTeoriaId": "phrasal-verbs-esenciales-examen",
+      "enunciado": {
+        "texto": "Complete the sentence: 'Even when calculus feels tough, don't ______! Keep practicing.'",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "give up", "esFormula": false },
+        { "id": "b", "texto": "turn on", "esFormula": false },
+        { "id": "c", "texto": "look after", "esFormula": false },
+        { "id": "d", "texto": "break down", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Buscas el phrasal verb que significa 'rendirse'.",
+      "explicacion": {
+        "texto": "**Give up** significa **rendirse** o darse por vencido ('don't **give up**')."
+      }
+    },
+    {
+      "id": "ingl-intermediate-phrasal-verbs-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Look After",
+      "seccionTeoriaId": "phrasal-verbs-esenciales-examen",
+      "enunciado": {
+        "texto": "Choose the right phrasal verb: 'Can you ______ my cat while I am away this weekend?'",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "put off", "esFormula": false },
+        { "id": "b", "texto": "look after", "esFormula": false },
+        { "id": "c", "texto": "carry on", "esFormula": false },
+        { "id": "d", "texto": "turn down", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "Necesitas el phrasal verb de la familia 'look' que significa 'cuidar'.",
+      "explicacion": {
+        "texto": "**Look after** significa **cuidar** a una persona, mascota o cosa ('**look after** my cat')."
+      }
+    },
+    {
+      "id": "ingl-intermediate-phrasal-verbs-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Break Down",
+      "seccionTeoriaId": "phrasal-verbs-esenciales-examen",
+      "enunciado": {
+        "texto": "Complete the sentence: 'We arrived late because the school bus ______ on the highway.'",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "found out", "esFormula": false },
+        { "id": "b", "texto": "picked up", "esFormula": false },
+        { "id": "c", "texto": "broke down", "esFormula": false },
+        { "id": "d", "texto": "gave up", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "Indica que un vehículo o máquina dejó de funcionar (se averió) en pasado.",
+      "explicacion": {
+        "texto": "**Break down** (pasado: **broke down**) significa **averiarse** o descomponerse cuando hablamos de vehículos o máquinas."
+      }
+    },
+    {
+      "id": "ingl-intermediate-phrasal-verbs-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Find Out",
+      "seccionTeoriaId": "phrasal-verbs-esenciales-examen",
+      "enunciado": {
+        "texto": "What does **find out** mean in: 'I just found out that the exam was moved to Friday'?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Posponer", "esFormula": false },
+        { "id": "b", "texto": "Rechazar", "esFormula": false },
+        { "id": "c", "texto": "Continuar", "esFormula": false },
+        { "id": "d", "texto": "Enterarse / descubrir", "esFormula": false }
+      ],
+      "correcta": "d",
+      "pista": "El hablante acaba de recibir una noticia que antes no sabía.",
+      "explicacion": {
+        "texto": "**Find out** (pasado: **found out**) significa **descubrir**, **averiguar** o **enterarse** de un dato."
+      }
+    },
+    {
+      "id": "ingl-intermediate-phrasal-verbs-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Turn On",
+      "seccionTeoriaId": "que-son-y-estructura-phrasal-verbs",
+      "enunciado": {
+        "texto": "Which option correctly completes the separable phrasal verb? 'It is too dark in here. Please ______ the light.'",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "turn on", "esFormula": false },
+        { "id": "b", "texto": "turn down", "esFormula": false },
+        { "id": "c", "texto": "put off", "esFormula": false },
+        { "id": "d", "texto": "run out of", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Está demasiado oscuro, así que pides encender la luz.",
+      "explicacion": {
+        "texto": "**Turn on** significa **encender** un aparato o luz ('**turn on** the light'). Su opuesto es **turn off**."
+      }
+    },
+    {
+      "id": "ingl-intermediate-phrasal-verbs-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Put Off",
+      "seccionTeoriaId": "phrasal-verbs-esenciales-examen",
+      "enunciado": {
+        "texto": "Complete the sentence: 'Because of the heavy rain, the organizers had to ______ the outdoor match until next Sunday.'",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "carry on", "esFormula": false },
+        { "id": "b", "texto": "put off", "esFormula": false },
+        { "id": "c", "texto": "figure out", "esFormula": false },
+        { "id": "d", "texto": "get along", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "Buscas un sinónimo de 'postpone' (posponer o aplazar).",
+      "explicacion": {
+        "texto": "**Put off** significa **posponer** o **aplazar** un evento para una fecha posterior."
+      }
+    },
+    {
+      "id": "ingl-intermediate-phrasal-verbs-007",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Turn Down",
+      "seccionTeoriaId": "phrasal-verbs-esenciales-examen",
+      "enunciado": {
+        "texto": "Choose the correct phrasal verb: 'Diego ______ the job offer because he wanted to finish university first.'",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "looked up", "esFormula": false },
+        { "id": "b", "texto": "carried on", "esFormula": false },
+        { "id": "c", "texto": "turned down", "esFormula": false },
+        { "id": "d", "texto": "picked up", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "Además de bajar el volumen, este phrasal verb significa 'rechazar' una invitación u oferta.",
+      "explicacion": {
+        "texto": "**Turn down** significa **rechazar** una oferta, propuesta o invitación ('**turned down** the job offer')."
+      }
+    },
+    {
+      "id": "ingl-intermediate-phrasal-verbs-008",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Figure Out",
+      "seccionTeoriaId": "phrasal-verbs-esenciales-examen",
+      "enunciado": {
+        "texto": "Complete the sentence: 'After debugging the circuit for an hour, Maria finally ______ why the LED was not blinking.'",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "figured out", "esFormula": false },
+        { "id": "b", "texto": "ran out of", "esFormula": false },
+        { "id": "c", "texto": "gave up", "esFormula": false },
+        { "id": "d", "texto": "broke down", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Significa resolver un problema o descifrar la causa después de pensarlo.",
+      "explicacion": {
+        "texto": "**Figure out** (pasado: **figured out**) significa **descifrar**, **comprender** o **encontrar la solución** a un problema."
+      }
+    },
+    {
+      "id": "ingl-intermediate-phrasal-verbs-009",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Run Out Of",
+      "seccionTeoriaId": "phrasal-verbs-esenciales-examen",
+      "enunciado": {
+        "texto": "Complete the sentence: 'We cannot print the final report because the printer ______ ink.'",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "got along with", "esFormula": false },
+        { "id": "b", "texto": "looked forward to", "esFormula": false },
+        { "id": "c", "texto": "carried on", "esFormula": false },
+        { "id": "d", "texto": "ran out of", "esFormula": false }
+      ],
+      "correcta": "d",
+      "pista": "Es un phrasal verb de tres palabras que significa 'quedarse sin'.",
+      "explicacion": {
+        "texto": "**Run out of** (pasado: **ran out of**) significa **quedarse sin** un recurso o suministro ('**ran out of** ink')."
+      }
+    },
+    {
+      "id": "ingl-intermediate-phrasal-verbs-010",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Get Along With",
+      "seccionTeoriaId": "phrasal-verbs-esenciales-examen",
+      "enunciado": {
+        "texto": "Complete the question: 'Do you ______ your new lab partners?' — 'Yes, we work great together!'",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "get along with", "esFormula": false },
+        { "id": "b", "texto": "put off", "esFormula": false },
+        { "id": "c", "texto": "turn off", "esFormula": false },
+        { "id": "d", "texto": "break down", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "La respuesta habla de una buena relación de trabajo en equipo.",
+      "explicacion": {
+        "texto": "**Get along with** significa **llevarse bien con** alguien ('Do you **get along with** your new lab partners?')."
+      }
+    },
+    {
+      "id": "ingl-intermediate-phrasal-verbs-011",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Separable + Pronoun Rule",
+      "seccionTeoriaId": "que-son-y-estructura-phrasal-verbs",
+      "enunciado": {
+        "texto": "Choose the grammatically CORRECT response: 'The music is too loud!' — 'Sorry, I will ______ right now.'",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "turn down it", "esFormula": false },
+        { "id": "b", "texto": "turn it down", "esFormula": false },
+        { "id": "c", "texto": "it turn down", "esFormula": false },
+        { "id": "d", "texto": "down turn it", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "Con un phrasal verb separable y un pronombre ('it'), el pronombre va obligatoriamente en medio.",
+      "explicacion": {
+        "texto": "Cuando el objeto de un phrasal verb separable es un **pronombre** ('it', 'them'), siempre debe colocarse **entre el verbo y la partícula**: '**turn it down**' (nunca 'turn down it')."
+      }
+    },
+    {
+      "id": "ingl-intermediate-phrasal-verbs-012",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Look Forward To + -ING",
+      "seccionTeoriaId": "que-son-y-estructura-phrasal-verbs",
+      "enunciado": {
+        "texto": "Complete the formal email closing: 'Thank you for the invitation. I look forward to ______ you at the conference.'",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "meet", "esFormula": false },
+        { "id": "b", "texto": "met", "esFormula": false },
+        { "id": "c", "texto": "meeting", "esFormula": false },
+        { "id": "d", "texto": "meets", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "En 'look forward to', la palabra 'to' funciona como preposición, no como marca de infinitivo.",
+      "explicacion": {
+        "texto": "Después de una preposición el verbo siempre va en gerundio (**-ing**). Por eso la forma correcta es 'I look forward to **meeting** you' (jamás 'to meet')."
+      }
+    },
+    {
+      "id": "ingl-intermediate-phrasal-verbs-013",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Separable vs Inseparable with Pronouns",
+      "seccionTeoriaId": "que-son-y-estructura-phrasal-verbs",
+      "enunciado": {
+        "texto": "Which sentence places the pronoun in the INCORRECT position?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "This math problem is tricky, but we will figure it out.", "esFormula": false },
+        { "id": "b", "texto": "My little sister is sick, so I need to look after her.", "esFormula": false },
+        { "id": "c", "texto": "The meeting was urgent, so they couldn't put it off.", "esFormula": false },
+        { "id": "d", "texto": "My little sister is sick, so I need to look her after.", "esFormula": false }
+      ],
+      "correcta": "d",
+      "pista": "Identifica cuál de estos phrasal verbs es INSEPARABLE y por lo tanto nunca admite un pronombre en medio.",
+      "explicacion": {
+        "texto": "**Look after** es **inseparable**: el pronombre siempre va después de la partícula ('**look after her**', nunca 'look her after'). En cambio, 'figure out' y 'put off' sí son separables."
+      }
+    },
+    {
+      "id": "ingl-intermediate-phrasal-verbs-014",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Look Family Nuances",
+      "seccionTeoriaId": "phrasal-verbs-esenciales-examen",
+      "enunciado": {
+        "texto": "Choose the pair that completes the sentence accurately: 'I was ______ my keys everywhere, and then I had to ______ the locksmith's phone number online.'",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "looking up / look after", "esFormula": false },
+        { "id": "b", "texto": "looking for / look up", "esFormula": false },
+        { "id": "c", "texto": "looking after / look for", "esFormula": false },
+        { "id": "d", "texto": "looking for / look forward to", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "Distingue entre buscar un objeto perdido ('look for') y consultar un dato en un diccionario o internet ('look up').",
+      "explicacion": {
+        "texto": "La familia de **look** cambia totalmente según la partícula:",
+        "pasos": [
+          "Buscar algo perdido ('my keys') → **look for** ('looking for').",
+          "Consultar un dato o número en una lista o en internet → **look up**."
+        ]
+      }
+    },
+    {
+      "id": "ingl-intermediate-phrasal-verbs-015",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Carry On & Pick Up in Context",
+      "seccionTeoriaId": "phrasal-verbs-esenciales-examen",
+      "enunciado": {
+        "texto": "Choose the pair that fits naturally: 'Even though the projector stopped working, the speaker decided to ______ with her talk, and a technician came later to ______ the broken equipment.'",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "give up / turn down", "esFormula": false },
+        { "id": "b", "texto": "put off / look after", "esFormula": false },
+        { "id": "c", "texto": "carry on / pick up", "esFormula": false },
+        { "id": "d", "texto": "break down / find out", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "La primera idea es 'continuar' pese a la falla y la segunda es 'recoger' el equipo averiado.",
+      "explicacion": {
+        "texto": "Cada contexto exige un phrasal verb concreto:",
+        "pasos": [
+          "Continuar o seguir adelante con la charla → **carry on** ('carry on with her talk').",
+          "Recoger el equipo averiado → **pick up** ('pick up the broken equipment')."
+        ]
+      }
+    }
+  ]
+}

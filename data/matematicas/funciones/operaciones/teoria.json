@@ -1,0 +1,147 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "mate-funciones-operaciones",
+    "materia": "Matemáticas",
+    "bloque": "Funciones",
+    "tema": "Operaciones y Composición (Visual Pro)",
+    "niveles": [
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": [
+      "suma",
+      "multiplicacion",
+      "composicion",
+      "dominio-interseccion"
+    ]
+  },
+  "secciones": [
+    {
+      "id": "operaciones-aritmeticas",
+      "titulo": "Operaciones Aritméticas",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Las funciones se pueden operar exactamente igual que los números. La regla de oro aquí es el Dominio: el resultado solo existirá donde **AMBAS** funciones originales existan al mismo tiempo."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Operación",
+            "Notación",
+            "Significado"
+          ],
+          "filas": [
+            [
+              "**Suma**",
+              "$(f+g)(x)$",
+              "$f(x) \\mathbf{+} g(x)$"
+            ],
+            [
+              "**Resta**",
+              "$(f-g)(x)$",
+              "$f(x) \\mathbf{-} g(x)$"
+            ],
+            [
+              "**Producto**",
+              "$(f \\cdot g)(x)$",
+              "$f(x) \\mathbf{\\cdot} g(x)$"
+            ],
+            [
+              "**División**",
+              "$\\left(\\frac{f}{g}\\right)(x)$",
+              "$\\frac{f(x)}{g(x)} \\quad \\small{(\\text{Si } g(x) \\neq 0)}$"
+            ]
+          ],
+          "notaPie": "Dominio Final = $D_f \\cap D_g$ (La Intersección)"
+        }
+      ],
+      "puntosClave": [
+        "Para dividir, debes agregar una restricción extra: asegurarte de que la función de abajo ($g(x)$) jamás valga cero."
+      ]
+    },
+    {
+      "id": "composicion-de-funciones-f-circ-g",
+      "titulo": "Composición de Funciones ($f \\circ g$)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "**¡NO es multiplicar!** Es evaluar una función completamente **DENTRO** de la otra. Imagina unas muñecas rusas o conectar la salida de una máquina directamente a la entrada de la siguiente."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "⚙️\nNotación\n$(\\mathbf{f} \\circ \\mathbf{g})(x)$\n\n=\n🪆\nSignificado Real\n$\\mathbf{f}(\\mathbf{g}(x))$\n\n**El orden importa muchísimo:** La función que está más cerca de la $x$ (la de la derecha, $g$) es la que se calcula primero y se \"mete\" dentro de la otra ($f$)."
+        }
+      ],
+      "puntosClave": [
+        "Se lee: 'f compuesta con g'.",
+        "Por lo general, $(f \\circ g)$ arroja un resultado completamente distinto a $(g \\circ f)$."
+      ]
+    },
+    {
+      "id": "ejemplo-practico-la-insercion",
+      "titulo": "Ejemplo Práctico (La Inserción)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Veamos cómo se sustituye algebraicamente una función dentro de la otra usando paréntesis gigantes:"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "$\\mathbf{f(x)} = x^2 + 3$\n$\\mathbf{g(x)} = 2x$"
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "$f(g(x))$",
+              "descripcion": "1. Toma la $f$ y deja huecos vacíos:",
+              "tono": "principal",
+              "ejemplo": "$(\\quad)^2 + 3$"
+            },
+            {
+              "titulo": "$g(f(x))$",
+              "descripcion": "1. Toma la $g$ y deja huecos vacíos:",
+              "tono": "alerta",
+              "ejemplo": "$2(\\quad)$"
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "Como puedes ver en el ejemplo, meter $g$ adentro de $f$ dio $4x^2+3$, pero meter $f$ adentro de $g$ dio $2x^2+6$. ¡Son cosas distintas!"
+      ]
+    }
+  ]
+}

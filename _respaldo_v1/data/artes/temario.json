@@ -1,0 +1,45 @@
+{
+  "area": "Artes",
+  "subtitulo": "Las 7 Bellas Artes y la expresión humana",
+  "icono": "🎨",
+  "ruta_base": "data/artes",
+  "bloques": [
+    {
+      "titulo_corto": "Historia del Arte",
+      "carpeta": "historia_arte",
+      "icono": "🏛️",
+      "descripcion": "Evolución artística desde la antigüedad hasta hoy",
+      "es_contenedor_especial": false,
+      "temas": [
+        { "nombre": "Arte Antiguo y Clásico (Grecia y Roma)", "carpeta": "antiguo", "icono": "🏺", "niveles": ["prepa", "uni"] },
+        { "nombre": "Renacimiento, Barroco y Neoclásico", "carpeta": "renacimiento", "icono": "🖼️", "niveles": ["prepa", "uni"] },
+        { "nombre": "Arte Moderno y Mexicano (Muralismo)", "carpeta": "moderno", "icono": "🌵", "niveles": ["secundaria", "prepa", "uni"] }
+      ]
+    },
+    {
+      "titulo_corto": "Artes Plásticas (Espacio)",
+      "carpeta": "plasticas",
+      "icono": "🖌️",
+      "descripcion": "Arquitectura, Escultura y Pintura",
+      "es_contenedor_especial": false,
+      "temas": [
+        { "nombre": "Teoría del Color y Composición", "carpeta": "teoria_color", "icono": "🌈", "niveles": ["secundaria", "prepa"] },
+        { "nombre": "Pintura y Técnicas (La imagen plana)", "carpeta": "pintura", "icono": "🎨", "niveles": ["secundaria", "prepa"] },
+        { "nombre": "Escultura y Arquitectura (Volumen y Espacio)", "carpeta": "escultura", "icono": "🗿", "niveles": ["prepa", "uni"] }
+      ]
+    },
+    {
+      "titulo_corto": "Artes Dinámicas (Tiempo)",
+      "carpeta": "dinamicas",
+      "icono": "🎭",
+      "descripcion": "Música, Literatura, Danza y Cine",
+      "es_contenedor_especial": false,
+      "temas": [
+        { "nombre": "Literatura y Poesía (La Palabra como Arte)", "carpeta": "literatura_arte", "icono": "✒️", "niveles": ["prepa", "uni"] },
+        { "nombre": "Apreciación Musical (El Sonido)", "carpeta": "musica", "icono": "🎵", "niveles": ["secundaria", "prepa"] },
+        { "nombre": "Danza y Teatro (El Cuerpo en escena)", "carpeta": "danza_teatro", "icono": "💃", "niveles": ["secundaria", "prepa"] },
+        { "nombre": "Cine y Fotografía (La Imagen en movimiento)", "carpeta": "cine", "icono": "🎥", "niveles": ["prepa", "uni"] }
+      ]
+    }
+  ]
+}

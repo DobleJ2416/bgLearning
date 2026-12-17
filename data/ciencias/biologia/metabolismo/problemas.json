@@ -1,0 +1,241 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "cien-biologia-metabolismo",
+  "preguntas": [
+    {
+      "id": "cien-biologia-metabolismo-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Tipos de Metabolismo",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "La fotosíntesis toma moléculas simples ($CO_2 + H_2O$) y energía solar para construir una molécula compleja (Glucosa). ¿Qué tipo de proceso metabólico es?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Catabolismo (Destrucción)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Anabolismo (Construcción)",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Fermentación",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Respiración Anaerobia",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Anabolismo = Construir:**\nSiempre que veas que se pasa de 'ladrillos sueltos' a una 'pared' consumiendo energía, es Anabolismo.\nLa fotosíntesis es el ejemplo clásico de construcción."
+      }
+    },
+    {
+      "id": "cien-biologia-metabolismo-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Enzimas",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué significa que las enzimas funcionen con el modelo 'Llave-Cerradura'?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Que cualquier enzima sirve para cualquier reacción",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Que las enzimas se destruyen al usarse",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Que cada enzima tiene una forma específica que solo encaja con un sustrato",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Que las enzimas cierran la célula para protegerla",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Especificidad:**\nAl igual que tu llave no abre la casa del vecino, la enzima 'Lactasa' solo rompe Lactosa.\nSi la forma no encaja perfectamente, la reacción no ocurre."
+      }
+    },
+    {
+      "id": "cien-biologia-metabolismo-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Fotosíntesis",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Durante la Fase Luminosa de la fotosíntesis, la planta rompe moléculas de agua ($H_2O$). ¿Qué gas vital se libera al ambiente como desecho de este proceso?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Dióxido de Carbono ($CO_2$)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Metano ($CH_4$)",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Oxígeno ($O_2$)",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Vapor de agua",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "**El Gran Desecho:**\nPara la planta, el Oxígeno es 'basura' que sobra al romper el agua para sacarle electrones.\n¡Afortunadamente para nosotros, esa 'basura' es lo que respiramos!"
+      }
+    },
+    {
+      "id": "cien-biologia-metabolismo-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Respiración Celular",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿En qué etapa de la respiración aerobia se produce la MAYOR cantidad de ATP (34 de los 38 ATP totales)?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Glucólisis (en el Citoplasma)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Ciclo de Krebs (en la Matriz)",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Cadena Respiratoria (en las Crestas)",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Fermentación Láctica",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "**El paso final es el clave:**\nLa Glucólisis y Krebs solo preparan el terreno (generan 2 ATP cada uno).\nLa verdadera 'cascada' de energía ocurre al final, en la **Cadena Respiratoria**, usando el Oxígeno."
+      }
+    },
+    {
+      "id": "cien-biologia-metabolismo-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Fermentación",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Cuando haces ejercicio intenso y te falta oxígeno, tus músculos realizan fermentación láctica para obtener energía rápida. ¿Qué consecuencia tiene esto?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Te emborrachas (produces alcohol)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Se acumula ácido láctico y sientes fatiga o ardor",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Generas más energía que con la respiración normal",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Tus músculos dejan de consumir glucosa",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Ruta de Emergencia:**\nSin oxígeno, la mitocondria se apaga.\nEl citoplasma toma el mando y produce energía rápido pero sucio: genera **Ácido Láctico**, que cristaliza y causa el dolor muscular ('agujetas')."
+      }
+    }
+  ]
+}

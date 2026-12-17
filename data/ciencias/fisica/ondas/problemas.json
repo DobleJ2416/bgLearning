@@ -1,0 +1,294 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "cien-fisica-ondas",
+  "preguntas": [
+    {
+      "id": "cien-fisica-ondas-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Naturaleza de las Ondas",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "En una película de ciencia ficción, una nave espacial explota en el vacío del espacio y se escucha un gran estruendo. Físicamente, esto es...",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Posible, porque la explosión es muy fuerte",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Imposible, porque el sonido es una onda mecánica",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Posible, si hay ondas de radio",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Imposible, porque la luz viaja más rápido",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Error de Hollywood:**\nEl sonido es una onda **Mecánica**, lo que significa que necesita golpear moléculas (aire, gas) para viajar.\nEn el vacío del espacio **NO hay materia** que vibre, por lo tanto, el sonido no puede propagarse. Sería un silencio total."
+      }
+    },
+    {
+      "id": "cien-fisica-ondas-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Periodo y Frecuencia",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Una onda completa un ciclo cada $0.5 \\text{ segundos}$. ¿Cuál es su frecuencia?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "0.5 Hz",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "2 Hz",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "5 Hz",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "10 Hz",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Fórmula:** $f = \\frac{1}{T}$\nSabemos que el Periodo ($T$) es 0.5 s.\nResultado: **2 Hz**",
+        "formula": "f = \\frac{1}{0.5}"
+      }
+    },
+    {
+      "id": "cien-fisica-ondas-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Cualidades del Sonido",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si le subes el volumen a tu radio, ¿qué propiedad de la onda sonora estás modificando?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "La Frecuencia (se hace más aguda)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "La Longitud de onda (se hace más larga)",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "La Amplitud (lleva más energía)",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "La Velocidad (llega más rápido)",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Amplitud = Intensidad:**\nImagínalo como el tamaño de una ola en el mar.\nEl Tono (agudo/grave) no cambia, por eso la voz del cantante sigue sonando igual.",
+        "pasos": [
+          "**Volumen alto:** Ola gigante (Mucha energía/Amplitud).",
+          "**Volumen bajo:** Ola pequeña."
+        ]
+      }
+    },
+    {
+      "id": "cien-fisica-ondas-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Velocidad de Onda",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Una onda tiene una frecuencia de $100 \\text{ Hz}$ y una longitud de onda de $3 \\text{ metros}$. ¿A qué velocidad viaja?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "33 m/s",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "300 m/s",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "0.03 m/s",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "103 m/s",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Fórmula:** $v = \\lambda \\cdot f$\nMultiplicación directa:\nResultado: **300 m/s**",
+        "formula": "v = 3 \\text{ m} \\times 100 \\text{ Hz}"
+      }
+    },
+    {
+      "id": "cien-fisica-ondas-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Efecto Doppler",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Un auto de carreras se acerca a ti a toda velocidad. ¿Cómo percibes el sonido de su motor comparado con el conductor?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Más agudo (Mayor frecuencia)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Más grave (Menor frecuencia)",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Igual, el sonido no cambia",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Más lento",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Compresión de Ondas:**\nAl venir hacia ti, el auto 'empuja' las ondas sonoras, apilándolas una tras otra.\nEsto hace que lleguen a tu oído con más frecuencia (apretadas), lo que nuestro cerebro interpreta como un sonido **Más Agudo**."
+      }
+    },
+    {
+      "id": "cien-fisica-ondas-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Fenómenos: Difracción",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Por qué puedes escuchar a alguien que está hablando en la habitación de al lado aunque la puerta esté abierta pero no lo veas?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Porque el sonido atraviesa las paredes (Refracción)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Porque el sonido rebota en todo (Reflexión)",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Porque el sonido rodea la esquina de la puerta (Difracción)",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Porque el sonido es más rápido que la luz",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Difracción:**\nEs la capacidad de las ondas para 'doblar esquinas' o rodear obstáculos.\nLas ondas de sonido son largas y rodean fácil la puerta. Las ondas de luz son minúsculas y viajan recto, por eso no puedes ver a la persona pero sí oírla."
+      }
+    }
+  ]
+}

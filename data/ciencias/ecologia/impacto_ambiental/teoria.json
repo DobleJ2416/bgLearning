@@ -1,0 +1,310 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "cien-ecologia-impacto-ambiental",
+    "materia": "Ciencias Experimentales",
+    "bloque": "Ecología",
+    "tema": "Impacto Ambiental y Soluciones",
+    "niveles": [
+      "secundaria",
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": []
+  },
+  "secciones": [
+    {
+      "id": "recursos-naturales",
+      "titulo": "Recursos Naturales",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Todo lo que la naturaleza nos da. Se clasifican según su regeneración."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Tipo",
+            "☀️ Renovables",
+            "🛢️ No Renovables"
+          ],
+          "filas": [
+            [
+              "Definición",
+              "Se regeneran rápido o son inagotables.",
+              "Limitados. Tardan millones de años en formarse."
+            ],
+            [
+              "Ejemplos",
+              "Sol, Viento, Agua, Biomasa.",
+              "Petróleo, Carbón, Gas, Minerales."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "contaminacion-ambiental",
+      "titulo": "Contaminación Ambiental",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Alteración negativa del medio ambiente por sustancias dañinas."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Atmosférica",
+              "descripcion": "Gases tóxicos ($CO_2$, Azufre) de fábricas y autos. Causa Lluvia Ácida.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Hídrica",
+              "descripcion": "Desechos, plásticos y petróleo. Mata la vida acuática.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Suelo",
+              "descripcion": "Basura, pesticidas y metales pesados.",
+              "tono": "alerta"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cambio-climatico-global",
+      "titulo": "Cambio Climático Global",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La consecuencia de romper el ciclo del carbono."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Efecto Invernadero (Natural)",
+              "descripcion": "Gases como el $CO_2$ retienen el calor. Es **BUENO**, mantiene la Tierra habitable.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Calentamiento Global (Problema)",
+              "descripcion": "Exceso de $CO_2$ por quema de combustibles. Retiene **demasiado** calor y derrite los polos.",
+              "tono": "alerta"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "desarrollo-sustentable",
+      "titulo": "Desarrollo Sustentable",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Satisfacer el presente sin sacrificar el futuro."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "titulo": "Ecológico",
+          "texto": "Cuidar\n**Económico**\nProducir\n**Social**\nRepartir\nLa intersección es la **Sustentabilidad**."
+        }
+      ]
+    },
+    {
+      "id": "perdida-de-biodiversidad-hippo",
+      "titulo": "Pérdida de Biodiversidad (HIPPO)",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La extinción es natural, pero el humano la ha acelerado 1,000 veces. Las causas se resumen en HIPPO."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "Los 5 Jinetes del Apocalipsis Ecológico\n**H** - Hábitat (Destrucción)\n**I** - Invasoras (Especies exóticas)\n**P** - Población (Sobrepoblación humana)\n**P** - Polución (Contaminación)\n**O** - Overharvesting (Sobreexplotación)"
+        }
+      ]
+    },
+    {
+      "id": "h-destruccion-del-habitat",
+      "titulo": "H - Destrucción del Hábitat",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La causa #1 de extinción. Si no tienes casa, no puedes vivir."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Deforestación",
+              "descripcion": "Talar bosques para agricultura o ganadería. Se pierde el refugio y la comida de miles de especies.",
+              "tono": "definicion"
+            },
+            {
+              "titulo": "Fragmentación",
+              "descripcion": "Construir carreteras que dividen un bosque. Los animales no pueden cruzar para reproducirse o migrar.",
+              "tono": "alerta"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i-especies-invasoras",
+      "titulo": "I - Especies Invasoras",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Introducir animales donde no pertenecen. El 'crimen ecológico' silencioso."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "titulo": "¿Por qué es malo?",
+          "texto": "Al llegar a un nuevo lugar, la especie invasora **NO tiene depredadores naturales**. Se reproduce sin control y extermina a las especies nativas (competencia desleal).\nEjemplo: Ratas en islas Galápagos (comen huevos de tortuga) o el Pez León en el Caribe."
+        }
+      ]
+    },
+    {
+      "id": "p-contaminacion-y-poblacion",
+      "titulo": "P - Contaminación y Población",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Somos muchos y muy sucios."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Población Humana",
+              "descripcion": "El crecimiento exponencial demanda más espacio y recursos, desplazando a la naturaleza.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Polución (Contaminación)",
+              "descripcion": "El cambio climático altera los ciclos de reproducción. Los plásticos asfixian la vida marina.",
+              "tono": "principal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "o-sobreexplotacion-overharvesting",
+      "titulo": "O - Sobreexplotación (Overharvesting)",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Consumir más rápido de lo que la naturaleza repone."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Caza Furtiva",
+              "descripcion": "Matar animales por 'trofeos' o medicina falsa (ej. cuerno de rinoceronte, marfil de elefante).",
+              "tono": "alerta"
+            },
+            {
+              "titulo": "Sobrepesca",
+              "descripcion": "Pescar toneladas de peces antes de que puedan poner huevos. Vacía los océanos.",
+              "tono": "principal"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

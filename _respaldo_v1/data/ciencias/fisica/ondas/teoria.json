@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "materia": "Física",
+    "bloque": "Ondas y Sonido",
+    "tema": "Movimiento Ondulatorio y Acústica"
+  },
+  "contenido": [
+    {
+      "titulo": "1.1.1 Naturaleza de las Ondas",
+      "texto": "Una onda es energía viajando. Lo más importante es saber clasificarlas.",
+      "formula": "<div class='example-card is-theory'><b style='color:#3498DB;'>Por su Medio:</b><br>1. <b>Mecánicas:</b> Necesitan materia (aire, agua, cuerda). El sonido NO viaja en el espacio.<br>2. <b>Electromagnéticas:</b> Viajan en el vacío (Luz, Wifi, Radio).<br><br><b style='color:#3498DB;'>Por su Movimiento:</b><br>$\\bullet$ <b>Transversales:</b> Vibran 'arriba-abajo' (Olas, Luz).<br>$\\bullet$ <b>Longitudinales:</b> Vibran 'adelante-atrás' (Sonido, Resorte).</div>"
+    },
+    {
+      "titulo": "1.2.1 Anatomía Matemática",
+      "texto": "Las variables clave para resolver problemas numéricos.",
+      "formula": "<div class='example-card is-theory'><ul style='padding-left:15px; margin:0;'><li><b>Longitud ($\\lambda$):</b> Distancia de cresta a cresta ($m$).</li><li><b>Amplitud ($A$):</b> Altura de la onda. Representa la <b>Energía</b>.</li><li><b>Periodo ($T$):</b> Tiempo en dar un ciclo completo ($s$).</li><li><b>Frecuencia ($f$):</b> Ciclos por segundo ($Hz$).</li></ul><div style='text-align:center; border-top:1px solid #ddd; padding-top:5px;'><b>Relación Clave:</b> $$ f = \\frac{1}{T} $$</div></div>"
+    },
+    {
+      "titulo": "1.2.2 Velocidad de Propagación",
+      "texto": "La fórmula maestra. La velocidad depende del medio, no de la fuente.",
+      "formula": "<div class='example-card is-theory'><div style='text-align:center; margin-bottom:8px;'>$$ v = \\lambda \\cdot f $$</div><b style='color:#E74C3C;'>Análisis:</b><br>Si la velocidad es constante (mismo medio), Frecuencia y Longitud son <b>Inversas</b>.<br>$\\uparrow$ Frecuencia (Agudo) = $\\downarrow$ Longitud (Onda corta).<br>$\\downarrow$ Frecuencia (Grave) = $\\uparrow$ Longitud (Onda larga).</div>"
+    },
+    {
+      "titulo": "2.1.1 Fenómenos Ondulatorios",
+      "texto": "¿Qué pueden hacer las ondas además de viajar? Estas 4 propiedades son vitales.",
+      "formula": "<div class='example-card is-theory'>1. <b>Reflexión:</b> Rebotar (Eco).<br>2. <b>Refracción:</b> Cambiar de medio y doblarse.<br>3. <b>Difracción:</b> Rodear obstáculos (Por eso oyes a alguien detrás de una esquina).<br>4. <b>Interferencia:</b> Chocar con otra onda. Puede ser <b>Constructiva</b> (se suman) o <b>Destructiva</b> (se anulan, como audífonos noise-cancelling).</div>"
+    },
+    {
+      "titulo": "3.1.1 Cualidades del Sonido",
+      "texto": "Físicamente, ¿qué diferencia un ruido de una nota musical?",
+      "formula": "<div class='example-card is-theory'><ul style='padding-left:15px; margin:0;'><li><b style='color:#3498DB;'>Tono (Altura):</b> Depende de la <b>Frecuencia</b>. (Alto=Agudo, Bajo=Grave).</li><li><b style='color:#3498DB;'>Intensidad (Volumen):</b> Depende de la <b>Amplitud</b>. (Mucha energía = Fuerte).</li><li><b style='color:#3498DB;'>Timbre:</b> La 'forma' de la onda. Permite distinguir un piano de una guitarra tocando la misma nota.</li></ul></div>"
+    },
+    {
+      "titulo": "3.2.1 El Efecto Doppler",
+      "texto": "El cambio aparente de frecuencia debido al movimiento.",
+      "formula": "<div class='example-card is-theory'>Cuando una ambulancia se mueve:<br>$\\bullet$ <b style='color:#2ECC71;'>Hacia ti:</b> Empuja las ondas, las aprieta. $\\to$ Mayor Frecuencia (Sonido más agudo).<br>$\\bullet$ <b style='color:#E74C3C;'>Alejándose:</b> Estira las ondas. $\\to$ Menor Frecuencia (Sonido más grave).<br><small>Es lo mismo que usan los radares de velocidad de la policía.</small></div>"
+    },
+    {
+      "titulo": "3.3.1 Resonancia",
+      "texto": "Cuando una fuerza externa coincide con la frecuencia natural de un objeto.",
+      "formula": "<div class='example-card is-theory'><b style='color:#F5A623;'>El poder de la vibración:</b><br>Todo objeto tiene una frecuencia a la que 'le gusta' vibrar. Si le cantas a una copa de cristal exactamente en esa nota, la amplitud crece tanto que <b style='color:#E74C3C;'>se rompe</b>.</div>"
+    }
+  ]
+}

@@ -1,0 +1,471 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "ingl-vocabulary-reading",
+  "preguntas": [
+    {
+      "id": "ingl-vocabulary-reading-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Scanning (Specific Detail)",
+      "seccionTeoriaId": "scanning-busqueda-especifica",
+      "enunciado": {
+        "texto": "**Read the text:**\n'Sarah loves weekends. On Saturdays, she goes to the park with her dog, Max. On Sundays, she visits her grandmother and they cook pasta.'\n\n**Question:** What does Sarah do on Sundays?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "She goes to the park.", "esFormula": false },
+        { "id": "b", "texto": "She walks Max.", "esFormula": false },
+        { "id": "c", "texto": "She visits her grandmother.", "esFormula": false },
+        { "id": "d", "texto": "She sleeps all day.", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "Usa scanning: ubica rápidamente la palabra 'Sundays' dentro del texto.",
+      "explicacion": {
+        "texto": "Al escanear la palabra clave **Sundays**, el texto indica directamente: 'On Sundays, she visits her grandmother and they cook pasta'."
+      }
+    },
+    {
+      "id": "ingl-vocabulary-reading-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Skimming Strategy",
+      "seccionTeoriaId": "skimming-lectura-rapida",
+      "enunciado": {
+        "texto": "What is the main goal of **skimming** a text before answering questions?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "To get the general idea and structure of the passage quickly.", "esFormula": false },
+        { "id": "b", "texto": "To translate every single word into Spanish.", "esFormula": false },
+        { "id": "c", "texto": "To memorize all dates and phone numbers in the text.", "esFormula": false },
+        { "id": "d", "texto": "To count how many adjectives appear in each paragraph.", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Piensa en la diferencia entre captar el panorama general y buscar un dato exacto.",
+      "explicacion": {
+        "texto": "**Skimming** consiste en leer rápido el título, subtítulos y primeras oraciones para captar la **idea general** y organización del texto sin detenerse en cada palabra."
+      }
+    },
+    {
+      "id": "ingl-vocabulary-reading-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Scanning Strategy",
+      "seccionTeoriaId": "scanning-busqueda-especifica",
+      "enunciado": {
+        "texto": "You need to find the exact year a scientist was born in a long biography. Which reading strategy is best?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Reading the whole biography slowly from start to finish.", "esFormula": false },
+        { "id": "b", "texto": "Scanning the text for numbers and four-digit dates.", "esFormula": false },
+        { "id": "c", "texto": "Skimming only the final paragraph.", "esFormula": false },
+        { "id": "d", "texto": "Writing a summary of every page.", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "Un año es un dato numérico concreto, no la idea global de la biografía.",
+      "explicacion": {
+        "texto": "Cuando buscas un dato puntual como un año, una hora o un nombre propio, la estrategia más eficiente es **scanning**: recorrer el texto buscando números o mayúsculas."
+      }
+    },
+    {
+      "id": "ingl-vocabulary-reading-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Scanning (Schedules & Numbers)",
+      "seccionTeoriaId": "scanning-busqueda-especifica",
+      "enunciado": {
+        "texto": "**Read the notice:**\n'Central Library Hours: Open Monday to Friday from 8:00 AM to 7:00 PM. Saturday from 9:00 AM to 2:00 PM. Closed on Sundays and national holidays.'\n\n**Question:** What time does the library close on Saturdays?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "At 7:00 PM.", "esFormula": false },
+        { "id": "b", "texto": "At 8:00 AM.", "esFormula": false },
+        { "id": "c", "texto": "At 9:00 AM.", "esFormula": false },
+        { "id": "d", "texto": "At 2:00 PM.", "esFormula": false }
+      ],
+      "correcta": "d",
+      "pista": "Busca la palabra 'Saturday' y fíjate en la segunda hora (cierre).",
+      "explicacion": {
+        "texto": "Al escanear **Saturday**, el aviso señala 'from 9:00 AM to **2:00 PM**', por lo que la hora de cierre es a las 2:00 PM."
+      }
+    },
+    {
+      "id": "ingl-vocabulary-reading-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Skimming (Main Topic)",
+      "seccionTeoriaId": "skimming-lectura-rapida",
+      "enunciado": {
+        "texto": "**Read the text:**\n'Drinking enough water helps your body stay cool, improves concentration in class, and keeps your skin healthy. Experts recommend carrying a reusable bottle so you remember to drink throughout the day.'\n\n**Question:** What is the main topic of this paragraph?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "How to manufacture reusable plastic bottles.", "esFormula": false },
+        { "id": "b", "texto": "The benefits of staying hydrated.", "esFormula": false },
+        { "id": "c", "texto": "Why students dislike drinking water at school.", "esFormula": false },
+        { "id": "d", "texto": "Different types of sports drinks.", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "Lee la primera oración: resume los efectos positivos de beber agua.",
+      "explicacion": {
+        "texto": "Mediante **skimming**, la primera oración introduce el tema central: los **beneficios de mantenerse hidratado** (temperatura corporal, concentración y salud de la piel)."
+      }
+    },
+    {
+      "id": "ingl-vocabulary-reading-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Scanning (Specific Detail)",
+      "seccionTeoriaId": "scanning-busqueda-especifica",
+      "enunciado": {
+        "texto": "**Read the message:**\n'Hi Lucas, the robotics meeting moved from Room 204 to Lab 3B. Please bring your laptop and the sensor kit before 4:30 PM. — Sofia'\n\n**Question:** Where will the robotics meeting take place?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "In Lab 3B.", "esFormula": false },
+        { "id": "b", "texto": "In Room 204.", "esFormula": false },
+        { "id": "c", "texto": "At Lucas's house.", "esFormula": false },
+        { "id": "d", "texto": "In the main auditorium.", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Atención al verbo 'moved from ... to ...': distingue el salón anterior del nuevo.",
+      "explicacion": {
+        "texto": "El mensaje indica que la reunión se movió **de** Room 204 **a Lab 3B** ('moved from Room 204 to Lab 3B'). Room 204 es el distractor clásico."
+      }
+    },
+    {
+      "id": "ingl-vocabulary-reading-007",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Skimming (Best Title)",
+      "seccionTeoriaId": "skimming-lectura-rapida",
+      "enunciado": {
+        "texto": "**Read the text:**\n'Bicycles produce zero exhaust emissions and take up far less space than cars. In many European cities, dedicated bike lanes have reduced traffic jams and encouraged daily exercise among commuters.'\n\n**Question:** Which is the BEST title for this short article?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "How to Repair a Flat Bicycle Tire", "esFormula": false },
+        { "id": "b", "texto": "The History of European Car Factories", "esFormula": false },
+        { "id": "c", "texto": "Why Bicycles Are Transforming Urban Transport", "esFormula": false },
+        { "id": "d", "texto": "Dangerous Roads in Rural Areas", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "El mejor título abarca todas las ideas del párrafo (contaminación, tráfico y salud en ciudades), no solo un detalle aislado.",
+      "explicacion": {
+        "texto": "El texto habla de cero emisiones, menos tráfico y más ejercicio en ciudades. El título que engloba la idea global es **'Why Bicycles Are Transforming Urban Transport'**."
+      }
+    },
+    {
+      "id": "ingl-vocabulary-reading-008",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Scanning (Dates & Names)",
+      "seccionTeoriaId": "scanning-busqueda-especifica",
+      "enunciado": {
+        "texto": "**Read the text:**\n'Guillermo Gonzalez Camarena was a Mexican electrical engineer born in Guadalajara in 1917. In 1940, at just 23 years old, he obtained a patent for an early color television transmission system.'\n\n**Question:** In what year did he obtain his color television patent?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "1917", "esFormula": false },
+        { "id": "b", "texto": "1923", "esFormula": false },
+        { "id": "c", "texto": "1940", "esFormula": false },
+        { "id": "d", "texto": "1963", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "Hay dos años en el texto: distingue el año de nacimiento del año de la patente.",
+      "explicacion": {
+        "texto": "1917 es su año de nacimiento y 23 era su edad; al escanear la palabra **patent**, el texto dice explícitamente: 'In **1940**, ... he obtained a patent'."
+      }
+    },
+    {
+      "id": "ingl-vocabulary-reading-009",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Skimming (Author's Purpose)",
+      "seccionTeoriaId": "skimming-lectura-rapida",
+      "enunciado": {
+        "texto": "**Read the text:**\n'Before downloading a free app, always check the permissions it requests. If a simple flashlight app asks for access to your contacts and microphone, close the page and look for a safer alternative.'\n\n**Question:** What is the author's main purpose?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "To advertise a new flashlight app.", "esFormula": false },
+        { "id": "b", "texto": "To warn users about digital privacy risks.", "esFormula": false },
+        { "id": "c", "texto": "To teach readers how to code mobile apps.", "esFormula": false },
+        { "id": "d", "texto": "To explain how smartphone microphones work.", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "Fíjate en los verbos imperativos ('always check', 'close the page') y en el tono de advertencia.",
+      "explicacion": {
+        "texto": "El texto da una recomendación preventiva sobre permisos sospechosos en aplicaciones; su propósito principal es **advertir sobre riesgos de privacidad digital**."
+      }
+    },
+    {
+      "id": "ingl-vocabulary-reading-010",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Scanning (Exceptions / NOT)",
+      "seccionTeoriaId": "scanning-busqueda-especifica",
+      "enunciado": {
+        "texto": "**Read the text:**\n'To register for the summer coding camp, students must submit a signed parent form, a school ID copy, and a short motivation paragraph. Participants do not need previous programming experience.'\n\n**Question:** Which of the following is NOT required to register?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "A signed parent form.", "esFormula": false },
+        { "id": "b", "texto": "A copy of a school ID.", "esFormula": false },
+        { "id": "c", "texto": "A short motivation paragraph.", "esFormula": false },
+        { "id": "d", "texto": "Previous programming experience.", "esFormula": false }
+      ],
+      "correcta": "d",
+      "pista": "Busca expresiones negativas como 'do not need' o 'except' dentro del anuncio.",
+      "explicacion": {
+        "texto": "La última oración aclara: 'Participants **do not need** previous programming experience'. Los otros tres elementos sí aparecen listados como requisitos obligatorios."
+      }
+    },
+    {
+      "id": "ingl-vocabulary-reading-011",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Skimming (Cause & Effect)",
+      "seccionTeoriaId": "skimming-lectura-rapida",
+      "enunciado": {
+        "texto": "**Read the text:**\n'Unlike mammals, most reptiles cannot generate enough internal heat to keep a constant body temperature. That is why lizards often sit on warm rocks in the morning sun before hunting for insects.'\n\n**Question:** According to the passage, why do lizards sit on warm rocks in the morning?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "To raise their body temperature using external heat.", "esFormula": false },
+        { "id": "b", "texto": "To hide from mammals that hunt them.", "esFormula": false },
+        { "id": "c", "texto": "Because insects only live on sunny rocks.", "esFormula": false },
+        { "id": "d", "texto": "Because reptiles sleep exclusively during the day.", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Conecta 'That is why' con la causa explicada en la primera oración.",
+      "explicacion": {
+        "texto": "La frase 'That is why' enlaza la conducta con la primera oración: como no generan suficiente calor interno, las lagartijas toman calor externo del sol y las rocas tibias."
+      }
+    },
+    {
+      "id": "ingl-vocabulary-reading-012",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Vocabulary in Context",
+      "seccionTeoriaId": "scanning-busqueda-especifica",
+      "enunciado": {
+        "texto": "**Read the text:**\n'Although the first prototype failed three times during testing, the engineering students remained **resilient**. They analyzed each failure, redesigned the circuit, and finally passed the inspection.'\n\n**Question:** In this context, what does the word **resilient** mean?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Able to recover quickly and keep trying after difficulties.", "esFormula": false },
+        { "id": "b", "texto": "Angry and unwilling to listen to feedback.", "esFormula": false },
+        { "id": "c", "texto": "Lacking the budget to finish a project.", "esFormula": false },
+        { "id": "d", "texto": "Completely careless about safety rules.", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Usa las pistas del contexto: fallaron tres veces, pero analizaron el error, rediseñaron y aprobaron.",
+      "explicacion": {
+        "texto": "Aunque no conozcas la palabra de memoria, las acciones posteriores ('analyzed each failure, redesigned, and passed') confirman que **resilient** significa recuperarse y persistir ante la dificultad."
+      }
+    },
+    {
+      "id": "ingl-vocabulary-reading-013",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Inference (Reading Between the Lines)",
+      "seccionTeoriaId": "skimming-lectura-rapida",
+      "enunciado": {
+        "texto": "**Read the text:**\n'When the storm knocked out power across the neighborhood, Maya checked her laptop battery: 12 percent left. She quickly exported her essay to a USB drive and turned off the screen brightness to the minimum.'\n\n**Question:** What can be inferred about Maya?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "She wants to protect her work and save the remaining battery.", "esFormula": false },
+        { "id": "b", "texto": "She already finished printing her essay at a cybercafe.", "esFormula": false },
+        { "id": "c", "texto": "Her laptop screen is permanently broken.", "esFormula": false },
+        { "id": "d", "texto": "She forgot to write her essay before the storm.", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Una inferencia no está escrita palabra por palabra, pero se deduce lógicamente de sus dos acciones.",
+      "explicacion": {
+        "texto": "Respaldar el ensayo en una memoria USB y bajar el brillo al mínimo con 12% de batería permite inferir que Maya busca **proteger su trabajo y ahorrar batería**."
+      }
+    },
+    {
+      "id": "ingl-vocabulary-reading-014",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Pronoun Reference (Scanning)",
+      "seccionTeoriaId": "scanning-busqueda-especifica",
+      "enunciado": {
+        "texto": "**Read the text:**\n'Solar panels convert sunlight directly into electricity, but **they** still depend on battery storage to supply energy at night. Without reliable batteries, remote communities cannot rely on **them** around the clock.'\n\n**Question:** In the first sentence, what does the pronoun **they** refer to?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Remote communities", "esFormula": false },
+        { "id": "b", "texto": "Solar panels", "esFormula": false },
+        { "id": "c", "texto": "Sunlight", "esFormula": false },
+        { "id": "d", "texto": "Electricity", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "'They' es plural; busca el sustantivo plural mencionado justo antes en esa misma oración.",
+      "explicacion": {
+        "texto": "'Sunlight' y 'electricity' son incontables (singulares). El único sujeto plural en la primera oración es **Solar panels**, que es a lo que refiere **they**."
+      }
+    },
+    {
+      "id": "ingl-vocabulary-reading-015",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Main Idea vs Supporting Detail",
+      "seccionTeoriaId": "skimming-lectura-rapida",
+      "enunciado": {
+        "texto": "**Read the text:**\n'Sleep plays a crucial role in memory consolidation. During deep sleep, the brain organizes information learned throughout the day and strengthens neural connections. Students who stay awake all night cramming for an exam often perform worse than those who study earlier and rest for seven to eight hours.'\n\n**Question:** Which statement best summarizes the MAIN IDEA of the passage?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Every university exam should be scheduled in the afternoon.", "esFormula": false },
+        { "id": "b", "texto": "Seven hours is the exact maximum amount of sleep humans need.", "esFormula": false },
+        { "id": "c", "texto": "Neural connections only form during childhood.", "esFormula": false },
+        { "id": "d", "texto": "Getting adequate sleep helps the brain retain knowledge and improves academic performance.", "esFormula": false }
+      ],
+      "correcta": "d",
+      "pista": "Descarta afirmaciones extremas ('only', 'every', 'exact maximum') que el texto nunca dice.",
+      "explicacion": {
+        "texto": "La idea principal combina el inicio y el cierre del párrafo: **dormir adecuadamente consolida la memoria y favorece un mejor desempeño académico** frente a desvelarse estudiando."
+      }
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "mate-geometria-tr-semejanza",
+    "materia": "Matemáticas",
+    "bloque": "Geom. y Trigonometría",
+    "tema": "Semejanza y Teorema de Tales",
+    "niveles": [
+      "secundaria",
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": {
+      "youtubeId": "U6Z7B4K8Z2o",
+      "duracionMin": 10,
+      "titulo": "Semejanza y Tales"
+    },
+    "tags": [
+      "semejanza",
+      "congruencia",
+      "tales",
+      "proporciones"
+    ]
+  },
+  "secciones": [
+    {
+      "id": "congruencia-vs-semejanza",
+      "titulo": "Congruencia vs Semejanza",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Imagina una foto en tu celular. Si haces 'zoom', la imagen cambia de tamaño pero no se deforma. Eso es la semejanza."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "$\\cong$",
+              "descripcion": "CONGRUENTES",
+              "tono": "principal",
+              "ejemplo": "Son copias exactas.\nMismo tamaño y forma."
+            },
+            {
+              "titulo": "$\\sim$",
+              "descripcion": "SEMEJANTES",
+              "tono": "principal",
+              "ejemplo": "Misma forma, distinto tamaño.\nEfecto 'Zoom'."
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "En la semejanza, los ángulos **NUNCA** cambian.",
+        "Solo cambian los lados mediante un factor de proporción (Escala)."
+      ]
+    },
+    {
+      "id": "criterios-de-semejanza",
+      "titulo": "Criterios de Semejanza",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "No necesitas medir todos los lados y ángulos. Dos triángulos son semejantes si cumplen **SOLO UNA** de estas condiciones clave:"
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "AA",
+              "descripcion": "2 Ángulos Iguales",
+              "tono": "principal",
+              "ejemplo": "¡El más usado!"
+            },
+            {
+              "titulo": "LLL",
+              "descripcion": "3 Lados Proporc.",
+              "tono": "exito",
+              "ejemplo": "Misma escala"
+            },
+            {
+              "titulo": "LAL",
+              "descripcion": "2 Lados + 1 Ángulo",
+              "tono": "alerta",
+              "ejemplo": "Ángulo en medio"
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "**AA:** Es el favorito en los exámenes. Si demuestras que dos ángulos son iguales, ¡ya ganaste!",
+        "**LAL:** Acuérdate del 'Sándwich': el ángulo igual debe estar atrapado **justo en medio** de los lados proporcionales.",
+        "**LLL:** Significa que todos los lados crecieron o encogieron con la misma 'talla' (ej. todos al doble)."
+      ]
+    },
+    {
+      "id": "teorema-de-tales",
+      "titulo": "Teorema de Tales",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Si cortas un triángulo con una línea paralela a uno de sus lados, creas un 'triángulo bebé' en la punta que es **semejante** al triángulo grande."
+        },
+        {
+          "tipo": "formula",
+          "latex": "\\frac{\\text{Lado Grande}}{\\text{Lado Pequeño}} = \\frac{\\text{Base Grande}}{\\text{Base Pequeña}}",
+          "tono": "principal",
+          "etiqueta": "Regla de Tres Visual"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Separa los triángulos mentalmente: El **Papá** y el **Bebé**. Luego, simplemente compara sus partes iguales."
+        }
+      ],
+      "puntosClave": [
+        "Es una regla de tres directa: 'El **Grande** es al **Pequeño**'.",
+        "Es el principio fundamental que se usa para calcular alturas de edificios o árboles grandes usando solo la medida de su sombra."
+      ]
+    }
+  ]
+}

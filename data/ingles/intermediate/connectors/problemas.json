@@ -1,0 +1,483 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "ingl-intermediate-connectors",
+  "preguntas": [
+    {
+      "id": "ingl-intermediate-connectors-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Cause (Because)",
+      "seccionTeoriaId": "conectores-causa-consecuencia-condicion",
+      "enunciado": {
+        "texto": "Complete the sentence: 'We stayed home ______ it was raining heavily.'",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "because", "esFormula": false },
+        { "id": "b", "texto": "however", "esFormula": false },
+        { "id": "c", "texto": "therefore", "esFormula": false },
+        { "id": "d", "texto": "despite", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "La segunda cláusula explica la causa o motivo por el que se quedaron en casa.",
+      "explicacion": {
+        "texto": "La lluvia intensa es la **causa** y viene expresada con sujeto + verbo ('it was raining'), por lo que corresponde **because**."
+      }
+    },
+    {
+      "id": "ingl-intermediate-connectors-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Contrast (Although)",
+      "seccionTeoriaId": "conectores-contraste-y-adicion",
+      "enunciado": {
+        "texto": "Complete the sentence: '______ she was very tired, she finished her chemistry homework.'",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Because", "esFormula": false },
+        { "id": "b", "texto": "Although", "esFormula": false },
+        { "id": "c", "texto": "Therefore", "esFormula": false },
+        { "id": "d", "texto": "Despite", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "Hay oposición entre estar cansada y terminar la tarea, y después hay sujeto + verbo ('she was').",
+      "explicacion": {
+        "texto": "Para expresar contraste ('aunque') antes de una oración con sujeto y verbo ('she was very tired') se usa **Although** (no 'Despite', que solo acepta sustantivo o -ing)."
+      }
+    },
+    {
+      "id": "ingl-intermediate-connectors-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Result (Therefore)",
+      "seccionTeoriaId": "conectores-causa-consecuencia-condicion",
+      "enunciado": {
+        "texto": "Choose the right connector: 'He forgot to charge his laptop; ______, it turned off during the presentation.'",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "although", "esFormula": false },
+        { "id": "b", "texto": "unless", "esFormula": false },
+        { "id": "c", "texto": "therefore", "esFormula": false },
+        { "id": "d", "texto": "meanwhile", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "Que la laptop se apagara es la consecuencia directa de olvidar cargarla.",
+      "explicacion": {
+        "texto": "**Therefore** ('por lo tanto / en consecuencia') introduce el **resultado lógico** de la primera oración y se usa con punto y coma antes y coma después."
+      }
+    },
+    {
+      "id": "ingl-intermediate-connectors-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Contrast (However)",
+      "seccionTeoriaId": "conectores-contraste-y-adicion",
+      "enunciado": {
+        "texto": "Complete the sentence: 'The first algorithm is fast; ______, it uses too much memory.'",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "moreover", "esFormula": false },
+        { "id": "b", "texto": "because", "esFormula": false },
+        { "id": "c", "texto": "so", "esFormula": false },
+        { "id": "d", "texto": "however", "esFormula": false }
+      ],
+      "correcta": "d",
+      "pista": "La primera parte es una ventaja ('fast') y la segunda una desventaja ('uses too much memory').",
+      "explicacion": {
+        "texto": "Para oponer una desventaja frente a una ventaja con punto y coma + coma se utiliza **however** ('sin embargo')."
+      }
+    },
+    {
+      "id": "ingl-intermediate-connectors-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Addition (Moreover)",
+      "seccionTeoriaId": "conectores-contraste-y-adicion",
+      "enunciado": {
+        "texto": "Choose the connector that ADDS a second positive argument: 'Walking to school saves money. ______, it improves your health.'",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Moreover", "esFormula": false },
+        { "id": "b", "texto": "However", "esFormula": false },
+        { "id": "c", "texto": "Unless", "esFormula": false },
+        { "id": "d", "texto": "Despite", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Ambas oraciones dan beneficios a favor de caminar (adición, no contraste).",
+      "explicacion": {
+        "texto": "**Moreover** ('además') suma un segundo argumento en la misma dirección que el anterior."
+      }
+    },
+    {
+      "id": "ingl-intermediate-connectors-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Despite vs Although",
+      "seccionTeoriaId": "conectores-contraste-y-adicion",
+      "enunciado": {
+        "texto": "Complete the sentence: '______ the heavy traffic, we arrived at the airport on time.'",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Although", "esFormula": false },
+        { "id": "b", "texto": "Despite", "esFormula": false },
+        { "id": "c", "texto": "Despite of", "esFormula": false },
+        { "id": "d", "texto": "However", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "'The heavy traffic' es un grupo nominal (NO tiene verbo conjugado), y recuerda que 'despite' nunca lleva 'of'.",
+      "explicacion": {
+        "texto": "Antes de un sustantivo sin verbo ('the heavy traffic') se usa **Despite** (o 'In spite of'). 'Although' requiere verbo conjugado y 'Despite of' es un error gramatical."
+      }
+    },
+    {
+      "id": "ingl-intermediate-connectors-007",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Due To vs Because",
+      "seccionTeoriaId": "conectores-causa-consecuencia-condicion",
+      "enunciado": {
+        "texto": "Choose the grammatically correct option: 'The outdoor festival was canceled ______ the severe storm.'",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "because", "esFormula": false },
+        { "id": "b", "texto": "since", "esFormula": false },
+        { "id": "c", "texto": "due to", "esFormula": false },
+        { "id": "d", "texto": "therefore", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "Observa que después del espacio solo hay un sustantivo ('the severe storm'), no una oración con verbo.",
+      "explicacion": {
+        "texto": "Para introducir una causa expresada únicamente con un **sustantivo** ('the severe storm') se usa **due to** o **because of**. 'Because' y 'since' exigen sujeto + verbo."
+      }
+    },
+    {
+      "id": "ingl-intermediate-connectors-008",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Condition (Unless)",
+      "seccionTeoriaId": "conectores-causa-consecuencia-condicion",
+      "enunciado": {
+        "texto": "Complete the sentence: 'You will not be allowed to enter the lab ______ you wear safety goggles.'",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "unless", "esFormula": false },
+        { "id": "b", "texto": "moreover", "esFormula": false },
+        { "id": "c", "texto": "due to", "esFormula": false },
+        { "id": "d", "texto": "whereas", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Equivale a 'a menos que' (if you do not wear safety goggles).",
+      "explicacion": {
+        "texto": "**Unless** significa **a menos que** ('if... not'): no podrás entrar al laboratorio a menos que uses gafas de seguridad."
+      }
+    },
+    {
+      "id": "ingl-intermediate-connectors-009",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Contrast (Whereas)",
+      "seccionTeoriaId": "conectores-contraste-y-adicion",
+      "enunciado": {
+        "texto": "Complete the comparison: 'My brother loves cold weather, ______ I prefer sunny beaches.'",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "therefore", "esFormula": false },
+        { "id": "b", "texto": "because of", "esFormula": false },
+        { "id": "c", "texto": "in order to", "esFormula": false },
+        { "id": "d", "texto": "whereas", "esFormula": false }
+      ],
+      "correcta": "d",
+      "pista": "Se contrastan directamente las preferencias opuestas de dos personas ('mientras que').",
+      "explicacion": {
+        "texto": "**Whereas** ('mientras que') sirve para contrastar directamente dos hechos o preferencias opuestas dentro de una misma oración."
+      }
+    },
+    {
+      "id": "ingl-intermediate-connectors-010",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Purpose (In Order To)",
+      "seccionTeoriaId": "conectores-causa-consecuencia-condicion",
+      "enunciado": {
+        "texto": "Choose the option that expresses PURPOSE correctly: 'She wakes up at 6:00 AM ______ beat the morning traffic.'",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "in order to", "esFormula": false },
+        { "id": "b", "texto": "so that", "esFormula": false },
+        { "id": "c", "texto": "because of", "esFormula": false },
+        { "id": "d", "texto": "despite", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Justo después del espacio viene un verbo en forma base ('beat'), sin sujeto.",
+      "explicacion": {
+        "texto": "Para expresar propósito ('para / con el fin de') seguido directamente de un **verbo en forma base** se usa **in order to** ('**in order to** beat'). 'So that' requeriría un sujeto ('so that she can beat')."
+      }
+    },
+    {
+      "id": "ingl-intermediate-connectors-011",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Sequence & Simultaneity (Meanwhile)",
+      "seccionTeoriaId": "conectores-causa-consecuencia-condicion",
+      "enunciado": {
+        "texto": "Complete the sentence: 'Carlos soldered the microcontroller pins; ______, Elena tested the power supply.'",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "unless", "esFormula": false },
+        { "id": "b", "texto": "meanwhile", "esFormula": false },
+        { "id": "c", "texto": "despite", "esFormula": false },
+        { "id": "d", "texto": "due to", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "Ambas acciones suceden al mismo tiempo en paralelo.",
+      "explicacion": {
+        "texto": "**Meanwhile** significa **mientras tanto** y conecta dos acciones que ocurren de forma simultánea."
+      }
+    },
+    {
+      "id": "ingl-intermediate-connectors-012",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Despite + -ING vs Although",
+      "seccionTeoriaId": "conectores-contraste-y-adicion",
+      "enunciado": {
+        "texto": "Choose the sentence that is grammatically CORRECT:",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Despite he studied all week, he felt nervous.", "esFormula": false },
+        { "id": "b", "texto": "In spite of he was tired, he finished the race.", "esFormula": false },
+        { "id": "c", "texto": "Despite feeling nervous, he gave an excellent presentation.", "esFormula": false },
+        { "id": "d", "texto": "Although the loud noise, she concentrated on her exam.", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "Verifica la pareja conector + estructura: 'Despite / In spite of' solo admiten sustantivo o verbo-ing; 'Although' exige sujeto + verbo.",
+      "explicacion": {
+        "texto": "Solo **'Despite feeling nervous, he gave an excellent presentation'** respeta la regla estructural:",
+        "pasos": [
+          "**Despite / In spite of** + sustantivo o **verbo-ing** ('Despite **feeling** nervous').",
+          "**Although** necesita sujeto + verbo (no puede ir directo ante 'the loud noise')."
+        ]
+      }
+    },
+    {
+      "id": "ingl-intermediate-connectors-013",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Unless Logic Transformation",
+      "seccionTeoriaId": "conectores-causa-consecuencia-condicion",
+      "enunciado": {
+        "texto": "Which sentence has the EXACT SAME meaning as: 'If you don't save your file now, you will lose your progress'?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Unless you don't save your file now, you will lose your progress.", "esFormula": false },
+        { "id": "b", "texto": "Unless you save your file now, you won't lose your progress.", "esFormula": false },
+        { "id": "c", "texto": "As long as you save your file now, you will lose your progress.", "esFormula": false },
+        { "id": "d", "texto": "Unless you save your file now, you will lose your progress.", "esFormula": false }
+      ],
+      "correcta": "d",
+      "pista": "Sustituye 'If ... don't' por 'Unless' + verbo afirmativo sin invertir el resultado.",
+      "explicacion": {
+        "texto": "Como **unless** ya equivale a **if... not**, reemplaza directamente a 'If you don't' dejando el verbo en afirmativo: '**Unless you save your file now**, you will lose your progress'."
+      }
+    },
+    {
+      "id": "ingl-intermediate-connectors-014",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "In Addition To + -ING",
+      "seccionTeoriaId": "conectores-contraste-y-adicion",
+      "enunciado": {
+        "texto": "Complete the sentence: '______ speaking English fluently, Sofia also designs 3D models; ______, she leads the robotics club.'",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "In addition to / furthermore", "esFormula": false },
+        { "id": "b", "texto": "Moreover / in addition to", "esFormula": false },
+        { "id": "c", "texto": "Although / however", "esFormula": false },
+        { "id": "d", "texto": "Because / therefore", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "El primer espacio precede a un gerundio ('speaking') y el segundo une dos oraciones con punto y coma + coma.",
+      "explicacion": {
+        "texto": "Ambos conectores son de adición, pero cumplen funciones sintácticas distintas:",
+        "pasos": [
+          "**In addition to** acepta un sustantivo o **verbo-ing** ('**In addition to** speaking...').",
+          "**furthermore** ('además') introduce una oración independiente después de punto y coma."
+        ]
+      }
+    },
+    {
+      "id": "ingl-intermediate-connectors-015",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Cause vs Result in Context",
+      "seccionTeoriaId": "conectores-causa-consecuencia-condicion",
+      "enunciado": {
+        "texto": "Complete the paragraph: 'The team ran several tests ______ the new sensor was unstable. ______, they fixed the firmware before the deadline.'",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "due to / However", "esFormula": false },
+        { "id": "b", "texto": "since / Consequently", "esFormula": false },
+        { "id": "c", "texto": "because of / Therefore", "esFormula": false },
+        { "id": "d", "texto": "therefore / Because", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "El primer espacio precede a sujeto + verbo ('the new sensor was') explicando la causa; el segundo introduce el resultado final.",
+      "explicacion": {
+        "texto": "Revisa tanto la lógica como la gramática de ambos huecos:",
+        "pasos": [
+          "'the new sensor was unstable' tiene sujeto + verbo y expresa **causa** → **since** (equivalente a 'because'; 'due to' y 'because of' no admiten verbo conjugado).",
+          "Arreglar el firmware es el **resultado** de hacer varias pruebas → **Consequently**."
+        ]
+      }
+    }
+  ]
+}

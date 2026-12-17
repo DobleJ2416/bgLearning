@@ -1,0 +1,245 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "cien-quimica-gases",
+  "preguntas": [
+    {
+      "id": "cien-quimica-gases-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Conversión de Temperatura",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Un gas está a 25°C. Para usar las leyes de los gases, ¿a qué valor debes convertir esta temperatura?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "25 K",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "298 K",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "-248 K",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "273 K",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Sumar 273:**\nLa escala Kelvin es obligatoria.",
+        "formula": "K = 25 + 273 = 298 \\text{ K}"
+      }
+    },
+    {
+      "id": "cien-quimica-gases-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Ley de Boyle (Concepto)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si tienes un globo y lo aprietas a la mitad de su tamaño (reduces el volumen) sin cambiar la temperatura, ¿qué le pasa a la presión interna?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Se reduce a la mitad",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Se duplica",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Se mantiene igual",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Desaparece",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Inversamente Proporcional:**\nAl tener menos espacio, las partículas chocan el doble de veces contra las paredes.\nMenos Volumen = Más Presión.",
+        "formula": "V \\div 2 \\implies P \\times 2"
+      }
+    },
+    {
+      "id": "cien-quimica-gases-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Ley de Charles (Cálculo)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Un globo tiene un volumen de 2 Litros a 300 K. Si se calienta hasta 600 K (el doble) manteniendo la presión constante, ¿cuál será su nuevo volumen?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "1 Litro",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "2 Litros",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "4 Litros",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "3 Litros",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Directamente Proporcional:**\nSi la temperatura se duplica ($300 \\to 600$), la energía cinética se duplica y el gas se expande al doble.",
+        "formula": "2 \\text{ Litros} \\times 2 = \\mathbf{4 \\text{ Litros}}"
+      }
+    },
+    {
+      "id": "cien-quimica-gases-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Ley de Gases Ideales ($PV=nRT$)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuántos moles de gas hay en un tanque de $8.2 \\text{ Litros}$ a una presión de $3 \\text{ atm}$ y una temperatura de $300 \\text{ K}$? ($R = 0.082$).",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "1 mol",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "10 moles",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "0.1 moles",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "3 moles",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Despeje:** $n = \\frac{PV}{RT}$\nSustituyendo valores:\n$n = \\frac{3 \\times 8.2}{0.082 \\times 300}$",
+        "formula": "n = \\frac{24.6}{24.6} = \\mathbf{1 \\text{ mol}}"
+      }
+    },
+    {
+      "id": "cien-quimica-gases-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Teoría Cinética",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Por qué la presión de un neumático aumenta después de un viaje largo en carretera?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Porque entra más aire al neumático",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Porque la fricción calienta el aire dentro, aumentando la velocidad de las partículas y sus choques",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Porque el caucho se encoge",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Es una ilusión, la presión baja",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Ley de Gay-Lussac:**\nEl volumen del neumático es casi constante.\nAl rodar, la fricción genera calor ($T \\uparrow$).\nMás calor = Partículas más rápidas = Golpes más fuertes = Mayor Presión ($P \\uparrow$)."
+      }
+    }
+  ]
+}

@@ -1,0 +1,303 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "cien-fisica-dinamica",
+    "materia": "Ciencias Experimentales",
+    "bloque": "Física",
+    "tema": "Dinámica (Leyes de Newton)",
+    "niveles": [
+      "secundaria",
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": []
+  },
+  "secciones": [
+    {
+      "id": "la-pregunta-del-millon-por-que-se-mueve",
+      "titulo": "La Pregunta del Millón: ¿POR QUÉ se mueve?",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La Cinemática solo describe el movimiento. La Dinámica es el **detective** que busca a los culpables."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "titulo": "**El Culpable: La Fuerza (**$F$**)**",
+          "texto": "Es cualquier empujón o jalón capaz de:\n1. Cambiar la velocidad (Acelerar).\n2. Deformar un objeto.\n**Unidad SI:Newton (**$N$**)**\n$1 N = 1 kg \\cdot m/s^2$"
+        }
+      ]
+    },
+    {
+      "id": "1a-ley-inercia-la-ley-de-la-pereza",
+      "titulo": "1ª Ley: Inercia (La Ley de la Pereza)",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La materia es obstinada. Si está quieta, quiere seguir quieta. Si se mueve, no quiere parar."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "titulo": "Definición de Inercia",
+          "texto": "Es la resistencia de un cuerpo a cambiar su estado.\n**⚠ Ejemplo Real:**\nSi el auto frena de golpe, tu cuerpo sigue avanzando (por inercia) y te vas contra el parabrisas."
+        }
+      ]
+    },
+    {
+      "id": "2a-ley-la-ecuacion-maestra",
+      "titulo": "2ª Ley: La Ecuación Maestra",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Conectamos la Causa (Fuerza) con el Efecto (Aceleración). Es la fórmula más importante de la mecánica."
+        },
+        {
+          "tipo": "formula",
+          "latex": "F_{neta} = m \\cdot a",
+          "tono": "principal"
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Más Fuerza = **Más Aceleración**.",
+              "descripcion": "",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Más Masa = **Menos Aceleración** (cuesta más moverlo).",
+              "descripcion": "",
+              "tono": "principal"
+            }
+          ],
+          "titulo": "Traducción"
+        }
+      ]
+    },
+    {
+      "id": "el-elenco-de-fuerzas",
+      "titulo": "El Elenco de Fuerzas",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "En los problemas siempre aparecen los mismos actores. ¡Identifícalos por su color!"
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Peso ($w$)",
+              "descripcion": "La gravedad jalando hacia abajo (Centro de la Tierra).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Normal ($N$)",
+              "descripcion": "El piso empujando hacia arriba (Sostiene).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Tensión ($T$)",
+              "descripcion": "Cables o cuerdas jalando.",
+              "tono": "principal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "masa-vs-peso-el-error-clasico",
+      "titulo": "Masa vs Peso (El error clásico)",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "En la vida diaria son sinónimos, pero en Física son enemigos mortales."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Masa ($kg$)",
+              "descripcion": "Cantidad de materia.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Peso ($N$)",
+              "descripcion": "Fuerza de gravedad ($w=mg$).",
+              "tono": "principal"
+            }
+          ]
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "**🛑 ¡CUIDADO!**\nEn la Luna tu masa es igual, ¡pero tu peso es 6 veces menor!"
+        }
+      ]
+    },
+    {
+      "id": "3a-ley-accion-y-reaccion",
+      "titulo": "3ª Ley: Acción y Reacción",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "El Karma instantáneo. No puedes tocar sin ser tocado con la misma intensidad."
+        },
+        {
+          "tipo": "formula",
+          "latex": "F_{\\text{acción}} = - F_{\\text{reacción}}",
+          "tono": "principal"
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "Las fuerzas son iguales y opuestas.\n\n**¿Por qué no se cancelan?**\nPorque actúan sobre cuerpos **DIFERENTES**.\n(Tú empujas pared $\\to$ Pared te empuja a ti)."
+        }
+      ]
+    },
+    {
+      "id": "diagrama-de-cuerpo-libre-dcl",
+      "titulo": "Diagrama de Cuerpo Libre (DCL)",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Es obligatoria. Dibuja al objeto 'flotando' y ponle flechas a todas sus fuerzas."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "**Peso (**$w$**)** siempre vertical hacia abajo.",
+              "descripcion": "",
+              "tono": "principal"
+            },
+            {
+              "titulo": "**Normal (**$N$**)** perpendicular a la superficie.",
+              "descripcion": "",
+              "tono": "principal"
+            },
+            {
+              "titulo": "¿Hay cuerdas? Pon Tensión.",
+              "descripcion": "",
+              "tono": "principal"
+            },
+            {
+              "titulo": "¿Roce? Fricción al revés.",
+              "descripcion": "",
+              "tono": "principal"
+            }
+          ],
+          "titulo": "Receta del DCL:• Dibuja un punto (el objeto)."
+        }
+      ]
+    },
+    {
+      "id": "friccion-la-resistencia",
+      "titulo": "Fricción: La Resistencia",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Es la fuerza que se opone a que las cosas resbalen. Depende de la rugosidad ($\\mu$)."
+        },
+        {
+          "tipo": "formula",
+          "latex": "f_r = \\mu \\cdot N",
+          "tono": "principal"
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Estática",
+              "descripcion": "• Cuesta arrancar (más fuerte).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Cinética",
+              "descripcion": "• Ya se mueve (más débil).\n• **⚠ Nota:** Siempre va en CONTRA del movimiento.",
+              "tono": "definicion"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

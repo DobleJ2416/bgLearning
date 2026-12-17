@@ -1,0 +1,878 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "mate-aritmetica-fracciones",
+  "preguntas": [
+    {
+      "id": "mate-aritmetica-fracciones-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Conceptos Básicos",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "En la siguiente fracción, ¿qué número representa al **Denominador**?",
+        "formula": "\\frac{3}{5}",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "3",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "5",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "Ambos",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Ninguno",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "El denominador es el número de **abajo** ($5$), que indica en cuántas partes se divide el entero."
+      }
+    },
+    {
+      "id": "mate-aritmetica-fracciones-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Representación Gráfica",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si partes una pizza en $8$ rebanadas y te comes $3$, ¿qué fracción representa lo que te comiste?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "\\frac{8}{3}",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "\\frac{3}{8}",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "\\frac{5}{8}",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "\\frac{1}{3}",
+          "esFormula": true
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "El total ($8$) va abajo. Lo que tomas ($3$) va arriba.\nResultado:",
+        "formula": "\\frac{3}{8}"
+      }
+    },
+    {
+      "id": "mate-aritmetica-fracciones-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Suma (Mismo Denominador)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve la suma:",
+        "formula": "\\frac{2}{7} + \\frac{3}{7}",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "\\frac{5}{14}",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "\\frac{6}{7}",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "\\frac{5}{7}",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "\\frac{1}{7}",
+          "esFormula": true
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "Cuando el denominador es igual ($7$), se mantiene y solo se suman los numeradores:",
+        "formula": "2+3=5 \\rightarrow \\frac{5}{7}"
+      }
+    },
+    {
+      "id": "mate-aritmetica-fracciones-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Conversión a Decimal",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿A qué número decimal equivale esta fracción?",
+        "formula": "\\frac{1}{2}",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "0.2",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "0.5",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "1.2",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "0.25",
+          "esFormula": true
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "Dividimos el de arriba entre el de abajo:",
+        "formula": "1 \\div 2 = 0.5"
+      }
+    },
+    {
+      "id": "mate-aritmetica-fracciones-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Suma (Diferente Denominador)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Calcula el resultado:",
+        "formula": "\\frac{1}{2} + \\frac{1}{4}",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "\\frac{2}{6}",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "\\frac{3}{4}",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "\\frac{2}{4}",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "\\frac{1}{6}",
+          "esFormula": true
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "Convertimos $\\frac{1}{2}$ a cuartos ($\\frac{2}{4}$) para que sean iguales. Ahora sumamos:",
+        "formula": "\\frac{2}{4} + \\frac{1}{4} = \\frac{3}{4}"
+      }
+    },
+    {
+      "id": "mate-aritmetica-fracciones-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Multiplicación de Fracciones",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve:",
+        "formula": "\\frac{2}{3} \\times \\frac{1}{5}",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "\\frac{2}{15}",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "\\frac{3}{8}",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "\\frac{10}{3}",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "\\frac{2}{8}",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "La multiplicación es directa (lineal):\nNumeradores: $2 \\times 1 = 2$\nDenominadores: $3 \\times 5 = 15$",
+        "formula": "\\text{Resultado: } \\frac{2}{15}"
+      }
+    },
+    {
+      "id": "mate-aritmetica-fracciones-007",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "División de Fracciones",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve:",
+        "formula": "\\frac{1}{2} \\div \\frac{1}{3}",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "\\frac{1}{6}",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "\\frac{3}{2}",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "\\frac{2}{3}",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "1",
+          "esFormula": true
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "Multiplicamos cruzado (método del dulce):\nArriba: $1 \\times 3 = 3$\nAbajo: $2 \\times 1 = 2$",
+        "formula": "\\text{Resultado: } \\frac{3}{2}"
+      }
+    },
+    {
+      "id": "mate-aritmetica-fracciones-008",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Simplificación",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Simplifica la fracción a su mínima expresión:",
+        "formula": "\\frac{8}{10}",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "\\frac{4}{5}",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "\\frac{2}{5}",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "\\frac{8}{5}",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "\\frac{1}{2}",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Sacamos mitad arriba y abajo:\nMitad de $8$ es $4$.\nMitad de $10$ es $5$.",
+        "formula": "\\text{Queda: } \\frac{4}{5}"
+      }
+    },
+    {
+      "id": "mate-aritmetica-fracciones-009",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Tipos de Fracciones",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cómo se llama la fracción donde el numerador es **MAYOR** que el denominador?",
+        "formula": "\\text{Ejemplo: } \\frac{7}{4}",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Propia",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Mixta",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Impropia",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Decimal",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "Se llama **Impropia** porque representa más de un entero completo."
+      }
+    },
+    {
+      "id": "mate-aritmetica-fracciones-010",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Fracción Mixta",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Convierte la fracción impropia a mixta:",
+        "formula": "\\frac{5}{2}",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "2 \\frac{1}{2}",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "1 \\frac{1}{2}",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "5.2",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "2 \\frac{2}{5}",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "¿Cuántas veces cabe el $2$ en el $5$? Cabe **2 veces** (enteros) y sobra $1$ (numerador).",
+        "formula": "\\text{Resultado: } 2 \\frac{1}{2}"
+      }
+    },
+    {
+      "id": "mate-aritmetica-fracciones-r-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Fracciones y Decimales",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Convierte el decimal 0.75 a fracción simplificada.",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "3/4",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "4/5",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "7/5",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "1/2",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "0.75 es igual a 75/100. Dividiendo ambos entre 25 obtenemos 3/4."
+      }
+    },
+    {
+      "id": "mate-aritmetica-fracciones-r-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Fracciones y Decimales",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál es la fracción impropia equivalente al número mixto 2 1/3?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "2/3",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "7/3",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "5/3",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "6/3",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "Multiplica entero por denominador y suma numerador: (2×3)+1 = 7. Resultado 7/3."
+      }
+    },
+    {
+      "id": "mate-aritmetica-fracciones-r-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Fracciones y Decimales",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resultado de 3/7 + 2/7 (Mismo denominador):",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "5/14",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "5/7",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "6/49",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "1",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "Al tener el mismo denominador, este se mantiene y solo se suman los numeradores: 3+2 = 5."
+      }
+    },
+    {
+      "id": "mate-aritmetica-fracciones-r-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Fracciones y Decimales",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve la suma: 1/2 + 1/3",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "2/5",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "5/6",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "1/6",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "1/5",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "Mínimo Común Múltiplo de 2 y 3 es 6. (3 + 2) / 6 = 5/6."
+      }
+    },
+    {
+      "id": "mate-aritmetica-fracciones-r-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Fracciones y Decimales",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Divide: 3/4 ÷ 2/5",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "15/8",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "6/20",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "8/15",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "3/10",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Multiplicación cruzada (o ley del sándwich): 3×5 = 15 (arriba), 4×2 = 8 (abajo). Resultado 15/8."
+      }
+    },
+    {
+      "id": "mate-aritmetica-fracciones-r-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Fracciones y Decimales",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Multiplica: -2/5 × 10/3",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "-20/8",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "-4/3",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "-12/50",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "4/3",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "Numerador por numerador: -2×10 = -20. Denominador por denominador: 5×3 = 15. Simplificando -20/15 (entre 5) da -4/3."
+      }
+    },
+    {
+      "id": "mate-aritmetica-fracciones-r-007",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Fracciones y Decimales",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Juan gasta 1/3 de su sueldo en renta y 2/5 en comida. ¿Qué fracción le queda libre?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "3/8",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "4/15",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "11/15",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "2/15",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "Gastos totales: 1/3 + 2/5 = (5+6)/15 = 11/15. Lo que sobra para llegar al entero (15/15) es 4/15."
+      }
+    },
+    {
+      "id": "mate-aritmetica-fracciones-r-008",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Fracciones y Decimales",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Simplifica la fracción compleja: (1 + 1/2) ÷ (1 - 1/4)",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "2",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "1/2",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "9/8",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "3/4",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Arriba: 3/2. Abajo: 3/4. Extremos por extremos: (3×4) / (2×3) = 12/6 = 2."
+      }
+    }
+  ]
+}

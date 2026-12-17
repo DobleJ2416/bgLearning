@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "materia": "Inglés",
+    "bloque": "Vocabulary",
+    "tema": "False Cognates (Falsos Amigos)"
+  },
+  "contenido": [
+    {
+      "titulo": "1. ¿Qué son los Falsos Cognados?",
+      "texto": "Son palabras en inglés que se escriben muy parecido al español, pero significan algo totalmente diferente. ¡Cuidado!",
+      "formula": "<div class='example-card is-theory'><div style='border:1px solid #C0392B; padding:10px; border-radius:6px;'><div style='font-weight:bold; color:#C0392B; text-align:center;'>🚫 The Top 3 Traps</div><ul style='padding-left:20px; margin:0; font-size:0.9em;'><li><b>Actually:</b> Parece \"Actualmente\", pero significa <b>\"En realidad\"</b>. (Actualmente = Currently).</li><li><b>Library:</b> Parece \"Librería\" (tienda), pero significa <b>\"Biblioteca\"</b> (libros gratis). (Librería = Bookstore).</li><li><b>Embarrassed:</b> Parece \"Embarazada\", pero significa <b>\"Avergonzado\"</b>. (Embarazada = Pregnant).</li></ul></div></div>"
+    },
+    {
+      "titulo": "2. Otros Falsos Amigos Comunes",
+      "texto": "Lista rápida para memorizar:",
+      "formula": "<div class='example-card is-theory'><div style='display:grid; grid-template-columns: 1fr 1fr; gap:5px; font-size:0.9em;'><div style='background:rgba(0,0,0,0.05); padding:5px;'><b>Carpet:</b> Alfombra<br>(Carpeta = Folder)</div><div style='background:rgba(0,0,0,0.05); padding:5px;'><b>Fabric:</b> Tela<br>(Fábrica = Factory)</div><div style='background:rgba(0,0,0,0.05); padding:5px;'><b>Exit:</b> Salida<br>(Éxito = Success)</div><div style='background:rgba(0,0,0,0.05); padding:5px;'><b>Assist:</b> Ayudar<br>(Asistir = Attend)</div></div></div>"
+    }
+  ]
+}

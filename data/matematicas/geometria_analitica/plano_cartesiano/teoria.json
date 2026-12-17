@@ -1,0 +1,150 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "mate-geometria-an-plano-cartesiano",
+    "materia": "Matemáticas",
+    "bloque": "Geom. Analítica",
+    "tema": "Plano Cartesiano (Visual)",
+    "niveles": [
+      "secundaria",
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": [
+      "coordenadas",
+      "cuadrantes",
+      "distancia",
+      "punto-medio"
+    ]
+  },
+  "secciones": [
+    {
+      "id": "coordenadas-y-cuadrantes",
+      "titulo": "Coordenadas y Cuadrantes",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Es el mapa del tesoro matemático. Se forma por dos rectas numéricas perpendiculares que dividen el espacio en cuatro cuartos."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Elemento",
+            "Dirección",
+            "Nombre Técnico"
+          ],
+          "filas": [
+            [
+              "**Eje X**",
+              "Horizontal (↔)",
+              {
+                "texto": "Abscisas",
+                "etiquetaTono": "info"
+              }
+            ],
+            [
+              "**Eje Y**",
+              "Vertical (↕)",
+              {
+                "texto": "Ordenadas",
+                "etiquetaTono": "alerta"
+              }
+            ],
+            [
+              "**(0,0)**",
+              "Centro",
+              "El Origen"
+            ]
+          ],
+          "notaPie": "Los **Cuadrantes** (I, II, III, IV) se numeran en contra de las manecillas del reloj."
+        }
+      ],
+      "puntosClave": [
+        "Las coordenadas siempre se escriben en orden alfabético: primero la $x$, luego la $y$ → $(x, y)$."
+      ]
+    },
+    {
+      "id": "distancia-entre-dos-puntos",
+      "titulo": "Distancia entre dos puntos",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Sirve para saber qué tan lejos está el punto A del punto B. En realidad, ¡es el **Teorema de Pitágoras** disfrazado!"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "$\\mathbf{d} = \\sqrt{(\\mathbf{x_2 - x_1})^2 + (\\mathbf{y_2 - y_1})^2}$\nFórmula de la Distancia"
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Paso 1: Restar",
+              "descripcion": "Resta las X con las X (Azul) y las Y con las Y (Rojo). Esto te da los catetos.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Paso 2: Pitágoras",
+              "descripcion": "Eleva esos resultados al cuadrado, súmalos y saca la raíz cuadrada.",
+              "tono": "exito"
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "No importa el orden en que restes (A menos B, o B menos A), porque al elevar al cuadrado el resultado siempre se volverá positivo."
+      ]
+    },
+    {
+      "id": "punto-medio",
+      "titulo": "Punto Medio",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Es la coordenada exacta a la mitad del camino. No te compliques con la fórmula, es simplemente el **PROMEDIO** de tus puntos."
+        },
+        {
+          "tipo": "formula",
+          "latex": "\\mathbf{M} = \\left( \\frac{\\mathbf{x_1+x_2}}{2}, \\; \\frac{\\mathbf{y_1+y_2}}{2} \\right)",
+          "tono": "principal"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Mitad Horizontal\nSuma las X y divide entre 2.\n\nMitad Vertical\nSuma las Y y divide entre 2."
+        }
+      ],
+      "puntosClave": [
+        "Piensa en tus calificaciones: si sacaste 6 ($x_1$) y 10 ($x_2$), tu promedio es $(6+10)/2 = 8$. ¡Ese es tu punto medio!"
+      ]
+    }
+  ]
+}

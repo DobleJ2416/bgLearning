@@ -1,0 +1,246 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "hist-historia-mex-contemporaneo",
+  "preguntas": [
+    {
+      "id": "hist-historia-mex-contemporaneo-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Cardenismo",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué presidente mexicano decretó la **Expropiación Petrolera** el 18 de marzo de 1938, creando PEMEX y nacionalizando la industria?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Plutarco Elías Calles",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Lázaro Cárdenas del Río",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Manuel Ávila Camacho",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Porfirio Díaz",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "⛽ Pista: El Tata Lázaro\n**Lázaro Cárdenas** es recordado por su nacionalismo. Además del petróleo, impulsó el reparto agrario (Ejidos) y la educación técnica (fundó el IPN), fortaleciendo el estado mexicano."
+      }
+    },
+    {
+      "id": "hist-historia-mex-contemporaneo-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "El Milagro Mexicano",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cómo se llamó el modelo económico aplicado en México entre 1940 y 1970, que consistía en dejar de comprar productos extranjeros para producirlos en el país?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Neoliberalismo",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Desarrollo Compartido",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Sustitución de Importaciones",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Globalización",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "🏭 Pista: Hecho en México\nEl modelo de **Sustitución de Importaciones** (Industrialización) aprovechó la Segunda Guerra Mundial para impulsar la industria nacional. Fue la época del \"Milagro Mexicano\" con crecimiento económico alto y sostenido."
+      }
+    },
+    {
+      "id": "hist-historia-mex-contemporaneo-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Movimiento del 68",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué suceso marcó el fin de la imagen pacífica del gobierno priísta en 1968, durante el mandato de Gustavo Díaz Ordaz?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "El Halconazo",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "La Matanza de Tlatelolco",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "El Error de Diciembre",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "El Terremoto del 85",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "🚫 Pista: 2 de Octubre\nLa represión estudiantil en la **Plaza de las Tres Culturas** (Tlatelolco) evidenció el autoritarismo del sistema político. Ocurrió días antes de la inauguración de los Juegos Olímpicos en México."
+      }
+    },
+    {
+      "id": "hist-historia-mex-contemporaneo-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Neoliberalismo",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué tratado internacional firmó el presidente Carlos Salinas de Gortari, entrando en vigor en 1994, abriendo las fronteras al comercio con EE.UU. y Canadá?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Plan Puebla Panamá",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Tratado de Versalles",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "TLCAN (Tratado de Libre Comercio)",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Pacto de Varsovia",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "💸 Pista: Apertura Comercial\nEl **TLCAN** (hoy T-MEC) marcó la entrada plena de México al **Neoliberalismo** y la Globalización, eliminando aranceles (impuestos) entre los tres países del norte."
+      }
+    },
+    {
+      "id": "hist-historia-mex-contemporaneo-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "La Alternancia",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué candidato de la oposición ganó las elecciones en el año 2000, terminando con 71 años de gobierno ininterrumpido del PRI?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Cuauhtémoc Cárdenas",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Vicente Fox Quesada",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Luis Donaldo Colosio",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Felipe Calderón",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "✌️ Pista: El Cambio\n**Vicente Fox** (del PAN) logró la histórica \"Alternancia\". Fue posible gracias a la creación de un árbitro electoral autónomo (IFE, hoy INE) que garantizó el respeto al voto."
+      }
+    }
+  ]
+}

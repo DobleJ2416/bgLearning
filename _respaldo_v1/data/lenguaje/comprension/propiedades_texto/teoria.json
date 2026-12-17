@@ -1,0 +1,29 @@
+{
+  "meta": {
+    "materia": "Lenguaje",
+    "bloque": "Comprensión",
+    "tema": "Propiedades del Texto (Adecuación, Coherencia, Cohesión)"
+  },
+  "contenido": [
+    {
+      "titulo": "1. El Triángulo Sagrado del Texto",
+      "texto": "Un texto bien hecho debe cumplir estas tres propiedades simultáneamente. Si falla una, el mensaje se cae.",
+      "formula": "<div class='example-card is-theory'><div style='display:grid; grid-template-columns: 1fr 1fr 1fr; gap:10px;'><div style='background:rgba(52, 152, 219, 0.1); border-top:4px solid #3498DB; padding:10px; border-radius:4px; text-align:center;'><div style='font-size:2em;'>🎯</div><div style='color:#3498DB; font-weight:bold; font-size:0.9em; margin-bottom:5px;'>Adecuación</div><div style='font-size:0.8em;'>¿A quién le hablo? (Contexto)</div></div><div style='background:rgba(155, 89, 182, 0.1); border-top:4px solid #9B59B6; padding:10px; border-radius:4px; text-align:center;'><div style='font-size:2em;'>🧠</div><div style='color:#9B59B6; font-weight:bold; font-size:0.9em; margin-bottom:5px;'>Coherencia</div><div style='font-size:0.8em;'>¿Tiene sentido? (Lógica Global)</div></div><div style='background:rgba(231, 76, 60, 0.1); border-top:4px solid #E74C3C; padding:10px; border-radius:4px; text-align:center;'><div style='font-size:2em;'>🔗</div><div style='color:#E74C3C; font-weight:bold; font-size:0.9em; margin-bottom:5px;'>Cohesión</div><div style='font-size:0.8em;'>¿Cómo se une? (Conectores)</div></div></div></div>"
+    },
+    {
+      "titulo": "2. Adecuación (El Traje Correcto)",
+      "texto": "Es saber adaptarse a la situación comunicativa. No le hablas igual a tu jefe que a tu amigo en una fiesta.",
+      "formula": "<div class='example-card is-theory'><div style='display:flex; flex-direction:column; gap:8px;'><div style='background:rgba(46, 204, 113, 0.1); border-left:4px solid #2ECC71; padding:10px; border-radius:4px;'><div style='font-weight:bold; color:#2ECC71; font-size:0.9em;'>✅ Texto Adecuado (Entrevista de trabajo)</div><div style='font-size:0.9em; margin-top:4px;'>\"Estimado Director, le escribo para postularme...\"</div></div><div style='background:rgba(231, 76, 60, 0.1); border-left:4px solid #E74C3C; padding:10px; border-radius:4px;'><div style='font-weight:bold; color:#E74C3C; font-size:0.9em;'>❌ Texto Inadecuado (Misma situación)</div><div style='font-size:0.9em; margin-top:4px;'>\"¿Qué onda, compa? Quiero chamba...\"</div></div></div></div>"
+    },
+    {
+      "titulo": "3. Coherencia (El Hilo Lógico)",
+      "texto": "Se refiere al <b>significado global</b>. Las ideas deben estar ordenadas, no contradecirse y tratar sobre un mismo tema.",
+      "formula": "<div class='example-card is-theory'><div style='background:rgba(231, 76, 60, 0.1); border:1px solid #E74C3C; border-radius:8px; padding:10px; margin-bottom:8px;'><div style='font-weight:bold; color:#E74C3C; margin-bottom:4px;'>❌ Error de Coherencia (Contradicción)</div><div style='font-style:italic; font-size:0.9em;'>\"Ayer me compré un coche <b>rojo</b>. El color <b>verde</b> me encanta, por eso lo elegí.\"</div></div><div style='background:rgba(46, 204, 113, 0.1); border:1px solid #2ECC71; border-radius:8px; padding:10px;'><div style='font-weight:bold; color:#2ECC71; margin-bottom:4px;'>✅ Texto Coherente</div><div style='font-style:italic; font-size:0.9em;'>\"Ayer me compré un coche <b>rojo</b>. Siempre he soñado con un deportivo de ese <b>color</b>.\"</div></div></div>"
+    },
+    {
+      "titulo": "4. Cohesión (El Pegamento)",
+      "texto": "Es la unión <b>gramatical</b> de las palabras. Se usan trucos para no repetir y unir frases.",
+      "formula": "<div class='example-card is-theory'><table style='width:100%; border-collapse:collapse; font-size:0.9em;'><thead style='background:#34495E; color:white;'><tr style='border-bottom:1px solid #555;'><th style='padding:8px; width:35%; border:1px solid #444; text-align:left;'>Mecanismo</th><th style='padding:8px; border:1px solid #444; text-align:left;'>Ejemplo en Acción</th></tr></thead><tbody><tr><td style='padding:10px; border:1px solid #ddd; vertical-align:middle;'><div style='color:#E67E22; font-weight:bold; margin-bottom:2px;'>🔗 Conectores</div><div style='font-size:0.8em; color:#aaa;'>Nexos lógicos.</div></td><td style='padding:10px; border:1px solid #ddd; vertical-align:middle;'>\"Llovió mucho; <span style='background:rgba(230, 126, 34, 0.15); color:#D35400; padding:2px 6px; border-radius:4px; font-weight:bold;'>sin embargo</span>, salí.\"</td></tr><tr><td style='padding:10px; border:1px solid #ddd; vertical-align:middle;'><div style='color:#9B59B6; font-weight:bold; margin-bottom:2px;'>🔄 Sustitución</div><div style='font-size:0.8em; color:#aaa;'>Sinónimos/Pronombres.</div></td><td style='padding:10px; border:1px solid #ddd; vertical-align:middle;'>\"Juan llegó. <span style='background:rgba(155, 89, 182, 0.15); color:#8E44AD; padding:2px 6px; border-radius:4px; font-weight:bold;'>Él</span> estaba cansado.\"</td></tr><tr><td style='padding:10px; border:1px solid #ddd; vertical-align:middle;'><div style='color:#3498DB; font-weight:bold; margin-bottom:2px;'>👻 Elipsis</div><div style='font-size:0.8em; color:#aaa;'>Omitir lo obvio.</div></td><td style='padding:10px; border:1px solid #ddd; vertical-align:middle;'>\"María canta y <span style='background:rgba(52, 152, 219, 0.15); color:#2980B9; padding:2px 6px; border-radius:4px; font-weight:bold;'>[...]</span> baila.\"<br><span style='font-size:0.75em; color:#aaa;'>(Se omite 'María')</span></td></tr></tbody></table></div>"
+    }
+  ]
+}

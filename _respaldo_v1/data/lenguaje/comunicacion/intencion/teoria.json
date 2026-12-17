@@ -1,0 +1,29 @@
+{
+  "meta": {
+    "materia": "Lenguaje",
+    "bloque": "Comunicación",
+    "tema": "Intención Comunicativa"
+  },
+  "contenido": [
+    {
+      "titulo": "1. ¿Qué es la Intención Comunicativa?",
+      "texto": "Es el propósito, la meta o la finalidad que persigue el emisor al emitir un mensaje. Responde a la pregunta: ¿PARA QUÉ digo esto?",
+      "formula": "<div class='example-card is-theory'><div style='text-align:justify; margin-bottom:10px;'>No es lo mismo decir <i>\"Tengo hambre\"</i> para informar, que decirlo para que alguien te compre comida. La frase es la misma, pero la <b>intención</b> cambia según el contexto.</div><div style='margin-top:12px; padding:10px; border-left:4px solid #F1C40F; background:rgba(241, 196, 15, 0.1); border-radius:4px;'><div style='font-weight:bold; color:#F1C40F; margin-bottom:4px;'>🌟 La Regla de Oro</div><div style='font-style:italic;'>La intención es la causa; el lenguaje es el efecto.<br>La intención determina qué <b>función del lenguaje</b> usaremos y qué <b>tipo de texto</b> escribiremos.</div></div></div>"
+    },
+    {
+      "titulo": "2. Clasificación de Intenciones",
+      "texto": "Las 3 intenciones principales que mueven al mundo.",
+      "formula": "<div class='example-card is-theory'><div style='margin-bottom:12px;'><div style='text-align:right; font-weight:bold; color:#3498DB; margin-bottom:4px;'>Intención Informativa</div><div style='text-align:left; border-right:3px solid #3498DB; padding-right:8px;'>Busca transmitir datos objetivos y hechos.<br>Ej: <span style='background:rgba(52, 152, 219, 0.2); color:#5DADE2; border:1px solid #5DADE2; padding:2px 6px; border-radius:10px; font-size:0.9em;'>📰 Noticias</span> <span style='background:rgba(52, 152, 219, 0.2); color:#5DADE2; border:1px solid #5DADE2; padding:2px 6px; border-radius:10px; font-size:0.9em;'>📚 Libros de texto</span></div></div><div style='margin-bottom:12px;'><div style='text-align:right; font-weight:bold; color:#E74C3C; margin-bottom:4px;'>Intención Persuasiva</div><div style='text-align:left; border-right:3px solid #E74C3C; padding-right:8px;'>Busca convencer, manipular o cambiar la conducta del otro.<br>Ej: <span style='background:rgba(231, 76, 60, 0.2); color:#F1948A; border:1px solid #F1948A; padding:2px 6px; border-radius:10px; font-size:0.9em;'>🛍️ Publicidad</span> <span style='background:rgba(231, 76, 60, 0.2); color:#F1948A; border:1px solid #F1948A; padding:2px 6px; border-radius:10px; font-size:0.9em;'>🗳️ Discursos políticos</span></div></div><div><div style='text-align:right; font-weight:bold; color:#9B59B6; margin-bottom:4px;'>Intención Estética</div><div style='text-align:left; border-right:3px solid #9B59B6; padding-right:8px;'>Busca crear belleza, emocionar o entretener.<br>Ej: <span style='background:rgba(142, 68, 173, 0.2); color:#D2B4DE; border:1px solid #D2B4DE; padding:2px 6px; border-radius:10px; font-size:0.9em;'>📖 Novelas</span> <span style='background:rgba(142, 68, 173, 0.2); color:#D2B4DE; border:1px solid #D2B4DE; padding:2px 6px; border-radius:10px; font-size:0.9em;'>🎬 Películas</span></div></div></div>"
+    },
+    {
+      "titulo": "3. Intención de Advertencia (Prescriptiva)",
+      "texto": "Una categoría especial para cuando el objetivo es guiar acciones o prevenir peligros.",
+      "formula": "<div class='example-card is-theory'><table style='width:100%; border-collapse:collapse; font-size:0.9em; text-align:center;'><tr style='border-bottom:2px solid #BDC3C7;'><th style='padding:8px; border-right:1px solid #eee;'>Tipo</th><th style='padding:8px;'>Características</th></tr><tr style='border-bottom:1px solid #eee;'><td style='padding:8px; font-weight:bold; border-right:1px solid #eee; color:#F39C12;'>Advertencia</td><td style='padding:8px;'>Avisar de un riesgo inminente.<br>Ej: <i>\"¡Cuidado con el perro!\"</i> o Señales de tráfico.</td></tr><tr><td style='padding:8px; font-weight:bold; border-right:1px solid #eee; color:#27AE60;'>Prescriptiva</td><td style='padding:8px;'>Dar instrucciones paso a paso.<br>Ej: Recetas de cocina, Manuales de usuario, Reglamentos.</td></tr></table></div>"
+    },
+    {
+      "titulo": "4. Explícita vs. Implícita",
+      "texto": "A veces decimos lo que pensamos, y a veces decimos lo contrario (Ironía).",
+      "formula": "<div class='example-card is-theory'><div style='margin-bottom:12px;'><div style='text-align:right; font-weight:bold; color:#2ECC71; margin-bottom:4px;'>Intención Explícita</div><div style='text-align:left; border-right:3px solid #2ECC71; padding-right:8px;'>El mensaje es claro y directo. No hay que leer entre líneas.<br><i>\"Cierra la ventana.\"</i></div></div><div><div style='text-align:right; font-weight:bold; color:#34495E; margin-bottom:4px;'>Intención Implícita</div><div style='text-align:left; border-right:3px solid #34495E; padding-right:8px;'>El mensaje verdadero está oculto. Requiere interpretación (contexto).<br><i>\"Uy, qué calor hace aquí con la ventana abierta...\"</i> (Intención real: Cierra la ventana).<br>Aquí entra el sarcasmo y el doble sentido.</div></div></div>"
+    }
+  ]
+}

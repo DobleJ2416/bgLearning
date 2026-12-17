@@ -1,0 +1,150 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "ingl-vocabulary-reading",
+    "materia": "Inglés",
+    "bloque": "Vocabulary & Reading",
+    "tema": "Reading Comprehension Strategies",
+    "niveles": [
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": [
+      "reading",
+      "skimming",
+      "scanning",
+      "comprehension"
+    ]
+  },
+  "secciones": [
+    {
+      "id": "skimming-lectura-rapida",
+      "titulo": "Skimming (Lectura Rápida e Idea General)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "**Skimming** consiste en recorrer rápidamente un texto (título, subtítulos, primera y última oración de cada párrafo) para captar su **idea general**, el **tema central** y el **propósito del autor**, sin traducir palabra por palabra."
+        },
+        {
+          "tipo": "comparacion",
+          "titulo": "Qué preguntas se resuelven con Skimming",
+          "items": [
+            {
+              "titulo": "🎯 Tema central y mejor título",
+              "descripcion": "Identifica la idea que engloba todo el párrafo, no un detalle aislado.",
+              "ejemplo": "What is the main topic? · Which is the BEST title?",
+              "tono": "principal"
+            },
+            {
+              "titulo": "🧭 Propósito del autor y causa-efecto",
+              "descripcion": "Detecta si el texto informa, advierte o persuade, y ubica nexos como **That is why** o **because**.",
+              "ejemplo": "What is the author's main purpose? (to warn, to explain, to advertise)",
+              "tono": "exito"
+            },
+            {
+              "titulo": "🧠 Inferencia (Leer entre líneas)",
+              "descripcion": "Deduce conclusiones lógicas a partir de las acciones o pistas del pasaje, aunque no aparezcan textuales.",
+              "ejemplo": "What can be inferred about Maya? (respaldar archivo + bajar brillo → ahorrar batería)",
+              "tono": "definicion"
+            }
+          ]
+        },
+        {
+          "tipo": "destacado",
+          "variante": "truco",
+          "titulo": "Trucos de examen para Idea Principal e Inferencia",
+          "texto": "• **Lee primero la pregunta:** Así sabrás si necesitas comprender todo el párrafo (**skimming**) o solo cazar un dato puntual (**scanning**).\n• **Descarta afirmaciones extremas:** En preguntas de idea principal, desconfía de opciones con absolutos como **only**, **every**, **always** o **exact maximum** que el texto nunca afirma."
+        }
+      ],
+      "puntosClave": [
+        "Usa **skimming** para identificar la **idea principal**, el **mejor título**, el **propósito del autor** y hacer **inferencias**.",
+        "Concéntrate en la primera oración (topic sentence), conectores de causa-efecto (**That is why**) y cierre del párrafo.",
+        "Descarta distractores demasiado estrechos o con palabras absolutas (**only, every, always**) no respaldadas por el texto."
+      ]
+    },
+    {
+      "id": "scanning-busqueda-especifica",
+      "titulo": "Scanning (Búsqueda Específica y Pistas en Contexto)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "**Scanning** es mover los ojos rápidamente por el pasaje para localizar **un dato concreto** (una fecha, hora, lugar, nombre propio o requisito) sin volver a leer todo el texto."
+        },
+        {
+          "tipo": "tabla",
+          "titulo": "Skimming vs. Scanning: cuándo usar cada estrategia",
+          "columnas": [
+            "Estrategia",
+            "Objetivo",
+            "En qué te fijas",
+            "Ejemplo de pregunta"
+          ],
+          "filas": [
+            [
+              "**Skimming**",
+              "Captar el panorama global",
+              "Título, primera/última oración y tono",
+              "What is the main idea of the passage?"
+            ],
+            [
+              "**Scanning**",
+              "Encontrar un dato exacto",
+              "Números, horas, fechas, mayúsculas y palabras clave",
+              "What time does the library close on Saturdays?"
+            ]
+          ]
+        },
+        {
+          "tipo": "comparacion",
+          "titulo": "Claves de Scanning en nivel preparatoria y admisión",
+          "items": [
+            {
+              "titulo": "🔎 Datos, cambios y excepciones (NOT)",
+              "descripcion": "Lee la oración completa alrededor del dato para evitar trampas de cambio (**moved from X to Y**) o negaciones (**do not need**).",
+              "ejemplo": "Born in 1917 vs. patent in **1940** · Moved from Room 204 to **Lab 3B**",
+              "tono": "principal"
+            },
+            {
+              "titulo": "🧩 Vocabulario por contexto",
+              "descripcion": "Si no conoces una palabra, analiza las acciones y contrastes cercanos (**although, but**) para deducir su significado.",
+              "ejemplo": "Failed three times, analyzed, redesigned and passed → **resilient**",
+              "tono": "exito"
+            },
+            {
+              "titulo": "🔗 Referencia de pronombres",
+              "descripcion": "Cuando pregunten a qué refiere **they / it / them**, busca el sustantivo anterior que coincida en **singular o plural**.",
+              "ejemplo": "**Solar panels** (plural) ... but **they** depend on batteries.",
+              "tono": "alerta"
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "Usa **scanning** para localizar fechas, horarios, lugares y nombres buscando números y mayúsculas.",
+        "Verifica siempre la frase completa para no caer en distractores de cambios (**from... to...**) o excepciones (**NOT / do not need**).",
+        "Apóyate en el contexto para deducir vocabulario desconocido y en la concordancia singular/plural para resolver **pronoun reference**."
+      ]
+    }
+  ]
+}

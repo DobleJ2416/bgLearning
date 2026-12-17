@@ -1,0 +1,191 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "leng-literatura-corrientes-literarias",
+    "materia": "Lenguaje y Comunicación",
+    "bloque": "Literatura",
+    "tema": "Corrientes Literarias (Del Renacimiento al Boom)",
+    "niveles": [
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": []
+  },
+  "secciones": [
+    {
+      "id": "el-gran-pendulo-cabeza-o-corazon",
+      "titulo": "El Gran Péndulo: ¿Cabeza o Corazón?",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Las épocas se turnan. Cuando la gente se cansa de las reglas, se rebela. Cuando se cansa del caos, pone orden."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Punto clave",
+              "descripcion": "🧠\nRazón / Orden\nClásicos\nNeoclasicismo\nRealismo",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Punto clave",
+              "descripcion": "↔️",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Punto clave",
+              "descripcion": "❤️\nSentimiento / Caos\nBarroco\nRomanticismo\nVanguardias",
+              "tono": "principal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "renacimiento-vs-barroco-s-xvi-xvii",
+      "titulo": "Renacimiento vs. Barroco (S. XVI - XVII)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "El despertar del ser humano frente al exceso de adorno."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "🌞 Renacimiento",
+              "descripcion": "El hombre es el centro (Humanismo). Buscan la belleza, el equilibrio y la armonía griega.\nEj: Garcilaso de la Vega, Shakespeare.",
+              "tono": "exito"
+            },
+            {
+              "titulo": "⛪ Barroco",
+              "descripcion": "Exageración, pesimismo y mucho adorno. Lenguaje complicado (Hipérbaton).\nEj: **Sor Juana Inés de la Cruz** (La Décima Musa).",
+              "tono": "definicion"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "neoclasicismo-vs-romanticismo-s-xviii-xix",
+      "titulo": "Neoclasicismo vs. Romanticismo (S. XVIII - XIX)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La pelea más famosa. Las reglas contra la libertad."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "📐 Neoclasicismo (Ilustración)",
+              "descripcion": "\"La razón ante todo\". El arte debe enseñar (Didáctico). Odian la fantasía.\nEj: Fábulas de Samaniego.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "💔 Romanticismo",
+              "descripcion": "\"Yo siento, luego existo\". Rebelión total. Exaltación del YO, la libertad, la muerte y la naturaleza salvaje.\nEj: Bécquer, Edgar Allan Poe, Víctor Hugo.",
+              "tono": "alerta"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "realismo-s-xix",
+      "titulo": "Realismo (S. XIX)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Cansados de tanto drama romántico, deciden pintar la realidad tal cual es."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Punto clave",
+              "descripcion": "📷",
+              "tono": "principal"
+            },
+            {
+              "titulo": "La Cámara Fotográfica",
+              "descripcion": "Objetividad científica. Describe la sociedad, la pobreza y la vida cotidiana sin maquillar nada. Nace el Naturalismo (Realismo sucio).\nEj: Benito Pérez Galdós, Balzac.",
+              "tono": "principal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "el-orgullo-latino-modernismo-y-boom",
+      "titulo": "El Orgullo Latino: Modernismo y Boom",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "América Latina toma el micrófono mundial."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "🦢 Modernismo",
+              "descripcion": "Primer movimiento nacido en América. Busca la belleza exótica, cisnes y lujo.\n**Fundador: Rubén Darío** (Obra: \"Azul\").",
+              "tono": "principal"
+            },
+            {
+              "titulo": "🦋 Boom / Realismo Mágico",
+              "descripcion": "Lo mágico parece normal. Fenómeno editorial mundial (Años 60).\n**Autor clave: Gabriel García Márquez** (\"Cien años de soledad\").",
+              "tono": "exito"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

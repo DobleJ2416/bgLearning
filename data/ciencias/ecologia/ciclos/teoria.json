@@ -1,0 +1,163 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "cien-ecologia-ciclos",
+    "materia": "Ciencias Experimentales",
+    "bloque": "Ecología",
+    "tema": "Reciclaje de la Materia",
+    "niveles": [
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": []
+  },
+  "secciones": [
+    {
+      "id": "que-es-un-ciclo-biogeoquimico",
+      "titulo": "¿Qué es un Ciclo Biogeoquímico?",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Es el movimiento circular de elementos químicos entre los seres vivos (Bio) y el ambiente geológico (Geo)."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [],
+          "filas": [
+            [
+              "Gaseosos",
+              "El depósito principal es la **Atmósfera**. (Nitrógeno, Carbono, Oxígeno). Son rápidos."
+            ],
+            [
+              "Sedimentarios",
+              "El depósito principal son las **Rocas/Suelo**. (Fósforo, Azufre). Son lentos."
+            ]
+          ],
+          "notaPie": "Tipos de Ciclos"
+        }
+      ]
+    },
+    {
+      "id": "el-ciclo-del-agua-hidrologico",
+      "titulo": "El Ciclo del Agua (Hidrológico)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "El motor es el Sol. El agua cambia de estado físico constantemente."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "1. Evaporación",
+              "descripcion": "El sol calienta el mar y el agua sube como vapor. (Incluye la Transpiración de plantas).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "2. Condensación",
+              "descripcion": "El vapor se enfría y forma **nubes** (líquido).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "3. Precipitación",
+              "descripcion": "El agua cae por gravedad (Lluvia, Nieve, Granizo).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "4. Infiltración / Escorrentía",
+              "descripcion": "El agua penetra el suelo (acuíferos) o rueda por ríos de vuelta al mar.",
+              "tono": "exito"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "el-ciclo-del-carbono",
+      "titulo": "El Ciclo del Carbono",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Esencial para la vida orgánica. Depende de dos procesos opuestos."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "La Balanza del Carbono\n**Fotosíntesis**\n🌿\nToma $CO_2$ del aire y lo convierte en Azúcar (Biomasa).\n⇄\n**Respiración**\n😮💨\nQuema azúcar y devuelve $CO_2$ al aire.\n\n⚠ **Combustión:** Quemar petróleo/leña libera exceso de $CO_2$ atrapado hace millones de años (Efecto Invernadero)."
+        }
+      ]
+    },
+    {
+      "id": "el-ciclo-del-nitrogeno",
+      "titulo": "El Ciclo del Nitrógeno",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "El aire es 78% Nitrógeno ($N_2$), pero no podemos usarlo. Las bacterias hacen el trabajo sucio."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "1. Fijación",
+              "descripcion": "Bacterias en raíces de leguminosas atrapan el $N_2$ del aire y lo vuelven Amonio ($NH_4$).",
+              "tono": "definicion"
+            },
+            {
+              "titulo": "2. Nitrificación",
+              "descripcion": "Otras bacterias convierten el Amonio en **Nitratos** ($NO_3$). ¡Esto sí lo comen las plantas!",
+              "tono": "principal"
+            },
+            {
+              "titulo": "3. Asimilación",
+              "descripcion": "Las plantas absorben Nitratos para hacer proteínas. Los animales comen plantas.",
+              "tono": "exito"
+            },
+            {
+              "titulo": "4. Desnitrificación",
+              "descripcion": "Bacterias devuelven el Nitrógeno sobrante a la atmósfera como gas.",
+              "tono": "alerta"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

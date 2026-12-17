@@ -1,0 +1,167 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "leng-comprension-propiedades-texto",
+    "materia": "Lenguaje y Comunicación",
+    "bloque": "Comprensión",
+    "tema": "Propiedades del Texto (Adecuación, Coherencia, Cohesión)",
+    "niveles": [
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": []
+  },
+  "secciones": [
+    {
+      "id": "el-triangulo-sagrado-del-texto",
+      "titulo": "El Triángulo Sagrado del Texto",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Un texto bien hecho debe cumplir estas tres propiedades simultáneamente. Si falla una, el mensaje se cae."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "🎯",
+              "descripcion": "Adecuación",
+              "tono": "principal",
+              "ejemplo": "¿A quién le hablo? (Contexto)"
+            },
+            {
+              "titulo": "🧠",
+              "descripcion": "Coherencia",
+              "tono": "definicion",
+              "ejemplo": "¿Tiene sentido? (Lógica Global)"
+            },
+            {
+              "titulo": "🔗",
+              "descripcion": "Cohesión",
+              "tono": "alerta",
+              "ejemplo": "¿Cómo se une? (Conectores)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "adecuacion-el-traje-correcto",
+      "titulo": "Adecuación (El Traje Correcto)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Es saber adaptarse a la situación comunicativa. No le hablas igual a tu jefe que a tu amigo en una fiesta."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "✅ Texto Adecuado (Entrevista de trabajo)",
+              "descripcion": "\"Estimado Director, le escribo para postularme...\"",
+              "tono": "exito"
+            },
+            {
+              "titulo": "❌ Texto Inadecuado (Misma situación)",
+              "descripcion": "\"¿Qué onda, compa? Quiero chamba...\"",
+              "tono": "alerta"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "coherencia-el-hilo-logico",
+      "titulo": "Coherencia (El Hilo Lógico)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Se refiere al **significado global**. Las ideas deben estar ordenadas, no contradecirse y tratar sobre un mismo tema."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "❌ Error de Coherencia (Contradicción)",
+              "descripcion": "\"Ayer me compré un coche **rojo**. El color **verde** me encanta, por eso lo elegí.\"",
+              "tono": "alerta"
+            },
+            {
+              "titulo": "✅ Texto Coherente",
+              "descripcion": "\"Ayer me compré un coche **rojo**. Siempre he soñado con un deportivo de ese **color**.\"",
+              "tono": "exito"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cohesion-el-pegamento",
+      "titulo": "Cohesión (El Pegamento)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Es la unión **gramatical** de las palabras. Se usan trucos para no repetir y unir frases."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Mecanismo",
+            "Ejemplo en Acción"
+          ],
+          "filas": [
+            [
+              "🔗 Conectores Nexos lógicos.",
+              "\"Llovió mucho; sin embargo, salí.\""
+            ],
+            [
+              "🔄 Sustitución Sinónimos/Pronombres.",
+              "\"Juan llegó. Él estaba cansado.\""
+            ],
+            [
+              "👻 Elipsis Omitir lo obvio.",
+              "\"María canta y [...] baila.\" (Se omite 'María')"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1116 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "mate-algebra-sistemas",
+  "preguntas": [
+    {
+      "id": "mate-algebra-sistemas-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Comprobación",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Es $(3, 1)$ la solución del sistema:",
+        "formula": "\\begin{cases} x + y = 4 \\\\ 2x - y = 5 \\end{cases}",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Sí",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "No",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Solo de la primera",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Solo de la segunda",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Sustituimos $x=3, y=1$ en ambas ecuaciones:\n¡Es la **solución**!",
+        "formula": "\\begin{aligned} 3 + 1 &= 4 \\quad \\text{(Cumple)} \\\\ 2(3) - 1 &= 5 \\quad \\text{(Cumple)} \\end{aligned}"
+      }
+    },
+    {
+      "id": "mate-algebra-sistemas-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Suma y Resta (Fácil)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve sumando las ecuaciones:",
+        "formula": "\\begin{cases} x + y = 10 \\\\ x - y = 4 \\end{cases}",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "x=7, y=3",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "x=5, y=5",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "x=6, y=4",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "x=14, y=4",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Sumamos verticalmente para cancelar la $y$:\nSustituyendo: $7 + y = 10 \\to \\mathbf{y=3}$.",
+        "formula": "\\begin{array}{r l} x + y &= 10 \\\\ x - y &= 4 \\\\ \\hline 2x \\phantom{+0} &= 14 \\to \\mathbf{x=7} \\end{array}"
+      }
+    },
+    {
+      "id": "mate-algebra-sistemas-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Sustitución",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve por sustitución:",
+        "formula": "\\begin{cases} y = 2x \\\\ x + y = 15 \\end{cases}",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "x=5, y=10",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "x=3, y=6",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "x=10, y=5",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "x=5, y=5",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Reemplazamos $y$ por $2x$ en la segunda ecuación:\nLuego hallamos $y$: $y = 2(5) = \\mathbf{10}$.",
+        "formula": "\\begin{aligned} x + (2x) &= 15 \\\\ 3x &= 15 \\to \\mathbf{x=5} \\end{aligned}"
+      }
+    },
+    {
+      "id": "mate-algebra-sistemas-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Eliminación con Multiplicación",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Para eliminar $x$ en este sistema, ¿por cuánto multiplicas la primera ecuación?",
+        "formula": "\\begin{cases} x + 2y = 7 \\\\ -3x + 5y = 1 \\end{cases}",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Por 3",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Por -3",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Por 2",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Por 5",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Abajo tenemos $-3x$. Para cancelarlo, necesitamos un $+3x$ arriba. Por eso multiplicamos la primera ecuación por **3**."
+      }
+    },
+    {
+      "id": "mate-algebra-sistemas-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Problema Verbal (Números)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "La suma de dos números es 20 y su resta es 6. ¿Cuáles son?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "13 y 7",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "10 y 10",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "15 y 5",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "14 y 6",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Planteamos el sistema:\nSumamos: $2x = 26 \\to \\mathbf{x=13}$. El otro es $20 - 13 = \\mathbf{7}$.",
+        "formula": "\\begin{cases} x + y = 20 \\\\ x - y = 6 \\end{cases}"
+      }
+    },
+    {
+      "id": "mate-algebra-sistemas-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Problema Verbal (Costos)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "2 refrescos y 1 hamburguesa cuestan 8. 1 refresco y 1 hamburguesa cuestan 5. ¿Cuánto cuesta el refresco?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "3",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "2",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "5",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "1",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Restamos las ecuaciones mentalmente:\nSe van las Hamburguesas y queda: $\\mathbf{1R = 3}$.",
+        "formula": "(2R + 1H) - (1R + 1H) = 8 - 5"
+      }
+    },
+    {
+      "id": "mate-algebra-sistemas-007",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Soluciones Infinitas",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué pasa si al resolver obtienes $0 = 0$?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Tiene infinitas soluciones",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "No tiene solución",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Es x=0",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Es un error",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Si llegas a una verdad absoluta ($0=0$), significa que ambas ecuaciones son **la misma línea** (coincidentes). Se tocan en todos los puntos."
+      }
+    },
+    {
+      "id": "mate-algebra-sistemas-008",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Sin Solución",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué significa obtener $0 = 5$ al resolver?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "No tiene solución (líneas paralelas)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Infinitas soluciones",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Error de cálculo",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "x=5",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Es una contradicción imposible. Significa que las líneas son **paralelas** (nunca se tocan), por lo tanto no hay solución."
+      }
+    },
+    {
+      "id": "mate-algebra-sistemas-009",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Interpretación Gráfica",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si dos líneas se cruzan en el Cuadrante I, la solución $(x, y)$ será:",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Positiva, Positiva (+, +)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Negativa, Positiva (-, +)",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Positiva, Negativa (+, -)",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Negativa, Negativa (-, -)",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "El Cuadrante I (arriba a la derecha) es donde tanto la $x$ como la $y$ son **positivas**."
+      }
+    },
+    {
+      "id": "mate-algebra-sistemas-010",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Método de Igualación",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si $x = 2y + 1$ y $x = 3y - 2$, ¿cuál es el primer paso en igualación?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "2y + 1 = 3y - 2",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "x + x = 5y",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "Restar las ecuaciones",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Multiplicar por -1",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Como ambas expresiones equivalen a $x$, deben ser iguales entre sí. **Igualamos** los lados derechos:",
+        "formula": "2y + 1 = 3y - 2"
+      }
+    },
+    {
+      "id": "mate-algebra-sistemas-r-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Concepto de Solución",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Gráficamente, la solución de un sistema de ecuaciones lineales 2x2 representa:",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "El punto de intersección de dos rectas",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Dos rectas paralelas",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "El área bajo la curva",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "La pendiente de una recta",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Resolver el sistema significa encontrar el punto (x, y) por donde pasan AMBAS rectas al mismo tiempo."
+      }
+    },
+    {
+      "id": "mate-algebra-sistemas-r-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Método de Reducción",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve el sistema por suma y resta:\nx + y = 10\nx - y = 2",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "x=6, y=4",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "x=5, y=5",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "x=8, y=2",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "x=4, y=6",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Sumamos las ecuaciones verticalmente: (x+x)=2x, (y-y)=0, (10+2)=12. Queda 2x=12 → x=6. Si x=6, entonces 6+y=10 → y=4."
+      }
+    },
+    {
+      "id": "mate-algebra-sistemas-r-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Método de Sustitución",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Dado el sistema:\ny = 2x\nx + y = 12\n¿Cuál es el valor de x?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "4",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "3",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "6",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "2",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Como y=2x, sustituimos en la segunda: x + (2x) = 12. 3x = 12. x = 4."
+      }
+    },
+    {
+      "id": "mate-algebra-sistemas-r-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Método de Cramer (Teoría)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "En la Regla de Cramer, si Δs es el determinante del sistema y Δx es el determinante de x, ¿cómo encuentras x?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "x = Δx / Δs",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "x = Δs / Δx",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "x = Δx · Δs",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "x = Δx - Δs",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "La regla establece que cada variable es la división de su determinante específico entre el determinante general del sistema."
+      }
+    },
+    {
+      "id": "mate-algebra-sistemas-r-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Método de Cramer (Cálculo)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Para el sistema:\n2x + 3y = 7\nx - 4y = 2\nCalcula el determinante del sistema (Δs).",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "-11",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "5",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "11",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "-5",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Armamos la matriz con los coeficientes de x y y: |2 3| fila 1, |1 -4| fila 2. Calculamos: (2)(-4) - (1)(3) = -8 - 3 = -11."
+      }
+    },
+    {
+      "id": "mate-algebra-sistemas-r-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Problema Verbal 2x2",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "La suma de dos números es 24 y su diferencia es 6. ¿Cuáles son los números?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "15 y 9",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "12 y 12",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "14 y 10",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "18 y 6",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "x+y=24 y x-y=6. Sumamos: 2x=30 → x=15. Restamos para hallar y: 15-y=6 → y=9."
+      }
+    },
+    {
+      "id": "mate-algebra-sistemas-r-007",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Sistemas 3x3 (Concepto)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuántas incógnitas y ecuaciones tiene un sistema 3x3?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "3 ecuaciones, 3 incógnitas (x, y, z)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "3 ecuaciones, 2 incógnitas",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "9 ecuaciones",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "3 soluciones",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Un sistema 3x3 se llama así porque tiene 3 ecuaciones lineales con 3 variables desconocidas (usualmente x, y, z)."
+      }
+    },
+    {
+      "id": "mate-algebra-sistemas-r-008",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Cramer 3x3 (Planteamiento)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "En un sistema 3x3, para hallar el determinante de Z (Δz), ¿qué columna reemplazas por los resultados de las ecuaciones?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "La tercera columna (coeficientes de z)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "La primera columna (coeficientes de x)",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "La segunda columna",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Todas las columnas",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Para Δz, quitamos la columna de las Z y ponemos en su lugar los términos independientes (resultados) del sistema."
+      }
+    },
+    {
+      "id": "mate-algebra-sistemas-r-009",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Sistemas sin solución",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué indica si al resolver un sistema obtienes algo como '0 = 5'?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "El sistema no tiene solución (Rectas paralelas)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "El sistema tiene infinitas soluciones",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Hiciste mal el cálculo",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "x es igual a 5",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Llegar a una falsedad (0=5) significa que las rectas nunca se tocan; son paralelas. No hay solución."
+      }
+    },
+    {
+      "id": "mate-algebra-sistemas-r-010",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Problema de Aplicación",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "2 boletos de adulto y 1 de niño cuestan \\$50. 1 boleto de adulto y 3 de niño cuestan \\$50. ¿Cuánto cuesta el de adulto?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "\\$20",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "\\$10",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "\\$15",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "\\$25",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Sistema: 2A + N = 50; A + 3N = 50. Despejamos N de la primera: N = 50 - 2A. Sustituimos en la segunda: A + 3(50 - 2A) = 50. A + 150 - 6A = 50. -5A = -100. A = 20."
+      }
+    },
+    {
+      "id": "mate-algebra-sistemas-r-011",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Tipos de Solución (Infinitas)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Al resolver un sistema, llegas a la expresión '0 = 0'. ¿Qué significa?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Tiene infinitas soluciones",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "No tiene solución",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "La solución es 0",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Es un error matemático",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Si las variables desaparecen y queda una verdad absoluta (0=0), significa que las dos ecuaciones representan la MISMA recta (son coincidentes)."
+      }
+    },
+    {
+      "id": "mate-algebra-sistemas-r-012",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Método de Igualación",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si despejas 'x' en ambas ecuaciones y obtienes: x = 3y + 2 y x = 2y + 5. ¿Cuál es el siguiente paso?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Igualar: 3y + 2 = 2y + 5",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Sumar: 5y + 7",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Restar: y - 3",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Multiplicar las ecuaciones",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "El método de igualación consiste en decir: si x vale esto y x también vale aquello, entonces 'esto' debe ser igual a 'aquello'."
+      }
+    },
+    {
+      "id": "mate-algebra-sistemas-r-013",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Comprobación 3x3 (Truco)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Sin resolver todo el sistema, verifica cuál opción es solución para la ecuación: x + y + z = 6",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "(1, 2, 3)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "(2, 2, 0)",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "(1, 1, 1)",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "(3, 0, 0)",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Sustituimos los valores (x,y,z) en la ecuación: 1 + 2 + 3 = 6. ¡Cumple! Las otras opciones no suman 6."
+      }
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "arte-plasticas-escultura",
+    "materia": "Artes",
+    "bloque": "Artes Plásticas (Espacio)",
+    "tema": "Escultura y Arquitectura",
+    "niveles": [
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": []
+  },
+  "secciones": [
+    {
+      "id": "escultura-quitar-o-poner",
+      "titulo": "Escultura: Quitar o Poner",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Hay dos formas básicas de hacer una escultura. O le quitas lo que sobra, o le agregas lo que falta."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "🔨 Tallado (Sustractivo)",
+              "descripcion": "Empiezas con un bloque duro (piedra o madera) y **quitas** material a golpes hasta que sale la figura. Si te equivocas, no hay vuelta atrás.\nEj: El David (Mármol).",
+              "tono": "alerta"
+            },
+            {
+              "titulo": "👐 Modelado (Aditivo)",
+              "descripcion": "Usas material blando (arcilla, cera). **Agregas** pedazos con las manos. Si te equivocas, lo aplastas y vuelves a empezar. Luego se puede pasar a bronce (fundición).",
+              "tono": "exito"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tipos-de-volumen",
+      "titulo": "Tipos de Volumen",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "¿Puedo caminar alrededor de la escultura o está pegada a la pared?"
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "🗿 Bulto Redondo (Exenta)",
+              "descripcion": "Es la estatua clásica. Puedes rodearla 360 grados y verla por atrás. Es independiente de cualquier muro.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "🖼️ Relieve",
+              "descripcion": "Está pegada a un fondo (como una moneda).\n**Bajo Relieve:** Sobresale poco (monedas).\n**Alto Relieve:** Sobresale casi toda la figura, parece que se sale de la pared.",
+              "tono": "principal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "arquitectura-belleza-y-utilidad",
+      "titulo": "Arquitectura: Belleza y Utilidad",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Es la única arte donde vivimos. Debe ser firme, útil y bella (Vitruvio)."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "titulo": "Elementos de Soporte",
+          "texto": "La arquitectura es una lucha contra la gravedad.\n**Muro de carga:** Paredes que sostienen el techo.\n**Columna:** Poste vertical que sostiene peso.\n**Arco y Bóveda:** Curvas que distribuyen el peso para abrir espacios grandes (como iglesias)."
+        }
+      ]
+    }
+  ]
+}

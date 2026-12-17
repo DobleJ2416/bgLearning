@@ -1,0 +1,114 @@
+[
+  {
+    "id": "hiper-01",
+    "nivel": "básico",
+    "tema": "Diferencia con Elipse",
+    "pregunta": "¿Qué signo separa a los términos $x^2$ y $y^2$ en la ecuación de una hipérbola?",
+    "opciones": [
+      "Menos ($-$)",
+      "Más ($+$)",
+      "Igual ($=$)",
+      "Multiplicación"
+    ],
+    "correcta": 0,
+    "explicacion": "Es la diferencia fundamental: La Elipse suma ($+$), la Hipérbola resta ($\\mathbf{\\textcolor{#E74C3C}{-}}$)."
+  },
+  {
+    "id": "hiper-02",
+    "nivel": "básico",
+    "tema": "Identificación de Orientación",
+    "pregunta": "Dada la ecuación $\\frac{y^2}{16} - \\frac{x^2}{9} = 1$, la hipérbola es:",
+    "opciones": [
+      "Vertical (Abre sobre Y)",
+      "Horizontal (Abre sobre X)",
+      "Inclinada",
+      "Es una elipse"
+    ],
+    "correcta": 0,
+    "explicacion": "Nos fijamos en el <b>POSITIVO</b>. Como la $\\mathbf{\\textcolor{#E74C3C}{y^2}}$ es la positiva, la hipérbola es Vertical (sigue al eje Y)."
+  },
+  {
+    "id": "hiper-03",
+    "nivel": "intermedio",
+    "tema": "Identificar a y b",
+    "pregunta": "En la hipérbola $\\frac{x^2}{16} - \\frac{y^2}{25} = 1$, ¿cuánto vale $a^2$?",
+    "opciones": [
+      "16",
+      "25",
+      "9",
+      "41"
+    ],
+    "correcta": 0,
+    "explicacion": "¡Trampa! En la hipérbola, $a^2$ NO es necesariamente el mayor. $a^2$ es <b>SIEMPRE</b> el que está bajo el positivo. Aquí está bajo la $x$, así que $\\mathbf{\\textcolor{#2ECC71}{a^2 = 16}}$."
+  },
+  {
+    "id": "hiper-04",
+    "nivel": "intermedio",
+    "tema": "Cálculo de Foco (c)",
+    "pregunta": "Si $a=3$ y $b=4$, ¿cuánto vale la distancia al foco ($c$)?",
+    "opciones": [
+      "5",
+      "7",
+      "1",
+      "$\\sqrt{7}$"
+    ],
+    "correcta": 0,
+    "explicacion": "Aquí se cumple Pitágoras directo ($c$ es la hipotenusa): $$ c^2 = 3^2 + 4^2 = 9 + 16 = 25 \\to c = \\mathbf{\\textcolor{#E67E22}{5}} $$"
+  },
+  {
+    "id": "hiper-05",
+    "nivel": "avanzado",
+    "tema": "Hipérbola Equilátera",
+    "pregunta": "¿Qué pasa si $a = b$ en una hipérbola?",
+    "opciones": [
+      "Sus asíntotas son perpendiculares (rectangulares)",
+      "Se convierte en un círculo",
+      "Es una línea recta",
+      "No existe"
+    ],
+    "correcta": 0,
+    "explicacion": "Se llama <b>Hipérbola Equilátera</b>. El rectángulo central se vuelve un cuadrado perfecto y las asíntotas se cruzan a $90^\\circ$."
+  },
+  {
+    "id": "hiper-06",
+    "nivel": "avanzado",
+    "tema": "Cálculo de Asíntota",
+    "pregunta": "Para la hipérbola horizontal $\\frac{x^2}{9} - \\frac{y^2}{4} = 1$, ¿cuál es la pendiente de una de sus asíntotas?",
+    "opciones": [
+      "$\\frac{2}{3}$",
+      "$\\frac{3}{2}$",
+      "$\\frac{4}{9}$",
+      "$\\frac{9}{4}$"
+    ],
+    "correcta": 0,
+    "explicacion": "Para Horizontal, la pendiente es $m = \\frac{b}{a}$. Tenemos $a^2=9 \\to \\mathbf{\\textcolor{#2ECC71}{a=3}}$ y $b^2=4 \\to b=2$. Resultado: $\\frac{2}{3}$."
+  },
+  {
+    "id": "hiper-07",
+    "nivel": "intermedio",
+    "tema": "Relación de Elementos",
+    "pregunta": "En la hipérbola, ¿quién es el más grande de los tres parámetros ($a, b, c$)?",
+    "opciones": [
+      "$c$ (distancia focal)",
+      "$a$ (semieje transverso)",
+      "$b$ (semieje conjugado)",
+      "Son iguales"
+    ],
+    "correcta": 0,
+    "explicacion": "Como $c^2 = a^2 + b^2$, $\\mathbf{\\textcolor{#E67E22}{c}}$ es la hipotenusa y siempre es mayor que $a$ y que $b$ (los catetos)."
+  },
+  {
+    "id": "hiper-08",
+    "nivel": "básico",
+    "tema": "Definición Geométrica",
+    "pregunta": "La hipérbola es el lugar geométrico donde la _______ de distancias a los focos es constante.",
+    "opciones": [
+      "Diferencia (resta)",
+      "Suma",
+      "Multiplicación",
+      "División"
+    ],
+    "correcta": 0,
+    "explicacion": "Definición clave: $|d_1 - d_2| = \\mathbf{\\textcolor{#2ECC71}{2a}}$."
+  }
+]

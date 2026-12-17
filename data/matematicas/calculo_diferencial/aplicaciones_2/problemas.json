@@ -1,0 +1,485 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "mate-calculo-dife-aplicaciones-2",
+  "preguntas": [
+    {
+      "id": "mate-calculo-dife-aplicaciones-2-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Puntos Críticos",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Para encontrar máximos y mínimos, igualamos la primera derivada a cero ($f'(x)=0$). ¿Qué nombre reciben estas soluciones?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Puntos Críticos",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Puntos de Inflexión",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Asíntotas",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Raíces",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Son los 'candidatos'.\nSi la pendiente es cero ($\\mathbf{m=0}$), significa que la curva se aplanó momentáneamente. Puede ser una cima (Máx) o un valle (Mín)."
+      }
+    },
+    {
+      "id": "mate-calculo-dife-aplicaciones-2-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Criterio Segunda Derivada (Máximo)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si en un punto crítico la segunda derivada es NEGATIVA ($f'' < 0$), ¿qué hay ahí?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Un Máximo Local",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Un Mínimo Local",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Un Punto de Inflexión",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Nada",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Mnemotecnia Emocional:",
+        "pasos": [
+          "Negativo = Triste ($\\cap$).",
+          "La parte más alta de una carita triste es un **MÁXIMO**."
+        ]
+      }
+    },
+    {
+      "id": "mate-calculo-dife-aplicaciones-2-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Criterio Segunda Derivada (Mínimo)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué nos indica geométricamente que $f''(x) > 0$?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Concavidad hacia ARRIBA (forma de U)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Concavidad hacia ABAJO (forma de n)",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Función decreciente",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Recta constante",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Mnemotecnia Emocional:",
+        "pasos": [
+          "Positivo = Feliz ($\\cup$).",
+          "La boca de la carita feliz es cóncava hacia **ARRIBA**."
+        ]
+      }
+    },
+    {
+      "id": "mate-calculo-dife-aplicaciones-2-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Optimización Geométrica",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Se busca el área máxima de un rectángulo con perímetro 20. ¿Qué figura es la solución?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Un cuadrado de lado 5",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Un rectángulo de 2x8",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Un círculo",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Un rectángulo de 1x9",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Regla de Oro de Optimización:\nPara un perímetro fijo, el rectángulo más eficiente (con más área) siempre es el más simétrico: el **CUADRADO**."
+      }
+    },
+    {
+      "id": "mate-calculo-dife-aplicaciones-2-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Física: Aceleración",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si la posición de una partícula es $s(t) = t^3$, ¿cuál es su aceleración $a(t)$?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "6t",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "3t^2",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "6",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "t",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Bajamos por la escalera de derivadas:\n1. Posición: $\\mathbf{t^3}$\n2. Velocidad ($s'$): $\\mathbf{3t^2}$\n3. Aceleración ($s''$): $\\mathbf{6t}$"
+      }
+    },
+    {
+      "id": "mate-calculo-dife-aplicaciones-2-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Economía: Costo Marginal",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "En economía, si $C(x)$ es el Costo Total, ¿qué representa matemáticamente la derivada $C'(x)$?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "El Costo Marginal",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "El Costo Promedio",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "El Beneficio Neto",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "El Impuesto",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "La derivada mide el 'cambio'.\n$C'(x)$ es el costo extra aproximado de producir **una unidad más** (El margen)."
+      }
+    },
+    {
+      "id": "mate-calculo-dife-aplicaciones-2-007",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Optimización Numérica",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "La suma de dos números es 20 ($x+y=20$). ¿Qué números elijo para que su producto sea MÁXIMO?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "10 y 10",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "1 y 19",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "0 y 20",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "5 y 15",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "El producto es una parábola invertida $P = x(20-x)$.\nEl máximo siempre está en el vértice (punto medio).\nMitad de 20 $\\to$ $\\mathbf{10 \\text{ y } 10}$."
+      }
+    },
+    {
+      "id": "mate-calculo-dife-aplicaciones-2-008",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Teorema de Rolle",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si $f(x)$ es suave y empiezas y terminas a la misma altura ($f(a)=f(b)$), ¿qué asegura Rolle?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Que existe un punto 'c' donde la derivada es CERO (f'(c)=0)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Que la función no existe",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Que la función es una línea recta",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Que f(c) debe ser 0",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Analogía Física: Si sales de casa y vuelves a casa, en algún momento exacto tuviste que detenerte (Velocidad $\\mathbf{f' = 0}$) para dar la vuelta."
+      }
+    },
+    {
+      "id": "mate-calculo-dife-aplicaciones-2-009",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Tasas Relacionadas",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Se infla un globo esférico. Matemáticamente, ¿cómo se relaciona el crecimiento del Área con el del Radio?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Por la Regla de la Cadena: dA/dt depende de dr/dt",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Crecen de forma constante",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Son independientes",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "El área decrece",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "No crecen solos. El cambio del Área está 'encadenado' al cambio del Radio.",
+        "formula": "\\frac{dA}{dt} = \\frac{dA}{dr} \\cdot \\mathbf{\\frac{dr}{dt}}"
+      }
+    },
+    {
+      "id": "mate-calculo-dife-aplicaciones-2-010",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Punto de Inflexión",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué ocurre geométricamente en un Punto de Inflexión?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Cambia la Concavidad (De feliz a triste o viceversa)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "La derivada se hace cero obligatoriamente",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "La función se corta",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "La función alcanza su máximo absoluto",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Es el punto de quiebre emocional de la gráfica.\nEs donde $\\mathbf{f''}$ cambia de signo (pasa de cóncava arriba a cóncava abajo)."
+      }
+    }
+  ]
+}

@@ -1,0 +1,245 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "leng-comprension-prototipos-textuales",
+  "preguntas": [
+    {
+      "id": "leng-comprension-prototipos-textuales-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Texto Periodístico (Noticia)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál es el objetivo principal de una **Noticia**?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Convencer al lector de una idea política.",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Informar de manera objetiva y oportuna un hecho reciente.",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Entretener con una historia de ficción.",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Explicar un descubrimiento científico complejo.",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Objetividad y Actualidad:**\nLa noticia pertenece al género periodístico informativo.\nSu función no es opinar ni educar, sino **informar** lo que pasó, cuándo y dónde, sin que el autor meta su opinión personal."
+      }
+    },
+    {
+      "id": "leng-comprension-prototipos-textuales-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Texto Científico",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Identifica la característica que **NO** pertenece a un texto científico:",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Uso de lenguaje técnico y preciso.",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Objetividad y verificabilidad de datos.",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Uso de metáforas y lenguaje poético emotivo.",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Referencia a investigaciones o fuentes.",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Claridad vs. Belleza:**\nEl texto científico busca la **precisión** (univocidad).\nEl lenguaje poético o emotivo (subjetivo) es propio de los textos literarios, ya que puede confundir el significado exacto de los datos científicos."
+      }
+    },
+    {
+      "id": "leng-comprension-prototipos-textuales-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Diferencia: Noticia vs. Artículo de Opinión",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Lee los siguientes fragmentos y distingue cuál es un **Artículo de Opinión**:",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "\"El sismo de ayer tuvo una magnitud de 7.5 grados...\"",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "\"El presidente inauguró el nuevo puente a las 10:00 AM...\"",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "\"Es vergonzoso que las autoridades no hayan actuado a tiempo...\"",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "\"El partido terminó con un marcador de 2-0 a favor...\"",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Busca el Juicio de Valor:**",
+        "pasos": [
+          "Las opciones A, B y D solo narran hechos (Noticia).",
+          "La opción C usa adjetivos valorativos (\"vergonzoso\") y expresa una postura personal. Eso lo convierte en un **Artículo de Opinión**."
+        ]
+      }
+    },
+    {
+      "id": "leng-comprension-prototipos-textuales-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Texto de Divulgación Científica",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿A quién va dirigido principalmente un texto de **Divulgación Científica**?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "A expertos y especialistas del mismo campo.",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Al público general no especializado.",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "A estudiantes de doctorado exclusivamente.",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "A los directores de laboratorios.",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Traducir la Ciencia:**\nExisten textos \"Especializados\" (para científicos) y de \"Divulgación\".\nLa **Divulgación** busca explicar temas complejos con lenguaje sencillo para que **cualquier persona** (público general) pueda entenderlos."
+      }
+    },
+    {
+      "id": "leng-comprension-prototipos-textuales-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "La Crónica (Híbrido)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué diferencia a una **Crónica** de una simple Noticia?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "La Crónica es totalmente ficticia.",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "La Crónica narra los hechos cronológicamente e incluye interpretaciones del autor.",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "La Crónica es más corta que la noticia.",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "La Crónica no se publica en periódicos.",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**El Factor Tiempo + Autor:**\nLa Noticia es una \"foto\" instantánea del hecho.\nLa **Crónica** es una \"película\": relata el hecho paso a paso (cronológicamente) y permite que el periodista añada descripciones ambientales y sensaciones personales."
+      }
+    }
+  ]
+}

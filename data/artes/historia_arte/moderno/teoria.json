@@ -1,0 +1,120 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "arte-historia-art-moderno",
+    "materia": "Artes",
+    "bloque": "Historia del Arte",
+    "tema": "Vanguardias y Muralismo Mexicano",
+    "niveles": [
+      "secundaria",
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": []
+  },
+  "secciones": [
+    {
+      "id": "las-vanguardias-s-xx-rompiendo-las-reglas",
+      "titulo": "Las Vanguardias (S. XX): Rompiendo las reglas",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Los artistas se cansaron de copiar la realidad (para eso ya existía la cámara de fotos). Empezaron a pintar ideas y sentimientos."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "🧊 Cubismo",
+              "descripcion": "**Pablo Picasso.** Rompe los objetos en figuras geométricas. Muestra varios ángulos a la vez (de frente y de perfil).",
+              "tono": "alerta"
+            },
+            {
+              "titulo": "🕰️ Surrealismo",
+              "descripcion": "**Salvador Dalí.** Pinta el mundo de los sueños y el inconsciente. Relojes derretidos, elefantes con patas de araña.",
+              "tono": "definicion"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "muralismo-mexicano-arte-para-el-pueblo",
+      "titulo": "Muralismo Mexicano: Arte para el Pueblo",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Tras la Revolución Mexicana (1910-1920), el gobierno (Vasconcelos) contrató artistas para pintar la historia en los muros, porque la mayoría de la gente no sabía leer."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "titulo": "Objetivo Social",
+          "texto": "El arte ya no era para decorar casas de ricos, sino para estar en escuelas y edificios públicos. Buscaba crear una identidad nacional (orgullo indígena y obrero)."
+        }
+      ]
+    },
+    {
+      "id": "los-tres-grandes",
+      "titulo": "Los Tres Grandes",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Los pilares del arte mexicano. Cada uno tenía su estilo:"
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Diego Rivera (El Historiador)",
+              "descripcion": "Pintó la historia de México, la industria y las flores. Estilo colorido, figuras redondeadas y folclóricas.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "José Clemente Orozco (El Trágico)",
+              "descripcion": "Pintó el sufrimiento humano, la guerra y el fuego. Estilo expresionista, oscuro y crítico (sin idealizar).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "David Alfaro Siqueiros (El Moderno)",
+              "descripcion": "Pintó la lucha social con tecnología. Usaba pintura de autos (duco), pistolas de aire y perspectivas muy locas (poliangularidad).",
+              "tono": "alerta"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

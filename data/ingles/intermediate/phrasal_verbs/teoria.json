@@ -1,0 +1,194 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "ingl-intermediate-phrasal-verbs",
+    "materia": "Inglés",
+    "bloque": "Intermediate & Discourse",
+    "tema": "Phrasal Verbs",
+    "niveles": [
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": [
+      "phrasal-verbs",
+      "separable",
+      "inseparable",
+      "vocabulary",
+      "b1"
+    ]
+  },
+  "secciones": [
+    {
+      "id": "que-son-y-estructura-phrasal-verbs",
+      "titulo": "¿Qué son los Phrasal Verbs? (Separables vs. Inseparables)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Un **phrasal verb** combina un verbo base con una o dos partículas (preposición o adverbio) para crear un **significado nuevo** que no siempre se deduce de las palabras por separado. Por ejemplo, **give** ('dar') + **up** ('arriba') significa **rendirse** o **dejar un hábito**."
+        },
+        {
+          "tipo": "comparacion",
+          "titulo": "Tipos de Phrasal Verbs según su orden",
+          "items": [
+            {
+              "titulo": "✂️ Separables (El objeto puede ir en medio)",
+              "descripcion": "Aceptan el objeto después de la partícula o entre el verbo y la partícula. **Regla de oro:** si el objeto es un **pronombre** (**it, them, him, her, me**), va **obligatoriamente en medio**.",
+              "ejemplo": "Turn off **the light** / Turn **the light** off / Turn **it** off (nunca 'Turn off it').",
+              "tono": "exito"
+            },
+            {
+              "titulo": "🔒 Inseparables (Siempre juntos)",
+              "descripcion": "El verbo y la partícula **nunca se separan**, incluso cuando el objeto es un pronombre.",
+              "ejemplo": "**Look after** the kids / **Look after** them (nunca 'Look them after'). · **Run out of** time.",
+              "tono": "alerta"
+            },
+            {
+              "titulo": "🧩 De tres partes (Verbo + adverbio + preposición)",
+              "descripcion": "Siempre son **inseparables** y suelen llevar un sustantivo o verbo en **-ing** después de la última preposición.",
+              "ejemplo": "**Look forward to** seeing you · **Get along with** classmates · **Run out of** battery.",
+              "tono": "definicion"
+            }
+          ]
+        },
+        {
+          "tipo": "destacado",
+          "variante": "advertencia",
+          "titulo": "Trampas clásicas de examen",
+          "texto": "• **Pronombres en separables:** Escribe 'Put **it** off' o 'Turn **them** down' (jamás 'Put off it' ni 'Turn down them').\n• **Look forward to + -ING:** Aquí **to** es preposición, no infinitivo; por eso siempre va seguido de sustantivo o gerundio: 'I look forward to **meeting** you' (nunca 'to meet')."
+        }
+      ],
+      "puntosClave": [
+        "En phrasal verbs **separables**, los pronombres (**it, them, him, her**) van **siempre en medio** ('turn it off', 'figure it out').",
+        "Los phrasal verbs **inseparables** y los de **tres palabras** ('look after', 'run out of', 'get along with') nunca se dividen.",
+        "Después de **look forward to** el verbo siempre lleva **-ing** ('look forward to hearing from you')."
+      ]
+    },
+    {
+      "id": "phrasal-verbs-esenciales-examen",
+      "titulo": "Phrasal Verbs Esenciales en Contexto",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "En exámenes de preparatoria y admisión universitaria no te pedirán listas interminables, sino reconocer el **significado exacto en contexto** de los phrasal verbs más frecuentes."
+        },
+        {
+          "tipo": "tabla",
+          "titulo": "Los 12 Phrasal Verbs de mayor frecuencia",
+          "columnas": [
+            "Phrasal Verb",
+            "Tipo",
+            "Significado",
+            "Ejemplo en contexto"
+          ],
+          "filas": [
+            [
+              "**give up**",
+              "Separable",
+              "Rendirse / dejar un hábito",
+              "Never **give up** on your goals."
+            ],
+            [
+              "**put off**",
+              "Separable",
+              "Posponer / aplazar",
+              "They **put off** the exam until Monday."
+            ],
+            [
+              "**turn down**",
+              "Separable",
+              "Rechazar (oferta) / bajar volumen",
+              "She **turned down** the job offer."
+            ],
+            [
+              "**figure out**",
+              "Separable",
+              "Resolver / descifrar",
+              "We finally **figured out** the math bug."
+            ],
+            [
+              "**find out**",
+              "Separable",
+              "Descubrir / averiguar",
+              "I **found out** the results this morning."
+            ],
+            [
+              "**pick up**",
+              "Separable",
+              "Recoger / aprender rápido",
+              "Can you **pick** me **up** at 6:00?"
+            ],
+            [
+              "**look after**",
+              "Inseparable",
+              "Cuidar a alguien o algo",
+              "He **looks after** his younger sister."
+            ],
+            [
+              "**break down**",
+              "Intransitivo",
+              "Averiarse / descomponerse",
+              "The bus **broke down** on the highway."
+            ],
+            [
+              "**carry on**",
+              "Intransitivo",
+              "Continuar / seguir adelante",
+              "Please **carry on** with your presentation."
+            ],
+            [
+              "**run out of**",
+              "Inseparable (3)",
+              "Quedarse sin algo",
+              "My phone **ran out of** battery."
+            ],
+            [
+              "**get along (with)**",
+              "Inseparable (3)",
+              "Llevarse bien con",
+              "Do you **get along with** your teammates?"
+            ],
+            [
+              "**look forward to**",
+              "Inseparable (3)",
+              "Esperar con ilusión",
+              "We **look forward to** seeing you soon."
+            ]
+          ],
+          "notaPie": "Fíjate en la partícula: **off** suele indicar aplazamiento o apagado (**put off, turn off**), **out** suele sugerir solución o agotamiento (**figure out, find out, run out of**) y **on** continuidad (**carry on**)."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "truco",
+          "titulo": "Contraste rápido: mismo verbo, distinta partícula",
+          "texto": "Un mismo verbo cambia por completo según la partícula:\n• **look after** = cuidar · **look for** = buscar · **look up** = buscar un dato (diccionario) · **look forward to** = esperar con ilusión.\n• **turn on / off** = encender / apagar · **turn up / down** = subir / bajar volumen (y **turn down** también significa **rechazar**)."
+        }
+      ],
+      "puntosClave": [
+        "No traduzcas palabra por palabra: **put off** es posponer, **turn down** es rechazar y **break down** es averiarse.",
+        "Distingue la familia de **look**: **look after** (cuidar), **look for** (buscar), **look up** (consultar) y **look forward to** (esperar con ilusión).",
+        "Recuerda conjugar el verbo principal según el tiempo de la oración (**broke down**, **found out**, **ran out of**)."
+      ]
+    }
+  ]
+}

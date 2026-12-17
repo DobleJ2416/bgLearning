@@ -1,0 +1,486 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "hist-historia-uni-revoluciones",
+  "preguntas": [
+    {
+      "id": "hist-historia-uni-revoluciones-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Pensadores Ilustrados",
+      "seccionTeoriaId": "la-ilustracion-el-siglo-de-las-luces",
+      "enunciado": {
+        "texto": "¿Qué filósofo de la Ilustración propuso la **división de poderes** (Ejecutivo, Legislativo y Judicial) para evitar la tiranía, principio fundamental de las democracias modernas?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Jean-Jacques Rousseau", "esFormula": false },
+        { "id": "b", "texto": "Barón de Montesquieu", "esFormula": false },
+        { "id": "c", "texto": "Voltaire", "esFormula": false },
+        { "id": "d", "texto": "René Descartes", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "Escribió 'El espíritu de las leyes' y planteó frenos y contrapesos para limitar al monarca absoluto.",
+      "explicacion": {
+        "texto": "En 'El espíritu de las leyes' (1748), **Montesquieu** sostuvo que el poder no debe concentrarse en una sola persona (el rey absoluto), sino dividirse en **Ejecutivo, Legislativo y Judicial** para que se vigilen y equilibren entre sí."
+      }
+    },
+    {
+      "id": "hist-historia-uni-revoluciones-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Inicio de la Revolución Francesa",
+      "seccionTeoriaId": "revolucion-francesa-1789-el-gran-cambio",
+      "enunciado": {
+        "texto": "¿Qué acontecimiento ocurrido el **14 de julio de 1789** simboliza el inicio de la Revolución Francesa y la caída del Antiguo Régimen?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "La ejecución de Luis XVI", "esFormula": false },
+        { "id": "b", "texto": "La Toma de la Bastilla", "esFormula": false },
+        { "id": "c", "texto": "El golpe de Estado de Napoleón Bonaparte", "esFormula": false },
+        { "id": "d", "texto": "La publicación de la Enciclopedia", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "El pueblo de París asaltó una fortaleza-prisión real que representaba el despotismo monárquico.",
+      "explicacion": {
+        "texto": "El 14 de julio de 1789 el pueblo de París tomó **La Bastilla**, fortaleza y prisión real considerada símbolo del absolutismo y la represión de Luis XVI; desde entonces es la fecha nacional de Francia."
+      }
+    },
+    {
+      "id": "hist-historia-uni-revoluciones-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Revolución Industrial",
+      "seccionTeoriaId": "revolucion-industrial-s-xviii-xix",
+      "enunciado": {
+        "texto": "¿Qué invento perfeccionado por **James Watt** en el siglo XVIII fue el motor principal de la Primera Revolución Industrial?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "El motor de combustión interna", "esFormula": false },
+        { "id": "b", "texto": "La bombilla eléctrica", "esFormula": false },
+        { "id": "c", "texto": "La máquina de vapor", "esFormula": false },
+        { "id": "d", "texto": "El telégrafo eléctrico", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "Funcionaba quemando carbón para calentar agua e impulsó telares mecánicos, barcos y locomotoras.",
+      "explicacion": {
+        "texto": "La **máquina de vapor** perfeccionada por **James Watt** (1769) sustituyó la fuerza humana y animal, permitiendo mecanizar la industria textil y revolucionar el transporte mediante el ferrocarril y los barcos de vapor."
+      }
+    },
+    {
+      "id": "hist-historia-uni-revoluciones-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Fin de la Era Napoleónica",
+      "seccionTeoriaId": "la-era-napoleonica-1799-1815",
+      "enunciado": {
+        "texto": "¿En qué batalla fue derrotado definitivamente **Napoleón Bonaparte** en 1815, poniendo fin a su imperio?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Batalla de Trafalgar", "esFormula": false },
+        { "id": "b", "texto": "Batalla de Austerlitz", "esFormula": false },
+        { "id": "c", "texto": "Batalla de Waterloo", "esFormula": false },
+        { "id": "d", "texto": "Batalla de Verdún", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "Se libró en la actual Bélgica frente a fuerzas británicas y prusianas tras el breve regreso de los Cien Días.",
+      "explicacion": {
+        "texto": "En la **Batalla de Waterloo** (18 de junio de 1815), una coalición encabezada por británicos y prusianos derrotó definitivamente a Napoleón, quien fue exiliado a la isla de Santa Elena."
+      }
+    },
+    {
+      "id": "hist-historia-uni-revoluciones-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "La Enciclopedia y la Ilustración",
+      "seccionTeoriaId": "la-ilustracion-el-siglo-de-las-luces",
+      "enunciado": {
+        "texto": "¿Cuál fue el propósito principal de **La Enciclopedia**, dirigida en el siglo XVIII por **Denis Diderot** y **Jean le Rond d'Alembert**?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Recopilar y difundir el conocimiento científico, técnico y filosófico basado en la razón para combatir la ignorancia y el fanatismo.", "esFormula": false },
+        { "id": "b", "texto": "Defender el derecho divino de los reyes absolutos y restaurar el sistema feudal.", "esFormula": false },
+        { "id": "c", "texto": "Prohibir el uso de máquinas en las fábricas textiles europeas.", "esFormula": false },
+        { "id": "d", "texto": "Reemplazar todos los idiomas europeos por el latín medieval.", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "La Ilustración se llamó 'El Siglo de las Luces' porque buscaba iluminar a la sociedad mediante el saber racional.",
+      "explicacion": {
+        "texto": "**La Enciclopedia** reunió el saber de la época bajo un enfoque racional y crítico, convirtiéndose en el principal vehículo de difusión de las ideas ilustradas contra el absolutismo y los prejuicios."
+      }
+    },
+    {
+      "id": "hist-historia-uni-revoluciones-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Causas de la Independencia de las 13 Colonias",
+      "seccionTeoriaId": "independencia-de-las-13-colonias-1776",
+      "enunciado": {
+        "texto": "¿Cuál fue el detonante económico y político que llevó a los colonos norteamericanos a rebelarse contra la Corona británica y proclamar su independencia el **4 de julio de 1776**?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "El intento del rey Jorge III de abolir el comercio marítimo en Europa.", "esFormula": false },
+        { "id": "b", "texto": "La invasión militar de España sobre las colonias británicas del Atlántico.", "esFormula": false },
+        { "id": "c", "texto": "El rechazo de los colonos a las ideas filosóficas de la Ilustración.", "esFormula": false },
+        { "id": "d", "texto": "La imposición de nuevos impuestos (como el timbre y el té) sin concederles representación política en el Parlamento británico.", "esFormula": false }
+      ],
+      "correcta": "d",
+      "pista": "Recuerda la consigna de los colonos: 'Ningún impuesto sin representación'.",
+      "explicacion": {
+        "texto": "Tras costear guerras europeas, Gran Bretaña impuso tributos al papel timbrado, el azúcar y el té sin dar voz ni voto a las 13 Colonias en el Parlamento, desatando protestas como el Motín del Té de Boston y la Guerra de Independencia."
+      }
+    },
+    {
+      "id": "hist-historia-uni-revoluciones-007",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Declaración de los Derechos del Hombre",
+      "seccionTeoriaId": "revolucion-francesa-1789-el-gran-cambio",
+      "enunciado": {
+        "texto": "¿Qué principio fundamental estableció la **Declaración de los Derechos del Hombre y del Ciudadano** aprobada en Francia en agosto de 1789?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Que todos los seres humanos nacen libres e iguales en derechos ante la ley, eliminando los privilegios feudales de nacimiento.", "esFormula": false },
+        { "id": "b", "texto": "Que solo la nobleza y el clero debían quedar exentos de pagar impuestos.", "esFormula": false },
+        { "id": "c", "texto": "Que la soberanía pertenecía exclusivamente a la familia real por herencia divina.", "esFormula": false },
+        { "id": "d", "texto": "Que estaba prohibido expresar opiniones políticas distintas a las del rey.", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Resumía el lema revolucionario 'Libertad, Igualdad y Fraternidad' frente a la sociedad estamental del Antiguo Régimen.",
+      "explicacion": {
+        "texto": "La **Declaración de 1789** consagró la libertad, la **igualdad jurídica**, la propiedad, la seguridad y la soberanía nacional, sentando las bases del constitucionalismo moderno y de los derechos humanos."
+      }
+    },
+    {
+      "id": "hist-historia-uni-revoluciones-008",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Burguesía y Proletariado",
+      "seccionTeoriaId": "revolucion-industrial-s-xviii-xix",
+      "enunciado": {
+        "texto": "La Revolución Industrial nació en **Inglaterra (Gran Bretaña)** y transformó la estructura social al consolidar dos nuevas clases sociales enfrentadas. ¿Cuáles son?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Señores feudales y siervos de la gleba", "esFormula": false },
+        { "id": "b", "texto": "Patricios romanos y plebeyos", "esFormula": false },
+        { "id": "c", "texto": "Burguesía industrial (dueños de fábricas y capital) y proletariado (obreros asalariados)", "esFormula": false },
+        { "id": "d", "texto": "Clero regular y caballeros templarios", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "Una clase posee los medios de producción (fábricas y maquinaria) y la otra vende su fuerza de trabajo por un salario.",
+      "explicacion": {
+        "texto": "El capitalismo industrial consolidó a la **burguesía** (propietaria de las fábricas, bancos y maquinaria) y al **proletariado** (trabajadores urbanos que venden su fuerza laboral a cambio de un salario en jornadas inicialmente extenuantes)."
+      }
+    },
+    {
+      "id": "hist-historia-uni-revoluciones-009",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Rousseau y Voltaire",
+      "seccionTeoriaId": "la-ilustracion-el-siglo-de-las-luces",
+      "enunciado": {
+        "texto": "¿Qué aportaciones clave distinguieron respectivamente a los pensadores ilustrados **Jean-Jacques Rousseau** y **Voltaire**?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Rousseau defendió la soberanía popular en 'El contrato social', mientras que Voltaire promovió la tolerancia religiosa y la libertad de expresión.", "esFormula": false },
+        { "id": "b", "texto": "Rousseau inventó la máquina de vapor y Voltaire dirigió el ejército de las 13 Colonias.", "esFormula": false },
+        { "id": "c", "texto": "Ambos justificaron la censura real y la concentración absoluta del poder en el monarca.", "esFormula": false },
+        { "id": "d", "texto": "Voltaire escribió 'El contrato social' y Rousseau creó el Código Civil napoleónico.", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Asocia a Rousseau con la voluntad general del pueblo y a Voltaire con la crítica a la intolerancia y al fanatismo.",
+      "explicacion": {
+        "texto": "**Rousseau** planteó en 'El contrato social' que la **soberanía reside en el pueblo** (voluntad general), mientras que **Voltaire** combatió el fanatismo y defendió incansablemente la **libertad de pensamiento, expresión y tolerancia**."
+      }
+    },
+    {
+      "id": "hist-historia-uni-revoluciones-010",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Padres Fundadores y República Moderna",
+      "seccionTeoriaId": "independencia-de-las-13-colonias-1776",
+      "enunciado": {
+        "texto": "En la formación de Estados Unidos, ¿qué papel desempeñaron respectivamente **Thomas Jefferson** y **George Washington**?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Jefferson fue el rey británico derrotado y Washington redactó la Enciclopedia.", "esFormula": false },
+        { "id": "b", "texto": "Washington comandó el ejército francés en Waterloo y Jefferson gobernó París durante el Terror.", "esFormula": false },
+        { "id": "c", "texto": "Jefferson fue el principal redactor de la Declaración de Independencia (1776) y Washington comandó el Ejército Continental y se convirtió en el primer presidente.", "esFormula": false },
+        { "id": "d", "texto": "Ambos fueron generales españoles enviados para impedir la independencia norteamericana.", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "Uno plasmó los principios ilustrados en el texto del 4 de julio de 1776 y el otro encabezó la lucha militar y la primera presidencia.",
+      "explicacion": {
+        "texto": "**Thomas Jefferson** redactó la Declaración de Independencia de 1776 inspirada en los derechos naturales ilustrados, y **George Washington** lideró la victoria militar y asumió como primer presidente de la nueva república federal constitucional."
+      }
+    },
+    {
+      "id": "hist-historia-uni-revoluciones-011",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Código Civil Napoleónico",
+      "seccionTeoriaId": "la-era-napoleonica-1799-1815",
+      "enunciado": {
+        "texto": "Además de sus campañas militares, ¿por qué el **Código Civil de 1804** impulsado por Napoleón Bonaparte dejó una huella duradera en Europa y América Latina?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Porque restauró la servidumbre feudal y devolvió privilegios legales a la nobleza.", "esFormula": false },
+        { "id": "b", "texto": "Porque consolidó principios liberales como la igualdad ante la ley, la propiedad privada y el Estado laico, sirviendo de modelo a códigos jurídicos posteriores.", "esFormula": false },
+        { "id": "c", "texto": "Porque prohibió la propiedad privada y entregó todas las fábricas al Estado.", "esFormula": false },
+        { "id": "d", "texto": "Porque solo se aplicó en Gran Bretaña tras la Batalla de Waterloo.", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "Aunque gobernó de forma autoritaria, Napoleón sistematizó en leyes duraderas varios logros jurídicos de la Revolución Francesa.",
+      "explicacion": {
+        "texto": "El **Código Napoleónico (1804)** institucionalizó logros burgueses de la Revolución —**igualdad legal de los ciudadanos, libertad de contratación, protección a la propiedad privada y separación Iglesia-Estado**— que influyeron en los sistemas jurídicos de Europa y América."
+      }
+    },
+    {
+      "id": "hist-historia-uni-revoluciones-012",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Invasión Napoleónica a España (1808)",
+      "seccionTeoriaId": "la-era-napoleonica-1799-1815",
+      "enunciado": {
+        "texto": "¿Qué relación directa tuvo la **invasión de Napoleón a España en 1808** con los procesos de independencia de México y América Latina?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Fortaleció el poder del rey Fernando VII y retrasó cien años cualquier movimiento independentista.", "esFormula": false },
+        { "id": "b", "texto": "Obligó a las colonias americanas a integrarse voluntariamente al Imperio británico.", "esFormula": false },
+        { "id": "c", "texto": "No tuvo ninguna repercusión en América porque las comunicaciones estaban cortadas.", "esFormula": false },
+        { "id": "d", "texto": "Al destronar a los reyes españoles e imponer a José Bonaparte, generó un vacío de poder y legitimidad que detonó juntas autónomas y movimientos independentistas en Hispanoamérica.", "esFormula": false }
+      ],
+      "correcta": "d",
+      "pista": "Sin el rey legítimo en Madrid, los criollos en Nueva España y Sudamérica debatieron en quién recaía la soberanía.",
+      "explicacion": {
+        "texto": "La invasión francesa de 1808 y las abdicaciones de Bayona (imposición de **José Bonaparte**) provocaron una profunda crisis de legitimidad en el imperio español, detonando la organización criolla y el inicio de las **independencias hispanoamericanas** (1810)."
+      }
+    },
+    {
+      "id": "hist-historia-uni-revoluciones-013",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Trascendencia de la Independencia de EE.UU.",
+      "seccionTeoriaId": "independencia-de-las-13-colonias-1776",
+      "enunciado": {
+        "texto": "¿Por qué la Independencia de las 13 Colonias (1776) y la Constitución estadounidense de 1787 representaron un punto de inflexión en la historia política mundial?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Porque demostraron por primera vez que las ideas ilustradas (república, constitución escrita, división de poderes y derechos ciudadanos) podían aplicarse en un Estado real, inspirando a Francia e Hispanoamérica.", "esFormula": false },
+        { "id": "b", "texto": "Porque sustituyeron la monarquía británica por un imperio hereditario en América del Norte.", "esFormula": false },
+        { "id": "c", "texto": "Porque Francia apoyó militarmente a Gran Bretaña para aplastar a los colonos rebeldes.", "esFormula": false },
+        { "id": "d", "texto": "Porque eliminaron inmediatamente el comercio atlántico entre Europa y América.", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Fue el primer laboratorio real donde la teoría política de Montesquieu y Locke pasó de los libros a una constitución vigente.",
+      "explicacion": {
+        "texto": "Estados Unidos concretó en una **constitución escrita** la república federal y la división de poderes ilustrada; además, el gasto militar de Francia al apoyar a los colonos agravó la crisis fiscal francesa que precipitó la Revolución de 1789."
+      }
+    },
+    {
+      "id": "hist-historia-uni-revoluciones-014",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "El Terror y la Radicalización Jacobina",
+      "seccionTeoriaId": "revolucion-francesa-1789-el-gran-cambio",
+      "enunciado": {
+        "texto": "Entre 1793 y 1794, la Revolución Francesa atravesó su etapa más radical, conocida como **El Terror**, encabezada por **Maximilien Robespierre** y los jacobinos. ¿Qué caracterizó a este periodo?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "La reconciliación pacífica entre Luis XVI y los campesinos franceses.", "esFormula": false },
+        { "id": "b", "texto": "La suspensión de garantías y la persecución masiva con la guillotina contra sospechosos de contrarrevolución en medio de guerras externas y crisis interna, hasta la caída del propio Robespierre.", "esFormula": false },
+        { "id": "c", "texto": "La firma de la paz definitiva con todas las monarquías europeas y el cierre de la Convención.", "esFormula": false },
+        { "id": "d", "texto": "La coronación inmediata de Napoleón Bonaparte como rey constitucional en 1789.", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "Tras la ejecución del rey y el ataque de potencias extranjeras, el Comité de Salvación Pública aplicó una represión extrema que terminó volviéndose contra su propio líder.",
+      "explicacion": {
+        "texto": "Amenazada por invasiones extranjeras y rebeliones internas, la Convención dominada por los **jacobinos** de **Robespierre** instauró **El Terror** (1793-1794), ejecutando en la guillotina a miles de opositores reales o presuntos hasta que la reacción termidoriana depuso y guillotinó al propio Robespierre."
+      }
+    },
+    {
+      "id": "hist-historia-uni-revoluciones-015",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Primera vs Segunda Revolución Industrial",
+      "seccionTeoriaId": "revolucion-industrial-s-xviii-xix",
+      "enunciado": {
+        "texto": "¿Qué diferencia tecnológica y energética distingue a la **Primera Revolución Industrial** (siglo XVIII-inicios del XIX) de la **Segunda Revolución Industrial** (finales del siglo XIX)?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "La Primera se basó en internet y robótica, mientras que la Segunda utilizó energía eólica y talleres artesanales.", "esFormula": false },
+        { "id": "b", "texto": "La Primera ocurrió únicamente en Alemania con petróleo, mientras que la Segunda surgió en Inglaterra con molinos de agua.", "esFormula": false },
+        { "id": "c", "texto": "No existió diferencia tecnológica; ambas emplearon exactamente los mismos combustibles y fuentes de energía.", "esFormula": false },
+        { "id": "d", "texto": "La Primera se impulsó con carbón, vapor, hierro e industria textil/ferroviaria en Gran Bretaña, mientras que la Segunda incorporó electricidad, petróleo, acero, motor de combustión interna y producción en serie.", "esFormula": false }
+      ],
+      "correcta": "d",
+      "pista": "Compara la era del carbón y la máquina de vapor frente a la era de la electricidad, el petróleo y el automóvil.",
+      "explicacion": {
+        "texto": "La **Primera Revolución Industrial** (liderada por Gran Bretaña) se apoyó en el **carbón, la máquina de vapor y el hierro**; la **Segunda** (extendida a Alemania, EE.UU. y Japón) introdujo la **electricidad, el petróleo, el acero, la industria química y la producción en cadena**."
+      }
+    }
+  ]
+}

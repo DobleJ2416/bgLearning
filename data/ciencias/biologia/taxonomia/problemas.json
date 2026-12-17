@@ -1,0 +1,250 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "cien-biologia-taxonomia",
+  "preguntas": [
+    {
+      "id": "cien-biologia-taxonomia-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Nomenclatura Binomial",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Según las reglas de Linneo, ¿cuál es la forma CORRECTA de escribir el nombre científico del ser humano?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Homo Sapiens",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "homo sapiens",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Homo sapiens (en cursiva)",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "HOMO SAPIENS",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Regla de Oro:**\n1. **Género:** Mayúscula inicial (Homo).\n2. **Especie:** Minúscula (sapiens).\n3. **Formato:** Siempre en cursiva o subrayado.\nLa opción 'Homo Sapiens' es incorrecta porque la segunda palabra tiene mayúscula."
+      }
+    },
+    {
+      "id": "cien-biologia-taxonomia-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Los 5 Reinos",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál es el ÚNICO reino que está formado por células Procariotas (sin núcleo definido)?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Reino Protista",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Reino Fungi",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Reino Monera",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Reino Plantae",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Los más antiguos:**\nEl Reino **Monera** (bacterias) es el único procariota.\nTodos los demás (Protista, Fungi, Plantae, Animalia) tienen células Eucariotas con núcleo."
+      }
+    },
+    {
+      "id": "cien-biologia-taxonomia-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Reino Fungi vs Plantae",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Encuentras un organismo en el bosque: no se mueve, tiene pared celular, pero NO hace fotosíntesis (se alimenta absorbiendo materia en descomposición). ¿Qué es?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Una Planta",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Un Hongo (Fungi)",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Una Bacteria",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Un Animal",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Parece planta, pero no es:**\nSi no hace fotosíntesis, ¡es un Hongo!",
+        "pasos": [
+          "**Plantas:** Pared de Celulosa + Autótrofas (Fotosíntesis).",
+          "**Hongos:** Pared de Quitina + Heterótrofos (Comen descomposición)."
+        ]
+      }
+    },
+    {
+      "id": "cien-biologia-taxonomia-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Jerarquía Taxonómica",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál es el orden correcto de las categorías taxonómicas, de lo más general a lo más específico?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Reino -> Especie -> Orden -> Clase",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Reino -> Filo -> Clase -> Orden -> Familia -> Género -> Especie",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Especie -> Género -> Familia -> Orden",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Filo -> Reino -> Clase -> Especie",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**El Embudo de Linneo:**\nMemoriza: **R**eino, **F**ilo, **C**lase, **O**rden, **F**amilia, **G**énero, **E**specie.\nMnemotecnia: 'El Rey Fiero Comió Ostras Fritas Grandes y Especiales'."
+      }
+    },
+    {
+      "id": "cien-biologia-taxonomia-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Dominios (Woese)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Las bacterias que viven en condiciones extremas (como volcanes o aguas muy saladas) y tienen una genética distinta a las bacterias comunes, pertenecen al Dominio:",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Eukarya",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Bacteria",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Archaea",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Monera",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Los Extremófilos:**\nCarl Woese separó a las bacterias en dos:\n1. **Bacteria:** Las normales.\n2. **Archaea:** Las antiguas y extremas. Son evolutivamente más cercanas a nosotros (Eukarya) que a las bacterias comunes."
+      }
+    }
+  ]
+}

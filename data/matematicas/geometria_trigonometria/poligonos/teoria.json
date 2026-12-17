@@ -1,0 +1,166 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "mate-geometria-tr-poligonos",
+    "materia": "Matemáticas",
+    "bloque": "Geom. y Trigonometría",
+    "tema": "Polígonos y Cuadriláteros",
+    "niveles": [
+      "secundaria",
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": {
+      "youtubeId": "M_q6X9eB6eU",
+      "duracionMin": 9,
+      "titulo": "Polígonos"
+    },
+    "tags": [
+      "pentagono",
+      "angulos-internos",
+      "diagonales"
+    ]
+  },
+  "secciones": [
+    {
+      "id": "clasificacion-por-lados",
+      "titulo": "Clasificación por Lados",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "El nombre del polígono depende de su número de lados ($n$). Memoriza los prefijos clave:"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Lados ($n$)",
+            "Nombre"
+          ],
+          "filas": [
+            [
+              "**5**",
+              {
+                "texto": "Pentágono",
+                "etiquetaTono": "info"
+              }
+            ],
+            [
+              "**6**",
+              {
+                "texto": "Hexágono",
+                "etiquetaTono": "exito"
+              }
+            ],
+            [
+              "**8**",
+              {
+                "texto": "Octágono",
+                "etiquetaTono": "info"
+              }
+            ],
+            [
+              "**10**",
+              {
+                "texto": "Decágono",
+                "etiquetaTono": "alerta"
+              }
+            ],
+            [
+              "**12**",
+              "Dodecágono"
+            ]
+          ]
+        }
+      ],
+      "puntosClave": [
+        "Un polígono es **Regular** si absolutamente todos sus lados miden lo mismo y sus ángulos internos son iguales.",
+        "Si sus lados miden distinto, se le llama Irregular."
+      ]
+    },
+    {
+      "id": "suma-de-angulos-internos",
+      "titulo": "Suma de Ángulos Internos",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Para saber cuánto suman los ángulos de adentro de **CUALQUIER** polígono, usa esta fórmula. La lógica es simple: calcular cuántos triángulos caben adentro."
+        },
+        {
+          "tipo": "formula",
+          "latex": "\\text{Suma} = 180^\\circ(n - 2)",
+          "tono": "principal",
+          "etiqueta": "Fórmula Maestra (donde = Lados)"
+        },
+        {
+          "tipo": "formula",
+          "latex": "n=4",
+          "tono": "principal",
+          "etiqueta": "Ejemplo: Un Cuadrado ()"
+        }
+      ],
+      "puntosClave": [
+        "El $-2$ en la fórmula representa que siempre caben 'dos triángulos menos' que el número de lados.",
+        "Si el polígono es Regular, puedes dividir esa suma total entre $n$ para saber cuánto mide cada esquina individual."
+      ]
+    },
+    {
+      "id": "diagonales-y-angulos-exteriores",
+      "titulo": "Diagonales y Ángulos Exteriores",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Dos reglas de oro y fórmulas que salvan vidas en los exámenes de admisión:"
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Ángulos Exteriores",
+              "descripcion": "Giro completo",
+              "tono": "principal",
+              "ejemplo": "$\\text{Suman } 360^\\circ$"
+            },
+            {
+              "titulo": "Diagonales Totales",
+              "descripcion": "Desde todos los vértices",
+              "tono": "principal",
+              "ejemplo": "$D = \\frac{n(n-3)}{2}$"
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "¡Magia! No importa si es un triángulo o un decágono de 100 lados, la suma de todos sus ángulos exteriores **SIEMPRE** es $360^\\circ$.",
+        "Una diagonal es una línea recta que une dos esquinas que no están juntas."
+      ]
+    }
+  ]
+}

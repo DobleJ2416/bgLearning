@@ -1,0 +1,229 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "hist-historia-mex-revolucion",
+    "materia": "Historia",
+    "bloque": "Historia de México",
+    "tema": "El Conflicto Armado y la Constitución (1910-1917)",
+    "niveles": [
+      "secundaria",
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": []
+  },
+  "secciones": [
+    {
+      "id": "antecedentes-el-porfiriato-el-villano",
+      "titulo": "Antecedentes: El Porfiriato (El Villano)",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Porfirio Díaz gobernó 30 años con \"Orden y Progreso\". Hubo mucho crecimiento, pero a un costo terrible."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "📈 Lo Bueno (Progreso)",
+              "descripcion": "• Construcción de 20,000 km de vías férreas.\n• Inversión extranjera (petróleo, minería).\n• Estabilidad económica y paz (Paz Porfiriana).",
+              "tono": "exito"
+            },
+            {
+              "titulo": "📉 Lo Malo (Desigualdad)",
+              "descripcion": "• Latifundios: El 1% tenía el 97% de la tierra.\n• Tiendas de Raya (esclavitud por deudas).\n• Cero democracia (Díaz se reelegía siempre).",
+              "tono": "alerta"
+            },
+            {
+              "titulo": "🔥 La Chispa: Entrevista Díaz-Creelman (1908)",
+              "descripcion": "Díaz dijo a un periodista gringo: \"México ya está listo para la democracia, no me reelegiré\". Madero le creyó, pero Díaz mintió y lo encarceló.",
+              "tono": "principal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "etapa-maderista-el-inicio-1910-1913",
+      "titulo": "Etapa Maderista: El Inicio (1910-1913)",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Francisco I. Madero, un hacendado rico pero demócrata, inicia la lucha. Su lema: \"Sufragio Efectivo, No Reelección\"."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "titulo": "📜 Plan de San Luis (5 de Octubre 1910)",
+          "texto": "Madero convoca al pueblo a levantarse en armas el **20 de Noviembre de 1910** a las 6 de la tarde.\nEl desenlace rápido:\n• Pascual Orozco y Pancho Villa toman Ciudad Juárez.\n• Díaz renuncia (Tratados de Ciudad Juárez) y se va a Francia.\n• **Madero gana la presidencia (1911).**\n⚠️ **El Error:** Madero dejó al ejército de Díaz intacto y le dijo a Zapata: \"Espera para tus tierras\". Zapata se enojó y lanzó el **Plan de Ayala** (\"Tierra y Libertad\") contra Madero."
+        }
+      ]
+    },
+    {
+      "id": "la-decena-tragica-y-huerta-el-usurpador",
+      "titulo": "La Decena Trágica y Huerta (El Usurpador)",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La traición más vil de la historia. Febrero de 1913."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "titulo": "💀 Golpe de Estado",
+          "texto": "El general **Victoriano Huerta** (jefe del ejército de Madero) lo traiciona, lo arresta y ordena asesinarlo junto al vicepresidente Pino Suárez.\n\nHuerta toma el poder. Todos los revolucionarios (Villa, Zapata, Carranza, Obregón) se unen para derrocar al \"Usurpador\"."
+        }
+      ]
+    },
+    {
+      "id": "la-guerra-de-facciones-todos-contra-todos-",
+      "titulo": "La Guerra de Facciones: Todos contra Todos (1914-1915)",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Ya no está Díaz, ya no está Huerta. Ahora los ganadores se pelean por la silla."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "🚜 Convencionalistas\n**Líderes:** Zapata (Sur) y Villa (Norte).\n**Buscan:** Reforma agraria inmediata y justicia social.\n**Sede:** Convención de Aguascalientes.\n\n⚖️ Constitucionalistas\n**Líderes:** Carranza y Álvaro Obregón.\n**Buscan:** Legalidad, una Constitución y orden.\n**Ejército:** Mejor organizado.\n\n**Resultado:** Obregón (Constitucionalista) destroza a Villa en la **Batalla de Celaya** (1915). Carranza gana."
+        }
+      ]
+    },
+    {
+      "id": "la-constitucion-de-1917-el-triunfo",
+      "titulo": "La Constitución de 1917 (El Triunfo)",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Venustiano Carranza promulga la ley suprema que nos rige hoy. Fue la primera en el mundo con derechos sociales."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "Artículos Clave (Pregunta de Examen):",
+          "titulo": "📅 5 de Febrero de 1917 (Querétaro)"
+        },
+        {
+          "tipo": "pasos",
+          "lista": [
+            {
+              "titulo": "Art. 3º",
+              "detalle": "Educación Laica, Gratuita y Obligatoria.",
+              "tono": "definicion"
+            },
+            {
+              "titulo": "Art. 27º",
+              "detalle": "La tierra y recursos (petróleo) son de la Nación. (Base del reparto agrario).",
+              "tono": "definicion"
+            },
+            {
+              "titulo": "Art. 123º",
+              "detalle": "Derechos laborales (8 horas, huelga, salario mínimo).",
+              "tono": "definicion"
+            },
+            {
+              "titulo": "Art. 130º",
+              "detalle": "Separación Iglesia-Estado (limitaciones a sacerdotes).",
+              "tono": "definicion"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "el-juego-de-tronos-mexicano-final",
+      "titulo": "El Juego de Tronos Mexicano (Final)",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La revolución se comió a sus hijos. Todos los grandes líderes murieron asesinados."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Zapata (1919):",
+              "descripcion": "",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Carranza (1920):",
+              "descripcion": "",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Villa (1923):",
+              "descripcion": "",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Obregón (1928):",
+              "descripcion": "",
+              "tono": "principal"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

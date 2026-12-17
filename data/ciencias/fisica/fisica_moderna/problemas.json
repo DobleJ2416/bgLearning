@@ -1,0 +1,291 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "cien-fisica-fisica-moderna",
+  "preguntas": [
+    {
+      "id": "cien-fisica-fisica-moderna-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Dilatación del Tiempo",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Un astronauta viaja al espacio a una velocidad muy cercana a la de la luz ($0.99c$) durante lo que él siente que es 1 año. Al regresar a la Tierra, ¿qué encontrará?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Que en la Tierra ha pasado menos de 1 año",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Que en la Tierra han pasado muchos años (quizás décadas)",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Que el tiempo pasó exactamente igual para todos",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Que él ha envejecido más rápido que su hermano gemelo",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Relatividad Especial:**\nCuanto más rápido viajas a través del espacio, más lento viajas a través del tiempo.\nPara el astronauta el reloj avanzó normal (1 año), pero para la Tierra 'estática', ese viaje tomó muchísimo más tiempo. El astronauta es ahora el 'joven'."
+      }
+    },
+    {
+      "id": "cien-fisica-fisica-moderna-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Equivalencia Masa-Energía",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Según la ecuación $E=mc^2$, ¿qué significa si una pequeña cantidad de masa desaparece en una reacción nuclear?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Que la materia se destruyó y se perdió para siempre",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Que se convirtió en una cantidad gigantesca de energía",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Que se convirtió en calor pero muy poco",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Que la masa se evaporó en forma de agua",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "Como $c^2$ es un número enorme ($9 \\times 10^{16}$), multiplicar una masa pequeña ($m$) por ese número resulta en una energía ($E$) brutal.\nEs el principio de las estrellas y las bombas atómicas.",
+        "formula": "E = m \\cdot c^2"
+      }
+    },
+    {
+      "id": "cien-fisica-fisica-moderna-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Efecto Fotoeléctrico",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Estás iluminando un metal con luz roja muy intensa (brillante) y NO salen electrones. Cambias a una luz azul tenue y ¡SÍ salen electrones! ¿Por qué?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Porque la luz azul es más caliente",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Porque la luz azul tiene mayor frecuencia y sus fotones tienen más energía individual",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Porque el metal prefiere el color azul",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Porque la luz roja viaja más lento",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Energía del Fotón:**\nLa energía depende de la **Frecuencia (**$f$**)**, no de la intensidad (brillo).\nEl fotón rojo es débil (baja $f$) y rebota. El fotón azul es fuerte (alta $f$) y logra arrancar el electrón de un golpe.",
+        "formula": "E = h \\cdot f"
+      }
+    },
+    {
+      "id": "cien-fisica-fisica-moderna-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Vida Media",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "El Yodo-131 tiene una vida media de 8 días. Si tienes una muestra de $100 \\text{ gramos}$, ¿cuánto quedará después de 16 días?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "0 gramos",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "50 gramos",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "25 gramos",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "75 gramos",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Paso a paso:**\n1. Inicio: $100 \\text{ g}$.\n2. Pasan 8 días (1 vida media): Queda la mitad $\\to 50 \\text{ g}$.\n3. Pasan otros 8 días (Total 16): Queda la mitad de lo anterior $\\to 25 \\text{ g}$.\nResultado: **25 g**"
+      }
+    },
+    {
+      "id": "cien-fisica-fisica-moderna-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Incertidumbre de Heisenberg",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Intentas medir con precisión absoluta dónde está un electrón. Según Heisenberg, ¿cuál es el costo de lograr esa precisión en la posición?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Pierdes toda la información sobre su velocidad (momento)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "El electrón se detiene",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "El electrón desaparece",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Ganas precisión también en su velocidad",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Principio de Incertidumbre:**\nSon variables conjugadas: si reduces la incertidumbre de posición ($\\Delta x$ baja), la incertidumbre de velocidad ($\\Delta p$) se dispara obligatoriamente. No puedes tener ambas.",
+        "formula": "\\Delta x \\cdot \\Delta p \\geq \\text{constante}"
+      }
+    },
+    {
+      "id": "cien-fisica-fisica-moderna-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Dualidad Onda-Partícula",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué ecuación demuestra que una partícula material (como una pelota o un electrón) tiene una longitud de onda asociada?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "E = mc^2",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "F = ma",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "$\\lambda = h / mv$ (De Broglie)",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "P = VI",
+          "esFormula": true
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Hipótesis de De Broglie:**\nRelaciona la masa y velocidad ($mv$) con una propiedad ondulatoria ($\\lambda$).\nPara objetos grandes (pelotas) la onda es imperceptible. Para objetos diminutos (electrones), la onda es fundamental para entender cómo se mueven."
+      }
+    }
+  ]
+}

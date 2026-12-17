@@ -1,0 +1,116 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "arte-plasticas-teoria-color",
+    "materia": "Artes",
+    "bloque": "Artes Plásticas (Espacio)",
+    "tema": "Teoría del Color y Composición",
+    "niveles": [
+      "secundaria",
+      "prepa"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": []
+  },
+  "secciones": [
+    {
+      "id": "el-circulo-cromatico-modelo-ryb",
+      "titulo": "El Círculo Cromático (Modelo RYB)",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Es la rueda que organiza los colores. Para los pintores, todo nace de tres colores 'padres'."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "🔴 Primarios",
+              "descripcion": "No se pueden crear mezclando otros. Son la base.\n**Rojo, Amarillo y Azul.**",
+              "tono": "alerta"
+            },
+            {
+              "titulo": "🟣 Secundarios",
+              "descripcion": "Nacen de mezclar dos primarios al 50%.\nAmarillo + Azul = **Verde**\nRojo + Amarillo = **Naranja**\nRojo + Azul = **Violeta**",
+              "tono": "definicion"
+            },
+            {
+              "titulo": "Complementarios",
+              "descripcion": "Son los colores opuestos en el círculo. Al ponerlos juntos, vibran y resaltan al máximo.\nEjemplos: Rojo vs. Verde (Navidad), Azul vs. Naranja (Cine de acción), Amarillo vs. Violeta (Lakers).",
+              "tono": "principal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "temperatura-del-color",
+      "titulo": "Temperatura del Color",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Los colores transmiten sensaciones físicas de clima y emoción."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "🔥 Colores Cálidos",
+              "descripcion": "Rojos, Naranjas, Amarillos. Se asocian al fuego, sol y pasión. Visualmente parecen **acercarse** (se ven más grandes).",
+              "tono": "alerta"
+            },
+            {
+              "titulo": "❄️ Colores Fríos",
+              "descripcion": "Azules, Verdes, Violetas. Se asocian al agua, hielo y calma. Visualmente parecen **alejarse** (dar profundidad).",
+              "tono": "principal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "composicion-la-regla-de-los-tercios",
+      "titulo": "Composición: La Regla de los Tercios",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "¿Dónde pongo lo importante en mi dibujo? No siempre es en el centro."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "titulo": "📱 La Cuadrícula Mágica",
+          "texto": "Divide tu imagen en 9 cuadros iguales (como un gato #).\nLos puntos donde se cruzan las líneas son los **Puntos Áureos** o de interés. El ojo humano busca esos puntos naturalmente, no el centro exacto."
+        }
+      ]
+    }
+  ]
+}

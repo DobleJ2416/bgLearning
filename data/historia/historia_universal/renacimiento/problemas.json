@@ -1,0 +1,471 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "hist-historia-uni-renacimiento",
+  "preguntas": [
+    {
+      "id": "hist-historia-uni-renacimiento-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Sistema Feudal",
+      "seccionTeoriaId": "la-edad-media-s-v-xv-el-sistema-feudal",
+      "enunciado": {
+        "texto": "¿Cómo se llamaba el sistema económico, político y social de la Edad Media basado en la propiedad de la tierra y la relación de vasallaje entre señores y siervos?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Capitalismo", "esFormula": false },
+        { "id": "b", "texto": "Feudalismo", "esFormula": false },
+        { "id": "c", "texto": "Esclavismo", "esFormula": false },
+        { "id": "d", "texto": "Socialismo", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "Su nombre deriva del 'feudo', la extensión de tierra que administraba cada señor noble.",
+      "explicacion": {
+        "texto": "El **feudalismo** fue el sistema predominante en la Europa medieval: la principal fuente de riqueza era la tierra (**feudo**), los señores feudales ejercían el poder local y los campesinos o siervos trabajaban la tierra a cambio de protección."
+      }
+    },
+    {
+      "id": "hist-historia-uni-renacimiento-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Fin de la Edad Media (1453)",
+      "seccionTeoriaId": "el-fin-de-la-edad-media-1453-y-1492",
+      "enunciado": {
+        "texto": "¿Qué suceso histórico ocurrido en **1453** marcó el fin de la Edad Media y obligó a los europeos a buscar nuevas rutas comerciales hacia Asia?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "La caída del Imperio Romano de Occidente", "esFormula": false },
+        { "id": "b", "texto": "El descubrimiento de América", "esFormula": false },
+        { "id": "c", "texto": "La caída de Constantinopla (Imperio Romano de Oriente)", "esFormula": false },
+        { "id": "d", "texto": "La invención de la imprenta", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "Esta capital estratégica cayó en poder del Imperio Otomano, bloqueando el paso terrestre tradicional hacia las especias de Oriente.",
+      "explicacion": {
+        "texto": "La **caída de Constantinopla** en 1453 ante los turcos otomanos cerró la ruta terrestre tradicional entre Europa y Asia, impulsando a Portugal y España a buscar rutas marítimas alternas."
+      }
+    },
+    {
+      "id": "hist-historia-uni-renacimiento-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Pensamiento Renacentista",
+      "seccionTeoriaId": "el-renacimiento-el-despertar",
+      "enunciado": {
+        "texto": "¿Cuál es la característica principal del **Humanismo** durante el Renacimiento, en contraposición al pensamiento medieval?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "El teocentrismo (Dios como único centro de explicación).", "esFormula": false },
+        { "id": "b", "texto": "El antropocentrismo (el ser humano y su razón como centro de reflexión).", "esFormula": false },
+        { "id": "c", "texto": "El rechazo total a la cultura clásica de Grecia y Roma.", "esFormula": false },
+        { "id": "d", "texto": "La prohibición del estudio de la anatomía y la ciencia.", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "El prefijo griego 'antropos' significa ser humano.",
+      "explicacion": {
+        "texto": "Frente al teocentrismo medieval, el **Humanismo** renacentista promovió el **antropocentrismo**: revalorizó la dignidad humana, la razón, la ciencia, el arte y el legado clásico de Grecia y Roma."
+      }
+    },
+    {
+      "id": "hist-historia-uni-renacimiento-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Reforma Protestante",
+      "seccionTeoriaId": "la-reforma-protestante-1517",
+      "enunciado": {
+        "texto": "¿Quién inició la **Reforma Protestante** en 1517 al publicar sus **95 Tesis** criticando la venta de indulgencias y la corrupción del clero?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Juan Calvino", "esFormula": false },
+        { "id": "b", "texto": "Enrique VIII", "esFormula": false },
+        { "id": "c", "texto": "Martín Lutero", "esFormula": false },
+        { "id": "d", "texto": "Ignacio de Loyola", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "Fue un monje agustino alemán que tradujo la Biblia al alemán y defendió la salvación por la fe.",
+      "explicacion": {
+        "texto": "**Martín Lutero** inició la Reforma Protestante en Wittenberg (1517) al cuestionar la venta de indulgencias, la autoridad absoluta del Papa y al promover la libre lectura de la Biblia traducida a lenguas locales."
+      }
+    },
+    {
+      "id": "hist-historia-uni-renacimiento-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Teocentrismo Medieval",
+      "seccionTeoriaId": "la-edad-media-s-v-xv-el-sistema-feudal",
+      "enunciado": {
+        "texto": "¿Qué concepto describe la visión del mundo predominante en la Edad Media europea, donde **Dios era el centro** de toda explicación, moral y conocimiento?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Teocentrismo", "esFormula": false },
+        { "id": "b", "texto": "Antropocentrismo", "esFormula": false },
+        { "id": "c", "texto": "Heliocentrismo", "esFormula": false },
+        { "id": "d", "texto": "Mercantilismo", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Proviene del griego 'theos' (Dios).",
+      "explicacion": {
+        "texto": "Durante la Edad Media prevaleció el **teocentrismo**: la Iglesia Católica concentraba el saber y la cultura, y tanto la vida cotidiana como la política y la filosofía se explicaban a partir de la voluntad divina."
+      }
+    },
+    {
+      "id": "hist-historia-uni-renacimiento-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Exploraciones Atlánticas (1492)",
+      "seccionTeoriaId": "el-fin-de-la-edad-media-1453-y-1492",
+      "enunciado": {
+        "texto": "¿Cuál fue el objetivo económico original del viaje financiado por los Reyes Católicos y encabezado por **Cristóbal Colón en 1492**?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Encontrar una nueva ruta marítima hacia las Indias (Asia) navegando hacia el Oeste para comerciar especias y seda.", "esFormula": false },
+        { "id": "b", "texto": "Conquistar el Imperio Otomano desembarcando directamente en Constantinopla.", "esFormula": false },
+        { "id": "c", "texto": "Demostrar que no existía ningún océano al oeste de Europa.", "esFormula": false },
+        { "id": "d", "texto": "Difundir la Reforma Protestante en el continente americano.", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Recuerda la necesidad europea de rodear el bloqueo otomano tras 1453.",
+      "explicacion": {
+        "texto": "Colón partió en 1492 con el propósito de abrir una **ruta marítima hacia Asia navegando hacia el Oeste** para recuperar el comercio de especias; en su trayecto llegó a América, desencadenando la expansión europea global."
+      }
+    },
+    {
+      "id": "hist-historia-uni-renacimiento-007",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Cuna y Artistas del Renacimiento",
+      "seccionTeoriaId": "el-renacimiento-el-despertar",
+      "enunciado": {
+        "texto": "¿En qué región europea nació el **Renacimiento** durante el siglo XV —destacando ciudades comerciales como Florencia— y qué figuras emblemáticas representaron su ideal artístico?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Rusia; representaron el periodo Iván el Terrible y Tolstói.", "esFormula": false },
+        { "id": "b", "texto": "Inglaterra; representaron el periodo James Watt y Adam Smith.", "esFormula": false },
+        { "id": "c", "texto": "Alemania; representaron el periodo Bismarck y Marx.", "esFormula": false },
+        { "id": "d", "texto": "Italia; destacaron genios como Leonardo da Vinci y Miguel Ángel.", "esFormula": false }
+      ],
+      "correcta": "d",
+      "pista": "Piensa en Florencia, los mecenas como los Médici y los autores de la Mona Lisa y la Capilla Sixtina.",
+      "explicacion": {
+        "texto": "El **Renacimiento** surgió en las prósperas ciudades-Estado de **Italia** (especialmente Florencia, Roma y Venecia), impulsado por mecenas y representado por artistas polifacéticos como **Leonardo da Vinci** y **Miguel Ángel**."
+      }
+    },
+    {
+      "id": "hist-historia-uni-renacimiento-008",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Invención de la Imprenta",
+      "seccionTeoriaId": "la-revolucion-tecnologica-la-imprenta",
+      "enunciado": {
+        "texto": "¿Qué inventor alemán desarrolló alrededor de **1440** la **imprenta de tipos móviles**, revolucionando la producción y difusión de libros en Europa?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Galileo Galilei", "esFormula": false },
+        { "id": "b", "texto": "Johannes Gutenberg", "esFormula": false },
+        { "id": "c", "texto": "Nicolás Copérnico", "esFormula": false },
+        { "id": "d", "texto": "Leonardo da Vinci", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "Su primer gran libro impreso fue la famosa Biblia de 42 líneas.",
+      "explicacion": {
+        "texto": "**Johannes Gutenberg** perfeccionó la **imprenta de tipos móviles** metálicos hacia 1440, permitiendo reproducir cientos de copias en poco tiempo y sustituyendo el lento copiado manual de los monasterios."
+      }
+    },
+    {
+      "id": "hist-historia-uni-renacimiento-009",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Sociedad Estamental y Poder Feudal",
+      "seccionTeoriaId": "la-edad-media-s-v-xv-el-sistema-feudal",
+      "enunciado": {
+        "texto": "¿Qué rasgo caracterizaba a la organización política y social durante el auge del **feudalismo** europeo?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "El poder estaba fragmentado entre numerosos señores feudales y la sociedad se dividía en estamentos rígidos (nobleza, clero y siervos/campesinos).", "esFormula": false },
+        { "id": "b", "texto": "Todos los campesinos elegían libremente al rey mediante voto secreto cada cuatro años.", "esFormula": false },
+        { "id": "c", "texto": "Existía total movilidad social basada en grandes fábricas industriales urbanas.", "esFormula": false },
+        { "id": "d", "texto": "La Iglesia carecía de tierras y estaba subordinada a los gremios de artesanos.", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "En el feudalismo el rey tenía autoridad limitada y el nacimiento definía el lugar de cada persona en la pirámide social.",
+      "explicacion": {
+        "texto": "El feudalismo se caracterizó por la **descentralización del poder** (en manos de señores feudales locales) y una **sociedad estamental** con escasa movilidad: nobleza (guerra y tierras), clero (religión y saber) y campesinos/siervos (trabajo agrícola)."
+      }
+    },
+    {
+      "id": "hist-historia-uni-renacimiento-010",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Teoría Heliocéntrica",
+      "seccionTeoriaId": "el-renacimiento-el-despertar",
+      "enunciado": {
+        "texto": "¿Qué planteamiento revolucionario propuso el astrónomo **Nicolás Copérnico** durante el Renacimiento, desafiando la visión medieval geocéntrica?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Que la Tierra es plana y permanece inmóvil en el centro del universo.", "esFormula": false },
+        { "id": "b", "texto": "Que el Sol se encuentra en el centro del sistema y los planetas, incluida la Tierra, giran a su alrededor (teoría heliocéntrica).", "esFormula": false },
+        { "id": "c", "texto": "Que las estrellas son lámparas colgadas alrededor de la Luna.", "esFormula": false },
+        { "id": "d", "texto": "Que la gravedad solo existe en el continente europeo.", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "Recuerda que 'helios' en griego significa Sol.",
+      "explicacion": {
+        "texto": "Con su **teoría heliocéntrica**, **Nicolás Copérnico** desplazó a la Tierra del centro del cosmos y situó al Sol como eje del sistema planetario, inaugurando la Revolución Científica que luego confirmaría Galileo."
+      }
+    },
+    {
+      "id": "hist-historia-uni-renacimiento-011",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Impacto Cultural de la Imprenta",
+      "seccionTeoriaId": "la-revolucion-tecnologica-la-imprenta",
+      "enunciado": {
+        "texto": "¿Cuál fue la principal consecuencia cultural y social de la expansión de la **imprenta** en los siglos XV y XVI?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Aumentó el precio de los libros hasta hacerlos exclusivos de los monasterios.", "esFormula": false },
+        { "id": "b", "texto": "Eliminó por completo el uso de lenguas europeas como el alemán, el italiano y el español.", "esFormula": false },
+        { "id": "c", "texto": "Abarató los libros, multiplicó el acceso al conocimiento fuera del clero y aceleró la difusión del Humanismo y la ciencia.", "esFormula": false },
+        { "id": "d", "texto": "Prohibió la publicación de mapas y tratados de astronomía.", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "Piensa en lo que ocurrió cuando el conocimiento dejó de depender de manuscritos lentos y carísimos.",
+      "explicacion": {
+        "texto": "La imprenta **democratizó el saber**: redujo drásticamente el costo y el tiempo de producción de libros, rompió el monopolio intelectual medieval y permitió que las ideas humanistas y científicas circularan por toda Europa."
+      }
+    },
+    {
+      "id": "hist-historia-uni-renacimiento-012",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Expansión del Protestantismo",
+      "seccionTeoriaId": "la-reforma-protestante-1517",
+      "enunciado": {
+        "texto": "Además del luteranismo en Alemania, ¿qué otras dos grandes ramas cristianas surgieron durante la **Reforma del siglo XVI** encabezadas respectivamente por **Juan Calvino** y el rey **Enrique VIII**?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "El islamismo y el budismo", "esFormula": false },
+        { "id": "b", "texto": "La Iglesia ortodoxa griega y el judaísmo", "esFormula": false },
+        { "id": "c", "texto": "El feudalismo y el humanismo", "esFormula": false },
+        { "id": "d", "texto": "El calvinismo (Suiza) y el anglicanismo (Inglaterra)", "esFormula": false }
+      ],
+      "correcta": "d",
+      "pista": "Una llevó el apellido del reformador francés establecido en Ginebra y la otra se convirtió en la Iglesia nacional de Inglaterra.",
+      "explicacion": {
+        "texto": "La Reforma fracturó la unidad religiosa de Europa occidental dando origen al **luteranismo** (Lutero), el **calvinismo** (Juan Calvino, basado en la doctrina de la predestinación) y el **anglicanismo** (Enrique VIII, que se separó de Roma y se proclamó jefe de la Iglesia de Inglaterra)."
+      }
+    },
+    {
+      "id": "hist-historia-uni-renacimiento-013",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Transformación Económica de la Edad Moderna",
+      "seccionTeoriaId": "el-fin-de-la-edad-media-1453-y-1492",
+      "enunciado": {
+        "texto": "¿Qué transformación geoeconómica fundamental provocaron en conjunto la caída de Constantinopla (1453) y la llegada europea a América (1492)?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "El eje del comercio mundial se desplazó del Mar Mediterráneo al Océano Atlántico, impulsando el mercantilismo y el ascenso de monarquías nacionales.", "esFormula": false },
+        { "id": "b", "texto": "Europa abandonó el comercio marítimo para volver a una economía feudal cerrada.", "esFormula": false },
+        { "id": "c", "texto": "El Imperio Romano de Occidente recuperó el control de toda América.", "esFormula": false },
+        { "id": "d", "texto": "Las ciudades italianas monopolizaron para siempre el comercio con América y Asia.", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Observa qué océano se convirtió en la nueva autopista comercial del mundo entre Europa, América y África.",
+      "explicacion": {
+        "texto": "El cierre de las rutas mediterráneas y la apertura de las rutas oceánicas desplazaron el centro económico hacia el **Océano Atlántico** (España, Portugal, luego Inglaterra y Francia), fortaleciendo a la **burguesía comercial**, el **mercantilismo** y las **monarquías nacionales**."
+      }
+    },
+    {
+      "id": "hist-historia-uni-renacimiento-014",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Imprenta y Reforma Protestante",
+      "seccionTeoriaId": "la-revolucion-tecnologica-la-imprenta",
+      "enunciado": {
+        "texto": "¿Por qué los historiadores señalan que la **imprenta de tipos móviles** fue un factor decisivo para el éxito de la **Reforma Protestante** en comparación con movimientos críticos anteriores de la Edad Media?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Porque Gutenberg financió personalmente el ejército de Martín Lutero.", "esFormula": false },
+        { "id": "b", "texto": "Porque permitió reproducir y difundir masivamente en pocos días las 95 Tesis, folletos críticos y Biblias en lenguas vernáculas, volviendo imposible su censura total.", "esFormula": false },
+        { "id": "c", "texto": "Porque la imprenta solo funcionaba en territorio alemán y estaba prohibida en Italia.", "esFormula": false },
+        { "id": "d", "texto": "Porque sustituyó la enseñanza oral en las iglesias por clases obligatorias de latín.", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "Piensa en la velocidad a la que viajaron los textos de Lutero en alemán frente a la censura eclesiástica.",
+      "explicacion": {
+        "texto": "Gracias a la **imprenta**, las 95 Tesis, los panfletos reformistas y la Biblia traducida a **lenguas vernáculas** (alemán, inglés, francés) se multiplicaron por miles en cuestión de semanas, escapando al control censurador de Roma."
+      }
+    },
+    {
+      "id": "hist-historia-uni-renacimiento-015",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Contrarreforma Católica",
+      "seccionTeoriaId": "la-reforma-protestante-1517",
+      "enunciado": {
+        "texto": "Ante el avance del protestantismo, la Iglesia Católica impulsó la **Contrarreforma** en el siglo XVI. ¿Qué dos pilares institucionales caracterizaron esta respuesta?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "La aprobación de las 95 Tesis de Lutero y la abolición del papado.", "esFormula": false },
+        { "id": "b", "texto": "La alianza militar con el Imperio Otomano y el cierre de todas las universidades.", "esFormula": false },
+        { "id": "c", "texto": "La adopción del anglicanismo en España y la prohibición del arte barroco.", "esFormula": false },
+        { "id": "d", "texto": "El Concilio de Trento (reafirmación doctrinal y disciplina del clero) y la labor educativa y misionera de la Compañía de Jesús (fundada por Ignacio de Loyola).", "esFormula": false }
+      ],
+      "correcta": "d",
+      "pista": "Recuerda el concilio que reorganizó la doctrina católica y la orden religiosa de los jesuitas.",
+      "explicacion": {
+        "texto": "La **Contrarreforma** se articuló en el **Concilio de Trento** (1545-1563), que reafirmó la autoridad papal y corrigió abusos internos, apoyándose en la **Compañía de Jesús (jesuitas)** fundada por **Ignacio de Loyola** para defender la fe mediante educación y misiones."
+      }
+    }
+  ]
+}

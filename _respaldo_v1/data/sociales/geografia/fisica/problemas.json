@@ -1,0 +1,58 @@
+[
+  {
+    "id": "geo-fis-01",
+    "nivel": "básico",
+    "tema": "Tectónica de Placas",
+    "pregunta": "¿Qué tipo de movimiento de placas tectónicas ocurre cuando dos placas chocan de frente y una se mete debajo de la otra (subducción), originando sismos fuertes y volcanes?",
+    "opciones": [
+      "Divergente",
+      "Transformante",
+      "Convergente",
+      "Deslizante"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #C0392B; padding-left:10px; background:rgba(192, 57, 43, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#C0392B; font-weight:bold; margin-bottom:5px;'>💥 Pista: Choque</div><div style='font-size:0.9em;'>El movimiento <b>Convergente</b> es el choque destructivo. Al meterse una placa bajo la otra (subducción), la roca se funde y sale como volcán o se rompe causando terremotos.</div></div></div>"
+  },
+  {
+    "id": "geo-fis-02",
+    "nivel": "básico",
+    "tema": "Sismicidad en México",
+    "pregunta": "¿Cuál es la placa tectónica oceánica que, al subducirse bajo la Placa Norteamericana, provoca la mayor actividad sísmica y volcánica en el centro y sur de México?",
+    "opciones": [
+      "Placa del Caribe",
+      "Placa de Cocos",
+      "Placa de Nazca",
+      "Placa del Pacífico"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #E67E22; padding-left:10px; background:rgba(230, 126, 34, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#D35400; font-weight:bold; margin-bottom:5px;'>🇲🇽 Pista: Costa del Pacífico Sur</div><div style='font-size:0.9em;'>La <b>Placa de Cocos</b> es la \"villana\" de los sismos en México. Empuja desde el Océano Pacífico contra la costa de Oaxaca, Guerrero y Michoacán.</div></div></div>"
+  },
+  {
+    "id": "geo-fis-03",
+    "nivel": "intermedio",
+    "tema": "Capas de la Tierra",
+    "pregunta": "¿Cuál es la capa más superficial y sólida de la Tierra, que se encuentra fragmentada en placas tectónicas?",
+    "opciones": [
+      "Núcleo interno",
+      "Astenósfera",
+      "Litósfera (Corteza)",
+      "Manto inferior"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #7F8C8D; padding-left:10px; background:rgba(127, 140, 141, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#2C3E50; font-weight:bold; margin-bottom:5px;'>🌍 Pista: Piedra (Litos)</div><div style='font-size:0.9em;'>La <b>Litósfera</b> (del griego <i>litos</i> = piedra) es la capa de roca rígida externa. Es donde vivimos y lo que se mueve durante un temblor.</div></div></div>"
+  },
+  {
+    "id": "geo-fis-04",
+    "nivel": "avanzado",
+    "tema": "Clima vs Tiempo",
+    "pregunta": "Si decimos: \"El promedio de temperatura en Tabasco en los últimos 40 años es de 30°C\", ¿a qué concepto nos referimos?",
+    "opciones": [
+      "Estado del tiempo",
+      "Clima",
+      "Fenómeno meteorológico",
+      "Atmósfera"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-practice'><div style='border-left:4px solid #27AE60; padding-left:10px; background:rgba(46, 204, 113, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#27AE60; font-weight:bold; margin-bottom:5px;'>📅 Pista: Largo Plazo</div><div style='font-size:0.9em;'>Al hablar de un promedio de muchos años (más de 30), nos referimos al <b>Clima</b>. El \"Estado del tiempo\" es lo que pasa hoy o mañana (ej: \"mañana lloverá\").</div></div></div>"
+  }
+]

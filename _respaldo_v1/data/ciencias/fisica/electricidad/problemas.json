@@ -1,0 +1,86 @@
+[
+  {
+    "id": "fis-elec-01",
+    "nivel": "básico",
+    "tema": "Ley de Coulomb",
+    "pregunta": "Dos cargas se atraen con una fuerza de $100 \\text{ N}$. Si duplicamos la distancia que las separa, ¿cuál será la nueva fuerza?",
+    "opciones": [
+      "200 N",
+      "50 N",
+      "25 N",
+      "100 N (No cambia)"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-practice'><b style='color:#3498DB;'>Ley del Inverso Cuadrado:</b><br>La distancia ($r$) está al cuadrado y abajo en la fórmula ($F \\propto 1/r^2$).<br>Si la distancia es **Doble** ($2$), la fuerza se divide entre **Cuatro** ($2^2 = 4$).<br>$$ 100 / 4 = 25 \\text{ N} $$</div>"
+  },
+  {
+    "id": "fis-elec-02",
+    "nivel": "básico",
+    "tema": "Corriente Eléctrica",
+    "pregunta": "Por un cable pasan $20 \\text{ Coulombs}$ de carga en $4 \\text{ segundos}$. ¿Cuál es la intensidad de la corriente?",
+    "opciones": [
+      "80 Amperes",
+      "5 Amperes",
+      "0.2 Amperes",
+      "16 Amperes"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-practice'><div style='text-align:center; margin-bottom:8px;'><b>Fórmula:</b> $$ I = \\frac{q}{t} $$</div>Dividimos carga entre tiempo:<br>$$ I = \\frac{20}{4} $$<br><div style='border-top:1px solid rgba(150,150,150,0.3); padding-top:5px; margin-top:5px;'> Resultado: <b style='color:#2ECC71; font-size:1.1em;'>5 A</b></div></div>"
+  },
+  {
+    "id": "fis-elec-03",
+    "nivel": "intermedio",
+    "tema": "Ley de Ohm",
+    "pregunta": "Un foco tiene una resistencia de $50 \\, \\Omega$ y se conecta a $120 \\text{ V}$. ¿Cuánta corriente circula por él?",
+    "opciones": [
+      "2.4 A",
+      "6000 A",
+      "0.41 A",
+      "12 A"
+    ],
+    "correcta": 0,
+    "explicacion": "<div class='example-card is-practice'><div style='text-align:center; margin-bottom:8px;'><b>Fórmula:</b> $$ I = \\frac{V}{R} $$</div>Despejamos la corriente de la Ley de Ohm:<br>$$ I = \\frac{120}{50} $$<br><div style='border-top:1px solid rgba(150,150,150,0.3); padding-top:5px; margin-top:5px;'> Resultado: <b style='color:#2ECC71; font-size:1.1em;'>2.4 A</b></div></div>"
+  },
+  {
+    "id": "fis-elec-04",
+    "nivel": "intermedio",
+    "tema": "Resistividad",
+    "pregunta": "Tienes dos cables del mismo material y grosor, pero el Cable A es el doble de largo que el Cable B. ¿Cuál tiene más resistencia?",
+    "opciones": [
+      "El Cable B",
+      "El Cable A",
+      "Tienen la misma resistencia",
+      "Depende del voltaje"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><b style='color:#3498DB;'>Concepto:</b><br>La resistencia aumenta con la longitud ($R \\propto L$).<br>Es como un pasillo: mientras más largo sea, más cansado es cruzarlo. Por lo tanto, el cable más largo (A) opone más resistencia.</div>"
+  },
+  {
+    "id": "fis-elec-05",
+    "nivel": "avanzado",
+    "tema": "Circuito en Serie",
+    "pregunta": "En un circuito en serie hay tres resistencias: $10 \\, \\Omega$, $20 \\, \\Omega$ y $30 \\, \\Omega$. Si el voltaje total es $120 \\text{ V}$, ¿cuál es la corriente total?",
+    "opciones": [
+      "2 A",
+      "6 A",
+      "0.5 A",
+      "12 A"
+    ],
+    "correcta": 0,
+    "explicacion": "<div class='example-card is-practice'>1. <b>Resistencia Total ($R_T$):</b> En serie se suman.<br>$$ 10 + 20 + 30 = 60 \\, \\Omega $$<br>2. <b>Ley de Ohm:</b> $$ I = V / R_T $$<br>$$ I = 120 / 60 $$<br><div style='border-top:1px solid rgba(150,150,150,0.3); padding-top:5px; margin-top:5px;'> Resultado: <b style='color:#2ECC71; font-size:1.1em;'>2 A</b></div></div>"
+  },
+  {
+    "id": "fis-elec-06",
+    "nivel": "avanzado",
+    "tema": "Concepto de Paralelo",
+    "pregunta": "En tu casa, si apagas la luz de la sala, la luz de la cocina NO se apaga. ¿Esto demuestra que están conectadas en...?",
+    "opciones": [
+      "Serie",
+      "Paralelo",
+      "Mixto",
+      "Cortocircuito"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><b style='color:#3498DB;'>Conexión en Paralelo:</b><br>Cada aparato tiene su propio camino directo a la fuente de energía. Cortar el flujo en un camino (apagar un foco) no afecta a los demás.<br><br><b style='color:#E74C3C;'>En Serie:</b> Si quitas uno, se abre el circuito y se apaga todo.</div>"
+  }
+]

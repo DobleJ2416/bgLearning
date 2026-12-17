@@ -1,0 +1,184 @@
+[
+  {
+    "id": "geo-135-01",
+    "nivel": "básico",
+    "tema": "Diferencia Círculo/Circunferencia",
+    "pregunta": "¿Cuál es la diferencia entre circunferencia y círculo?",
+    "opciones": [
+      "Circunferencia es el borde (línea) y Círculo es el relleno (superficie)",
+      "Son lo mismo",
+      "Circunferencia es el área y Círculo el perímetro",
+      "El círculo es redondo y la circunferencia ovalada"
+    ],
+    "correcta": 0,
+    "explicacion": "<b>Circunferencia</b> es el perímetro (la línea curva $\\mathbf{\\textcolor{#4A90E2}{\\text{Azul}}}$ exterior). <b>Círculo</b> es la superficie contenida dentro (el área $\\mathbf{\\textcolor{#2ECC71}{\\text{Verde}}}$)."
+  },
+  {
+    "id": "geo-135-02",
+    "nivel": "básico",
+    "tema": "Elementos (Cuerda)",
+    "pregunta": "Es el segmento que une dos puntos de la circunferencia SIN pasar necesariamente por el centro:",
+    "opciones": [
+      "Cuerda",
+      "Diámetro",
+      "Radio",
+      "Tangente"
+    ],
+    "correcta": 0,
+    "explicacion": "La $\\mathbf{\\textcolor{#E67E22}{\\text{Cuerda}}}$ une dos puntos cualesquiera. Si esa cuerda pasa por el centro, se llama 'Diámetro' (la cuerda mayor)."
+  },
+  {
+    "id": "geo-135-03",
+    "nivel": "intermedio",
+    "tema": "Elementos (Tangente)",
+    "pregunta": "¿Cómo se llama la recta que toca a la circunferencia en UN solo punto y es perpendicular al radio?",
+    "opciones": [
+      "Tangente",
+      "Secante",
+      "Cuerda",
+      "Radio"
+    ],
+    "correcta": 0,
+    "explicacion": "La <b>Tangente</b> toca 'rozando' en un solo punto exterior. La Secante la corta en dos puntos (la atraviesa)."
+  },
+  {
+    "id": "geo-135-04",
+    "nivel": "avanzado",
+    "tema": "Propiedad de la Tangente",
+    "pregunta": "¿Qué ángulo forma siempre el radio con la recta tangente en el punto de contacto?",
+    "opciones": [
+      "90° (Perpendicular)",
+      "45°",
+      "180°",
+      "0°"
+    ],
+    "correcta": 0,
+    "explicacion": "Es una propiedad fundamental: El radio es siempre perpendicular ($\\mathbf{\\textcolor{#4A90E2}{90^\\circ}}$) a la tangente en el punto de tangencia."
+  },
+  {
+    "id": "geo-135-05",
+    "nivel": "intermedio",
+    "tema": "Longitud de Circunferencia",
+    "pregunta": "¿Cuál es el perímetro (longitud) de una circunferencia de radio 4?",
+    "opciones": [
+      "8π",
+      "16π",
+      "4π",
+      "2π"
+    ],
+    "correcta": 0,
+    "explicacion": "Fórmula: $C = 2 \\cdot \\pi \\cdot r$. $$ C = 2 \\cdot \\pi \\cdot 4 = \\mathbf{\\textcolor{#4A90E2}{8\\pi}} $$"
+  },
+  {
+    "id": "geo-135-06",
+    "nivel": "básico",
+    "tema": "Cálculo de Área",
+    "pregunta": "Calcula el área de un círculo cuyo diámetro es 10 cm.",
+    "opciones": [
+      "25π cm²",
+      "100π cm²",
+      "10π cm²",
+      "50π cm²"
+    ],
+    "correcta": 0,
+    "explicacion": "Ojo con la trampa: Si el diámetro es 10, el radio es $\\mathbf{\\textcolor{#2ECC71}{5}}$. $$ \\text{Área} = \\pi \\cdot r^2 = \\pi \\cdot 5^2 = \\mathbf{\\textcolor{#2ECC71}{25\\pi}} $$"
+  },
+  {
+    "id": "geo-135-07",
+    "nivel": "avanzado",
+    "tema": "Ángulo Central",
+    "pregunta": "Si un ángulo central subtiende un arco de $60^\\circ$, ¿cuánto mide dicho ángulo?",
+    "opciones": [
+      "60°",
+      "30°",
+      "120°",
+      "90°"
+    ],
+    "correcta": 0,
+    "explicacion": "El ángulo central mide <b>EXACTAMENTE</b> lo mismo que el arco que abarca. Si el arco es $60^\\circ$, el ángulo es $\\mathbf{\\textcolor{4A90E2}{60^\\circ}}$."
+  },
+  {
+    "id": "geo-135-08",
+    "nivel": "avanzado",
+    "tema": "Ángulo Inscrito",
+    "pregunta": "Un ángulo inscrito tiene su vértice en la circunferencia y abarca un arco de $100^\\circ$. ¿Cuánto mide el ángulo?",
+    "opciones": [
+      "50°",
+      "100°",
+      "200°",
+      "25°"
+    ],
+    "correcta": 0,
+    "explicacion": "El ángulo inscrito mide la <b>MITAD</b> del arco que abarca. $$ \\frac{100^\\circ}{2} = \\mathbf{\\textcolor{#E74C3C}{50^\\circ}} $$"
+  },
+  {
+    "id": "geo-135-09",
+    "nivel": "intermedio",
+    "tema": "Ángulo Semi-inscrito",
+    "pregunta": "El ángulo formado por una tangente y una cuerda (con vértice en el punto de tangencia) mide:",
+    "opciones": [
+      "La mitad del arco interceptado",
+      "Igual al arco",
+      "El doble del arco",
+      "Siempre 90°"
+    ],
+    "correcta": 0,
+    "explicacion": "Se comporta igual que el inscrito: mide la <b>MITAD</b> del arco que queda atrapado entre la cuerda y la tangente."
+  },
+  {
+    "id": "geo-135-10",
+    "nivel": "avanzado",
+    "tema": "Ángulo Interior (Cruce de Cuerdas)",
+    "pregunta": "Dos cuerdas se cruzan DENTRO de un círculo formando un ángulo 'x'. Si los arcos que interceptan miden $40^\\circ$ y $80^\\circ$, ¿cuánto mide 'x'?",
+    "opciones": [
+      "60°",
+      "120°",
+      "40°",
+      "20°"
+    ],
+    "correcta": 0,
+    "explicacion": "El ángulo interior es el PROMEDIO de los arcos (semisuma): $$ \\frac{80 + 40}{2} = \\frac{120}{2} = \\mathbf{\\textcolor{#2ECC71}{60^\\circ}} $$"
+  },
+  {
+    "id": "geo-135-11",
+    "nivel": "avanzado",
+    "tema": "Ángulo Exterior (Secantes)",
+    "pregunta": "Dos secantes se cortan FUERA del círculo formando un ángulo 'x'. Si el arco mayor mide $100^\\circ$ y el menor $20^\\circ$, ¿cuánto mide el ángulo?",
+    "opciones": [
+      "40°",
+      "60°",
+      "80°",
+      "120°"
+    ],
+    "correcta": 0,
+    "explicacion": "El ángulo exterior es la SEMIDIFERENCIA (resta entre 2): $$ \\frac{\\mathbf{\\textcolor{#4A90E2}{100}} - \\mathbf{\\textcolor{#E74C3C}{20}}}{2} = \\frac{80}{2} = \\mathbf{\\textcolor{#2ECC71}{40^\\circ}} $$"
+  },
+  {
+    "id": "geo-135-12",
+    "nivel": "avanzado",
+    "tema": "Sector Circular (Rebanada)",
+    "pregunta": "¿Cuál es el área de un sector circular de $90^\\circ$ en un círculo de radio 2?",
+    "opciones": [
+      "π",
+      "4π",
+      "2π",
+      "π/2"
+    ],
+    "correcta": 0,
+    "explicacion": "Área total = $\\pi(2)^2 = 4\\pi$. Como $90^\\circ$ es la cuarta parte de una vuelta ($360^\\circ$), dividimos entre 4: $$ \\frac{4\\pi}{4} = \\mathbf{\\textcolor{#2ECC71}{\\pi}} $$"
+  },
+  {
+    "id": "geo-135-13",
+    "nivel": "intermedio",
+    "tema": "Corona Circular (Anillo)",
+    "pregunta": "Calcula el área de la corona circular (anillo) formada por dos círculos concéntricos de radios $R=5$ y $r=3$.",
+    "opciones": [
+      "16π",
+      "25π",
+      "9π",
+      "34π"
+    ],
+    "correcta": 0,
+    "explicacion": "Restamos el área grande menos la chica: $$ \\pi(R^2 - r^2) \\to \\pi(25 - 9) = \\mathbf{\\textcolor{#2ECC71}{16\\pi}} $$"
+  }
+]

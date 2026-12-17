@@ -1,0 +1,58 @@
+[
+  {
+    "id": "univ-entre-01",
+    "nivel": "básico",
+    "tema": "Crack del 29",
+    "pregunta": "¿Qué evento económico ocurrido en octubre de 1929 en Nueva York provocó una crisis mundial conocida como la Gran Depresión?",
+    "opciones": [
+      "La caída del Muro de Berlín",
+      "La caída de la Bolsa de Valores (Jueves Negro)",
+      "La devaluación del euro",
+      "El embargo petrolero"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #3498DB; padding-left:10px; background:rgba(52, 152, 219, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#2980B9; font-weight:bold; margin-bottom:5px;'>📉 Pista: Wall Street</div><div style='font-size:0.9em;'>El colapso financiero en EE.UU. (Jueves Negro) arrastró a la economía mundial, causando desempleo masivo y pobreza, lo que facilitó el ascenso de dictadores en Europa.</div></div></div>"
+  },
+  {
+    "id": "univ-entre-02",
+    "nivel": "básico",
+    "tema": "Revolución Rusa",
+    "pregunta": "¿Quién fue el líder de los Bolcheviques que encabezó la Revolución Rusa en 1917 y fundó la Unión Soviética (URSS)?",
+    "opciones": [
+      "Iósif Stalin",
+      "Vladimir Lenin",
+      "Karl Marx",
+      "Zar Nicolás II"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #C0392B; padding-left:10px; background:rgba(192, 57, 43, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#C0392B; font-weight:bold; margin-bottom:5px;'>☭ Pista: El Padre de la Revolución</div><div style='font-size:0.9em;'><b>Vladimir Lenin</b> lideró el levantamiento que derrocó al Zar y estableció el primer gobierno socialista del mundo, basado en las ideas de Karl Marx.</div></div></div>"
+  },
+  {
+    "id": "univ-entre-03",
+    "nivel": "intermedio",
+    "tema": "Nazismo",
+    "pregunta": "¿Qué factor fue determinante para que Adolf Hitler y el partido Nazi llegaran al poder en Alemania en 1933?",
+    "opciones": [
+      "La invasión de Polonia",
+      "El apoyo de Estados Unidos",
+      "El resentimiento por el Tratado de Versalles y la crisis económica",
+      "La alianza con la URSS"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #2C3E50; padding-left:10px; background:rgba(44, 62, 80, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#2C3E50; font-weight:bold; margin-bottom:5px;'>🇩🇪 Pista: Orgullo Herido</div><div style='font-size:0.9em;'>Alemania estaba humillada por perder la guerra (Versalles) y arruinada por la crisis. Hitler prometió restaurar la grandeza alemana y dar trabajo, ganándose el apoyo desesperado de la gente.</div></div></div>"
+  },
+  {
+    "id": "univ-entre-04",
+    "nivel": "intermedio",
+    "tema": "Recuperación Económica",
+    "pregunta": "¿Cómo se llamó el programa económico implementado por el presidente Franklin D. Roosevelt para sacar a Estados Unidos de la Gran Depresión?",
+    "opciones": [
+      "Plan Marshall",
+      "New Deal (Nuevo Trato)",
+      "Perestroika",
+      "Doctrina Monroe"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #27AE60; padding-left:10px; background:rgba(46, 204, 113, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#27AE60; font-weight:bold; margin-bottom:5px;'>🏗️ Pista: Estado Constructor</div><div style='font-size:0.9em;'>El <b>New Deal</b> consistió en que el Estado interviniera en la economía creando obras públicas y dando subsidios para generar empleo y reactivar el consumo.</div></div></div>"
+  }
+]

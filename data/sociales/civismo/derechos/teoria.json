@@ -1,0 +1,228 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "soci-civismo-derechos",
+    "materia": "Ciencias Sociales",
+    "bloque": "Civismo y Ética",
+    "tema": "Derechos Humanos y Constitución",
+    "niveles": [
+      "secundaria",
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": [
+      "derechos-humanos",
+      "constitucion",
+      "garantias-individuales",
+      "cndh",
+      "amparo"
+    ]
+  },
+  "secciones": [
+    {
+      "id": "que-son-los-derechos-humanos",
+      "titulo": "¿Qué son los Derechos Humanos?",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Los **Derechos Humanos** son prerrogativas inherentes a la dignidad de toda persona por el simple hecho de ser humana. No los concede el gobierno como un favor; el Estado está obligado a **reconocerlos, respetarlos, protegerlos y garantizarlos**."
+        },
+        {
+          "tipo": "pasos",
+          "titulo": "Características fundamentales",
+          "lista": [
+            {
+              "titulo": "Universales",
+              "detalle": "Pertenecen a todas las personas por igual, sin distinción de nacionalidad, género, etnia, edad o religión.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Inalienables",
+              "detalle": "Nadie te los puede arrebatar ni tú puedes venderlos o renunciar a ellos (un contrato para aceptar la esclavitud es nulo).",
+              "tono": "alerta"
+            },
+            {
+              "titulo": "Indivisibles e Interdependientes",
+              "detalle": "Todos tienen igual jerarquía y están conectados entre sí: privar a una comunidad de agua o salud vulnera a la vez su derecho a la vida y a la educación.",
+              "tono": "exito"
+            }
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "titulo": "Generaciones de los Derechos Humanos",
+          "columnas": [
+            "Generación",
+            "Enfoque principal",
+            "Ejemplos clave"
+          ],
+          "filas": [
+            [
+              "**Primera** (Civiles y Políticos)",
+              "Libertad individual y participación ciudadana",
+              "Vida, libertad de expresión, voto y debido proceso."
+            ],
+            [
+              "**Segunda** (Económicos, Sociales y Culturales)",
+              "Igualdad material y condiciones dignas de vida (pioneros en la Constitución mexicana de 1917)",
+              "Salud, educación, trabajo digno y vivienda."
+            ],
+            [
+              "**Tercera** (Solidaridad y Pueblos)",
+              "Bienestar colectivo y cooperación internacional",
+              "Paz, medio ambiente sano y autodeterminación de los pueblos."
+            ]
+          ]
+        },
+        {
+          "tipo": "destacado",
+          "variante": "truco",
+          "titulo": "Reforma de 2011 y Principio Pro Persona (Art. 1°)",
+          "texto": "Desde la reforma constitucional de 2011, el Artículo 1° integra los tratados internacionales de Derechos Humanos y ordena el principio **pro persona**: cuando existan dos normas o interpretaciones posibles, toda autoridad debe elegir la que brinde la **protección más amplia** a la persona."
+        }
+      ],
+      "puntosClave": [
+        "Los Derechos Humanos son **universales** (para todos), **inalienables** (irrenunciables), **indivisibles** e **interdependientes**.",
+        "Los derechos de **Segunda Generación** (salud, educación y trabajo digno) buscan la igualdad material y tienen origen histórico en la Constitución de 1917.",
+        "El principio **pro persona** (Art. 1°) obliga a aplicar siempre la norma o interpretación más favorable para la persona."
+      ]
+    },
+    {
+      "id": "las-garantias-individuales-parte-dogmatica",
+      "titulo": "Derechos Constitucionales y Garantías (Parte Dogmática)",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La **Parte Dogmática** de la Constitución mexicana comprende del **Artículo 1 al 29** (mientras que la Parte Orgánica va del 30 al 136). Tradicionalmente sus garantías se agrupan en cuatro grandes bloques:"
+        },
+        {
+          "tipo": "comparacion",
+          "titulo": "Los 4 grupos de garantías constitucionales",
+          "items": [
+            {
+              "titulo": "🟰 Igualdad (Art. 1, 2 y 4)",
+              "descripcion": "Prohíbe la esclavitud y toda forma de discriminación (Art. 1), reconoce la composición pluricultural y los derechos de los pueblos indígenas (Art. 2) y establece la igualdad jurídica entre mujer y hombre (Art. 4).",
+              "tono": "exito"
+            },
+            {
+              "titulo": "🕊️ Libertad (Art. 5, 6, 7 y 24)",
+              "descripcion": "Protege la autonomía personal: libre elección de profesión u oficio (Art. 5), libertad de expresión (Art. 6), libertad de imprenta (Art. 7) y libertad de convicciones éticas y culto religioso (Art. 24).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "🏠 Propiedad (Art. 27)",
+              "descripcion": "Establece que las tierras y aguas pertenecen originariamente a la **Nación**, la cual puede transmitir su dominio a particulares creando la **propiedad privada**, además de reconocer la propiedad pública y social (**ejidal y comunal**).",
+              "tono": "definicion"
+            },
+            {
+              "titulo": "⚖️ Seguridad Jurídica (Art. 14 y 16)",
+              "descripcion": "Pone límites estrictos a las autoridades para evitar abusos en procesos legales, detenciones o intromisiones en tu domicilio.",
+              "tono": "alerta"
+            }
+          ]
+        },
+        {
+          "tipo": "destacado",
+          "variante": "advertencia",
+          "titulo": "Claves de examen: Artículo 14 vs. Artículo 16",
+          "texto": "• **Artículo 14 (Irretroactividad y debido proceso):** Ninguna ley puede aplicarse **retroactivamente en perjuicio** de una persona (si hoy sube la pena de un delito, no aplica a hechos de hace años), y nadie puede ser privado de su libertad o bienes sin juicio previo.\n• **Artículo 16 (Principio de legalidad):** Nadie puede ser molestado en su persona, domicilio o posesiones sin un **mandamiento escrito**, fundado y motivado de autoridad competente (para cateos, expedido por un **juez**)."
+        }
+      ],
+      "puntosClave": [
+        "La **Parte Dogmática** abarca los **Artículos 1 al 29** y se divide en garantías de **igualdad, libertad, propiedad y seguridad jurídica**.",
+        "El **Art. 27** otorga la propiedad originaria de tierras y aguas a la **Nación** y reconoce las modalidades privada, pública y ejidal/comunal.",
+        "El **Art. 14** prohíbe la retroactividad en perjuicio y el **Art. 16** exige **mandamiento escrito** de autoridad competente (y orden judicial de cateo)."
+      ]
+    },
+    {
+      "id": "la-defensa-cndh",
+      "titulo": "Mecanismos de Defensa: CNDH vs. Juicio de Amparo",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Cuando una autoridad vulnera tus Derechos Humanos, el sistema jurídico mexicano ofrece dos vías principales de defensa: la **no jurisdiccional** (CNDH) y la **jurisdiccional** (Juicio de Amparo)."
+        },
+        {
+          "tipo": "comparacion",
+          "titulo": "Dos caminos para defender tus derechos",
+          "items": [
+            {
+              "titulo": "🛡️ CNDH (Vía no jurisdiccional)",
+              "descripcion": "Es un organismo constitucional **autónomo** (independiente del Poder Ejecutivo) que recibe quejas e investiga actos u omisiones administrativas de **autoridades federales**.\nEmite **Recomendaciones públicas** (no vinculantes): no puede meter a nadie a la cárcel, destituir funcionarios ni modificar leyes, pero obliga a la autoridad que las rechace a explicar públicamente sus motivos.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "⚖️ Juicio de Amparo (Vía jurisdiccional)",
+              "descripcion": "Previsto en los **Artículos 103 y 107**, se tramita ante jueces y tribunales del **Poder Judicial de la Federación**.\nSu resolución es una **sentencia obligatoria** (vinculante) que suspende o anula el acto o norma inconstitucional para restituir al afectado en el goce de sus derechos.",
+              "tono": "exito"
+            }
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "titulo": "¿Cuándo procede una queja ante la CNDH?",
+          "columnas": [
+            "Situación",
+            "¿Atiende la CNDH?",
+            "Razón"
+          ],
+          "filas": [
+            [
+              "Un hospital público federal niega atención médica por discriminación",
+              "**Sí procede**",
+              "Es una omisión o abuso administrativo de una autoridad federal."
+            ],
+            [
+              "Un vecino no paga un préstamo o dos empresas disputan una marca",
+              "**No procede**",
+              "Son conflictos entre particulares (vía civil o mercantil)."
+            ],
+            [
+              "Un partido político impugna el conteo de votos",
+              "**No procede**",
+              "Los asuntos electorales corresponden a las autoridades y tribunales electorales."
+            ]
+          ],
+          "notaPie": "La CNDH tampoco puede modificar sentencias judiciales de fondo; para actos de autoridades estatales existen además las comisiones estatales de derechos humanos."
+        }
+      ],
+      "puntosClave": [
+        "La **CNDH** es un organismo **autónomo** que protege frente a abusos administrativos de **autoridades federales**, no en pleitos entre particulares ni asuntos electorales.",
+        "La herramienta principal de la CNDH es la **Recomendación pública** (no vinculante; no dicta penas de prisión ni anula leyes).",
+        "El **Juicio de Amparo** (Art. 103 y 107) es la vía jurisdiccional ante tribunales federales cuya **sentencia sí es obligatoria**."
+      ]
+    }
+  ]
+}

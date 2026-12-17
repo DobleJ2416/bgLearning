@@ -1,0 +1,142 @@
+[
+  {
+    "id": "calc-164-01",
+    "nivel": "intermedio",
+    "tema": "Puntos Críticos",
+    "pregunta": "Para encontrar máximos y mínimos, igualamos la primera derivada a cero ($f'(x)=0$). ¿Qué nombre reciben estas soluciones?",
+    "opciones": [
+      "Puntos Críticos",
+      "Puntos de Inflexión",
+      "Asíntotas",
+      "Raíces"
+    ],
+    "correcta": 0,
+    "explicacion": "Son los 'candidatos'.<br>Si la pendiente es cero ($\\mathbf{\\textcolor{#E74C3C}{m=0}}$), significa que la curva se aplanó momentáneamente. Puede ser una cima (Máx) o un valle (Mín)."
+  },
+  {
+    "id": "calc-164-02",
+    "nivel": "avanzado",
+    "tema": "Criterio Segunda Derivada (Máximo)",
+    "pregunta": "Si en un punto crítico la segunda derivada es NEGATIVA ($f'' < 0$), ¿qué hay ahí?",
+    "opciones": [
+      "Un Máximo Local",
+      "Un Mínimo Local",
+      "Un Punto de Inflexión",
+      "Nada"
+    ],
+    "correcta": 0,
+    "explicacion": "Mnemotecnia Emocional:<br>$\\bullet$ Negativo = Triste ($\\cap$).<br>$\\bullet$ La parte más alta de una carita triste es un <b>MÁXIMO</b>."
+  },
+  {
+    "id": "calc-164-03",
+    "nivel": "intermedio",
+    "tema": "Criterio Segunda Derivada (Mínimo)",
+    "pregunta": "¿Qué nos indica geométricamente que $f''(x) > 0$?",
+    "opciones": [
+      "Concavidad hacia ARRIBA (forma de U)",
+      "Concavidad hacia ABAJO (forma de n)",
+      "Función decreciente",
+      "Recta constante"
+    ],
+    "correcta": 0,
+    "explicacion": "Mnemotecnia Emocional:<br>$\\bullet$ Positivo = Feliz ($\\cup$).<br>$\\bullet$ La boca de la carita feliz es cóncava hacia <b>ARRIBA</b>."
+  },
+  {
+    "id": "calc-164-06",
+    "nivel": "avanzado",
+    "tema": "Optimización Geométrica",
+    "pregunta": "Se busca el área máxima de un rectángulo con perímetro 20. ¿Qué figura es la solución?",
+    "opciones": [
+      "Un cuadrado de lado 5",
+      "Un rectángulo de 2x8",
+      "Un círculo",
+      "Un rectángulo de 1x9"
+    ],
+    "correcta": 0,
+    "explicacion": "Regla de Oro de Optimización:<br>Para un perímetro fijo, el rectángulo más eficiente (con más área) siempre es el más simétrico: el <b>CUADRADO</b>."
+  },
+  {
+    "id": "calc-164-05",
+    "nivel": "avanzado",
+    "tema": "Física: Aceleración",
+    "pregunta": "Si la posición de una partícula es $s(t) = t^3$, ¿cuál es su aceleración $a(t)$?",
+    "opciones": [
+      "$6t$",
+      "$3t^2$",
+      "$6$",
+      "$t$"
+    ],
+    "correcta": 0,
+    "explicacion": "Bajamos por la escalera de derivadas:<br>1. Posición: $\\mathbf{\\textcolor{#4A90E2}{t^3}}$<br>2. Velocidad ($s'$): $\\mathbf{\\textcolor{#E74C3C}{3t^2}}$<br>3. Aceleración ($s''$): $\\mathbf{\\textcolor{#E67E22}{6t}}$"
+  },
+  {
+    "id": "calc-164-10",
+    "nivel": "avanzado",
+    "tema": "Economía: Costo Marginal",
+    "pregunta": "En economía, si $C(x)$ es el Costo Total, ¿qué representa matemáticamente la derivada $C'(x)$?",
+    "opciones": [
+      "El Costo Marginal",
+      "El Costo Promedio",
+      "El Beneficio Neto",
+      "El Impuesto"
+    ],
+    "correcta": 0,
+    "explicacion": "La derivada mide el 'cambio'.<br>$C'(x)$ es el costo extra aproximado de producir <b>una unidad más</b> (El margen)."
+  },
+  {
+    "id": "calc-164-12",
+    "nivel": "avanzado",
+    "tema": "Optimización Numérica",
+    "pregunta": "La suma de dos números es 20 ($x+y=20$). ¿Qué números elijo para que su producto sea MÁXIMO?",
+    "opciones": [
+      "10 y 10",
+      "1 y 19",
+      "0 y 20",
+      "5 y 15"
+    ],
+    "correcta": 0,
+    "explicacion": "El producto es una parábola invertida $P = x(20-x)$.<br>El máximo siempre está en el vértice (punto medio).<br>Mitad de 20 $\\to$ $\\mathbf{\\textcolor{#2ECC71}{10 \\text{ y } 10}}$."
+  },
+  {
+    "id": "calc-165-01",
+    "nivel": "avanzado",
+    "tema": "Teorema de Rolle",
+    "pregunta": "Si $f(x)$ es suave y empiezas y terminas a la misma altura ($f(a)=f(b)$), ¿qué asegura Rolle?",
+    "opciones": [
+      "Que existe un punto 'c' donde la derivada es CERO (f'(c)=0)",
+      "Que la función no existe",
+      "Que la función es una línea recta",
+      "Que f(c) debe ser 0"
+    ],
+    "correcta": 0,
+    "explicacion": "Analogía Física: Si sales de casa y vuelves a casa, en algún momento exacto tuviste que detenerte (Velocidad $\\mathbf{\\textcolor{#E74C3C}{f' = 0}}$) para dar la vuelta."
+  },
+  {
+    "id": "calc-165-03",
+    "nivel": "avanzado",
+    "tema": "Tasas Relacionadas",
+    "pregunta": "Se infla un globo esférico. Matemáticamente, ¿cómo se relaciona el crecimiento del Área con el del Radio?",
+    "opciones": [
+      "Por la Regla de la Cadena: dA/dt depende de dr/dt",
+      "Crecen de forma constante",
+      "Son independientes",
+      "El área decrece"
+    ],
+    "correcta": 0,
+    "explicacion": "No crecen solos. El cambio del Área está 'encadenado' al cambio del Radio.<br>$$ \\frac{dA}{dt} = \\frac{dA}{dr} \\cdot \\mathbf{\\textcolor{#E74C3C}{\\frac{dr}{dt}}} $$"
+  },
+  {
+    "id": "calc-164-04",
+    "nivel": "avanzado",
+    "tema": "Punto de Inflexión",
+    "pregunta": "¿Qué ocurre geométricamente en un Punto de Inflexión?",
+    "opciones": [
+      "Cambia la Concavidad (De feliz a triste o viceversa)",
+      "La derivada se hace cero obligatoriamente",
+      "La función se corta",
+      "La función alcanza su máximo absoluto"
+    ],
+    "correcta": 0,
+    "explicacion": "Es el punto de quiebre emocional de la gráfica.<br>Es donde $\\mathbf{\\textcolor{#E67E22}{f''}}$ cambia de signo (pasa de cóncava arriba a cóncava abajo)."
+  }
+]

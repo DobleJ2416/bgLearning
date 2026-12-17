@@ -1,0 +1,246 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "leng-gramatica-sintaxis-simple",
+  "preguntas": [
+    {
+      "id": "leng-gramatica-sintaxis-simple-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Identificar el Sujeto",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "En la oración: 'Los pájaros cantan en el árbol por las mañanas', ¿cuál es el Sujeto?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "En el árbol",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Cantan",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Los pájaros",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Por las mañanas",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "**¿Quién realiza la acción?**\nPregunta al verbo: ¿Quiénes cantan?\nLa respuesta es **Los pájaros**. Todo lo demás (dónde y cuándo) es parte del predicado."
+      }
+    },
+    {
+      "id": "leng-gramatica-sintaxis-simple-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Núcleo del Predicado (NP)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál es el Núcleo del Predicado en: 'Mi hermano mayor compró una bicicleta nueva'?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Bicicleta",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Compró",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Hermano",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Nueva",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**El Verbo manda:**\nEl núcleo del predicado (NP) SIEMPRE es el **verbo conjugado**.\nAquí, la acción principal es Compró. 'Hermano' es el núcleo del sujeto."
+      }
+    },
+    {
+      "id": "leng-gramatica-sintaxis-simple-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Sujeto Tácito",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Lee la oración: 'Fuimos al cine ayer por la noche'. ¿Cuál es el sujeto?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "El cine",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Ayer",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Nosotros (Tácito)",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "La noche",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "**El sujeto invisible:**\nNo está escrito, pero la terminación del verbo 'Fuimos' nos dice que el sujeto es **Nosotros**.\nEsto se llama Sujeto Tácito o Morfológico."
+      }
+    },
+    {
+      "id": "leng-gramatica-sintaxis-simple-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Núcleo del Sujeto (NS)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "En la frase 'El pequeño gato negro duerme', ¿cuál es el Núcleo del Sujeto?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "El",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Pequeño",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Gato",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Negro",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Sustantivo principal:**\nEl sujeto es 'El pequeño gato negro', pero la palabra más importante (sin la cual no hay sujeto) es el sustantivo **Gato**.\n'El', 'pequeño' y 'negro' son solo modificadores."
+      }
+    },
+    {
+      "id": "leng-gramatica-sintaxis-simple-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Sujeto Posposicionado (Invertido)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál es el sujeto en la oración: 'Me gustan mucho las manzanas rojas'?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Yo (implícito)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Me",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Las manzanas rojas",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Gustan",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Cuidado con el orden:**\nEsta es una trampa clásica. El sujeto no siempre va al principio.\nPregunta: ¿Qué cosas me gustan? Respuesta: **Las manzanas rojas**.\nEl verbo 'gustan' está en plural porque 'manzanas' es el sujeto plural."
+      }
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+[
+  {
+    "id": "bio-rep-01",
+    "nivel": "básico",
+    "tema": "Ciclo Celular",
+    "pregunta": "¿En qué etapa del ciclo celular la célula pasa la mayor parte de su vida creciendo y duplicando su ADN antes de dividirse?",
+    "opciones": [
+      "Mitosis",
+      "Interfase",
+      "Citocinesis",
+      "Profase"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><b style='color:#F39C12;'>La Preparación es Clave:</b><br>La célula no está dividiéndose todo el tiempo. El 90% de su vida es la <b>Interfase</b>, donde trabaja, crece y duplica su material genético (Fase S) para estar lista.</div>"
+  },
+  {
+    "id": "bio-rep-02",
+    "nivel": "básico",
+    "tema": "Mitosis vs Meiosis",
+    "pregunta": "Si te cortas la piel, tu cuerpo necesita generar células nuevas IDÉNTICAS para cerrar la herida. ¿Qué proceso utiliza?",
+    "opciones": [
+      "Meiosis",
+      "Fecundación",
+      "Mitosis",
+      "Gastrunlación"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-practice'><b style='color:#3498DB;'>Clonación para Reparar:</b><br>La <b>Mitosis</b> crea copias exactas ($2n$).<br>Es ideal para crecer o reparar tejidos.<br><small>(La Meiosis es SOLO para fabricar espermatozoides u óvulos).</small></div>"
+  },
+  {
+    "id": "bio-rep-03",
+    "nivel": "intermedio",
+    "tema": "Fases de la Mitosis",
+    "pregunta": "¿En qué fase de la Mitosis los cromosomas se alinean perfectamente en el centro (ecuador) de la célula?",
+    "opciones": [
+      "Profase",
+      "Metafase",
+      "Anafase",
+      "Telofase"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-practice'><b style='color:#2980B9;'>M de Mitad:</b><br>En la <b>Metafase</b>, los cromosomas se forman en fila india en medio de la célula, listos para ser separados.<br><i>Truco: Meta = Mitad.</i></div>"
+  },
+  {
+    "id": "bio-rep-04",
+    "nivel": "intermedio",
+    "tema": "Resultado de la Meiosis",
+    "pregunta": "¿Cuál es el resultado final de una célula que sufre Meiosis completa?",
+    "opciones": [
+      "2 células hijas idénticas (Diploides)",
+      "4 células hijas con la mitad de cromosomas (Haploides)",
+      "1 sola célula gigante",
+      "2 células hijas diferentes"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><b style='color:#E91E63;'>Reducción Genética:</b><br>La Meiosis busca variedad y reducción.<br>Pasa de 1 célula diploide a <b>4 células haploides</b> ($n$), cada una con información genética única (Gametos).</div>"
+  },
+  {
+    "id": "bio-rep-05",
+    "nivel": "avanzado",
+    "tema": "Desarrollo Embrionario",
+    "pregunta": "Después de que el cigoto se divide muchas veces, forma una 'pelota hueca' de células. ¿Cómo se llama esta etapa?",
+    "opciones": [
+      "Mórula (Mora sólida)",
+      "Blástula (Pelota hueca)",
+      "Gástrula (Capas)",
+      "Feto"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><b style='color:#9B59B6;'>Arquitectura Celular:</b><br>1. Mórula (Sólida).<br>2. <b>Blástula</b> (Se infla y queda hueca).<br>3. Gástrula (Se pliega hacia adentro).<br>La etapa hueca es crucial antes de empezar a formar órganos.</div>"
+  }
+]

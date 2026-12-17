@@ -1,0 +1,107 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "arte-dinamicas-cine",
+    "materia": "Artes",
+    "bloque": "Artes Dinámicas (Tiempo)",
+    "tema": "Cine y Fotografía",
+    "niveles": [
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": []
+  },
+  "secciones": [
+    {
+      "id": "fotografia-escribir-con-luz",
+      "titulo": "Fotografía: Escribir con Luz",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La palabra viene del griego (Foto=Luz, Grafía=Escritura). Es capturar un instante eterno."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "truco",
+          "titulo": "📸 La Cámara Oscura",
+          "texto": "El principio básico: La luz entra por un agujero pequeño y proyecta la imagen invertida al fondo. Hoy usamos sensores digitales, pero la regla es la misma: **Sin luz, no hay foto.**"
+        }
+      ]
+    },
+    {
+      "id": "cine-la-ilusion-del-movimiento",
+      "titulo": "Cine: La Ilusión del Movimiento",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "El cine no es movimiento real. Son muchas fotos fijas pasando muy rápido (24 por segundo) para engañar al cerebro."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "titulo": "🎥 El Séptimo Arte",
+          "texto": "Nació en 1895 con los **Hermanos Lumière**. Combina todas las demás artes: tiene literatura (guion), pintura (fotografía), música (banda sonora) y teatro (actuación)."
+        }
+      ]
+    },
+    {
+      "id": "lenguaje-cinematografico-los-planos",
+      "titulo": "Lenguaje Cinematográfico: Los Planos",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "¿Qué tanto vemos del personaje? Eso nos dice qué sentir."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "🏞️ Gran Plano General",
+              "descripcion": "Se ve todo el paisaje. El personaje es una hormiga. Sirve para mostrar **dónde** estamos.",
+              "tono": "exito"
+            },
+            {
+              "titulo": "😐 Primer Plano",
+              "descripcion": "Solo la cara (hombros arriba). Sirve para mostrar la **emoción** y lo que piensa el personaje.",
+              "tono": "alerta"
+            },
+            {
+              "titulo": "📐 Ángulos de Cámara",
+              "descripcion": "**Picado (Desde arriba):** Hace ver al personaje pequeño o débil.\n**Contrapicado (Desde abajo):** Hace ver al personaje gigante, poderoso o heroico.",
+              "tono": "definicion"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

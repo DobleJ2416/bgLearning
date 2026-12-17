@@ -1,0 +1,131 @@
+{
+  "area": "Matemáticas",
+  "subtitulo": "Pensamiento Lógico y Cálculo",
+  "icono": "📐",
+  "ruta_base": "data/matematicas",
+  "bloques": [
+    {
+      "titulo_corto": "Aritmética",
+      "carpeta": "aritmetica",
+      "icono": "🧮",
+      "descripcion": "Números, Operaciones y Porcentajes",
+      "temas": [
+        { "nombre": "Clasificación de Números", "carpeta": "clasificacion", "icono": "🆔", "niveles": ["secundaria", "prepa", "uni"] },
+        { "nombre": "Propiedades de los Reales", "carpeta": "propiedades", "icono": "🧱", "niveles": ["secundaria", "prepa", "uni"] },
+        { "nombre": "Jerarquía de Operaciones", "carpeta": "jerarquia", "icono": "📶", "niveles": ["secundaria", "prepa", "uni"] },
+        { "nombre": "Fracciones y Decimales", "carpeta": "fracciones", "icono": "🍰", "niveles": ["secundaria", "prepa", "uni"] },
+        { "nombre": "Porcentajes", "carpeta": "porcentajes", "icono": "🏷️", "niveles": ["secundaria", "prepa", "uni"] },
+        { "nombre": "Proporcionalidad", "carpeta": "proporcionalidad", "icono": "⚖️", "niveles": ["secundaria", "prepa", "uni"] },
+        { "nombre": "Números Complejos", "carpeta": "complejos", "icono": "🌀", "niveles": ["uni"] },
+        { "nombre": "Notación Científica", "carpeta": "notacion_cientifica", "icono": "🔬", "niveles": ["secundaria", "prepa", "uni"] },
+        { "nombre": "Radicación", "carpeta": "radicacion", "icono": "🌱", "niveles": ["secundaria", "prepa", "uni"] },
+        { "nombre": "Sucesiones", "carpeta": "sucesiones", "icono": "⏭️", "niveles": ["secundaria", "prepa", "uni"] }
+      ]
+    },
+    {
+      "titulo_corto": "Álgebra",
+      "carpeta": "algebra",
+      "icono": "📐",
+      "descripcion": "Ecuaciones, Polinomios y Funciones",
+      "temas": [
+        { "nombre": "Lenguaje Algebraico", "carpeta": "lenguaje", "icono": "🗣️", "niveles": ["secundaria", "prepa", "uni"] },
+        { "nombre": "Leyes de Exponentes", "carpeta": "exponentes", "icono": "⚡", "niveles": ["secundaria", "prepa", "uni"] },
+        { "nombre": "Polinomios", "carpeta": "polinomios", "icono": "🧱", "niveles": ["secundaria", "prepa", "uni"] },
+        { "nombre": "Productos Notables", "carpeta": "productos", "icono": "🌟", "niveles": ["secundaria", "prepa", "uni"] },
+        { "nombre": "Factorización", "carpeta": "factorizacion", "icono": "🧩", "niveles": ["secundaria", "prepa", "uni"] },
+        { "nombre": "Fracciones Algebraicas", "carpeta": "fracciones", "icono": "➗", "niveles": ["secundaria", "prepa", "uni"] },
+        { "nombre": "Ecuaciones Lineales", "carpeta": "lineales", "icono": "⚖️", "niveles": ["secundaria", "prepa", "uni"] },
+        { "nombre": "Matrices y Determinantes", "carpeta": "matrices", "icono": "🧮", "niveles": ["prepa", "uni"] },
+        { "nombre": "Sistemas de Ecuaciones", "carpeta": "sistemas", "icono": "🔄", "niveles": ["secundaria", "prepa", "uni"] },
+        { "nombre": "Ecuaciones Cuadráticas", "carpeta": "cuadraticas", "icono": "🚀", "niveles": ["secundaria", "prepa", "uni"] },
+        { "nombre": "Desigualdades", "carpeta": "desigualdades", "icono": "≠", "niveles": ["prepa", "uni"] }
+      ]
+    },
+    {
+      "titulo_corto": "Geom. y Trigonometría",
+      "carpeta": "geometria_trigonometria",
+      "icono": "📏",
+      "descripcion": "Triángulos, Ángulos y Polígonos",
+      "temas": [
+        { "nombre": "Ángulos y Rectas", "carpeta": "angulos", "icono": "📐", "niveles": ["secundaria", "prepa", "uni"] },
+        { "nombre": "Triángulos y Pitágoras", "carpeta": "triangulos", "icono": "🔺", "niveles": ["secundaria", "prepa", "uni"] },
+        { "nombre": "Semejanza y Tales", "carpeta": "semejanza", "icono": "📏", "niveles": ["secundaria", "prepa", "uni"] },
+        { "nombre": "Polígonos", "carpeta": "poligonos", "icono": "🛑", "niveles": ["secundaria", "prepa", "uni"] },
+        { "nombre": "Círculo y Circunferencia", "carpeta": "circulo", "icono": "⭕", "niveles": ["secundaria", "prepa", "uni"] },
+        { "nombre": "Áreas y Volúmenes", "carpeta": "areas", "icono": "📦", "niveles": ["secundaria", "prepa", "uni"] },
+        { "nombre": "Trigonometría Básica", "carpeta": "trigonometria", "icono": "⊿", "niveles": ["secundaria", "prepa", "uni"] },
+        { "nombre": "Ley de Senos y Cosenos", "carpeta": "leyes_trig", "icono": "〰️", "niveles": ["prepa", "uni"] },
+        { "nombre": "Identidades Trigonométricas", "carpeta": "identidades", "icono": "🆔", "niveles": ["secundaria", "prepa", "uni"] }
+      ]
+    },
+    {
+      "titulo_corto": "Geom. Analítica",
+      "carpeta": "geometria_analitica",
+      "icono": "🎯",
+      "descripcion": "Recta, Cónicas y Plano Cartesiano",
+      "temas": [
+        { "nombre": "Plano Cartesiano", "carpeta": "plano_cartesiano", "icono": "📍", "niveles": ["secundaria", "prepa", "uni"] },
+        { "nombre": "La Recta", "carpeta": "recta", "icono": "📏", "niveles": ["prepa", "uni"] },
+        { "nombre": "La Circunferencia", "carpeta": "circunferencia", "icono": "⭕", "niveles": ["prepa", "uni"] },
+        { "nombre": "La Parábola", "carpeta": "parabola", "icono": "📡", "niveles": ["prepa", "uni"] },
+        { "nombre": "La Elipse", "carpeta": "elipse", "icono": "🥚", "niveles": ["prepa", "uni"] },
+        { "nombre": "La Hipérbola", "carpeta": "hiperbola", "icono": "⏳", "niveles": ["prepa", "uni"] }
+      ]
+    },
+    {
+      "titulo_corto": "Funciones",
+      "carpeta": "funciones",
+      "icono": "📈",
+      "descripcion": "Dominio, Rango y Gráficas",
+      "temas": [
+        { "nombre": "Conceptos Básicos", "carpeta": "basicos", "icono": "📈", "niveles": ["secundaria", "prepa", "uni"] },
+        { "nombre": "Dominio y Rango", "carpeta": "dominio_rango", "icono": "🎯", "niveles": ["prepa", "uni"] },
+        { "nombre": "Func. Algebraicas (Pol/Rac)", "carpeta": "algebraicas", "icono": "➰", "niveles": ["prepa", "uni"] },
+        { "nombre": "Func. Exp. y Logarítmicas", "carpeta": "trascendentes", "icono": "🚀", "niveles": ["prepa", "uni"] },
+        { "nombre": "Transformaciones", "carpeta": "transformaciones", "icono": "🔄", "niveles": ["prepa", "uni"] },
+        { "nombre": "Operaciones (Composición)", "carpeta": "operaciones", "icono": "⚙️", "niveles": ["prepa", "uni"] },
+        { "nombre": "Función Inversa", "carpeta": "inversa", "icono": "🪞", "niveles": ["prepa", "uni"] }
+      ]
+    },
+    {
+      "titulo_corto": "Cálculo Diferencial",
+      "carpeta": "calculo_diferencial",
+      "icono": "📉",
+      "descripcion": "Límites y Derivadas",
+      "temas": [
+        { "nombre": "Límites y Continuidad", "carpeta": "limites", "icono": "🚧", "niveles": ["prepa", "uni"] },
+        { "nombre": "La Derivada (Definición)", "carpeta": "derivada_def", "icono": "lim", "niveles": ["prepa", "uni"] },
+        { "nombre": "Reglas de Derivación", "carpeta": "reglas", "icono": "⚡", "niveles": ["prepa", "uni"] },
+        { "nombre": "Derivadas Trascendentes", "carpeta": "trascendentes", "icono": "sin", "niveles": ["prepa", "uni"] },
+        { "nombre": "Derivada Implícita", "carpeta": "implicita", "icono": "🌀", "niveles": ["prepa", "uni"] },
+        { "nombre": "Aplicaciones (Tangente/L'Hôpital)", "carpeta": "aplicaciones_1", "icono": "📐", "niveles": ["prepa", "uni"] },
+        { "nombre": "Aplicaciones (Máx y Mín)", "carpeta": "aplicaciones_2", "icono": "🏔️", "niveles": ["prepa", "uni"] }
+      ]
+    },
+    {
+      "titulo_corto": "Cálculo Integral",
+      "carpeta": "calculo_integral",
+      "icono": "🧩",
+      "descripcion": "Integrales y Áreas",
+      "temas": [
+        { "nombre": "Integral Indefinida", "carpeta": "indefinida", "icono": "∫", "niveles": ["prepa", "uni"] },
+        { "nombre": "Integral Definida", "carpeta": "definida", "icono": "📏", "niveles": ["prepa", "uni"] },
+        { "nombre": "Métodos de Integración", "carpeta": "metodos", "icono": "🧩", "niveles": ["prepa", "uni"] },
+        { "nombre": "Aplicaciones (Áreas/Vol)", "carpeta": "aplicaciones", "icono": "📦", "niveles": ["prepa", "uni"] }
+      ]
+    },
+    {
+      "titulo_corto": "Probabilidad",
+      "carpeta": "probabilidad_estadistica",
+      "icono": "🎲",
+      "descripcion": "Estadística y Conteo",
+      "temas": [
+        { "nombre": "Teoría de Conjuntos", "carpeta": "conjuntos", "icono": "⭕", "niveles": ["prepa", "uni"] },
+        { "nombre": "Estadística Descriptiva", "carpeta": "estadistica", "icono": "📊", "niveles": ["prepa", "uni"] },
+        { "nombre": "Técnicas de Conteo", "carpeta": "conteo", "icono": "1️⃣", "niveles": ["prepa", "uni"] },
+        { "nombre": "Probabilidad Clásica", "carpeta": "probabilidad_clasica", "icono": "🎲", "niveles": ["prepa", "uni"] },
+        { "nombre": "Distribuciones", "carpeta": "distribuciones", "icono": "🔔", "niveles": ["prepa", "uni"] }
+      ]
+    }
+  ]
+}

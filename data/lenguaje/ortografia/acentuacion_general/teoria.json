@@ -1,0 +1,177 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "leng-ortografia-acentuacion-general",
+    "materia": "Lenguaje y Comunicación",
+    "bloque": "Ortografía",
+    "tema": "Reglas de Acentuación",
+    "niveles": [
+      "secundaria",
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": []
+  },
+  "secciones": [
+    {
+      "id": "acento-vs-tilde",
+      "titulo": "Acento vs Tilde",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "No es lo mismo. Todas las palabras tienen acento (golpe de voz), pero no todas llevan tilde (rayita)."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Acento Prosódico",
+              "descripcion": "Solo se escucha.\nMe-**sa**\nCan-**tar**",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Tilde (Ortográfico)",
+              "descripcion": "Se escribe ( ´ ).\nCan-**ción**\nÁr-**bol**",
+              "tono": "alerta"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "la-tabla-sega",
+      "titulo": "La Tabla SEGA",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Para saber si lleva tilde, primero ubica dónde suena fuerte (sílaba tónica). Cuenta de atrás hacia adelante."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Sílaba Tónica",
+            "Tipo",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              "Ante-antepenúltima",
+              "Sobresdrújula",
+              "**Cóm**-pra-te-lo"
+            ],
+            [
+              "Antepenúltima",
+              "Esdrújula",
+              "**Mú**-si-ca"
+            ],
+            [
+              "Penúltima",
+              "Grave (Llana)",
+              "**Ár**-bol"
+            ],
+            [
+              "Última",
+              "Aguda",
+              "Pa-**red**"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reglas-de-las-agudas",
+      "titulo": "Reglas de las Agudas",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Son las que suenan fuerte al final. Llevan tilde si terminan en vocal, N o S."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "Última Sílaba\n= Aguda\n\n**¿Cuándo tildo?** Si termina en N, S o Vocal.\nMamá (Vocal) ✅Canción (N) ✅Reloj (J) ❌"
+        }
+      ]
+    },
+    {
+      "id": "reglas-de-las-graves",
+      "titulo": "Reglas de las Graves",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Son las que suenan fuerte en la penúltima. Llevan tilde al revés de las agudas: cuando NO terminan en N, S o Vocal."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "Penúltima Sílaba\n= Grave\n\n**¿Cuándo tildo?** Si NO termina en N, S o Vocal.\nLápiz (Z) ✅Álbum (M) ✅Mesa (Vocal) ❌"
+        }
+      ]
+    },
+    {
+      "id": "esdrujulas-y-sobresdrujulas",
+      "titulo": "Esdrújulas y Sobresdrújulas",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Las más fáciles: SIEMPRE llevan tilde. Sin excepciones."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "¡Tildar sin miedo!\nEsdrújulas\nPá-ja-ro\nMa-te-má-ti-ca\nSobresdrújulas\nDí-ga-me-lo\nCóm-pra-te-las"
+        }
+      ]
+    }
+  ]
+}

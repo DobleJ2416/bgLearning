@@ -1,0 +1,188 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "cien-quimica-enlaces",
+    "materia": "Ciencias Experimentales",
+    "bloque": "Química",
+    "tema": "Uniones Atómicas y Moleculares",
+    "niveles": [
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": []
+  },
+  "secciones": [
+    {
+      "id": "la-regla-del-octeto-lewis",
+      "titulo": "La Regla del Octeto (Lewis)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Todos los átomos quieren ser como los Gases Nobles: tener 8 electrones en su última capa."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Perder",
+              "descripcion": "• electrones (Metales).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Ganar",
+              "descripcion": "• electrones (No Metales).",
+              "tono": "definicion"
+            },
+            {
+              "titulo": "Compartir",
+              "descripcion": "• electrones (Entre No Metales).\n• Excepciones: El Hidrógeno es feliz con 2 (Duero). El Azufre puede tener más de 8 (Octeto expandido).",
+              "tono": "principal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tipos-de-enlace-intramolecular",
+      "titulo": "Tipos de Enlace Intramolecular",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Las fuerzas que mantienen unidos a los átomos DENTRO de la molécula."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Iónico",
+              "descripcion": "Transferencia total ($Na^+ Cl^-$). Forma cristales sólidos, puntos de fusión altísimos.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Covalente",
+              "descripcion": "Compartición ($H_2O$). Pueden ser gases, líquidos o sólidos.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Metálico",
+              "descripcion": "'Mar de electrones'. Los electrones fluyen libres (por eso conducen electricidad).",
+              "tono": "principal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geometria-molecular-trpecv",
+      "titulo": "Geometría Molecular (TRPECV)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Los electrones se odian. La forma de la molécula depende de qué tan lejos pueden ponerse unos pares de otros."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Lineal (180°)",
+              "descripcion": "$CO_2$.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Trigonal Plana (120°)",
+              "descripcion": "$BF_3$.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Tetraédrica (109.5°)",
+              "descripcion": "$CH_4$ (Metano).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Angular",
+              "descripcion": "$H_2O$. (Los pares libres empujan a los enlaces hacia abajo).",
+              "tono": "principal"
+            }
+          ],
+          "titulo": "Formas Comunes"
+        }
+      ]
+    },
+    {
+      "id": "polaridad-de-la-molecula",
+      "titulo": "Polaridad de la Molécula",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "No basta con tener enlaces polares. Si la molécula es simétrica, las fuerzas se cancelan."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "titulo": "**El Caso del** $CO_2$**:**",
+          "texto": "El Oxígeno jala a la derecha, el otro Oxígeno jala a la izquierda con la misma fuerza.\nResultado: **Se anulan**. La molécula es **No Polar** (aunque sus enlaces sí lo sean)."
+        }
+      ]
+    },
+    {
+      "id": "fuerzas-intermoleculares",
+      "titulo": "Fuerzas Intermoleculares",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "¿Qué mantiene unidas a unas moléculas con otras? Define si algo es sólido, líquido o gas."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "Ranking de Intensidad 🌡️\n**1. Dispersión (London):**\nLa más débil. Ocurre en **TODAS**, pero es la única en gases no polares.\nEj: Nitrógeno líquido.\n**2. Dipolo-Dipolo:**\nFuerza media. Imanes permanentes entre moléculas polares.\nEj: $HCl$.\n**3. Puente de Hidrógeno (El Rey):**\nSUPER FUERTE. Ocurre cuando H se une a **F, O, N**.\nTruco: Acuérdate de 'FON' (Teléfono)."
+        }
+      ]
+    }
+  ]
+}

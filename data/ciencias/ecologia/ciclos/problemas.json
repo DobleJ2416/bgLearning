@@ -1,0 +1,246 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "cien-ecologia-ciclos",
+  "preguntas": [
+    {
+      "id": "cien-ecologia-ciclos-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Ley de la Materia",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué ley fundamental de la química explica por qué los elementos como el carbono y el agua deben reciclarse constantemente en la Tierra?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Ley de la Gravedad",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Ley de la Conservación de la Materia (Lavoisier)",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Ley de la Selección Natural",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Ley de la Inercia",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Nada se pierde:**\nComo dijo Lavoisier: 'La materia no se crea ni se destruye, solo se transforma'.\nLos átomos de tu cuerpo fueron alguna vez parte de una estrella o de un dinosaurio."
+      }
+    },
+    {
+      "id": "cien-ecologia-ciclos-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Ciclo del Agua",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "En el ciclo hidrológico, ¿cómo se llama el proceso físico mediante el cual el vapor de agua se enfría y se transforma en nubes (agua líquida)?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Evaporación",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Precipitación",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Condensación",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Filtración",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Formando Nubes:**",
+        "pasos": [
+          "**Evaporación:** Líquido $\\to$ Gas (Sube).",
+          "**Condensación:** Gas $\\to$ Líquido (Forma nubes).",
+          "**Precipitación:** Cae (Lluvia)."
+        ]
+      }
+    },
+    {
+      "id": "cien-ecologia-ciclos-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Ciclo del Carbono",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál es el ÚNICO proceso natural capaz de retirar el Dióxido de Carbono ($CO_2$) de la atmósfera y convertirlo en alimento (biomasa)?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Respiración Celular",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Combustión",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Fotosíntesis",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Descomposición",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "**El gran limpiador:**\nLa **Fotosíntesis** es la heroína del ciclo.\nToma el carbono del aire ($CO_2$) y lo fija en las plantas.\nTodos los demás procesos (respirar, quemar, descomponer) devuelven $CO_2$ al aire."
+      }
+    },
+    {
+      "id": "cien-ecologia-ciclos-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Ciclo del Nitrógeno",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "El nitrógeno es abundante en el aire, pero las plantas no pueden usarlo directamente. ¿Quiénes son los organismos encargados de 'fijar' este nitrógeno para que sea útil?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Los hongos",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Las bacterias",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Los virus",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Los insectos",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Las Bacterias son Clave:**\nSin ellas, el ciclo se rompe.\nLas plantas necesitan nitrógeno para crecer, pero solo las **bacterias fijadoras** (en el suelo o raíces) pueden atrapar el gas $N_2$ y volverlo sólido ($NO_3$)."
+      }
+    },
+    {
+      "id": "cien-ecologia-ciclos-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Tipos de Ciclos",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Los ciclos biogeoquímicos se dividen en Gaseosos y Sedimentarios según su depósito principal. ¿Cuál de los siguientes es un ciclo SEDIMENTARIO (lento, depósito en rocas)?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Ciclo del Nitrógeno",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Ciclo del Carbono",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Ciclo del Fósforo",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Ciclo del Agua",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Lento como una piedra:**\nEl Nitrógeno, Carbono y Agua se mueven rápido por la atmósfera (Gaseosos).\nEl **Fósforo** y el Azufre se almacenan en las rocas y el suelo, haciendo su reciclaje mucho más lento."
+      }
+    }
+  ]
+}

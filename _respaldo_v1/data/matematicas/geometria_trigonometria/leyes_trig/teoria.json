@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "uuid": "trig-leyes-001",
+    "bloque": "Trigonometría",
+    "tema": "Ley de Senos y Cosenos (Visual)",
+    "video_info": {
+      "url": "https://youtu.be/dummy",
+      "id_youtube": "dummy",
+      "duracion": "12 min"
+    },
+    "tags": ["senos", "cosenos", "oblicuangulos", "triangulos"]
+  },
+  "contenido": [
+    {
+      "id": "trig-adv-01",
+      "orden": 1,
+      "tipo_visual": "html_custom",
+      "titulo": "1. Triángulos Oblicuángulos",
+      "texto": "Son triángulos que <b>NO</b> tienen un ángulo de \\( 90^\\circ \\). Aquí Pitágoras no te puede salvar, así que resolvemos conectando parejas (Lado vs Ángulo opuesto):",
+      "niveles": ["prepa", "uni"],
+      "contenido_html": "<div class='example-card is-theory' style='padding:20px;'><div class='custom-grid-row'><div class='box-result' style='border-color:var(--wrong); background:rgba(231, 76, 60, 0.05);'><div style='font-size:1.5rem; font-weight:bold; color:var(--wrong); margin-bottom:5px;'>A ↔ a</div><div style='font-size:0.85rem;'>Ángulo A mira al lado a</div></div><div class='box-result' style='border-color:var(--primary); background:rgba(74, 144, 226, 0.05);'><div style='font-size:1.5rem; font-weight:bold; color:var(--primary); margin-bottom:5px;'>B ↔ b</div><div style='font-size:0.85rem;'>Ángulo B mira al lado b</div></div><div class='box-result' style='border-color:var(--success); background:rgba(46, 204, 113, 0.05);'><div style='font-size:1.5rem; font-weight:bold; color:var(--success); margin-bottom:5px;'>C ↔ c</div><div style='font-size:0.85rem;'>Ángulo C mira al lado c</div></div></div></div>",
+      "puntos_clave": [
+        "Regla de oro: El lado minúscula siempre está <b>exactamente enfrente</b> de su ángulo Mayúscula."
+      ]
+    },
+    {
+      "id": "trig-adv-02",
+      "orden": 2,
+      "tipo_visual": "html_custom",
+      "titulo": "2. Ley de Senos (Las Parejas)",
+      "texto": "Úsala cuando conozcas una 'pareja completa' (un lado y su ángulo opuesto) y quieras encontrar un dato de otra pareja.",
+      "niveles": ["prepa", "uni"],
+      "contenido_html": "<div class='example-card is-definition' style='padding:0;'><div class='hero-math-box' style='margin:0; border:none; border-bottom:1px solid var(--border-color); border-radius:16px 16px 0 0;'><div class='hero-formula'>$$ \\frac{\\mathbf{\\textcolor{#E74C3C}{a}}}{\\sin \\mathbf{\\textcolor{#E74C3C}{A}}} = \\frac{\\mathbf{\\textcolor{#4A90E2}{b}}}{\\sin \\mathbf{\\textcolor{#4A90E2}{B}}} = \\frac{\\mathbf{\\textcolor{#2ECC71}{c}}}{\\sin \\mathbf{\\textcolor{#2ECC71}{C}}} $$</div><div style='font-size:0.9rem; opacity:0.7;'>Proporción Directa</div></div><div style='padding:20px; text-align:center;'><div style='font-size:0.95rem;'>Es como una regla de tres. Solo necesitas usar <b>dos partes</b> de la fórmula a la vez (ejemplo: solo las rojas y azules).</div></div></div>",
+      "puntos_clave": [
+        "Es una proporción simple: Lado dividido entre el Seno de su ángulo opuesto.",
+        "Se usa principalmente en los casos L-L-A (Lado-Lado-Ángulo) o A-A-L."
+      ]
+    },
+    {
+      "id": "trig-adv-03",
+      "orden": 3,
+      "tipo_visual": "html_custom",
+      "titulo": "3. Ley de Cosenos (El Sándwich)",
+      "texto": "Úsala cuando tengas los 'lados del pan' y el 'ángulo del jamón' (L-A-L). Fíjate en el patrón: empieza con un lado y termina con su mismo ángulo.",
+      "niveles": ["prepa", "uni"],
+      "contenido_html": "<div class='example-card is-engineering' style='padding:20px;'><div class='hero-math-box' style='background:var(--surface); border:1px solid var(--border-color); padding:15px; margin-bottom:15px;'><div class='hero-formula' style='font-size:1.1rem; line-height: 2;'>$$ \\begin{aligned} \\mathbf{\\textcolor{#E74C3C}{a}}^2 &= b^2 + c^2 - 2bc \\cos \\mathbf{\\textcolor{#E74C3C}{A}} \\\\[0.5em] \\mathbf{\\textcolor{#4A90E2}{b}}^2 &= a^2 + c^2 - 2ac \\cos \\mathbf{\\textcolor{#4A90E2}{B}} \\\\[0.5em] \\mathbf{\\textcolor{#2ECC71}{c}}^2 &= a^2 + b^2 - 2ab \\cos \\mathbf{\\textcolor{#2ECC71}{C}} \\end{aligned} $$</div></div><div style='display:flex; flex-direction:column; gap:10px; font-size:0.9rem;'><div style='display:flex; align-items:center; gap:10px;'><span style='background:var(--text-light); color:white; padding:2px 8px; border-radius:4px; font-weight:bold;'>Los Extremos</span><span>La letra inicial (lado minúscula) siempre hace pareja con la letra final (Ángulo mayúscula).</span></div><div style='display:flex; align-items:center; gap:10px;'><span style='background:var(--text); color:var(--background); padding:2px 8px; border-radius:4px; font-weight:bold;'>El Centro</span><span>Lo de en medio son siempre los <strong>otros dos lados</strong>, como un Pitágoras extendido.</span></div></div></div>",
+      "puntos_clave": [
+        "Identifica el 'Sándwich' (LAL): Conoces dos lados y el ángulo que se forma <b>exactamente entre ellos</b>.",
+        "También sirve para el caso L-L-L (cuando conoces los 3 lados y quieres encontrar un ángulo despejando)."
+      ]
+    }
+  ]
+}

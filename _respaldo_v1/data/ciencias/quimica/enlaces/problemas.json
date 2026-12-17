@@ -1,0 +1,72 @@
+[
+  {
+    "id": "quim-enl-01",
+    "nivel": "básico",
+    "tema": "Lewis y Electrones de Valencia",
+    "pregunta": "Para dibujar la estructura de Lewis del ion Nitrato ($NO_3^-$), ¿cuántos electrones totales debes distribuir?",
+    "opciones": [
+      "23 electrones",
+      "24 electrones",
+      "5 electrones",
+      "32 electrones"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-practice'><b>Suma Total:</b><br>$\\bullet$ Nitrógeno (Grupo 15): $5e^-$.<br>$\\bullet$ Oxígeno (Grupo 16): $6e^- \\times 3 = 18e^-$.<br>$\\bullet$ Carga ($-1$): Sumas $1e^-$ extra.<br>$$ 5 + 18 + 1 = \\mathbf{24 \\, e^-} $$</div>"
+  },
+  {
+    "id": "quim-enl-02",
+    "nivel": "intermedio",
+    "tema": "Propiedades de Enlaces",
+    "pregunta": "Tienes una sustancia blanca que funde a $801^{\\circ}C$ (muy alto), es sólida y frágil, y conduce electricidad solo cuando la disuelves en agua. ¿Qué tipo de enlace tiene?",
+    "opciones": [
+      "Covalente Polar",
+      "Covalente No Polar",
+      "Metálico",
+      "Iónico"
+    ],
+    "correcta": 3,
+    "explicacion": "<div class='example-card is-theory'><b style='color:#E74C3C;'>Huella Digital Iónica:</b><br>Los compuestos iónicos (como la sal) forman redes cristalinas muy fuertes.<br>$\\bullet$ <b>Punto de fusión alto:</b> Cuesta mucha energía romper la red.<br>$\\bullet$ <b>Conductividad:</b> Solo conducen disueltos porque los iones se liberan.</div>"
+  },
+  {
+    "id": "quim-enl-03",
+    "nivel": "intermedio",
+    "tema": "Geometría Molecular (VSEPR)",
+    "pregunta": "El Metano ($CH_4$) y el Agua ($H_2O$) tienen al átomo central rodeado de 4 'cosas' (enlaces o pares libres). Sin embargo, el ángulo del agua es menor ($104.5^{\\circ}$) que el del metano ($109.5^{\\circ}$). ¿Por qué?",
+    "opciones": [
+      "Porque el átomo de Oxígeno es más grande",
+      "Porque los pares libres del Oxígeno ocupan mucho espacio y empujan a los enlaces hacia abajo",
+      "Porque el Hidrógeno del agua es más pesado",
+      "Porque el metano es un gas"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><b style='color:#3498DB;'>Efecto de Pares Libres:</b><br>Los pares de electrones solitarios (que no enlazan) son 'gordos' y repulsivos.<br>El Oxígeno tiene 2 pares libres que ejercen mucha presión sobre los enlaces H-O, cerrando el ángulo más de lo normal.</div>"
+  },
+  {
+    "id": "quim-enl-04",
+    "nivel": "avanzado",
+    "tema": "Fuerzas Intermoleculares",
+    "pregunta": "¿Por qué el Ácido Fluorhídrico ($HF$) hierve a $20^{\\circ}C$ mientras que el Ácido Clorhídrico ($HCl$) hierve a $-85^{\\circ}C$, si el Cloro es más pesado?",
+    "opciones": [
+      "Porque el Flúor es radiactivo",
+      "Porque el HF forma Puentes de Hidrógeno (F es parte del grupo FON)",
+      "Porque el HCl tiene enlaces iónicos",
+      "Es un error, el HCl debería hervir a mayor temperatura"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><b style='color:#E74C3C;'>El Poder del FON:</b><br>Aunque el HCl es más pesado, sus fuerzas son solo dipolo-dipolo (medias).<br>El HF tiene Hidrógeno unido a Flúor, creando <b style='color:#E74C3C;'>Puentes de Hidrógeno</b>, que son un pegamento molecular muchísimo más fuerte, requiriendo más calor para hervir.</div>"
+  },
+  {
+    "id": "quim-enl-05",
+    "nivel": "avanzado",
+    "tema": "Polaridad Molecular",
+    "pregunta": "El Tetracloruro de Carbono ($CCl_4$) tiene 4 enlaces polares C-Cl. Sin embargo, la molécula en su conjunto es NO POLAR. ¿Cómo es posible?",
+    "opciones": [
+      "Porque el Cloro no es electronegativo",
+      "Porque la molécula es perfectamente simétrica (Tetraédrica) y los vectores se anulan",
+      "Porque el Carbono absorbe la carga",
+      "Porque es un líquido volátil"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><b style='color:#2ECC71;'>Simetría = Cancelación:</b><br>Imagina a 4 personas tirando de una cuerda con la misma fuerza en direcciones opuestas (forma de tetraedro).<br>Aunque cada uno tire fuerte (enlace polar), el centro no se mueve. La suma de fuerzas es cero $\\to$ Molécula No Polar.</div>"
+  }
+]

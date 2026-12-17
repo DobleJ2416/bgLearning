@@ -1,0 +1,194 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "arte-dinamicas-literatura-arte",
+  "preguntas": [
+    {
+      "id": "arte-dinamicas-literatura-arte-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Diferencia Verso y Prosa",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cómo se le llama a la forma de escritura que se organiza en líneas cortas con ritmo y musicalidad, agrupándose en estrofas en lugar de párrafos?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Ensayo",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Prosa",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Verso",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Resumen",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "🎼 Pista: Ritmo\nEl **Verso** es la unidad básica de la poesía. A diferencia de la prosa (que llena la hoja), el verso busca la cadencia y la rima, creando un efecto musical al leerlo."
+      }
+    },
+    {
+      "id": "arte-dinamicas-literatura-arte-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Metáfora",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué figura retórica se utiliza en la frase: 'Las nieves del tiempo platearon su sien', para referirse a las canas sin mencionarlas directamente?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Comparación",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Metáfora",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Hipérbole",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Onomatopeya",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "🔄 Pista: Sustitución\nEs una **Metáfora**. Se sustituye el término real (canas) por uno imaginario (nieves) porque comparten el color blanco, creando una imagen poética sin usar la palabra \"como\"."
+      }
+    },
+    {
+      "id": "arte-dinamicas-literatura-arte-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Símil",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Identifica la figura retórica en: 'El guerrero era valiente **como** un león'.",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Metáfora",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Símil o Comparación",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Paradoja",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Ironía",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "⚖️ Pista: Nexo evidente\nLa presencia de la palabra **\"como\"** (o \"cual\", \"parece\") indica un **Símil**. A diferencia de la metáfora, aquí la comparación es explícita y directa."
+      }
+    },
+    {
+      "id": "arte-dinamicas-literatura-arte-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Hipérbole",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Cuando un poeta escribe 'Érase un hombre a una nariz pegado' para describir a alguien con una nariz enorme, ¿qué recurso está utilizando?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Hipérbole",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Aliteración",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Personificación",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Sinestesia",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "🔥 Pista: Exageración total\nEs una **Hipérbole**. Francisco de Quevedo exageró la realidad (decir que la nariz era tan grande que el hombre estaba pegado a ella) para burlarse de Góngora."
+      }
+    }
+  ]
+}

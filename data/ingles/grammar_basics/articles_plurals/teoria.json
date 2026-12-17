@@ -1,0 +1,160 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "ingl-grammar-basi-articles-plurals",
+    "materia": "Inglés",
+    "bloque": "Grammar Basics",
+    "tema": "Articles (A/An/The) & Plurals",
+    "niveles": [
+      "secundaria",
+      "prepa"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": [
+      "articles",
+      "plurals",
+      "grammar"
+    ]
+  },
+  "secciones": [
+    {
+      "id": "articulos-indefinidos-a-vs-an",
+      "titulo": "Artículos: A, AN y THE",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "**A** y **An** significan 'un' o 'una' y solo se usan con sustantivos singulares contables. La elección depende del **sonido inicial** de la palabra siguiente, no de la letra con la que se escribe. **The** ('el, la, los, las') señala algo específico o único."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "🅰️ A (Sonido de consonante)",
+              "descripcion": "Va antes de palabras que suenan con consonante, incluso si se escriben con vocal.",
+              "ejemplo": "a book · a car · a university ('yu') · a uniform · a useful tool · a European country",
+              "tono": "principal"
+            },
+            {
+              "titulo": "🍎 AN (Sonido de vocal)",
+              "descripcion": "Va antes de palabras que suenan con vocal, incluidas las que tienen **h muda** o siglas que inician con sonido vocálico.",
+              "ejemplo": "an orange · an umbrella · an hour · an honest engineer · an hourly report · an X-ray ('eks')",
+              "tono": "exito"
+            },
+            {
+              "titulo": "🎯 THE (Artículo definido)",
+              "descripcion": "Se usa en singular y plural cuando hablante y oyente saben exactamente a qué se refieren o el objeto es único.",
+              "ejemplo": "the sun · the book on my desk · the children",
+              "tono": "definicion"
+            }
+          ]
+        },
+        {
+          "tipo": "destacado",
+          "variante": "truco",
+          "titulo": "Trampa clásica de examen: sonido vs. letra",
+          "texto": "No te guíes solo por la primera letra escrita:\n• **U con sonido 'yu' (/juː/):** **a** university, **a** uniform, **a** useful tool.\n• **U con sonido vocal (/ʌ/):** **an** umbrella, **an** uncle.\n• **H muda:** **an** hour, **an** honest person, **an** hourly report."
+        }
+      ],
+      "puntosClave": [
+        "Usa **a** antes de sonido consonántico y **an** antes de sonido vocálico.",
+        "Las palabras con sonido inicial /juː/ (**university, uniform, useful, European**) llevan **a**.",
+        "Las palabras con **h muda** (**hour, honest, hourly**) llevan **an**."
+      ]
+    },
+    {
+      "id": "plurales-regulares-e-irregulares",
+      "titulo": "Plurales Regulares e Irregulares",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La mayoría de los sustantivos en inglés forman el plural agregando **-s**, pero existen reglas ortográficas según la terminación y sustantivos irregulares que cambian de forma."
+        },
+        {
+          "tipo": "tabla",
+          "titulo": "Reglas ortográficas para plurales regulares",
+          "columnas": [
+            "Regla",
+            "Cuándo se aplica",
+            "Ejemplos"
+          ],
+          "filas": [
+            [
+              "**+S** (General)",
+              "Mayoría de los sustantivos",
+              "car → **cars**, book → **books**"
+            ],
+            [
+              "**+ES**",
+              "Terminados en **-s, -ss, -sh, -ch, -x**",
+              "bus → **buses**, box → **boxes**, watch → **watches**, dish → **dishes**"
+            ],
+            [
+              "**-Y → -IES**",
+              "Consonante + **y**",
+              "city → **cities**, baby → **babies**"
+            ],
+            [
+              "**+S** (Vocal + Y)",
+              "Vocal + **y**",
+              "key → **keys**, day → **days**"
+            ],
+            [
+              "**-F / -FE → -VES**",
+              "Varios sustantivos terminados en **-f / -fe**",
+              "leaf → **leaves**, knife → **knives**"
+            ]
+          ]
+        },
+        {
+          "tipo": "comparacion",
+          "titulo": "Plurales irregulares e invariables",
+          "items": [
+            {
+              "titulo": "🔄 Irregulares (Cambian de forma)",
+              "descripcion": "No agregan -s al final; hay que memorizarlos.",
+              "ejemplo": "man → **men** · woman → **women** · child → **children** · person → **people** · tooth → **teeth** · foot → **feet**",
+              "tono": "alerta"
+            },
+            {
+              "titulo": "⚖️ Invariables (No cambian)",
+              "descripcion": "Se escriben exactamente igual en singular y en plural.",
+              "ejemplo": "one **sheep** → five **sheep** · one **deer** → two **deer**",
+              "tono": "definicion"
+            }
+          ]
+        },
+        {
+          "tipo": "destacado",
+          "variante": "advertencia",
+          "titulo": "Errores frecuentes que debes evitar",
+          "texto": "Nunca agregues **-s** a un plural que ya es irregular o invariable: **childrens**, **womens**, **tooths** y **sheeps** son incorrectos. Además, recuerda distinguir consonante + y (**cities**) de vocal + y (**keys**)."
+        }
+      ],
+      "puntosClave": [
+        "Terminaciones en **-s, -ss, -sh, -ch, -x** añaden **-es** (boxes, watches, buses, dishes).",
+        "Consonante + **y** cambia a **-ies** (cities); vocal + **y** solo añade **-s** (keys).",
+        "Memoriza los irregulares frecuentes (**children, women, men, people, teeth**) y los invariables (**sheep**)."
+      ]
+    }
+  ]
+}

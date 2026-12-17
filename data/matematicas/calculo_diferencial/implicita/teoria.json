@@ -1,0 +1,121 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "mate-calculo-dife-implicita",
+    "materia": "Matemáticas",
+    "bloque": "Cálculo Diferencial",
+    "tema": "Derivada Implícita (Visual Pro)",
+    "niveles": [
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": [
+      "derivada-implicita",
+      "despeje",
+      "regla-cadena",
+      "y-prima"
+    ]
+  },
+  "secciones": [
+    {
+      "id": "explicita-vs-implicita",
+      "titulo": "Explícita vs Implícita",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Hasta ahora hemos vivido en el mundo ideal donde la $y$ está sola. Pero a veces, las variables están tan enredadas que tratar de despejarlas arruinaría la ecuación."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Función Explícita (Lo Normal)",
+              "descripcion": "La $y$ es educada: está sola y despejada a un lado del igual.\n$y=3x^2+1$\nDerivamos directo: $y'=6x$.",
+              "tono": "exito"
+            },
+            {
+              "titulo": "Función Implícita (El Caos)",
+              "descripcion": "La $y$ es 'tóxica': está mezclada con las $x$. ¡No intentes separarlas!\n$x^2+\\mathbf{y}^2=25$\nNecesitamos la técnica Implícita.",
+              "tono": "alerta"
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "Un gran ejemplo de función implícita es la ecuación de la circunferencia $x^2 + y^2 = r^2$. Físicamente, una circunferencia no pasa la 'prueba de la línea vertical', pero aún así le podemos calcular su pendiente."
+      ]
+    },
+    {
+      "id": "la-regla-de-oro-la-marca-del-crimen",
+      "titulo": "La Regla de Oro (La Marca del Crimen)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "El secreto es simple: Deriva toda la ecuación normalmente. Trata a las $x$ como siempre, pero **CADA VEZ** que derives algo que tenga una $\\mathbf{y}$, debes dejar su marca: multiplicarlo por $\\mathbf{y'}$."
+        },
+        {
+          "tipo": "formula",
+          "latex": "\\frac{d}{dx}(\\mathbf{y}^3)=3\\mathbf{y}^2\\cdot \\mathbf{y'}",
+          "tono": "principal"
+        },
+        {
+          "tipo": "formula",
+          "latex": "\\mathbf{y'}",
+          "tono": "principal",
+          "etiqueta": "Ese rojo no es más que la **Regla de la Cadena** actuando de forma oculta, porque recuerda que la en realidad es una función de disfrazada."
+        }
+      ],
+      "puntosClave": [
+        "Si derivas $5y$, el resultado es $5\\mathbf{y'}$.",
+        "Si derivas $\\sin(y)$, el resultado es $\\cos(y)\\cdot \\mathbf{y'}$."
+      ]
+    },
+    {
+      "id": "ejemplo-practico-los-3-pasos",
+      "titulo": "Ejemplo Práctico (Los 3 Pasos)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Vamos a derivar la famosa circunferencia $x^2 + y^2 = 25$. El objetivo final del juego es lograr que la $\\mathbf{y'}$ quede completamente sola."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "Derivar: $x^2+y^2=25$\n1. Derivar Todo (Aparece la marca)\n$2x+2\\mathbf{y}\\mathbf{y'}=0$\n(La derivada de 25 es 0 por ser constante).\n\n2. Ordenar (Aislar el término con y')\n$2\\mathbf{y}\\mathbf{y'}=-2x$\n(El $2x$ normal se fue restando a la derecha).\n\n3. Despejar (Pasar dividiendo)\n$\\mathbf{y'}=\\frac{-2x}{2\\mathbf{y}}=\\mathbf{-\\frac{x}{y}}$\n(Simplificamos eliminando los números 2)."
+        }
+      ],
+      "puntosClave": [
+        "A diferencia de las derivadas normales, el resultado de una derivada implícita generalmente incluye tanto a la $x$ como a la $y$ en su respuesta."
+      ]
+    }
+  ]
+}

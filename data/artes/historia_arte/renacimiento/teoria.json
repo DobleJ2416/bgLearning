@@ -1,0 +1,121 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "arte-historia-art-renacimiento",
+    "materia": "Artes",
+    "bloque": "Historia del Arte",
+    "tema": "Renacimiento, Barroco y Neoclásico",
+    "niveles": [
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": []
+  },
+  "secciones": [
+    {
+      "id": "el-renacimiento-s-xv-xvi-el-despertar",
+      "titulo": "El Renacimiento (S. XV-XVI): El Despertar",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Después de la Edad Media, el arte volvió a mirar a Grecia y Roma. Nace en Italia (Florencia)."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "📐 Perspectiva Lineal",
+              "descripcion": "El gran invento. Usar un **punto de fuga** para crear ilusión de profundidad 3D en un cuadro plano. Antes, el arte se veía 'plano'.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "🐢 Los Genios",
+              "descripcion": "**Leonardo da Vinci:** (Mona Lisa, La Última Cena). Maestro del Sfumato (bordes suaves).\n**Miguel Ángel:** (El David, Capilla Sixtina). Poder y musculatura.",
+              "tono": "principal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "el-barroco-s-xvii-luz-y-drama",
+      "titulo": "El Barroco (S. XVII): Luz y Drama",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "El arte se volvió teatral. La Iglesia Católica lo usó para impresionar a los fieles y combatir a los protestantes."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "🎭 Características Clave"
+        },
+        {
+          "tipo": "pasos",
+          "lista": [
+            {
+              "titulo": "Movimiento",
+              "detalle": "Nada está quieto. La ropa vuela, los cuerpos se retuercen.",
+              "tono": "definicion"
+            },
+            {
+              "titulo": "Claroscuro (Tenebrismo)",
+              "detalle": "Contrastes violentos de luz y sombra (Fondo negro, luz fuerte en la cara). Como una película de terror.",
+              "tono": "definicion"
+            },
+            {
+              "titulo": "Artistas",
+              "detalle": "Caravaggio, Rembrandt, Bernini.",
+              "tono": "definicion"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "neoclasico-s-xviii-xix-la-razon",
+      "titulo": "Neoclásico (S. XVIII-XIX): La Razón",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Surgió con la Ilustración y la Revolución Francesa. Odiaban el exceso del Barroco y querían volver al orden."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "titulo": "🏛️ Vuelta a lo Romano",
+          "texto": "Arte serio, educativo y patriótico. Predominan las líneas rectas y los temas heroicos.\nEjemplo: Los cuadros de **Jacques-Louis David** (Napoleón a caballo). Es el arte 'oficial' de los nuevos gobiernos."
+        }
+      ]
+    }
+  ]
+}

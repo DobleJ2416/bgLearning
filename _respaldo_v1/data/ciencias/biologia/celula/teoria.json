@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "materia": "Biología",
+    "bloque": "La Célula",
+    "tema": "Estructura y Función Celular"
+  },
+  "contenido": [
+    {
+      "titulo": "1.1.1 Teoría Celular",
+      "texto": "Es la base de la biología. Fue propuesta por Schleiden y Schwann, y rematada por Virchow.",
+      "formula": "<div class='example-card is-theory'><div style='text-align:center; margin-bottom:12px;'><b style='color:#3498DB; font-size:1.1em;'>Los 3 Postulados:</b></div><div style='text-align:left;'>1. <b>Anatómico:</b> Todos los seres vivos están formados por una o más células.<br>2. <b>Fisiológico:</b> En la célula ocurren todas las reacciones metabólicas.<br>3. <b>Origen:</b> Toda célula proviene de otra célula preexistente (<i>Omnis cellula e cellula</i>).</div></div>"
+    },
+    {
+      "titulo": "1.2.1 Procariota vs Eucariota",
+      "texto": "La división más importante de la vida. ¿Tiene núcleo o no?",
+      "formula": "<div class='example-card is-theory'><table style='width:100%; border-collapse:collapse; font-size:0.9em; text-align:center;'><tr style='border-bottom:2px solid #BDC3C7;'><th style='padding:8px; color:#E67E22; border-right:1px solid #eee; width:50%;'>🦠 Procariota<br><small>(Antes del núcleo)</small></th><th style='padding:8px; color:#9B59B6; width:50%;'>🧬 Eucariota<br><small>(Verdadero núcleo)</small></th></tr><tr style='border-bottom:1px solid #eee;'><td style='padding:8px; border-right:1px solid #eee;'>🚫 <b>SIN Núcleo</b><br><small>(ADN disperso en citoplasma)</small></td><td style='padding:8px;'>✅ <b>CON Núcleo</b><br><small>(ADN protegido por membrana)</small></td></tr><tr style='border-bottom:1px solid #eee;'><td style='padding:8px; border-right:1px solid #eee;'>❌ Sin organelos membranosos</td><td style='padding:8px;'>✅ Con organelos complejos<br><small>(Mitocondrias, etc.)</small></td></tr><tr><td style='padding:8px; border-right:1px solid #eee;'>Pequeñas y Simples<br><small>(Bacterias, Arqueas)</small></td><td style='padding:8px;'>Grandes y Complejas<br><small>(Animales, Plantas, Hongos)</small></td></tr></table></div>"
+    },
+    {
+      "titulo": "1.3.1 Célula Animal vs Vegetal",
+      "texto": "Ambas son Eucariotas, pero las plantas tienen 'extras' para sobrevivir sin moverse.",
+      "formula": "<div class='example-card is-theory'><table style='width:100%; border-collapse:collapse; font-size:0.9em; text-align:center;'><tr style='border-bottom:2px solid #BDC3C7;'><th style='padding:8px; border-right:1px solid #eee;'>Estructura</th><th style='padding:8px; color:#E74C3C; border-right:1px solid #eee;'>🦁 Animal</th><th style='padding:8px; color:#2ECC71;'>🌵 Vegetal</th></tr><tr style='border-bottom:1px solid #eee;'><td style='padding:8px; font-weight:bold; border-right:1px solid #eee;'>Pared Celular</td><td style='padding:8px; color:#E74C3C; border-right:1px solid #eee;'>❌ No<br><small>(Solo membrana)</small></td><td style='padding:8px; color:#2ECC71;'>✅ Sí<br><small>(De Celulosa)</small></td></tr><tr style='border-bottom:1px solid #eee;'><td style='padding:8px; font-weight:bold; border-right:1px solid #eee;'>Cloroplastos</td><td style='padding:8px; color:#E74C3C; border-right:1px solid #eee;'>❌ No</td><td style='padding:8px; color:#2ECC71;'>✅ Sí<br><small>(Fotosíntesis)</small></td></tr><tr><td style='padding:8px; font-weight:bold; border-right:1px solid #eee;'>Vacuola</td><td style='padding:8px; color:#E74C3C; border-right:1px solid #eee;'>Pequeñas</td><td style='padding:8px; color:#2ECC71;'>🔵 GIGANTE<br><small>(Agua y soporte)</small></td></tr></table></div>"
+    },
+    {
+      "titulo": "1.4.1 Organelos Clave (La Fábrica)",
+      "texto": "Cada parte de la célula cumple una función vital.",
+      "formula": "<div class='example-card is-theory'><div style='text-align:left;'><div style='margin-bottom:6px;'>$\\bullet$ <b>Núcleo:</b> El Director. Contiene el ADN (instrucciones).</div><div style='margin-bottom:6px;'>$\\bullet$ <b>Mitocondria:</b> Planta de Energía. Realiza la respiración celular (genera ATP).</div><div style='margin-bottom:6px;'>$\\bullet$ <b>Ribosoma:</b> Obreros. Fabrican proteínas.</div><div style='margin-bottom:6px;'>$\\bullet$ <b>Lisosoma:</b> Basureros. Digieren desechos y reciclan.</div><div>$\\bullet$ <b>Aparato de Golgi:</b> Paquetería. Empaqueta y distribuye proteínas.</div></div></div>"
+    },
+    {
+      "titulo": "1.5.1 Transporte Celular",
+      "texto": "¿Cómo entran y salen cosas de la célula?",
+      "formula": "<div class='example-card is-theory'><table style='width:100%; border-collapse:collapse; font-size:0.9em; text-align:center;'><tr style='border-bottom:2px solid #BDC3C7;'><th style='padding:8px; border-right:1px solid #eee;'>Característica</th><th style='padding:8px; color:#2ECC71; border-right:1px solid #eee;'>🍃 Pasivo</th><th style='padding:8px; color:#E74C3C;'>⚡ Activo</th></tr><tr style='border-bottom:1px solid #eee;'><td style='padding:8px; font-weight:bold; border-right:1px solid #eee;'>Energía (ATP)</td><td style='padding:8px; color:#2ECC71; border-right:1px solid #eee;'>🚫 NO Gasta</td><td style='padding:8px; color:#E74C3C;'>✅ SÍ Gasta</td></tr><tr style='border-bottom:1px solid #eee;'><td style='padding:8px; font-weight:bold; border-right:1px solid #eee;'>Dirección</td><td style='padding:8px; border-right:1px solid #eee;'>A favor del gradiente<br><small>(De donde hay más a menos)</small></td><td style='padding:8px;'>En contra del gradiente<br><small>(De donde hay menos a más)</small></td></tr><tr><td style='padding:8px; font-weight:bold; border-right:1px solid #eee;'>Ejemplos</td><td style='padding:8px; border-right:1px solid #eee;'>Difusión, Ósmosis</td><td style='padding:8px;'>Bomba Sodio-Potasio</td></tr></table></div>"
+    }
+  ]
+}

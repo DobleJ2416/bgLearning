@@ -1,0 +1,214 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "hist-historia-mex-contemporaneo",
+    "materia": "Historia",
+    "bloque": "Historia de México",
+    "tema": "Siglo XX y XXI: Del Caudillismo a la Alternancia",
+    "niveles": [
+      "secundaria",
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": []
+  },
+  "secciones": [
+    {
+      "id": "el-maximato-1928-1934-el-poder-detras-del-",
+      "titulo": "El Maximato (1928-1934): El Poder detrás del Trono",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Tras el asesinato de Obregón, Plutarco Elías Calles controla el país sin ser presidente."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "titulo": "👴🏻 El Jefe Máximo",
+          "texto": "Calles fundó el **PNR** (abuelo del PRI) en 1929 para acabar con los caudillos y pasar a un \"país de instituciones\". Puso y quitó a 3 presidentes títeres (Pascual Ortiz Rubio, Emilio Portes Gil, Abelardo L. Rodríguez). A este periodo se le llama **Maximato**."
+        }
+      ]
+    },
+    {
+      "id": "cardenismo-1934-1940-el-tata-lazaro",
+      "titulo": "Cardenismo (1934-1940): El Tata Lázaro",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Lázaro Cárdenas rompe con Calles y transforma a México con una política socialista y nacionalista."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "truco",
+          "texto": "⛽ Hechos Clave"
+        },
+        {
+          "tipo": "pasos",
+          "lista": [
+            {
+              "titulo": "Expropiación Petrolera (18 Marzo 1938)",
+              "detalle": "Quita el petróleo a empresas extranjeras y crea **PEMEX**.",
+              "tono": "alerta"
+            },
+            {
+              "titulo": "Reparto Agrario",
+              "detalle": "Crea el **Ejido** (tierra colectiva para campesinos).",
+              "tono": "alerta"
+            },
+            {
+              "titulo": "Educación",
+              "detalle": "Funda el **IPN** (Politécnico) para crear técnicos nacionales.",
+              "tono": "alerta"
+            },
+            {
+              "titulo": "Política",
+              "detalle": "Transforma el PNR en **PRM** (Sectorial: obreros, campesinos, militares).",
+              "tono": "alerta"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "el-milagro-mexicano-1940-1970-anos-dorados",
+      "titulo": "El Milagro Mexicano (1940-1970): Años Dorados",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "30 años de crecimiento económico sostenido (6% anual) y estabilidad política."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "🏭 Modelo ISI",
+              "descripcion": "\"Sustitución de Importaciones\". México deja de comprar fuera y produce sus propias cosas. La Segunda Guerra Mundial ayudó mucho a nuestra industria.",
+              "tono": "exito"
+            },
+            {
+              "titulo": "🏙️ Urbanización",
+              "descripcion": "México deja de ser rural. Crecen la CDMX, Guadalajara y Monterrey. Se crea el IMSS y la UNAM (CU).",
+              "tono": "principal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "el-fin-del-sueno-movimiento-del-68",
+      "titulo": "El Fin del Sueño: Movimiento del 68",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "El autoritarismo del PRI choca con una juventud que quería libertad."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "advertencia",
+          "titulo": "🚫 2 de Octubre de 1968",
+          "texto": "En la **Plaza de las Tres Culturas (Tlatelolco)**, el gobierno de **Gustavo Díaz Ordaz** reprime brutalmente una manifestación estudiantil días antes de las Olimpiadas. Es el inicio del fin de la hegemonía del PRI."
+        }
+      ]
+    },
+    {
+      "id": "la-docena-tragica-1970-1982-populismo-y-cr",
+      "titulo": "La Docena Trágica (1970-1982): Populismo y Crisis",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Echeverría y López Portillo. Mucho gasto, mucha deuda y el boom petrolero que acabó mal."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "truco",
+          "titulo": "📉 De la Abundancia a la Bancarrota",
+          "texto": "Descubrieron yacimientos gigantes de petróleo (Cantarell). López Portillo dijo: \"Vamos a administrar la abundancia\". Se endeudó y gastó a lo loco. El precio del petróleo cayó y México quebró en 1982. Nacionalizó la banca llorando en su informe."
+        }
+      ]
+    },
+    {
+      "id": "neoliberalismo-y-tecnocracia-1982-2000",
+      "titulo": "Neoliberalismo y Tecnocracia (1982-2000)",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "El cambio de rumbo. Venta de empresas estatales y apertura al mundo."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "💸 Carlos Salinas de Gortari (1988-1994)",
+              "descripcion": "Privatizó Telmex y los bancos. Firmó el **TLCAN** (Tratado de Libre Comercio) con EE.UU. y Canadá.\n**1994 (Año horrible):** Levantamiento zapatista (EZLN), asesinato de Colosio y crisis económica (\"Error de Diciembre\").",
+              "tono": "definicion"
+            },
+            {
+              "titulo": "🗳️ La Alternancia (2000)",
+              "descripcion": "Tras 71 años del PRI, gana **Vicente Fox** (PAN). Se consolida la democracia electoral con el IFE (hoy INE).",
+              "tono": "principal"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

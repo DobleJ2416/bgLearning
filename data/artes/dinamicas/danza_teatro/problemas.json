@@ -1,0 +1,194 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "arte-dinamicas-danza-teatro",
+  "preguntas": [
+    {
+      "id": "arte-dinamicas-danza-teatro-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Géneros Teatrales",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué género teatral de origen griego se caracteriza por tener personajes heroicos que luchan contra un destino fatal, terminando siempre en desgracia o muerte para generar una 'catarsis' en el público?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Comedia",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Farsa",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Tragedia",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Musical",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "😭 Pista: Final triste\nLa **Tragedia** (como Edipo Rey o Romeo y Julieta) busca purificar las emociones del espectador a través de la compasión y el terror. Si termina bien, no es tragedia."
+      }
+    },
+    {
+      "id": "arte-dinamicas-danza-teatro-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Danza Folklórica",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué tipo de danza tiene como objetivo principal preservar y transmitir las tradiciones, vestimenta y música de una región o país específico?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Danza Contemporánea",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Ballet Clásico",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Danza Folklórica",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Breakdance",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "💃 Pista: Identidad\nLa **Danza Folklórica** es la danza del pueblo (Folk). No busca innovar, sino celebrar la identidad cultural (como la Guelaguetza en México)."
+      }
+    },
+    {
+      "id": "arte-dinamicas-danza-teatro-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Elementos de la Danza",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Además del cuerpo y el tiempo, ¿cuál es el tercer elemento fundamental de la danza que se refiere al lugar y las direcciones (niveles, trayectorias) donde se realiza el movimiento?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "El Espacio",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "El Guion",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "La Escenografía",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "El Maquillaje",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "🌌 Pista: El lienzo del bailarín\nEl **Espacio** es donde ocurre la danza. El bailarín dibuja formas en el aire y se desplaza por el escenario usando niveles (piso, medio, salto)."
+      }
+    },
+    {
+      "id": "arte-dinamicas-danza-teatro-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Origen del Teatro",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿A qué dios griego se le dedicaban las primeras representaciones teatrales (ditirambos) relacionadas con el vino, la fertilidad y la máscara?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Zeus",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Apolo",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Dionisio",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Ares",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "🍷 Pista: Fiesta y Máscaras\n**Dionisio** (Baco para los romanos) es el dios del teatro. Sus rituales eran pura emoción y transformación, lo que dio origen al uso de máscaras y la actuación."
+      }
+    }
+  ]
+}

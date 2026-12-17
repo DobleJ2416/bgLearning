@@ -1,0 +1,72 @@
+[
+  {
+    "id": "eco-sys-01",
+    "nivel": "básico",
+    "tema": "Niveles de Organización",
+    "pregunta": "Un grupo de lobos grises que viven en el mismo bosque y se reproducen entre sí constituye una:",
+    "opciones": [
+      "Comunidad",
+      "Población",
+      "Biosfera",
+      "Especie solitaria"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><b style='color:#3498DB;'>La Regla del Grupo:</b><br>$\\bullet$ <b>Población:</b> Misma especie, mismo lugar (Manada de lobos).<br>$\\bullet$ <b>Comunidad:</b> Varias especies juntas (Lobos + Pinos + Conejos).<br>Como solo hablamos de lobos, es población.</div>"
+  },
+  {
+    "id": "eco-sys-02",
+    "nivel": "básico",
+    "tema": "Factores Abióticos",
+    "pregunta": "¿Cuál de los siguientes NO es un factor biótico (vivo) del ecosistema?",
+    "opciones": [
+      "Hongos descomponedores",
+      "Bacterias del suelo",
+      "Temperatura del agua",
+      "Árboles de roble"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-practice'><b style='color:#95A5A6;'>Bio = Vida:</b><br>Hongos, bacterias y árboles están vivos (Bióticos).<br>La <b>Temperatura</b> es un factor físico (Abiótico), igual que la luz o la lluvia.</div>"
+  },
+  {
+    "id": "eco-sys-03",
+    "nivel": "intermedio",
+    "tema": "Relaciones Ecológicas",
+    "pregunta": "El pez payaso vive entre los tentáculos de la anémona de mar. El pez obtiene protección y la anémona obtiene limpieza y comida. Ambos se benefician. ¿Qué relación es?",
+    "opciones": [
+      "Parasitismo (+/-)",
+      "Comensalismo (+/0)",
+      "Mutualismo (+/+)",
+      "Competencia (-/-)"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-theory'><b style='color:#27AE60;'>Ganar-Ganar:</b><br>Si <b>ambos</b> salen ganando, es Mutualismo.<br>En el comensalismo uno gana y al otro le da igual.<br>En el parasitismo uno gana y el otro sufre.</div>"
+  },
+  {
+    "id": "eco-sys-04",
+    "nivel": "intermedio",
+    "tema": "Cadena Trófica",
+    "pregunta": "En una cadena alimenticia, ¿qué papel juegan los organismos autótrofos (como las plantas) que transforman la energía solar en química?",
+    "opciones": [
+      "Consumidores Primarios",
+      "Descomponedores",
+      "Productores",
+      "Consumidores Terciarios"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-practice'><b style='color:#2ECC71;'>La Base de la Pirámide:</b><br>Nadie come luz solar excepto las plantas y algas.<br>Ellas <b>producen</b> la comida para todos los demás. Por eso son los Productores.</div>"
+  },
+  {
+    "id": "eco-sys-05",
+    "nivel": "avanzado",
+    "tema": "Biomas",
+    "pregunta": "Identifica el bioma: Suelo permanentemente congelado (Permafrost), sin árboles, temperaturas bajo cero la mayor parte del año y vegetación de musgos y líquenes.",
+    "opciones": [
+      "Taiga (Bosque Boreal)",
+      "Tundra",
+      "Desierto",
+      "Estepa"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><b style='color:#3498DB;'>El desierto de hielo:</b><br>La clave es el <b>Permafrost</b> y la <b>ausencia de árboles</b>.<br>La Taiga es fría pero tiene pinos. La Tundra es demasiado extrema para que crezcan raíces profundas.</div>"
+  }
+]

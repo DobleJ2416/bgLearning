@@ -1,0 +1,293 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "cien-fisica-hidraulica",
+  "preguntas": [
+    {
+      "id": "cien-fisica-hidraulica-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Concepto de Presión",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Quién ejerce más presión sobre el suelo: un elefante de $5000 \\text{ kg}$ o una mujer de $60 \\text{ kg}$ con tacones de aguja?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "El elefante (pesa muchísimo más)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "La mujer (por el área pequeña del tacón)",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Ejercen la misma presión",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Depende de la gravedad",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Fórmula:**\nAunque el elefante tiene mucha Fuerza ($F$), sus patas son grandes ($A$ grande).\nLa mujer concentra todo su peso en un punto minúsculo ($A$ muy pequeña), disparando la presión.\n**Conclusión:** Área pequeña = Presión Gigante.",
+        "formula": "P = \\frac{F}{A}"
+      }
+    },
+    {
+      "id": "cien-fisica-hidraulica-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Presión Hidrostática",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Tres buzos nadan a $10 \\text{ m}$ de profundidad: uno en una alberca olímpica, otro en un lago pequeño y otro en medio del mar. ¿Quién siente mayor presión?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "El del mar (es inmenso)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "El de la alberca (es cerrada)",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "El del lago",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Todos sienten (casi) la misma presión",
+          "esFormula": false
+        }
+      ],
+      "correcta": "d",
+      "pista": null,
+      "explicacion": {
+        "texto": "La presión **SOLO** depende de la profundidad ($h$) y la densidad del agua.\nNo importa si estás en un vaso gigante o en el océano; si la profundidad es la misma, la presión es la misma.\n(Asumiendo que la densidad del agua salada y dulce fuera similar para fines prácticos).",
+        "formula": "P_h = \\rho \\cdot g \\cdot h"
+      }
+    },
+    {
+      "id": "cien-fisica-hidraulica-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Principio de Pascal",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "En una prensa hidráulica, el émbolo pequeño tiene área $2 \\text{ m}^2$ y el grande $10 \\text{ m}^2$. Si aplicas $20 \\text{ N}$ en el pequeño, ¿cuánto levanta el grande?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "20 N",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "4 N",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "100 N",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "200 N",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Regla de Proporción:**\nEl área creció 5 veces ($2 \\to 10$).\nPor lo tanto, la fuerza se multiplica por 5.\n**Formalmente:** $F_2 = (F_1 \\cdot A_2) / A_1$",
+        "formula": "20 \\text{ N} \\times 5 = \\mathbf{100 \\text{ N}}"
+      }
+    },
+    {
+      "id": "cien-fisica-hidraulica-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Principio de Arquímedes",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Un barco de acero flota en el mar. ¿Por qué ocurre esto si el acero es más denso que el agua?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Porque tiene motores potentes",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Porque el acero flota naturalmente",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Porque su forma desplaza mucha agua (Empuje > Peso)",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Porque la tensión superficial lo sostiene",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Densidad Promedio:**\nEl barco no es un bloque sólido; está lleno de aire. Al tener mucho volumen, desplaza muchísima agua.\nComo desaloja toneladas de agua, el empuje hacia arriba es suficiente para vencer su peso.",
+        "formula": "\\text{Empuje} = \\text{Peso del agua desalojada}"
+      }
+    },
+    {
+      "id": "cien-fisica-hidraulica-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Cálculo de Densidad",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Un cubo de metal tiene una masa de $4000 \\text{ kg}$ y un volumen de $2 \\text{ m}^3$. ¿Cuál es su densidad?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "8000 kg/m³",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "2000 kg/m³",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "0.5 kg/m³",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "2 kg/m³",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Fórmula:** $\\rho = \\frac{m}{V}$\nSustituimos directo:\nResultado: **2000 kg/m³**",
+        "formula": "\\rho = \\frac{4000}{2}"
+      }
+    },
+    {
+      "id": "cien-fisica-hidraulica-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Bernoulli y Aviación",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Según el principio de Bernoulli, ¿qué sucede en el ala de un avión para que este pueda volar?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "El aire pasa más lento arriba, creando mayor presión",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "El aire pasa más rápido arriba, creando MENOR presión",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "El aire empuja el ala desde abajo solamente",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "La densidad del aire cambia drásticamente",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Relación Velocidad-Presión:**\nA **mayor velocidad** del fluido, **menor presión**.\nComo el aire viaja rápido por encima del ala (baja presión) y lento por abajo (alta presión), la diferencia empuja el avión hacia arriba ($F_{sustentación}$)."
+      }
+    }
+  ]
+}

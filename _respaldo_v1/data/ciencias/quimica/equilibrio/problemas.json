@@ -1,0 +1,72 @@
+[
+  {
+    "id": "quim-equil-01",
+    "nivel": "básico",
+    "tema": "Función del Catalizador",
+    "pregunta": "¿Qué hace exactamente un catalizador para acelerar una reacción química?",
+    "opciones": [
+      "Aumenta la temperatura de la mezcla",
+      "Disminuye la Energía de Activación necesaria",
+      "Aumenta la cantidad de productos finales",
+      "Elimina los reactivos"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><b style='color:#3498DB;'>El Atajo:</b><br>El catalizador NO cambia la energía final ni la cantidad de producto.<br>Solo <b style='color:#2ECC71;'>baja la barrera</b> de entrada (Energía de Activación) para que las moléculas reaccionen con menos esfuerzo.</div>"
+  },
+  {
+    "id": "quim-equil-02",
+    "nivel": "intermedio",
+    "tema": "Le Châtelier (Presión)",
+    "pregunta": "En la producción de Amoniaco: $N_2(g) + 3H_2(g) \\rightleftharpoons 2NH_3(g)$.<br>Si <b>aumentas la presión</b> del tanque, ¿hacia dónde se desplaza el equilibrio?",
+    "opciones": [
+      "Hacia la Derecha (Produce más Amoniaco)",
+      "Hacia la Izquierda (Se rompe el Amoniaco)",
+      "No pasa nada",
+      "Se detiene la reacción"
+    ],
+    "correcta": 0,
+    "explicacion": "<div class='example-card is-practice'><b style='color:#E74C3C;'>Espacio vs Presión:</b><br>$\\bullet$ Izquierda: 1 mol $N_2$ + 3 moles $H_2$ = <b>4 moles de gas</b> (Ocupan mucho espacio).<br>$\\bullet$ Derecha: <b>2 moles</b> de $NH_3$ (Ocupan poco espacio).<br>Al apretar (subir presión), el sistema huye hacia donde ocupa menos espacio $\\to$ <b>Derecha</b>.</div>"
+  },
+  {
+    "id": "quim-equil-03",
+    "nivel": "intermedio",
+    "tema": "Le Châtelier (Temperatura)",
+    "pregunta": "Una reacción es <b>Exotérmica</b> (libera calor al ocurrir). Si <b>calientas</b> el recipiente, ¿qué hace el sistema?",
+    "opciones": [
+      "Produce más (se va a la derecha)",
+      "Se frena y regresa a reactivos (se va a la izquierda)",
+      "Explota inmediatamente",
+      "El calor actúa como catalizador"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><b style='color:#F1C40F;'>El Calor es un Producto:</b><br>Imagina la reacción como: $A + B \\to C + \\text{Calor}$.<br>Si tú agregas Calor (que está a la derecha), el sistema se satura y trata de consumirlo yendo hacia el lado contrario $\\to$ <b>Izquierda</b> (Reactivos).</div>"
+  },
+  {
+    "id": "quim-equil-04",
+    "nivel": "avanzado",
+    "tema": "Constante de Equilibrio ($K_{eq}$)",
+    "pregunta": "Si calculas la constante $K_{eq}$ de una reacción y te da un valor gigante ($1.5 \\times 10^5$), ¿qué significa?",
+    "opciones": [
+      "Que la reacción es muy lenta",
+      "Que casi todo se convirtió en Productos (Reacción completa)",
+      "Que casi no reaccionó nada (Quedaron puros Reactivos)",
+      "Que la reacción es reversible a partes iguales"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><div style='text-align:center;'>$$ K_{eq} = \\frac{[Productos]}{[Reactivos]} $$</div>Si el número es enorme, significa que el numerador (Productos) es enorme comparado con los Reactivos.<br>La reacción fue un éxito total hacia la derecha.</div>"
+  },
+  {
+    "id": "quim-equil-05",
+    "nivel": "avanzado",
+    "tema": "Factores de Velocidad",
+    "pregunta": "¿Por qué la carne molida se echa a perder más rápido que un trozo de bistec entero, si ambos están a la misma temperatura?",
+    "opciones": [
+      "Porque la carne molida tiene más bacterias de fábrica",
+      "Porque tiene mayor Superficie de Contacto expuesta al aire",
+      "Porque el molino le agregó calor",
+      "Es un mito, se pudren igual"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-practice'><b style='color:#3498DB;'>Superficie de Contacto:</b><br>Al molerla, expones el interior de la carne al oxígeno y bacterias.<br>Más área expuesta = Más choques = Reacción de descomposición más rápida.</div>"
+  }
+]

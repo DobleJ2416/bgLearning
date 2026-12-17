@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "materia": "Inglés",
+    "bloque": "Vocabulary",
+    "tema": "WH- Questions & Prepositions"
+  },
+  "contenido": [
+    {
+      "titulo": "1. Las WH- Words",
+      "texto": "Palabras clave para preguntar información específica.",
+      "formula": "<div class='example-card is-theory'><ul style='padding-left:20px; margin:0; font-size:0.9em;'><li><b>What:</b> Qué / Cuál (Cosas).</li><li><b>Where:</b> Dónde (Lugares).</li><li><b>When:</b> Cuándo (Tiempo).</li><li><b>Who:</b> Quién (Personas).</li><li><b>Why:</b> Por qué (Razón -> Respuesta: Because).</li><li><b>How:</b> Cómo (Manera).</li></ul></div>"
+    },
+    {
+      "titulo": "2. Prepositions of Place (IN, ON, AT)",
+      "texto": "El triángulo de la ubicación.",
+      "formula": "<div class='example-card is-theory'><div style='display:flex; flex-direction:column; gap:5px;'><div style='background:rgba(241, 196, 15, 0.1); padding:5px;'><b>IN (Dentro/General):</b> Países, ciudades, cajas.<br><i>In Mexico, In the box.</i></div><div style='background:rgba(230, 126, 34, 0.1); padding:5px;'><b>ON (Sobre/Superficie):</b> Calles, mesas, días.<br><i>On the table, On Monday.</i></div><div style='background:rgba(231, 76, 60, 0.1); padding:5px;'><b>AT (Punto Específico):</b> Horas, direcciones exactas.<br><i>At 5:00 PM, At home.</i></div></div></div>"
+    }
+  ]
+}

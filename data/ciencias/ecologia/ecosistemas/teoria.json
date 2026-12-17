@@ -1,0 +1,398 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "cien-ecologia-ecosistemas",
+    "materia": "Ciencias Experimentales",
+    "bloque": "Ecología",
+    "tema": "Estructura del Medio Ambiente",
+    "niveles": [
+      "secundaria",
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": []
+  },
+  "secciones": [
+    {
+      "id": "niveles-de-organizacion",
+      "titulo": "Niveles de Organización",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La ecología estudia la vida en una jerarquía, desde uno solo hasta todo el planeta."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "1. Población",
+              "descripcion": "Conjunto de individuos de la **misma especie** que viven en el mismo lugar y tiempo (Ej. Manada de lobos).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "2. Comunidad",
+              "descripcion": "Conjunto de **diferentes poblaciones** interactuando (Ej. Lobos + Pinos + Conejos).",
+              "tono": "alerta"
+            },
+            {
+              "titulo": "3. Ecosistema",
+              "descripcion": "La Comunidad (vivos) + El Medio Físico (clima, suelo, agua). Es la interacción total.",
+              "tono": "exito"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "factores-del-ecosistema",
+      "titulo": "Factores del Ecosistema",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "¿Qué compone un ecosistema? Lo que vive y lo que no."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Tipo",
+            "🐰 Bióticos (Vivos)",
+            "☀️ Abióticos (No Vivos)"
+          ],
+          "filas": [
+            [
+              "Definición",
+              "Todos los seres vivos y sus interacciones.",
+              "Factores físicos y químicos que permiten la vida."
+            ],
+            [
+              "Ejemplos",
+              "Animales, Plantas, Hongos, Bacterias.",
+              "Luz solar, Temperatura, Agua, pH del suelo, Aire."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cadena-trofica-energia",
+      "titulo": "Cadena Trófica (Energía)",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "¿Quién se come a quién? El flujo de energía en el ecosistema."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Productores (Autótrofos)",
+              "descripcion": "La base. Plantas y algas que fabrican su propia comida usando el sol (Fotosíntesis).",
+              "tono": "exito"
+            },
+            {
+              "titulo": "Consumidores (Heterótrofos)",
+              "descripcion": "Comen a otros. **Primarios** (Herbívoros), **Secundarios** (Carnívoros) y **Terciarios** (Depredadores tope).",
+              "tono": "alerta"
+            },
+            {
+              "titulo": "Descomponedores",
+              "descripcion": "Hongos y bacterias. Reciclan la materia muerta y devuelven nutrientes al suelo.",
+              "tono": "definicion"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "relaciones-ecologicas",
+      "titulo": "Relaciones Ecológicas",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Cómo interactúan las especies. Simbiosis y competencia."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Relación",
+            "Efecto",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              "Mutualismo",
+              "$(+/+)$ Ambos ganan",
+              "Abeja y Flor. (Polen a cambio de néctar)."
+            ],
+            [
+              "Comensalismo",
+              "$(+/0)$ Uno gana, otro igual",
+              "Rémora y Tiburón. (Rémora come sobras, tiburón ni se entera)."
+            ],
+            [
+              "Parasitismo",
+              "$(+/-)$ Uno gana, otro pierde",
+              "Piojo y Humano. (Piojo chupa sangre, humano sufre)."
+            ],
+            [
+              "Competencia",
+              "$(-/-)$ Ambos gastan energía",
+              "Dos leones peleando por territorio."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biomas-terrestres-vision-general",
+      "titulo": "Biomas Terrestres: Visión General",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Zonas bioclimáticas definidas por su clima y vegetación dominante."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "titulo": "Los 2 factores clave",
+          "texto": "🌡️ Temperatura\n💧 Precipitación (Lluvia)\nLa combinación de cuánto llueve y qué temperatura hace determina qué plantas pueden crecer y qué animales pueden vivir ahí."
+        }
+      ]
+    },
+    {
+      "id": "tundra-el-desierto-helado",
+      "titulo": "Tundra (El Desierto Helado)",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "El bioma más frío de todos. Cerca de los polos."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Clima",
+              "descripcion": "Frío extremo. Inviernos largos y oscuros. Poca lluvia (nieve).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Suelo",
+              "descripcion": "**Permafrost:** Una capa de tierra permanentemente congelada.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Vida",
+              "descripcion": "Sin árboles (no pueden echar raíces). Solo musgos y líquenes. Osos polares, renos.",
+              "tono": "exito"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bosque-templado-deciduo",
+      "titulo": "Bosque Templado (Deciduo)",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "El bioma de las 4 estaciones bien marcadas."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Clima",
+              "descripcion": "Veranos cálidos, inviernos fríos. Lluvia moderada todo el año.",
+              "tono": "alerta"
+            },
+            {
+              "titulo": "Flora",
+              "descripcion": "Árboles **Caducifolios** (pierden sus hojas en otoño para ahorrar agua y energía), como Robles y Arces.",
+              "tono": "exito"
+            },
+            {
+              "titulo": "Fauna",
+              "descripcion": "Osos, ciervos, ardillas. Muchos animales hibernan.",
+              "tono": "definicion"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "selva-tropical-humeda",
+      "titulo": "Selva Tropical (Húmeda)",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "El pulmón del planeta. Cerca del ecuador. Máxima biodiversidad."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Clima",
+              "descripcion": "Calor y mucha lluvia todo el año. No hay invierno.",
+              "tono": "alerta"
+            },
+            {
+              "titulo": "Flora",
+              "descripcion": "Vegetación densa y estratificada (por capas). Árboles gigantes, lianas, orquídeas.",
+              "tono": "exito"
+            },
+            {
+              "titulo": "Fauna",
+              "descripcion": "La mayor variedad del mundo. Monos, jaguares, tucanes, insectos gigantes.",
+              "tono": "principal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "desierto",
+      "titulo": "Desierto",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "El bioma de los extremos. Escasez crítica de agua."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Clima",
+              "descripcion": "Precipitación muy baja ($<250$ mm/año). Días muy calurosos, noches muy frías.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Adaptaciones",
+              "descripcion": "**Plantas (Xerófitas):** Cactus con espinas (para no perder agua) y tallos carnosos.\n**Animales:** Nocturnos (salen cuando refresca), reptiles, camellos.",
+              "tono": "exito"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pastizal-sabana",
+      "titulo": "Pastizal / Sabana",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Tierras de hierba donde los árboles son escasos."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Características",
+              "descripcion": "Lluvias estacionales (una época seca larga y una húmeda corta). Incendios naturales frecuentes.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Vida",
+              "descripcion": "Grandes extensiones de pasto (gramíneas). Hogar de grandes herbívoros (Bisoñes en pastizal, Cebras/Leones en sabana).",
+              "tono": "definicion"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

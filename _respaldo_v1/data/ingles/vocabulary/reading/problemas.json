@@ -1,0 +1,16 @@
+[
+  {
+    "id": "ing-read-01",
+    "nivel": "intermedio",
+    "tema": "Reading Comprehension",
+    "pregunta": "<b>Read the text:</b><br>'Sarah loves weekends. On Saturdays, she goes to the park with her dog, Max. On Sundays, she visits her grandmother and they cook pasta.'<br><br><b>Question:</b> What does Sarah do on Sundays?",
+    "opciones": [
+      "She goes to the park.",
+      "She walks Max.",
+      "She visits her grandmother.",
+      "She sleeps all day."
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #F39C12; padding-left:10px;'><div style='color:#D35400; font-weight:bold;'>🔎 Pista: Scanning</div>Busca la palabra clave 'Sunday' en el texto. Ahí dice: 'she visits her grandmother'. Esa es la respuesta directa.</div></div>"
+  }
+]

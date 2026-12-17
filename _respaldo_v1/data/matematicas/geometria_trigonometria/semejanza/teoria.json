@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "uuid": "geo-semejanza-001",
+    "bloque": "Geometría",
+    "tema": "Semejanza y Teorema de Tales",
+    "video_info": {
+      "url": "https://youtu.be/U6Z7B4K8Z2o",
+      "id_youtube": "U6Z7B4K8Z2o",
+      "duracion": "10 min"
+    },
+    "tags": ["semejanza", "congruencia", "tales", "proporciones"]
+  },
+  "contenido": [
+    {
+      "id": "sem-01",
+      "orden": 1,
+      "tipo_visual": "html_custom",
+      "titulo": "1. Congruencia vs Semejanza",
+      "texto": "Imagina una foto en tu celular. Si haces 'zoom', la imagen cambia de tamaño pero no se deforma. Eso es la semejanza.",
+      "niveles": ["secundaria", "prepa"],
+      "contenido_html": "<div class='example-card is-theory' style='padding:20px;'><div class='custom-grid-row'><div class='box-result' style='border-color:var(--primary); background:rgba(74, 144, 226, 0.05);'><div style='font-size:2.5rem; margin-bottom:10px; color:var(--primary);'>$$ \\cong $$</div><div style='font-weight:900; color:var(--primary); margin-bottom:5px;'>CONGRUENTES</div><div style='font-size:0.85rem;'>Son copias exactas.<br>Mismo tamaño y forma.</div></div><div class='box-result' style='border-color:var(--accent); background:rgba(230, 126, 34, 0.05);'><div style='font-size:2.5rem; margin-bottom:10px; color:var(--accent);'>$$ \\sim $$</div><div style='font-weight:900; color:var(--accent); margin-bottom:5px;'>SEMEJANTES</div><div style='font-size:0.85rem;'>Misma forma, distinto tamaño.<br>Efecto 'Zoom'.</div></div></div></div>",
+      "puntos_clave": [
+        "En la semejanza, los ángulos <b>NUNCA</b> cambian.",
+        "Solo cambian los lados mediante un factor de proporción (Escala)."
+      ]
+    },
+    {
+      "id": "sem-02",
+      "orden": 2,
+      "tipo_visual": "html_custom",
+      "titulo": "2. Criterios de Semejanza",
+      "texto": "No necesitas medir todos los lados y ángulos. Dos triángulos son semejantes si cumplen <b>SOLO UNA</b> de estas condiciones clave:",
+      "niveles": ["secundaria", "prepa"],
+      "contenido_html": "<div class='example-card is-definition' style='padding:20px;'><div class='concept-grid'><div class='concept-card-mini' style='border-color:var(--primary);'><span class='concept-title' style='color:var(--primary); font-size:1.2rem;'>AA</span><div style='font-size:0.85rem; font-weight:bold; margin-bottom:5px;'>2 Ángulos Iguales</div><small style='color:var(--text-light);'>¡El más usado!</small></div><div class='concept-card-mini' style='border-color:var(--success);'><span class='concept-title' style='color:var(--success); font-size:1.2rem;'>LLL</span><div style='font-size:0.85rem; font-weight:bold; margin-bottom:5px;'>3 Lados Proporc.</div><small style='color:var(--text-light);'>Misma escala</small></div><div class='concept-card-mini' style='border-color:var(--wrong);'><span class='concept-title' style='color:var(--wrong); font-size:1.2rem;'>LAL</span><div style='font-size:0.85rem; font-weight:bold; margin-bottom:5px;'>2 Lados + 1 Ángulo</div><small style='color:var(--text-light);'>Ángulo en medio</small></div></div></div>",
+      "puntos_clave": [
+        "<b>AA:</b> Es el favorito en los exámenes. Si demuestras que dos ángulos son iguales, ¡ya ganaste!",
+        "<b>LAL:</b> Acuérdate del 'Sándwich': el ángulo igual debe estar atrapado <b>justo en medio</b> de los lados proporcionales.",
+        "<b>LLL:</b> Significa que todos los lados crecieron o encogieron con la misma 'talla' (ej. todos al doble)."
+      ]
+    },
+    {
+      "id": "sem-03",
+      "orden": 3,
+      "tipo_visual": "html_custom",
+      "titulo": "3. Teorema de Tales",
+      "texto": "Si cortas un triángulo con una línea paralela a uno de sus lados, creas un 'triángulo bebé' en la punta que es <b>semejante</b> al triángulo grande.",
+      "niveles": ["secundaria", "prepa"],
+      "contenido_html": "<div class='example-card is-engineering' style='padding:0;'><div class='hero-math-box' style='margin:0; border:none; border-bottom:1px solid var(--border-color); border-radius:16px 16px 0 0;'><div class='hero-formula'>$$ \\frac{\\text{\\textcolor{#4A90E2}{Lado Grande}}}{\\text{\\textcolor{#E74C3C}{Lado Pequeño}}} = \\frac{\\text{\\textcolor{#4A90E2}{Base Grande}}}{\\text{\\textcolor{#E74C3C}{Base Pequeña}}} $$</div><div style='font-size:0.9rem; opacity:0.7;'>Regla de Tres Visual</div></div><div style='padding:20px; text-align:center;'><div style='font-size:0.95rem;'>Separa los triángulos mentalmente: El <strong style='color:var(--primary);'>Papá</strong> y el <strong style='color:var(--wrong);'>Bebé</strong>. Luego, simplemente compara sus partes iguales.</div></div></div>",
+      "puntos_clave": [
+        "Es una regla de tres directa: 'El <b style='color:var(--primary)'>Grande</b> es al <b style='color:var(--wrong)'>Pequeño</b>'.",
+        "Es el principio fundamental que se usa para calcular alturas de edificios o árboles grandes usando solo la medida de su sombra."
+      ]
+    }
+  ]
+}

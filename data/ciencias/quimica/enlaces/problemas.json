@@ -1,0 +1,251 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "cien-quimica-enlaces",
+  "preguntas": [
+    {
+      "id": "cien-quimica-enlaces-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Lewis y Electrones de Valencia",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Para dibujar la estructura de Lewis del ion Nitrato ($NO_3^-$), ¿cuántos electrones totales debes distribuir?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "23 electrones",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "24 electrones",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "5 electrones",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "32 electrones",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Suma Total:**",
+        "pasos": [
+          "Nitrógeno (Grupo 15): $5e^-$.",
+          "Oxígeno (Grupo 16): $6e^- \\times 3 = 18e^-$.",
+          "Carga ($-1$): Sumas $1e^-$ extra."
+        ],
+        "formula": "5 + 18 + 1 = \\mathbf{24 \\, e^-}"
+      }
+    },
+    {
+      "id": "cien-quimica-enlaces-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Propiedades de Enlaces",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Tienes una sustancia blanca que funde a $801^{\\circ}C$ (muy alto), es sólida y frágil, y conduce electricidad solo cuando la disuelves en agua. ¿Qué tipo de enlace tiene?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Covalente Polar",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Covalente No Polar",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Metálico",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Iónico",
+          "esFormula": false
+        }
+      ],
+      "correcta": "d",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Huella Digital Iónica:**\nLos compuestos iónicos (como la sal) forman redes cristalinas muy fuertes.",
+        "pasos": [
+          "**Punto de fusión alto:** Cuesta mucha energía romper la red.",
+          "**Conductividad:** Solo conducen disueltos porque los iones se liberan."
+        ]
+      }
+    },
+    {
+      "id": "cien-quimica-enlaces-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Geometría Molecular (VSEPR)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "El Metano ($CH_4$) y el Agua ($H_2O$) tienen al átomo central rodeado de 4 'cosas' (enlaces o pares libres). Sin embargo, el ángulo del agua es menor ($104.5^{\\circ}$) que el del metano ($109.5^{\\circ}$). ¿Por qué?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Porque el átomo de Oxígeno es más grande",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Porque los pares libres del Oxígeno ocupan mucho espacio y empujan a los enlaces hacia abajo",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Porque el Hidrógeno del agua es más pesado",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Porque el metano es un gas",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Efecto de Pares Libres:**\nLos pares de electrones solitarios (que no enlazan) son 'gordos' y repulsivos.\nEl Oxígeno tiene 2 pares libres que ejercen mucha presión sobre los enlaces H-O, cerrando el ángulo más de lo normal."
+      }
+    },
+    {
+      "id": "cien-quimica-enlaces-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Fuerzas Intermoleculares",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Por qué el Ácido Fluorhídrico ($HF$) hierve a $20^{\\circ}C$ mientras que el Ácido Clorhídrico ($HCl$) hierve a $-85^{\\circ}C$, si el Cloro es más pesado?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Porque el Flúor es radiactivo",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Porque el HF forma Puentes de Hidrógeno (F es parte del grupo FON)",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Porque el HCl tiene enlaces iónicos",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Es un error, el HCl debería hervir a mayor temperatura",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**El Poder del FON:**\nAunque el HCl es más pesado, sus fuerzas son solo dipolo-dipolo (medias).\nEl HF tiene Hidrógeno unido a Flúor, creando **Puentes de Hidrógeno**, que son un pegamento molecular muchísimo más fuerte, requiriendo más calor para hervir."
+      }
+    },
+    {
+      "id": "cien-quimica-enlaces-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Polaridad Molecular",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "El Tetracloruro de Carbono ($CCl_4$) tiene 4 enlaces polares C-Cl. Sin embargo, la molécula en su conjunto es NO POLAR. ¿Cómo es posible?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Porque el Cloro no es electronegativo",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Porque la molécula es perfectamente simétrica (Tetraédrica) y los vectores se anulan",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Porque el Carbono absorbe la carga",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Porque es un líquido volátil",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Simetría = Cancelación:**\nImagina a 4 personas tirando de una cuerda con la misma fuerza en direcciones opuestas (forma de tetraedro).\nAunque cada uno tire fuerte (enlace polar), el centro no se mueve. La suma de fuerzas es cero $\\to$ Molécula No Polar."
+      }
+    }
+  ]
+}

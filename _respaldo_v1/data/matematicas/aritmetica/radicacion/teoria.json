@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "uuid": "arit-radicacion-001",
+    "bloque": "Aritmética",
+    "tema": "Radicación",
+    "video_info": {
+      "url": "https://youtu.be/gPvMhG8EvMc",
+      "id_youtube": "gPvMhG8EvMc",
+      "duracion": "8 min"
+    },
+    "tags": ["raices", "exponentes", "algebra"]
+  },
+  "contenido": [
+    {
+      "id": "rad-01",
+      "orden": 1,
+      "tipo_visual": "html_custom",
+      "titulo": "1. ¿Qué es una Raíz?",
+      "texto": "Es la operación inversa de la potencia. Pregunta: \"¿Qué número multiplicado por sí mismo 'n' veces me da esto?\".",
+      "niveles": ["secundaria", "prepa", "uni"],
+      "contenido_html": "<div class='example-card is-theory' style='padding:0;'><div class='hero-math-box' style='margin:0; border:none; border-bottom:1px solid var(--border-color); border-radius:16px 16px 0 0;'><div class='hero-formula'>$$ \\sqrt[n]{x} = r \\iff r^n = x $$</div><div style='font-size:0.9rem; opacity:0.7;'>El ciclo Potencia-Raíz</div></div><div style='padding:20px;'><div class='custom-grid-row'><div class='box-result' style='background:rgba(46, 204, 113, 0.1); border-color:var(--success);'><div style='font-weight:bold; color:var(--success); margin-bottom:5px;'>Raíz Cuadrada</div><div style='font-family:monospace; margin-bottom:5px;'>$$ \\sqrt{9} = 3 $$</div><div style='font-size:0.8rem;'>Porque $$ 3^2 = 9 $$</div></div><div class='box-result' style='background:rgba(52, 152, 219, 0.1); border-color:var(--primary);'><div style='font-weight:bold; color:var(--primary); margin-bottom:5px;'>Raíz Cúbica</div><div style='font-family:monospace; margin-bottom:5px;'>$$ \\sqrt[3]{8} = 2 $$</div><div style='font-size:0.8rem;'>Porque $$ 2^3 = 8 $$</div></div></div></div></div>",
+      "puntos_clave": [
+        "Si no hay índice escrito, se asume que es un 2 (Raíz Cuadrada).",
+        "Las raíces de índice par (2, 4...) de números negativos no existen en los Reales."
+      ]
+    },
+    {
+      "id": "rad-02",
+      "orden": 2,
+      "tipo_visual": "html_custom",
+      "titulo": "2. Anatomía Radical",
+      "texto": "Identifica las partes. El índice te dice qué tan fuerte es la raíz.",
+      "niveles": ["secundaria", "prepa"],
+      "contenido_html": "<div class='example-card is-definition' style='padding:25px;'><div style='text-align:center; margin-bottom:25px; font-size:2.5rem; font-weight:bold;'>$$ \\sqrt[\\textcolor{#F39C12}{n}]{\\textcolor{#4A90E2}{x}} = \\textcolor{#2ECC71}{r} $$</div><div class='concept-grid'><div class='concept-card-mini' style='border-color:var(--accent);'><span class='concept-title' style='color:var(--accent);'>$$ n $$ Índice</span><div style='font-size:0.85rem;'>Grado de la raíz</div></div><div class='concept-card-mini' style='border-color:var(--primary);'><span class='concept-title' style='color:var(--primary);'>$$ x $$ Radicando</span><div style='font-size:0.85rem;'>Número de adentro</div></div><div class='concept-card-mini' style='border-color:var(--success);'><span class='concept-title' style='color:var(--success);'>$$ r $$ Raíz</span><div style='font-size:0.85rem;'>Resultado final</div></div></div></div>",
+      "puntos_clave": [
+        "El símbolo se llama 'Radical'."
+      ]
+    },
+    {
+      "id": "rad-03",
+      "orden": 3,
+      "tipo_visual": "html_custom",
+      "titulo": "3. Simplificación de Raíces ✂️",
+      "texto": "No todas las raíces son exactas. El truco es 'desarmar' el número buscando un cuadrado perfecto (4, 9, 16, 25...).",
+      "niveles": ["secundaria", "prepa", "uni"],
+      "contenido_html": "<div class='example-card is-engineering' style='padding:20px;'><div style='text-align:center; font-weight:bold; margin-bottom:15px; font-size:1.1rem;'>Simplificar $$ \\sqrt{12} $$</div><div style='display:flex; flex-direction:column; gap:10px;'><div style='display:flex; align-items:center; gap:15px; padding:10px; background:var(--background); border-radius:10px;'><div style='font-weight:bold; color:var(--text-light); width:20px;'>1</div><div style='flex:1;'>Desarmar en factores</div><div style='font-family:monospace; background:rgba(74, 144, 226, 0.1); padding:4px 8px; border-radius:6px;'>$$ \\sqrt{4 \\cdot 3} $$</div></div><div style='display:flex; align-items:center; gap:15px; padding:10px; background:var(--background); border-radius:10px;'><div style='font-weight:bold; color:var(--text-light); width:20px;'>2</div><div style='flex:1;'>Sacar raíz al perfecto</div><div style='font-family:monospace; background:rgba(46, 204, 113, 0.1); padding:4px 8px; border-radius:6px;'>$$ 2 \\cdot \\sqrt{3} $$</div></div></div><div style='margin-top:15px; text-align:center;'><span style='font-size:0.9rem; margin-right:10px;'>Resultado:</span><span class='pill-tag pill-green' style='font-size:1.2rem;'>$$ 2\\sqrt{3} $$</span></div></div>",
+      "puntos_clave": [
+        "¿Por qué 4x3 y no 6x2? Porque 6 y 2 no tienen raíz exacta. El 4 sí."
+      ]
+    },
+    {
+      "id": "rad-04",
+      "orden": 4,
+      "tipo_visual": "html_custom",
+      "titulo": "4. Exponente Fraccionario (Nivel Uni)",
+      "texto": "En cálculo, convertimos las raíces en potencias fraccionarias para poder derivarlas fácilmente.",
+      "niveles": ["uni"],
+      "contenido_html": "<div class='example-card is-theory' style='padding:20px; border:1px dashed var(--primary);'><div class='hero-formula' style='margin-bottom:15px;'>$$ \\sqrt[n]{x^m} = x^{\\frac{m}{n}} $$</div><div class='custom-grid-row'><div class='box-result'><div style='font-size:0.85rem; margin-bottom:5px; text-transform:uppercase; font-weight:bold;'>Raíz Cuadrada</div><div style='font-family:monospace; font-size:1.1rem;'>$$ \\sqrt{x} = x^{1/2} $$</div></div><div class='box-result'><div style='font-size:0.85rem; margin-bottom:5px; text-transform:uppercase; font-weight:bold;'>Raíz Cúbica</div><div style='font-family:monospace; font-size:1.1rem;'>$$ \\sqrt[3]{x^2} = x^{2/3} $$</div></div></div><div style='margin-top:15px; text-align:center; font-size:0.9rem; color:var(--text-light);'>\"El de adentro sube, el de afuera baja\"</div></div>",
+      "puntos_clave": [
+        "Esta propiedad es indispensable para Integrales y Derivadas."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,298 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "cien-fisica-electricidad",
+  "preguntas": [
+    {
+      "id": "cien-fisica-electricidad-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Ley de Coulomb",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Dos cargas se atraen con una fuerza de $100 \\text{ N}$. Si duplicamos la distancia que las separa, ¿cuál será la nueva fuerza?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "200 N",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "50 N",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "25 N",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "100 N (No cambia)",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Ley del Inverso Cuadrado:**\nLa distancia ($r$) está al cuadrado y abajo en la fórmula ($F \\propto 1/r^2$).\nSi la distancia es **Doble** ($2$), la fuerza se divide entre **Cuatro** ($2^2 = 4$).",
+        "formula": "100 / 4 = 25 \\text{ N}"
+      }
+    },
+    {
+      "id": "cien-fisica-electricidad-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Corriente Eléctrica",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Por un cable pasan $20 \\text{ Coulombs}$ de carga en $4 \\text{ segundos}$. ¿Cuál es la intensidad de la corriente?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "80 Amperes",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "5 Amperes",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "0.2 Amperes",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "16 Amperes",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Fórmula:** $I = \\frac{q}{t}$\nDividimos carga entre tiempo:\nResultado: **5 A**",
+        "formula": "I = \\frac{20}{4}"
+      }
+    },
+    {
+      "id": "cien-fisica-electricidad-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Ley de Ohm",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Un foco tiene una resistencia de $50 \\, \\Omega$ y se conecta a $120 \\text{ V}$. ¿Cuánta corriente circula por él?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "2.4 A",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "6000 A",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "0.41 A",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "12 A",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Fórmula:** $I = \\frac{V}{R}$\nDespejamos la corriente de la Ley de Ohm:\nResultado: **2.4 A**",
+        "formula": "I = \\frac{120}{50}"
+      }
+    },
+    {
+      "id": "cien-fisica-electricidad-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Resistividad",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Tienes dos cables del mismo material y grosor, pero el Cable A es el doble de largo que el Cable B. ¿Cuál tiene más resistencia?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "El Cable B",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "El Cable A",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Tienen la misma resistencia",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Depende del voltaje",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Concepto:**\nLa resistencia aumenta con la longitud ($R \\propto L$).\nEs como un pasillo: mientras más largo sea, más cansado es cruzarlo. Por lo tanto, el cable más largo (A) opone más resistencia."
+      }
+    },
+    {
+      "id": "cien-fisica-electricidad-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Circuito en Serie",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "En un circuito en serie hay tres resistencias: $10 \\, \\Omega$, $20 \\, \\Omega$ y $30 \\, \\Omega$. Si el voltaje total es $120 \\text{ V}$, ¿cuál es la corriente total?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "2 A",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "6 A",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "0.5 A",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "12 A",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "1. **Resistencia Total (**$R_T$**):** En serie se suman.\n$10 + 20 + 30 = 60 \\, \\Omega$\n2. **Ley de Ohm:** $I = V / R_T$\nResultado: **2 A**",
+        "formula": "I = 120 / 60"
+      }
+    },
+    {
+      "id": "cien-fisica-electricidad-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Concepto de Paralelo",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "En tu casa, si apagas la luz de la sala, la luz de la cocina NO se apaga. ¿Esto demuestra que están conectadas en...?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Serie",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Paralelo",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Mixto",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Cortocircuito",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Conexión en Paralelo:**\nCada aparato tiene su propio camino directo a la fuente de energía. Cortar el flujo en un camino (apagar un foco) no afecta a los demás.\n**En Serie:** Si quitas uno, se abre el circuito y se apaga todo."
+      }
+    }
+  ]
+}

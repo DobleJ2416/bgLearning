@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "materia": "Literatura",
+    "bloque": "Historia Literaria",
+    "tema": "Corrientes Literarias (Del Renacimiento al Boom)"
+  },
+  "contenido": [
+    {
+      "titulo": "1. El Gran Péndulo: ¿Cabeza o Corazón?",
+      "texto": "Las épocas se turnan. Cuando la gente se cansa de las reglas, se rebela. Cuando se cansa del caos, pone orden.",
+      "formula": "<div class='example-card is-theory'><div style='display:flex; justify-content:space-between; align-items:center; background:linear-gradient(90deg, rgba(52,152,219,0.1) 0%, rgba(231,76,60,0.1) 100%); padding:15px; border-radius:8px;'><div style='text-align:center;'><div style='font-size:2em;'>🧠</div><div style='color:#3498DB; font-weight:bold;'>Razón / Orden</div><div style='font-size:0.8em;'>Clásicos<br>Neoclasicismo<br>Realismo</div></div><div style='font-size:2em; opacity:0.5;'>↔️</div><div style='text-align:center;'><div style='font-size:2em;'>❤️</div><div style='color:#C0392B; font-weight:bold;'>Sentimiento / Caos</div><div style='font-size:0.8em;'>Barroco<br>Romanticismo<br>Vanguardias</div></div></div></div>"
+    },
+    {
+      "titulo": "2. Renacimiento vs. Barroco (S. XVI - XVII)",
+      "texto": "El despertar del ser humano frente al exceso de adorno.",
+      "formula": "<div class='example-card is-theory'><div style='display:grid; grid-template-columns: 1fr 1fr; gap:10px;'><div style='background:rgba(46, 204, 113, 0.1); border-top:4px solid #2ECC71; padding:8px; border-radius:4px;'><div style='color:#2ECC71; font-weight:bold; margin-bottom:5px;'>🌞 Renacimiento</div><div style='font-size:0.9em;'>El hombre es el centro (Humanismo). Buscan la belleza, el equilibrio y la armonía griega.<br><i>Ej: Garcilaso de la Vega, Shakespeare.</i></div></div><div style='background:rgba(155, 89, 182, 0.1); border-top:4px solid #9B59B6; padding:8px; border-radius:4px;'><div style='color:#9B59B6; font-weight:bold; margin-bottom:5px;'>⛪ Barroco</div><div style='font-size:0.9em;'>Exageración, pesimismo y mucho adorno. Lenguaje complicado (Hipérbaton).<br><i>Ej: <b>Sor Juana Inés de la Cruz</b> (La Décima Musa).</i></div></div></div></div>"
+    },
+    {
+      "titulo": "3. Neoclasicismo vs. Romanticismo (S. XVIII - XIX)",
+      "texto": "La pelea más famosa. Las reglas contra la libertad.",
+      "formula": "<div class='example-card is-theory'><div style='display:flex; flex-direction:column; gap:10px;'><div style='background:rgba(52, 152, 219, 0.1); border-left:4px solid #3498DB; padding:10px; border-radius:4px;'><div style='color:#3498DB; font-weight:bold;'>📐 Neoclasicismo (Ilustración)</div><div style='font-size:0.9em;'>\"La razón ante todo\". El arte debe enseñar (Didáctico). Odian la fantasía.<br><i>Ej: Fábulas de Samaniego.</i></div></div><div style='background:rgba(231, 76, 60, 0.1); border-left:4px solid #E74C3C; padding:10px; border-radius:4px;'><div style='color:#E74C3C; font-weight:bold;'>💔 Romanticismo</div><div style='font-size:0.9em;'>\"Yo siento, luego existo\". Rebelión total. Exaltación del YO, la libertad, la muerte y la naturaleza salvaje.<br><i>Ej: Bécquer, Edgar Allan Poe, Víctor Hugo.</i></div></div></div></div>"
+    },
+    {
+      "titulo": "4. Realismo (S. XIX)",
+      "texto": "Cansados de tanto drama romántico, deciden pintar la realidad tal cual es.",
+      "formula": "<div class='example-card is-theory'><div style='background:rgba(127, 140, 141, 0.1); border-left:4px solid #7F8C8D; padding:10px; border-radius:4px; display:flex; gap:10px; align-items:center;'><div style='font-size:2em;'>📷</div><div><div style='font-weight:bold; color:#7F8C8D;'>La Cámara Fotográfica</div><div style='font-size:0.9em;'>Objetividad científica. Describe la sociedad, la pobreza y la vida cotidiana sin maquillar nada. Nace el Naturalismo (Realismo sucio).<br><i>Ej: Benito Pérez Galdós, Balzac.</i></div></div></div></div>"
+    },
+    {
+      "titulo": "5. El Orgullo Latino: Modernismo y Boom",
+      "texto": "América Latina toma el micrófono mundial.",
+      "formula": "<div class='example-card is-theory'><div style='display:grid; grid-template-columns: 1fr 1fr; gap:10px;'><div style='background:rgba(241, 196, 15, 0.1); border:1px solid #F1C40F; padding:8px; border-radius:6px;'><div style='color:#D35400; font-weight:bold; margin-bottom:5px;'>🦢 Modernismo</div><div style='font-size:0.85em;'>Primer movimiento nacido en América. Busca la belleza exótica, cisnes y lujo.<br><b>Fundador: Rubén Darío</b> (Obra: \"Azul\").</div></div><div style='background:rgba(46, 204, 113, 0.1); border:1px solid #2ECC71; padding:8px; border-radius:6px;'><div style='color:#27AE60; font-weight:bold; margin-bottom:5px;'>🦋 Boom / Realismo Mágico</div><div style='font-size:0.85em;'>Lo mágico parece normal. Fenómeno editorial mundial (Años 60).<br><b>Autor clave: Gabriel García Márquez</b> (\"Cien años de soledad\").</div></div></div></div>"
+    }
+  ]
+}

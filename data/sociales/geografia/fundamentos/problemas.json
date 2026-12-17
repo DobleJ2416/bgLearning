@@ -1,0 +1,486 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "soci-geografia-fundamentos",
+  "preguntas": [
+    {
+      "id": "soci-geografia-fundamentos-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Paralelos y Ecuador",
+      "seccionTeoriaId": "coordenadas-geograficas-el-gps-del-papel",
+      "enunciado": {
+        "texto": "¿Qué nombre reciben las líneas imaginarias horizontales que rodean la Tierra y cuya línea principal de referencia (0°) es el Ecuador?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Meridianos", "esFormula": false },
+        { "id": "b", "texto": "Polos", "esFormula": false },
+        { "id": "c", "texto": "Paralelos", "esFormula": false },
+        { "id": "d", "texto": "Ejes terrestres", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "Son círculos paralelos al Ecuador que permiten medir la latitud hacia el Norte o el Sur.",
+      "explicacion": {
+        "texto": "Los **paralelos** son círculos imaginarios horizontales trazados de forma paralela al **Ecuador (0°)** y sirven para medir la **latitud** hacia el Norte o el Sur."
+      }
+    },
+    {
+      "id": "soci-geografia-fundamentos-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Cálculo de Husos Horarios (Este)",
+      "seccionTeoriaId": "husos-horarios-viajando-en-el-tiempo",
+      "enunciado": {
+        "texto": "Si en el Meridiano de Greenwich (0°) son las 15:00 horas, ¿qué hora será en una ciudad ubicada a 30° al **Este**?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "13:00 horas", "esFormula": false },
+        { "id": "b", "texto": "17:00 horas", "esFormula": false },
+        { "id": "c", "texto": "15:30 horas", "esFormula": false },
+        { "id": "d", "texto": "12:00 horas", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "Divide la diferencia de grados entre 15° para obtener las horas y recuerda que hacia el Este el reloj se adelanta.",
+      "explicacion": {
+        "texto": "Cada huso horario equivale a 15° de longitud, por lo que 30° ÷ 15° = **2 horas** de diferencia. Al desplazarse hacia el **Este**, se suman horas: 15:00 + 2 = **17:00 horas**."
+      }
+    },
+    {
+      "id": "soci-geografia-fundamentos-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Ubicación Hemisférica de México",
+      "seccionTeoriaId": "coordenadas-geograficas-el-gps-del-papel",
+      "enunciado": {
+        "texto": "De acuerdo con el Ecuador y el Meridiano de Greenwich, ¿en qué hemisferios se encuentra ubicado el territorio mexicano?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Hemisferio Sur y Oriental (Este)", "esFormula": false },
+        { "id": "b", "texto": "Hemisferio Norte y Occidental (Oeste)", "esFormula": false },
+        { "id": "c", "texto": "Hemisferio Sur y Occidental (Oeste)", "esFormula": false },
+        { "id": "d", "texto": "Hemisferio Norte y Oriental (Este)", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "Ubica a México respecto al Ecuador (arriba o abajo) y respecto a Greenwich (izquierda o derecha en el planisferio).",
+      "explicacion": {
+        "texto": "México se localiza por encima del Ecuador (**Hemisferio Norte**) y a la izquierda del Meridiano de Greenwich (**Hemisferio Occidental u Oeste**), como todo el continente americano."
+      }
+    },
+    {
+      "id": "soci-geografia-fundamentos-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Escala Grande vs Pequeña",
+      "seccionTeoriaId": "los-mapas-y-la-escala",
+      "enunciado": {
+        "texto": "¿Qué tipo de mapa utilizarías si necesitas observar con mucho detalle las calles y manzanas de una colonia (**escala grande**)?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Un mapa mundial (1:100,000,000)", "esFormula": false },
+        { "id": "b", "texto": "Un mapa continental (1:10,000,000)", "esFormula": false },
+        { "id": "c", "texto": "Un mapa nacional (1:1,000,000)", "esFormula": false },
+        { "id": "d", "texto": "Un plano local (1:10,000)", "esFormula": false }
+      ],
+      "correcta": "d",
+      "pista": "Cuanto menor es el denominador de la escala, menor es la reducción y mayor el nivel de detalle.",
+      "explicacion": {
+        "texto": "Una **escala grande** tiene un denominador pequeño (como **1:10,000**), lo que significa que la realidad se redujo menos veces y permite apreciar calles, manzanas y construcciones con alto detalle."
+      }
+    },
+    {
+      "id": "soci-geografia-fundamentos-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Meridianos y Longitud",
+      "seccionTeoriaId": "coordenadas-geograficas-el-gps-del-papel",
+      "enunciado": {
+        "texto": "¿Qué coordenada geográfica mide la distancia angular hacia el **Este** o hacia el **Oeste** a partir del Meridiano de Greenwich (0°)?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Longitud", "esFormula": false },
+        { "id": "b", "texto": "Latitud", "esFormula": false },
+        { "id": "c", "texto": "Altitud", "esFormula": false },
+        { "id": "d", "texto": "Escala numérica", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Se mide sobre los meridianos (líneas verticales de polo a polo) y sirve de base para establecer los husos horarios.",
+      "explicacion": {
+        "texto": "La **longitud** es la distancia angular medida de 0° a 180° hacia el **Este u Oeste** respecto al Meridiano de Greenwich (0°) y determina las diferencias horarias del planeta."
+      }
+    },
+    {
+      "id": "soci-geografia-fundamentos-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Concepto de Escala",
+      "seccionTeoriaId": "los-mapas-y-la-escala",
+      "enunciado": {
+        "texto": "En cartografía, ¿qué indica la **escala** de un mapa (por ejemplo, 1:50,000)?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "La temperatura promedio anual de la región dibujada.", "esFormula": false },
+        { "id": "b", "texto": "La proporción matemática entre una medida en el mapa y su distancia real sobre el terreno.", "esFormula": false },
+        { "id": "c", "texto": "El número total de habitantes de cada ciudad representada.", "esFormula": false },
+        { "id": "d", "texto": "La altura exacta de las montañas sobre el nivel del mar.", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "En 1:50,000, una unidad en el papel representa 50,000 unidades idénticas en la realidad.",
+      "explicacion": {
+        "texto": "La **escala cartográfica** expresa cuántas veces se redujo el terreno real para representarlo en un mapa: en **1:50,000**, cada centímetro en el mapa equivale a 50,000 centímetros (500 metros) en la realidad."
+      }
+    },
+    {
+      "id": "soci-geografia-fundamentos-007",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Escala Pequeña",
+      "seccionTeoriaId": "los-mapas-y-la-escala",
+      "enunciado": {
+        "texto": "¿Qué caracteriza a un mapa elaborado a **escala pequeña** (como 1:50,000,000)?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Muestra únicamente una casa o una calle con máximo detalle.", "esFormula": false },
+        { "id": "b", "texto": "No presenta ningún tipo de distorsión geográfica.", "esFormula": false },
+        { "id": "c", "texto": "Abarca una gran extensión territorial (continentes o el mundo entero) con poco nivel de detalle.", "esFormula": false },
+        { "id": "d", "texto": "Solo puede utilizarse para medir profundidades oceánicas.", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "Cuando el denominador es muy grande, el terreno se redujo muchísimo para que quepa una zona enorme.",
+      "explicacion": {
+        "texto": "Los mapas de **escala pequeña** tienen denominadores muy grandes (millones), por lo que representan **superficies muy amplias** (países, continentes o planisferios) sacrificando el detalle local."
+      }
+    },
+    {
+      "id": "soci-geografia-fundamentos-008",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Fundamento de los Husos Horarios",
+      "seccionTeoriaId": "husos-horarios-viajando-en-el-tiempo",
+      "enunciado": {
+        "texto": "Debido al movimiento de rotación terrestre (360° en 24 horas), ¿cuántos grados de longitud abarca teóricamente cada **huso horario** (una hora)?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "10°", "esFormula": false },
+        { "id": "b", "texto": "24°", "esFormula": false },
+        { "id": "c", "texto": "30°", "esFormula": false },
+        { "id": "d", "texto": "15°", "esFormula": false }
+      ],
+      "correcta": "d",
+      "pista": "Divide la circunferencia completa de la Tierra (360°) entre las 24 horas del día.",
+      "explicacion": {
+        "texto": "Al dividir los **360°** de una rotación completa entre las **24 horas** del día (360° ÷ 24), se obtiene que cada huso horario corresponde a **15° de longitud**."
+      }
+    },
+    {
+      "id": "soci-geografia-fundamentos-009",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Altitud y Clima",
+      "seccionTeoriaId": "coordenadas-geograficas-el-gps-del-papel",
+      "enunciado": {
+        "texto": "Toluca y el Puerto de Veracruz se encuentran a una latitud muy parecida, pero Toluca tiene un clima mucho más frío. ¿Qué elemento geográfico explica principalmente esta diferencia?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "La altitud sobre el nivel del mar (msnm), pues a mayor elevación desciende la temperatura.", "esFormula": false },
+        { "id": "b", "texto": "La longitud respecto al Meridiano de Greenwich.", "esFormula": false },
+        { "id": "c", "texto": "La escala numérica del mapa de carreteras.", "esFormula": false },
+        { "id": "d", "texto": "El huso horario oficial del país.", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Compara una ciudad ubicada en un valle montañoso alto con un puerto situado a nivel del mar.",
+      "explicacion": {
+        "texto": "La **altitud** es la altura vertical de un punto respecto al nivel medio del mar (msnm). Conforme aumenta la altitud disminuyen la temperatura y la presión atmosférica; por eso Toluca (más de 2,600 msnm) es mucho más fría que Veracruz (al nivel del mar)."
+      }
+    },
+    {
+      "id": "soci-geografia-fundamentos-010",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Cálculo de Distancias con Escala",
+      "seccionTeoriaId": "los-mapas-y-la-escala",
+      "enunciado": {
+        "texto": "En un mapa con escala **1:50,000**, la distancia medida con regla entre dos poblados es de **4 cm**. ¿Cuál es la distancia real aproximada entre ambos poblados?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "200 metros", "esFormula": false },
+        { "id": "b", "texto": "20 kilómetros", "esFormula": false },
+        { "id": "c", "texto": "2 kilómetros", "esFormula": false },
+        { "id": "d", "texto": "50 kilómetros", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "Multiplica 4 cm por 50,000 para obtener centímetros reales y convierte a kilómetros dividiendo entre 100,000.",
+      "explicacion": {
+        "texto": "En escala 1:50,000, 1 cm equivale a 50,000 cm (0.5 km). Entonces 4 cm equivalen a 4 × 50,000 = 200,000 cm = 2,000 m = **2 kilómetros**."
+      }
+    },
+    {
+      "id": "soci-geografia-fundamentos-011",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Cálculo de Husos Horarios (Oeste)",
+      "seccionTeoriaId": "husos-horarios-viajando-en-el-tiempo",
+      "enunciado": {
+        "texto": "Si en Londres (0°) son las **14:00 horas**, ¿qué hora corresponde teóricamente a una ciudad ubicada en el huso **90° Oeste** (como la zona centro de México)?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "08:00 horas", "esFormula": false },
+        { "id": "b", "texto": "20:00 horas", "esFormula": false },
+        { "id": "c", "texto": "10:00 horas", "esFormula": false },
+        { "id": "d", "texto": "06:00 horas", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Calcula cuántas veces cabe 15° en 90° y recuerda que hacia el Oeste se restan horas.",
+      "explicacion": {
+        "texto": "La diferencia horaria es 90° ÷ 15° = **6 horas**. Como la ciudad está al **Oeste** de Greenwich, se restan horas: 14:00 - 6 = **08:00 horas**."
+      }
+    },
+    {
+      "id": "soci-geografia-fundamentos-012",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Diferencia Horaria entre Hemisferios",
+      "seccionTeoriaId": "husos-horarios-viajando-en-el-tiempo",
+      "enunciado": {
+        "texto": "En una ciudad ubicada a **75° Oeste** son las **10:00 horas**. ¿Qué hora será en ese mismo instante en una ciudad situada a **15° Este**?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "04:00 horas", "esFormula": false },
+        { "id": "b", "texto": "14:00 horas", "esFormula": false },
+        { "id": "c", "texto": "16:00 horas", "esFormula": false },
+        { "id": "d", "texto": "06:00 horas", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "Cuando las ciudades están en hemisferios opuestos (Oeste y Este), primero suma sus longitudes para hallar la separación angular total.",
+      "explicacion": {
+        "texto": "Al estar en hemisferios distintos, la separación angular total es 75° + 15° = **90°**. Eso equivale a 90° ÷ 15° = **6 horas**. Como vamos del Oeste hacia el **Este**, sumamos: 10:00 + 6 = **16:00 horas**."
+      }
+    },
+    {
+      "id": "soci-geografia-fundamentos-013",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Rangos de Latitud y Longitud",
+      "seccionTeoriaId": "coordenadas-geograficas-el-gps-del-papel",
+      "enunciado": {
+        "texto": "¿Cuál de las siguientes coordenadas geográficas es **imposible** en la superficie terrestre?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "19° Norte, 99° Oeste", "esFormula": false },
+        { "id": "b", "texto": "34° Sur, 58° Oeste", "esFormula": false },
+        { "id": "c", "texto": "35° Norte, 139° Este", "esFormula": false },
+        { "id": "d", "texto": "95° Norte, 45° Este", "esFormula": false }
+      ],
+      "correcta": "d",
+      "pista": "Verifica los límites máximos permitidos para la latitud (0° a 90°) y para la longitud (0° a 180°).",
+      "explicacion": {
+        "texto": "La **latitud** solo abarca de **0° (Ecuador) a 90° (Polos Norte y Sur)**, mientras que la **longitud** va de **0° a 180°**. Por lo tanto, una latitud de **95° Norte** no existe."
+      }
+    },
+    {
+      "id": "soci-geografia-fundamentos-014",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Proyecciones Cartográficas",
+      "seccionTeoriaId": "los-mapas-y-la-escala",
+      "enunciado": {
+        "texto": "Al proyectar la esfera terrestre sobre un plano siempre existe distorsión. ¿Por qué en un planisferio tradicional con **proyección cilíndrica de Mercator** Groenlandia parece casi del mismo tamaño que África, aunque África es unas 14 veces más grande?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Porque la proyección de Mercator conserva formas y ángulos útiles para la navegación, pero exagera progresivamente las áreas cerca de los polos.", "esFormula": false },
+        { "id": "b", "texto": "Porque el hielo de Groenlandia duplica su extensión en los mapas escolares.", "esFormula": false },
+        { "id": "c", "texto": "Porque la proyección cilíndrica solo distorsiona los territorios cercanos al Ecuador.", "esFormula": false },
+        { "id": "d", "texto": "Porque el Meridiano de Greenwich pasa exactamente por el centro de Groenlandia.", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Piensa en lo que ocurre cuando los meridianos, que deberían juntarse en los polos, se dibujan paralelos como un rectángulo.",
+      "explicacion": {
+        "texto": "La **proyección cilíndrica de Mercator** es conforme (conserva ángulos y formas locales, ideal para navegación marítima), pero al estirar los polos en líneas rectas **distorsiona y agranda enormemente las superficies en latitudes altas**."
+      }
+    },
+    {
+      "id": "soci-geografia-fundamentos-015",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Línea Internacional de Cambio de Fecha",
+      "seccionTeoriaId": "husos-horarios-viajando-en-el-tiempo",
+      "enunciado": {
+        "texto": "Aproximadamente sobre el **meridiano 180°** (antimeridiano de Greenwich, en el Océano Pacífico) se traza la **Línea Internacional de Cambio de Fecha**. ¿Qué ocurre en el calendario cuando un avión la cruza viajando desde **América hacia Asia** (hacia el Oeste)?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "El calendario se atrasa un día y se repite la misma fecha.", "esFormula": false },
+        { "id": "b", "texto": "El calendario se adelanta un día (por ejemplo, pasa directamente de lunes a martes).", "esFormula": false },
+        { "id": "c", "texto": "La fecha permanece exactamente igual y solo cambia la estación del año.", "esFormula": false },
+        { "id": "d", "texto": "El reloj se detiene durante 12 horas al cruzar el Ecuador.", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "Asia (hemisferio oriental) va por delante de América en el calendario; cruzar el Pacífico hacia allá te lleva al día siguiente.",
+      "explicacion": {
+        "texto": "La **Línea Internacional de Cambio de Fecha (180°)** separa dos fechas consecutivas: al cruzarla de **América hacia Asia** (hacia el Oeste) se **adelanta un día** en el calendario; al cruzarla en sentido inverso (de Asia hacia América) se **atrasa un día**."
+      }
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+[
+  {
+    "id": "geo-pob-01",
+    "nivel": "básico",
+    "tema": "Conceptos de Migración",
+    "pregunta": "¿Cómo se le llama al desplazamiento de personas que cambian su residencia habitual desde su lugar de origen hacia otro destino?",
+    "opciones": [
+      "Turismo",
+      "Migración",
+      "Transhumancia",
+      "Explosión demográfica"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #3498DB; padding-left:10px; background:rgba(52, 152, 219, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#2980B9; font-weight:bold; margin-bottom:5px;'>🧳 Pista: Movimiento</div><div style='font-size:0.9em;'>La <b>Migración</b> es el cambio de residencia. Puede ser interna (dentro del país) o externa (internacional). El turismo no cuenta porque es temporal y no cambias de casa.</div></div></div>"
+  },
+  {
+    "id": "geo-pob-02",
+    "nivel": "intermedio",
+    "tema": "Consecuencias Económicas",
+    "pregunta": "¿Cómo se le denomina al dinero que los trabajadores migrantes envían a sus familiares en sus países de origen, representando una fuente importante de ingresos para naciones como México?",
+    "opciones": [
+      "Impuestos",
+      "Aranceles",
+      "Remesas",
+      "Subsidios"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #F1C40F; padding-left:10px; background:rgba(241, 196, 15, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#D35400; font-weight:bold; margin-bottom:5px;'>💸 Pista: Dólares</div><div style='font-size:0.9em;'>Las <b>Remesas</b> son divisas (dinero extranjero) enviadas por migrantes. En México, son una de las principales fuentes de dinero, superando a veces al petróleo y al turismo.</div></div></div>"
+  },
+  {
+    "id": "geo-pob-03",
+    "nivel": "intermedio",
+    "tema": "Urbanización",
+    "pregunta": "¿Cuál es una consecuencia social negativa del crecimiento acelerado y desordenado de las grandes ciudades (Urbanización)?",
+    "opciones": [
+      "Aumento de la biodiversidad urbana",
+      "Formación de cinturones de miseria y falta de servicios",
+      "Disminución de la contaminación",
+      "Aumento de la producción agrícola en la ciudad"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #C0392B; padding-left:10px; background:rgba(192, 57, 43, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#C0392B; font-weight:bold; margin-bottom:5px;'>🏙️ Pista: Marginación</div><div style='font-size:0.9em;'>Cuando la ciudad crece más rápido de lo que el gobierno puede construir, surgen zonas marginadas (cinturones de miseria) donde no hay agua, luz ni drenaje, y aumenta la pobreza.</div></div></div>"
+  },
+  {
+    "id": "geo-pob-04",
+    "nivel": "avanzado",
+    "tema": "Indicadores",
+    "pregunta": "En una pirámide poblacional, si la base es muy ancha y la punta muy estrecha, ¿qué nos indica sobre esa población?",
+    "opciones": [
+      "Que es una población envejecida (muchos ancianos).",
+      "Que es una población joven y en crecimiento (muchos niños).",
+      "Que la migración es muy alta.",
+      "Que la esperanza de vida es de 100 años."
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-practice'><div style='border-left:4px solid #2ECC71; padding-left:10px; background:rgba(46, 204, 113, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#27AE60; font-weight:bold; margin-bottom:5px;'>🔺 Pista: La forma importa</div><div style='font-size:0.9em;'>Una base ancha significa <b>muchos nacimientos (niños)</b>. Es típica de países en desarrollo. Los países ricos suelen tener pirámides \"invertidas\" o rectas, porque tienen pocos hijos y muchos ancianos.</div></div></div>"
+  }
+]

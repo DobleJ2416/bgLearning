@@ -1,0 +1,331 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "cien-fisica-electricidad",
+    "materia": "Ciencias Experimentales",
+    "bloque": "Física",
+    "tema": "Electrostática y Electrodinámica",
+    "niveles": [
+      "secundaria",
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": []
+  },
+  "secciones": [
+    {
+      "id": "carga-electrica-y-ley-de-coulomb",
+      "titulo": "Carga Eléctrica y Ley de Coulomb",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Cargas iguales se repelen, opuestas se atraen. La Ley de Coulomb calcula esa fuerza."
+        },
+        {
+          "tipo": "formula",
+          "latex": "F = k \\frac{q_1 \\cdot q_2}{r^2}",
+          "tono": "principal"
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "$F$",
+              "descripcion": "Fuerza ($N$).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "$k$",
+              "descripcion": "Constante ($9 \\times 10^9$).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "$r$",
+              "descripcion": "Distancia. Si se duplica, la fuerza cae 4 veces.",
+              "tono": "principal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "campo-electrico-e",
+      "titulo": "Campo Eléctrico ($E$)",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Es el 'aura' invisible alrededor de una carga. Define hacia dónde se movería una carga positiva si la soltamos ahí."
+        },
+        {
+          "tipo": "formula",
+          "latex": "E = \\frac{F}{q}",
+          "tono": "principal"
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "**SALEN** de las Cargas Positivas (+).",
+              "descripcion": "",
+              "tono": "principal"
+            },
+            {
+              "titulo": "**ENTRAN** a las Cargas Negativas (-).",
+              "descripcion": "",
+              "tono": "principal"
+            }
+          ],
+          "titulo": "Las Flechas del Campo"
+        }
+      ]
+    },
+    {
+      "id": "corriente-electrica-i",
+      "titulo": "Corriente Eléctrica ($I$)",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Es el flujo de electrones por un conductor. Imagínalo como el agua corriendo por una tubería."
+        },
+        {
+          "tipo": "formula",
+          "latex": "I = \\frac{q}{t}",
+          "tono": "principal"
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "Cantidad de carga ($q$) por segundo ($t$).\nUnidad: **Amperio (**$A$**)**"
+        }
+      ]
+    },
+    {
+      "id": "resistividad-la-constitucion-del-cable",
+      "titulo": "Resistividad (La Constitución del Cable)",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "No todos los cables son iguales. La resistencia depende de su forma y material."
+        },
+        {
+          "tipo": "formula",
+          "latex": "R = \\rho \\frac{L}{A}",
+          "tono": "principal"
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Más Largo ($L$)",
+              "descripcion": "Más resistencia (cuesta más pasar).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Más Grueso ($A$)",
+              "descripcion": "Menos resistencia (pasan fácil).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "$\\rho$ (Rho)",
+              "descripcion": "Material (Cobre, Oro, etc.).",
+              "tono": "principal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ley-de-ohm-la-sagrada",
+      "titulo": "Ley de Ohm (La Sagrada)",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La fórmula reina. Relaciona Voltaje, Corriente y Resistencia."
+        },
+        {
+          "tipo": "formula",
+          "latex": "V = I \\cdot R",
+          "tono": "principal"
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "$V$",
+              "descripcion": "Voltaje (Presión).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "$I$",
+              "descripcion": "Corriente (Flujo).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "$R$",
+              "descripcion": "Resistencia (Oposición).",
+              "tono": "principal"
+            }
+          ],
+          "titulo": "Mnemotecnia: Victoria = Reina de Inglaterra."
+        }
+      ]
+    },
+    {
+      "id": "circuitos-en-serie",
+      "titulo": "Circuitos en Serie",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Un solo camino. Si un foco se funde, se apagan todos."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Corriente ($I$)",
+              "descripcion": "La **MISMA** en todo el circuito.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Voltaje ($V$)",
+              "descripcion": "Se reparte ($V_T = V_1 + V_2$).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Resistencia ($R_T$)",
+              "descripcion": "Se suma ($R_T = R_1 + R_2$).",
+              "tono": "principal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "circuitos-en-paralelo",
+      "titulo": "Circuitos en Paralelo",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Varios caminos independientes. Si uno falla, los otros siguen funcionando."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Voltaje ($V$)",
+              "descripcion": "El **MISMO** en cada rama.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Corriente ($I$)",
+              "descripcion": "Se reparte por los caminos.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Resistencia ($R_T$)",
+              "descripcion": "Disminuye. ($1/R_T = 1/R_1 + 1/R_2$).",
+              "tono": "principal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "potencia-electrica-p",
+      "titulo": "Potencia Eléctrica ($P$)",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "¿Cuánto gasta tu aparato? Es la velocidad de consumo de energía."
+        },
+        {
+          "tipo": "formula",
+          "latex": "P = V \\cdot I",
+          "tono": "principal"
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "Unidad: **Watt (**$W$**)**"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+[
+  {
+    "id": "univ-ww2-01",
+    "nivel": "básico",
+    "tema": "Inicio del Conflicto",
+    "pregunta": "¿Qué acción militar alemana el 1 de septiembre de 1939 provocó que Inglaterra y Francia declararan la guerra, iniciando la Segunda Guerra Mundial?",
+    "opciones": [
+      "El bombardeo a Londres",
+      "La invasión de Polonia",
+      "La anexión de Austria",
+      "La invasión de la URSS"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #C0392B; padding-left:10px; background:rgba(192, 57, 43, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#C0392B; font-weight:bold; margin-bottom:5px;'>⚔️ Pista: Blitzkrieg</div><div style='font-size:0.9em;'>Hitler invadió <b>Polonia</b> usando la táctica de \"Guerra Relámpago\". Esto rompió los acuerdos previos y obligó a las potencias democráticas a reaccionar.</div></div></div>"
+  },
+  {
+    "id": "univ-ww2-02",
+    "nivel": "básico",
+    "tema": "Bloques",
+    "pregunta": "¿Qué países conformaban las potencias del <b>Eje</b> durante la Segunda Guerra Mundial?",
+    "opciones": [
+      "Alemania, Italia y Japón",
+      "Inglaterra, Francia y Rusia",
+      "Alemania, Austria y Turquía",
+      "Estados Unidos, Inglaterra y China"
+    ],
+    "correcta": 0,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #2C3E50; padding-left:10px; background:rgba(44, 62, 80, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#2C3E50; font-weight:bold; margin-bottom:5px;'>😈 Pista: RO-BER-TO</div><div style='font-size:0.9em;'>El Eje Berlín-Roma-Tokio unió a los regímenes totalitarios de <b>Alemania (Nazismo), Italia (Fascismo) y Japón (Militarismo)</b> en su intento por dominar el mundo.</div></div></div>"
+  },
+  {
+    "id": "univ-ww2-03",
+    "nivel": "intermedio",
+    "tema": "Ingreso de EE.UU.",
+    "pregunta": "¿Qué ataque sorpresa japonés el 7 de diciembre de 1941 provocó la entrada de Estados Unidos a la guerra?",
+    "opciones": [
+      "La invasión de Manchuria",
+      "El bombardeo de Pearl Harbor",
+      "La Batalla de Midway",
+      "La toma de Filipinas"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #2980B9; padding-left:10px; background:rgba(41, 128, 185, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#2980B9; font-weight:bold; margin-bottom:5px;'>🚢 Pista: Hawái</div><div style='font-size:0.9em;'>Japón intentó destruir la flota del Pacífico de EE.UU. en <b>Pearl Harbor</b>. Esto despertó al gigante industrial americano, inclinando la balanza a favor de los Aliados.</div></div></div>"
+  },
+  {
+    "id": "univ-ww2-04",
+    "nivel": "avanzado",
+    "tema": "Consecuencias Políticas",
+    "pregunta": "¿Qué organismo internacional se fundó en 1945 al finalizar la guerra, con el objetivo principal de mantener la paz y la seguridad mundial?",
+    "opciones": [
+      "La Sociedad de Naciones",
+      "La Organización de las Naciones Unidas (ONU)",
+      "La OTAN",
+      "El Pacto de Varsovia"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-practice'><div style='border-left:4px solid #27AE60; padding-left:10px; background:rgba(46, 204, 113, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#27AE60; font-weight:bold; margin-bottom:5px;'>🌍 Pista: Sucesora de la Sociedad de Naciones</div><div style='font-size:0.9em;'>La <b>ONU</b> fue creada en la Conferencia de San Francisco para corregir los fallos de la antigua Sociedad de Naciones y evitar una Tercera Guerra Mundial.</div></div></div>"
+  }
+]

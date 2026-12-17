@@ -1,0 +1,29 @@
+{
+  "meta": {
+    "materia": "Biología",
+    "bloque": "Evolución",
+    "tema": "Teorías y Evidencias Evolutivas"
+  },
+  "contenido": [
+    {
+      "titulo": "6.1.1 Lamarck vs Darwin",
+      "texto": "Dos explicaciones para el mismo fenómeno (ej. el cuello de las jirafas).",
+      "formula": "<div class='example-card is-theory'><table style='width:100%; border-collapse:collapse; font-size:0.9em; text-align:center;'><tr style='border-bottom:2px solid #BDC3C7;'><th style='padding:8px; border-right:1px solid #eee;'>Teoría</th><th style='padding:8px; color:#E67E22; border-right:1px solid #eee;'>🦒 Lamarck<br><small>(Uso y Desuso)</small></th><th style='padding:8px; color:#27AE60;'>🌿 Darwin-Wallace<br><small>(Selección Natural)</small></th></tr><tr style='border-bottom:1px solid #eee;'><td style='padding:8px; font-weight:bold; border-right:1px solid #eee;'>Mecanismo</td><td style='padding:8px; border-right:1px solid #eee;'>El órgano se desarrolla con el uso y se atrofia con el desuso.</td><td style='padding:8px;'>Existe variedad en la población. El ambiente selecciona al más apto.</td></tr><tr style='border-bottom:1px solid #eee;'><td style='padding:8px; font-weight:bold; border-right:1px solid #eee;'>Herencia</td><td style='padding:8px; color:#E67E22; border-right:1px solid #eee;'>Heredan caracteres <b>adquiridos</b> en vida.<br><small>(Falso)</small></td><td style='padding:8px; color:#27AE60;'>Heredan caracteres <b>innatos</b> favorables.<br><small>(Verdadero)</small></td></tr><tr><td style='padding:8px; font-weight:bold; border-right:1px solid #eee;'>Ejemplo</td><td style='padding:8px; border-right:1px solid #eee;'>La jirafa estiró el cuello para comer y sus hijos nacieron con cuello largo.</td><td style='padding:8px;'>Las jirafas de cuello corto murieron de hambre. Solo sobrevivieron y se reprodujeron las de cuello largo.</td></tr></table></div>"
+    },
+    {
+      "titulo": "6.2.1 Teoría Sintética (Neodarwinismo)",
+      "texto": "Darwin tenía razón, pero no sabía genética. Esta teoría une todo.",
+      "formula": "<div class='example-card is-theory'><div style='text-align:center; font-weight:bold; font-size:1.1em; margin-bottom:15px;'>$$ \\text{Darwin} + \\text{Mendel} = \\text{Neodarwinismo} $$</div><div style='margin-bottom:12px;'><div style='text-align:right; font-weight:bold; color:#9B59B6; margin-bottom:4px;'>1. Variabilidad Genética</div><div style='text-align:left; border-right:3px solid #9B59B6; padding-right:8px;'>Es la materia prima. Causada por <b>mutaciones</b> (cambios en el ADN) y <b>recombinación</b> (mezcla en la meiosis).</div></div><div style='margin-bottom:12px;'><div style='text-align:right; font-weight:bold; color:#27AE60; margin-bottom:4px;'>2. Selección Natural</div><div style='text-align:left; border-right:3px solid #27AE60; padding-right:8px;'>El ambiente actúa como filtro. Solo los individuos con combinaciones favorables sobreviven y se reproducen.</div></div><div><div style='text-align:right; font-weight:bold; color:#E67E22; margin-bottom:4px;'>3. Aislamiento</div><div style='text-align:left; border-right:3px solid #E67E22; padding-right:8px;'>Para crear una nueva especie, una población debe separarse (geográfica o reproductivamente) para acumular cambios distintos.</div></div></div>"
+    },
+    {
+      "titulo": "6.3.1 Evidencias Anatómicas",
+      "texto": "Comparar partes del cuerpo nos dice si somos parientes.",
+      "formula": "<div class='example-card is-theory'><div style='margin-bottom:12px;'><div style='text-align:right; font-weight:bold; color:#3498DB; margin-bottom:4px;'>Estructuras Homólogas</div><div style='text-align:left; border-right:3px solid #3498DB; padding-right:8px;'>Mismo origen, diferente función.<br>Ej: Aleta de ballena y brazo humano. (Indica un <b>Ancestro Común</b>).</div></div><div><div style='text-align:right; font-weight:bold; color:#E74C3C; margin-bottom:4px;'>Estructuras Análogas</div><div style='text-align:left; border-right:3px solid #E74C3C; padding-right:8px;'>Diferente origen, misma función.<br>Ej: Ala de mariposa y ala de ave. (Evolución Convergente, no son parientes cercanos).</div></div></div> "
+    },
+    {
+      "titulo": "6.4.1 Origen de la Vida (Quimiosintética)",
+      "texto": "¿Cómo pasamos de piedras a células?",
+      "formula": "<div class='example-card is-theory'><div style='margin-bottom:10px;'><div style='text-align:right; font-weight:bold; color:#8E44AD; margin-bottom:4px;'>Teoría de Oparin-Haldane</div><div style='text-align:left; border-right:3px solid #8E44AD; padding-right:8px;'>La Tierra primitiva tenía una atmósfera reductora (sin oxígeno) con muchos rayos y volcanes.</div></div><div><div style='text-align:right; font-weight:bold; color:#F1C40F; margin-bottom:4px;'>Experimento de Miller-Urey</div><div style='text-align:left; border-right:3px solid #F1C40F; padding-right:8px;'>Simularon esas condiciones en laboratorio y crearon aminoácidos (ladrillos de la vida) a partir de materia inorgánica.</div></div></div>"
+    }
+  ]
+}

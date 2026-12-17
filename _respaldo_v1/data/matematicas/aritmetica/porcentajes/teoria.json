@@ -1,0 +1,78 @@
+{
+  "meta": {
+    "uuid": "arit-porcentajes-001",
+    "bloque": "Aritmética",
+    "tema": "Porcentajes",
+    "video_info": {
+      "url": "https://youtu.be/ETvdnLWIFhU",
+      "id_youtube": "ETvdnLWIFhU",
+      "duracion": "6 min"
+    },
+    "tags": ["porcentaje", "error", "ingenieria", "calculo"]
+  },
+  "contenido": [
+    {
+      "id": "porc-01",
+      "orden": 1,
+      "tipo_visual": "html_custom",
+      "titulo": "1. ¿Qué es un Porcentaje? (%)",
+      "texto": "Es una forma de expresar un número como una fracción de 100. Fundamental para entender proporciones.",
+      "niveles": ["secundaria", "prepa", "uni"],
+      "contenido_html": "<div class='example-card is-theory' style='padding:0;'><div class='hero-math-box' style='margin:0; border:none; border-bottom:1px solid var(--border-color); border-radius:16px 16px 0 0;'><div class='hero-formula'>$$ x\\% = \\frac{x}{100} $$</div><div style='font-size:0.9rem; opacity:0.7;'>\"Por cada Ciento\"</div></div><div style='padding:20px;'><div class='concept-grid'><div class='concept-card-mini'><span class='concept-title' style='color:var(--text-light);'>0%</span><div style='font-size:0.85rem;'>Nada</div><div style='margin-top:5px; font-weight:bold; opacity:0.5;'>$$ 0 $$</div></div><div class='concept-card-mini'><span class='concept-title' style='color:var(--primary);'>50%</span><div style='font-size:0.85rem;'>La Mitad</div><div style='margin-top:5px; font-weight:bold; opacity:0.5;'>$$ \\frac{1}{2} $$</div></div><div class='concept-card-mini'><span class='concept-title' style='color:var(--success);'>100%</span><div style='font-size:0.85rem;'>El Total</div><div style='margin-top:5px; font-weight:bold; opacity:0.5;'>$$ 1 $$</div></div></div></div></div>",
+      "puntos_clave": [
+        "El símbolo % es un operador que divide entre 100.",
+        "En programación (C++/Python), el símbolo % es 'Módulo' (residuo), no porcentaje. ¡No te confundas!"
+      ]
+    },
+    {
+      "id": "porc-02",
+      "orden": 2,
+      "tipo_visual": "html_custom",
+      "titulo": "2. La Trinidad: Fracción - Decimal",
+      "texto": "Todo porcentaje tiene dos identidades. En ingeniería, casi siempre operarás con la versión decimal.",
+      "niveles": ["secundaria", "prepa", "uni"],
+      "contenido_html": "<div class='example-card is-engineering' style='padding:15px;'><div class='modern-table-wrapper'><table class='modern-table'><thead><tr><th>Porcentaje</th><th>Fracción</th><th>Decimal</th></tr></thead><tbody><tr><td><span style='color:#4A90E2; font-weight:bold;'>50%</span></td><td>$$ \\frac{1}{2} $$</td><td><span class='pill-tag pill-blue'>0.5</span></td></tr><tr><td><span style='color:#2ECC71; font-weight:bold;'>25%</span></td><td>$$ \\frac{1}{4} $$</td><td><span class='pill-tag pill-green'>0.25</span></td></tr><tr><td><span style='color:#F39C12; font-weight:bold;'>10%</span></td><td>$$ \\frac{1}{10} $$</td><td><span class='pill-tag pill-yellow'>0.1</span></td></tr><tr><td><span style='color:#E74C3C; font-weight:bold;'>1%</span></td><td>$$ \\frac{1}{100} $$</td><td><span class='pill-tag pill-red'>0.01</span></td></tr></tbody></table></div></div>",
+      "puntos_clave": [
+        "Regla rápida: Recorre el punto dos lugares a la izquierda (20% → 0.20)."
+      ]
+    },
+    {
+      "id": "porc-03",
+      "orden": 3,
+      "tipo_visual": "html_custom",
+      "titulo": "3. Cómo Calcularlo Rápido ⚡",
+      "texto": "Olvídate de la regla de tres. En la universidad multiplicamos directamente por el decimal.",
+      "niveles": ["secundaria", "prepa", "uni"],
+      "contenido_html": "<div class='example-card is-theory' style='padding:25px;'><div style='text-align:center; font-weight:bold; margin-bottom:15px; text-transform:uppercase; color:var(--text-light); letter-spacing:1px; font-size:0.8rem;'>El 20% de 500</div><div style='display:flex; align-items:center; justify-content:center; gap:10px; margin-bottom:15px;'><div style='font-size:1.5rem; font-weight:800;'>500</div><div style='color:var(--primary); font-size:1.5rem;'>×</div><div style='font-size:1.5rem; font-weight:800; color:var(--primary); border:2px solid var(--primary); padding:2px 8px; border-radius:8px;'>0.20</div></div><div class='hero-formula' style='color:var(--success);'>= 100</div><div style='margin-top:15px; text-align:center; font-size:0.9rem; opacity:0.8;'>Transformamos el 20% en 0.20 y multiplicamos.</div></div>",
+      "puntos_clave": [
+        "La palabra \"de\" significa multiplicación.",
+        "Ejemplo práctico: Calcular el 16% de IVA es multiplicar precio por 0.16."
+      ]
+    },
+    {
+      "id": "porc-04",
+      "orden": 4,
+      "tipo_visual": "html_custom",
+      "titulo": "4. Bonus: Descuentos Reales 🏷️",
+      "texto": "Si una tienda te da el 30% de descuento, calcula cuánto pagas (70%), no cuánto ahorras.",
+      "niveles": ["secundaria", "prepa"],
+      "contenido_html": "<div class='example-card is-definition' style='padding:20px; background:var(--surface);'><div style='display:flex; justify-content:space-between; align-items:center; margin-bottom:15px;'><div style='font-size:1.1rem; font-weight:bold;'>Camisa $500</div><div class='pill-tag pill-red'>-30% OFF</div></div><div style='background:rgba(0,0,0,0.05); padding:15px; border-radius:12px;'><div style='display:flex; justify-content:space-between; margin-bottom:5px;'><span style='font-size:0.9rem;'>Precio Total:</span><span style='font-weight:bold;'>100%</span></div><div style='display:flex; justify-content:space-between; margin-bottom:10px; color:var(--wrong);'><span style='font-size:0.9rem;'>Descuento:</span><span style='font-weight:bold;'>-30%</span></div><div style='height:1px; background:var(--border-color); margin-bottom:10px;'></div><div style='display:flex; justify-content:space-between; color:var(--success);'><span style='font-weight:bold;'>Tú Pagas:</span><span style='font-weight:900; font-size:1.1rem;'>70%</span></div></div><div style='text-align:center; margin-top:15px; font-family:monospace; font-size:1.1rem;'>$$ 500 \\times 0.70 = \\$350 $$</div></div>",
+      "puntos_clave": [
+        "Es más eficiente calcular el 'complemento' del porcentaje."
+      ]
+    },
+    {
+      "id": "porc-05",
+      "orden": 5,
+      "tipo_visual": "html_custom",
+      "titulo": "5. Variación y Error Porcentual (Nivel Uni)",
+      "texto": "Esencial en laboratorios de física y química. Mide qué tan lejos está tu medición de la realidad.",
+      "niveles": ["uni"],
+      "contenido_html": "<div class='example-card is-engineering' style='padding:0;'><div class='hero-math-box' style='margin:0; border:none; border-bottom:1px solid var(--border-color); background:rgba(255,255,255,0.02);'><div style='font-size:0.85rem; text-transform:uppercase; letter-spacing:1px; margin-bottom:10px;'>Fórmula de Error Relativo</div><div class='hero-formula' style='font-size:1.4rem;'>$$ \\%E = \\left| \\frac{V_{real} - V_{medido}}{V_{real}} \\right| \\times 100 $$</div></div><div style='padding:20px;'><div style='display:flex; gap:10px; align-items:center; margin-bottom:10px;'><div style='flex:1; text-align:right; font-weight:bold;'>Valor Real:</div><div style='flex:1; font-family:monospace; background:rgba(46, 204, 113, 0.1); padding:5px; border-radius:4px; color:var(--success);'>9.81 m/s²</div></div><div style='display:flex; gap:10px; align-items:center;'><div style='flex:1; text-align:right; font-weight:bold;'>Tu dato:</div><div style='flex:1; font-family:monospace; background:rgba(231, 76, 60, 0.1); padding:5px; border-radius:4px; color:var(--wrong);'>9.75 m/s²</div></div><div style='margin-top:20px; padding-top:15px; border-top:1px dashed var(--border-color); text-align:center;'><span style='font-size:0.9rem;'>Error: </span><span class='pill-tag pill-yellow'>0.61%</span></div></div></div>",
+      "puntos_clave": [
+        "Variación Porcentual: $$ \\frac{Final - Inicial}{Inicial} \\times 100 $$",
+        "Si el resultado es positivo, hubo un aumento. Si es negativo, una disminución."
+      ]
+    }
+  ]
+}

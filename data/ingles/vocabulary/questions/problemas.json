@@ -1,0 +1,484 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "ingl-vocabulary-questions",
+  "preguntas": [
+    {
+      "id": "ingl-vocabulary-questions-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "WH Questions",
+      "seccionTeoriaId": "las-wh-words",
+      "enunciado": {
+        "texto": "______ is your birthday? - It's in October.",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Where", "esFormula": false },
+        { "id": "b", "texto": "What", "esFormula": false },
+        { "id": "c", "texto": "When", "esFormula": false },
+        { "id": "d", "texto": "Who", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "La respuesta indica un mes ('in October'), es decir, información de tiempo.",
+      "explicacion": {
+        "texto": "La respuesta señala una fecha o mes ('In October'). La palabra interrogativa para preguntar por **tiempo** es **When**."
+      }
+    },
+    {
+      "id": "ingl-vocabulary-questions-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Prepositions of Time (AT)",
+      "seccionTeoriaId": "prepositions-of-place-in-on-at",
+      "enunciado": {
+        "texto": "The class starts ______ 8:00 AM.",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "in", "esFormula": false },
+        { "id": "b", "texto": "on", "esFormula": false },
+        { "id": "c", "texto": "at", "esFormula": false },
+        { "id": "d", "texto": "to", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "8:00 AM es un punto exacto en el reloj.",
+      "explicacion": {
+        "texto": "Para **horas específicas** del reloj siempre usamos la preposición **at** ('at 8:00 AM')."
+      }
+    },
+    {
+      "id": "ingl-vocabulary-questions-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "WH Questions (Place)",
+      "seccionTeoriaId": "las-wh-words",
+      "enunciado": {
+        "texto": "Complete the dialogue: '______ do you live?' — 'I live in Pachuca.'",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Where", "esFormula": false },
+        { "id": "b", "texto": "When", "esFormula": false },
+        { "id": "c", "texto": "Who", "esFormula": false },
+        { "id": "d", "texto": "Why", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "La respuesta menciona una ciudad (un lugar).",
+      "explicacion": {
+        "texto": "Para preguntar por un **lugar** o ubicación ('in Pachuca') se usa **Where** ('¿Dónde?')."
+      }
+    },
+    {
+      "id": "ingl-vocabulary-questions-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "WH Questions (Person)",
+      "seccionTeoriaId": "las-wh-words",
+      "enunciado": {
+        "texto": "Complete the dialogue: '______ is your favorite history teacher?' — 'Professor Ramirez.'",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "What", "esFormula": false },
+        { "id": "b", "texto": "Who", "esFormula": false },
+        { "id": "c", "texto": "Where", "esFormula": false },
+        { "id": "d", "texto": "How", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "La respuesta es el nombre de una persona.",
+      "explicacion": {
+        "texto": "Cuando la respuesta es una **persona** ('Professor Ramirez'), la palabra interrogativa correcta es **Who** ('¿Quién?')."
+      }
+    },
+    {
+      "id": "ingl-vocabulary-questions-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "WH Questions (Reason)",
+      "seccionTeoriaId": "las-wh-words",
+      "enunciado": {
+        "texto": "Complete the dialogue: '______ are you wearing a thick coat?' — 'Because it is freezing outside.'",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "What", "esFormula": false },
+        { "id": "b", "texto": "When", "esFormula": false },
+        { "id": "c", "texto": "Where", "esFormula": false },
+        { "id": "d", "texto": "Why", "esFormula": false }
+      ],
+      "correcta": "d",
+      "pista": "Fíjate en que la respuesta comienza con 'Because...'.",
+      "explicacion": {
+        "texto": "Cuando se pide una **razón** o motivo (y la respuesta empieza con **Because**), siempre se pregunta con **Why** ('¿Por qué?')."
+      }
+    },
+    {
+      "id": "ingl-vocabulary-questions-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Prepositions of Place (ON)",
+      "seccionTeoriaId": "prepositions-of-place-in-on-at",
+      "enunciado": {
+        "texto": "Choose the correct preposition: 'Your keys are ______ the kitchen table.'",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "in", "esFormula": false },
+        { "id": "b", "texto": "on", "esFormula": false },
+        { "id": "c", "texto": "at", "esFormula": false },
+        { "id": "d", "texto": "into", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "La mesa funciona como una superficie plana sobre la que descansan las llaves.",
+      "explicacion": {
+        "texto": "Usamos **on** cuando un objeto está apoyado **sobre una superficie** ('on the kitchen table')."
+      }
+    },
+    {
+      "id": "ingl-vocabulary-questions-007",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Prepositions of Place (IN)",
+      "seccionTeoriaId": "prepositions-of-place-in-on-at",
+      "enunciado": {
+        "texto": "Complete the sentence: 'My cousins live ______ Guadalajara, and their old photos are ______ that wooden box.'",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "in / in", "esFormula": false },
+        { "id": "b", "texto": "on / in", "esFormula": false },
+        { "id": "c", "texto": "at / on", "esFormula": false },
+        { "id": "d", "texto": "in / at", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Tanto las ciudades/países como los espacios cerrados usan la misma preposición.",
+      "explicacion": {
+        "texto": "**In** se emplea para ubicaciones amplias (ciudades, estados, países: '**in** Guadalajara') y para indicar que algo está **dentro** de un contenedor ('**in** that wooden box')."
+      }
+    },
+    {
+      "id": "ingl-vocabulary-questions-008",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Prepositions of Time (ON vs IN)",
+      "seccionTeoriaId": "prepositions-of-place-in-on-at",
+      "enunciado": {
+        "texto": "Choose the correct pair: 'The science fair is ______ Friday, and the final awards are ______ June.'",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "in / on", "esFormula": false },
+        { "id": "b", "texto": "at / in", "esFormula": false },
+        { "id": "c", "texto": "on / at", "esFormula": false },
+        { "id": "d", "texto": "on / in", "esFormula": false }
+      ],
+      "correcta": "d",
+      "pista": "Compara un día específico de la semana ('Friday') con un mes completo ('June').",
+      "explicacion": {
+        "texto": "En el triángulo de tiempo:",
+        "pasos": [
+          "Días de la semana y fechas exactas llevan **on** ('**on** Friday').",
+          "Meses, años y estaciones (periodos amplios) llevan **in** ('**in** June')."
+        ]
+      }
+    },
+    {
+      "id": "ingl-vocabulary-questions-009",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "WH Questions (Manner)",
+      "seccionTeoriaId": "las-wh-words",
+      "enunciado": {
+        "texto": "Complete the dialogue: '______ do you spell your last name?' — 'M-E-N-D-E-Z.'",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "What", "esFormula": false },
+        { "id": "b", "texto": "How", "esFormula": false },
+        { "id": "c", "texto": "Which", "esFormula": false },
+        { "id": "d", "texto": "Who", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "Pregunta por la manera o forma de deletrear una palabra.",
+      "explicacion": {
+        "texto": "Para preguntar por el **modo o manera** en que se hace algo ('¿Cómo deletreas...?') se usa **How**."
+      }
+    },
+    {
+      "id": "ingl-vocabulary-questions-010",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "WH Questions (Possession)",
+      "seccionTeoriaId": "las-wh-words",
+      "enunciado": {
+        "texto": "Choose the right word: '______ backpack is this?' — 'It belongs to Laura.'",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Whose", "esFormula": false },
+        { "id": "b", "texto": "Who's", "esFormula": false },
+        { "id": "c", "texto": "Who", "esFormula": false },
+        { "id": "d", "texto": "What", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Necesitas preguntar '¿De quién es...?' sin confundirlo con la contracción 'Who is'.",
+      "explicacion": {
+        "texto": "**Whose** pregunta por **posesión** ('¿De quién es esta mochila?'). **Who's** significa 'Who is' o 'Who has', por lo que no encaja antes de un sustantivo."
+      }
+    },
+    {
+      "id": "ingl-vocabulary-questions-011",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Prepositions of Place (AT)",
+      "seccionTeoriaId": "prepositions-of-place-in-on-at",
+      "enunciado": {
+        "texto": "Complete the sentence: 'Wait for me ______ the main entrance; I am still ______ home.'",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "in / in", "esFormula": false },
+        { "id": "b", "texto": "on / at", "esFormula": false },
+        { "id": "c", "texto": "at / at", "esFormula": false },
+        { "id": "d", "texto": "in / on", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "Una entrada es un punto de encuentro concreto, y 'home' forma una expresión fija de lugar.",
+      "explicacion": {
+        "texto": "**At** se utiliza para **puntos específicos** ('**at** the main entrance') y en expresiones fijas de ubicación como '**at** home', '**at** school' y '**at** work'."
+      }
+    },
+    {
+      "id": "ingl-vocabulary-questions-012",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "How + Adjective / Adverb",
+      "seccionTeoriaId": "las-wh-words",
+      "enunciado": {
+        "texto": "Choose the correct question phrase: '______ does it take to walk from your house to the station?' — 'About fifteen minutes.'",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "How often", "esFormula": false },
+        { "id": "b", "texto": "How many", "esFormula": false },
+        { "id": "c", "texto": "How far", "esFormula": false },
+        { "id": "d", "texto": "How long", "esFormula": false }
+      ],
+      "correcta": "d",
+      "pista": "La respuesta ('About fifteen minutes') mide duración de tiempo, no frecuencia ni distancia.",
+      "explicacion": {
+        "texto": "Las combinaciones con **How** cambian según lo que mides:",
+        "pasos": [
+          "**How long** pregunta por **duración** ('About fifteen minutes').",
+          "**How often** mide frecuencia, **How far** distancia y **How many** cantidad contable."
+        ]
+      }
+    },
+    {
+      "id": "ingl-vocabulary-questions-013",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "WH- Question Word Order",
+      "seccionTeoriaId": "las-wh-words",
+      "enunciado": {
+        "texto": "Which WH- question follows the CORRECT English word order?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Where does your sister work?", "esFormula": false },
+        { "id": "b", "texto": "Where your sister works?", "esFormula": false },
+        { "id": "c", "texto": "Where does your sister works?", "esFormula": false },
+        { "id": "d", "texto": "When you did finish the homework?", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Recuerda la estructura: WH-word + auxiliar (do/does/did) + sujeto + verbo en forma base.",
+      "explicacion": {
+        "texto": "En preguntas con verbos de acción la fórmula es **WH + auxiliar + sujeto + verbo base**: '**Where does your sister work?**'. Al usar 'does', el verbo 'work' pierde la '-s'."
+      }
+    },
+    {
+      "id": "ingl-vocabulary-questions-014",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "IN / ON / AT Combined",
+      "seccionTeoriaId": "prepositions-of-place-in-on-at",
+      "enunciado": {
+        "texto": "Complete the sentence: 'The concert takes place ______ July 14th ______ 9:00 PM ______ Monterrey.'",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "in / at / in", "esFormula": false },
+        { "id": "b", "texto": "on / at / in", "esFormula": false },
+        { "id": "c", "texto": "on / in / at", "esFormula": false },
+        { "id": "d", "texto": "at / on / in", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "Ojo con 'July 14th': aunque incluye un mes, al tener un día exacto es una fecha específica.",
+      "explicacion": {
+        "texto": "Cada dato ocupa un nivel distinto del triángulo **IN / ON / AT**:",
+        "pasos": [
+          "**July 14th** es una fecha específica (día exacto) → **on**.",
+          "**9:00 PM** es una hora exacta → **at**.",
+          "**Monterrey** es una ciudad (área general) → **in**."
+        ]
+      }
+    },
+    {
+      "id": "ingl-vocabulary-questions-015",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Time Expressions Exceptions",
+      "seccionTeoriaId": "prepositions-of-place-in-on-at",
+      "enunciado": {
+        "texto": "Choose the sentence that uses ALL prepositions correctly:",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "I usually study in the morning, rest in night, and play soccer on Saturday.", "esFormula": false },
+        { "id": "b", "texto": "I usually study at the morning, rest at night, and play soccer in Saturday.", "esFormula": false },
+        { "id": "c", "texto": "I usually study on the morning, rest at night, and play soccer at Saturday.", "esFormula": false },
+        { "id": "d", "texto": "I usually study in the morning, rest at night, and play soccer on Saturday.", "esFormula": false }
+      ],
+      "correcta": "d",
+      "pista": "Las partes del día usan 'in' ('in the morning/afternoon'), pero 'night' es la gran excepción.",
+      "explicacion": {
+        "texto": "Las combinaciones correctas de tiempo son **in the morning**, **at night** (excepción obligatoria, nunca 'in night') y **on Saturday** (días de la semana siempre llevan 'on')."
+      }
+    }
+  ]
+}

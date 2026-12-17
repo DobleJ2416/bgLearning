@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "materia": "Física",
+    "bloque": "Electromagnetismo",
+    "tema": "Inducción y Leyes de Maxwell"
+  },
+  "contenido": [
+    {
+      "titulo": "1.1.1 El Experimento de Oersted (1820)",
+      "texto": "El inicio de todo. Hans Christian Oersted descubrió que una brújula se volvía loca cerca de un cable con corriente.",
+      "formula": "<div class='example-card is-theory'><b style='color:#3498DB;'>Conclusión:</b><br>La electricidad en movimiento (Corriente) <b style='color:#2ECC71;'>CREA</b> un Campo Magnético alrededor del cable.<br><small>¡Ya no son fuerzas separadas!</small></div>"
+    },
+    {
+      "titulo": "1.2.1 Regla de la Mano Derecha",
+      "texto": "Un truco visual para saber hacia dónde gira el campo magnético creado por un cable.",
+      "formula": "<div class='example-card is-theory'><ol style='padding-left:20px; margin:0;'><li>Cierra el puño con el <b>Pulgar</b> estirado.</li><li><b>Pulgar:</b> Apunta en dirección de la Corriente ($I$).</li><li><b>Dedos curvos:</b> Indican hacia dónde giran las líneas de Campo Magnético ($B$).</li></ol></div>"
+    },
+    {
+      "titulo": "2.1.1 Ley de Faraday (Inducción)",
+      "texto": "Faraday se preguntó: 'Si la electricidad crea magnetismo, ¿el magnetismo puede crear electricidad?'.",
+      "formula": "<div class='example-card is-theory'><div style='text-align:center; margin-bottom:8px;'>$$ \\varepsilon = -N \\frac{\\Delta \\Phi}{\\Delta t} $$</div><b style='color:#3498DB;'>El Secreto:</b><br>Un imán quieto NO hace nada. Para generar voltaje ($\\varepsilon$), el campo magnético debe <b>MOVERSE o CAMBIAR</b> ($ \\Delta \\Phi $).<br><small>(Así funcionan las presas hidroeléctricas).</small></div>"
+    },
+    {
+      "titulo": "2.1.2 Ley de Lenz (El Signo Menos)",
+      "texto": "Explica el signo negativo ($-$) en la fórmula de Faraday. Es la ley de la 'Oposición'.",
+      "formula": "<div class='example-card is-theory'><div style='background:rgba(231, 76, 60, 0.1); padding:5px; border-radius:4px; border-left:3px solid #E74C3C;'><b style='color:#E74C3C;'>La Regla:</b><br>La corriente inducida siempre fluye en una dirección tal que se <b>OPONE</b> al cambio que la produjo.</div><br><i>Si acercas un imán, la bobina lo empuja. Si lo alejas, la bobina lo jala.</i></div>"
+    },
+    {
+      "titulo": "3.1.1 El Transformador",
+      "texto": "Dispositivo capaz de subir o bajar el voltaje usando inducción electromagnética (sin partes móviles).",
+      "formula": "<div class='example-card is-theory'><div style='text-align:center; margin-bottom:8px;'>$$ \\frac{V_p}{V_s} = \\frac{N_p}{N_s} $$</div>$\\bullet$ <b style='color:#3498DB;'>$V$:</b> Voltaje.<br>$\\bullet$ <b style='color:#3498DB;'>$N$:</b> Número de vueltas de alambre.<br>$\\bullet$ <b>$p$:</b> Primario (Entrada) / <b>$s$:</b> Secundario (Salida).</div>"
+    },
+    {
+      "titulo": "3.1.2 Tipos de Transformador",
+      "texto": "Dependiendo de las vueltas de alambre ($N$), el voltaje cambia.",
+      "formula": "<div class='example-card is-theory'><ul style='padding-left:15px; margin:0;'><li><b style='color:#2ECC71;'>Elevador:</b> Más vueltas en la salida ($N_s > N_p$) $\\to$ Sube el voltaje.</li><li><b style='color:#E74C3C;'>Reductor:</b> Menos vueltas en la salida ($N_s < N_p$) $\\to$ Baja el voltaje (Cargador de celular).</li></ul></div>"
+    },
+    {
+      "titulo": "4.1.1 Las Ecuaciones de Maxwell",
+      "texto": "James Clerk Maxwell unificó todo lo anterior en 4 ecuaciones elegantes.",
+      "formula": "<div class='example-card is-theory'><b style='color:#3498DB;'>La Gran Conclusión:</b><br>La electricidad y el magnetismo son dos caras de la misma moneda: el <b>Campo Electromagnético</b>.<br>Y descubrió que la <b>LUZ</b> es una onda electromagnética.</div>"
+    }
+  ]
+}

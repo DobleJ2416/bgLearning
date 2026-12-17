@@ -1,0 +1,72 @@
+[
+  {
+    "id": "gra-vic-01",
+    "nivel": "básico",
+    "tema": "Barbarismo",
+    "pregunta": "¿Qué vicio del lenguaje se comete en la frase: 'Ojalá que no <b>haiga</b> mucha gente'?",
+    "opciones": [
+      "Solecismo",
+      "Barbarismo",
+      "Pleonasmo",
+      "Cacofonía"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><b>Palabra mal escrita:</b><br>El error está en la <b>forma</b> de la palabra. El verbo 'Haber' se conjuga como <b style='color:#2ECC71;'>Haya</b>.<br>Decir 'Haiga', 'Fuistes' o 'Nadies' son ejemplos clásicos de <span style='background:rgba(231, 76, 60, 0.2); color:#F1948A; padding:2px 6px; border-radius:4px;'>Barbarismos</span>.</div>"
+  },
+  {
+    "id": "gra-vic-02",
+    "nivel": "básico",
+    "tema": "Pleonasmo",
+    "pregunta": "Identifica el error en: 'Tuvo una <b>hemorragia de sangre</b> muy fuerte'.",
+    "opciones": [
+      "Cacofonía (Mal sonido)",
+      "Anfibología (Doble sentido)",
+      "Pleonasmo (Redundancia)",
+      "Barbarismo (Falta de ortografía)"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-practice'><b>Repetir lo obvio:</b><br>Una hemorragia <b>siempre</b> es de sangre.<br>Añadir 'de sangre' no aporta nada nuevo, es una redundancia innecesaria conocida como <span style='background:rgba(243, 156, 18, 0.2); color:#F8C471; padding:2px 6px; border-radius:4px;'>Pleonasmo</span>. (Igual que 'Subir para arriba').</div>"
+  },
+  {
+    "id": "gra-vic-03",
+    "nivel": "intermedio",
+    "tema": "Solecismo (Concordancia)",
+    "pregunta": "¿Cuál es la forma CORRECTA de escribir: '<b>Hubieron</b> muchas fiestas en el pueblo'?",
+    "opciones": [
+      "Habían muchas fiestas",
+      "Hubo muchas fiestas",
+      "Han habido muchas fiestas",
+      "Hubieron mucha fiesta"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><b>El error más común:</b><br>El verbo <b>Haber</b> (cuando significa existencia) es impersonal y <b>nunca se pluraliza</b>.<br>No importa si son muchas fiestas, el verbo se queda en singular: <b style='color:#2ECC71;'>Hubo</b> muchas fiestas. Usar el plural es un <span style='background:rgba(142, 68, 173, 0.2); color:#D2B4DE; padding:2px 6px; border-radius:4px;'>Solecismo</span>.</div>"
+  },
+  {
+    "id": "gra-vic-04",
+    "nivel": "intermedio",
+    "tema": "Anfibología (Ambigüedad)",
+    "pregunta": "Analiza el anuncio: 'Se venden pañales para <b>adultos desechables</b>'. ¿Qué se entiende mal?",
+    "opciones": [
+      "Que los pañales son caros.",
+      "Que los adultos son los desechables.",
+      "Que no hay pañales.",
+      "Que está mal escrito 'desechables'."
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-practice'><b>¿Quién es desechable?</b><br>El adjetivo 'desechables' está tan lejos de 'pañales' que parece calificar a 'adultos'.<br>Este doble sentido confuso se llama <span style='background:rgba(52, 152, 219, 0.2); color:#5DADE2; padding:2px 6px; border-radius:4px;'>Anfibología</span>.<br><i>Correcto: 'Se venden pañales desechables para adultos'.</i></div>"
+  },
+  {
+    "id": "gra-vic-05",
+    "nivel": "avanzado",
+    "tema": "Queísmo (Solecismo)",
+    "pregunta": "¿Cuál frase contiene un error de construcción (Solecismo)?",
+    "opciones": [
+      "Estoy seguro de que vendrás.",
+      "Me di cuenta de que llovía.",
+      "Ya es hora de que te vayas.",
+      "Me acorde que tenía tarea."
+    ],
+    "correcta": 3,
+    "explicacion": "<div class='example-card is-theory'><b>Comerse la 'DE':</b><br>El verbo es 'Acordarse <b>DE</b> algo'.<br>Al decir 'Me acordé <b>que</b>...', estás eliminando la preposición necesaria. Esto se llama <b>Queísmo</b>.<br>Lo correcto es: \"Me acordé <b style='color:#2ECC71;'>de que</b> tenía tarea\".</div>"
+  }
+]

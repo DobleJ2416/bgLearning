@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "materia": "Historia de México",
+    "bloque": "Revolución Mexicana",
+    "tema": "El Conflicto Armado y la Constitución (1910-1917)"
+  },
+  "contenido": [
+    {
+      "titulo": "1. Antecedentes: El Porfiriato (El Villano)",
+      "texto": "Porfirio Díaz gobernó 30 años con \"Orden y Progreso\". Hubo mucho crecimiento, pero a un costo terrible.",
+      "formula": "<div class='example-card is-theory'><div style='display:grid; grid-template-columns: 1fr 1fr; gap:10px;'><div style='background:rgba(46, 204, 113, 0.1); border-top:4px solid #2ECC71; padding:10px; border-radius:4px;'><div style='color:#27AE60; font-weight:bold; margin-bottom:5px;'>📈 Lo Bueno (Progreso)</div><div style='font-size:0.9em;'>• Construcción de 20,000 km de vías férreas.<br>• Inversión extranjera (petróleo, minería).<br>• Estabilidad económica y paz (Paz Porfiriana).</div></div><div style='background:rgba(231, 76, 60, 0.1); border-top:4px solid #C0392B; padding:10px; border-radius:4px;'><div style='color:#C0392B; font-weight:bold; margin-bottom:5px;'>📉 Lo Malo (Desigualdad)</div><div style='font-size:0.9em;'>• Latifundios: El 1% tenía el 97% de la tierra.<br>• Tiendas de Raya (esclavitud por deudas).<br>• Cero democracia (Díaz se reelegía siempre).</div></div><div style='grid-column: span 2; background:rgba(0,0,0,0.05); padding:8px; border-radius:4px; margin-top:5px;'><div style='font-weight:bold; font-size:0.9em;'>🔥 La Chispa: Entrevista Díaz-Creelman (1908)</div><div style='font-size:0.85em;'>Díaz dijo a un periodista gringo: <i>\"México ya está listo para la democracia, no me reelegiré\"</i>. Madero le creyó, pero Díaz mintió y lo encarceló.</div></div></div></div>"
+    },
+    {
+      "titulo": "2. Etapa Maderista: El Inicio (1910-1913)",
+      "texto": "Francisco I. Madero, un hacendado rico pero demócrata, inicia la lucha. Su lema: \"Sufragio Efectivo, No Reelección\".",
+      "formula": "<div class='example-card is-theory'><div style='border-left:4px solid #3498DB; padding-left:10px;'><div style='font-weight:bold; color:#2980B9;'>📜 Plan de San Luis (5 de Octubre 1910)</div><div style='font-size:0.9em; margin-bottom:10px;'>Madero convoca al pueblo a levantarse en armas el <b>20 de Noviembre de 1910</b> a las 6 de la tarde.</div><div style='background:rgba(52, 152, 219, 0.1); padding:8px; border-radius:4px;'><div style='font-weight:bold; font-size:0.9em;'>El desenlace rápido:</div><div style='font-size:0.85em;'>• Pascual Orozco y Pancho Villa toman Ciudad Juárez.<br>• Díaz renuncia (Tratados de Ciudad Juárez) y se va a Francia.<br>• <b>Madero gana la presidencia (1911).</b></div></div><div style='margin-top:10px; font-size:0.9em;'>⚠️ <b>El Error:</b> Madero dejó al ejército de Díaz intacto y le dijo a Zapata: \"Espera para tus tierras\". Zapata se enojó y lanzó el <b>Plan de Ayala</b> (<i>\"Tierra y Libertad\"</i>) contra Madero.</div></div></div>"
+    },
+    {
+      "titulo": "3. La Decena Trágica y Huerta (El Usurpador)",
+      "texto": "La traición más vil de la historia. Febrero de 1913.",
+      "formula": "<div class='example-card is-theory'><div style='border:1px solid #7F8C8D; background:rgba(0,0,0,0.05); padding:10px; border-radius:6px;'><div style='font-weight:bold; color:#C0392B; text-align:center;'>💀 Golpe de Estado</div><div style='font-size:0.9em; margin-top:5px;'>El general <b>Victoriano Huerta</b> (jefe del ejército de Madero) lo traiciona, lo arresta y ordena asesinarlo junto al vicepresidente Pino Suárez.<br><br>Huerta toma el poder. Todos los revolucionarios (Villa, Zapata, Carranza, Obregón) se unen para derrocar al \"Usurpador\".</div></div></div>"
+    },
+    {
+      "titulo": "4. La Guerra de Facciones: Todos contra Todos (1914-1915)",
+      "texto": "Ya no está Díaz, ya no está Huerta. Ahora los ganadores se pelean por la silla.",
+      "formula": "<div class='example-card is-theory'><div style='display:flex; gap:10px;'><div style='flex:1; background:rgba(231, 76, 60, 0.1); border-top:4px solid #C0392B; padding:8px; border-radius:4px;'><div style='color:#C0392B; font-weight:bold; font-size:0.9em;'>🚜 Convencionalistas</div><div style='font-size:0.85em; margin-top:5px;'><b>Líderes:</b> Zapata (Sur) y Villa (Norte).<br><b>Buscan:</b> Reforma agraria inmediata y justicia social.<br><b>Sede:</b> Convención de Aguascalientes.</div></div><div style='flex:1; background:rgba(52, 152, 219, 0.1); border-top:4px solid #2980B9; padding:8px; border-radius:4px;'><div style='color:#2980B9; font-weight:bold; font-size:0.9em;'>⚖️ Constitucionalistas</div><div style='font-size:0.85em; margin-top:5px;'><b>Líderes:</b> Carranza y Álvaro Obregón.<br><b>Buscan:</b> Legalidad, una Constitución y orden.<br><b>Ejército:</b> Mejor organizado.</div></div></div><div style='margin-top:10px; text-align:center; font-size:0.9em;'><b>Resultado:</b> Obregón (Constitucionalista) destroza a Villa en la <b>Batalla de Celaya</b> (1915). Carranza gana.</div></div>"
+    },
+    {
+      "titulo": "5. La Constitución de 1917 (El Triunfo)",
+      "texto": "Venustiano Carranza promulga la ley suprema que nos rige hoy. Fue la primera en el mundo con derechos sociales.",
+      "formula": "<div class='example-card is-theory'><div style='border-left:4px solid #8E44AD; padding-left:10px;'><div style='font-weight:bold; color:#8E44AD;'>📅 5 de Febrero de 1917 (Querétaro)</div><div style='background:rgba(142, 68, 173, 0.1); padding:10px; margin-top:5px; border-radius:4px;'><div style='font-weight:bold; font-size:0.9em;'>Artículos Clave (Pregunta de Examen):</div><ul style='padding-left:20px; margin:0; font-size:0.85em;'><li><b>Art. 3º:</b> Educación Laica, Gratuita y Obligatoria.</li><li><b>Art. 27º:</b> La tierra y recursos (petróleo) son de la Nación. (Base del reparto agrario).</li><li><b>Art. 123º:</b> Derechos laborales (8 horas, huelga, salario mínimo).</li><li><b>Art. 130º:</b> Separación Iglesia-Estado (limitaciones a sacerdotes).</li></ul></div></div></div>"
+    },
+    {
+      "titulo": "6. El Juego de Tronos Mexicano (Final)",
+      "texto": "La revolución se comió a sus hijos. Todos los grandes líderes murieron asesinados.",
+      "formula": "<div class='example-card is-theory'><div style='display:flex; flex-direction:column; gap:5px; font-size:0.85em;'><div style='background:rgba(0,0,0,0.05); padding:5px; border-radius:4px;'>💀 <b>Zapata (1919):</b> Traicionado por Guajardo (órdenes de Carranza) en Chinameca.</div><div style='background:rgba(0,0,0,0.05); padding:5px; border-radius:4px;'>💀 <b>Carranza (1920):</b> Asesinado por Obregón (Plan de Agua Prieta) mientras huía.</div><div style='background:rgba(0,0,0,0.05); padding:5px; border-radius:4px;'>💀 <b>Villa (1923):</b> Emboscado en Parral (órdenes de Obregón/Calles).</div><div style='background:rgba(0,0,0,0.05); padding:5px; border-radius:4px;'>💀 <b>Obregón (1928):</b> Asesinado en un restaurante ('La Bombilla') por un fanático religioso tras reelegirse.</div></div></div>"
+    }
+  ]
+}

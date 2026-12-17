@@ -1,0 +1,492 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "ingl-tenses-present",
+  "preguntas": [
+    {
+      "id": "ingl-tenses-present-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Simple Present (3rd Person)",
+      "seccionTeoriaId": "simple-present-rutinas",
+      "enunciado": {
+        "texto": "Complete the sentence: 'She usually ______ pizza on Fridays.'",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "eat", "esFormula": false },
+        { "id": "b", "texto": "eats", "esFormula": false },
+        { "id": "c", "texto": "eating", "esFormula": false },
+        { "id": "d", "texto": "is eating", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "'Usually' indica rutina y el sujeto es tercera persona singular ('She').",
+      "explicacion": {
+        "texto": "Como el sujeto es **She** y hablamos de una rutina ('usually'), aplicamos la regla de la **-s** al verbo en presente simple: **eats**."
+      }
+    },
+    {
+      "id": "ingl-tenses-present-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Present Continuous",
+      "seccionTeoriaId": "present-continuous-ahora-mismo",
+      "enunciado": {
+        "texto": "Look! It ______ outside.",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "rains", "esFormula": false },
+        { "id": "b", "texto": "is raining", "esFormula": false },
+        { "id": "c", "texto": "rain", "esFormula": false },
+        { "id": "d", "texto": "raining", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "La exclamación 'Look!' indica que está ocurriendo en este preciso momento.",
+      "explicacion": {
+        "texto": "La palabra **Look!** señala una acción en progreso **ahora mismo**. Se usa Present Continuous (**To Be + verbo-ing**): **is raining**."
+      }
+    },
+    {
+      "id": "ingl-tenses-present-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Auxiliary Do/Does",
+      "seccionTeoriaId": "simple-present-rutinas",
+      "enunciado": {
+        "texto": "______ your brother live in Mexico?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Do", "esFormula": false },
+        { "id": "b", "texto": "Is", "esFormula": false },
+        { "id": "c", "texto": "Does", "esFormula": false },
+        { "id": "d", "texto": "Are", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "'Your brother' equivale a 'He' y la oración ya tiene un verbo de acción ('live').",
+      "explicacion": {
+        "texto": "El sujeto 'your brother' equivale a **He**. Para preguntar en presente simple con un verbo de acción ('live') en tercera persona se usa **Does** (nunca 'Is')."
+      }
+    },
+    {
+      "id": "ingl-tenses-present-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Simple Present (Habits)",
+      "seccionTeoriaId": "simple-present-rutinas",
+      "enunciado": {
+        "texto": "Complete the sentence: 'My parents ______ coffee every morning before work.'",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "drink", "esFormula": false },
+        { "id": "b", "texto": "drinks", "esFormula": false },
+        { "id": "c", "texto": "are drinking", "esFormula": false },
+        { "id": "d", "texto": "drinking", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "'Every morning' es una rutina y 'My parents' equivale a 'They' (plural).",
+      "explicacion": {
+        "texto": "'Every morning' expresa hábito (Simple Present) y 'My parents' es plural (**they**), por lo que el verbo va en su forma base sin '-s': **drink**."
+      }
+    },
+    {
+      "id": "ingl-tenses-present-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Present Continuous (Structure)",
+      "seccionTeoriaId": "present-continuous-ahora-mismo",
+      "enunciado": {
+        "texto": "Complete the sentence: 'Be quiet, please! The students ______ an exam right now.'",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "take", "esFormula": false },
+        { "id": "b", "texto": "takes", "esFormula": false },
+        { "id": "c", "texto": "taking", "esFormula": false },
+        { "id": "d", "texto": "are taking", "esFormula": false }
+      ],
+      "correcta": "d",
+      "pista": "'Right now' indica acción en curso y el Present Continuous siempre requiere 'am/is/are' antes del '-ing'.",
+      "explicacion": {
+        "texto": "Con la clave **right now** y sujeto plural ('The students'), necesitamos **are + verbo-ing**: **are taking** ('taking' sin 'are' está incompleto)."
+      }
+    },
+    {
+      "id": "ingl-tenses-present-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Keywords Recognition",
+      "seccionTeoriaId": "claves-para-el-examen-keywords",
+      "enunciado": {
+        "texto": "Which time expression is a classic keyword for **Present Continuous**?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "at the moment", "esFormula": false },
+        { "id": "b", "texto": "every day", "esFormula": false },
+        { "id": "c", "texto": "usually", "esFormula": false },
+        { "id": "d", "texto": "always", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Busca la expresión que señala algo temporal o en curso ahora mismo, no una rutina.",
+      "explicacion": {
+        "texto": "**At the moment** (junto con 'now', 'right now' y 'Look!') señala Present Continuous. En cambio, 'every day', 'usually' y 'always' son claves de Simple Present."
+      }
+    },
+    {
+      "id": "ingl-tenses-present-007",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Present Continuous (Negative)",
+      "seccionTeoriaId": "present-continuous-ahora-mismo",
+      "enunciado": {
+        "texto": "Complete the sentence: 'You can use the computer; I ______ it right now.'",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "don't using", "esFormula": false },
+        { "id": "b", "texto": "am not using", "esFormula": false },
+        { "id": "c", "texto": "not using", "esFormula": false },
+        { "id": "d", "texto": "am not use", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "Para negar en Present Continuous se agrega 'not' después de 'am/is/are' y se mantiene '-ing'.",
+      "explicacion": {
+        "texto": "La forma negativa del Present Continuous es **Sujeto + am/is/are + not + verbo-ing**: 'I **am not using** it right now' (nunca se mezcla 'don't' con '-ing')."
+      }
+    },
+    {
+      "id": "ingl-tenses-present-008",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Simple Present (3rd Person Spelling)",
+      "seccionTeoriaId": "simple-present-rutinas",
+      "enunciado": {
+        "texto": "Choose the correct verbs: 'Carlos ______ math at night and ______ documentaries on weekends.' (study / watch)",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "studys / watchs", "esFormula": false },
+        { "id": "b", "texto": "studies / watchs", "esFormula": false },
+        { "id": "c", "texto": "studies / watches", "esFormula": false },
+        { "id": "d", "texto": "study / watches", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "Recuerda las reglas ortográficas en tercera persona para verbos terminados en consonante + 'y' y en '-ch'.",
+      "explicacion": {
+        "texto": "En tercera persona singular (He/She/It) del Simple Present:",
+        "pasos": [
+          "Consonante + **y** cambia a **-ies**: study → **studies**.",
+          "Terminación en **-ch, -sh, -ss, -x, -o** agrega **-es**: watch → **watches**."
+        ]
+      }
+    },
+    {
+      "id": "ingl-tenses-present-009",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Simple Present (Negative with Doesn't)",
+      "seccionTeoriaId": "simple-present-rutinas",
+      "enunciado": {
+        "texto": "Select the grammatically CORRECT negative sentence:",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Luis doesn't likes spicy food.", "esFormula": false },
+        { "id": "b", "texto": "Luis don't like spicy food.", "esFormula": false },
+        { "id": "c", "texto": "Luis isn't like spicy food.", "esFormula": false },
+        { "id": "d", "texto": "Luis doesn't like spicy food.", "esFormula": false }
+      ],
+      "correcta": "d",
+      "pista": "Al usar 'doesn't', la '-s' de la tercera persona ya está en el auxiliar.",
+      "explicacion": {
+        "texto": "Con **doesn't** (o **does** en preguntas), el verbo principal vuelve a su forma base sin '-s': 'Luis **doesn't like** spicy food' (nunca 'doesn't likes')."
+      }
+    },
+    {
+      "id": "ingl-tenses-present-010",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Routine vs Action Now",
+      "seccionTeoriaId": "claves-para-el-examen-keywords",
+      "enunciado": {
+        "texto": "Complete the sentence: 'Normally, Ana ______ the bus to school, but today her dad ______ her.' (take / drive)",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "takes / is driving", "esFormula": false },
+        { "id": "b", "texto": "is taking / drives", "esFormula": false },
+        { "id": "c", "texto": "takes / drives", "esFormula": false },
+        { "id": "d", "texto": "take / is driving", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Contrasta las dos claves temporales: 'Normally' (hábito) frente a 'today' (excepción temporal).",
+      "explicacion": {
+        "texto": "La oración opone una rutina habitual con una excepción del día de hoy:",
+        "pasos": [
+          "**Normally** → Simple Present (3ª persona): **takes**.",
+          "**but today** (situación temporal) → Present Continuous: **is driving**."
+        ]
+      }
+    },
+    {
+      "id": "ingl-tenses-present-011",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Present Continuous (Questions)",
+      "seccionTeoriaId": "present-continuous-ahora-mismo",
+      "enunciado": {
+        "texto": "Complete the question: 'Listen! What song ______ on the radio right now?'",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "does play", "esFormula": false },
+        { "id": "b", "texto": "is playing", "esFormula": false },
+        { "id": "c", "texto": "plays", "esFormula": false },
+        { "id": "d", "texto": "are playing", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "'Listen!' y 'right now' piden Present Continuous, y 'What song' es singular.",
+      "explicacion": {
+        "texto": "Con las claves **Listen!** y **right now** usamos Present Continuous en singular ('What song'): **is playing**."
+      }
+    },
+    {
+      "id": "ingl-tenses-present-012",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Stative Verbs",
+      "seccionTeoriaId": "claves-para-el-examen-keywords",
+      "enunciado": {
+        "texto": "Choose the grammatically CORRECT sentence despite the word 'now':",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "I am knowing the answer right now.", "esFormula": false },
+        { "id": "b", "texto": "She is wanting a glass of water right now.", "esFormula": false },
+        { "id": "c", "texto": "I understand the physics problem now.", "esFormula": false },
+        { "id": "d", "texto": "They are believing your story at the moment.", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "Los verbos de estado mental o deseo ('know, understand, want, believe') normalmente NO se usan en '-ing'.",
+      "explicacion": {
+        "texto": "Los **stative verbs** (know, understand, want, believe, like, need) describen estados mentales, no acciones físicas, por lo que van en **Simple Present** incluso con 'now': 'I **understand** the physics problem now'."
+      }
+    },
+    {
+      "id": "ingl-tenses-present-013",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Temporary Situations vs Permanent Facts",
+      "seccionTeoriaId": "claves-para-el-examen-keywords",
+      "enunciado": {
+        "texto": "Complete the sentence: 'Water ______ at 100°C, and this semester we ______ thermodynamics in the lab.' (boil / study)",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "is boiling / study", "esFormula": false },
+        { "id": "b", "texto": "boils / study", "esFormula": false },
+        { "id": "c", "texto": "is boiling / are studying", "esFormula": false },
+        { "id": "d", "texto": "boils / are studying", "esFormula": false }
+      ],
+      "correcta": "d",
+      "pista": "Distingue una verdad científica permanente de una actividad temporal ('this semester').",
+      "explicacion": {
+        "texto": "Cada cláusula exige un tiempo distinto:",
+        "pasos": [
+          "Las verdades científicas universales siempre van en Simple Present → **boils**.",
+          "Los proyectos o cursos temporales ('this semester', 'this week') usan Present Continuous → **are studying**."
+        ]
+      }
+    },
+    {
+      "id": "ingl-tenses-present-014",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Adverbs of Frequency Position",
+      "seccionTeoriaId": "claves-para-el-examen-keywords",
+      "enunciado": {
+        "texto": "Which sentence places the frequency adverb in the CORRECT position?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "He is always punctual, and he never misses class.", "esFormula": false },
+        { "id": "b", "texto": "He always is punctual, and he misses never class.", "esFormula": false },
+        { "id": "c", "texto": "Always he is punctual, and never he misses class.", "esFormula": false },
+        { "id": "d", "texto": "He is punctual always, and he misses class never.", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Los adverbios de frecuencia van DESPUÉS del verbo To Be, pero ANTES de los demás verbos.",
+      "explicacion": {
+        "texto": "Regla de posición de adverbios de frecuencia (always, usually, often, never):",
+        "pasos": [
+          "Con **To Be**, van **después** del verbo: 'He **is always** punctual'.",
+          "Con verbos de acción, van **antes** del verbo principal: 'he **never misses** class'."
+        ]
+      }
+    },
+    {
+      "id": "ingl-tenses-present-015",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "-ING Spelling Rules",
+      "seccionTeoriaId": "present-continuous-ahora-mismo",
+      "enunciado": {
+        "texto": "Select the option where ALL three -ing forms are spelled correctly (run / make / lie):",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "runing / makeing / lieing", "esFormula": false },
+        { "id": "b", "texto": "running / makeing / lying", "esFormula": false },
+        { "id": "c", "texto": "running / making / lying", "esFormula": false },
+        { "id": "d", "texto": "runing / making / lying", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "Revisa consonante-vocal-consonante ('run'), terminación en '-e' muda ('make') y terminación en '-ie' ('lie').",
+      "explicacion": {
+        "texto": "Las tres reglas ortográficas principales del gerundio (-ing) son:",
+        "pasos": [
+          "**run → running** (verbo corto consonante-vocal-consonante duplica la última consonante).",
+          "**make → making** (elimina la '-e' muda antes de agregar '-ing').",
+          "**lie → lying** (cambia '-ie' por '-y' antes de '-ing')."
+        ]
+      }
+    }
+  ]
+}

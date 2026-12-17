@@ -1,0 +1,573 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "mate-probabilidad-conjuntos",
+  "preguntas": [
+    {
+      "id": "mate-probabilidad-conjuntos-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Diagrama de Venn (Unión)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "En un diagrama de Venn, ¿qué representa $A \\cup B$ (A Unión B)?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Todo lo que está en $A$, en $B$, o en ambos (Todo coloreado)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Solo lo que comparten $A$ y $B$ (el centro)",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Solo $A$",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Todo menos $A$ y $B$",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "La Unión es la suma lógica (O).\nEs la bolsa grande donde metes los elementos de $\\mathbf{A}$ más los de $\\mathbf{B}$."
+      }
+    },
+    {
+      "id": "mate-probabilidad-conjuntos-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Diagrama de Venn (Intersección)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "En un diagrama de Venn, ¿qué representa $A \\cap B$ (A Intersección B)?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "La zona donde se cruzan los círculos (elementos comunes)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Los dos círculos completos",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Lo que está afuera",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Solo $A$ sin tocar $B$",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "La Intersección es el 'Y' lógico.\nSon los elementos que tienen doble nacionalidad: pertenecen a $\\mathbf{A}$ **Y** también a $\\mathbf{B}$."
+      }
+    },
+    {
+      "id": "mate-probabilidad-conjuntos-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Complemento",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué es $A'$ (o $A^c$, el Complemento de A)?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Todo lo que NO está en $A$",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Lo que está en $A$",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "La intersección",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "El conjunto vacío",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Es todo lo que le falta a $A$ para ser el Universo completo.\nEn probabilidad:",
+        "formula": "P(A') = 1 - P(A)"
+      }
+    },
+    {
+      "id": "mate-probabilidad-conjuntos-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Diferencia de Conjuntos",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "En conjuntos, ¿qué significa la operación $A - B$?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Elementos que están en $A$ pero NO en $B$",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Elementos en $B$ pero no en $A$",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "La resta de sus probabilidades",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Conjunto vacío",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Es la 'mordida':\nTomas el círculo $\\mathbf{A}$ completo y le recortas (restas) el pedazo que comparte con $\\mathbf{B}$."
+      }
+    },
+    {
+      "id": "mate-probabilidad-conjuntos-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Conjunto Vacío",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué característica tiene el conjunto vacío $\\emptyset$?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "No tiene elementos y es subconjunto de todos los conjuntos",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Contiene al número cero",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Es el universo",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Tiene probabilidad 1",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "El conjunto vacío $\\emptyset$ (o $\\{\\}$) es único.\nPor definición teórica, la 'nada' cabe dentro de cualquier conjunto."
+      }
+    },
+    {
+      "id": "mate-probabilidad-conjuntos-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Leyes de De Morgan",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "El complemento de la unión $(A \\cup B)'$ es igual a:",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "$A' \\cap B'$ (Intersección de complementos)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "A' \\cup B'",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "A - B",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "A \\cap B",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Leyes de De Morgan (Cambia el signo y voltea la U):\n'Lo que NO está en (A o B)' es lo mismo que 'Ni en A... **Y**... Ni en B'."
+      }
+    },
+    {
+      "id": "mate-probabilidad-conjuntos-007",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Cardinalidad (Disjuntos)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si el conjunto $A$ tiene 5 elementos y el $B$ tiene 3, y son **disjuntos** (separados), ¿cuántos elementos tiene $A \\cup B$?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "8",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "2",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "15",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "5",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Como son disjuntos (no hay intersección), nadie se repite.\nSimplemente sumas:",
+        "formula": "5 + 3 = \\mathbf{8}"
+      }
+    },
+    {
+      "id": "mate-probabilidad-conjuntos-008",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Principio de Inclusión-Exclusión",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si $n(A)=10$, $n(B)=10$ y la intersección $n(A \\cap B)=5$, ¿cuántos elementos tiene la unión $n(A \\cup B)$?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "15",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "20",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "10",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "5",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "¡Cuidado! Si sumas $10+10$, cuentas el centro dos veces.\nDebes restar lo repetido:",
+        "formula": "10 + 10 - \\mathbf{5} = \\mathbf{15}"
+      }
+    },
+    {
+      "id": "mate-probabilidad-conjuntos-r-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Teoría de Conjuntos",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Dados los conjuntos A = {1, 2, 3} y B = {3, 4, 5}, encuentra la Intersección (A ∩ B).",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "{1, 2, 3, 4, 5}",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "{3}",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Conjunto Vacío",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "{1, 2, 4, 5}",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "La intersección son los elementos comunes. El único número que está en ambos es el 3."
+      }
+    },
+    {
+      "id": "mate-probabilidad-conjuntos-r-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Teoría de Conjuntos",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Usando los mismos conjuntos A = {1, 2, 3} y B = {3, 4, 5}, encuentra la Unión (A ∪ B).",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "{1, 2, 3, 4, 5}",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "{1, 2, 3, 3, 4, 5}",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "{3}",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "{1, 5}",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "La unión es juntar todos los elementos sin repetir. Resultado: {1, 2, 3, 4, 5}."
+      }
+    },
+    {
+      "id": "mate-probabilidad-conjuntos-r-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Teoría de Conjuntos",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Calcula la diferencia A - B. (Siendo A={1,2,3} y B={3,4,5})",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "{4, 5}",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "{1, 2}",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "{3}",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "{1, 2, 3}",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "A 'A' le quitamos los elementos que comparta con 'B'. Le quitamos el 3. Nos quedan {1, 2}."
+      }
+    },
+    {
+      "id": "mate-probabilidad-conjuntos-r-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Teoría de Conjuntos",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "En un grupo de 50 alumnos, 30 estudian Inglés, 20 Francés y 10 ambos. ¿Cuántos estudian SOLO Inglés?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "30",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "10",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "20",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "40",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "Al total de Inglés (30) le restamos los que también estudian Francés (10). 30 - 10 = 20."
+      }
+    }
+  ]
+}

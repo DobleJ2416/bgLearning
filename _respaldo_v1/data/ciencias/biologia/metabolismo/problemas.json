@@ -1,0 +1,72 @@
+[
+  {
+    "id": "bio-meta-01",
+    "nivel": "básico",
+    "tema": "Tipos de Metabolismo",
+    "pregunta": "La fotosíntesis toma moléculas simples ($CO_2 + H_2O$) y energía solar para construir una molécula compleja (Glucosa). ¿Qué tipo de proceso metabólico es?",
+    "opciones": [
+      "Catabolismo (Destrucción)",
+      "Anabolismo (Construcción)",
+      "Fermentación",
+      "Respiración Anaerobia"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><b style='color:#27AE60;'>Anabolismo = Construir:</b><br>Siempre que veas que se pasa de 'ladrillos sueltos' a una 'pared' consumiendo energía, es Anabolismo.<br>La fotosíntesis es el ejemplo clásico de construcción.</div>"
+  },
+  {
+    "id": "bio-meta-02",
+    "nivel": "básico",
+    "tema": "Enzimas",
+    "pregunta": "¿Qué significa que las enzimas funcionen con el modelo 'Llave-Cerradura'?",
+    "opciones": [
+      "Que cualquier enzima sirve para cualquier reacción",
+      "Que las enzimas se destruyen al usarse",
+      "Que cada enzima tiene una forma específica que solo encaja con un sustrato",
+      "Que las enzimas cierran la célula para protegerla"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-theory'><b style='color:#3498DB;'>Especificidad:</b><br>Al igual que tu llave no abre la casa del vecino, la enzima 'Lactasa' solo rompe Lactosa.<br>Si la forma no encaja perfectamente, la reacción no ocurre.</div>"
+  },
+  {
+    "id": "bio-meta-03",
+    "nivel": "intermedio",
+    "tema": "Fotosíntesis",
+    "pregunta": "Durante la Fase Luminosa de la fotosíntesis, la planta rompe moléculas de agua ($H_2O$). ¿Qué gas vital se libera al ambiente como desecho de este proceso?",
+    "opciones": [
+      "Dióxido de Carbono ($CO_2$)",
+      "Metano ($CH_4$)",
+      "Oxígeno ($O_2$)",
+      "Vapor de agua"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-practice'><b style='color:#F1C40F;'>El Gran Desecho:</b><br>Para la planta, el Oxígeno es 'basura' que sobra al romper el agua para sacarle electrones.<br>¡Afortunadamente para nosotros, esa 'basura' es lo que respiramos!</div>"
+  },
+  {
+    "id": "bio-meta-04",
+    "nivel": "intermedio",
+    "tema": "Respiración Celular",
+    "pregunta": "¿En qué etapa de la respiración aerobia se produce la MAYOR cantidad de ATP (34 de los 38 ATP totales)?",
+    "opciones": [
+      "Glucólisis (en el Citoplasma)",
+      "Ciclo de Krebs (en la Matriz)",
+      "Cadena Respiratoria (en las Crestas)",
+      "Fermentación Láctica"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-theory'><b style='color:#E74C3C;'>El paso final es el clave:</b><br>La Glucólisis y Krebs solo preparan el terreno (generan 2 ATP cada uno).<br>La verdadera 'cascada' de energía ocurre al final, en la <b>Cadena Respiratoria</b>, usando el Oxígeno.</div>"
+  },
+  {
+    "id": "bio-meta-05",
+    "nivel": "avanzado",
+    "tema": "Fermentación",
+    "pregunta": "Cuando haces ejercicio intenso y te falta oxígeno, tus músculos realizan fermentación láctica para obtener energía rápida. ¿Qué consecuencia tiene esto?",
+    "opciones": [
+      "Te emborrachas (produces alcohol)",
+      "Se acumula ácido láctico y sientes fatiga o ardor",
+      "Generas más energía que con la respiración normal",
+      "Tus músculos dejan de consumir glucosa"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-practice'><b style='color:#E67E22;'>Ruta de Emergencia:</b><br>Sin oxígeno, la mitocondria se apaga.<br>El citoplasma toma el mando y produce energía rápido pero sucio: genera <b>Ácido Láctico</b>, que cristaliza y causa el dolor muscular ('agujetas').</div>"
+  }
+]

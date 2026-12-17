@@ -1,0 +1,68 @@
+{
+  "meta": {
+    "bloque": "Cálculo Integral",
+    "tema": "Aplicaciones del Mundo Real (Diseño Espaciado)"
+  },
+  "contenido": [
+    {
+      "titulo": "1.1 Área: El Problema",
+      "texto": "Queremos calcular la superficie atrapada entre una recta y una curva. Identifica quién es el Techo y quién es el Piso.",
+      "formula": "<div class='examples-container'><div class='example-card is-correct'><b>Las Funciones:</b><br>$\\bullet$ Techo: $\\mathbf{\\textcolor{#E67E22}{y = x}}$<br>$\\bullet$ Piso: $\\mathbf{\\textcolor{#4A90E2}{y = x^2}}$<br><br><b>El Intervalo:</b><br>Desde $x=0$ hasta $x=1$</div></div>"
+    },
+    {
+      "titulo": "1.2 Área: Planteamiento",
+      "texto": "La fórmula es 'Alto menos Bajo'. Si te equivocas de orden, el área te dará negativa (error común).",
+      "formula": "<div class='examples-container'><div class='example-card is-correct'>$$ A = \\int_{0}^{1} [\\mathbf{\\textcolor{#E67E22}{x}} - \\mathbf{\\textcolor{#4A90E2}{x^2}}] \\, dx $$<br>(Techo Naranja) $-$ (Piso Azul).</div></div>"
+    },
+    {
+      "titulo": "1.3 Área: Ejecución",
+      "texto": "Integramos cada término por separado (regla de la potencia) y evaluamos en los límites.",
+      "formula": "<div class='examples-container'><div class='example-card is-correct'>$$ [\\frac{x^2}{2} - \\frac{x^3}{3}]_0^1 = (\\frac{1}{2} - \\frac{1}{3}) = \\mathbf{\\textcolor{#2ECC71}{\\frac{1}{6} \\text{ u}^2}} $$</div></div>"
+    },
+    {
+      "titulo": "2.1 Volumen: El Problema",
+      "texto": "Vamos a crear un cono 3D girando la recta $y=x$ alrededor del eje. Imagina un torno de alfarería.",
+      "formula": "<div class='examples-container'><div class='example-card is-correct'><b>El Radio de Giro:</b><br>$$ R(x) = \\mathbf{\\textcolor{#4A90E2}{x}} $$<br><br><b>Los Límites:</b><br>Desde $0$ hasta $2$.</div></div>"
+    },
+    {
+      "titulo": "2.2 Volumen: Planteamiento",
+      "texto": "Usamos el método de Discos. Recuerda que el área de un círculo es $\\pi r^2$.",
+      "formula": "<div class='examples-container'><div class='example-card is-correct'>$$ V = \\mathbf{\\textcolor{#E74C3C}{\\pi}} \\int_{0}^{2} (\\mathbf{\\textcolor{#4A90E2}{x}})^2 \\, dx $$<br>¡Nunca olvides el $\\pi$ (Rojo) afuera!</div></div>"
+    },
+    {
+      "titulo": "2.3 Volumen: Ejecución",
+      "texto": "Integramos el radio al cuadrado. Es simple regla de potencia.",
+      "formula": "<div class='examples-container'><div class='example-card is-correct'>$$ \\pi [\\frac{x^3}{3}]_0^2 = \\pi (\\frac{8}{3} - 0) = \\mathbf{\\textcolor{#2ECC71}{\\frac{8\\pi}{3} \\text{ u}^3}} $$</div></div>"
+    },
+    {
+      "titulo": "3.1 Trabajo (Física): El Problema",
+      "texto": "Queremos estirar un resorte duro. Como la fuerza cambia, no sirve multiplicar 'Fuerza x Distancia'.",
+      "formula": "<div class='examples-container'><div class='example-card is-correct'><b>Fuerza Variable:</b><br>$$ F(x) = \\mathbf{\\textcolor{#E67E22}{4x}} $$<br><br><b>Desplazamiento:</b><br>De $0$ a $2$ metros.</div></div>"
+    },
+    {
+      "titulo": "3.2 Trabajo: Planteamiento",
+      "texto": "El Trabajo es la 'suma de esfuerzos'. Integramos la función de fuerza.",
+      "formula": "<div class='examples-container'><div class='example-card is-correct'>$$ W = \\int_{0}^{2} \\mathbf{\\textcolor{#E67E22}{4x}} \\, dx $$</div></div>"
+    },
+    {
+      "titulo": "3.3 Trabajo: Ejecución",
+      "texto": "La integral de $4x$ es $2x^2$. Evaluamos el esfuerzo total.",
+      "formula": "<div class='examples-container'><div class='example-card is-correct'>$$ [2x^2]_0^2 = 2(4) - 0 = \\mathbf{\\textcolor{#2ECC71}{8 \\text{ Joules}}} $$</div></div>"
+    },
+    {
+      "titulo": "4.1 Posición: El Problema",
+      "texto": "Sabemos cuán rápido iba un coche ($v$) y queremos saber dónde terminó ($s$).",
+      "formula": "<div class='examples-container'><div class='example-card is-correct'><b>La Velocidad:</b><br>$$ v(t) = \\mathbf{\\textcolor{#4A90E2}{3t^2}} \\text{ m/s} $$<br><br><b>El Tiempo:</b><br>Durante los primeros $2$ segundos.</div></div>"
+    },
+    {
+      "titulo": "4.2 Posición: Planteamiento",
+      "texto": "Para subir de Velocidad a Posición, debemos subir la escalera (Integrar).",
+      "formula": "<div class='examples-container'><div class='example-card is-correct'>$$ s(t) = \\int_{0}^{2} \\mathbf{\\textcolor{#4A90E2}{3t^2}} \\, dt $$</div></div>"
+    },
+    {
+      "titulo": "4.3 Posición: Ejecución",
+      "texto": "La integral nos dice la distancia total recorrida.",
+      "formula": "<div class='examples-container'><div class='example-card is-correct'>$$ [t^3]_0^2 = 8 - 0 = \\mathbf{\\textcolor{#2ECC71}{8 \\text{ metros}}} $$</div></div>"
+    }
+  ]
+}

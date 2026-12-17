@@ -1,0 +1,357 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "mate-probabilidad-estadistica",
+    "materia": "Matemáticas",
+    "bloque": "Probabilidad",
+    "tema": "Estadística Descriptiva (Modular: Teoría vs Práctica)",
+    "niveles": [
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": []
+  },
+  "secciones": [
+    {
+      "id": "media-definicion",
+      "titulo": "Media: Definición",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Conocida como promedio. Es el centro de gravedad de los datos. Se usa $\\bar{x}$ para muestras y $\\mu$ para población."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "titulo": "Fórmula Muestral",
+          "texto": "$\\bar{x} = \\frac{\\sum x}{n}$"
+        }
+      ]
+    },
+    {
+      "id": "media-practica",
+      "titulo": "Media: Práctica",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Calcula el promedio de las calificaciones: $\\{2, 5, 8\\}$."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "titulo": "Solución",
+          "texto": "1. Sumar datos: $2+5+8 = 15$\n2. Dividir entre $n=3$:\n$\\frac{15}{3} = \\mathbf{5}$"
+        }
+      ]
+    },
+    {
+      "id": "mediana-definicion",
+      "titulo": "Mediana: Definición",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "El valor central por posición ($\\tilde{x}$). Divide a la población en dos mitades exactas (50% / 50%)."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "titulo": "Regla de Oro",
+          "texto": "¡Siempre debes ordenar los datos de menor a mayor antes de elegir!"
+        }
+      ]
+    },
+    {
+      "id": "mediana-practica",
+      "titulo": "Mediana: Práctica",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Encuentra la mediana de: $\\{10, 2, 50\\}$."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "titulo": "Solución",
+          "texto": "1. Ordenar: $\\{2, \\mathbf{10}, 50\\}$\n2. Seleccionar centro:\n$\\tilde{x} = \\mathbf{10}$"
+        }
+      ]
+    },
+    {
+      "id": "moda-definicion",
+      "titulo": "Moda: Definición",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "El valor con mayor frecuencia ($Mo$). Es la única medida central que sirve para datos cualitativos (etiquetas)."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "titulo": "Tip",
+          "texto": "Si ningún dato se repite, no hay moda (amodal). Si hay varios líderes, es multimodal."
+        }
+      ]
+    },
+    {
+      "id": "moda-practica",
+      "titulo": "Moda: Práctica",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Encuentra la moda de: $\\{5, 2, 5, 9, 5\\}$."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "titulo": "Solución",
+          "texto": "Contamos frecuencias:\n- El 5 aparece 3 veces (Ganador)\n$Mo = \\mathbf{5}$"
+        }
+      ]
+    },
+    {
+      "id": "rango-definicion",
+      "titulo": "Rango: Definición",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Mide la distancia total que cubren los datos. Es la medida de dispersión más sencilla."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "titulo": "Fórmula",
+          "texto": "$R = x_{max} - x_{min}$"
+        }
+      ]
+    },
+    {
+      "id": "rango-practica",
+      "titulo": "Rango: Práctica",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Calcula el rango de edades: $\\{12, 20, 80\\}$."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "titulo": "Solución",
+          "texto": "Identificamos extremos (12 y 80):\n$80 - 12 = \\mathbf{68}$"
+        }
+      ]
+    },
+    {
+      "id": "varianza-definicion",
+      "titulo": "Varianza: Definición",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Promedio de los errores al cuadrado ($s^2$). Se usa $n-1$ en el denominador para corregir el sesgo en muestras pequeñas."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "titulo": "Fórmula Muestral",
+          "texto": "$s^2 = \\frac{\\sum (x - \\bar{x})^2}{n - 1}$"
+        }
+      ]
+    },
+    {
+      "id": "varianza-practica",
+      "titulo": "Varianza: Práctica",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Calcula la varianza de $\\{3, 5, 7\\}$ sabiendo que su media es 5."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "titulo": "Solución",
+          "texto": "1. Errores al cuadrado: $(3-5)^2=4$, $0$, $4$.\n2. Suma: 8.\n3. Dividir entre $n-1$ (2):\n$\\frac{8}{2} = \\mathbf{4}$"
+        }
+      ]
+    },
+    {
+      "id": "desv-estandar-definicion",
+      "titulo": "Desv. Estándar: Definición",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Es la raíz de la varianza ($s$). Nos devuelve a las unidades originales (ej: de 'metros cuadrados' a 'metros')."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "titulo": "Fórmula",
+          "texto": "$s = \\sqrt{s^2}$"
+        }
+      ]
+    },
+    {
+      "id": "desv-estandar-practica",
+      "titulo": "Desv. Estándar: Práctica",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Si la varianza del ejercicio anterior fue $s^2 = 4$, calcula la desviación."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "titulo": "Solución",
+          "texto": "Aplicamos raíz cuadrada:\n$s = \\sqrt{4} = \\mathbf{2}$"
+        }
+      ]
+    },
+    {
+      "id": "graficas-histograma",
+      "titulo": "Gráficas: Histograma",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Se usa para variables cuantitativas continuas (ej: estatura, tiempo)."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "titulo": "Característica Visual",
+          "texto": "Las barras están **pegadas** una a la otra porque existe continuidad numérica."
+        }
+      ]
+    },
+    {
+      "id": "graficas-barras",
+      "titulo": "Gráficas: Barras",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Se usa para variables cualitativas o discretas (ej: marcas, colores)."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "titulo": "Característica Visual",
+          "texto": "Las barras están **separadas** para indicar que son categorías distintas."
+        }
+      ]
+    }
+  ]
+}

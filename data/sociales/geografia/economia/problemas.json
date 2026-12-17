@@ -1,0 +1,471 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "soci-geografia-economia",
+  "preguntas": [
+    {
+      "id": "soci-geografia-economia-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Sector Terciario",
+      "seccionTeoriaId": "los-sectores-economicos-la-escalera-del-va",
+      "enunciado": {
+        "texto": "¿A qué sector económico pertenecen actividades como el turismo, el comercio, el transporte y la educación?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Sector Primario", "esFormula": false },
+        { "id": "b", "texto": "Sector Secundario", "esFormula": false },
+        { "id": "c", "texto": "Sector Terciario", "esFormula": false },
+        { "id": "d", "texto": "Sector Cuaternario", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "Son actividades que no fabrican bienes materiales tangibles, sino que prestan servicios a la población y a las empresas.",
+      "explicacion": {
+        "texto": "El **sector terciario** agrupa el comercio y los **servicios** (turismo, transporte, banca, salud y educación). Actualmente es el sector que concentra mayor empleo y participación en el PIB de las economías urbanas."
+      }
+    },
+    {
+      "id": "soci-geografia-economia-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Bloques Económicos (T-MEC)",
+      "seccionTeoriaId": "globalizacion-y-bloques-economicos",
+      "enunciado": {
+        "texto": "¿Qué países conforman el tratado comercial conocido como **T-MEC** (antes TLCAN), orientado a reducir o eliminar aranceles en América del Norte?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "México, Brasil y Argentina", "esFormula": false },
+        { "id": "b", "texto": "Estados Unidos, Reino Unido y Francia", "esFormula": false },
+        { "id": "c", "texto": "México, Estados Unidos y Canadá", "esFormula": false },
+        { "id": "d", "texto": "China, Japón y Corea del Sur", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "Agrupa a las tres economías vecinas de Norteamérica.",
+      "explicacion": {
+        "texto": "El **T-MEC** (Tratado entre México, Estados Unidos y Canadá) sustituyó al TLCAN y conforma una de las zonas de libre comercio más grandes del mundo, siendo el principal destino de las exportaciones mexicanas."
+      }
+    },
+    {
+      "id": "soci-geografia-economia-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Indicadores de Desarrollo (IDH)",
+      "seccionTeoriaId": "medir-la-riqueza-pib-vs-idh",
+      "enunciado": {
+        "texto": "¿Cuáles son los tres componentes fundamentales que utiliza el **IDH (Índice de Desarrollo Humano)** de la ONU para evaluar la calidad de vida de un país?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Reservas de petróleo, producción de oro y deuda externa", "esFormula": false },
+        { "id": "b", "texto": "Esperanza de vida (salud), nivel educativo e ingreso per cápita", "esFormula": false },
+        { "id": "c", "texto": "Número de automóviles, teléfonos móviles y autopistas", "esFormula": false },
+        { "id": "d", "texto": "Extensión territorial, densidad poblacional y gasto militar", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "El IDH combina una dimensión económica con dos dimensiones sociales clave para el bienestar humano.",
+      "explicacion": {
+        "texto": "El **Índice de Desarrollo Humano (IDH)** del PNUD evalúa el desarrollo integral de una población con base en tres pilares: **salud** (esperanza de vida al nacer), **educación** (años de escolaridad) y **nivel de vida digno** (ingreso nacional bruto per cápita)."
+      }
+    },
+    {
+      "id": "soci-geografia-economia-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Empresas Transnacionales",
+      "seccionTeoriaId": "centro-y-periferia",
+      "enunciado": {
+        "texto": "¿Qué característica define a las **empresas transnacionales** (como Toyota, Apple o Coca-Cola) en el contexto de la globalización?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Venden únicamente dentro de las fronteras de su país de origen.", "esFormula": false },
+        { "id": "b", "texto": "Tienen su casa matriz en un país central, pero fragmentan su producción y comercializan en múltiples países del mundo.", "esFormula": false },
+        { "id": "c", "texto": "Son propiedad exclusiva de organismos públicos estatales sin fines de lucro.", "esFormula": false },
+        { "id": "d", "texto": "Se dedican exclusivamente a la agricultura tradicional de autoconsumo.", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "Operan a escala planetaria aprovechando ventajas locales de mano de obra, recursos y mercados en distintos países.",
+      "explicacion": {
+        "texto": "Las **empresas transnacionales** concentran su sede y desarrollo tecnológico en países centrales, pero instalan plantas de manufactura y redes de venta en distintos países (especialmente periféricos y semiperiféricos) para reducir costos y ampliar mercados."
+      }
+    },
+    {
+      "id": "soci-geografia-economia-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Sector Primario",
+      "seccionTeoriaId": "los-sectores-economicos-la-escalera-del-va",
+      "enunciado": {
+        "texto": "Actividades como la agricultura, la ganadería, la pesca, la silvicultura y la minería corresponden al **sector primario** porque:",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Extraen u obtienen directamente materias primas y recursos de la naturaleza.", "esFormula": false },
+        { "id": "b", "texto": "Desarrollan inteligencia artificial y patentes científicas de alta complejidad.", "esFormula": false },
+        { "id": "c", "texto": "Ensamblan automóviles y aparatos electrónicos en grandes fábricas.", "esFormula": false },
+        { "id": "d", "texto": "Ofrecen servicios bancarios, de telecomunicaciones y hotelería.", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Es el primer eslabón de la cadena productiva: el contacto directo con los recursos naturales.",
+      "explicacion": {
+        "texto": "El **sector primario** comprende las actividades extractivas y agropecuarias que obtienen directamente **materias primas** de la naturaleza (suelo, subsuelo, bosques y mares) para su consumo o transformación posterior."
+      }
+    },
+    {
+      "id": "soci-geografia-economia-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Unión Europea",
+      "seccionTeoriaId": "globalizacion-y-bloques-economicos",
+      "enunciado": {
+        "texto": "¿Qué bloque económico destaca por haber alcanzado el grado más avanzado de integración, incluyendo libre tránsito de personas entre la mayoría de sus miembros y una moneda común (el **euro**)?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "T-MEC", "esFormula": false },
+        { "id": "b", "texto": "Mercosur", "esFormula": false },
+        { "id": "c", "texto": "APEC", "esFormula": false },
+        { "id": "d", "texto": "Unión Europea (UE)", "esFormula": false }
+      ],
+      "correcta": "d",
+      "pista": "Además del libre comercio de mercancías, cuenta con instituciones supranacionales y una unión monetaria.",
+      "explicacion": {
+        "texto": "La **Unión Europea (UE)** es el bloque regional con mayor nivel de integración económica y política: permite el libre tránsito de bienes, capitales y ciudadanos, y comparte una moneda única (**el euro**) en la Eurozona."
+      }
+    },
+    {
+      "id": "soci-geografia-economia-007",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Producto Interno Bruto (PIB)",
+      "seccionTeoriaId": "medir-la-riqueza-pib-vs-idh",
+      "enunciado": {
+        "texto": "¿Qué mide exactamente el **Producto Interno Bruto (PIB)** de un país?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "El valor monetario total de los bienes y servicios finales producidos dentro de un país durante un periodo (generalmente un año).", "esFormula": false },
+        { "id": "b", "texto": "El porcentaje de personas que saben leer y escribir en una región.", "esFormula": false },
+        { "id": "c", "texto": "El promedio de años que viven los habitantes al nacer.", "esFormula": false },
+        { "id": "d", "texto": "La cantidad exacta de habitantes por kilómetro cuadrado.", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Es el principal indicador del tamaño y dinamismo de la producción económica de un territorio.",
+      "explicacion": {
+        "texto": "El **PIB** cuantifica el valor monetario de toda la producción final de bienes y servicios realizada dentro de las fronteras de un país en un año; mide el **tamaño económico**, pero no refleja por sí solo la distribución de la riqueza ni el bienestar social."
+      }
+    },
+    {
+      "id": "soci-geografia-economia-008",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Países Centrales y Periféricos",
+      "seccionTeoriaId": "centro-y-periferia",
+      "enunciado": {
+        "texto": "En el modelo geoeconómico de **centro y periferia**, ¿qué papel económico suelen desempeñar los **países periféricos** (subdesarrollados)?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Controlan las patentes globales, el capital financiero y fijan los precios internacionales.", "esFormula": false },
+        { "id": "b", "texto": "Viven completamente aislados del comercio internacional sin exportar ni importar bienes.", "esFormula": false },
+        { "id": "c", "texto": "Exportan principalmente materias primas y mano de obra barata, mientras importan tecnología y productos manufacturados costosos.", "esFormula": false },
+        { "id": "d", "texto": "Concentran exclusivamente industrias espaciales, farmacéuticas y de microprocesadores.", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "Compara el papel de economías dependientes de recursos naturales frente a potencias tecnológicas como Alemania o Japón.",
+      "explicacion": {
+        "texto": "En el esquema **centro-periferia**, los **países periféricos** se especializan en exportar materias primas de bajo valor agregado y fuerza laboral económica, dependiendo tecnológicamente y financieramente de los **países centrales**."
+      }
+    },
+    {
+      "id": "soci-geografia-economia-009",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Sector Secundario vs Cuaternario",
+      "seccionTeoriaId": "los-sectores-economicos-la-escalera-del-va",
+      "enunciado": {
+        "texto": "¿Cuál es la diferencia fundamental entre el **sector secundario** y el **sector cuaternario** de la economía?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "El secundario extrae petróleo y minerales, mientras que el cuaternario se dedica al transporte marítimo.", "esFormula": false },
+        { "id": "b", "texto": "El secundario transforma materias primas en bienes físicos (industria y construcción), mientras que el cuaternario se basa en conocimiento, investigación, robótica e innovación tecnológica.", "esFormula": false },
+        { "id": "c", "texto": "El secundario solo existe en el campo y el cuaternario únicamente en el comercio ambulante.", "esFormula": false },
+        { "id": "d", "texto": "Ambos sectores son sinónimos exactos para referirse al turismo internacional.", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "Distingue la transformación industrial tradicional (fábricas, construcción) de la economía del conocimiento e I+D.",
+      "explicacion": {
+        "texto": "El **sector secundario** abarca la industria manufacturera, energética y de la construcción (transformación física de insumos), mientras que el **sector cuaternario** se enfoca en investigación científica, biotecnología, software e inteligencia artificial."
+      }
+    },
+    {
+      "id": "soci-geografia-economia-010",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Aranceles y Libre Comercio",
+      "seccionTeoriaId": "globalizacion-y-bloques-economicos",
+      "enunciado": {
+        "texto": "En el comercio internacional, ¿qué es un **arancel** y qué buscan lograr los bloques de libre comercio respecto a él?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Es un impuesto aplicado a las mercancías que cruzan fronteras (importaciones/exportaciones); los bloques buscan reducirlo o eliminarlo entre socios para agilizar el intercambio.", "esFormula": false },
+        { "id": "b", "texto": "Es el salario mínimo fijado por la ONU para los trabajadores industriales; los bloques buscan duplicarlo cada mes.", "esFormula": false },
+        { "id": "c", "texto": "Es un préstamo otorgado a migrantes; los bloques buscan prohibir su envío entre países vecinos.", "esFormula": false },
+        { "id": "d", "texto": "Es la moneda oficial de América del Norte; los bloques buscan sustituirla por trueque.", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Cuando un país cobra un impuesto aduanal para encarecer productos extranjeros, está usando esta barrera comercial.",
+      "explicacion": {
+        "texto": "Un **arancel** es un impuesto aduanal que grava la entrada o salida de mercancías. Los acuerdos de libre comercio reducen o eliminan los aranceles entre países miembros para abaratar productos e impulsar la integración productiva."
+      }
+    },
+    {
+      "id": "soci-geografia-economia-011",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "PIB vs Calidad de Vida",
+      "seccionTeoriaId": "medir-la-riqueza-pib-vs-idh",
+      "enunciado": {
+        "texto": "¿Por qué un país puede figurar entre las 15 economías con mayor **PIB total** del mundo y, al mismo tiempo, presentar niveles elevados de pobreza y un **IDH** moderado?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Porque el PIB total suma la producción global sin considerar el tamaño de la población, la desigualdad en el reparto del ingreso ni la cobertura de salud y educación.", "esFormula": false },
+        { "id": "b", "texto": "Porque el IDH solo contabiliza las exportaciones de petróleo y excluye la escolaridad.", "esFormula": false },
+        { "id": "c", "texto": "Porque los países con mayor población siempre tienen prohibido calcular su PIB.", "esFormula": false },
+        { "id": "d", "texto": "Porque el PIB aumenta automáticamente cada vez que disminuye la esperanza de vida.", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "No es lo mismo generar mucho dinero en conjunto que repartirlo de manera equitativa y garantizar salud y educación para todos.",
+      "explicacion": {
+        "texto": "El **PIB total** refleja el volumen agregado de producción, pero oculta cuántos habitantes comparten esa riqueza y qué tan concentrada está. Por ello, economías grandes pero muy pobladas o desiguales pueden mostrar un **IDH** menor que países pequeños con alta inversión social."
+      }
+    },
+    {
+      "id": "soci-geografia-economia-012",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "PIB per Cápita y Desigualdad",
+      "seccionTeoriaId": "medir-la-riqueza-pib-vs-idh",
+      "enunciado": {
+        "texto": "El **PIB per cápita** se obtiene dividiendo el PIB total entre el número de habitantes. Sin embargo, ¿qué limitación sigue teniendo este promedio cuando se analiza el bienestar real de una sociedad?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "No se puede expresar en dólares ni comparar entre dos años distintos.", "esFormula": false },
+        { "id": "b", "texto": "Solo toma en cuenta los ingresos del sector primario rural.", "esFormula": false },
+        { "id": "c", "texto": "Se calcula únicamente para personas mayores de 65 años.", "esFormula": false },
+        { "id": "d", "texto": "Al ser un promedio aritmético, oculta la desigualdad en la distribución del ingreso (medida por indicadores como el coeficiente de Gini).", "esFormula": false }
+      ],
+      "correcta": "d",
+      "pista": "Si una persona gana millones y nueve personas ganan muy poco, el promedio parece alto aunque la mayoría viva en carencia.",
+      "explicacion": {
+        "texto": "El **PIB per cápita** indica cuánto correspondería a cada habitante si la riqueza se repartiera por igual, pero al ser un promedio **oculta la concentración del ingreso**; para evaluar la desigualdad se complementa con el **coeficiente de Gini**."
+      }
+    },
+    {
+      "id": "soci-geografia-economia-013",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Valor Agregado y Escalera Económica",
+      "seccionTeoriaId": "los-sectores-economicos-la-escalera-del-va",
+      "enunciado": {
+        "texto": "Un país exporta mineral de litio sin procesar a bajo precio y luego importa baterías inteligentes y teléfonos fabricados en el extranjero a un costo decenas de veces mayor. ¿Qué concepto económico explica esta enorme diferencia de precios?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "El valor agregado aportado por la transformación industrial, el diseño y la tecnología (sectores secundario y cuaternario).", "esFormula": false },
+        { "id": "b", "texto": "La eliminación del sector primario en las economías desarrolladas.", "esFormula": false },
+        { "id": "c", "texto": "El aumento obligatorio de la esperanza de vida en las minas.", "esFormula": false },
+        { "id": "d", "texto": "La ausencia total de aranceles en los productos agrícolas.", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Cada etapa de procesamiento industrial, ingeniería y software incrementa el precio final del producto respecto a la materia prima bruta.",
+      "explicacion": {
+        "texto": "El **valor agregado** es el incremento de valor económico que adquiere un insumo al pasar por procesos de manufactura, diseño, ciencia y software: los sectores **secundario, terciario y cuaternario** capturan la mayor parte de la ganancia en la cadena global."
+      }
+    },
+    {
+      "id": "soci-geografia-economia-014",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Niveles de Integración Económica",
+      "seccionTeoriaId": "globalizacion-y-bloques-economicos",
+      "enunciado": {
+        "texto": "¿Qué diferencia estructural existe entre el nivel de integración del **T-MEC** y el de la **Unión Europea**?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "El T-MEC posee una moneda única y un parlamento común, mientras que la Unión Europea prohíbe el libre tránsito de personas.", "esFormula": false },
+        { "id": "b", "texto": "Ambos bloques tienen exactamente el mismo nivel de integración política, fiscal y migratoria.", "esFormula": false },
+        { "id": "c", "texto": "El T-MEC funciona esencialmente como una zona de libre comercio de bienes y capitales sin libre tránsito laboral ni moneda única, mientras que la Unión Europea integra un mercado común y una unión monetaria.", "esFormula": false },
+        { "id": "d", "texto": "La Unión Europea no elimina aranceles internos entre sus miembros, mientras que el T-MEC sí fija un arancel externo único.", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "Compara si un ciudadano mexicano puede trabajar libremente sin visa en EE.UU. y usar la misma moneda, frente a lo que ocurre entre España y Alemania.",
+      "explicacion": {
+        "texto": "El **T-MEC** es una **zona de libre comercio** (circulan mercancías y capitales con aranceles reducidos, pero cada país conserva su moneda y control migratorio); la **Unión Europea** alcanzó fases superiores: **mercado común** (libre circulación de personas) y **unión económica y monetaria** (euro)."
+      }
+    },
+    {
+      "id": "soci-geografia-economia-015",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "División Internacional del Trabajo e Intercambio Desigual",
+      "seccionTeoriaId": "centro-y-periferia",
+      "enunciado": {
+        "texto": "Según la teoría del sistema-mundo (**centro, semiperiferia y periferia**), ¿por qué persiste la brecha entre países ricos y pobres a pesar de que el comercio global no deja de crecer?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Porque los países periféricos carecen por completo de recursos naturales o población joven.", "esFormula": false },
+        { "id": "b", "texto": "Porque el comercio internacional prohíbe que los países en desarrollo exporten productos agrícolas.", "esFormula": false },
+        { "id": "c", "texto": "Porque las empresas transnacionales transfieren gratuitamente todas sus patentes tecnológicas a la periferia.", "esFormula": false },
+        { "id": "d", "texto": "Por el intercambio desigual en la división internacional del trabajo: el centro concentra finanzas y alta tecnología de alto valor agregado, mientras la periferia compite con materias primas y salarios bajos.", "esFormula": false }
+      ],
+      "correcta": "d",
+      "pista": "Analiza quién controla las patentes y el diseño de mayor valor frente a quién aporta insumos primarios o ensamble barato.",
+      "explicacion": {
+        "texto": "La **división internacional del trabajo** genera un **intercambio desigual**: los países centrales retienen el diseño, las patentes y el capital financiero (alto valor agregado), mientras los periféricos —y en parte los semiperiféricos como economías maquiladoras— dependen de exportar materias primas o ensamble con menores márgenes."
+      }
+    }
+  ]
+}

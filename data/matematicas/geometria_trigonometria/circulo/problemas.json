@@ -1,0 +1,637 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "mate-geometria-tr-circulo",
+  "preguntas": [
+    {
+      "id": "mate-geometria-tr-circulo-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Diferencia Círculo/Circunferencia",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál es la diferencia entre circunferencia y círculo?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Circunferencia es el borde (línea) y Círculo es el relleno (superficie)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Son lo mismo",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Circunferencia es el área y Círculo el perímetro",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "El círculo es redondo y la circunferencia ovalada",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Circunferencia** es el perímetro (la línea curva $\\mathbf{\\text{Azul}}$ exterior). **Círculo** es la superficie contenida dentro (el área $\\mathbf{\\text{Verde}}$)."
+      }
+    },
+    {
+      "id": "mate-geometria-tr-circulo-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Elementos (Cuerda)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Es el segmento que une dos puntos de la circunferencia SIN pasar necesariamente por el centro:",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Cuerda",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Diámetro",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Radio",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Tangente",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "La $\\mathbf{\\text{Cuerda}}$ une dos puntos cualesquiera. Si esa cuerda pasa por el centro, se llama 'Diámetro' (la cuerda mayor)."
+      }
+    },
+    {
+      "id": "mate-geometria-tr-circulo-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Elementos (Tangente)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cómo se llama la recta que toca a la circunferencia en UN solo punto y es perpendicular al radio?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Tangente",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Secante",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Cuerda",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Radio",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "La **Tangente** toca 'rozando' en un solo punto exterior. La Secante la corta en dos puntos (la atraviesa)."
+      }
+    },
+    {
+      "id": "mate-geometria-tr-circulo-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Propiedad de la Tangente",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué ángulo forma siempre el radio con la recta tangente en el punto de contacto?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "90° (Perpendicular)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "45°",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "180°",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "0°",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Es una propiedad fundamental: El radio es siempre perpendicular ($\\mathbf{90^\\circ}$) a la tangente en el punto de tangencia."
+      }
+    },
+    {
+      "id": "mate-geometria-tr-circulo-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Longitud de Circunferencia",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál es el perímetro (longitud) de una circunferencia de radio 4?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "8π",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "16π",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "4π",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "2π",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Fórmula: $C = 2 \\cdot \\pi \\cdot r$.",
+        "formula": "C = 2 \\cdot \\pi \\cdot 4 = \\mathbf{8\\pi}"
+      }
+    },
+    {
+      "id": "mate-geometria-tr-circulo-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Cálculo de Área",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Calcula el área de un círculo cuyo diámetro es 10 cm.",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "25π cm²",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "100π cm²",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "10π cm²",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "50π cm²",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Ojo con la trampa: Si el diámetro es 10, el radio es $\\mathbf{5}$.",
+        "formula": "\\text{Área} = \\pi \\cdot r^2 = \\pi \\cdot 5^2 = \\mathbf{25\\pi}"
+      }
+    },
+    {
+      "id": "mate-geometria-tr-circulo-007",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Ángulo Central",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si un ángulo central subtiende un arco de $60^\\circ$, ¿cuánto mide dicho ángulo?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "60°",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "30°",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "120°",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "90°",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "El ángulo central mide **EXACTAMENTE** lo mismo que el arco que abarca. Si el arco es $60^\\circ$, el ángulo es $\\mathbf{60^\\circ}$."
+      }
+    },
+    {
+      "id": "mate-geometria-tr-circulo-008",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Ángulo Inscrito",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Un ángulo inscrito tiene su vértice en la circunferencia y abarca un arco de $100^\\circ$. ¿Cuánto mide el ángulo?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "50°",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "100°",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "200°",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "25°",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "El ángulo inscrito mide la **MITAD** del arco que abarca.",
+        "formula": "\\frac{100^\\circ}{2} = \\mathbf{50^\\circ}"
+      }
+    },
+    {
+      "id": "mate-geometria-tr-circulo-009",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Ángulo Semi-inscrito",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "El ángulo formado por una tangente y una cuerda (con vértice en el punto de tangencia) mide:",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "La mitad del arco interceptado",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Igual al arco",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "El doble del arco",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Siempre 90°",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Se comporta igual que el inscrito: mide la **MITAD** del arco que queda atrapado entre la cuerda y la tangente."
+      }
+    },
+    {
+      "id": "mate-geometria-tr-circulo-010",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Ángulo Interior (Cruce de Cuerdas)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Dos cuerdas se cruzan DENTRO de un círculo formando un ángulo 'x'. Si los arcos que interceptan miden $40^\\circ$ y $80^\\circ$, ¿cuánto mide 'x'?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "60°",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "120°",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "40°",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "20°",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "El ángulo interior es el PROMEDIO de los arcos (semisuma):",
+        "formula": "\\frac{80 + 40}{2} = \\frac{120}{2} = \\mathbf{60^\\circ}"
+      }
+    },
+    {
+      "id": "mate-geometria-tr-circulo-011",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Ángulo Exterior (Secantes)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Dos secantes se cortan FUERA del círculo formando un ángulo 'x'. Si el arco mayor mide $100^\\circ$ y el menor $20^\\circ$, ¿cuánto mide el ángulo?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "40°",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "60°",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "80°",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "120°",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "El ángulo exterior es la SEMIDIFERENCIA (resta entre 2):",
+        "formula": "\\frac{\\mathbf{100} - \\mathbf{20}}{2} = \\frac{80}{2} = \\mathbf{40^\\circ}"
+      }
+    },
+    {
+      "id": "mate-geometria-tr-circulo-012",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Sector Circular (Rebanada)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál es el área de un sector circular de $90^\\circ$ en un círculo de radio 2?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "π",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "4π",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "2π",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "π/2",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Área total = $\\pi(2)^2 = 4\\pi$. Como $90^\\circ$ es la cuarta parte de una vuelta ($360^\\circ$), dividimos entre 4:",
+        "formula": "\\frac{4\\pi}{4} = \\mathbf{\\pi}"
+      }
+    },
+    {
+      "id": "mate-geometria-tr-circulo-013",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Corona Circular (Anillo)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Calcula el área de la corona circular (anillo) formada por dos círculos concéntricos de radios $R=5$ y $r=3$.",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "16π",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "25π",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "9π",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "34π",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Restamos el área grande menos la chica:",
+        "formula": "\\pi(R^2 - r^2) \\to \\pi(25 - 9) = \\mathbf{16\\pi}"
+      }
+    }
+  ]
+}

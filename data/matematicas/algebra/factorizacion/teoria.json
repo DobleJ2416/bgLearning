@@ -1,0 +1,198 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "mate-algebra-factorizacion",
+    "materia": "Matemáticas",
+    "bloque": "Álgebra",
+    "tema": "Factorización (Guía Visual)",
+    "niveles": [
+      "secundaria",
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": {
+      "youtubeId": "sSfOIzK4Fws",
+      "duracionMin": 12,
+      "titulo": "Factorización"
+    },
+    "tags": [
+      "trinomio",
+      "factor-comun",
+      "simplificacion"
+    ]
+  },
+  "secciones": [
+    {
+      "id": "que-es-factorizar",
+      "titulo": "¿Qué es Factorizar?",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Es convertir una suma o resta en una MULTIPLICACIÓN. Es el proceso inverso a multiplicar polinomios (regresar el tiempo)."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Punto clave",
+              "descripcion": "Multiplicar\n$(x+2)(x+3)$\n↓\n$x^2+5x+6$",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Punto clave",
+              "descripcion": "",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Factorizar",
+              "descripcion": "$x^2+5x+6$\n↓\n$(x+2)(x+3)$",
+              "tono": "principal"
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "El objetivo es dejar todo expresado como producto (paréntesis pegados).",
+        "Es vital para poder simplificar fracciones algebraicas: $\\frac{x^2-4}{x+2} = x-2$."
+      ]
+    },
+    {
+      "id": "factor-comun-el-vampiro",
+      "titulo": "Factor Común (El Vampiro 🧛)",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Busca qué número y letra se repiten en TODOS los términos y 'chúpaselos' (sácalos fuera del paréntesis)."
+        },
+        {
+          "tipo": "formula",
+          "latex": "4x^2 + 8x",
+          "tono": "definicion"
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Lo que se repite",
+              "descripcion": "$\\mathbf{4x}$",
+              "tono": "alerta",
+              "ejemplo": "El 4 divide a ambos.\nLa 'x' está en ambos."
+            },
+            {
+              "titulo": "Resultado Final",
+              "descripcion": "$\\mathbf{4x(x + 2)}$",
+              "tono": "exito",
+              "ejemplo": "Lo que sobra queda adentro."
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "Siempre saca la letra con el exponente MÁS PEQUEÑO.",
+        "Si sacas todo un término (ej: $5x$ de $5x$), adentro queda un $1$."
+      ]
+    },
+    {
+      "id": "trinomios-el-juego-de-los-numeros",
+      "titulo": "Trinomios (El Juego de los Números)",
+      "niveles": [
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Para factorizar\n, buscas dos números secretos que cumplan dos misiones imposibles al mismo tiempo."
+        },
+        {
+          "tipo": "formula",
+          "latex": "x^2 + bx + c",
+          "tono": "principal"
+        },
+        {
+          "tipo": "formula",
+          "latex": "x^2 + 5x + 6",
+          "tono": "principal"
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "Multiplicados den **6**$2 \\cdot 3 = 6$\nSumados den **5**$2 + 3 = 5$\n\n$(x + 2)(x + 3)$"
+        }
+      ],
+      "puntosClave": [
+        "Si todo es positivo, los paréntesis son $(+)(+)$.",
+        "Si el final es positivo y el medio negativo: $(-)(-)$.",
+        "Si el final es negativo, son signos distintos: $(+)(-)$."
+      ]
+    },
+    {
+      "id": "diferencia-de-cuadrados-gemelos",
+      "titulo": "Diferencia de Cuadrados (Gemelos)",
+      "niveles": [
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Si ves una resta de dos términos que tienen raíz cuadrada exacta, se convierte en binomios conjugados (uno más, uno menos)."
+        },
+        {
+          "tipo": "formula",
+          "latex": "x^2 - 25",
+          "tono": "definicion"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Fórmula: (Suma)(Resta)\n$(x+5)(x-5)$"
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Concepto",
+              "descripcion": "Raíz 1\n$\\sqrt{x^2} = \\mathbf{x}$",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Concepto",
+              "descripcion": "Raíz 2\n$\\sqrt{25} = \\mathbf{5}$",
+              "tono": "principal"
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "Solo funciona con RESTA (signo menos). $x^2 + 25$ no se puede factorizar así.",
+        "Siempre abre dos paréntesis: uno con + y otro con -."
+      ]
+    }
+  ]
+}

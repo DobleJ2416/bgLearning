@@ -1,0 +1,148 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "mate-algebra-cuadraticas",
+    "materia": "Matemáticas",
+    "bloque": "Álgebra",
+    "tema": "Ecuaciones Cuadráticas",
+    "niveles": [
+      "secundaria",
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": {
+      "youtubeId": "IGhjsc8lEky",
+      "duracionMin": 10,
+      "titulo": "Ecuaciones Cuadráticas"
+    },
+    "tags": [
+      "parabola",
+      "formula-general",
+      "discriminante"
+    ]
+  },
+  "secciones": [
+    {
+      "id": "que-es-una-cuadratica",
+      "titulo": "¿Qué es una Cuadrática?",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Es una ecuación donde la incógnita está elevada al cuadrado $(x^2)$. Su gráfica es una curva famosa llamada **Parábola** (como una U)."
+        },
+        {
+          "tipo": "formula",
+          "latex": "\\mathbf{ax^2 + bx + c = 0}",
+          "tono": "principal",
+          "etiqueta": "Forma Estándar"
+        },
+        {
+          "tipo": "formula",
+          "latex": "(x_1)",
+          "tono": "principal",
+          "etiqueta": "Las soluciones son los cortes en el eje X:",
+          "nota": "Raíz 1 Raíz 2"
+        }
+      ],
+      "puntosClave": [
+        "El término $x^2$ es obligatorio. Si no está, no es cuadrática.",
+        "Visualmente: Son los puntos donde la curva cruza la línea horizontal."
+      ]
+    },
+    {
+      "id": "la-formula-general-la-chicharronera",
+      "titulo": "La Fórmula General (La Chicharronera)",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Es la herramienta universal. Sirve para resolver **CUALQUIER** ecuación cuadrática, incluso las que no se pueden factorizar."
+        },
+        {
+          "tipo": "formula",
+          "latex": "x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}",
+          "tono": "principal"
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "$\\pm$\nSignifica que harás dos cuentas:\n1. Sumando ($+$)\n2. Restando ($-$)"
+        }
+      ],
+      "puntosClave": [
+        "Memorízala cantando. Es la fórmula más famosa de las matemáticas.",
+        "Cuidado con los signos de $b$ y $c$ al sustituir."
+      ]
+    },
+    {
+      "id": "el-discriminante-el-oraculo",
+      "titulo": "El Discriminante (El Oráculo)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Es la parte de adentro de la raíz $(\\Delta = b^2 - 4ac)$. Nos predice el futuro: cuántas soluciones tendrá la ecuación."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Discriminante ($\\Delta$)",
+            "Resultado"
+          ],
+          "filas": [
+            [
+              "**Positivo (+)**",
+              {
+                "texto": "2 Soluciones Reales Corta en 2 puntos",
+                "etiquetaTono": "exito"
+              }
+            ],
+            [
+              "**Cero (0)**",
+              {
+                "texto": "1 Solución Única Toca en un punto",
+                "etiquetaTono": "info"
+              }
+            ],
+            [
+              "**Negativo (-)**",
+              {
+                "texto": "0 Soluciones Reales No toca (Imaginaria)",
+                "etiquetaTono": "alerta"
+              }
+            ]
+          ]
+        }
+      ],
+      "puntosClave": [
+        "Si te da negativo en la calculadora (Error), es porque la parábola está flotando y no toca el piso."
+      ]
+    }
+  ]
+}

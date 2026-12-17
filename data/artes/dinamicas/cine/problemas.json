@@ -1,0 +1,194 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "arte-dinamicas-cine",
+  "preguntas": [
+    {
+      "id": "arte-dinamicas-cine-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Origen del Cine",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cómo se logra la ilusión de movimiento en el cine, conocida como persistencia retiniana?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Moviendo la pantalla físicamente.",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Proyectando una secuencia rápida de imágenes fijas (fotogramas), generalmente a 24 cuadros por segundo.",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Usando actores que se mueven muy rápido.",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Gracias al sonido envolvente.",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "🎞️ Pista: Engaño al cerebro\nEl ojo humano retiene una imagen por una fracción de segundo. Si pasas otra imagen antes de que la anterior se borre, el cerebro las une y crea el movimiento. ¡El cine es magia visual!"
+      }
+    },
+    {
+      "id": "arte-dinamicas-cine-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Tipos de Planos",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué tipo de plano cinematográfico encuadra únicamente el rostro del personaje (desde los hombros hacia arriba) para resaltar sus gestos y emociones?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Plano General",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Plano Americano (3/4)",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Primer Plano",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Plano Detalle",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "😐 Pista: Intimidad\nEl **Primer Plano** (Close-up) es el plano psicológico por excelencia. Elimina el fondo para obligar al espectador a mirar los ojos y sentir lo que siente el actor."
+      }
+    },
+    {
+      "id": "arte-dinamicas-cine-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Ángulos de Cámara",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si un director quiere que el villano se vea poderoso, gigante y amenazador, ¿desde qué ángulo debe colocar la cámara?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Picado (Desde arriba)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Contrapicado (Desde abajo)",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Cenital (Totalmente vertical)",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Normal (A la altura de los ojos)",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "🦒 Pista: Vista de hormiga\nEl ángulo **Contrapicado** (mirando hacia arriba) engrandece la figura. Es el ángulo favorito para mostrar héroes épicos o monstruos aterradores."
+      }
+    },
+    {
+      "id": "arte-dinamicas-cine-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Definición de Fotografía",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Etimológicamente, ¿qué significa la palabra **Fotografía**?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Imagen en movimiento",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Dibujo con luz",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Espejo de la realidad",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Copia del natural",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "☀️ Pista: Griego\nProviene de Photos (Luz) y Graphos (Escritura/Dibujo). Literalmente es \"escribir o dibujar con luz\". El fotógrafo usa la luz como tinta."
+      }
+    }
+  ]
+}

@@ -1,0 +1,355 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "cien-fisica-fisica-moderna",
+    "materia": "Ciencias Experimentales",
+    "bloque": "Física",
+    "tema": "Relatividad y Mecánica Cuántica",
+    "niveles": [
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": []
+  },
+  "secciones": [
+    {
+      "id": "relatividad-especial-dilatacion-del-tiempo",
+      "titulo": "Relatividad Especial: Dilatación del Tiempo",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Einstein descubrió que el tiempo no es absoluto. Si viajas muy rápido (cerca de la luz), el tiempo transcurre más lento para ti que para alguien que se queda quieto."
+        },
+        {
+          "tipo": "formula",
+          "latex": "\\Delta t' = \\frac{\\Delta t}{\\sqrt{1 - \\frac{v^2}{c^2}}}",
+          "tono": "principal"
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "$\\Delta t'$",
+              "descripcion": "Tiempo dilatado (viajero).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "$\\Delta t$",
+              "descripcion": "Tiempo propio (observador).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "$v$",
+              "descripcion": "Velocidad del objeto.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "$c$",
+              "descripcion": "Velocidad de la luz ($3 \\times 10^8 m/s$).",
+              "tono": "principal"
+            }
+          ]
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "**Ejemplo:** Un astronauta viaja al 95% de la velocidad de la luz. Para él pasa 1 año, pero al volver a la Tierra han pasado 3.2 años."
+        }
+      ]
+    },
+    {
+      "id": "relatividad-contraccion-de-longitud",
+      "titulo": "Relatividad: Contracción de Longitud",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Así como el tiempo se estira, el espacio se encoge. Los objetos que se mueven rápido se acortan en la dirección de su movimiento."
+        },
+        {
+          "tipo": "formula",
+          "latex": "L = L_0 \\sqrt{1 - \\frac{v^2}{c^2}}",
+          "tono": "principal"
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "$L$",
+              "descripcion": "Longitud vista por el observador.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "$L_0$",
+              "descripcion": "Longitud real (en reposo).",
+              "tono": "principal"
+            }
+          ]
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "**Ejemplo:** Una nave de 100 metros que pase volando a $0.9c$ se vería desde la Tierra como si midiera solo 43 metros."
+        }
+      ]
+    },
+    {
+      "id": "equivalencia-masa-energia",
+      "titulo": "Equivalencia Masa-Energía",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La masa y la energía son dos formas de lo mismo. Una pequeña cantidad de materia contiene una energía inmensa."
+        },
+        {
+          "tipo": "formula",
+          "latex": "E = m \\cdot c^2",
+          "tono": "principal"
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "$E$",
+              "descripcion": "Energía (Joules).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "$m$",
+              "descripcion": "Masa (kg).",
+              "tono": "principal"
+            }
+          ]
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "**Ejemplo:** En la bomba atómica, una pequeña parte del Uranio desaparece (se pierde masa) y se convierte en la explosión (energía)."
+        }
+      ]
+    },
+    {
+      "id": "teoria-cuantica-de-planck",
+      "titulo": "Teoría Cuántica de Planck",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Max Planck propuso que la energía no es un flujo continuo, sino que viene en 'paquetes' llamados cuantos o fotones."
+        },
+        {
+          "tipo": "formula",
+          "latex": "E = h \\cdot f",
+          "tono": "principal"
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "$E$",
+              "descripcion": "Energía del fotón (Joules).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "$f$",
+              "descripcion": "Frecuencia de la luz (Hz).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "$h$",
+              "descripcion": "Constante de Planck ($6.626 \\times 10^{-34} J\\cdot s$).",
+              "tono": "principal"
+            }
+          ]
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "**Ejemplo:** La luz azul tiene mayor frecuencia ($f$) que la roja, por lo tanto, sus fotones llevan más energía ($E$)."
+        }
+      ]
+    },
+    {
+      "id": "efecto-fotoelectrico",
+      "titulo": "Efecto Fotoeléctrico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Es la emisión de electrones cuando la luz choca contra un metal. Demuestra que la luz actúa como partícula (choque de bolas de billar)."
+        },
+        {
+          "tipo": "formula",
+          "latex": "K_{max} = hf - \\phi",
+          "tono": "principal"
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "$K_{max}$",
+              "descripcion": "Energía cinética del electrón que sale.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "$hf$",
+              "descripcion": "Energía del fotón que llega.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "$\\phi$",
+              "descripcion": "Función de trabajo (energía mínima para arrancar el electrón).",
+              "tono": "principal"
+            }
+          ]
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "**Ejemplo:** Las celdas solares usan este principio para convertir luz solar en corriente eléctrica."
+        }
+      ]
+    },
+    {
+      "id": "dualidad-onda-particula-de-broglie",
+      "titulo": "Dualidad Onda-Partícula (De Broglie)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Si la luz (onda) actúa como partícula... ¿la materia (partícula) puede actuar como onda? Louis de Broglie dijo que sí."
+        },
+        {
+          "tipo": "formula",
+          "latex": "\\lambda = \\frac{h}{m \\cdot v}",
+          "tono": "principal"
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "Toda materia tiene una longitud de onda ($\\lambda$).\n\n**Ejemplo:** Un electrón es tan ligero ($m$ pequeña) que su comportamiento ondulatorio es notorio (se usa en microscopios electrónicos)."
+        }
+      ]
+    },
+    {
+      "id": "principio-de-incertidumbre-de-heisenberg",
+      "titulo": "Principio de Incertidumbre de Heisenberg",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Es imposible conocer con exactitud la posición y la velocidad de una partícula al mismo tiempo."
+        },
+        {
+          "tipo": "formula",
+          "latex": "\\Delta x \\cdot \\Delta p \\geq \\frac{h}{4\\pi}",
+          "tono": "principal"
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "Si sabes exactamente dónde está un electrón ($\\Delta x$ pequeño), pierdes toda información sobre a dónde va ($\\Delta p$ grande).\n\n**Ejemplo:** No es por falta de instrumentos, es una propiedad fundamental de la naturaleza cuántica."
+        }
+      ]
+    },
+    {
+      "id": "vida-media-radioactividad",
+      "titulo": "Vida Media (Radioactividad)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "El tiempo necesario para que la mitad de los átomos de una muestra radioactiva se desintegren."
+        },
+        {
+          "tipo": "formula",
+          "latex": "N(t) = N_0 \\left(\\frac{1}{2}\\right)^{\\frac{t}{T_{1/2}}}",
+          "tono": "principal"
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "$N_0$",
+              "descripcion": "Cantidad inicial.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "$T_{1/2}$",
+              "descripcion": "Vida media del elemento.",
+              "tono": "principal"
+            }
+          ]
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "**Ejemplo:** El Carbono-14 tiene una vida media de 5730 años. Si encuentras un hueso con la mitad de C-14, sabes que el animal murió hace 5730 años."
+        }
+      ]
+    }
+  ]
+}

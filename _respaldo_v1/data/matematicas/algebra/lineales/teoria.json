@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "uuid": "alg-ecuaciones-lin-001",
+    "bloque": "Álgebra",
+    "tema": "Ecuaciones Lineales (Despejes)",
+    "video_info": {
+      "url": "https://youtu.be/4h2-gp2Aq4E",
+      "id_youtube": "4h2-gp2Aq4E",
+      "duracion": "8 min"
+    },
+    "tags": ["despejes", "igualdad", "x"]
+  },
+  "contenido": [
+    {
+      "id": "ecu-01",
+      "orden": 1,
+      "tipo_visual": "html_custom",
+      "titulo": "1. ¿Qué es una Ecuación?",
+      "texto": "Es una igualdad con un valor desconocido (incógnita). Imagina una balanza equilibrada: lo que pesa el lado izquierdo es idéntico al derecho.",
+      "niveles": ["secundaria", "prepa"],
+      "contenido_html": "<div class='example-card is-theory' style='padding:0;'><div class='hero-math-box' style='margin:0; border:none; border-bottom:1px solid var(--border-color); border-radius:16px 16px 0 0;'><div class='hero-formula'>$$ \\underbrace{3x + 5}_{\\text{Platillo Izq.}} \\quad \\mathbf{=} \\quad \\underbrace{20}_{\\text{Platillo Der.}} $$</div><div style='font-size:0.9rem; opacity:0.7;'>El signo '=' es el punto de equilibrio</div></div><div style='padding:20px;'><div class='concept-grid'><div class='concept-card-mini' style='border-color:var(--primary);'><span class='concept-title' style='color:var(--primary);'>Objetivo</span><div style='font-size:0.85rem;'>Dejar a la \\( x \\) sola.</div></div><div class='concept-card-mini' style='border-color:var(--accent);'><span class='concept-title' style='color:var(--accent);'>Regla de Oro</span><div style='font-size:0.85rem;'>Lo que haces de un lado, hazlo del otro.</div></div></div></div></div>",
+      "puntos_clave": [
+        "Despejar significa quitar todo lo que estorba a la \\( x \\).",
+        "Siempre mantén el signo igual (\\( = \\)) alineado mentalmente."
+      ]
+    },
+    {
+      "id": "ecu-02",
+      "orden": 2,
+      "tipo_visual": "html_custom",
+      "titulo": "2. Operaciones Inversas (El Peaje)",
+      "texto": "Para pasar un número al otro lado del muro (=), debe pagar un precio: transformarse en su contrario.",
+      "niveles": ["secundaria", "prepa"],
+      "contenido_html": "<div class='example-card is-definition' style='padding:15px;'><div class='modern-table-wrapper'><table class='modern-table'><thead><tr><th>Si está...</th><th>Pasa...</th></tr></thead><tbody><tr><td><strong style='color:var(--success);'>Sumando (+)</strong></td><td><span class='pill-tag pill-red'>Restando (-)</span></td></tr><tr><td><strong style='color:var(--wrong);'>Restando (-)</strong></td><td><span class='pill-tag pill-green'>Sumando (+)</span></td></tr><tr><td><strong style='color:var(--primary);'>Multiplicando (·)</strong></td><td><span class='pill-tag pill-yellow'>Dividiendo (÷)</span></td></tr><tr><td><strong style='color:var(--accent);'>Dividiendo (÷)</strong></td><td><span class='pill-tag pill-blue'>Multiplicando (·)</span></td></tr></tbody></table></div></div>",
+      "puntos_clave": [
+        "El orden importa: Primero mueve sumas/restas (los vecinos lejanos), al final multiplicaciones/divisiones (los pegados)."
+      ]
+    },
+    {
+      "id": "ecu-03",
+      "orden": 3,
+      "tipo_visual": "html_custom",
+      "titulo": "3. Ejemplo Paso a Paso",
+      "texto": "Resolvamos $$ 2x + 3 = 9 $$. Sigue el rastro del número rojo que se mueve.",
+      "niveles": ["secundaria", "prepa"],
+      "contenido_html": "<div class='example-card is-engineering' style='padding:20px;'><div style='display:flex; flex-direction:column; gap:10px;'><div style='display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid var(--border-color); padding-bottom:5px;'><span style='font-size:0.9rem; font-weight:bold;'>1. Ecuación:</span><span style='font-family:monospace; font-size:1.1rem;'>$$ 2x \\mathbf{\\textcolor{#E74C3C}{+ 3}} = 9 $$</span></div><div style='display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid var(--border-color); padding-bottom:5px;'><span style='font-size:0.9rem;'>2. Mueve el 3:</span><span style='font-family:monospace; font-size:1.1rem;'>$$ 2x = 9 \\mathbf{\\textcolor{#E74C3C}{- 3}} $$</span></div><div style='display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid var(--border-color); padding-bottom:5px;'><span style='font-size:0.9rem; color:var(--text-light);'>Simplifica:</span><span style='font-family:monospace; font-size:1.1rem;'>$$ \\mathbf{2}x = 6 $$</span></div><div style='display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid var(--border-color); padding-bottom:5px;'><span style='font-size:0.9rem;'>3. Mueve el 2:</span><span style='font-family:monospace; font-size:1.1rem;'>$$ x = \\frac{6}{\\mathbf{\\textcolor{#E74C3C}{2}}} $$</span></div><div style='text-align:center; margin-top:10px;'><span class='pill-tag pill-green' style='font-size:1.2rem;'>$$ x = 3 $$</span></div></div></div>",
+      "puntos_clave": [
+        "Nota que el 3 pasó restando.",
+        "Nota que el 2 estaba multiplicando a la x, por eso pasó abajo (dividiendo)."
+      ]
+    },
+    {
+      "id": "ecu-04",
+      "orden": 4,
+      "tipo_visual": "html_custom",
+      "titulo": "4. La Verificación (La Prueba)",
+      "texto": "¿Cómo sabes si estás bien? Sustituye tu resultado en la ecuación original. Si da lo mismo, ¡ganaste!",
+      "niveles": ["secundaria", "prepa"],
+      "contenido_html": "<div class='example-card is-theory' style='padding:20px;'><div style='text-align:center; margin-bottom:10px; font-weight:bold;'>Original: $$ 2x + 3 = 9 $$</div><div class='hero-math-box' style='background:var(--surface); border:1px solid var(--success); padding:15px;'><div style='font-size:0.9rem; margin-bottom:5px;'>Sustituyendo x = 3</div><div class='hero-formula' style='color:var(--success);'>$$ 2(\\mathbf{3}) + 3 = 9 $$</div><div style='margin-top:5px; font-family:monospace;'>$$ 6 + 3 = 9 $$</div><div style='margin-top:5px; font-weight:bold;'>$$ 9 = 9 $$ ✅</div></div></div>",
+      "puntos_clave": [
+        "Si obtienes algo como \\( 8=9 \\), revisa tu despeje, algo salió mal."
+      ]
+    }
+  ]
+}

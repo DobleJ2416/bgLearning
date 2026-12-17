@@ -1,0 +1,189 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "ingl-grammar-basi-possessives",
+    "materia": "Inglés",
+    "bloque": "Grammar Basics",
+    "tema": "Possessives & Demonstratives",
+    "niveles": [
+      "secundaria",
+      "prepa"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": [
+      "possessives",
+      "demonstratives",
+      "grammar"
+    ]
+  },
+  "secciones": [
+    {
+      "id": "posesivos-adjetivos-vs-pronombres",
+      "titulo": "Posesivos: Adjetivos vs Pronombres",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "En inglés no se usa la misma palabra para decir 'Es **mi** coche' que para decir 'Es **mío**'. Todo depende de si el sustantivo aparece después o ya fue sustituido."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Adjetivos Posesivos (Antes del objeto)",
+              "descripcion": "Siempre van **antes** de un sustantivo y nunca pueden quedarse solos.",
+              "ejemplo": "**My** car · **His** name · **Her** cat · **Our** living room",
+              "tono": "exito"
+            },
+            {
+              "titulo": "Pronombres Posesivos (Sustituyen al objeto)",
+              "descripcion": "Van solos (normalmente al final o tras **of**) para evitar repetir el sustantivo.",
+              "ejemplo": "It is **mine** · Is it **yours**? · Sofia lent me **hers** · a friend of **mine**",
+              "tono": "principal"
+            }
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "titulo": "Tabla completa de posesivos",
+          "columnas": [
+            "Sujeto",
+            "Adjetivo (+ sustantivo)",
+            "Pronombre (solo)",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              "**I**",
+              "**my**",
+              "**mine**",
+              "**My** backpack → It is **mine**."
+            ],
+            [
+              "**You**",
+              "**your**",
+              "**yours**",
+              "**Your** laptop → Is it **yours**?"
+            ],
+            [
+              "**He**",
+              "**his**",
+              "**his**",
+              "**His** name → That jacket is **his**."
+            ],
+            [
+              "**She**",
+              "**her**",
+              "**hers**",
+              "**Her** phone → She lent me **hers**."
+            ],
+            [
+              "**It**",
+              "**its**",
+              "(no se usa)",
+              "The robot lost **its** balance."
+            ],
+            [
+              "**We**",
+              "**our**",
+              "**ours**",
+              "**Our** house → This house is **ours**."
+            ],
+            [
+              "**They**",
+              "**their**",
+              "**theirs**",
+              "**Their** project → That car is **theirs**."
+            ]
+          ],
+          "notaPie": "Ningún pronombre posesivo lleva apóstrofo: escribe **yours, hers, ours, theirs** (nunca 'your's' ni 'her's')."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "advertencia",
+          "titulo": "Trampas clásicas de examen",
+          "texto": "• **its vs. it's:** **its** indica posesión ('its balance'), mientras que **it's** es la contracción de 'it is' ('it's missing a screw').\n• **their / they're / there:** **their** = suyo de ellos ('their project'), **they're** = 'they are' ('they're excited'), **there** = lugar ('over there').\n• **Doble posesivo:** Para decir 'un amigo mío' se usa **a friend of mine** (nunca 'a friend of my')."
+        }
+      ],
+      "puntosClave": [
+        "Si hay un sustantivo después, usa **adjetivo posesivo** (**my, your, his, her, its, our, their**).",
+        "Si reemplaza al objeto sin repetirlo, usa **pronombre posesivo** (**mine, yours, his, hers, ours, theirs**) y sin apóstrofo.",
+        "Prueba sustituir por 'it is' o 'they are' para no confundir **its / it's** ni **their / they're / there**."
+      ]
+    },
+    {
+      "id": "demonstratives-this-that",
+      "titulo": "Demonstratives (This, That, These, Those)",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Los demostrativos señalan objetos, personas o momentos combinando dos criterios: **cantidad** (singular o plural) y **distancia** (cerca o lejos)."
+        },
+        {
+          "tipo": "tabla",
+          "titulo": "Mapa de demostrativos",
+          "columnas": [
+            "Distancia",
+            "Singular (1 + is)",
+            "Plural (+2 + are)"
+          ],
+          "filas": [
+            [
+              "**Cerca 👇**",
+              "**This** (Este / Esta)",
+              "**These** (Estos / Estas)"
+            ],
+            [
+              "**Lejos 👉**",
+              "**That** (Ese / Aquel)",
+              "**Those** (Esos / Aquellos)"
+            ]
+          ],
+          "notaPie": "Cuida la concordancia completa: **This/That** + sustantivo singular + **is**; **These/Those** + sustantivo plural + **are**."
+        },
+        {
+          "tipo": "comparacion",
+          "titulo": "Distancia en el espacio y en el tiempo",
+          "items": [
+            {
+              "titulo": "📍 En el espacio (Aquí vs. Allá)",
+              "descripcion": "Usa **this / these** para lo que tienes a la mano y **that / those** para lo que señalas a distancia.",
+              "ejemplo": "**This** pen right here · **These** apples on my desk · **That** notebook over there · **Those** birds in the sky",
+              "tono": "principal"
+            },
+            {
+              "titulo": "⏳ En el tiempo (Ahora vs. Pasado)",
+              "descripcion": "Usa **this / these** para el presente cercano y **that / those** para recuerdos o momentos lejanos.",
+              "ejemplo": "**These** days right now · **That** summer five years ago",
+              "tono": "definicion"
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "**This / These** señalan cercanía (en espacio o presente); **That / Those** señalan lejanía (en espacio o pasado).",
+        "**This / That** solo acompañan sustantivos singulares; **These / Those** solo acompañan sustantivos plurales.",
+        "Verifica siempre que demostrativo, sustantivo y verbo coincidan (**Those shoes are...**, nunca 'These exercise is...')."
+      ]
+    }
+  ]
+}

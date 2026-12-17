@@ -1,0 +1,214 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "ingl-tenses-past",
+    "materia": "Inglés",
+    "bloque": "Tiempos Verbales (Tenses)",
+    "tema": "Past Simple & Regular Verbs",
+    "niveles": [
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": [
+      "past-simple",
+      "regular-verbs",
+      "irregular-verbs",
+      "did",
+      "was-were"
+    ]
+  },
+  "secciones": [
+    {
+      "id": "verbos-regulares-e-irregulares",
+      "titulo": "Verbos Regulares e Irregulares en Pasado Simple",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "El **Simple Past** expresa acciones terminadas en un momento concreto del pasado (claves: **yesterday**, **last night / weekend / year**, **two days ago**). En oraciones afirmativas los verbos se dividen en **regulares** e **irregulares**."
+        },
+        {
+          "tipo": "comparacion",
+          "titulo": "Reglas ortográficas de los verbos regulares (-ED)",
+          "items": [
+            {
+              "titulo": "Regla general y Vocal + Y (+ED)",
+              "descripcion": "Agrega **-ed** directo (si termina en vocal + y, NO cambies la y).",
+              "ejemplo": "work → **worked** · play → **played** (nunca 'plaied') · enjoy → **enjoyed**",
+              "tono": "exito"
+            },
+            {
+              "titulo": "Consonante + Y (-IED)",
+              "descripcion": "Cambia la **y** por **i** antes de agregar **-ed**.",
+              "ejemplo": "study → **studied** · try → **tried**",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Consonante-Vocal-Consonante (CVC)",
+              "descripcion": "Verbos cortos duplican su última consonante antes de **-ed**.",
+              "ejemplo": "stop → **stopped** · plan → **planned**",
+              "tono": "alerta"
+            }
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "titulo": "Verbos irregulares frecuentes en exámenes",
+          "columnas": [
+            "Forma base",
+            "Pasado Simple (Usar aquí)",
+            "Participio (NO en pasado simple)",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              "**go**",
+              "**went**",
+              "gone",
+              "She **went** to Paris last year."
+            ],
+            [
+              "**buy**",
+              "**bought**",
+              "bought",
+              "Marco **bought** a new calculator."
+            ],
+            [
+              "**see**",
+              "**saw**",
+              "seen",
+              "We **saw** a shooting star last night."
+            ],
+            [
+              "**write**",
+              "**wrote**",
+              "written",
+              "We **wrote** about it in our journal."
+            ],
+            [
+              "**eat**",
+              "**ate**",
+              "eaten",
+              "He **ate** dinner early."
+            ],
+            [
+              "**take**",
+              "**took**",
+              "taken",
+              "He **took** the train."
+            ],
+            [
+              "**come**",
+              "**came**",
+              "come",
+              "He **came** home early."
+            ],
+            [
+              "**know**",
+              "**knew**",
+              "known",
+              "She **knew** the right formula."
+            ],
+            [
+              "**build**",
+              "**built**",
+              "built",
+              "They **built** a solar car three months ago."
+            ]
+          ],
+          "notaPie": "No confundas el Pasado Simple (**went, saw, wrote, took, ate**) con el Participio Pasado (**gone, seen, written, taken, eaten**), que solo se usa con 'have / has'."
+        }
+      ],
+      "puntosClave": [
+        "En regulares distingue vocal + y (**played**) frente a consonante + y (**studied**) y verbos cortos CVC (**stopped**).",
+        "Memoriza el pasado simple de los irregulares clave (**went, bought, saw, wrote, took, came, ate, built**) sin confundirlos con sus participios.",
+        "Las expresiones **yesterday**, **last...** y **...ago** señalan siempre **Simple Past**."
+      ]
+    },
+    {
+      "id": "el-auxiliar-did",
+      "titulo": "El Auxiliar DID vs. To Be en Pasado (Was / Were)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Para negar y preguntar en pasado simple con **verbos de acción** usamos el auxiliar **DID / DIDN'T** (igual para todos los pronombres). En cambio, el verbo **To Be** en pasado usa **WAS / WERE** y nunca necesita 'did'."
+        },
+        {
+          "tipo": "tabla",
+          "titulo": "Estructuras con DID (verbos de acción)",
+          "columnas": [
+            "Tipo",
+            "Estructura",
+            "Ejemplo correcto"
+          ],
+          "filas": [
+            [
+              "**Negativa**",
+              "Sujeto + **didn't** + verbo base",
+              "I **didn't know** the answer. · She **didn't go**."
+            ],
+            [
+              "**Pregunta Sí/No**",
+              "**Did** + sujeto + verbo base + ?",
+              "**Did** you **watch** the documentary last night?"
+            ],
+            [
+              "**Pregunta WH-**",
+              "WH + **did** + sujeto + verbo base + ?",
+              "**Where did** you **go** yesterday?"
+            ],
+            [
+              "**Respuesta corta**",
+              "Yes, + pronombre + **did** / No, + pronombre + **didn't**",
+              "'Did Sofia finish?' — 'Yes, **she did**.'"
+            ]
+          ],
+          "notaPie": "Regla del 'doble pasado': cuando aparece **did** o **didn't**, el verbo principal vuelve a su forma base (escribe 'didn't know' y 'Did she enjoy?', nunca 'didn't knew' ni 'Did she enjoyed?')."
+        },
+        {
+          "tipo": "comparacion",
+          "titulo": "Contraste clave: DID vs. WAS / WERE",
+          "items": [
+            {
+              "titulo": "🔧 Usa DID (hay verbo de acción)",
+              "descripcion": "Siempre que la oración contenga un verbo principal de acción (go, sleep, watch, finish).",
+              "ejemplo": "**Did** you **sleep** well last night? · We **didn't have** enough time.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "🧱 Usa WAS / WERE (verbo To Be)",
+              "descripcion": "Cuando hablas de estados, adjetivos o ubicaciones (sin otro verbo de acción). **Was / wasn't** (I, he, she, it) y **Were / weren't** (you, we, they).",
+              "ejemplo": "**Were** you tired after the trip? · The library **was** closed, so we **weren't** able to enter.",
+              "tono": "alerta"
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "Con **did** o **didn't**, el verbo principal siempre va en **forma base** (evita el doble pasado como 'didn't went' o 'Did she enjoyed?').",
+        "Las respuestas cortas a preguntas con **Did** repiten el auxiliar: 'Yes, **she did**' / 'No, **she didn't**'.",
+        "El pasado de **To Be** (**was / were / wasn't / weren't**) jamás usa 'did' ('Were you tired?', nunca 'Did you tired?' ni 'didn't be')."
+      ]
+    }
+  ]
+}

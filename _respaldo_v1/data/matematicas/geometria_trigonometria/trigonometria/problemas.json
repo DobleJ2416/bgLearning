@@ -1,0 +1,212 @@
+[
+  {
+    "id": "geo-137-01",
+    "nivel": "básico",
+    "tema": "Conversión a Radianes",
+    "pregunta": "¿A cuántos radianes equivalen $180^\\circ$?",
+    "opciones": [
+      "$\\pi$ radianes",
+      "$2\\pi$ radianes",
+      "$\\frac{\\pi}{2}$ radianes",
+      "$3\\pi$ radianes"
+    ],
+    "correcta": 0,
+    "explicacion": "Es la equivalencia base: Una vuelta completa ($360^\\circ$) son $2\\pi$. Media vuelta ($180^\\circ$) es $\\mathbf{\\textcolor{#E67E22}{\\pi}}$."
+  },
+  {
+    "id": "geo-137-02",
+    "nivel": "intermedio",
+    "tema": "Cálculo de Conversión",
+    "pregunta": "Convierte $90^\\circ$ a radianes.",
+    "opciones": [
+      "$\\frac{\\pi}{2}$",
+      "$\\frac{\\pi}{4}$",
+      "$\\pi$",
+      "$\\frac{2\\pi}{3}$"
+    ],
+    "correcta": 0,
+    "explicacion": "Si $180^\\circ$ es $\\pi$, entonces $90^\\circ$ (que es la mitad) es $\\mathbf{\\textcolor{#E67E22}{\\frac{\\pi}{2}}}$."
+  },
+  {
+    "id": "geo-137-03",
+    "nivel": "básico",
+    "tema": "Definición de Seno (SOH)",
+    "pregunta": "En un triángulo rectángulo, la función Seno se define como:",
+    "opciones": [
+      "Opuesto / Hipotenusa",
+      "Adyacente / Hipotenusa",
+      "Opuesto / Adyacente",
+      "Hipotenusa / Adyacente"
+    ],
+    "correcta": 0,
+    "explicacion": "Acuérdate de <b>SOH</b>: $$ \\text{Seno} = \\frac{\\mathbf{\\textcolor{#E74C3C}{\\text{Opuesto}}}}{\\mathbf{\\textcolor{#2ECC71}{\\text{Hipotenusa}}}} $$"
+  },
+  {
+    "id": "geo-137-04",
+    "nivel": "básico",
+    "tema": "Definición de Coseno (CAH)",
+    "pregunta": "¿Qué razón trigonométrica relaciona el Cateto Adyacente con la Hipotenusa?",
+    "opciones": [
+      "Coseno",
+      "Seno",
+      "Tangente",
+      "Secante"
+    ],
+    "correcta": 0,
+    "explicacion": "Acuérdate de <b>CAH</b>: $$ \\text{Coseno} = \\frac{\\mathbf{\\textcolor{#4A90E2}{\\text{Adyacente}}}}{\\mathbf{\\textcolor{#2ECC71}{\\text{Hipotenusa}}}} $$"
+  },
+  {
+    "id": "geo-137-05",
+    "nivel": "intermedio",
+    "tema": "Cálculo en Triángulo",
+    "pregunta": "En un triángulo rectángulo de lados 3, 4 y 5 (hipotenusa), calcula el $sen(A)$ si el cateto opuesto al ángulo A es 3.",
+    "opciones": [
+      "$\\frac{3}{5}$",
+      "$\\frac{4}{5}$",
+      "$\\frac{3}{4}$",
+      "$\\frac{5}{3}$"
+    ],
+    "correcta": 0,
+    "explicacion": "Seno = Opuesto / Hipotenusa. $$ \\text{Opuesto}=\\mathbf{\\textcolor{#E74C3C}{3}}, \\; \\text{Hipotenusa}=\\mathbf{\\textcolor{#2ECC71}{5}} \\to \\mathbf{\\frac{3}{5}} $$"
+  },
+  {
+    "id": "geo-137-06",
+    "nivel": "intermedio",
+    "tema": "Cálculo de Tangente",
+    "pregunta": "Usando el mismo triángulo (Opuesto=3, Adyacente=4), calcula la tangente de A.",
+    "opciones": [
+      "$\\frac{3}{4}$",
+      "$\\frac{4}{3}$",
+      "$\\frac{3}{5}$",
+      "$\\frac{4}{5}$"
+    ],
+    "correcta": 0,
+    "explicacion": "TOA: Tangente = Opuesto / Adyacente. $$ \\frac{\\mathbf{\\textcolor{#E74C3C}{3}}}{\\mathbf{\\textcolor{#4A90E2}{4}}} = \\mathbf{\\frac{3}{4}} $$"
+  },
+  {
+    "id": "geo-137-07",
+    "nivel": "avanzado",
+    "tema": "Funciones Recíprocas",
+    "pregunta": "¿Cuál es la función recíproca (inversa multiplicativa) del Seno?",
+    "opciones": [
+      "Cosecante ($csc$)",
+      "Secante ($sec$)",
+      "Cotangente ($cot$)",
+      "Coseno ($cos$)"
+    ],
+    "correcta": 0,
+    "explicacion": "Ojo: Seno va con <b>Cosecante</b> (S con C). Coseno va con Secante (C con S). Tangente con Cotangente."
+  },
+  {
+    "id": "geo-137-08",
+    "nivel": "avanzado",
+    "tema": "Valores Notables (Seno 30)",
+    "pregunta": "Sin usar calculadora, ¿cuánto vale el $sen(30^\\circ)$?",
+    "opciones": [
+      "$0.5$ ($\\frac{1}{2}$)",
+      "$1$",
+      "$0$",
+      "$0.866$ ($\\frac{\\sqrt{3}}{2}$)"
+    ],
+    "correcta": 0,
+    "explicacion": "Es un valor que debes memorizar. El seno de $30^\\circ$ siempre es exactamente la mitad: $\\mathbf{\\textcolor{#2ECC71}{0.5}}$."
+  },
+  {
+    "id": "geo-137-09",
+    "nivel": "avanzado",
+    "tema": "Valores Notables (Tangente 45)",
+    "pregunta": "¿Cuánto vale la $tan(45^\\circ)$?",
+    "opciones": [
+      "$1$",
+      "$0$",
+      "Infinito",
+      "$0.5$"
+    ],
+    "correcta": 0,
+    "explicacion": "Un triángulo de $45^\\circ$ es isósceles (catetos iguales). Como tangente es Opuesto/Adyacente y son iguales, la división da $\\mathbf{\\textcolor{#2ECC71}{1}}$."
+  },
+  {
+    "id": "geo-137-10",
+    "nivel": "básico",
+    "tema": "Concepto de Ángulo",
+    "pregunta": "Si sabes que $sen(x) = 0.5$, ¿qué operación usas en la calculadora para encontrar el valor de 'x'?",
+    "opciones": [
+      "Arcoseno ($sen^{-1}$)",
+      "Seno",
+      "Uno entre Seno",
+      "Cosecante"
+    ],
+    "correcta": 0,
+    "explicacion": "Para despejar el ángulo se usa la función inversa, llamada <b>Arcoseno</b> ($sen^{-1}$)."
+  },
+  {
+    "id": "geo-137-11",
+    "nivel": "intermedio",
+    "tema": "Definición Secante",
+    "pregunta": "¿Cómo se define la función Secante ($sec$) en un triángulo rectángulo?",
+    "opciones": [
+      "Hipotenusa / Adyacente",
+      "Hipotenusa / Opuesto",
+      "Adyacente / Hipotenusa",
+      "$1$ / Tangente"
+    ],
+    "correcta": 0,
+    "explicacion": "La Secante es la recíproca del Coseno (CAH). Si $cos = Ady/Hip$, entonces $$ sec = \\frac{\\mathbf{\\textcolor{#2ECC71}{\\text{Hip}}}}{\\mathbf{\\textcolor{#4A90E2}{\\text{Ady}}}} $$"
+  },
+  {
+    "id": "geo-137-12",
+    "nivel": "intermedio",
+    "tema": "Cálculo de Recíproca (Cotangente)",
+    "pregunta": "Si la Tangente de un ángulo es $\\frac{3}{4}$, ¿cuánto vale su Cotangente?",
+    "opciones": [
+      "$\\frac{4}{3}$",
+      "$\\frac{3}{4}$",
+      "$-\\frac{3}{4}$",
+      "$\\frac{5}{4}$"
+    ],
+    "correcta": 0,
+    "explicacion": "Son recíprocas. Si $tan = \\frac{3}{4}$, simplemente 'volteamos' la fracción para la cotangente: $\\mathbf{\\textcolor{#2ECC71}{\\frac{4}{3}}}$."
+  },
+  {
+    "id": "geo-137-13",
+    "nivel": "avanzado",
+    "tema": "Identificación de Cosecante",
+    "pregunta": "Si $sen(A) = 0.8$, ¿cómo calculas la $csc(A)$?",
+    "opciones": [
+      "$\\frac{1}{0.8}$",
+      "$\\frac{0.8}{1}$",
+      "$-0.8$",
+      "$1 - 0.8$"
+    ],
+    "correcta": 0,
+    "explicacion": "Cosecante es la inversa multiplicativa ($1/Seno$). $$ \\text{csc} = \\frac{1}{0.8} $$"
+  },
+  {
+    "id": "geo-137-14",
+    "nivel": "intermedio",
+    "tema": "Conversión Radianes a Grados",
+    "pregunta": "¿A cuántos grados equivale un ángulo de $\\frac{\\pi}{6}$ radianes?",
+    "opciones": [
+      "$30^\\circ$",
+      "$60^\\circ$",
+      "$90^\\circ$",
+      "$45^\\circ$"
+    ],
+    "correcta": 0,
+    "explicacion": "Sustituimos $\\pi$ por $180^\\circ$: $$ \\frac{180^\\circ}{6} = \\mathbf{\\textcolor{#2ECC71}{30^\\circ}} $$"
+  },
+  {
+    "id": "geo-137-15",
+    "nivel": "avanzado",
+    "tema": "Despeje de Lado",
+    "pregunta": "En un triángulo, si $sen(30^\\circ) = \\frac{x}{10}$ (Opuesto/Hipotenusa), ¿cuánto vale el lado $x$?",
+    "opciones": [
+      "5",
+      "20",
+      "0.5",
+      "10"
+    ],
+    "correcta": 0,
+    "explicacion": "Despejamos $x = 10 \\cdot sen(30^\\circ)$. Como $sen(30^\\circ) = 0.5$: $$ x = 10 \\cdot 0.5 = \\mathbf{\\textcolor{#2ECC71}{5}} $$"
+  }
+]

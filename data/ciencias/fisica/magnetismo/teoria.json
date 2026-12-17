@@ -1,0 +1,271 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "cien-fisica-magnetismo",
+    "materia": "Ciencias Experimentales",
+    "bloque": "Física",
+    "tema": "Imanes, Campos y Materiales",
+    "niveles": [
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": []
+  },
+  "secciones": [
+    {
+      "id": "el-origen-del-magnetismo",
+      "titulo": "El Origen del Magnetismo",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "¿De dónde viene la fuerza? Todo empieza en los átomos."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "En la mayoría de materiales (madera/plástico), los giros se cancelan unos con otros.",
+              "descripcion": "",
+              "tono": "principal"
+            },
+            {
+              "titulo": "En los imanes, los giros se **ALINEAN** y suman sus fuerzas.",
+              "descripcion": "",
+              "tono": "principal"
+            }
+          ],
+          "titulo": "El Espín del Electrón"
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "Cada electrón gira sobre sí mismo como un trompo. Ese giro crea un campo magnético diminuto."
+        }
+      ]
+    },
+    {
+      "id": "dominios-magneticos",
+      "titulo": "Dominios Magnéticos",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Es la razón por la que puedes convertir un clavo en un imán temporal si lo frotas."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Material Normal",
+              "descripcion": "Cada pandilla apunta a donde quiere (Caos = Sin magnetismo).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Material Imantado",
+              "descripcion": "Todas las pandillas miran al mismo lado (Orden = Magnetismo).",
+              "tono": "principal"
+            }
+          ],
+          "titulo": "Imagínalos como 'pandillas' de átomos."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "**Tip de vida:** Si calientas o golpeas un imán, desordenas los dominios y pierde su poder."
+        }
+      ]
+    },
+    {
+      "id": "polos-magneticos",
+      "titulo": "Polos Magnéticos",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Las zonas donde la fuerza es más intensa."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "Polos Iguales (N-N)\n**SE REPELEN**\n\nPolos Opuestos (N-S)\n**SE ATRAENInexistencia de Monopolos:**\nSi rompes un imán, obtienes dos imanes completos. No puedes tener un Norte sin su Sur."
+        }
+      ]
+    },
+    {
+      "id": "campo-magnetico-b",
+      "titulo": "Campo Magnético ($B$)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Es la intensidad de la influencia magnética en un punto del espacio."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "**SALEN** del Polo Norte.",
+              "descripcion": "",
+              "tono": "principal"
+            },
+            {
+              "titulo": "**ENTRAN** al Polo Sur.",
+              "descripcion": "",
+              "tono": "principal"
+            }
+          ],
+          "titulo": "Las Líneas de Campo"
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "Son invisibles, pero siguen una regla estricta:\nUnidad SI: **Tesla (**$T$**)**"
+        }
+      ]
+    },
+    {
+      "id": "flujo-magnetico-phi",
+      "titulo": "Flujo Magnético ($\\Phi$)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Imagina que el campo magnético es lluvia. El Flujo es cuánta lluvia pasa a través de una ventana abierta."
+        },
+        {
+          "tipo": "formula",
+          "latex": "\\Phi = B \\cdot A \\cdot \\cos(\\theta)",
+          "tono": "principal"
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "$B$",
+              "descripcion": "Campo Magnético ($Teslas$).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "$A$",
+              "descripcion": "Área de la superficie ($m^2$).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "$\\theta$",
+              "descripcion": "Ángulo de inclinación.",
+              "tono": "principal"
+            }
+          ]
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "Unidad: **Weber (**$Wb$**)**"
+        }
+      ]
+    },
+    {
+      "id": "clasificacion-de-materiales",
+      "titulo": "Clasificación de Materiales",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "No todo reacciona igual ante un imán. Depende de su Permeabilidad Magnética ($\\mu$)."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Ferromagnéticos",
+              "descripcion": "Se atraen fuertemente y pueden imantarse. (Hierro, Níquel, Cobalto).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Paramagnéticos",
+              "descripcion": "Se atraen muy débilmente (Aluminio, Platino).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Diamagnéticos",
+              "descripcion": "¡Son repelidos débilmente! (Agua, Oro, Cobre).",
+              "tono": "principal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "magnetismo-terrestre",
+      "titulo": "Magnetismo Terrestre",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La Tierra es un imán gigante debido a su núcleo de hierro fundido en movimiento."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "titulo": "Paradoja Geográfica",
+          "texto": "El polo Norte de tu brújula apunta al Norte Geográfico (Ártico).\nComo los polos opuestos se atraen, eso significa que en el Ártico está el **Polo SUR Magnético** de la Tierra."
+        }
+      ]
+    }
+  ]
+}

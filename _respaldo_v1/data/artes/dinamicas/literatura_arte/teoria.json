@@ -1,0 +1,24 @@
+{
+  "meta": {
+    "materia": "Artes",
+    "bloque": "Artes Dinámicas",
+    "tema": "Literatura y Poesía"
+  },
+  "contenido": [
+    {
+      "titulo": "1. El Arte de la Palabra: Verso y Prosa",
+      "texto": "Hay dos formas de escribir. Una llena la hoja (Prosa) y la otra busca el ritmo (Verso).",
+      "formula": "<div class='example-card is-theory'><div style='display:grid; grid-template-columns: 1fr 1fr; gap:10px;'><div style='background:rgba(52, 152, 219, 0.1); border-top:4px solid #3498DB; padding:8px;'><div style='color:#2980B9; font-weight:bold;'>📖 Prosa</div><div style='font-size:0.9em;'>Es como hablamos normalmente. Ocupa todo el renglón. Se organiza en <b>Párrafos</b>.<br><i>Uso:</i> Novelas, Cuentos, Noticias.</div></div><div style='background:rgba(231, 76, 60, 0.1); border-top:4px solid #C0392B; padding:8px;'><div style='color:#C0392B; font-weight:bold;'>🎼 Verso (Poesía)</div><div style='font-size:0.9em;'>Tiene ritmo y musicalidad. Corta las líneas antes del final. Se organiza en <b>Estrofas</b>.<br><i>Uso:</i> Poemas, Canciones.</div></div></div></div>"
+    },
+    {
+      "titulo": "2. Figuras Retóricas: Pintar con ideas",
+      "texto": "El poeta no dice 'tus ojos son azules'. Usa trucos para que suene hermoso.",
+      "formula": "<div class='example-card is-theory'><div style='display:flex; flex-direction:column; gap:8px;'><div style='background:rgba(155, 89, 182, 0.1); border-left:4px solid #9B59B6; padding:8px;'><div style='font-weight:bold; color:#8E44AD;'>🔄 Metáfora (La Reina)</div><div style='font-size:0.9em;'>Sustituir una palabra por otra que se le parece, sin usar nexos.<br><i>Ej:</i> \"Las <b>perlas</b> de tu boca\" (en lugar de dientes).</div></div><div style='background:rgba(46, 204, 113, 0.1); border-left:4px solid #27AE60; padding:8px;'><div style='font-weight:bold; color:#27AE60;'>⚖️ Símil o Comparación</div><div style='font-size:0.9em;'>Comparar dos cosas usando la palabra <b>\"como\"</b> o \"cual\".<br><i>Ej:</i> \"Tus ojos son <b>como</b> el mar\".</div></div><div style='background:rgba(243, 156, 18, 0.1); border-left:4px solid #F39C12; padding:8px;'><div style='font-weight:bold; color:#D35400;'>🔥 Hipérbole</div><div style='font-size:0.9em;'>Exagerar brutalmente para dar emoción.<br><i>Ej:</i> \"Lloré un río de lágrimas\" o \"Te bajé la luna\".</div></div></div></div>"
+    },
+    {
+      "titulo": "3. La Rima: El eco",
+      "texto": "Es la repetición de sonidos al final de los versos.",
+      "formula": "<div class='example-card is-theory'><ul style='padding-left:20px; margin:0; font-size:0.9em;'><li><b>Consonante (Perfecta):</b> Coinciden vocales Y consonantes.<br><i>Canci<b>ón</b> / Coraz<b>ón</b>.</i></li><li><b>Asonante (Imperfecta):</b> Solo coinciden las vocales.<br><i>Ni<b>ñ</b>o / V<b>i</b>v<b>o</b>.</i></li></ul></div>"
+    }
+  ]
+}

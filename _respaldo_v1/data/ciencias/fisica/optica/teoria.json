@@ -1,0 +1,49 @@
+{
+  "meta": {
+    "materia": "Física",
+    "bloque": "Óptica",
+    "tema": "Luz, Geométrica y Física"
+  },
+  "contenido": [
+    {
+      "titulo": "1.1.1 Naturaleza de la Luz",
+      "texto": "La luz tiene doble personalidad: a veces actúa como Onda y a veces como Partícula (Fotón).",
+      "formula": "<div class='example-card is-theory'><b style='color:#3498DB;'>El Espectro Electromagnético:</b><br>Tus ojos solo ven una pequeña franja ($400nm - 700nm$).<br>$\\bullet$ <b>Infrarrojo:</b> Menos energía (Control remoto, Calor).<br>$\\bullet$ <b style='color:#2ECC71;'>Luz Visible:</b> (Del Rojo al Violeta).<br>$\\bullet$ <b>Ultravioleta (UV):</b> Más energía (Sol, Rayos X).</div>"
+    },
+    {
+      "titulo": "2.1.1 Reflexión (Espejos)",
+      "texto": "El rebote de la luz. El ángulo de llegada es idéntico al de salida.",
+      "formula": "<div class='example-card is-theory'><div style='text-align:center;'>$$ \\theta_{incidente} = \\theta_{reflejado} $$</div><b style='color:#3498DB;'>Tipos de Espejos:</b><br>1. <b>Plano:</b> Imagen del mismo tamaño, derecha, pero invertida lateralmente.<br>2. <b>Cóncavo:</b> Junta la luz. Puede crear imágenes invertidas (cuchara adentro).<br>3. <b>Convexo:</b> Dispersa la luz. Siempre ves 'más' pero pequeñito (retrovisor).</div>"
+    },
+    {
+      "titulo": "3.1.1 Refracción y Ley de Snell",
+      "texto": "Cuando la luz cambia de medio (Aire $\\to$ Agua), cambia de velocidad y se dobla.",
+      "formula": "<div class='example-card is-theory'><div style='text-align:center; margin-bottom:8px;'>$$ n_1 \\cdot \\sin(\\theta_1) = n_2 \\cdot \\sin(\\theta_2) $$</div>$\\bullet$ <b style='color:#3498DB;'>$n$ (Índice de Refracción):</b> Indica qué tan lento viaja la luz en ese material.<br>Si pasas a un medio más denso (mayor $n$), el rayo se cierra hacia la normal.</div>"
+    },
+    {
+      "titulo": "3.1.2 Reflexión Interna Total (Fibra Óptica)",
+      "texto": "¿Qué pasa si la luz intenta salir del agua al aire muy inclinada? ¡Rebota hacia adentro!",
+      "formula": "<div class='example-card is-theory'><b style='color:#2ECC71;'>La Trampa de Luz:</b><br>Si superas el <b>Ángulo Crítico</b>, la luz ya no puede escapar del material y se refleja al 100% internamente.<br>Así viaja el internet por cables submarinos de fibra óptica sin perderse.</div>"
+    },
+    {
+      "titulo": "4.1.1 Lentes: Convergentes vs Divergentes",
+      "texto": "Usamos la refracción para manipular imágenes y corregir la visión.",
+      "formula": "<div class='example-card is-theory'>$\\bullet$ <b style='color:#2ECC71;'>Convergente (Lupa):</b> Gruesa al centro. Junta los rayos en un Foco. (Corrige Hipermetropía).<br>$\\bullet$ <b style='color:#E74C3C;'>Divergente:</b> Delgada al centro. Separa los rayos. (Corrige Miopía).</div>"
+    },
+    {
+      "titulo": "4.2.1 Tipos de Imágenes (Real vs Virtual)",
+      "texto": "Concepto clave en exámenes. ¿La imagen se puede proyectar en una pantalla?",
+      "formula": "<div class='example-card is-theory'>$\\bullet$ <b style='color:#3498DB;'>Imagen Real:</b> Formada por rayos de luz verdaderos que se cruzan. Se puede proyectar en un cine.<br>$\\bullet$ <b style='color:#E74C3C;'>Imagen Virtual:</b> Parece estar 'dentro' del espejo. No existe físicamente donde la ves (tu reflejo en el baño).</div>"
+    },
+    {
+      "titulo": "5.1.1 Óptica Física (Interferencia y Difracción)",
+      "texto": "Pruebas de que la luz es una ONDA. Experimento de la Doble Rendija (Thomas Young).",
+      "formula": "<div class='example-card is-theory'>$\\bullet$ <b>Difracción:</b> La luz se 'desparrama' al pasar por un hueco muy pequeño.<br>$\\bullet$ <b>Interferencia:</b> Dos ondas de luz pueden chocar y anularse (oscuridad) o sumarse (brillo intenso).</div>"
+    },
+    {
+      "titulo": "5.2.1 Polarización",
+      "texto": "Las ondas de luz vibran en todas direcciones. Polarizar es 'peinarlas' para que vibren en una sola.",
+      "formula": "<div class='example-card is-theory'>Es como pasar una cuerda por una rejilla.<br>Los lentes de sol polarizados bloquean los reflejos horizontales del asfalto o el agua, dejando pasar solo la luz vertical 'útil'.</div>"
+    }
+  ]
+}

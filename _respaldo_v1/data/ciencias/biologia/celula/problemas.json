@@ -1,0 +1,72 @@
+[
+  {
+    "id": "bio-cel-01",
+    "nivel": "básico",
+    "tema": "Teoría Celular",
+    "pregunta": "¿Qué postulado de la Teoría Celular propuso Rudolf Virchow con la frase 'Omnis cellula e cellula'?",
+    "opciones": [
+      "Todos los seres vivos tienen células (Anatómico)",
+      "Toda célula proviene de otra preexistente (Origen)",
+      "Las células son la unidad genética",
+      "Las células realizan el metabolismo (Fisiológico)"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><b style='color:#3498DB;'>Postulado de Origen:</b><br>Virchow rompió con la idea de la 'generación espontánea'.<br>Confirmó que la vida no aparece de la nada, sino que una célula debe dividirse para crear otra.</div>"
+  },
+  {
+    "id": "bio-cel-02",
+    "nivel": "básico",
+    "tema": "Organelos Celulares",
+    "pregunta": "¿Cuál es la función principal de la Mitocondria?",
+    "opciones": [
+      "Realizar la fotosíntesis",
+      "Almacenar agua y nutrientes",
+      "Producir energía (ATP) mediante respiración celular",
+      "Digerir desechos celulares"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-practice'><b style='color:#E74C3C;'>La Planta de Energía:</b><br>La mitocondria es el motor.<br>Quema glucosa y oxígeno para generar <b>ATP</b>, la 'moneda energética' que la célula usa para vivir.<br><small>(La fotosíntesis es del Cloroplasto, los desechos del Lisosoma).</small></div>"
+  },
+  {
+    "id": "bio-cel-03",
+    "nivel": "intermedio",
+    "tema": "Procariota vs Eucariota",
+    "pregunta": "Si observas una célula al microscopio y notas que su ADN está disperso en el citoplasma sin una membrana que lo encierre, ¿qué tipo de célula es?",
+    "opciones": [
+      "Célula Animal",
+      "Célula Vegetal",
+      "Célula Eucariota",
+      "Célula Procariota"
+    ],
+    "correcta": 3,
+    "explicacion": "<div class='example-card is-practice'><b style='color:#E67E22;'>Procariota = 'Antes del Núcleo':</b><br>Es la característica definitoria.<br>Si no tiene núcleo definido, es una bacteria o arquea (Procariota).<br>Animales y plantas SIEMPRE tienen núcleo.</div>"
+  },
+  {
+    "id": "bio-cel-04",
+    "nivel": "intermedio",
+    "tema": "Transporte Celular",
+    "pregunta": "La Bomba Sodio-Potasio mueve iones en contra de su gradiente de concentración (de donde hay menos a donde hay más). ¿Qué necesita para funcionar?",
+    "opciones": [
+      "Nada, ocurre sola",
+      "Energía en forma de ATP",
+      "Luz solar",
+      "Solo agua"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><b style='color:#E74C3C;'>Transporte Activo:</b><br>Ir 'en contra de la corriente' cuesta trabajo.<br>La célula debe pagar con energía (<b>ATP</b>) para empujar los iones hacia donde ya están amontonados.</div>"
+  },
+  {
+    "id": "bio-cel-05",
+    "nivel": "avanzado",
+    "tema": "Célula Animal vs Vegetal",
+    "pregunta": "¿Cuál de las siguientes estructuras es EXCLUSIVA de la célula vegetal y le da rigidez al tallo de las plantas?",
+    "opciones": [
+      "Membrana Celular",
+      "Mitocondria",
+      "Pared Celular",
+      "Ribosoma"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-practice'><b style='color:#2ECC71;'>El Esqueleto Externo:</b><br>La <b>Pared Celular</b> (hecha de celulosa) es una caja rígida que rodea a la célula vegetal.<br>Es lo que hace que la madera sea dura y que las verduras crujan al morderlas.</div>"
+  }
+]

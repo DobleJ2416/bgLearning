@@ -1,0 +1,58 @@
+[
+  {
+    "id": "civ-der-01",
+    "nivel": "básico",
+    "tema": "Características DDHH",
+    "pregunta": "¿Qué característica de los Derechos Humanos establece que estos pertenecen a todas las personas por igual, sin distinción de nacionalidad, género, etnia o religión?",
+    "opciones": [
+      "Inalienables",
+      "Universales",
+      "Temporales",
+      "Políticos"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #E67E22; padding-left:10px; background:rgba(230, 126, 34, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#D35400; font-weight:bold; margin-bottom:5px;'>🌍 Pista: Para todos</div><div style='font-size:0.9em;'>La <b>Universalidad</b> es el principio base. Significa que, desde que naces, tienes derechos, estés donde estés, simplemente por ser humano.</div></div></div>"
+  },
+  {
+    "id": "civ-der-02",
+    "nivel": "intermedio",
+    "tema": "CNDH",
+    "pregunta": "¿Cuál es la función principal de la Comisión Nacional de los Derechos Humanos (CNDH) cuando un servidor público comete un abuso?",
+    "opciones": [
+      "Destituir al servidor público inmediatamente.",
+      "Meter a la cárcel al culpable.",
+      "Emitir una Recomendación pública a la autoridad responsable.",
+      "Modificar la Constitución."
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #7F8C8D; padding-left:10px; background:rgba(127, 140, 141, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#2C3E50; font-weight:bold; margin-bottom:5px;'>🛡️ Pista: Moral, no penal</div><div style='font-size:0.9em;'>La CNDH no es un juzgado. No sentencia. Su arma es la <b>Recomendación</b>, que busca exhibir el abuso y pedir que se repare el daño. Si la autoridad no acepta, debe explicar públicamente por qué.</div></div></div>"
+  },
+  {
+    "id": "civ-der-03",
+    "nivel": "intermedio",
+    "tema": "Garantías de Seguridad Jurídica",
+    "pregunta": "Según el Artículo 16 constitucional, ¿qué se requiere para que una autoridad pueda molestar a una persona en su domicilio o posesiones?",
+    "opciones": [
+      "Una orden verbal del policía.",
+      "Una orden de cateo por escrito emitida por una autoridad competente (Juez).",
+      "Que los vecinos lo soliciten.",
+      "Tener antecedentes penales."
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #8E44AD; padding-left:10px; background:rgba(142, 68, 173, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#8E44AD; font-weight:bold; margin-bottom:5px;'>⚖️ Pista: Papelito habla</div><div style='font-size:0.9em;'>Es el principio de legalidad: \"Nadie puede ser molestado... sino en virtud de mandamiento escrito\". Esto evita que la policía entre a tu casa solo porque quiere.</div></div></div>"
+  },
+  {
+    "id": "civ-der-04",
+    "nivel": "avanzado",
+    "tema": "Generaciones de Derechos",
+    "pregunta": "¿A qué generación de Derechos Humanos pertenecen los derechos sociales, económicos y culturales (como el derecho a la salud, educación y trabajo digno)?",
+    "opciones": [
+      "Primera Generación (Civiles y Políticos)",
+      "Segunda Generación (Económicos y Sociales)",
+      "Tercera Generación (Solidaridad y Pueblos)",
+      "Cuarta Generación (Tecnología)"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-practice'><div style='border-left:4px solid #3498DB; padding-left:10px; background:rgba(52, 152, 219, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#2980B9; font-weight:bold; margin-bottom:5px;'>🏭 Pista: Siglo XX</div><div style='font-size:0.9em;'>Los de <b>Segunda Generación</b> surgieron tras la Revolución Industrial y la Revolución Mexicana. Buscan la igualdad real (comida, escuela, salud), no solo la libertad legal.</div></div></div>"
+  }
+]

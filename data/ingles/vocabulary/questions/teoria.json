@@ -1,0 +1,194 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "ingl-vocabulary-questions",
+    "materia": "Inglés",
+    "bloque": "Vocabulary & Reading",
+    "tema": "WH- Questions & Prepositions",
+    "niveles": [
+      "secundaria",
+      "prepa"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": [
+      "wh-questions",
+      "prepositions",
+      "in-on-at",
+      "vocabulary"
+    ]
+  },
+  "secciones": [
+    {
+      "id": "las-wh-words",
+      "titulo": "Las WH- Words y el orden de la pregunta",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Las palabras interrogativas (**WH- words**) sirven para pedir información específica que no se responde con 'sí' o 'no'. Además de su significado, debes respetar el orden del auxiliar en inglés."
+        },
+        {
+          "tipo": "comparacion",
+          "titulo": "Palabras interrogativas esenciales",
+          "items": [
+            {
+              "titulo": "What",
+              "descripcion": "Qué / Cuál (cosas, acciones o datos generales).",
+              "ejemplo": "**What** is your favorite subject?",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Where",
+              "descripcion": "Dónde (lugares o ubicación).",
+              "ejemplo": "**Where** do you live? — In Pachuca.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "When",
+              "descripcion": "Cuándo (tiempo, fechas o meses).",
+              "ejemplo": "**When** is your birthday? — In October.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Who",
+              "descripcion": "Quién (personas).",
+              "ejemplo": "**Who** is your history teacher? — Professor Ramirez.",
+              "tono": "exito"
+            },
+            {
+              "titulo": "Why",
+              "descripcion": "Por qué (razón o motivo; se responde con **Because**).",
+              "ejemplo": "**Why** are you wearing a coat? — **Because** it is freezing.",
+              "tono": "definicion"
+            },
+            {
+              "titulo": "Whose",
+              "descripcion": "De quién (posesión; va justo antes del sustantivo).",
+              "ejemplo": "**Whose** backpack is this? — It belongs to Laura.",
+              "tono": "alerta"
+            },
+            {
+              "titulo": "How",
+              "descripcion": "Cómo (manera, modo o procedimiento).",
+              "ejemplo": "**How** do you spell your last name?",
+              "tono": "exito"
+            }
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "titulo": "Combinaciones frecuentes con HOW",
+          "columnas": [
+            "Expresión",
+            "Qué mide",
+            "Ejemplo de respuesta"
+          ],
+          "filas": [
+            [
+              "**How long**",
+              "Duración de tiempo",
+              "About fifteen minutes."
+            ],
+            [
+              "**How often**",
+              "Frecuencia",
+              "Twice a week / Every day."
+            ],
+            [
+              "**How far**",
+              "Distancia",
+              "Three kilometers away."
+            ],
+            [
+              "**How many**",
+              "Cantidad contable",
+              "Twenty students."
+            ]
+          ]
+        },
+        {
+          "tipo": "destacado",
+          "variante": "truco",
+          "titulo": "Orden correcto y trampa Whose vs. Who's",
+          "texto": "• **Con verbos de acción:** **WH + auxiliar (do / does / did) + sujeto + verbo base**. Ejemplo: 'Where **does** your sister **work**?' (al usar 'does', el verbo pierde la '-s'; nunca 'Where your sister works?').\n• **Con el verbo 'to be':** **WH + am / is / are + sujeto**. Ejemplo: 'When **is** your birthday?'\n• **Whose vs. Who's:** **Whose** pregunta por posesión ('Whose backpack...?'), mientras que **Who's** es la contracción de 'Who is' o 'Who has'."
+        }
+      ],
+      "puntosClave": [
+        "Relaciona cada respuesta con su palabra clave: lugar (**Where**), tiempo (**When**), persona (**Who**), razón (**Why → Because**) y posesión (**Whose**).",
+        "Distingue **How long** (duración), **How often** (frecuencia), **How far** (distancia) y **How many** (cantidad contable).",
+        "Con verbos de acción usa siempre **WH + do/does/did + sujeto + verbo base** ('Where does your sister work?')."
+      ]
+    },
+    {
+      "id": "prepositions-of-place-in-on-at",
+      "titulo": "Preposiciones de Lugar y Tiempo (IN, ON, AT)",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "**IN**, **ON** y **AT** siguen una escala de precisión: de lo **más general** (**IN**) a lo **intermedio** (**ON**) hasta el **punto más específico** (**AT**), tanto en espacio como en tiempo."
+        },
+        {
+          "tipo": "tabla",
+          "titulo": "El triángulo IN / ON / AT en Lugar y Tiempo",
+          "columnas": [
+            "Preposición",
+            "Lugar (Espacio)",
+            "Tiempo (Calendario y reloj)",
+            "Ejemplos clave"
+          ],
+          "filas": [
+            [
+              "**IN** (Amplio / Dentro)",
+              "Países, ciudades, estados y espacios cerrados",
+              "Años, meses, estaciones y partes del día",
+              "**in** Guadalajara · **in** that box · **in** June · **in** the morning"
+            ],
+            [
+              "**ON** (Superficie / Día)",
+              "Superficies planas, calles y pisos",
+              "Días de la semana y fechas exactas",
+              "**on** the table · **on** Friday · **on** Saturday · **on** July 14th"
+            ],
+            [
+              "**AT** (Punto exacto)",
+              "Puntos concretos y expresiones fijas",
+              "Horas exactas y momentos puntuales",
+              "**at** the main entrance · **at** home · **at** 8:00 AM · **at** night"
+            ]
+          ],
+          "notaPie": "Regla clave para fechas: un mes solo usa **in** ('in July'), pero en cuanto incluye el número de día cambia a **on** ('on July 14th')."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "advertencia",
+          "titulo": "Excepciones obligatorias de examen",
+          "texto": "• **Partes del día vs. la noche:** Usa **in** para 'in the morning', 'in the afternoon' e 'in the evening', pero **night** siempre lleva **at** (**at night**, nunca 'in night').\n• **Ubicaciones fijas con AT:** Escribe **at home**, **at school** y **at work** sin artículo 'the'."
+        }
+      ],
+      "puntosClave": [
+        "Aplica el triángulo: **IN** (general o dentro), **ON** (superficies, días y fechas exactas) y **AT** (horas exactas y puntos concretos).",
+        "Un mes solo lleva **in** ('in June'), pero una fecha completa con día lleva **on** ('on July 14th').",
+        "Memoriza las excepciones fijas: **in the morning**, pero **at night**, **at home**, **at school** y **at work**."
+      ]
+    }
+  ]
+}

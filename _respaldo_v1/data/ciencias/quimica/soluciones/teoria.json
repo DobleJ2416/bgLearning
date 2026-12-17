@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "materia": "Química",
+    "bloque": "Soluciones y pH",
+    "tema": "Concentración y Acidez"
+  },
+  "contenido": [
+    {
+      "titulo": "1.1.1 Componentes de una Solución",
+      "texto": "Una mezcla homogénea tiene dos partes. El que disuelve y el que es disuelto.",
+      "formula": "<div class='example-card is-theory'>$\\bullet$ <b style='color:#3498DB;'>Solvente:</b> El que está en mayor cantidad (ej: Agua).<br>$\\bullet$ <b style='color:#E74C3C;'>Soluto:</b> El que está en menor cantidad (ej: Sal, Azúcar).<br><small>Nota: El agua es el 'Solvente Universal'.</small></div>"
+    },
+    {
+      "titulo": "1.2.1 Concentración: Molaridad ($M$)",
+      "texto": "La unidad química por excelencia. Mide qué tan 'fuerte' está una solución.",
+      "formula": "<div class='example-card is-theory'><div style='text-align:center; margin-bottom:8px;'><b style='color:#2ECC71;'>$$ M = \\frac{n}{V} $$</b></div>$\\bullet$ $n$: Moles de soluto.<br>$\\bullet$ $V$: Litros de solución (¡SIEMPRE en Litros!).<br><br><b>Ejemplo:</b><br>Si disuelves 2 moles de sal en 1 Litro de agua, tienes una solución $2 M$ (2 Molar).</div>"
+    },
+    {
+      "titulo": "2.1.1 Teorías Ácido-Base",
+      "texto": "¿Qué define si algo es un ácido? Hay dos definiciones que debes conocer.",
+      "formula": "<div class='example-card is-theory'>1. <b>Arrhenius (Clásica):</b><br>$\\bullet$ Ácido: Libera $H^+$ en agua.<br>$\\bullet$ Base: Libera $OH^-$ en agua.<br><br>2. <b>Brønsted-Lowry (Moderna):</b><br>$\\bullet$ Ácido: <b style='color:#E74C3C;'>Dona</b> protones ($H^+$).<br>$\\bullet$ Base: <b style='color:#3498DB;'>Acepta</b> protones.<br><small>(Explica por qué el Amoniaco $NH_3$ es base sin tener OH).</small></div>"
+    },
+    {
+      "titulo": "2.2.1 La Escala de pH",
+      "texto": "Mide la concentración de iones Hidrógeno ($H^+$). Va del 0 al 14.",
+      "formula": "<div class='example-card is-theory'><div style='text-align:center; margin-bottom:5px;'>$$ pH = -\\log[H^+] $$</div>$\\bullet$ <b style='color:#E74C3C;'>0-6.9 (Ácido):</b> Limón, Vinagre, Ácido estomacal.<br>$\\bullet$ <b style='color:#2ECC71;'>7 (Neutro):</b> Agua pura.<br>$\\bullet$ <b style='color:#3498DB;'>7.1-14 (Base/Alcalino):</b> Jabón, Cloro, Leche de Magnesia.</div> "
+    },
+    {
+      "titulo": "2.2.2 Relación pH y pOH",
+      "texto": "A veces te dan los datos de la Base (OH) y te piden el pH. Usamos esta suma mágica.",
+      "formula": "<div class='example-card is-theory'><div style='text-align:center; font-size:1.1em;'>$$ pH + pOH = 14 $$</div>Si sabes que el pOH es 3, entonces el pH es:<br>$$ 14 - 3 = 11 $$<br>(Es una base fuerte).</div>"
+    },
+    {
+      "titulo": "3.1.1 Neutralización",
+      "texto": "El resultado de mezclar a los enemigos naturales.",
+      "formula": "<div class='example-card is-theory'><div style='text-align:center; color:#F1C40F;'><b>Ácido + Base $\\to$ Sal + Agua</b></div>Ejemplo clásico:<br>$$ HCl + NaOH \\to NaCl + H_2O $$<br>El $H^+$ del ácido y el $OH^-$ de la base se unen para formar agua, cancelando sus propiedades peligrosas.</div>"
+    }
+  ]
+}

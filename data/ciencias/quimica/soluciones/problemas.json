@@ -1,0 +1,253 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "cien-quimica-soluciones",
+  "preguntas": [
+    {
+      "id": "cien-quimica-soluciones-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Cálculo de Molaridad",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Disuelves $2 \\text{ moles}$ de glucosa en agua hasta completar $500 \\text{ mL}$ de solución. ¿Cuál es la Molaridad?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "4 M",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "2.5 M",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "1 M",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "0.004 M",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "**¡Cuidado con el Volumen!:**\nLa fórmula exige **LITROS**.\n$500 \\text{ mL} = 0.5 \\text{ L}$.",
+        "formula": "M = \\frac{2 \\text{ moles}}{0.5 \\text{ L}} = \\mathbf{4 \\text{ M}}"
+      }
+    },
+    {
+      "id": "cien-quimica-soluciones-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Concepto de pH",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si una sustancia tiene un pH de 13, podemos afirmar que es...",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Un ácido muy fuerte",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Una base muy fuerte",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Neutro",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Ligeramente ácida",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Escala de pH:**\nEl 13 está en el extremo de las **Bases Fuertes** (como la lejía o sosa cáustica).",
+        "pasos": [
+          "0 a 6.9: Ácido.",
+          "7: Neutro.",
+          "7.1 a 14: Base."
+        ]
+      }
+    },
+    {
+      "id": "cien-quimica-soluciones-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Cálculo de pH (Potencias)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "La concentración de iones hidrógeno $[H^+]$ en una solución es $1 \\times 10^{-4} \\text{ M}$. ¿Cuál es su pH?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "pH = 4",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "pH = -4",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "pH = 10",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "pH = 1",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Fórmula:**\nEn logaritmos base 10, simplemente 'bajas' el exponente y le cambias el signo.\nSi la potencia es $-4$, el pH es **4**.",
+        "formula": "pH = -\\log[10^{-4}]"
+      }
+    },
+    {
+      "id": "cien-quimica-soluciones-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Relación pH / pOH",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Una solución tiene un pOH de 5. ¿Cuál es su pH y qué tipo de solución es?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "pH = 5, Ácida",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "pH = 9, Básica",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "pH = 9, Ácida",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "pH = 5, Básica",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**La suma mágica 14:**\n$pH + pOH = 14$\nComo el pH es 9 (mayor a 7), es una **Base**.",
+        "formula": "pH = 14 - 5 = 9"
+      }
+    },
+    {
+      "id": "cien-quimica-soluciones-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Escala Logarítmica",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué diferencia real de concentración hay entre una solución de pH 2 y una de pH 4?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "La de pH 2 es el doble de ácida",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "La de pH 2 tiene 2 veces menos iones",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "La de pH 2 es 100 veces más ácida",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Son casi iguales",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Saltos de 10 en 10:**\nEl pH es logarítmico.\nTotal: $10 \\times 10 = \\mathbf{100}$ veces más concentración de $H^+$.",
+        "pasos": [
+          "De pH 4 a pH 3 $\\to$ $\\times 10$ acidez.",
+          "De pH 3 a pH 2 $\\to$ $\\times 10$ otra vez."
+        ]
+      }
+    }
+  ]
+}

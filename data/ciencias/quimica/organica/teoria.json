@@ -1,0 +1,227 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "cien-quimica-organica",
+    "materia": "Ciencias Experimentales",
+    "bloque": "Química",
+    "tema": "El Carbono y Grupos Funcionales",
+    "niveles": [
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": []
+  },
+  "secciones": [
+    {
+      "id": "el-carbono-y-la-hibridacion",
+      "titulo": "El Carbono y la Hibridación",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "El Carbono tiene 4 electrones de valencia y los mezcla para formar 4 brazos iguales (Tetravalencia)."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "sp³ (Enlace Simple)",
+              "descripcion": "Tetraédrico ($109.5^\\circ$). Típico de Alcanos.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "sp² (Enlace Doble)",
+              "descripcion": "Plano Trigonal ($120^\\circ$). Típico de Alquenos.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "sp (Enlace Triple)",
+              "descripcion": "Lineal ($180^\\circ$). Típico de Alquinos.",
+              "tono": "principal"
+            }
+          ],
+          "titulo": "Dependiendo de con quién se una, cambia su geometría"
+        }
+      ]
+    },
+    {
+      "id": "hidrocarburos-cadenas-c-h",
+      "titulo": "Hidrocarburos (Cadenas C-H)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Son el esqueleto. Solo tienen Carbono e Hidrógeno."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Alcanos (-ano)",
+              "descripcion": "Saturados. Solo enlaces simples ($C-C$). Fórmula $C_nH_{2n+2}$. (Ej: Metano, Propano).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Alquenos (-eno)",
+              "descripcion": "Insaturados. Tienen dobles enlaces ($C=C$). (Ej: Etileno).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Alquinos (-ino)",
+              "descripcion": "Insaturados. Tienen triples enlaces ($C\\equiv C$). (Ej: Acetileno).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Aromáticos",
+              "descripcion": "Anillos estables con dobles enlaces alternados (Ej: Benceno).",
+              "tono": "principal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "grupos-funcionales-oxigenados",
+      "titulo": "Grupos Funcionales Oxigenados",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "¿Qué pasa si metemos Oxígeno en la cadena? Cambia todo."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Grupo",
+            "Estructura",
+            "Terminación"
+          ],
+          "filas": [
+            [
+              "**Alcohol**",
+              "$R-OH$",
+              "-ol (Etanol)"
+            ],
+            [
+              "**Aldehído**",
+              "$R-CHO$ (Borde)",
+              "-al (Metanal)"
+            ],
+            [
+              "**Cetona**",
+              "$R-CO-R$ (Centro)",
+              "-ona (Acetona)"
+            ],
+            [
+              "**Ácido**",
+              "$R-COOH$",
+              "Ácido ...oico"
+            ],
+            [
+              "**Éter**",
+              "$R-O-R$",
+              "...il éter"
+            ],
+            [
+              "**Éster**",
+              "$R-COO-R$",
+              "...ato de ...ilo"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "grupos-nitrogenados",
+      "titulo": "Grupos Nitrogenados",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Cuando entra el Nitrógeno (N). Son básicos y huelen fuerte."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Amina ($R-NH_2$)",
+              "descripcion": "Derivados del amoniaco. (Pescado podrido).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Amida ($R-CONH_2$)",
+              "descripcion": "Unión de ácido + amina. Es el enlace de las proteínas (peptídico).",
+              "tono": "principal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isomeria",
+      "titulo": "Isomería",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Dos compuestos con la MISMA fórmula ($C_2H_6O$) pero estructura diferente."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Etanol (",
+              "descripcion": "• $CH_3-CH_2-OH$**):** Líquido, te emborracha.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Dimetil Éter (",
+              "descripcion": "• $CH_3-O-CH_3$**):** Gas, te anestesia.\n• ¡La estructura define la función!",
+              "tono": "definicion"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

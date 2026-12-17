@@ -1,0 +1,128 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "mate-calculo-dife-aplicaciones-1",
+    "materia": "Matemáticas",
+    "bloque": "Cálculo Diferencial",
+    "tema": "Aplicaciones: Tangente y L'Hôpital (Visual Pro)",
+    "niveles": [
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": [
+      "recta-tangente",
+      "lhopital",
+      "limites",
+      "linealizacion",
+      "aproximacion"
+    ]
+  },
+  "secciones": [
+    {
+      "id": "ecuacion-de-la-recta-tangente",
+      "titulo": "Ecuación de la Recta Tangente",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Para construir la recta que 'roe' a la curva en un punto exacto, usamos la famosa fórmula 'Punto-Pendiente'. Imagina que es una receta que pide exactamente dos ingredientes:"
+        },
+        {
+          "tipo": "formula",
+          "latex": "y - \\mathbf{y_1} = \\mathbf{m}(x - \\mathbf{x_1})",
+          "tono": "principal"
+        },
+        {
+          "tipo": "formula",
+          "latex": "(\\mathbf{x_1}, \\mathbf{y_1})",
+          "tono": "principal",
+          "etiqueta": "Ingrediente 1: El Ancla",
+          "nota": "El punto exacto de la curva. Si solo te dan la , evalúala en para sacar la . Ingrediente 2: Inclinación Derivas la función y sustituyes la del punto para obtener un número."
+        }
+      ],
+      "puntosClave": [
+        "En los exámenes, casi siempre te dan la función original y el valor de $\\mathbf{x_1}$. Tu trabajo es calcular $\\mathbf{y_1}$ (evaluando) y $\\mathbf{m}$ (derivando y evaluando)."
+      ]
+    },
+    {
+      "id": "regla-de-l-hopital-el-rescate",
+      "titulo": "Regla de L'Hôpital (El Rescate)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Si al evaluar un límite te encuentras con un 'callejón sin salida' matemático, L'Hôpital viene al rescate. El truco es derivar el numerador y el denominador **por separado**."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "El Problema (Indeterminación)",
+              "descripcion": "$\\frac{0}{0} \\quad \\text{o} \\quad \\frac{\\infty}{\\infty}$\n¡Solo funciona si al evaluar el límite te topas con uno de estos dos monstruos!",
+              "tono": "alerta"
+            },
+            {
+              "titulo": "La Ejecución (Magia)",
+              "descripcion": "$\\lim_{x \\to c} \\frac{f(x)}{g(x)} = \\lim_{x \\to c} \\frac{\\mathbf{f'(x)}}{\\mathbf{g'(x)}}$\nDerivas arriba $\\div$ Derivas abajo. Luego vuelves a evaluar.",
+              "tono": "exito"
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "**¡Peligro Mortal!** Al aplicar L'Hôpital NO se usa la 'Regla del Cociente'. Se deriva el de arriba por su cuenta, y el de abajo por su cuenta."
+      ]
+    },
+    {
+      "id": "linealizacion-la-lupa-de-aproximacion",
+      "titulo": "Linealización (La Lupa de Aproximación)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Si le haces muchísimo zoom a una curva suave, se empieza a ver como una línea recta. Usamos este truco para aproximar cálculos horribles (como $\\sqrt{4.1}$) usando sumas y multiplicaciones simples."
+        },
+        {
+          "tipo": "formula",
+          "latex": "L(x) \\approx f(\\mathbf{a}) + f'(\\mathbf{a})(x - \\mathbf{a})",
+          "tono": "principal"
+        },
+        {
+          "tipo": "formula",
+          "latex": "\\mathbf{a}",
+          "tono": "principal",
+          "etiqueta": "¡No es una fórmula nueva! Es exactamente la misma ecuación de la **Recta Tangente** que vimos en el primer paso, pero con la 'y' ya despejada. La letra es un número 'fácil' cercano al que quieres calcular (ej. si quieres , usas )."
+        }
+      ],
+      "puntosClave": [
+        "Mientras más cerca esté tu valor de $x$ del valor 'ancla' de $a$, más perfecta y exacta será tu aproximación."
+      ]
+    }
+  ]
+}

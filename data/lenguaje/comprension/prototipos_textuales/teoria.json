@@ -1,0 +1,198 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "leng-comprension-prototipos-textuales",
+    "materia": "Lenguaje y Comunicación",
+    "bloque": "Comprensión",
+    "tema": "Prototipos Textuales (Narración, Descripción, Argumentación, Diálogo)",
+    "niveles": [
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": []
+  },
+  "secciones": [
+    {
+      "id": "los-4-grandes-prototipos",
+      "titulo": "Los 4 Grandes Prototipos",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Cada texto tiene una intención principal. Identifícala buscando la 'palabra clave' de su función."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "🎬 Narración",
+              "descripcion": "**Intención:** Contar una historia.\n**Clave:** Verbos de acción.\n(Pasó, corrió, dijo).",
+              "tono": "exito"
+            },
+            {
+              "titulo": "🎨 Descripción",
+              "descripcion": "**Intención:** Pintar con palabras.\n**Clave:** Adjetivos.\n(Alto, rojo, hermoso).",
+              "tono": "definicion"
+            },
+            {
+              "titulo": "📰 Exposición",
+              "descripcion": "**Intención:** Informar hechos.\n**Clave:** Datos objetivos.\n(Es, mide, pesa).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "🗣️ Argumentación",
+              "descripcion": "**Intención:** Convencer.\n**Clave:** Opiniones/Tesis.\n(Creo, pienso, deberíamos).",
+              "tono": "alerta"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "narracion-vs-descripcion",
+      "titulo": "Narración vs. Descripción",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "A menudo aparecen juntos en las novelas, pero son opuestos en el tiempo."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Punto clave",
+              "descripcion": "▶️\nNarración\nEl tiempo **AVANZA**. Suceden cosas.\n\n\"Juan **se levantó**, **abrió** la puerta y **salió**.\"",
+              "tono": "exito"
+            },
+            {
+              "titulo": "Punto clave",
+              "descripcion": "⏸️\nDescripción\nEl tiempo se **DETIENE**. Es una foto.\n\n\"La casa **era** grande, vieja y **oscura**.\"",
+              "tono": "definicion"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exposicion-vs-argumentacion",
+      "titulo": "Exposición vs. Argumentación",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La confusión número uno en los exámenes. ¿Te informa o te vende una idea?"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Exposición (Objetivo)",
+            "Argumentación (Subjetivo)"
+          ],
+          "filas": [
+            [
+              "\"El cigarro contiene tabaco.\" Presenta un hecho verificable. No juzga si es bueno o malo. Solo dice lo que **ES**.",
+              "\"Fumar es una pésima decisión.\" Presenta una **opinión** o juicio de valor. Intenta persuadirte para que no fumes."
+            ],
+            [
+              "SABER",
+              "CONVENCER"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "el-quinto-elemento-el-dialogo",
+      "titulo": "El Quinto Elemento: El Diálogo",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Es el intercambio directo de palabras entre personajes. Es fundamental en el teatro y la narrativa."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "truco",
+          "texto": "💬\nCaracterísticas Visuales\nEl truco para identificarlo rápido es buscar los signos gráficos:"
+        },
+        {
+          "tipo": "pasos",
+          "lista": [
+            {
+              "titulo": "Guiones largos (—)",
+              "detalle": "Indican cambio de hablante.\n—Hola, ¿cómo estás?",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Comillas (\"\")",
+              "detalle": "Para citas textuales o pensamientos.\n\"No puedo creerlo\", pensó ella.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Nombre del personaje",
+              "detalle": "(En teatro).\nROMEO: ¡Silencio! ¿Qué luz es aquella?",
+              "tono": "principal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "textos-hibridos-la-mezcla-real",
+      "titulo": "Textos Híbridos (La Mezcla Real)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "En la literatura, los prototipos se mezclan. Mira este ejemplo de 'disección' textual:"
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "\"El hombre alto y siniestro entró en la sala y gritó: —¡Nadie se mueva!\"\n🎨 Descripción🎬 Narración💬 Diálogo"
+        }
+      ]
+    }
+  ]
+}

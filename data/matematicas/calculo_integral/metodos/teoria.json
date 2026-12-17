@@ -1,0 +1,178 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "mate-calculo-inte-metodos",
+    "materia": "Matemáticas",
+    "bloque": "Cálculo Integral",
+    "tema": "Métodos de Integración (Visual Pro)",
+    "niveles": [
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": [
+      "sustitucion",
+      "por-partes",
+      "sustitucion-trig",
+      "fracciones-parciales"
+    ]
+  },
+  "secciones": [
+    {
+      "id": "cambio-de-variable-sustitucion",
+      "titulo": "Cambio de Variable (Sustitución)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Es el método de 'limpieza'. Usamos una letra nueva ($u$) para simplificar una función compuesta. La condición mágica es que la derivada de esa $u$ debe estar 'viva' dentro de la integral."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "1. Identificar u y du",
+              "descripcion": "$\\int 2x(x^2+1)^5 \\, dx$\n$\\bullet \\ \\mathbf{u} = x^2+1$\n$\\bullet \\ \\mathbf{du} = 2x \\, dx$",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Punto clave",
+              "descripcion": "➡️",
+              "tono": "principal"
+            },
+            {
+              "titulo": "2. Sustituir e Integrar",
+              "descripcion": "$\\int \\mathbf{u}^5 \\, \\mathbf{du}$\nResultado en $u$:\n$\\frac{\\mathbf{u}^6}{6} + C$",
+              "tono": "exito"
+            },
+            {
+              "titulo": "Punto clave",
+              "descripcion": "➡️",
+              "tono": "principal"
+            },
+            {
+              "titulo": "3. Volver a la X",
+              "descripcion": "$\\frac{(x^2+1)^6}{6} + C$\n¡Misión cumplida!",
+              "tono": "principal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "integracion-por-partes",
+      "titulo": "Integración por Partes",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Se usa para productos de funciones distintas (ej: algebraica por exponencial). La mnemotecnia clásica es: **'Un Día Vi Una Vaca Vestida De Uniforme'**."
+        },
+        {
+          "tipo": "formula",
+          "latex": "\\int u \\, dv = uv - \\int v \\, du",
+          "tono": "principal"
+        },
+        {
+          "tipo": "formula",
+          "latex": "u",
+          "tono": "principal",
+          "etiqueta": "Paso 1: ILATE",
+          "nota": "Usa ILATE para elegir : Paso 2: La Vaca Montamos la fórmula: Resultado"
+        }
+      ]
+    },
+    {
+      "id": "sustitucion-trigonometrica",
+      "titulo": "Sustitución Trigonométrica",
+      "niveles": [
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Es el arte de eliminar raíces cuadradas feas usando triángulos rectángulos. Convertimos un problema de álgebra en uno de trigonometría simple."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "La Raíz (a² - x²)",
+              "descripcion": "Ejemplo: $\\sqrt{16-x^2}$\n$\\bullet \\ x = 4\\sin(\\theta)$\n$\\bullet \\ dx = 4\\cos(\\theta)d\\theta$",
+              "tono": "alerta"
+            },
+            {
+              "titulo": "Simplificar",
+              "descripcion": "La integral se vuelve:\n$\\int 1 \\, d\\theta = \\theta + C$",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Regreso a X",
+              "descripcion": "Si $\\sin(\\theta) = x/4$:\n$\\arcsin(\\frac{x}{4}) + C$",
+              "tono": "exito"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fracciones-parciales",
+      "titulo": "Fracciones Parciales",
+      "niveles": [
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Dividir para vencer. Descomponemos una fracción compleja en una suma de fracciones simples que siempre terminan siendo logaritmos."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "1. Factorizar",
+              "descripcion": "$\\frac{2}{x^2-1}$\nSe convierte en:\n$(x-1)(x+1)$",
+              "tono": "principal"
+            },
+            {
+              "titulo": "2. Separar",
+              "descripcion": "$\\frac{A}{x-1} + \\frac{B}{x+1}$\nHallamos:\n$A=1, B=-1$",
+              "tono": "principal"
+            },
+            {
+              "titulo": "3. Logaritmos",
+              "descripcion": "$\\ln|\\frac{x-1}{x+1}| + C$\nResultado final simplificado.",
+              "tono": "principal"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,253 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "cien-quimica-estequiometria",
+  "preguntas": [
+    {
+      "id": "cien-quimica-estequiometria-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Cálculo de Masa Molar",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Calcula la Masa Molar del Carbonato de Calcio ($CaCO_3$). (Masas: Ca=40, C=12, O=16).",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "68 g/mol",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "100 g/mol",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "58 g/mol",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "116 g/mol",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Suma de partes:**",
+        "pasos": [
+          "1 Ca = $40$.",
+          "1 C = $12$.",
+          "3 O = $16 \\times 3 = 48$."
+        ],
+        "formula": "40 + 12 + 48 = \\mathbf{100 \\, g/mol}"
+      }
+    },
+    {
+      "id": "cien-quimica-estequiometria-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Conversión Gramos $\\leftrightarrow$ Moles",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Tienes un vaso con $90 \\text{ gramos}$ de agua ($H_2O$). Sabiendo que la masa molar del agua es $18 \\text{ g/mol}$, ¿cuántos moles de agua tienes?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "0.2 moles",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "5 moles",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "18 moles",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "90 moles",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Fórmula:** $n = \\frac{\\text{masa}}{\\text{Masa Molar}}$\nDividimos lo que tienes entre lo que pesa un mol:",
+        "formula": "n = \\frac{90 \\text{ g}}{18 \\text{ g/mol}} = \\mathbf{5 \\text{ moles}}"
+      }
+    },
+    {
+      "id": "cien-quimica-estequiometria-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Balanceo de Ecuaciones",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué coeficientes balancean correctamente la siguiente ecuación de combustión del Propano?",
+        "formula": "\\_ C_3H_8 + \\_ O_2 \\to \\_ CO_2 + \\_ H_2O",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "1, 5, 3, 4",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "1, 1, 1, 1",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "2, 10, 6, 8",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "1, 3, 3, 4",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Paso a paso:**\n1. **Carbonos:** Entran 3, deben salir 3 ($3CO_2$).\n2. **Hidrógenos:** Entran 8, deben salir 8 ($4H_2O$, porque $4 \\times 2 = 8$).\n3. **Oxígenos:** Salen $3 \\times 2$ (del $CO_2$) + 4 (del agua) = 10 Oxígenos.\nNecesitamos 10 a la entrada: Ponemos **5** al $O_2$.\nCoeficientes: **1, 5, 3, 4**."
+      }
+    },
+    {
+      "id": "cien-quimica-estequiometria-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Cálculo Estequiométrico (Receta)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Dada la ecuación balanceada: $N_2 + 3H_2 \\to 2NH_3$.\nSi reaccionan **4 moles de** $N_2$ (con suficiente hidrógeno), ¿cuántos moles de Amoniaco ($NH_3$) produces?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "4 moles",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "2 moles",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "8 moles",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "6 moles",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Regla de Tres (Proporción):**\nLa receta dice: **1** mol de $N_2$ produce **2** moles de $NH_3$ (el doble).\nSi usas **4** moles de $N_2$, producirás el doble:",
+        "formula": "4 \\times 2 = \\mathbf{8 \\text{ moles}}"
+      }
+    },
+    {
+      "id": "cien-quimica-estequiometria-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Reactivo Limitante",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Para hacer sándwiches necesitas: 2 Panes + 1 Jamón $\\to$ 1 Sándwich.\nSi tienes **10 Panes** y **10 Jamones**, ¿cuántos sándwiches puedes hacer y qué sobra?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "10 Sándwiches, sobra Pan",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "5 Sándwiches, sobra Jamón",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "10 Sándwiches, no sobra nada",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "5 Sándwiches, sobra Pan",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Análisis del Limitante:**\nEl **Pan** se acaba primero (Reactivo Limitante). Solo puedes hacer 5 sándwiches y te sobran 5 jamones.",
+        "pasos": [
+          "Tienes 10 Panes. Como necesitas 2 por sándwich, te alcanzan para **5 sándwiches**.",
+          "Tienes 10 Jamones. Te alcanzan para **10 sándwiches**."
+        ]
+      }
+    }
+  ]
+}

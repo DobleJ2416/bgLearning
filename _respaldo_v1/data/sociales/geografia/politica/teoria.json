@@ -1,0 +1,29 @@
+{
+  "meta": {
+    "materia": "Geografía",
+    "bloque": "Geografía Política",
+    "tema": "Fronteras, Conflictos y Cambios Mundiales"
+  },
+  "contenido": [
+    {
+      "titulo": "1. El Estado-Nación y sus Elementos",
+      "texto": "Para que un país exista, necesita 3 cosas a fuerza. Si falta una, no es país.",
+      "formula": "<div class='example-card is-theory'><div style='display:flex; gap:10px;'><div style='flex:1; background:rgba(52, 152, 219, 0.1); border-top:4px solid #3498DB; padding:8px;'><div style='color:#2980B9; font-weight:bold;'>🗺️ Territorio</div><div style='font-size:0.9em;'>El suelo, el aire y el mar donde manda.</div></div><div style='flex:1; background:rgba(231, 76, 60, 0.1); border-top:4px solid #C0392B; padding:8px;'><div style='color:#C0392B; font-weight:bold;'>👥 Población</div><div style='font-size:0.9em;'>La gente que vive ahí (Nación).</div></div><div style='flex:1; background:rgba(46, 204, 113, 0.1); border-top:4px solid #27AE60; padding:8px;'><div style='color:#27AE60; font-weight:bold;'>⚖️ Gobierno</div><div style='font-size:0.9em;'>Quien pone las leyes y tiene el poder (Soberanía).</div></div></div></div>"
+    },
+    {
+      "titulo": "2. Cambios en el Mapa (Finales del S. XX)",
+      "texto": "El mapa mundial cambió drásticamente en los 90s. Muchos países nacieron de la ruptura de otros más grandes.",
+      "formula": "<div class='example-card is-theory'><div style='border-left:4px solid #8E44AD; padding-left:10px;'><ul style='padding-left:20px; margin:0; font-size:0.9em;'><li><b>Disolución de la URSS (1991):</b> Se rompió en 15 países. (Rusia, Ucrania, Kazajistán, Países Bálticos...).</li><li><b>Yugoslavia (Balcanización):</b> Fue una guerra civil sangrienta. Se dividió en Croacia, Serbia, Bosnia, Eslovenia, etc.</li><li><b>Checoslovaquia:</b> \"Divorcio de terciopelo\" (pacífico). Se separó en República Checa y Eslovaquia.</li></ul></div></div>"
+    },
+    {
+      "titulo": "3. Conflictos Actuales",
+      "texto": "¿Por qué pelean hoy? Generalmente es por Recursos (Petróleo/Agua) o Religión/Territorio.",
+      "formula": "<div class='example-card is-theory'><div style='display:grid; grid-template-columns: 1fr 1fr; gap:10px;'><div style='background:rgba(243, 156, 18, 0.1); border:1px solid #F39C12; padding:8px; border-radius:4px;'><div style='font-weight:bold; color:#D35400;'>🇮🇱🇵🇸 Israel vs. Palestina</div><div style='font-size:0.9em;'>Conflicto territorial y religioso en Medio Oriente. Disputa por Jerusalén y territorios ocupados.</div></div><div style='background:rgba(44, 62, 80, 0.1); border:1px solid #34495E; padding:8px; border-radius:4px;'><div style='font-weight:bold; color:#2C3E50;'>🛢️ Guerra del Golfo / Irak</div><div style='font-size:0.9em;'>Conflictos motivados principalmente por el control del <b>Petróleo</b> en la región del Golfo Pérsico.</div></div></div></div>"
+    },
+    {
+      "titulo": "4. Fronteras de México",
+      "texto": "Límites naturales (ríos/montañas) y artificiales (muros/líneas).",
+      "formula": "<div class='example-card is-theory'><div style='border-left:4px solid #27AE60; padding-left:10px;'><div style='font-weight:bold; color:#27AE60;'>🇲🇽 Límites Fronterizos</div><ul style='padding-left:20px; margin:0; font-size:0.9em;'><li><b>Al Norte (EE.UU.):</b> Río Bravo (Grande) y monumentos (muros).</li><li><b>Al Sur (Guatemala y Belice):</b> Río Usumacinta, Río Suchiate y Río Hondo.</li></ul></div></div>"
+    }
+  ]
+}

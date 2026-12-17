@@ -1,0 +1,343 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "cien-fisica-termodinamica",
+  "preguntas": [
+    {
+      "id": "cien-fisica-termodinamica-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Dirección del Calor",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si abres la ventana en invierno, ¿qué sucede físicamente?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "El frío entra a la casa",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "El calor sale de la casa",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "El frío y el calor se mezclan",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "La temperatura se destruye",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Ley de la Termodinámica:**\nEl calor SIEMPRE viaja del cuerpo de **Mayor Temperatura** al de **Menor Temperatura**.\n**Mito:**\nEl 'frío' no es una energía que se mueve; es simplemente la ausencia de calor. Por eso el calor **sale**, no es que el frío entre."
+      }
+    },
+    {
+      "id": "cien-fisica-termodinamica-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Conversión de Unidades (K)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "La temperatura corporal normal es $37^{\\circ}\\text{C}$. ¿Cuánto es en Kelvin?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "310 K",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "236 K",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "300 K",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "37 K",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Fórmula:** $K = ^{\\circ}\\text{C} + 273$\nSimplemente sumamos:\nResultado: **310 K**",
+        "formula": "K = 37 + 273"
+      }
+    },
+    {
+      "id": "cien-fisica-termodinamica-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Conversión de Unidades (F)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Un día caluroso registra $86^{\\circ}\\text{F}$. ¿A cuántos grados Celsius equivale?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "30°C",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "25°C",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "40°C",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "15°C",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Fórmula:**\n1. Restamos 32: $86 - 32 = 54$\n2. Dividimos: $54 / 1.8$\nResultado: **30°C**",
+        "formula": "^{\\circ}\\text{C} = \\frac{^{\\circ}\\text{F} - 32}{1.8}"
+      }
+    },
+    {
+      "id": "cien-fisica-termodinamica-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Calor Específico (Concepto)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Por qué la arena de la playa quema al mediodía, pero el agua del mar sigue fresca?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Porque el sol solo le pega a la arena",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Porque el agua tiene un Calor Específico muy ALTO",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Porque la arena es un líquido",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Porque el agua refleja todo el calor",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Inercia Térmica (**$c_e$**):**\nEl agua es muy 'terca' para calentarse; necesita absorber muchísima energía para subir 1 grado (tiene $c_e$ alto).\nLa arena tiene $c_e$ bajo, por lo que se calienta rapidísimo con la misma energía del sol."
+      }
+    },
+    {
+      "id": "cien-fisica-termodinamica-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Cálculo de Calor ($Q$)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuánto calor se requiere para calentar $100 \\text{ g}$ de agua de $20^{\\circ}\\text{C}$ a $80^{\\circ}\\text{C}$? ($c_e$ del agua = $1 \\text{ cal/g}^{\\circ}\\text{C}$)",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "6000 cal",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "8000 cal",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "2000 cal",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "60 cal",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Fórmula:** $Q = m \\cdot c_e \\cdot \\Delta T$\n1. Calculamos el cambio de temperatura ($\\Delta T$):\n$80 - 20 = 60^{\\circ}\\text{C}$\n2. Multiplicamos todo:\nResultado: **6000 cal**",
+        "formula": "Q = 100 \\cdot 1 \\cdot 60"
+      }
+    },
+    {
+      "id": "cien-fisica-termodinamica-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Formas de Transmisión",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "La luz del Sol llega a la Tierra viajando por el espacio vacío. ¿Qué tipo de transmisión es?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Conducción",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Convección",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Radiación",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Fusión",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Análisis:**",
+        "pasos": [
+          "**Conducción** requiere contacto (no tocamos al sol).",
+          "**Convección** requiere aire o líquido (en el espacio no hay aire).",
+          "**Radiación:** Viaja en ondas electromagnéticas y **SÍ** atraviesa el vacío."
+        ]
+      }
+    },
+    {
+      "id": "cien-fisica-termodinamica-007",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Dilatación Lineal",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Un cable de metal se cuelga entre dos postes en verano. En invierno, el cable se rompe. ¿Por qué?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Porque el frío vuelve frágil el metal",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Porque el metal se contrae (se encoge) al bajar la temperatura",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Porque el peso de la nieve lo rompe",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Porque el calor se expandió",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Contracción Térmica:**\nAsí como el calor dilata (expande), el frío contrae (encoge).\nSi el cable estaba tenso y se encoge al enfriarse, la tensión aumenta hasta reventarlo.\nPor eso siempre se dejan los cables un poco colgados ('holgura')."
+      }
+    }
+  ]
+}

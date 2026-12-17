@@ -1,0 +1,116 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "arte-historia-art-antiguo",
+    "materia": "Artes",
+    "bloque": "Historia del Arte",
+    "tema": "Arte Clásico: Grecia y Roma",
+    "niveles": [
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": []
+  },
+  "secciones": [
+    {
+      "id": "grecia-la-obsesion-por-la-perfeccion",
+      "titulo": "Grecia: La Obsesión por la Perfección",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Para los griegos, la belleza no era cuestión de gustos, sino de matemáticas. Buscaban la Armonía y la Proporción."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "titulo": "📏 El Canon (La Regla)",
+          "texto": "El escultor Policleto definió que un cuerpo humano perfecto debe medir exactamente **7 cabezas** de altura. Sus estatuas (como el Doríforo) no representaban personas reales, sino **ideales** (atletas musculosos y jóvenes, sin defectos)."
+        }
+      ]
+    },
+    {
+      "id": "arquitectura-griega-los-3-ordenes",
+      "titulo": "Arquitectura Griega: Los 3 Órdenes",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Las columnas griegas definen el estilo de sus templos (como el Partenón). Hay tres tipos fáciles de distinguir:"
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "1. Dórico",
+              "descripcion": "Liso, fuerte y sin base. Es el más antiguo y masculino.\nEj: El Partenón.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "2. Jónico",
+              "descripcion": "Tiene **volutas** (cuernos de carnero) en la punta. Es más elegante y femenino.",
+              "tono": "definicion"
+            },
+            {
+              "titulo": "3. Corintio",
+              "descripcion": "El más adornado. Tiene hojas de acanto. Es el favorito de los romanos.",
+              "tono": "alerta"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "roma-los-ingenieros-del-mundo",
+      "titulo": "Roma: Los Ingenieros del Mundo",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Los romanos conquistaron Grecia y copiaron su arte, pero le agregaron utilidad e ingeniería."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "El Arco y la Bóveda",
+              "descripcion": "Los griegos solo usaban líneas rectas (dinteles). Los romanos perfeccionaron el **Arco de Medio Punto** (curvo), lo que les permitió construir acueductos, puentes y el enorme **Coliseo**.",
+              "tono": "alerta"
+            },
+            {
+              "titulo": "Retrato Realista",
+              "descripcion": "A diferencia de los griegos (que hacían a todos guapos), los romanos hacían retratos **realistas**. Si el emperador tenía verrugas o era calvo, así lo esculpían.",
+              "tono": "exito"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

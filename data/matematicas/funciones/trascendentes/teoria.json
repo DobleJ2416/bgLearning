@@ -1,0 +1,140 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "mate-funciones-trascendentes",
+    "materia": "Matemáticas",
+    "bloque": "Funciones",
+    "tema": "Func. Trascendentes (Exp y Log)",
+    "niveles": [
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": [
+      "exponencial",
+      "logaritmo",
+      "leyes-logaritmos",
+      "crecimiento"
+    ]
+  },
+  "secciones": [
+    {
+      "id": "funcion-exponencial",
+      "titulo": "Función Exponencial",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "A diferencia de un polinomio, aquí la variable está 'en el cielo' (es el exponente). Esto hace que los valores crezcan o decrezcan a una velocidad vertiginosa."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "$f(x) = \\mathbf{b}^{\\mathbf{x}}$\nBase Constante, Exponente Variable"
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Base b > 1",
+              "descripcion": "Crecimiento Explosivo 📈\n(Ej. Bacterias, Inversiones)",
+              "tono": "exito"
+            },
+            {
+              "titulo": "Base 0 < b < 1",
+              "descripcion": "Decaimiento 📉\n(Ej. Enfriamiento, Radiación)",
+              "tono": "alerta"
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "La base $b$ siempre debe ser positiva y diferente de 1.",
+        "La gráfica siempre cruza por el punto $(0, 1)$, porque cualquier número elevado a la potencia cero da como resultado 1."
+      ]
+    },
+    {
+      "id": "funcion-logaritmica-la-inversa",
+      "titulo": "Función Logarítmica (La Inversa)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Es el espejo de la función exponencial. Para perderle el miedo, solo debes aprenderte la 'Pregunta Clave' para traducir de un idioma a otro:"
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "La pregunta clave del logaritmo es:\n**\"¿A qué exponente ROJO elevo la base NARANJA para que me dé el resultado AZUL?\"**\n$\\mathbf{y} = \\log_{\\mathbf{b}}(\\mathbf{x})$\n⇔\n$\\mathbf{b}^{\\mathbf{y}} = \\mathbf{x}$"
+        }
+      ],
+      "puntosClave": [
+        "El logaritmo y la exponencial son 'enemigos naturales' (funciones inversas). Si los aplicas al mismo tiempo, se cancelan mutuamente.",
+        "**Restricción de Dominio:** La máquina del logaritmo **SOLO** acepta números positivos ($x > 0$). ¡No existen logaritmos de negativos ni de cero!"
+      ]
+    },
+    {
+      "id": "leyes-de-los-logaritmos",
+      "titulo": "Leyes de los Logaritmos",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Son herramientas mágicas diseñadas para 'bajarle la dificultad' a las operaciones algebraicas:"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Operación Difícil",
+            "Se transforma en...",
+            "Operación Fácil"
+          ],
+          "filas": [
+            [
+              "Logaritmo de una **Multiplicación** $\\log(\\mathbf{A} \\cdot \\mathbf{B})$",
+              "**+**",
+              "**Suma** de logaritmos $\\log \\mathbf{A} + \\log \\mathbf{B}$"
+            ],
+            [
+              "Logaritmo de una **División** $\\log\\left(\\frac{\\mathbf{A}}{\\mathbf{B}}\\right)$",
+              "**-**",
+              "**Resta** de logaritmos $\\log \\mathbf{A} - \\log \\mathbf{B}$"
+            ],
+            [
+              "Logaritmo de una **Potencia** $\\log(\\mathbf{A}^n)$",
+              "**×**",
+              "Bajas el exponente a **Multiplicar** $n \\cdot \\log \\mathbf{A}$"
+            ]
+          ]
+        }
+      ],
+      "puntosClave": [
+        "Si ves $\\ln(x)$, es exactamente lo mismo, solo significa que la base es el número de Euler ($e \\approx 2.718$). ¡Las reglas aplican igual!"
+      ]
+    }
+  ]
+}

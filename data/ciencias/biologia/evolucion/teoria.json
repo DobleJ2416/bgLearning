@@ -1,0 +1,163 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "cien-biologia-evolucion",
+    "materia": "Ciencias Experimentales",
+    "bloque": "Biología",
+    "tema": "Teorías y Evidencias Evolutivas",
+    "niveles": [
+      "secundaria",
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": []
+  },
+  "secciones": [
+    {
+      "id": "lamarck-vs-darwin",
+      "titulo": "Lamarck vs Darwin",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Dos explicaciones para el mismo fenómeno (ej. el cuello de las jirafas)."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Teoría",
+            "🦒 Lamarck (Uso y Desuso)",
+            "🌿 Darwin-Wallace (Selección Natural)"
+          ],
+          "filas": [
+            [
+              "Mecanismo",
+              "El órgano se desarrolla con el uso y se atrofia con el desuso.",
+              "Existe variedad en la población. El ambiente selecciona al más apto."
+            ],
+            [
+              "Herencia",
+              "Heredan caracteres **adquiridos** en vida. (Falso)",
+              "Heredan caracteres **innatos** favorables. (Verdadero)"
+            ],
+            [
+              "Ejemplo",
+              "La jirafa estiró el cuello para comer y sus hijos nacieron con cuello largo.",
+              "Las jirafas de cuello corto murieron de hambre. Solo sobrevivieron y se reprodujeron las de cuello largo."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "teoria-sintetica-neodarwinismo",
+      "titulo": "Teoría Sintética (Neodarwinismo)",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Darwin tenía razón, pero no sabía genética. Esta teoría une todo."
+        },
+        {
+          "tipo": "formula",
+          "latex": "\\text{Darwin} + \\text{Mendel} = \\text{Neodarwinismo}",
+          "tono": "principal"
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "1. Variabilidad Genética\nEs la materia prima. Causada por **mutaciones** (cambios en el ADN) y **recombinación** (mezcla en la meiosis).\n\n2. Selección Natural\nEl ambiente actúa como filtro. Solo los individuos con combinaciones favorables sobreviven y se reproducen.\n\n3. Aislamiento\nPara crear una nueva especie, una población debe separarse (geográfica o reproductivamente) para acumular cambios distintos."
+        }
+      ]
+    },
+    {
+      "id": "evidencias-anatomicas",
+      "titulo": "Evidencias Anatómicas",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Comparar partes del cuerpo nos dice si somos parientes."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Estructuras Homólogas",
+              "descripcion": "Mismo origen, diferente función.\nEj: Aleta de ballena y brazo humano. (Indica un **Ancestro Común**).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Estructuras Análogas",
+              "descripcion": "Diferente origen, misma función.\nEj: Ala de mariposa y ala de ave. (Evolución Convergente, no son parientes cercanos).",
+              "tono": "alerta"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "origen-de-la-vida-quimiosintetica",
+      "titulo": "Origen de la Vida (Quimiosintética)",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "¿Cómo pasamos de piedras a células?"
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Teoría de Oparin-Haldane",
+              "descripcion": "La Tierra primitiva tenía una atmósfera reductora (sin oxígeno) con muchos rayos y volcanes.",
+              "tono": "definicion"
+            },
+            {
+              "titulo": "Experimento de Miller-Urey",
+              "descripcion": "Simularon esas condiciones en laboratorio y crearon aminoácidos (ladrillos de la vida) a partir de materia inorgánica.",
+              "tono": "principal"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,249 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "leng-gramatica-oraciones-compuestas",
+  "preguntas": [
+    {
+      "id": "leng-gramatica-oraciones-compuestas-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Simple vs Compuesta",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál de las siguientes es una Oración Compuesta?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "El perro ladra fuerte en el jardín.",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Juan y María fueron al cine ayer.",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Llegué a casa y me dormí inmediatamente.",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Los estudiantes inteligentes aprueban.",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Cuenta los verbos:**\nUna oración compuesta necesita tener **dos o más verbos conjugados**.",
+        "pasos": [
+          "Opción C: Tiene 'Llegué' y 'Dormí'. ✔ Compuesta.",
+          "Opción B: Solo tiene 'Fueron'. (Juan y María es un sujeto compuesto, no una oración compuesta)."
+        ]
+      }
+    },
+    {
+      "id": "leng-gramatica-oraciones-compuestas-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Coordinada Adversativa",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Identifica el tipo de relación en: 'Quería ir a la fiesta, **pero** no tenía dinero'.",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Subordinada Sustantiva",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Coordinada Copulativa (Suma)",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Coordinada Adversativa (Oposición)",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Coordinada Disyuntiva (Opción)",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "**El choque de ideas:**\nEl nexo **pero** indica una contradicción u oposición entre dos ideas independientes.\nEs la marca clásica de las **Adversativas**."
+      }
+    },
+    {
+      "id": "leng-gramatica-oraciones-compuestas-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Subordinada Sustantiva",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "En la oración 'Me dijo **que llegaría tarde**', la parte en negrita es una subordinada sustantiva porque:",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Se puede sustituir por 'ESO' (Me dijo ESO).",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Indica tiempo (¿Cuándo me dijo?).",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Califica al sujeto (¿Cómo es él?).",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Es independiente de la primera parte.",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "**El Truco de 'ESO':**\nSi puedes cambiar toda la frase subordinada por la palabra **ESO** y sigue teniendo sentido, es Sustantiva.\n\"Me dijo que llegaría tarde\" $\\to$ \"Me dijo **ESO**\". ¡Funciona!"
+      }
+    },
+    {
+      "id": "leng-gramatica-oraciones-compuestas-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Subordinada Adjetiva",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué función cumple la parte resaltada en: 'El coche **que compramos ayer** es muy rápido'?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Funciona como un Verbo extra.",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Funciona como un Adjetivo (Califica a 'Coche').",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Funciona como un Sustantivo (Es una cosa).",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Es una oración coordinada.",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**El Adjetivo Largo:**\nLa frase 'que compramos ayer' nos dice **cuál** coche es. Podríamos cambiarla por un adjetivo simple como 'El coche **nuevo**' o 'El coche **rojo**'.\nPor lo tanto, es una Subordinada Adjetiva."
+      }
+    },
+    {
+      "id": "leng-gramatica-oraciones-compuestas-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Distinción General",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál es la diferencia principal entre una oración Coordinada y una Subordinada?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Las coordinadas son más largas.",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Las subordinadas no tienen verbo.",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "En las coordinadas hay jerarquía (Jefe-Empleado).",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "En las coordinadas hay igualdad, en las subordinadas hay dependencia.",
+          "esFormula": false
+        }
+      ],
+      "correcta": "d",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Democracia vs Dictadura:**",
+        "pasos": [
+          "**Coordinadas:** Son independientes y del mismo nivel (50/50).",
+          "**Subordinadas:** Una depende de la otra para tener sentido completo (Jerarquía)."
+        ]
+      }
+    }
+  ]
+}

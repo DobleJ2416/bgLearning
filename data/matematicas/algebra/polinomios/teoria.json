@@ -1,0 +1,318 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "mate-algebra-polinomios",
+    "materia": "Matemáticas",
+    "bloque": "Álgebra",
+    "tema": "Operaciones con Polinomios",
+    "niveles": [
+      "secundaria",
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": {
+      "youtubeId": "S7oXJc2Q9_k",
+      "duracionMin": 15,
+      "titulo": "Polinomios"
+    },
+    "tags": [
+      "suma",
+      "multiplicacion",
+      "division",
+      "ruffini"
+    ]
+  },
+  "secciones": [
+    {
+      "id": "anatomia-de-un-polinomio",
+      "titulo": "Anatomía de un Polinomio",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Antes de operar, conoce las partes. El 'Grado' es el exponente más alto y define quién manda."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "$3x^{2} - 5x + 7$\nTrinomio de Segundo Grado"
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Concepto",
+              "descripcion": "$2$ Grado\nEl exponente mayor",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Concepto",
+              "descripcion": "$3, -5, 7$\nCoeficientes",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Concepto",
+              "descripcion": "$7$\nTérmino Indep.",
+              "tono": "principal"
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "Monomio: 1 término ($3x$)",
+        "Binomio: 2 términos ($x-5$)",
+        "Orden: Siempre escribe del exponente mayor al menor."
+      ]
+    },
+    {
+      "id": "suma-y-resta-familias",
+      "titulo": "Suma y Resta (Familias)",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Regla de Oro: Solo sumas términos semejantes (misma letra, mismo exponente). Peras con peras."
+        },
+        {
+          "tipo": "formula",
+          "latex": "(2x^2 + 4x) + (3x^2 - x)",
+          "tono": "definicion"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Resultado: $5x^2 + 3x$"
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Cuadrados",
+              "descripcion": "$2x^2 + 3x^2$",
+              "tono": "principal",
+              "ejemplo": "$5x^2$"
+            },
+            {
+              "titulo": "Lineales",
+              "descripcion": "$4x - 1x$",
+              "tono": "principal",
+              "ejemplo": "$3x$"
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "Los exponentes NO cambian en la suma ($x^2 + x^2 = 2x^2$)."
+      ]
+    },
+    {
+      "id": "multiplicacion-todos-contra-todos",
+      "titulo": "Multiplicación (Todos contra Todos)",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Aquí los exponentes SÍ cambian (se suman). El término de afuera multiplica a CADA uno de los de adentro."
+        },
+        {
+          "tipo": "formula",
+          "latex": "2x \\cdot (x^2 - 3x + 4)",
+          "tono": "principal"
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "1. Primero:$2x \\cdot x^2 = \\mathbf{2x^3}$\n2. Segundo:$2x \\cdot -3x = \\mathbf{-6x^2}$\n3. Tercero:$2x \\cdot 4 = \\mathbf{8x}$\n\n$2x^3 - 6x^2 + 8x$"
+        }
+      ],
+      "puntosClave": [
+        "Regla: Multiplica coeficientes, suma exponentes ($x \\cdot x = x^2$)."
+      ]
+    },
+    {
+      "id": "division-larga-el-ciclo-infinito",
+      "titulo": "División Larga: El Ciclo Infinito",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Es un ciclo de 4 pasos que se repite hasta que el residuo sea cero o menor que el divisor."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Punto clave",
+              "descripcion": "(Líder entre Líder)",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Punto clave",
+              "descripcion": "↓",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Punto clave",
+              "descripcion": "(Por el divisor)",
+              "tono": "exito"
+            },
+            {
+              "titulo": "Punto clave",
+              "descripcion": "↓",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Punto clave",
+              "descripcion": "(¡Cambia signo!)",
+              "tono": "alerta"
+            },
+            {
+              "titulo": "Punto clave",
+              "descripcion": "↓",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Punto clave",
+              "descripcion": "4. BAJAR y REPETIR ↻",
+              "tono": "principal"
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "Es idéntico a dividir números en 'casita', pero con letras."
+      ]
+    },
+    {
+      "id": "division-larga-paso-a-paso",
+      "titulo": "División Larga: Paso a Paso",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Vamos a dividir\n. Sigue el rastro de colores."
+        },
+        {
+          "tipo": "formula",
+          "latex": "(x^2 + 5x + 6) \\div (x + 2)",
+          "tono": "principal"
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "x + 3\n\nx + 2  │  x² + 5x + 6\n         -x² - 2x\n              3x + 6\n             -3x - 6\n                   0"
+        }
+      ],
+      "puntosClave": [
+        "El truco es el cambio de signo (rojo) al ponerlo abajo para restar.",
+        "Si el residuo es 0, la división es exacta."
+      ]
+    },
+    {
+      "id": "ruffini-el-atajo-maestro",
+      "titulo": "Ruffini: El Atajo Maestro",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Si divides entre algo simple como\n, usa Ruffini. Es más rápido porque solo usas los coeficientes."
+        },
+        {
+          "tipo": "formula",
+          "latex": "(x - 2)",
+          "tono": "principal"
+        },
+        {
+          "tipo": "formula",
+          "latex": "(1x^2 - 5x + 6) \\div (x",
+          "tono": "principal",
+          "etiqueta": "Dividir -2"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "+2\nSigno cambiado\n1 -5 6\n↓ 2 -6\n1 -3 0"
+        },
+        {
+          "tipo": "formula",
+          "latex": "1x - 3",
+          "tono": "principal",
+          "etiqueta": "Resultado:"
+        }
+      ],
+      "puntosClave": [
+        "1. Cambia el signo del divisor (de -2 a +2).",
+        "2. Baja el primero, multiplica en diagonal, suma en vertical."
+      ]
+    },
+    {
+      "id": "y-si-sobra-residuo",
+      "titulo": "¿Y si sobra Residuo?",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "No te asustes. Si al final sobra un número (ej. 5), se escribe como una fracción."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "Si divides entre $(x-2)$ y sobra **5**:\n$\\text{Cociente} + \\frac{\\mathbf{5}}{x - 2}$\nEl residuo nunca se tira, se pone sobre el divisor."
+        }
+      ],
+      "puntosClave": [
+        "Prueba: (Divisor × Cociente) + Residuo = Polinomio original."
+      ]
+    }
+  ]
+}

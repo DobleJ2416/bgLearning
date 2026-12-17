@@ -1,0 +1,86 @@
+[
+  {
+    "id": "fis-cin-01",
+    "nivel": "básico",
+    "tema": "MRU: Cálculo de Distancia",
+    "pregunta": "Un auto viaja a velocidad constante de $20 \\text{ m/s}$ durante $10 \\text{ s}$. ¿Qué distancia recorrió?",
+    "opciones": [
+      "200 metros",
+      "2 metros",
+      "50 metros",
+      "100 metros"
+    ],
+    "correcta": 0,
+    "explicacion": "<b>Fórmula MRU:</b><br>$$ d = v \\cdot t $$<br>$$ d = 20 \\cdot 10 = \\mathbf{\\textcolor{#2ECC71}{200 \\text{ m}}} $$"
+  },
+  {
+    "id": "fis-cin-02",
+    "nivel": "básico",
+    "tema": "MRU: Conceptos",
+    "pregunta": "En el Movimiento Rectilíneo Uniforme (MRU), ¿cuánto vale la aceleración?",
+    "opciones": [
+      "Es Variable",
+      "Es Positiva",
+      "Es Cero (Nula)",
+      "Es Negativa"
+    ],
+    "correcta": 2,
+    "explicacion": "<b>Lógica:</b><br>Aceleración significa 'cambio de velocidad'.<br>Como en el MRU la velocidad es <b>constante</b> (nunca cambia), la aceleración no existe ($0$)."
+  },
+  {
+    "id": "fis-cin-03",
+    "nivel": "intermedio",
+    "tema": "MRUA: Cálculo de Velocidad",
+    "pregunta": "Un auto parte del reposo ($v_i=0$) y acelera a $3 \\text{ m/s}^2$ durante $4 \\text{ s}$. ¿Cuál es su velocidad final?",
+    "opciones": [
+      "7 m/s",
+      "12 m/s",
+      "0 m/s",
+      "1.33 m/s"
+    ],
+    "correcta": 1,
+    "explicacion": "<b>Fórmula MRUA:</b><br>$$ v_f = v_i + (a \\cdot t) $$<br>$$ v_f = 0 + (3 \\cdot 4) = \\mathbf{\\textcolor{#2ECC71}{12 \\text{ m/s}}} $$"
+  },
+  {
+    "id": "fis-cin-04",
+    "nivel": "avanzado",
+    "tema": "Interpretación de Gráficas",
+    "pregunta": "En una gráfica de <b>Velocidad vs Tiempo</b>, ¿qué representa una línea horizontal?",
+    "opciones": [
+      "Que el objeto está quieto",
+      "Movimiento con Aceleración Constante",
+      "Movimiento a Velocidad Constante (MRU)",
+      "Caída Libre"
+    ],
+    "correcta": 2,
+    "explicacion": "Si la línea es horizontal, la velocidad no sube ni baja conforme pasa el tiempo. Se mantiene igual.<br>Eso es la definición de <b>MRU</b>."
+  },
+  {
+    "id": "fis-cin-05",
+    "nivel": "avanzado",
+    "tema": "Caída Libre (Concepto)",
+    "pregunta": "Si dejamos caer un martillo y una pluma en el vacío (sin aire), ¿cuál llega primero al suelo?",
+    "opciones": [
+      "El martillo (pesa más)",
+      "La pluma (es aerodinámica)",
+      "Llegan al mismo tiempo",
+      "Depende de la altura"
+    ],
+    "correcta": 2,
+    "explicacion": "<b>Principio de Galileo:</b><br>La gravedad ($g$) acelera a todos los objetos por igual ($9.81 m/s^2$).<br>Sin aire que frene a la pluma, la masa NO importa."
+  },
+  {
+    "id": "fis-cin-06",
+    "nivel": "intermedio",
+    "tema": "Caída Libre (Cálculo)",
+    "pregunta": "Dejas caer una piedra desde un edificio. Tarda $3 \\text{ s}$ en caer. ¿Qué altura tiene el edificio? (Usa $g=10 m/s^2$)",
+    "opciones": [
+      "30 m",
+      "45 m",
+      "90 m",
+      "15 m"
+    ],
+    "correcta": 1,
+    "explicacion": "<b>Fórmula de Altura:</b><br>$$ h = \\frac{1}{2} g t^2 $$<br>$$ h = 0.5 \\cdot 10 \\cdot (3)^2 $$<br>$$ h = 5 \\cdot 9 = \\mathbf{\\textcolor{#2ECC71}{45 \\text{ m}}} $$"
+  }
+]

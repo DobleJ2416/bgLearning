@@ -1,0 +1,1168 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "mate-algebra-fracciones",
+  "preguntas": [
+    {
+      "id": "mate-algebra-fracciones-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Simplificación Básica",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Simplifica la fracción: $\\frac{3x^2}{6x}$",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "\\frac{x}{2}",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "2x",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "\\frac{x^2}{2}",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "3x",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Dividimos coeficientes y letras por separado:",
+        "formula": "\\frac{3}{6} = \\frac{1}{2}, \\quad \\frac{x^2}{x} = x \\quad \\to \\quad \\frac{1 \\cdot x}{2} = \\mathbf{\\frac{x}{2}}"
+      }
+    },
+    {
+      "id": "mate-algebra-fracciones-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Simplificación con Factorización",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Simplifica: $\\frac{x^2 - 1}{x + 1}$",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "x - 1",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "x + 1",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "x",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "1",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Factorizamos el numerador (Diferencia de Cuadrados):\nCancelamos el término repetido $(x+1)$. Queda: $\\mathbf{x - 1}$.",
+        "formula": "\\frac{(x+1)(x-1)}{(x+1)}"
+      }
+    },
+    {
+      "id": "mate-algebra-fracciones-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Multiplicación",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Multiplica: $\\frac{2}{x} \\cdot \\frac{x^2}{4}$",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "\\frac{x}{2}",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "\\frac{2x}{4}",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "\\frac{x^2}{2x}",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "x",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Multiplicamos directo (numerador por numerador):\nSimplificamos ($2/4=1/2$ y $x^2/x=x$): $\\mathbf{\\frac{x}{2}}$.",
+        "formula": "\\frac{2 \\cdot x^2}{x \\cdot 4} = \\frac{2x^2}{4x}"
+      }
+    },
+    {
+      "id": "mate-algebra-fracciones-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Suma con Mismo Denominador",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Suma: $\\frac{3x}{5} + \\frac{2x}{5}$",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "x",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "\\frac{5x}{10}",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "\\frac{x}{5}",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "5x^2",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Mismo denominador, se mantiene el 5. Sumamos arriba:\nLos cincos se cancelan ($5/5=1$). Resultado: $\\mathbf{x}$.",
+        "formula": "\\frac{3x + 2x}{5} = \\frac{5x}{5}"
+      }
+    },
+    {
+      "id": "mate-algebra-fracciones-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Valor Prohibido",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Para qué valor de $x$ la fracción $\\frac{5}{x - 2}$ NO existe?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "2",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "-2",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "0",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "5",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "El denominador NUNCA puede ser cero.\nSi $x=2$, la división explota.",
+        "formula": "x - 2 = 0 \\implies x = \\mathbf{2}"
+      }
+    },
+    {
+      "id": "mate-algebra-fracciones-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "División de Fracciones",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Divide: $\\frac{x}{2} \\div \\frac{x}{3}$",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "\\frac{3}{2}",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "\\frac{2}{3}",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "\\frac{x^2}{6}",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "1",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Multiplicamos cruzado (sandwich):\nCancelamos las $x$. Resultado: $\\mathbf{\\frac{3}{2}}$.",
+        "formula": "\\frac{x \\cdot 3}{2 \\cdot x} = \\frac{3x}{2x}"
+      }
+    },
+    {
+      "id": "mate-algebra-fracciones-007",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Factor Común",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Simplifica: $\\frac{2x + 4}{2}$",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "x + 2",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "x + 4",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "2x + 2",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "x",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "1. Factorizamos arriba: $2(x + 2)$. 2. Dividimos:\nLos 2 se van. Queda $\\mathbf{x + 2}$.",
+        "formula": "\\frac{2(x+2)}{2}"
+      }
+    },
+    {
+      "id": "mate-algebra-fracciones-008",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Resta Compleja",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resta: $\\frac{1}{x} - \\frac{1}{2x}$",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "\\frac{1}{2x}",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "0",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "\\frac{2}{x}",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "\\frac{1}{x}",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "El común denominador es $2x$. Ajustamos la primera fracción:",
+        "formula": "\\frac{1(2)}{2x} - \\frac{1}{2x} = \\frac{2 - 1}{2x} = \\mathbf{\\frac{1}{2x}}"
+      }
+    },
+    {
+      "id": "mate-algebra-fracciones-009",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Simplificación con Potencias",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Simplifica: $\\frac{x^5}{x^2}$",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "x^3",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "x^7",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "x^{2.5}",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "\\frac{1}{x^3}",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Regla de potencias en división: Se restan los exponentes (arriba menos abajo).",
+        "formula": "5 - 2 = 3 \\quad \\to \\quad \\mathbf{x^3}"
+      }
+    },
+    {
+      "id": "mate-algebra-fracciones-010",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Error Común",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Es correcto decir que $\\frac{x+5}{5}$ es igual a $x$?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "No",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Sí",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "A veces",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Depende de x",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "¡NO! El + atrapa al 5.\nNo es solo $x$.",
+        "formula": "\\frac{x+5}{5} = \\frac{x}{5} + \\frac{5}{5} = \\frac{x}{5} + 1"
+      }
+    },
+    {
+      "id": "mate-algebra-fracciones-r-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Simplificación de Fracciones",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Simplifica la fracción monomia: (15x³y²) / (5xy)",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "3x²y",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "3xy",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "10x²y",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "3x³y",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Dividimos coeficientes: 15/5 = 3. Restamos exponentes de letras iguales: x³⁻¹ = x²; y²⁻¹ = y. Resultado: 3x²y."
+      }
+    },
+    {
+      "id": "mate-algebra-fracciones-r-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Simplificación (Factorización)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Simplifica la fracción algebraica: (x² - 9) / (x + 3)",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "x - 3",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "x + 3",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "x - 9",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "1 / (x - 3)",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Factorizamos el numerador (diferencia de cuadrados): (x+3)(x-3). Cancelamos el (x+3) de arriba con el de abajo. Queda x - 3."
+      }
+    },
+    {
+      "id": "mate-algebra-fracciones-r-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Simplificación (Factorización)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Reduce la expresión: (x² + 2x + 1) / (x + 1)",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "x + 1",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "x - 1",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "x² + 1",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "1",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "El numerador es un Trinomio Cuadrado Perfecto: (x+1)². Al dividir (x+1)² entre (x+1), nos queda x + 1."
+      }
+    },
+    {
+      "id": "mate-algebra-fracciones-r-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Multiplicación de Fracciones",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Multiplica: (2/x) · (x²/4)",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "x/2",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "2x",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "x²/2",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "x",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Multiplicamos directo: (2 · x²) / (x · 4) = 2x² / 4x. Simplificamos números (2/4 = 1/2) y letras (x²/x = x). Resultado x/2."
+      }
+    },
+    {
+      "id": "mate-algebra-fracciones-r-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "División de Fracciones",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Divide: (3x/2) ÷ (x/4)",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "6",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "6x",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "3/2",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "3x²/8",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Multiplicamos cruzado (o invertimos la segunda): (3x · 4) / (2 · x) = 12x / 2x. Las 'x' se cancelan. 12/2 = 6."
+      }
+    },
+    {
+      "id": "mate-algebra-fracciones-r-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Suma (Mismo Denominador)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Suma: (3x / 5) + (2x / 5)",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "x",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "5x",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "x / 5",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "x² / 5",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Como el denominador es igual, se mantiene (5). Sumamos numeradores: 3x + 2x = 5x. Queda 5x/5, que simplificado es x."
+      }
+    },
+    {
+      "id": "mate-algebra-fracciones-r-007",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Suma (Diferente Denominador)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve: (1/x) + (1/y)",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "(x + y) / xy",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "2 / (x+y)",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "xy / (x+y)",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "1 / xy",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "El Común Denominador es xy. Para la primera fracción: y(1). Para la segunda: x(1). Sumamos arriba: y + x. Resultado (x+y)/xy."
+      }
+    },
+    {
+      "id": "mate-algebra-fracciones-r-008",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Resta de Fracciones",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resta: (x + 1)/(x - 1) - 1",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "2 / (x - 1)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "x / (x - 1)",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "1 / (x - 1)",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "2",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "El entero 1 se convierte en (x-1)/(x-1). La resta es: [(x + 1) - (x - 1)] / (x - 1). Cuidado con el signo: x + 1 - x + 1 = 2. Resultado: 2/(x-1)."
+      }
+    },
+    {
+      "id": "mate-algebra-fracciones-r-009",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Radicales con Letras",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Simplifica la raíz cuadrada: √(36x⁴)",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "6x²",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "6x",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "18x²",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "6x⁴",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Raíz de 36 es 6. Para la letra, el exponente se divide entre el índice de la raíz (4 ÷ 2 = 2). Resultado 6x²."
+      }
+    },
+    {
+      "id": "mate-algebra-fracciones-r-010",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Exponentes Fraccionarios",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cómo se escribe ∛(x⁶y³) como potencia simplificada?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "x²y",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "x³y",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "xy²",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "xy",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Dividimos exponentes entre 3: x^(6/3) = x². y^(3/3) = y¹. Resultado x²y."
+      }
+    },
+    {
+      "id": "mate-algebra-fracciones-r-011",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Racionalización",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Elimina la raíz del denominador: 1 / √x",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "√x / x",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "x / √x",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "x",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "√x",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Multiplicamos arriba y abajo por √x. Arriba: 1·√x = √x. Abajo: √x·√x = x. Resultado: √x / x."
+      }
+    },
+    {
+      "id": "mate-algebra-fracciones-r-012",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Operaciones con Radicales",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Multiplica: (√x)(√x³)",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "x²",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "x",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "√x⁴",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "x³",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Dentro de la raíz se suman exponentes: x¹ · x³ = x⁴. La raíz cuadrada de x⁴ es x²."
+      }
+    },
+    {
+      "id": "mate-algebra-fracciones-r-013",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Simplificación de Radicales (Numérico)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Simplifica la raíz cuadrada de 12 (√12) extrayendo factores.",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "2√3",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "3√2",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "4√3",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "6",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Descomponemos 12 en factores donde uno tenga raíz exacta: 4 × 3. La raíz de 4 es 2 y sale fuera. El 3 se queda adentro. Resultado 2√3."
+      }
+    },
+    {
+      "id": "mate-algebra-fracciones-r-014",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Suma de Radicales Semejantes",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve la suma: √8 + √18",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "5√2",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "√26",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "2√13",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "7√2",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Simplificamos primero: √8 = √(4·2) = 2√2. √18 = √(9·2) = 3√2. Ahora sumamos peras con peras: 2√2 + 3√2 = 5√2."
+      }
+    }
+  ]
+}

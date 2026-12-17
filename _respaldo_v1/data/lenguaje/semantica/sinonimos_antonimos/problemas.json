@@ -1,0 +1,72 @@
+[
+  {
+    "id": "sem-sin-01",
+    "nivel": "básico",
+    "tema": "Sinónimos Contextuales",
+    "pregunta": "En la frase 'El alumno **cobró** conciencia de sus actos', ¿cuál es el mejor sinónimo para la palabra resaltada?",
+    "opciones": [
+      "Recibió (dinero)",
+      "Adquirió (tomó)",
+      "Ejecutó (realizó)",
+      "Reclamó (pidió)"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><b>El contexto manda:</b><br>Aquí no hablamos de dinero.<br>'Cobrar conciencia' es una frase hecha que significa <b>tomar</b> o <b>adquirir</b> conocimiento de algo.<br>Por tanto, la respuesta es <b style='color:#2ECC71;'>Adquirió</b>.</div>"
+  },
+  {
+    "id": "sem-sin-02",
+    "nivel": "básico",
+    "tema": "Antónimos Recíprocos",
+    "pregunta": "¿Qué tipo de relación existe entre las palabras 'Comprar' y 'Vender'?",
+    "opciones": [
+      "Sinónimos Parciales",
+      "Antónimos Graduales (hay intermedios)",
+      "Antónimos Recíprocos (uno implica al otro)",
+      "Antónimos Complementarios (se excluyen)"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-practice'><b>El Tango de a dos:</b><br>No puedes comprar si nadie vende, y viceversa.<br>Cuando la existencia de uno exige la existencia del otro, son <b>Antónimos Recíprocos</b> (como Padre/Hijo).</div>"
+  },
+  {
+    "id": "sem-sin-03",
+    "nivel": "intermedio",
+    "tema": "Vocabulario Académico",
+    "pregunta": "¿Cuál es el antónimo de la palabra **'Efímero'**?",
+    "opciones": [
+      "Fugaz",
+      "Duradero",
+      "Extraño",
+      "Diario"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><b>Definición precisa:</b><br>$\\bullet$ <b>Efímero:</b> Que dura muy poco tiempo (Pasajero).<br>$\\bullet$ Antónimo: Algo que permanece en el tiempo = <b style='color:#E74C3C;'>Duradero</b> (o Eterno).<br>(Nota: 'Fugaz' sería su sinónimo, ¡cuidado!).</div>"
+  },
+  {
+    "id": "sem-sin-04",
+    "nivel": "intermedio",
+    "tema": "Sinónimo Parcial vs Total",
+    "pregunta": "Identifica la opción donde el sinónimo propuesto NO encaja en el contexto:",
+    "opciones": [
+      "Se quebró el vaso / Se rompió el vaso.",
+      "Tiene el pelo rubio / Tiene el cabello rubio.",
+      "Es un hombre pesado / Es un hombre indigesto.",
+      "Tomó el autobús / Agarró el autobús."
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-practice'><b>El error de contexto:</b><br>'Pesado' e 'Indigesto' son sinónimos solo hablando de comida.<br>Pero referidos a una persona (carácter molesto), no decimos que alguien es 'indigesto'. Aquí el sinónimo parcial falla.</div>"
+  },
+  {
+    "id": "sem-sin-05",
+    "nivel": "avanzado",
+    "tema": "Antónimos Complementarios",
+    "pregunta": "¿Cuál par de palabras representa un antónimo complementario (si eres uno, no puedes ser el otro)?",
+    "opciones": [
+      "Frío / Caliente",
+      "Sano / Enfermo",
+      "Alto / Bajo",
+      "Luz / Oscuridad"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><b>Sin punto medio:</b><br>$\\bullet$ Frío/Caliente: Hay tibio (Gradual).<br>$\\bullet$ Alto/Bajo: Hay estatura media (Gradual).<br>$\\bullet$ <b>Sano/Enfermo:</b> Clínicamente, o tienes salud o tienes enfermedad. Se consideran excluyentes en lógica binaria (aunque en la vida real se discuta, en gramática suelen usarse como ejemplo de exclusión).<br><i>(Nota: Vivo/Muerto es el ejemplo más puro de esto).</i></div>"
+  }
+]

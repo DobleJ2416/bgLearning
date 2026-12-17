@@ -1,0 +1,241 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "leng-literatura-figuras-retoricas",
+  "preguntas": [
+    {
+      "id": "leng-literatura-figuras-retoricas-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Símil (Comparación)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Identifica la figura retórica en la siguiente frase:\n\n\"Sus cabellos eran blancos **como** la nieve.\"",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Metáfora",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Símil",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Hipérbaton",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Prosopopeya",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "👀 Pista: El nexo \"Como\"\nAunque se parece a la metáfora, aquí hay una palabra clave: **\"como\"**.\nSiempre que veas un nexo comparativo explícito (como, cual, parece, tal), se trata de un **Símil** o Comparación."
+      }
+    },
+    {
+      "id": "leng-literatura-figuras-retoricas-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Hipérbole",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué figura literaria se usa para exagerar la realidad, como en la frase: \"Te he dicho mil millones de veces que no hagas eso\"?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Antítesis",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Hipérbole",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Metáfora",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Símil",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "😱 Pista: Drama Total\nEs físicamente imposible decir algo \"mil millones\" de veces.\nEsta deformación exagerada de la realidad (aumentar o disminuir algo desproporcionadamente) se llama **Hipérbole**."
+      }
+    },
+    {
+      "id": "leng-literatura-figuras-retoricas-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Prosopopeya (Personificación)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Lee el verso: \"La luna nos miraba tristemente desde el cielo\". ¿Qué figura retórica predomina?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Hipérbaton",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Prosopopeya",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Símil",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Oxímoron",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "🧸 Pista: Humanización\nLa luna es un objeto inanimado; no puede \"mirar\" ni estar \"triste\".\nAtribuir cualidades humanas (sentimientos, acciones) a cosas o animales es una **Prosopopeya** (o Personificación)."
+      }
+    },
+    {
+      "id": "leng-literatura-figuras-retoricas-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Metáfora Pura",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "En la frase: \"Las perlas de tu boca\", ¿a qué figura retórica corresponde y qué significan las \"perlas\"?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Símil (significa labios)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Metáfora (significa dientes)",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Hipérbole (significa lengua)",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Hipérbaton (significa sonrisa)",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "🌹 Pista: Sustitución Directa\nNo dice \"tus dientes son como perlas\" (eso sería Símil).\nDice directamente \"Las perlas\". Ha sustituido la palabra real por la figurada. Esto es una **Metáfora** pura."
+      }
+    },
+    {
+      "id": "leng-literatura-figuras-retoricas-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Hipérbaton",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Identifica la figura en el verso de Bécquer: \"Del salón en el ángulo oscuro...\"",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Metáfora",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Hipérbaton",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Antítesis",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Símil",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "👽 Pista: Desorden Gramatical\nEl orden lógico sería: \"En el ángulo oscuro del salón\".\nAl invertir el orden sujeto-verbo-predicado para darle elegancia o rima, estamos ante un **Hipérbaton** (muy común en poesía clásica)."
+      }
+    }
+  ]
+}

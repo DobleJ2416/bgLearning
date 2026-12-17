@@ -1,0 +1,227 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "soci-filosofia-intro-filosofia",
+    "materia": "Ciencias Sociales",
+    "bloque": "Filosofía y Humanidades",
+    "tema": "Origen, Ramas y Pensadores Griegos",
+    "niveles": [
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": [
+      "filosofia",
+      "mito-y-logos",
+      "presocraticos",
+      "ramas-filosofia",
+      "socrates-platon-aristoteles"
+    ]
+  },
+  "secciones": [
+    {
+      "id": "el-origen-del-mito-al-logos",
+      "titulo": "El Origen: Del Mito al Logos y los Presocráticos",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La palabra **Filosofía** proviene del griego 'philos' (amor o amistad) y 'sophia' (sabiduría), es decir, **amor por la sabiduría**. La tradición atribuye el término a Pitágoras, quien afirmaba no poseer la sabiduría absoluta, sino ser un buscador constante de ella. Nació en la Antigua Grecia en el siglo VI a.C. con el llamado **paso del Mito al Logos**."
+        },
+        {
+          "tipo": "comparacion",
+          "titulo": "Mito vs. Logos",
+          "items": [
+            {
+              "titulo": "🌩️ Mito (Relato sobrenatural)",
+              "descripcion": "Explica el mundo mediante dioses, leyendas y fuerzas arbitrarias que se aceptan por tradición sin admitir crítica.",
+              "ejemplo": "Afirmar que un terremoto ocurre por la ira de Poseidón.",
+              "tono": "alerta"
+            },
+            {
+              "titulo": "🧠 Logos (Razón y argumento)",
+              "descripcion": "Explica la realidad buscando **causas naturales**, leyes regulares y argumentos racionales abiertos a la discusión y la crítica.",
+              "ejemplo": "Explicar la lluvia por el ciclo del agua o buscar principios físicos del cosmos.",
+              "tono": "exito"
+            }
+          ]
+        },
+        {
+          "tipo": "destacado",
+          "variante": "definicion",
+          "titulo": "Los Presocráticos y la búsqueda del Arché",
+          "texto": "Los primeros filósofos griegos (presocráticos) investigaron la naturaleza ('physis') para descubrir el **arché** (o arjé): el principio u origen fundamental del que proviene todo el universo. **Tales de Mileto** —considerado el primer filósofo— propuso el agua; otros pensadores propusieron el aire, el fuego o los átomos."
+        },
+        {
+          "tipo": "comparacion",
+          "titulo": "El gran debate presocrático: Cambio vs. Permanencia",
+          "items": [
+            {
+              "titulo": "🔥 Heráclito de Éfeso (Devenir constante)",
+              "descripcion": "Sostuvo que toda la realidad está en flujo y transformación continua, regida por una tensión de opuestos.",
+              "ejemplo": "Su metáfora clásica: 'Nadie se baña dos veces en el mismo río'.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "🪨 Parménides de Elea (Ser inmutable)",
+              "descripcion": "Defendió que el cambio es una ilusión de los sentidos y que el verdadero **Ser** es único, eterno e inmutable ('el ser es y el no ser no es').",
+              "ejemplo": "Inauguró la reflexión ontológica basada en la razón pura.",
+              "tono": "definicion"
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "**Filosofía** significa etimológicamente **amor por la sabiduría** ('philos' + 'sophia').",
+        "El **paso del Mito al Logos** sustituyó las explicaciones míticas incuestionables por causas naturales y argumentos racionales.",
+        "Los presocráticos buscaron el **arché** (principio originario de la naturaleza) y debatieron entre el cambio continuo (**Heráclito**) y el Ser inmutable (**Parménides**)."
+      ]
+    },
+    {
+      "id": "las-ramas-de-la-filosofia-el-mapa",
+      "titulo": "Las Ramas de la Filosofía (El Mapa)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Debido a que la filosofía interroga los fundamentos de la realidad, el conocimiento, la conducta humana y el arte, se organiza en ramas especializadas según el tipo de pregunta que aborda:"
+        },
+        {
+          "tipo": "tabla",
+          "titulo": "Principales disciplinas filosóficas",
+          "columnas": [
+            "Rama",
+            "Objeto de estudio",
+            "Pregunta típica"
+          ],
+          "filas": [
+            [
+              "**Ontología** (Metafísica)",
+              "El **ser** y la realidad en cuanto existen",
+              "¿Qué es real y qué distingue a lo que existe?"
+            ],
+            [
+              "**Epistemología**",
+              "El origen, límites y validez del **conocimiento** y la ciencia",
+              "¿Cómo sabemos que una teoría científica es verdadera o solo un modelo útil?"
+            ],
+            [
+              "**Ética**",
+              "El **bien y el mal**, la virtud y los principios de la acción moral",
+              "¿Qué hace que una conducta sea correcta o justa?"
+            ],
+            [
+              "**Estética**",
+              "La **belleza**, la sensibilidad y el valor de las obras de arte",
+              "¿Qué criterios definen una experiencia estética?"
+            ],
+            [
+              "**Lógica**",
+              "Las leyes y estructura del **razonamiento válido**",
+              "¿Esta conclusión se deduce correctamente de las premisas?"
+            ]
+          ]
+        },
+        {
+          "tipo": "destacado",
+          "variante": "truco",
+          "titulo": "Claves rápidas de raíz griega para el examen",
+          "texto": "• **Ontología** ('ontos' = ser) → estudia la existencia y la realidad.\n• **Epistemología** ('episteme' = conocimiento riguroso) → diferencia el saber fundado de la mera opinión y analiza la validez de las teorías científicas.\n• **Estética** ('aisthesis' = percepción sensible) → reflexiona sobre la belleza y el arte."
+        }
+      ],
+      "puntosClave": [
+        "La **Ontología** estudia el ser y lo que existe; la **Epistemología** analiza el origen, límites y validez del conocimiento científico.",
+        "La **Ética** examina el bien y el mal en la conducta humana; la **Estética** reflexiona sobre la belleza y el arte.",
+        "La **Lógica** establece las reglas formales para distinguir argumentos válidos de inválidos."
+      ]
+    },
+    {
+      "id": "los-tres-grandes-s-p-a",
+      "titulo": "Los Tres Grandes: Sócrates, Platón y Aristóteles",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La filosofía clásica ateniense se consolidó a través de una cadena directa de maestro y discípulo: **Sócrates** enseñó a **Platón**, y **Platón** formó a **Aristóteles**. Sus ideas son la columna vertebral del pensamiento occidental."
+        },
+        {
+          "tipo": "pasos",
+          "titulo": "Línea clásica del pensamiento griego (S.P.A.)",
+          "lista": [
+            {
+              "titulo": "1. Sócrates (Mayéutica y humildad intelectual)",
+              "detalle": "No dejó obra escrita; su enseñanza fue oral en las plazas de Atenas. Creó la **mayéutica**, método dialógico basado en preguntas sucesivas para cuestionar prejuicios y ayudar al interlocutor a 'dar a luz' la verdad. Su frase 'Yo solo sé que no sé nada' expresa que reconocer la propia ignorancia es el punto de partida indispensable para buscar el saber.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "2. Platón (Idealismo y La Academia)",
+              "detalle": "Discípulo de Sócrates y fundador de **La Academia**. Propuso la **Teoría de las Ideas** (dualismo de mundos): el **Mundo Sensible**, percibido por los sentidos, es cambiante e imperfecto, mientras que la verdadera realidad habita en el **Mundo de las Ideas (Inteligible)**, eterno y accesible solo por la razón. Ilustró esta postura en la **Alegoría de la Caverna**.",
+              "tono": "definicion"
+            },
+            {
+              "titulo": "3. Aristóteles (Realismo y El Liceo)",
+              "detalle": "Alumno de Platón y fundador de **El Liceo**. Rechazó separar la realidad en dos mundos: mediante su **hilemorfismo** sostuvo que la forma (esencia) existe unida a la materia en los objetos concretos de este mismo mundo. Afirmó que el conocimiento inicia por los sentidos y culmina en la razón, y sistematizó la Lógica y la Biología.",
+              "tono": "exito"
+            }
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "titulo": "Contraste clave: Idealismo de Platón vs. Realismo de Aristóteles",
+          "columnas": [
+            "Aspecto",
+            "Platón (Idealismo)",
+            "Aristóteles (Realismo)"
+          ],
+          "filas": [
+            [
+              "**Escuela fundada**",
+              "**La Academia**",
+              "**El Liceo**"
+            ],
+            [
+              "**¿Dónde está la esencia?**",
+              "Separada en el **Mundo de las Ideas (Inteligible)**",
+              "Unida a la materia en este mismo mundo (**hilemorfismo**)"
+            ],
+            [
+              "**Vía del conocimiento**",
+              "Desconfía de los sentidos ('sombras'); privilegia la razón pura",
+              "Inicia en la observación sensible y abstrae conceptos con la razón"
+            ]
+          ]
+        }
+      ],
+      "puntosClave": [
+        "**Sócrates** utilizó la **mayéutica** (preguntas críticas) y defendió el reconocimiento de la propia ignorancia como inicio del conocimiento.",
+        "**Platón** fundó **La Academia** y formuló la **Teoría de las Ideas** (Alegoría de la Caverna: Mundo Sensible vs. Mundo Inteligible).",
+        "**Aristóteles** fundó **El Liceo** y defendió el **realismo (hilemorfismo)**: la esencia no está en un mundo aparte, sino unida a la materia en el mundo físico."
+      ]
+    }
+  ]
+}

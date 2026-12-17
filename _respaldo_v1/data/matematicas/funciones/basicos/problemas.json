@@ -1,0 +1,128 @@
+[
+  {
+    "id": "func-151-01",
+    "nivel": "básico",
+    "tema": "Definición de Función",
+    "pregunta": "¿Cuál es la regla de oro para que una relación sea considerada una FUNCIÓN?",
+    "opciones": [
+      "A cada valor de $x$ le corresponde UNO y solo un valor de $y$",
+      "A cada valor de $x$ le tocan dos valores de $y$",
+      "La gráfica debe pasar por el origen",
+      "Debe ser una línea recta"
+    ],
+    "correcta": 0,
+    "explicacion": "Una función es como una máquina fiel: si metes un ingrediente ($\\mathbf{\\textcolor{#4A90E2}{x}}$), siempre debe salir el mismo resultado ($\\mathbf{\\textcolor{#E74C3C}{y}}$). Si metes 1 y a veces sale 2 y a veces 5, <b>NO</b> es función."
+  },
+  {
+    "id": "func-151-02",
+    "nivel": "básico",
+    "tema": "Prueba de la Línea Vertical",
+    "pregunta": "Visualmente en una gráfica, ¿cómo sabes si NO es una función?",
+    "opciones": [
+      "Si trazas una línea vertical y corta a la gráfica en más de un punto",
+      "Si trazas una línea horizontal y corta dos veces",
+      "Si la gráfica es continua",
+      "Si la gráfica toca el eje X"
+    ],
+    "correcta": 0,
+    "explicacion": "Si una línea vertical toca dos veces, significa que para una misma entrada $\\mathbf{\\textcolor{#4A90E2}{x}}$ hay dos alturas $\\mathbf{\\textcolor{#E74C3C}{y}}$ distintas. Eso rompe la regla."
+  },
+  {
+    "id": "func-151-03",
+    "nivel": "básico",
+    "tema": "Variables Dependiente/Independiente",
+    "pregunta": "En la expresión $y = f(x)$, ¿cuál es la variable dependiente?",
+    "opciones": [
+      "$y$",
+      "$x$",
+      "$f$",
+      "Ninguna"
+    ],
+    "correcta": 0,
+    "explicacion": "La $\\mathbf{\\textcolor{#E74C3C}{y}}$ <b>DEPENDE</b> de lo que valga la $\\mathbf{\\textcolor{#4A90E2}{x}}$. Por eso $\\mathbf{\\textcolor{#E74C3C}{y}}$ es la dependiente (Resultado) y $\\mathbf{\\textcolor{#4A90E2}{x}}$ la independiente (Tú la eliges)."
+  },
+  {
+    "id": "func-152-01",
+    "nivel": "intermedio",
+    "tema": "Evaluación Numérica",
+    "pregunta": "Si $f(x) = x^2 - 3x + 1$, ¿cuánto vale $f(-2)$?",
+    "opciones": [
+      "11",
+      "3",
+      "-1",
+      "5"
+    ],
+    "correcta": 0,
+    "explicacion": "Sustituimos la entrada azul: $$ (\\mathbf{\\textcolor{#4A90E2}{-2}})^2 - 3(\\mathbf{\\textcolor{#4A90E2}{-2}}) + 1 $$ Operando: $4 + 6 + 1 = \\mathbf{\\textcolor{#2ECC71}{11}}$."
+  },
+  {
+    "id": "func-152-02",
+    "nivel": "avanzado",
+    "tema": "Funciones a Trozos",
+    "pregunta": "Dada la función $f(x) = \\{ 2x \\text{ si } x < 0; \\; x^2 \\text{ si } x \\geq 0 \\}$. ¿Cuánto vale $f(3)$?",
+    "opciones": [
+      "9",
+      "6",
+      "3",
+      "0"
+    ],
+    "correcta": 0,
+    "explicacion": "Miramos la condición: ¿La entrada $\\mathbf{\\textcolor{#4A90E2}{3}}$ es menor que 0 o mayor/igual? Es mayor. Usamos la regla de abajo ($x^2$): $$ (\\mathbf{\\textcolor{#4A90E2}{3}})^2 = \\mathbf{\\textcolor{#2ECC71}{9}} $$"
+  },
+  {
+    "id": "func-01",
+    "nivel": "básico",
+    "tema": "Ejemplo Cotidiano",
+    "pregunta": "¿Cuál de las siguientes situaciones describe una Función?",
+    "opciones": [
+      "A cada persona le corresponde una fecha de nacimiento",
+      "A cada fecha de nacimiento le corresponde una persona",
+      "A cada número le corresponden dos cuadrados",
+      "A un control remoto le corresponden todas las TV"
+    ],
+    "correcta": 0,
+    "explicacion": "Una persona solo puede nacer un día (1 entrada $\\to$ 1 salida). Al revés no funciona: en una fecha (1 entrada) nacen muchas personas (muchas salidas)."
+  },
+  {
+    "id": "func-04",
+    "nivel": "avanzado",
+    "tema": "Evaluación Algebraica",
+    "pregunta": "Dada $f(x) = 3x + 1$, encuentra $f(x+h)$.",
+    "opciones": [
+      "$3x + 3h + 1$",
+      "$3x + h + 1$",
+      "$3x + 1 + h$",
+      "$3(x+h)$"
+    ],
+    "correcta": 0,
+    "explicacion": "Sustituimos la $\\mathbf{\\textcolor{#4A90E2}{x}}$ original por todo el paquete $\\mathbf{\\textcolor{#4A90E2}{(x+h)}}$: $$ 3(\\mathbf{\\textcolor{#4A90E2}{x+h}}) + 1 $$ Distribuimos: $3x + 3h + 1$."
+  },
+  {
+    "id": "func-05",
+    "nivel": "intermedio",
+    "tema": "Variable Dependiente (Contexto)",
+    "pregunta": "En la ecuación de costo $C(k) = 50k + 100$, donde $k$ son kilos vendidos, ¿cuál es la variable dependiente?",
+    "opciones": [
+      "El costo $C$",
+      "Los kilos $k$",
+      "El 50",
+      "El 100"
+    ],
+    "correcta": 0,
+    "explicacion": "El Costo $\\mathbf{\\textcolor{#E74C3C}{C}}$ <b>depende</b> de cuántos kilos vendas ($\\mathbf{\\textcolor{#4A90E2}{k}}$). Por lo tanto $\\mathbf{\\textcolor{#E74C3C}{C}}$ es la dependiente."
+  },
+  {
+    "id": "func-07",
+    "nivel": "avanzado",
+    "tema": "Evaluación Anidada",
+    "pregunta": "Si $g(x) = x - 5$, calcula $g(g(10))$.",
+    "opciones": [
+      "0",
+      "5",
+      "-5",
+      "10"
+    ],
+    "correcta": 0,
+    "explicacion": "De adentro hacia afuera. Primero $g(10) = 10 - 5 = \\mathbf{\\textcolor{#4A90E2}{5}}$. Ahora ese resultado es la nueva entrada: $$ g(\\mathbf{\\textcolor{#4A90E2}{5}}) = 5 - 5 = \\mathbf{\\textcolor{#2ECC71}{0}} $$"
+  }
+]

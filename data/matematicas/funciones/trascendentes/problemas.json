@@ -1,0 +1,387 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "mate-funciones-trascendentes",
+  "preguntas": [
+    {
+      "id": "mate-funciones-trascendentes-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Conversión a Logaritmo",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cómo se escribe la expresión exponencial $\\mathbf{5}^{\\mathbf{3}} = \\mathbf{125}$ en forma logarítmica?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "\\log_5(125) = 3",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "\\log_3(125) = 5",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "\\log_{125}(5) = 3",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "\\log_5(3) = 125",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Mantenemos los colores: La Base (Naranja) baja, el Resultado (Azul) entra, y el Exponente (Rojo) sale:",
+        "formula": "\\log_{\\mathbf{5}}(\\mathbf{125}) = \\mathbf{3}"
+      }
+    },
+    {
+      "id": "mate-funciones-trascendentes-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Cálculo de Logaritmo",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Calcula el valor de $\\log_{\\mathbf{2}}(\\mathbf{32})$.",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "5",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "4",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "16",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "6",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "La pregunta oculta es: ¿$\\mathbf{2}$ elevado a qué potencia me da $\\mathbf{32}$?\nLa respuesta es $\\mathbf{5}$.",
+        "formula": "2 \\cdot 2 \\cdot 2 \\cdot 2 \\cdot 2 = 32 \\quad (\\text{5 veces})"
+      }
+    },
+    {
+      "id": "mate-funciones-trascendentes-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Logaritmo Natural",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál es la base del Logaritmo Natural ($\\ln$)?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "El número $e$ (Euler)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "10",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "2",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "1",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "El logaritmo natural $\\ln(x)$ es simplemente un apodo para el logaritmo que usa como base al famoso número irracional $\\mathbf{e \\approx 2.718}$."
+      }
+    },
+    {
+      "id": "mate-funciones-trascendentes-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Propiedad de la Potencia",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Simplifica la expresión: $\\log(x^{\\mathbf{3}})$.",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "3 \\log(x)",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "\\log(3x)",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "\\log(x) / 3",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "(\\log x)^3",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Tercera ley de logaritmos: El exponente se 'baja' del balcón y pasa a multiplicar al frente.",
+        "formula": "\\log(A^{\\mathbf{n}}) = \\mathbf{n} \\cdot \\log(A)"
+      }
+    },
+    {
+      "id": "mate-funciones-trascendentes-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Propiedad de la Suma",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿A qué equivale $\\log(\\mathbf{5}) + \\log(\\mathbf{2})$?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "\\log(10)",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "\\log(7)",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "\\log(2.5)",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "\\log(25)",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Primera ley: La suma de logaritmos se comprime multiplicando sus argumentos.",
+        "formula": "\\log(\\mathbf{5} \\cdot \\mathbf{2}) = \\log(\\mathbf{10})"
+      }
+    },
+    {
+      "id": "mate-funciones-trascendentes-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Logaritmo de 1",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuánto vale $\\log_b(1)$ para cualquier base?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "0",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "1",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "b",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "Infinito",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Piensa en exponentes: ¿A qué elevas cualquier base para que te dé 1? A la cero.",
+        "formula": "b^\\mathbf{0} = 1 \\to \\log_b(1) = \\mathbf{0}"
+      }
+    },
+    {
+      "id": "mate-funciones-trascendentes-007",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Dominio Logarítmico",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál es el dominio de $f(x) = \\log(x)$?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "$x > 0$ (Solo positivos)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Todos los reales",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "x \\geq 0",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "x \\neq 0",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "No existen logaritmos de números negativos ni de cero (¡Inténtalo en la calculadora!). El argumento debe ser estrictamente **Positivo** ($x > 0$)."
+      }
+    },
+    {
+      "id": "mate-funciones-trascendentes-008",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Identificación Visual",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Una función que crece lento al principio pero luego se dispara verticalmente es:",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Exponencial",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Logarítmica",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Lineal",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Constante",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Es la descripción clásica del crecimiento **Exponencial** (como un virus). La Logarítmica es lo opuesto: crece rápido al inicio y luego se frena mucho."
+      }
+    }
+  ]
+}

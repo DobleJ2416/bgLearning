@@ -1,0 +1,212 @@
+[
+  {
+    "id": "calc-174-01",
+    "nivel": "intermedio",
+    "tema": "Área entre Curvas (Concepto)",
+    "pregunta": "Para hallar el área entre $f(x)$ (arriba) y $g(x)$ (abajo), ¿qué integramos?",
+    "opciones": [
+      "$f(x) - g(x)$",
+      "$f(x) + g(x)$",
+      "$g(x) - f(x)$",
+      "$f(x) \\cdot g(x)$"
+    ],
+    "correcta": 0,
+    "explicacion": "Lógica de Construcción:<br>Siempre es <b>Techo MENOS Piso</b>.<br>$$ \\int [\\mathbf{\\textcolor{#E67E22}{f(x)}} - \\mathbf{\\textcolor{#4A90E2}{g(x)}}] \\, dx $$"
+  },
+  {
+    "id": "calc-174-02",
+    "nivel": "intermedio",
+    "tema": "Cálculo de Área",
+    "pregunta": "Calcula el área entre $y=x$ y $y=x^2$ en el intervalo $[0,1]$.",
+    "opciones": [
+      "$\\frac{1}{6}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{1}{3}$",
+      "$\\frac{1}{4}$"
+    ],
+    "correcta": 0,
+    "explicacion": "1. Plantea: $\\int_0^1 (x - x^2) dx$<br>2. Integra: $\\frac{x^2}{2} - \\frac{x^3}{3}$<br>3. Evalúa en 1: $\\frac{1}{2} - \\frac{1}{3} = \\mathbf{\\textcolor{#2ECC71}{\\frac{1}{6}}}$"
+  },
+  {
+    "id": "calc-174-03",
+    "nivel": "intermedio",
+    "tema": "Valor Promedio",
+    "pregunta": "¿Cuál es la fórmula del valor promedio de $f(x)$ en el intervalo $[a,b]$?",
+    "opciones": [
+      "$\\frac{1}{b-a} \\int_{a}^{b} f(x) \\, dx$",
+      "$\\int_{a}^{b} f(x) \\, dx$",
+      "$(b-a) \\int_{a}^{b} f(x) \\, dx$",
+      "$f(b) - f(a)$"
+    ],
+    "correcta": 0,
+    "explicacion": "Es como aplanar una montaña para ver qué altura tendría si fuera plana.<br>Calculas el Área Total ($\\int$) y la divides por el ancho ($\\mathbf{\\textcolor{#E74C3C}{b-a}}$)."
+  },
+  {
+    "id": "calc-174-04",
+    "nivel": "avanzado",
+    "tema": "Volumen: Método de Discos",
+    "pregunta": "Al girar $f(x)$ alrededor del eje X, el volumen es $\\int A(x) dx$. ¿Qué fórmula tiene el Área $A(x)$?",
+    "opciones": [
+      "$\\pi [f(x)]^2$",
+      "$2\\pi x f(x)$",
+      "$[f(x)]^2$",
+      "$\\pi f(x)$"
+    ],
+    "correcta": 0,
+    "explicacion": "Cada rebanada es un círculo.<br>El área de un círculo es $\\pi r^2$, donde el radio es la altura de la función $f(x)$.<br>$$ A(x) = \\mathbf{\\textcolor{#E74C3C}{\\pi}} [\\mathbf{\\textcolor{#4A90E2}{f(x)}}]^2 $$"
+  },
+  {
+    "id": "calc-174-05",
+    "nivel": "avanzado",
+    "tema": "Volumen: Arandelas",
+    "pregunta": "¿Cuándo usamos el método de arandelas (washers)?",
+    "opciones": [
+      "Cuando hay un hueco entre la región giratoria y el eje",
+      "Cuando rotamos en el eje Y",
+      "Cuando la función es negativa",
+      "Siempre"
+    ],
+    "correcta": 0,
+    "explicacion": "Si el sólido tiene un agujero en medio (como una dona o un rollo de papel), restamos el hueco:<br>$$ \\pi (R_{\\text{ext}}^2 - r_{\\text{int}}^2) $$"
+  },
+  {
+    "id": "calc-174-10",
+    "nivel": "avanzado",
+    "tema": "Cálculo de Volumen",
+    "pregunta": "Calcula el volumen generado por $y=x$ al girar sobre eje X de $0$ a $1$.",
+    "opciones": [
+      "$\\frac{\\pi}{3}$",
+      "$\\frac{\\pi}{2}$",
+      "$\\pi$",
+      "$\\frac{1}{3}$"
+    ],
+    "correcta": 0,
+    "explicacion": "Integral de $\\pi (radio)^2$:<br>$$ \\pi \\int_0^1 x^2 dx = \\pi [\\frac{x^3}{3}]_0^1 = \\mathbf{\\textcolor{#2ECC71}{\\frac{\\pi}{3}}} $$"
+  },
+  {
+    "id": "calc-174-06",
+    "nivel": "avanzado",
+    "tema": "Longitud de Arco",
+    "pregunta": "¿Qué integral calcula la longitud de una curva $f(x)$?",
+    "opciones": [
+      "$\\int \\sqrt{1 + [f'(x)]^2} \\, dx$",
+      "$\\int \\sqrt{1 + f(x)} \\, dx$",
+      "$\\int (1 + f'(x)) \\, dx$",
+      "$\\int [f'(x)]^2 \\, dx$"
+    ],
+    "correcta": 0,
+    "explicacion": "Viene del Teorema de Pitágoras infinitesimal ($ds^2 = dx^2 + dy^2$).<br>La raíz cuadrada representa la hipotenusa de cada pasito."
+  },
+  {
+    "id": "calc-174-07",
+    "nivel": "avanzado",
+    "tema": "Física: Trabajo",
+    "pregunta": "Para estirar un resorte que sigue la Ley de Hooke ($F=kx$), el trabajo $W$ es:",
+    "opciones": [
+      "$\\int kx \\, dx$",
+      "$kx$",
+      "$\\int k \\, dx$",
+      "$kx^2$"
+    ],
+    "correcta": 0,
+    "explicacion": "El Trabajo es la integral de la Fuerza.<br>$$ W = \\int \\mathbf{\\textcolor{#E67E22}{kx}} \\, dx = \\mathbf{\\textcolor{#2ECC71}{\\frac{1}{2}kx^2}} $$"
+  },
+  {
+    "id": "calc-174-08",
+    "nivel": "intermedio",
+    "tema": "Cinemática: Posición",
+    "pregunta": "Si integras la función de velocidad $v(t)$, ¿qué obtienes físicamente?",
+    "opciones": [
+      "El cambio de posición (Desplazamiento)",
+      "La aceleración",
+      "La rapidez promedio",
+      "El tiempo transcurrido"
+    ],
+    "correcta": 0,
+    "explicacion": "La integral es una acumuladora.<br>Acumular velocidad a lo largo del tiempo nos da la distancia neta que nos hemos movido ($s(t)$)."
+  },
+  {
+    "id": "calc-174-09",
+    "nivel": "intermedio",
+    "tema": "Cinemática: Distancia Total",
+    "pregunta": "Para hallar la distancia TOTAL recorrida (contando retrocesos), integramos:",
+    "opciones": [
+      "$|v(t)|$ (Rapidez / Valor Absoluto)",
+      "$v(t)$ (Velocidad simple)",
+      "$a(t)$ (Aceleración)",
+      "$s(t)$ (Posición)"
+    ],
+    "correcta": 0,
+    "explicacion": "Si integras $v(t)$, los retrocesos restan. Para medir cuánto caminaste en total (el odómetro), debes hacer positiva la velocidad usando <b>Valor Absoluto</b>."
+  },
+  {
+    "id": "calc-174-11",
+    "nivel": "avanzado",
+    "tema": "Crecimiento Poblacional",
+    "pregunta": "Si $\\frac{dP}{dt} = kP$ (tasa proporcional al tamaño), ¿cuál es la solución general?",
+    "opciones": [
+      "$P(t) = P_0 e^{kt}$",
+      "$P(t) = kt + P_0$",
+      "$P(t) = \\ln(kt)$",
+      "$P(t) = P_0 k^t$"
+    ],
+    "correcta": 0,
+    "explicacion": "Es la ecuación diferencial clásica de crecimiento exponencial.<br>$\\mathbf{\\textcolor{#4A90E2}{P_0}}$ es la población inicial y $\\mathbf{\\textcolor{#E67E22}{e^{kt}}}$ es el factor de crecimiento."
+  },
+  {
+    "id": "calc-174-12",
+    "nivel": "avanzado",
+    "tema": "Centro de Masa",
+    "pregunta": "El Momento respecto al eje Y ($M_y$) se calcula integrando:",
+    "opciones": [
+      "$x \\cdot f(x)$",
+      "$f(x)$",
+      "$y \\cdot f(x)$",
+      "$x^2$"
+    ],
+    "correcta": 0,
+    "explicacion": "Analogía de la Palanca:<br>Es la 'masa' (altura $f(x)$) multiplicada por su 'brazo de palanca' (distancia $\\mathbf{\\textcolor{#E67E22}{x}}$ al eje)."
+  },
+  {
+    "id": "calc-174-13",
+    "nivel": "avanzado",
+    "tema": "Economía: Excedente",
+    "pregunta": "El Excedente del Consumidor es el área atrapada entre la curva de demanda y:",
+    "opciones": [
+      "El precio de equilibrio (Recta horizontal)",
+      "El eje X",
+      "La curva de oferta",
+      "El eje Y"
+    ],
+    "correcta": 0,
+    "explicacion": "Representa el dinero que los consumidores 'ahorraron' porque estaban dispuestos a pagar más que el precio real."
+  },
+  {
+    "id": "calc-174-14",
+    "nivel": "intermedio",
+    "tema": "Valor Promedio (Seno)",
+    "pregunta": "Calcula el valor promedio de $\\sin(x)$ en el intervalo $[0, \\pi]$.",
+    "opciones": [
+      "$\\frac{2}{\\pi}$",
+      "$0$",
+      "$\\frac{1}{\\pi}$",
+      "$2$"
+    ],
+    "correcta": 0,
+    "explicacion": "1. Integral: $\\int_0^\\pi \\sin(x) = -\\cos(\\pi) - (-\\cos(0)) = 1+1 = 2$<br>2. Dividir por ancho: $\\frac{\\text{Integral}}{\\pi - 0} = \\mathbf{\\textcolor{#2ECC71}{\\frac{2}{\\pi}}}$"
+  },
+  {
+    "id": "calc-174-15",
+    "nivel": "avanzado",
+    "tema": "Ley de Torricelli",
+    "pregunta": "Físicamente, el tiempo para vaciar un tanque depende de una integral que involucra:",
+    "opciones": [
+      "El área transversal dividida por $\\sqrt{h}$",
+      "La altura al cuadrado ($h^2$)",
+      "El volumen total solamente",
+      "La densidad del líquido"
+    ],
+    "correcta": 0,
+    "explicacion": "La velocidad de salida disminuye conforme baja el nivel ($v = \\sqrt{2gh}$), por eso integramos con $\\sqrt{h}$ en el denominador."
+  }
+]

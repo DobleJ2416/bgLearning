@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "bloque": "Probabilidad y Estadística",
+    "tema": "Técnicas de Conteo (Paso a Paso)"
+  },
+  "contenido": [
+    {
+      "titulo": "1.1.1 Principio Multiplicativo: Teoría",
+      "texto": "La base de todo. Si un evento A tiene $m$ opciones y el B tiene $n$ opciones, el total es la multiplicación.",
+      "formula": "<div class='example-card is-theory'><b>Clave:</b><br>Ocurre uno <b>Y</b> luego el otro.<br>$$ Total = m \\times n \\times ... $$</div>"
+    },
+    {
+      "titulo": "1.1.2 Principio Multiplicativo: Práctica",
+      "texto": "Armar un outfit con: 3 pantalones, 2 camisas y 2 pares de zapatos.",
+      "formula": "<div class='example-card is-practice'><b>Solución:</b><br>Multiplicamos las opciones de cada etapa:<br>$$ 3 \\times 2 \\times 2 = \\mathbf{\\textcolor{#2ECC71}{12 \\text{ combinaciones}}} $$</div>"
+    },
+    {
+      "titulo": "1.2.1 El Factorial: Herramienta Base",
+      "texto": "Antes de seguir, necesitamos el operador $n!$. Significa multiplicar en cuenta regresiva hasta el 1.",
+      "formula": "<div class='example-card is-theory'><b>Definición:</b><br>$$ n! = n \\times (n-1) \\times ... \\times 1 $$<br>(Nota: $0! = 1$ por definición).</div>"
+    },
+    {
+      "titulo": "2.1.1 Permutación: Definición",
+      "texto": "Se usa cuando <b>SÍ IMPORTA EL ORDEN</b>. (Ej: Claves, Podios de carrera, Puestos de presidente).",
+      "formula": "<div class='example-card is-theory'><b>Fórmula $P(n,r)$:</b><br>$$ P = \\frac{n!}{(n-r)!} $$<br>($n$=Total, $r$=Selección).</div>"
+    },
+    {
+      "titulo": "2.1.2 Permutación: Práctica",
+      "texto": "En una carrera de 5 personas, ¿de cuántas formas se puede ganar Oro y Plata (2 lugares)?",
+      "formula": "<div class='example-card is-practice'><b>Solución ($n=5, r=2$):</b><br>$$ \\frac{5!}{(5-2)!} = \\frac{120}{6} = \\mathbf{\\textcolor{#2ECC71}{20 \\text{ formas}}} $$<br>(Importa quién llega 1º y 2º).</div>"
+    },
+    {
+      "titulo": "2.2.1 Combinación: Definición",
+      "texto": "Se usa cuando <b>NO IMPORTA EL ORDEN</b>. (Ej: Ensalada de frutas, Equipos de trabajo, Mano de cartas).",
+      "formula": "<div class='example-card is-theory'><b>Fórmula $C(n,r)$:</b><br>$$ C = \\frac{n!}{r!(n-r)!} $$<br>(Dividimos extra para eliminar repetidos).</div>"
+    },
+    {
+      "titulo": "2.2.2 Combinación: Práctica",
+      "texto": "De un grupo de 5 amigos, quieres invitar a 2 al cine. ¿Cuántas parejas posibles hay?",
+      "formula": "<div class='example-card is-practice'><b>Solución ($n=5, r=2$):</b><br>$$ \\frac{5!}{2!(3!)} = \\frac{120}{2 \\times 6} = \\mathbf{\\textcolor{#2ECC71}{10 \\text{ parejas}}} $$<br>(Juan y Pedro es lo mismo que Pedro y Juan).</div>"
+    }
+  ]
+}

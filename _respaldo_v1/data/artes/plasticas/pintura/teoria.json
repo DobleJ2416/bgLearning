@@ -1,0 +1,24 @@
+{
+  "meta": {
+    "materia": "Artes",
+    "bloque": "Artes Plásticas",
+    "tema": "Técnicas de Pintura"
+  },
+  "contenido": [
+    {
+      "titulo": "1. El Fresco: Pintura en el Muro",
+      "texto": "Es la técnica más antigua y difícil. Se usa para murales grandes.",
+      "formula": "<div class='example-card is-theory'><div style='border-left:4px solid #E67E22; padding-left:10px;'><div style='font-weight:bold; color:#D35400;'>🧱 Sobre Cal Húmeda</div><div style='font-size:0.9em; margin-bottom:5px;'>El artista aplica el color sobre una capa de yeso o cal todavía <b>húmeda</b> (fresca). Al secarse, la cal absorbe el color y se vuelve piedra.</div><div style='font-size:0.8em;'><i>Desafío:</i> No se puede borrar. Si te equivocas, tienes que picar la pared y volver a empezar.<br><i>Ejemplos:</i> La Capilla Sixtina (Miguel Ángel) y los Murales de Diego Rivera.</div></div></div>"
+    },
+    {
+      "titulo": "2. El Óleo: El Rey del Realismo",
+      "texto": "Inventado en el Renacimiento. Mezcla el pigmento con <b>Aceite</b> (linaza o nuez).",
+      "formula": "<div class='example-card is-theory'><div style='display:grid; grid-template-columns: 1fr 1fr; gap:10px;'><div style='background:rgba(241, 196, 15, 0.1); border-top:4px solid #F1C40F; padding:8px;'><div style='color:#D35400; font-weight:bold;'>⏳ Secado Lento</div><div style='font-size:0.9em;'>Tarda días o semanas en secar. Esto permite mezclar colores en el lienzo suavemente (degradados perfectos) y corregir errores.</div></div><div style='background:rgba(46, 204, 113, 0.1); border-top:4px solid #27AE60; padding:8px;'><div style='color:#27AE60; font-weight:bold;'>🌟 Brillo y Textura</div><div style='font-size:0.9em;'>Los colores quedan brillantes y vivos. Es la técnica de la Mona Lisa y Van Gogh.</div></div></div></div>"
+    },
+    {
+      "titulo": "3. Acuarela y Acrílico: Agua y Plástico",
+      "texto": "Técnicas más modernas o rápidas.",
+      "formula": "<div class='example-card is-theory'><div style='display:flex; flex-direction:column; gap:8px;'><div style='background:rgba(52, 152, 219, 0.1); border-left:4px solid #3498DB; padding:8px;'><div style='font-weight:bold; color:#2980B9;'>💧 Acuarela (Agua)</div><div style='font-size:0.9em;'>Transparente y delicada. No existe el color blanco (se deja el papel sin pintar). Si te equivocas, no se puede tapar.</div></div><div style='background:rgba(155, 89, 182, 0.1); border-left:4px solid #9B59B6; padding:8px;'><div style='font-weight:bold; color:#8E44AD;'>🧪 Acrílico (Plástico)</div><div style='font-size:0.9em;'>Pigmento mezclado con polímero sintético. Seca rapidísimo y es resistente al agua una vez seco. Es el favorito de los principiantes y el Pop Art.</div></div></div></div>"
+    }
+  ]
+}

@@ -1,0 +1,246 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "cien-biologia-cuerpo-humano",
+  "preguntas": [
+    {
+      "id": "cien-biologia-cuerpo-humano-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Sistema Respiratorio",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál es la unidad funcional del pulmón donde ocurre el intercambio de gases (entra oxígeno, sale dióxido de carbono)?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Bronquios",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Tráquea",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Alvéolos",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Diafragma",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "**El sitio del cambio:**\nEl aire viaja por muchos tubos, pero la **Hematosis** (intercambio) solo ocurre al final, en los **Alvéolos** (pequeños sacos rodeados de sangre)."
+      }
+    },
+    {
+      "id": "cien-biologia-cuerpo-humano-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Sistema Endócrino",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué glándula produce la Insulina para bajar los niveles de azúcar en la sangre?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Hígado",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Páncreas",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Tiroides",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Riñón",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Control de Azúcar:**\nEl **Páncreas** es el encargado.\nSi hay mucha azúcar, libera **Insulina** (para guardarla).\nSi hay poca, libera **Glucagón** (para sacarla)."
+      }
+    },
+    {
+      "id": "cien-biologia-cuerpo-humano-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Sistema Digestivo",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "La mayor parte de la absorción de nutrientes hacia la sangre NO ocurre en el estómago, sino en:",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "El Esófago",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "El Intestino Grueso",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "El Intestino Delgado",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "El Páncreas",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Vellosidades Intestinales:**\nEl estómago solo bate la comida.\nLa absorción real ocurre en el **Intestino Delgado**, gracias a sus millones de vellosidades que actúan como esponjas."
+      }
+    },
+    {
+      "id": "cien-biologia-cuerpo-humano-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Reproducción Humana",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿En qué estructura del aparato reproductor femenino ocurre normalmente la fecundación (unión del óvulo y el espermatozoide)?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "En el Útero",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "En los Ovarios",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "En la Vagina",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "En las Trompas de Falopio",
+          "esFormula": false
+        }
+      ],
+      "correcta": "d",
+      "pista": null,
+      "explicacion": {
+        "texto": "**El punto de encuentro:**\n¡Ojo! El bebé crece en el útero, pero la fecundación ocurre en el camino, en el tercio externo de las **Trompas de Falopio**."
+      }
+    },
+    {
+      "id": "cien-biologia-cuerpo-humano-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Sistema Nervioso",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Las neuronas no se tocan físicamente. ¿Cómo se llama el espacio entre ellas donde se transmiten los mensajes usando neurotransmisores?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Axón",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Sinapsis",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Dendrita",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Mielina",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**El salto químico:**\nLa **Sinapsis** es la conexión funcional.\nLa señal eléctrica se convierte en química (neurotransmisores) para saltar de una neurona a otra."
+      }
+    }
+  ]
+}

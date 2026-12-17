@@ -1,0 +1,72 @@
+[
+  {
+    "id": "calc-162-01",
+    "nivel": "básico",
+    "tema": "Interpretación Geométrica",
+    "pregunta": "Geométricamente, ¿qué representa la derivada $f'(x)$ en un gráfico?",
+    "opciones": [
+      "La PENDIENTE de la recta tangente en ese punto",
+      "El área bajo la curva",
+      "El eje de simetría de la función",
+      "Una recta secante que corta dos puntos"
+    ],
+    "correcta": 0,
+    "explicacion": "La derivada mide la inclinación exacta. Es la pendiente de la rampa (tangente) en un instante congelado."
+  },
+  {
+    "id": "calc-162-04",
+    "nivel": "avanzado",
+    "tema": "Definición Formal",
+    "pregunta": "¿Cuál es la definición formal de derivada?",
+    "opciones": [
+      "$\\displaystyle \\lim_{h \\to 0} \\frac{f(x+h) - f(x)}{h}$",
+      "$\\lim_{x \\to 0} \\frac{f(x)}{x}$",
+      "$\\frac{f(b) - f(a)}{b - a}$",
+      "$\\frac{y_2 - y_1}{x_2 - x_1}$"
+    ],
+    "correcta": 0,
+    "explicacion": "Es el límite de la pendiente secante. El paso $\\mathbf{\\textcolor{#E74C3C}{h}}$ (la distancia horizontal) se hace tan pequeño que tiende a cero."
+  },
+  {
+    "id": "der-def-03",
+    "nivel": "básico",
+    "tema": "Notación Leibniz",
+    "pregunta": "¿Qué nos recuerda la notación $\\frac{dy}{dx}$?",
+    "opciones": [
+      "Que la derivada nace de una división (Cambio en y / Cambio en x)",
+      "Que es una integral indefinida",
+      "Que debemos multiplicar d por y",
+      "Que es un límite al infinito"
+    ],
+    "correcta": 0,
+    "explicacion": "Es la notación de Leibniz. Nos recuerda que la derivada es una razón: $\\frac{\\Delta y}{\\Delta x}$ llevada al límite."
+  },
+  {
+    "id": "calc-162-02",
+    "nivel": "intermedio",
+    "tema": "Razón de Cambio",
+    "pregunta": "¿Cuál es la diferencia visual entre Velocidad Promedio y Velocidad Instantánea?",
+    "opciones": [
+      "Promedio es una Secante (2 puntos); Instantánea es la Tangente (1 punto)",
+      "Son exactamente lo mismo",
+      "La promedio usa límites y la instantánea usa álgebra",
+      "La instantánea siempre es cero"
+    ],
+    "correcta": 0,
+    "explicacion": "La <b>Promedio</b> mide el cambio entre un 'Antes y Después'. La <b>Instantánea</b> (Derivada) mide el cambio 'Ahora mismo'."
+  },
+  {
+    "id": "calc-165-06",
+    "nivel": "intermedio",
+    "tema": "Derivabilidad vs Continuidad",
+    "pregunta": "Si una función es diferenciable (suave) en un punto, ¿es obligatoriamente continua?",
+    "opciones": [
+      "Sí, siempre",
+      "No necesariamente",
+      "Solo si es positiva",
+      "Nunca"
+    ],
+    "correcta": 0,
+    "explicacion": "Teorema fundamental: Si puedes derivarla (es suave y sin picos), no puede estar rota. <b>Derivabilidad $\\to$ Continuidad</b>."
+  }
+]

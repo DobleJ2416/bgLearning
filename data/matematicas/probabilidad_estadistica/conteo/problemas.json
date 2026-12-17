@@ -1,0 +1,340 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "mate-probabilidad-conteo",
+  "preguntas": [
+    {
+      "id": "mate-probabilidad-conteo-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Principio Multiplicativo",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si tienes 3 camisas y 2 pantalones, ¿de cuántas formas te puedes vestir?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "6 formas",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "5 formas",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "3 formas",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "2 formas",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Lógica:**\nPor cada camisa, tienes 2 opciones de pantalón.",
+        "formula": "3 \\times 2 = \\mathbf{6 \\text{ outfits}}"
+      }
+    },
+    {
+      "id": "mate-probabilidad-conteo-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Permutación vs Combinación",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "En una carrera de 10 personas, premiamos a los 3 primeros (Oro, Plata, Bronce). ¿Importa el orden?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Sí, es una Permutación",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "No, es una Combinación",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Da igual",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Depende de los corredores",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Clave:**\nGanar Oro $\\neq$ ganar Bronce.\nComo la jerarquía (orden) define el premio, es una **Permutación**."
+      }
+    },
+    {
+      "id": "mate-probabilidad-conteo-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Combinación",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "De un grupo de 5 estudiantes, elegimos 2 para limpiar. ¿Cuántos grupos posibles hay?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "10",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "20",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "5",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "60",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Lógica:**\nEl orden NO importa (Juan y Ana = Ana y Juan).\nUsamos la fórmula $C(5,2)$:",
+        "formula": "\\frac{5!}{2!(3!)} = \\frac{120}{12} = \\mathbf{10}"
+      }
+    },
+    {
+      "id": "mate-probabilidad-conteo-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Permutación con Repetición",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuántas palabras distintas (anagramas) se pueden formar con las letras de 'MAMA'?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "6",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "24",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "12",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "4",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Análisis:**\nTotal: 4 letras ($4!$).\nRepetidas: M ($2!$) y A ($2!$).\nDebemos dividir para quitar duplicados:",
+        "formula": "\\frac{4!}{2! \\cdot 2!} = \\frac{24}{4} = \\mathbf{6}"
+      }
+    },
+    {
+      "id": "mate-probabilidad-conteo-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Permutación con Repetición",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿De cuántas formas distintas se puede ordenar la palabra 'BEBE'?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "6",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "24",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "12",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "4",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Análisis:**\nEs igual que 'MAMA'. Tenemos 4 letras, donde la B y la E se repiten dos veces cada una.",
+        "formula": "\\frac{24}{2 \\times 2} = \\mathbf{6}"
+      }
+    },
+    {
+      "id": "mate-probabilidad-conteo-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Problema de NIP (Con Reemplazo)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuántos códigos de 3 dígitos (0-9) se pueden formar si se permite repetir números?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "1000",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "720",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "30",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "999",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Método de Casillas:**\nTenemos 3 huecos y 10 opciones para cada uno.",
+        "formula": "[10] \\times [10] \\times [10] = 10^3 = \\mathbf{1000}"
+      }
+    },
+    {
+      "id": "mate-probabilidad-conteo-007",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Principio del Palomar",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si tienes 3 cajas y 4 palomas, ¿qué asegura el Principio del Palomar?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Al menos una caja tendrá 2 o más palomas",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Todas las cajas tienen 1",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Sobra una caja",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Faltan palomas",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Lógica Intuitiva:**\nSi metes una paloma en cada caja ($3$), te sobra una en la mano ($4^a$).\nEsa paloma extra debe entrar a fuerza en una caja ocupada."
+      }
+    }
+  ]
+}

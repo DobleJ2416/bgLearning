@@ -1,0 +1,246 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "cien-biologia-evolucion",
+  "preguntas": [
+    {
+      "id": "cien-biologia-evolucion-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Lamarck vs Darwin",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Según Lamarck, ¿por qué las jirafas desarrollaron cuellos largos?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Porque hubo una mutación genética aleatoria",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Porque estiraron su cuello para alcanzar hojas altas y pasaron ese rasgo a sus hijos",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Porque las de cuello corto se extinguieron por selección natural",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Porque Dios las creó así desde el principio",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Uso y Desuso:**\nLamarck creía (erróneamente) que el esfuerzo físico cambiaba el ADN.\nPensaba que si usabas mucho un órgano (cuello), este crecía y tus hijos nacían ya con esa mejora."
+      }
+    },
+    {
+      "id": "cien-biologia-evolucion-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Selección Natural",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué frase resume mejor la teoría de la Selección Natural de Darwin?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "El más fuerte siempre sobrevive",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Los individuos cambian para adaptarse al ambiente",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Sobrevive el que mejor se adapta a los cambios del entorno",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "La evolución es un proceso rápido y lineal",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "**No es el más fuerte:**\nEs el más **apto**.\nSi hace frío, no sobrevive el más musculoso, sino el que tiene más pelo.\nEl ambiente 'selecciona' a los que ya tienen ventajas genéticas."
+      }
+    },
+    {
+      "id": "cien-biologia-evolucion-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Evidencias Anatómicas",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "El ala de un murciélago y el brazo de un humano tienen la misma estructura ósea interna, aunque sirvan para cosas distintas. ¿Cómo se llaman estas estructuras?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Estructuras Análogas",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Estructuras Homólogas",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Fósiles vivientes",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Estructuras Vestigiales",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Homólogas = Parientes:**\nTienen el **mismo origen** (huesos iguales) pero diferente función (volar vs agarrar).\nEsto prueba que ambos vienen de un ancestro común."
+      }
+    },
+    {
+      "id": "cien-biologia-evolucion-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Neodarwinismo",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Darwin no pudo explicar de dónde salía la variedad en las poblaciones. ¿Qué aporta la Teoría Sintética (Neodarwinismo) para resolver esto?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "La Ley del Uso y Desuso",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "La Generación Espontánea",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Las Mutaciones y la Recombinación Genética",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "La Panspermia",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "**El Eslabón Perdido de Darwin:**\nDarwin no sabía genética.\nEl Neodarwinismo aclara que las **mutaciones** (errores en el ADN) son las que crean nuevos rasgos sobre los que actúa la selección."
+      }
+    },
+    {
+      "id": "cien-biologia-evolucion-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Origen de la Vida",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué demostró el experimento de Miller y Urey al simular la atmósfera primitiva de la Tierra?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Que la vida llegó del espacio",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Que se pueden formar moléculas orgánicas (aminoácidos) a partir de materia inorgánica",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Que el oxígeno es necesario para la vida",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Que las células se forman espontáneamente en segundos",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Sopa Primordial:**\nLograron crear los 'ladrillos de la vida' (aminoácidos) usando solo gases, agua y electricidad.\nConfirmaron que la vida pudo surgir químicamente en la Tierra antigua."
+      }
+    }
+  ]
+}

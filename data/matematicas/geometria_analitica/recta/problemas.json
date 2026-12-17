@@ -1,0 +1,484 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "mate-geometria-an-recta",
+  "preguntas": [
+    {
+      "id": "mate-geometria-an-recta-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Cálculo de Pendiente",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Calcula la pendiente de la recta que pasa por A(1, 2) y B(3, 6).",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "2",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "4",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "0.5",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "1",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Usamos la fórmula de incrementos:",
+        "formula": "m = \\frac{\\mathbf{6 - 2}}{\\mathbf{3 - 1}} = \\frac{4}{2} = \\mathbf{2}"
+      }
+    },
+    {
+      "id": "mate-geometria-an-recta-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Identificar m y b",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "En la ecuación $y = -3x + 5$, ¿cuánto vale la pendiente?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "-3",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "5",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "3",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "-5",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "La pendiente es el número que acompaña a la $x$. En este caso:",
+        "formula": "y = \\mathbf{-3}x + 5"
+      }
+    },
+    {
+      "id": "mate-geometria-an-recta-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Ordenada al Origen",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿En qué punto corta al eje Y la recta $y = 2x - 4$?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "-4",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "2",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "4",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "-2",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "El corte con Y es el término independiente $b$ (el que no tiene letra). Aquí es $\\mathbf{-4}$."
+      }
+    },
+    {
+      "id": "mate-geometria-an-recta-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Ecuación Dado Punto-Pendiente",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Encuentra la ecuación de la recta con pendiente $m=2$ que pasa por el punto $(0, 3)$.",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "y = 2x + 3",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "y = 3x + 2",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "y = 2x - 3",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "y = x + 3",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Como pasa por $(0, 3)$, la ordenada al origen $b$ es $\\mathbf{3}$. Sustituyendo en $y=mx+b$, queda:",
+        "formula": "y = \\mathbf{2}x + \\mathbf{3}"
+      }
+    },
+    {
+      "id": "mate-geometria-an-recta-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Pendiente Horizontal",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál es la pendiente de una recta horizontal?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "0",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "1",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "Indefinida",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Infinita",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Una recta horizontal no sube ni baja (es piso plano), por lo tanto su inclinación es $\\mathbf{0}$."
+      }
+    },
+    {
+      "id": "mate-geometria-an-recta-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "General a Ordinaria",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Convierte la ecuación general $2x + y - 6 = 0$ a su forma ordinaria (despeja $y$).",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "y = -2x + 6",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "y = 2x - 6",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "y = -2x - 6",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "y = 2x + 6",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Dejamos la $y$ sola. El $2x$ pasa restando y el $-6$ pasa sumando:",
+        "formula": "y = \\mathbf{-2x} + \\mathbf{6}"
+      }
+    },
+    {
+      "id": "mate-geometria-an-recta-007",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Rectas Paralelas",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Dos rectas son paralelas si...",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Sus pendientes son iguales ($m_1 = m_2$)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Sus pendientes multiplicadas dan $-1$",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Se cruzan en el origen",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Tienen la misma $b$",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Para que nunca se toquen (como vías de tren), deben tener exactamente la misma inclinación:",
+        "formula": "\\mathbf{m_1} = \\mathbf{m_2}"
+      }
+    },
+    {
+      "id": "mate-geometria-an-recta-008",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Rectas Perpendiculares",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si una recta tiene pendiente $m = 2$, ¿cuál debe ser la pendiente de una recta perpendicular a ella?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "-\\frac{1}{2}",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "2",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "-2",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "\\frac{1}{2}",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Regla: Voltear la fracción y cambiar el signo. Si $m=\\frac{2}{1}$, la perpendicular es:",
+        "formula": "m_{\\perp} = \\mathbf{-\\frac{1}{2}}"
+      }
+    },
+    {
+      "id": "mate-geometria-an-recta-009",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Pendiente Negativa",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Calcula la pendiente entre $(1, 5)$ y $(3, 1)$.",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "-2",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "2",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "-4",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "0.5",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Formula de pendiente:\n(La recta va bajando).",
+        "formula": "m = \\frac{\\mathbf{1 - 5}}{\\mathbf{3 - 1}} = \\frac{-4}{2} = \\mathbf{-2}"
+      }
+    },
+    {
+      "id": "mate-geometria-an-recta-010",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Punto de Intersección",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Dónde se cruzan las rectas $x = 3$ y $y = 2$?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "(3, 2)",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "(2, 3)",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "(0, 0)",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "No se cruzan",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "$x$ siempre vale 3 (Azul) y $y$ siempre vale 2 (Rojo). El único punto que cumple ambas coordenadas es",
+        "formula": "(\\mathbf{3}, \\mathbf{2})"
+      }
+    }
+  ]
+}

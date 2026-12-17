@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "materia": "Química",
+    "bloque": "Cinética y Equilibrio",
+    "tema": "Velocidad de Reacción y Le Châtelier"
+  },
+  "contenido": [
+    {
+      "titulo": "1.1.1 Teoría de Colisiones",
+      "texto": "Las reacciones no son magia, son choques. Para que ocurra una reacción, las partículas deben chocar con suficiente energía.",
+      "formula": "<div class='example-card is-theory'><b style='color:#3498DB;'>Energía de Activación ($E_a$):</b><br>Es la energía mínima necesaria para iniciar la reacción (como el empujón para bajar una colina).<br>$\\bullet$ <b>Choque Eficaz:</b> Rompe enlaces y forma nuevos.<br>$\\bullet$ <b>Choque Ineficaz:</b> Rebotan sin cambios.</div>"
+    },
+    {
+      "titulo": "1.2.1 Factores que afectan la Velocidad",
+      "texto": "¿Cómo hacemos que una reacción sea más rápida?",
+      "formula": "<div class='example-card is-theory'>1. <b style='color:#E74C3C;'>Temperatura:</b> Más calor = Partículas más rápidas = Choques más violentos.<br>2. <b style='color:#2ECC71;'>Concentración:</b> Más partículas = Más probabilidad de chocar.<br>3. <b style='color:#F1C40F;'>Superficie de Contacto:</b> Moler un sólido (hacerlo polvo) expone más área para reaccionar.<br>4. <b style='color:#3498DB;'>Catalizador:</b> Baja la Energía de Activación (el atajo).</div>"
+    },
+    {
+      "titulo": "2.1.1 Equilibrio Químico ($\\rightleftharpoons$)",
+      "texto": "Muchas reacciones son reversibles. Los reactivos se vuelven productos, y los productos vuelven a ser reactivos.",
+      "formula": "<div class='example-card is-theory'><div style='text-align:center;'>$$ A + B \\rightleftharpoons C + D $$</div>Llega un punto donde la velocidad de ida es igual a la de vuelta. <br>Parece que 'no pasa nada', pero en realidad las partículas siguen reaccionando en ambas direcciones a la misma velocidad. Es un <b>Equilibrio Dinámico</b>.</div>"
+    },
+    {
+      "titulo": "2.2.1 Principio de Le Châtelier",
+      "texto": "La regla de oro: 'Si aplicas estrés a un sistema en equilibrio, el sistema se ajustará para aliviar ese estrés'.",
+      "formula": "<div class='example-card is-theory'><b style='color:#E74C3C;'>Tipos de Estrés:</b><br>1. <b>Si agregas reactivo:</b> El sistema lo consume (se mueve a la derecha).<br>2. <b>Si aumentas presión (gases):</b> El sistema se va hacia donde haya MENOS moles de gas (para ocupar menos espacio).<br>3. <b>Si calientas:</b> El sistema intenta enfriarse absorbiendo ese calor.</div> "
+    },
+    {
+      "titulo": "3.1.1 Constante de Equilibrio ($K_{eq}$)",
+      "texto": "Un número que nos dice si la reacción prefiere estar como productos o como reactivos.",
+      "formula": "<div class='example-card is-theory'><div style='text-align:center; margin-bottom:8px;'>$$ K_{eq} = \\frac{[Productos]}{[Reactivos]} $$</div>$\\bullet$ Si $K_{eq} > 1$: Ganan los <b>Productos</b> (Derecha).<br>$\\bullet$ Si $K_{eq} < 1$: Ganan los <b>Reactivos</b> (Izquierda).<br><small>Nota: Solo cuentan gases ($g$) y acuosos ($ac$). Sólidos y líquidos puros se ignoran.</small></div>"
+    }
+  ]
+}

@@ -1,0 +1,246 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "leng-comunicacion-circuito-habla",
+  "preguntas": [
+    {
+      "id": "leng-comunicacion-circuito-habla-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Elementos de la Comunicación",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "En el proceso comunicativo, ¿cómo se le llama a la persona que tiene la intención de comunicar y se encarga de 'codificar' el mensaje?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Receptor",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Canal",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Emisor",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Referente",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "**El Origen:**\nEl **Emisor** es quien inicia el ciclo. Su tarea mental es elegir el código (palabras) para convertir sus ideas en un mensaje."
+      }
+    },
+    {
+      "id": "leng-comunicacion-circuito-habla-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Canal vs Código",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Estás leyendo un mensaje de WhatsApp en tu teléfono. En este ejemplo, ¿cuál es el Canal?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "El idioma español",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "El teléfono celular / Internet",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Tu amigo que escribió",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "El texto escrito",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**El medio físico:**\nNo confundas el idioma (Código) con el vehículo.\nEl **Canal** es por donde viaja el mensaje; en este caso, el dispositivo electrónico y la red."
+      }
+    },
+    {
+      "id": "leng-comunicacion-circuito-habla-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Barreras de Comunicación",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Durante una conferencia, el micrófono empieza a fallar y se escucha mucha estática, impidiendo que el público entienda al orador. ¿Qué tipo de ruido es este?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Ruido Semántico",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Ruido Psicológico",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Ruido Físico",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Ruido Fisiológico",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Fallas externas:**\nEl problema no está en las personas ni en el idioma.\nEs una barrera en el **medio ambiente o el canal** (el micrófono), por lo tanto, es 🚧 Ruido Físico."
+      }
+    },
+    {
+      "id": "leng-comunicacion-circuito-habla-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Decodificación",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si un Emisor envía un mensaje en Código Morse, pero el Receptor no conoce ese código, ¿qué proceso falla?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "La Retroalimentación",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "La Decodificación",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "La Transmisión",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "La Codificación",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Traducir el mensaje:**\nEl mensaje llegó bien, pero el Receptor no puede **Decodificarlo** (interpretarlo) porque le falta la clave del código. Es como recibir una carta en un idioma que no hablas."
+      }
+    },
+    {
+      "id": "leng-comunicacion-circuito-habla-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Contexto",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "La palabra 'Banco' puede significar 'lugar para sentarse' o 'institución financiera'. ¿Qué elemento nos permite saber a cuál se refiere el hablante en una oración específica?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "El Canal",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "El Ruido",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "El Contexto",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "La Retroalimentación",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "**La situación manda:**\nSi estamos en un parque, el **Contexto** nos dice que es un asiento.\nSin el contexto, el mensaje puede ser ambiguo y causar **Ruido Semántico**."
+      }
+    }
+  ]
+}

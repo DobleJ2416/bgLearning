@@ -1,0 +1,640 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "mate-aritmetica-proporcionalidad",
+  "preguntas": [
+    {
+      "id": "mate-aritmetica-proporcionalidad-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Identificación Directa",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué tipo de relación existe aquí?\n\n**Cantidad de gasolina vs Distancia recorrida**",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Directamente Proporcional",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Inversamente Proporcional",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "No tienen relación",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Mixta",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Si tienes **más** gasolina, recorres **más** distancia. Ambas suben juntas:",
+        "formula": "\\text{Gasolina } \\uparrow \\quad \\implies \\quad \\text{Distancia } \\uparrow"
+      }
+    },
+    {
+      "id": "mate-aritmetica-proporcionalidad-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Identificación Inversa",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué tipo de relación existe aquí?\n\n**Velocidad del auto vs Tiempo en llegar**",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Directa",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Inversa",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Exponencial",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Ninguna",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "Si vas a **mayor** velocidad, tardas **menos** tiempo. Van en sentidos opuestos:",
+        "formula": "\\text{Velocidad } \\uparrow \\quad \\implies \\quad \\text{Tiempo } \\downarrow"
+      }
+    },
+    {
+      "id": "mate-aritmetica-proporcionalidad-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Regla de Tres Directa",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si **3 kilos** de naranjas cuestan **\\$45**, ¿cuánto cuestan **5 kilos**?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "$\\$75$",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "$\\$60$",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "$\\$80$",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "$\\$55$",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Es **Directa**. Multiplicamos cruzado:\n$\\begin{aligned} 3 \\text{ kg} &\\rightarrow \\$45 \\\\ 5 \\text{ kg} &\\rightarrow x \\end{aligned}$",
+        "formula": "x = \\frac{5 \\times 45}{3} = \\mathbf{\\$75}"
+      }
+    },
+    {
+      "id": "mate-aritmetica-proporcionalidad-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Regla de Tres Directa",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Un coche recorre **120 km** en **2 horas**. A esa velocidad, ¿cuánto recorrerá en **5 horas**?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "300 \\text{ km}",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "240 \\text{ km}",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "350 \\text{ km}",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "600 \\text{ km}",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Es **Directa** (más horas, más distancia):",
+        "formula": "x = \\frac{5 \\times 120}{2} = \\frac{600}{2} = \\mathbf{300 \\text{ km}}"
+      }
+    },
+    {
+      "id": "mate-aritmetica-proporcionalidad-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Regla de Tres Inversa",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "**2 pintores** terminan un muro en **6 días**. ¿Cuánto tardarían **3 pintores**?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "4 \\text{ días}",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "9 \\text{ días}",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "3 \\text{ días}",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "5 \\text{ días}",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Es **Inversa** (más gente, menos tiempo). Multiplicamos lineal:",
+        "formula": "\\begin{aligned} 2 \\cdot 6 &= 12 \\text{ (días totales de trabajo)} \\\\ 12 \\div 3 &= \\mathbf{4 \\text{ días}} \\end{aligned}"
+      }
+    },
+    {
+      "id": "mate-aritmetica-proporcionalidad-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Regla de Tres Inversa",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "A **100 km/h** llegas en **4 horas**. Si reduces tu velocidad a **50 km/h**, ¿cuánto tardarás?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "8 \\text{ h}",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "2 \\text{ h}",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "6 \\text{ h}",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "10 \\text{ h}",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Es **Inversa**. Si vas a la mitad de velocidad, tardas el doble:",
+        "formula": "\\begin{aligned} 100 \\cdot 4 &= 400 \\text{ (distancia)} \\\\ 400 \\div 50 &= \\mathbf{8 \\text{ horas}} \\end{aligned}"
+      }
+    },
+    {
+      "id": "mate-aritmetica-proporcionalidad-007",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Concepto de Razón",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "En un salón hay **2 niños** por cada **3 niñas**. Si hay **10 niños**, ¿cuántas niñas hay?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "15",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "12",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "20",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "9",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Los niños aumentaron 5 veces ($2 \\times 5 = 10$). Las niñas deben aumentar igual:",
+        "formula": "3 \\times 5 = \\mathbf{15 \\text{ niñas}}"
+      }
+    },
+    {
+      "id": "mate-aritmetica-proporcionalidad-008",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Escalas (Mapas)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Escala: **1 cm = 50 km**.\nSi dos ciudades están a **4 cm**, ¿cuál es la distancia real?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "200 \\text{ km}",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "150 \\text{ km}",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "100 \\text{ km}",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "54 \\text{ km}",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Proporción directa simple:",
+        "formula": "4 \\text{ cm} \\times 50 \\frac{\\text{km}}{\\text{cm}} = \\mathbf{200 \\text{ km}}"
+      }
+    },
+    {
+      "id": "mate-aritmetica-proporcionalidad-009",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Problema de Comida (Inversa)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Alimento para **4 perros** dura **12 días**. Si adoptas 2 más (total **6 perros**), ¿cuánto durará?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "8 \\text{ días}",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "18 \\text{ días}",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "6 \\text{ días}",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "10 \\text{ días}",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Es **Inversa** (más bocas, se acaba antes).",
+        "formula": "\\begin{aligned} \\text{Raciones:} &\\quad 4 \\times 12 = 48 \\\\ \\text{Duración:} &\\quad 48 \\div 6 = \\mathbf{8 \\text{ días}} \\end{aligned}"
+      }
+    },
+    {
+      "id": "mate-aritmetica-proporcionalidad-010",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Recetas",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Receta para **4 personas** usa **200g** de harina. ¿Cuánta harina para **10 personas**?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "500\\text{g}",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "400\\text{g}",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "600\\text{g}",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "800\\text{g}",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Es **Directa**. Calculamos la porción por persona o cruzado:",
+        "formula": "x = \\frac{10 \\times 200}{4} = \\frac{2000}{4} = \\mathbf{500\\text{g}}"
+      }
+    },
+    {
+      "id": "mate-aritmetica-proporcionalidad-r-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Regla de 3 Compuesta",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "5 obreros hacen una barda en 6 días trabajando 8 horas. Si contratan 5 obreros más (total 10) y trabajan 4 horas, ¿cuánto tardan?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "3 días",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "12 días",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "6 días",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "8 días",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "Doble de obreros reduce el tiempo a la mitad (3 días). Mitad de horas aumenta el tiempo al doble (6 días). Se compensan."
+      }
+    },
+    {
+      "id": "mate-aritmetica-proporcionalidad-r-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Regla de 3 Compuesta",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "4 máquinas imprimen 1000 libros en 10 días. ¿Cuántos días tardarán 2 máquinas en imprimir 3000 libros?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "20 días",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "30 días",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "60 días",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "45 días",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "Menos máquinas (mitad) duplican el tiempo a 20 días. Más libros (triple) triplican el tiempo. 20 × 3 = 60 días."
+      }
+    },
+    {
+      "id": "mate-aritmetica-proporcionalidad-r-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Regla de 3 Compuesta",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "400 soldados tienen comida para 18 días a 3 raciones diarias. Si ahora son 600 y comen 2 raciones, ¿cuánto dura la comida?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "9 días",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "18 días",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "27 días",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "12 días",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "Más soldados (x1.5) reduce los días a 12. Menos raciones (x0.66) extiende los días. (400*18*3) / (600*2) = 18."
+      }
+    }
+  ]
+}

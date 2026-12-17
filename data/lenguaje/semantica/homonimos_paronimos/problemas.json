@@ -1,0 +1,259 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "leng-semantica-homonimos-paronimos",
+  "preguntas": [
+    {
+      "id": "leng-semantica-homonimos-paronimos-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Homófonos (B vs V)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Selecciona la palabra correcta: '¡___ a lavar los platos inmediatamente!'",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Vaya",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Valla",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Baya",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Balla",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Distinción Clave:**\nEn este caso es una orden de ir $\\to$ **Vaya**.",
+        "pasos": [
+          "**Vaya:** Del verbo ir (¡Vaya usted!).",
+          "**Valla:** Cerca o obstáculo (Saltar la valla).",
+          "**Baya:** Fruto silvestre."
+        ]
+      }
+    },
+    {
+      "id": "leng-semantica-homonimos-paronimos-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Homógrafos (Polisemia)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "En la frase 'El soldado se sentó en el **banco** a esperar', la palabra 'banco' se refiere a:",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Una entidad financiera.",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Un conjunto de peces.",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Un asiento o mueble.",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Una mesa de trabajo.",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "**El contexto decide:**\nAunque 'Banco' se escribe igual para dinero o peces (Homógrafos), el verbo 'sentarse' nos indica que se refiere al **asiento**."
+      }
+    },
+    {
+      "id": "leng-semantica-homonimos-paronimos-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Parónimos (Los Tramposos)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué palabra completa mejor la frase?: 'Su mala decisión le causó un grave ___ económico'.",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Prejuicio",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Perjuicio",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Presagio",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Privilegio",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Prejuicio vs Perjuicio:**\nAquí hablamos de un daño económico, así que es **Perjuicio**.",
+        "pasos": [
+          "**Prejuicio:** Juzgar antes de conocer (Tener prejuicios raciales).",
+          "**Perjuicio:** Daño o pérdida (Causar un perjuicio)."
+        ]
+      }
+    },
+    {
+      "id": "leng-semantica-homonimos-paronimos-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "El Trío Peligroso (Ahí/Hay/Ay)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Elige la oración correctamente escrita:",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Ay un libro sobre la mesa.",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Hay un libro sobre la mesa.",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Ahí un libro sobre la mesa.",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Ahy un libro sobre la mesa.",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Regla de Oro:**\nLa frase indica existencia $\\to$ **Hay**.",
+        "pasos": [
+          "**Ahí:** Lugar (Está ahí).",
+          "**Hay:** Haber (Hay comida).",
+          "**Ay:** Dolor (¡Ay, me duele!)."
+        ]
+      }
+    },
+    {
+      "id": "leng-semantica-homonimos-paronimos-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Parónimos Sutiles",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "La herida se infectó porque la zona estaba ___ de bacterias.",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Infestada",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Infectada",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Afectada",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Efectuada",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Infectar vs Infestar:**\nAl hablar del lugar ('la zona'), lo correcto es 'infestada'.",
+        "pasos": [
+          "**Infectar:** Invasión de microorganismos en un ser vivo (La herida se infectó).",
+          "**Infestar:** Invasión masiva en un lugar o espacio (La zona estaba **infestada** de ratas/bacterias)."
+        ]
+      }
+    }
+  ]
+}

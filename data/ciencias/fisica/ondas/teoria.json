@@ -1,0 +1,275 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "cien-fisica-ondas",
+    "materia": "Ciencias Experimentales",
+    "bloque": "Física",
+    "tema": "Movimiento Ondulatorio y Acústica",
+    "niveles": [
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": []
+  },
+  "secciones": [
+    {
+      "id": "naturaleza-de-las-ondas",
+      "titulo": "Naturaleza de las Ondas",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Una onda es energía viajando. Lo más importante es saber clasificarlas."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Mecánicas",
+              "descripcion": "• Necesitan materia (aire, agua, cuerda). El sonido NO viaja en el espacio.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Electromagnéticas",
+              "descripcion": "• Viajan en el vacío (Luz, Wifi, Radio).\n• **Por su Movimiento:**\n• **Transversales:** Vibran 'arriba-abajo' (Olas, Luz).\n• **Longitudinales:** Vibran 'adelante-atrás' (Sonido, Resorte).",
+              "tono": "definicion"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "anatomia-matematica",
+      "titulo": "Anatomía Matemática",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Las variables clave para resolver problemas numéricos."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Longitud ($\\lambda$)",
+              "descripcion": "Distancia de cresta a cresta ($m$).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Amplitud ($A$)",
+              "descripcion": "Altura de la onda. Representa la **Energía**.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Periodo ($T$)",
+              "descripcion": "Tiempo en dar un ciclo completo ($s$).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Frecuencia ($f$)",
+              "descripcion": "Ciclos por segundo ($Hz$).",
+              "tono": "principal"
+            }
+          ]
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "**Relación Clave:** $f = \\frac{1}{T}$"
+        }
+      ]
+    },
+    {
+      "id": "velocidad-de-propagacion",
+      "titulo": "Velocidad de Propagación",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La fórmula maestra. La velocidad depende del medio, no de la fuente."
+        },
+        {
+          "tipo": "formula",
+          "latex": "v = \\lambda \\cdot f",
+          "tono": "principal"
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "titulo": "Análisis",
+          "texto": "Si la velocidad es constante (mismo medio), Frecuencia y Longitud son **Inversas**.\n$\\uparrow$ Frecuencia (Agudo) = $\\downarrow$ Longitud (Onda corta).\n$\\downarrow$ Frecuencia (Grave) = $\\uparrow$ Longitud (Onda larga)."
+        }
+      ]
+    },
+    {
+      "id": "fenomenos-ondulatorios",
+      "titulo": "Fenómenos Ondulatorios",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "¿Qué pueden hacer las ondas además de viajar? Estas 4 propiedades son vitales."
+        },
+        {
+          "tipo": "pasos",
+          "lista": [
+            {
+              "titulo": "Reflexión",
+              "tono": "principal",
+              "detalle": "Rebotar (Eco)."
+            },
+            {
+              "titulo": "Refracción",
+              "tono": "principal",
+              "detalle": "Cambiar de medio y doblarse."
+            },
+            {
+              "titulo": "Difracción",
+              "tono": "principal",
+              "detalle": "Rodear obstáculos (Por eso oyes a alguien detrás de una esquina)."
+            },
+            {
+              "titulo": "Interferencia",
+              "tono": "principal",
+              "detalle": "Chocar con otra onda. Puede ser **Constructiva** (se suman) o **Destructiva** (se anulan, como audífonos noise-cancelling)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cualidades-del-sonido",
+      "titulo": "Cualidades del Sonido",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Físicamente, ¿qué diferencia un ruido de una nota musical?"
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Tono (Altura)",
+              "descripcion": "Depende de la **Frecuencia**. (Alto=Agudo, Bajo=Grave).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Intensidad (Volumen)",
+              "descripcion": "Depende de la **Amplitud**. (Mucha energía = Fuerte).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Timbre",
+              "descripcion": "La 'forma' de la onda. Permite distinguir un piano de una guitarra tocando la misma nota.",
+              "tono": "principal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "el-efecto-doppler",
+      "titulo": "El Efecto Doppler",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "El cambio aparente de frecuencia debido al movimiento."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Hacia ti",
+              "descripcion": "Empuja las ondas, las aprieta. $\\to$ Mayor Frecuencia (Sonido más agudo).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Alejándose",
+              "descripcion": "Estira las ondas. $\\to$ Menor Frecuencia (Sonido más grave).",
+              "tono": "principal"
+            }
+          ],
+          "titulo": "Cuando una ambulancia se mueve"
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "Es lo mismo que usan los radares de velocidad de la policía."
+        }
+      ]
+    },
+    {
+      "id": "resonancia",
+      "titulo": "Resonancia",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Cuando una fuerza externa coincide con la frecuencia natural de un objeto."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "titulo": "El poder de la vibración",
+          "texto": "Todo objeto tiene una frecuencia a la que 'le gusta' vibrar. Si le cantas a una copa de cristal exactamente en esa nota, la amplitud crece tanto que **se rompe**."
+        }
+      ]
+    }
+  ]
+}

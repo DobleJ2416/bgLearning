@@ -1,0 +1,29 @@
+{
+  "meta": {
+    "materia": "Lenguaje",
+    "bloque": "Ortografía",
+    "tema": "Signos de Puntuación"
+  },
+  "contenido": [
+    {
+      "titulo": "1. La Coma (,) - Usos Clave",
+      "texto": "Indica una pausa breve. No se pone 'cuando te ahogas', se pone por reglas lógicas.",
+      "formula": "<div class='example-card is-theory'><div style='display:flex; flex-direction:column; gap:8px;'><div style='border-left:3px solid #2ECC71; padding-left:10px; background:rgba(46, 204, 113, 0.1); padding:8px; border-radius:0 4px 4px 0;'><b style='color:#27AE60;'>Vocativo (Llamada):</b> Separa a la persona a quien le hablas.<br><i>\"Hola, <b>Juan</b>.\" / \"Siéntate, <b>hijo</b>.\"</i></div><div style='border-left:3px solid #2ECC71; padding-left:10px; background:rgba(46, 204, 113, 0.1); padding:8px; border-radius:0 4px 4px 0;'><b style='color:#27AE60;'>Enumeración:</b> Separa elementos de una lista.<br><i>\"Compré pan, leche, huevos y café.\"</i></div><div style='border-left:3px solid #2ECC71; padding-left:10px; background:rgba(46, 204, 113, 0.1); padding:8px; border-radius:0 4px 4px 0;'><b style='color:#27AE60;'>Aclaración (Inciso):</b> Encierra información extra.<br><i>\"Madrid, <b>capital de España</b>, es bonita.\"</i></div></div></div>"
+    },
+    {
+      "titulo": "2. La Coma Criminal (Prohibida)",
+      "texto": "NUNCA se pone coma entre el Sujeto y el Verbo, aunque la frase sea larga.",
+      "formula": "<div class='example-card is-theory'><div style='text-align:center; border:1px solid #E74C3C; padding:10px; border-radius:8px; background:rgba(231, 76, 60, 0.05);'><div style='color:#E74C3C; font-weight:bold; margin-bottom:8px;'>❌ Error Grave</div><div style='font-size:1.1em; margin-bottom:10px;'>\"El niño de la camisa azul, <b style='color:#E74C3C;'>come</b> helado.\"</div><div style='font-size:0.9em;'>El sujeto es 'El niño de la camisa azul'. No puedes separarlo de su acción 'come'.<br><b>Correcto:</b> \"El niño de la camisa azul come helado.\"</div></div></div>"
+    },
+    {
+      "titulo": "3. El Punto y Coma (;) - El Incomprendido",
+      "texto": "Es una pausa mayor que la coma pero menor que el punto. Se usa en dos casos principales.",
+      "formula": "<div class='example-card is-theory'><div style='display:grid; grid-template-columns: 1fr 1fr; gap:10px;'><div style='background:rgba(230, 126, 34, 0.1); border:1px solid #E67E22; border-radius:8px; padding:10px;'><div style='color:#E67E22; font-weight:bold; font-size:0.9em; margin-bottom:4px;'>1. Listas Complejas</div><div style='font-size:0.85em;'>Cuando los elementos de la lista ya tienen comas dentro.</div><div style='font-size:0.85em; margin-top:6px; font-style:italic;'>\"Juan trajo pan; Ana, vino; y Luis, postre.\"</div></div><div style='background:rgba(230, 126, 34, 0.1); border:1px solid #E67E22; border-radius:8px; padding:10px;'><div style='color:#E67E22; font-weight:bold; font-size:0.9em; margin-bottom:4px;'>2. Conectores Largos</div><div style='font-size:0.85em;'>Antes de 'sin embargo', 'no obstante', etc.</div><div style='font-size:0.85em; margin-top:6px; font-style:italic;'>\"Estudió mucho; sin embargo, reprobó.\"</div></div></div></div>"
+    },
+    {
+      "titulo": "4. Dos Puntos (:)",
+      "texto": "Sirven para detener el discurso y anunciar algo importante que sigue.",
+      "formula": "<div class='example-card is-theory'><div style='display:flex; flex-direction:column; gap:8px;'><div style='background:rgba(155, 89, 182, 0.1); border-left:4px solid #9B59B6; padding:8px; border-radius:0 4px 4px 0;'><div style='font-size:0.85em; color:#9B59B6; font-weight:bold; margin-bottom:2px;'>Antes de una Cita</div><div style='font-size:0.95em;'>Y Jesús dijo<b style='color:#9B59B6;'>:</b> \"Amaos los unos a los otros\".</div></div><div style='background:rgba(155, 89, 182, 0.1); border-left:4px solid #9B59B6; padding:8px; border-radius:0 4px 4px 0;'><div style='font-size:0.85em; color:#9B59B6; font-weight:bold; margin-bottom:2px;'>Saludo de Carta</div><div style='font-size:0.95em;'>Querido amigo<b style='color:#9B59B6;'>:</b> <span style='font-size:0.8em; color:#aaa;'>(se escribe abajo)</span><br>Te escribo para...</div></div><div style='background:rgba(155, 89, 182, 0.1); border-left:4px solid #9B59B6; padding:8px; border-radius:0 4px 4px 0;'><div style='font-size:0.85em; color:#9B59B6; font-weight:bold; margin-bottom:2px;'>Anunciar Enumeración</div><div style='font-size:0.95em;'>Necesito dos ingredientes<b style='color:#9B59B6;'>:</b> harina y agua.</div></div></div></div>"
+    }
+  ]
+}

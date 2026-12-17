@@ -1,0 +1,184 @@
+[
+  {
+    "id": "geo-136-01",
+    "nivel": "básico",
+    "tema": "Unidades de Medida",
+    "pregunta": "Si te piden calcular la capacidad de una alberca, ¿en qué unidades debe estar el resultado?",
+    "opciones": [
+      "Metros cúbicos (m³)",
+      "Metros cuadrados (m²)",
+      "Metros lineales (m)",
+      "Grados"
+    ],
+    "correcta": 0,
+    "explicacion": "Regla de dimensiones: <br>1. Distancia (1D) = Metros. <br>2. Área (2D) = Metros Cuadrados. <br>3. <b>Volumen (3D) = Metros Cúbicos ($m^3$).</b>"
+  },
+  {
+    "id": "geo-136-02",
+    "nivel": "básico",
+    "tema": "Volumen del Cubo",
+    "pregunta": "Calcula el volumen de un cubo cuya arista (lado) mide 4 cm.",
+    "opciones": [
+      "64 cm³",
+      "16 cm³",
+      "12 cm³",
+      "96 cm³"
+    ],
+    "correcta": 0,
+    "explicacion": "Fórmula: $V = L^3$. $$ V = 4^3 = 4 \\times 4 \\times 4 = \\mathbf{\\textcolor{#2ECC71}{64}} $$"
+  },
+  {
+    "id": "geo-136-03",
+    "nivel": "intermedio",
+    "tema": "Área Superficial (Cubo)",
+    "pregunta": "¿Cuál es el área TOTAL de las caras de un cubo de lado 3?",
+    "opciones": [
+      "54",
+      "27",
+      "36",
+      "9"
+    ],
+    "correcta": 0,
+    "explicacion": "Un cubo tiene $\\mathbf{\\textcolor{#E74C3C}{6}}$ caras cuadradas idénticas. $$ \\text{Total} = 6 \\times (3^2) = 6 \\times 9 = \\mathbf{\\textcolor{#2ECC71}{54}} $$"
+  },
+  {
+    "id": "geo-136-04",
+    "nivel": "básico",
+    "tema": "Volumen Prisma Rectangular",
+    "pregunta": "Una caja mide 10 cm de largo, 5 cm de ancho y 2 cm de alto. ¿Cuál es su volumen?",
+    "opciones": [
+      "100 cm³",
+      "17 cm³",
+      "50 cm³",
+      "200 cm³"
+    ],
+    "correcta": 0,
+    "explicacion": "Multiplicamos las tres dimensiones: $$ V = 10 \\times 5 \\times 2 = \\mathbf{\\textcolor{#2ECC71}{100}} $$"
+  },
+  {
+    "id": "geo-136-05",
+    "nivel": "intermedio",
+    "tema": "Volumen del Cilindro",
+    "pregunta": "Calcula el volumen de un cilindro con radio base r=2 y altura h=5.",
+    "opciones": [
+      "20π",
+      "10π",
+      "40π",
+      "4π"
+    ],
+    "correcta": 0,
+    "explicacion": "Multiplicamos Área de Base por Altura: $$ V = (\\pi \\cdot \\mathbf{\\textcolor{#E67E22}{2^2}}) \\cdot \\mathbf{\\textcolor{#4A90E2}{5}} = (4\\pi) \\cdot 5 = \\mathbf{\\textcolor{#2ECC71}{20\\pi}} $$"
+  },
+  {
+    "id": "geo-136-06",
+    "nivel": "avanzado",
+    "tema": "Relación Cono-Cilindro",
+    "pregunta": "Un cilindro y un cono tienen la misma base y la misma altura. Si el cilindro tiene un volumen de 300, ¿cuál es el volumen del cono?",
+    "opciones": [
+      "100",
+      "150",
+      "900",
+      "600"
+    ],
+    "correcta": 0,
+    "explicacion": "Regla de oro: El cono vale exactamente <b>un tercio</b> del cilindro. $$ \\text{Cono} = \\frac{300}{\\mathbf{\\textcolor{#E74C3C}{3}}} = \\mathbf{\\textcolor{#2ECC71}{100}} $$"
+  },
+  {
+    "id": "geo-136-07",
+    "nivel": "avanzado",
+    "tema": "Volumen Esfera",
+    "pregunta": "¿Cuál es la fórmula para calcular el volumen de una esfera?",
+    "opciones": [
+      "(4/3)πr³",
+      "4πr²",
+      "πr²h",
+      "(1/3)πr²h"
+    ],
+    "correcta": 0,
+    "explicacion": "Memorízala: 'Cuatro tercios de pi por radio al cubo'. $$ V = \\frac{4}{3}\\pi r^{\\mathbf{\\textcolor{#E74C3C}{3}}} $$ ($4\\pi r^2$ es solo la cáscara/área)."
+  },
+  {
+    "id": "geo-136-08",
+    "nivel": "intermedio",
+    "tema": "Volumen Pirámide",
+    "pregunta": "El volumen de una pirámide es igual a:",
+    "opciones": [
+      "(Área de la base × Altura) / 3",
+      "Área de la base × Altura",
+      "Lado al cubo",
+      "Base por altura sobre 2"
+    ],
+    "correcta": 0,
+    "explicacion": "Al igual que el cono, las pirámides (que terminan en punta) ocupan la tercera parte de un prisma: $$ V = \\frac{A_{base} \\cdot h}{\\mathbf{\\textcolor{#E74C3C}{3}}} $$"
+  },
+  {
+    "id": "geo-136-09",
+    "nivel": "avanzado",
+    "tema": "Escala (Trampa)",
+    "pregunta": "Si duplicas la medida de los lados de un cubo (L pasa a 2L), ¿qué pasa con su volumen?",
+    "opciones": [
+      "Se multiplica por 8",
+      "Se duplica (x2)",
+      "Se cuadruplica (x4)",
+      "Se queda igual"
+    ],
+    "correcta": 0,
+    "explicacion": "Si el factor de escala es $k=2$, el volumen crece al cubo ($k^3$). $$ 2^3 = 8 \\to \\text{Crece } \\mathbf{\\textcolor{#2ECC71}{8 \\text{ veces}}} $$"
+  },
+  {
+    "id": "geo-136-10",
+    "nivel": "avanzado",
+    "tema": "Área Lateral Cilindro",
+    "pregunta": "Si desdoblas la etiqueta de una lata (cilindro), obtienes un rectángulo. ¿Cuál es su área lateral si el radio es r y la altura h?",
+    "opciones": [
+      "2πrh",
+      "πr²h",
+      "πrh",
+      "2πr²"
+    ],
+    "correcta": 0,
+    "explicacion": "La base del rectángulo es el perímetro del círculo ($2\\pi r$) y la altura es $h$. $$ A = \\text{Base} \\cdot \\text{Altura} = \\mathbf{\\textcolor{#2ECC71}{2\\pi rh}} $$"
+  },
+  {
+    "id": "geo-136-11",
+    "nivel": "avanzado",
+    "tema": "Diagonal de un Prisma (Pitágoras 3D)",
+    "pregunta": "Calcula la diagonal espacial (la distancia más larga entre esquinas opuestas) de una caja de 3x4x12 cm.",
+    "opciones": [
+      "13 cm",
+      "19 cm",
+      "12 cm",
+      "15 cm"
+    ],
+    "correcta": 0,
+    "explicacion": "Usamos Pitágoras 3D ($d = \\sqrt{x^2 + y^2 + z^2}$): $$ \\sqrt{3^2 + 4^2 + 12^2} = \\sqrt{9 + 16 + 144} = \\sqrt{169} = \\mathbf{\\textcolor{#2ECC71}{13}} $$"
+  },
+  {
+    "id": "geo-136-12",
+    "nivel": "intermedio",
+    "tema": "Superficie de la Esfera",
+    "pregunta": "¿Cuál es la fórmula para calcular el Área Superficial (la cáscara) de una esfera?",
+    "opciones": [
+      "4πr²",
+      "(4/3)πr³",
+      "πr²",
+      "2πrh"
+    ],
+    "correcta": 0,
+    "explicacion": "El área de la esfera equivale a 4 círculos pegados: $$ A = 4\\pi r^{\\mathbf{\\textcolor{#2ECC71}{2}}} $$ (No confundir con el volumen que lleva tercios)."
+  },
+  {
+    "id": "geo-136-13",
+    "nivel": "avanzado",
+    "tema": "Conversión Volumen-Capacidad",
+    "pregunta": "Una cisterna tiene un volumen de 2 metros cúbicos. ¿Cuántos litros de agua le caben?",
+    "opciones": [
+      "2000 Litros",
+      "200 Litros",
+      "20 Litros",
+      "20000 Litros"
+    ],
+    "correcta": 0,
+    "explicacion": "Conversión clave: $$ \\mathbf{\\textcolor{#4A90E2}{1 \\text{ m}^3}} = \\mathbf{\\textcolor{#2ECC71}{1000 \\text{ Litros}}} $$ Por lo tanto, $2 \\text{ m}^3 = 2000 \\text{ L}$."
+  }
+]

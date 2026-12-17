@@ -1,0 +1,52 @@
+{
+  "meta": {
+    "uuid": "calc-derivada-imp-001",
+    "bloque": "Cálculo Diferencial",
+    "tema": "Derivada Implícita (Visual Pro)",
+    "video_info": {
+      "url": "https://youtu.be/dummy",
+      "id_youtube": "dummy",
+      "duracion": "15 min"
+    },
+    "tags": ["derivada-implicita", "despeje", "regla-cadena", "y-prima"]
+  },
+  "contenido": [
+    {
+      "id": "der-imp-01",
+      "orden": 1,
+      "tipo_visual": "html_custom",
+      "titulo": "1. Explícita vs Implícita",
+      "texto": "Hasta ahora hemos vivido en el mundo ideal donde la $y$ está sola. Pero a veces, las variables están tan enredadas que tratar de despejarlas arruinaría la ecuación.",
+      "niveles": ["prepa", "uni"],
+      "contenido_html": "<div class='example-card is-theory' style='padding:15px;'><div style='display:flex; flex-direction:row; flex-wrap:nowrap; gap:15px; width:100%; align-items:stretch;'><div class='box-result' style='flex:1; border-color:var(--success); background:rgba(46, 204, 113, 0.05); text-align:left;'><div style='font-weight:900; color:var(--success); margin-bottom:10px; text-align:center;'>Función Explícita (Lo Normal)</div><div style='font-size:0.85rem; margin-bottom:10px; text-align:center;'>La $y$ es educada: está sola y despejada a un lado del igual.</div><div style='font-family:monospace; font-size:1.2rem; text-align:center;'>$$y=3x^2+1$$</div><div style='font-size:0.8rem; margin-top:10px; text-align:center; color:var(--text-light);'>Derivamos directo: $y'=6x$.</div></div><div class='box-result' style='flex:1; border-color:var(--wrong); background:rgba(231, 76, 60, 0.05); text-align:left;'><div style='font-weight:900; color:var(--wrong); margin-bottom:10px; text-align:center;'>Función Implícita (El Caos)</div><div style='font-size:0.85rem; margin-bottom:10px; text-align:center;'>La $y$ es 'tóxica': está mezclada con las $x$. ¡No intentes separarlas!</div><div style='font-family:monospace; font-size:1.2rem; text-align:center;'>$$x^2+\\mathbf{\\textcolor{#E67E22}{y}}^2=25$$</div><div style='font-size:0.8rem; margin-top:10px; text-align:center; color:var(--text-light);'>Necesitamos la técnica Implícita.</div></div></div></div>",
+      "puntos_clave": [
+        "Un gran ejemplo de función implícita es la ecuación de la circunferencia $x^2 + y^2 = r^2$. Físicamente, una circunferencia no pasa la 'prueba de la línea vertical', pero aún así le podemos calcular su pendiente."
+      ]
+    },
+    {
+      "id": "der-imp-02",
+      "orden": 2,
+      "tipo_visual": "html_custom",
+      "titulo": "2. La Regla de Oro (La Marca del Crimen)",
+      "texto": "El secreto es simple: Deriva toda la ecuación normalmente. Trata a las $x$ como siempre, pero <b>CADA VEZ</b> que derives algo que tenga una $\\mathbf{\\textcolor{#E67E22}{y}}$, debes dejar su marca: multiplicarlo por $\\mathbf{\\textcolor{#E74C3C}{y'}}$.",
+      "niveles": ["prepa", "uni"],
+      "contenido_html": "<div class='example-card is-definition' style='padding:20px;'><div class='hero-math-box' style='background:var(--surface); border:1px solid var(--border-color); padding:15px; margin-bottom:15px;'><div class='hero-formula' style='font-size:1.5rem;'>$$\\frac{d}{dx}(\\mathbf{\\textcolor{#E67E22}{y}}^3)=3\\mathbf{\\textcolor{#E67E22}{y}}^2\\cdot \\mathbf{\\textcolor{#E74C3C}{y'}}$$</div></div><div style='text-align:center; font-size:0.95rem; color:var(--text);'>Ese $\\mathbf{\\textcolor{#E74C3C}{y'}}$ rojo no es más que la <strong>Regla de la Cadena</strong> actuando de forma oculta, porque recuerda que la $y$ en realidad es una función de $x$ disfrazada.</div></div>",
+      "puntos_clave": [
+        "Si derivas $5y$, el resultado es $5\\mathbf{\\textcolor{#E74C3C}{y'}}$.",
+        "Si derivas $\\sin(y)$, el resultado es $\\cos(y)\\cdot \\mathbf{\\textcolor{#E74C3C}{y'}}$."
+      ]
+    },
+    {
+      "id": "der-imp-03",
+      "orden": 3,
+      "tipo_visual": "html_custom",
+      "titulo": "3. Ejemplo Práctico (Los 3 Pasos)",
+      "texto": "Vamos a derivar la famosa circunferencia $x^2 + y^2 = 25$. El objetivo final del juego es lograr que la $\\mathbf{\\textcolor{#E74C3C}{y'}}$ quede completamente sola.",
+      "niveles": ["prepa", "uni"],
+      "contenido_html": "<div class='example-card is-engineering' style='padding:15px;'><div style='text-align:center; font-weight:bold; margin-bottom:15px; font-family:monospace; font-size:1.2rem; background:var(--surface); padding:10px; border-radius:8px;'>Derivar: $$x^2+y^2=25$$</div><div style='display:flex; flex-direction:column; gap:10px;'><div style='background:rgba(74, 144, 226, 0.05); border-left:4px solid var(--primary); padding:10px;'><div style='font-size:0.85rem; font-weight:bold; color:var(--primary);'>1. Derivar Todo (Aparece la marca)</div><div style='font-family:monospace; font-size:1.1rem; text-align:center; margin-top:5px;'>$$2x+2\\mathbf{\\textcolor{#E67E22}{y}}\\mathbf{\\textcolor{#E74C3C}{y'}}=0$$</div><div style='font-size:0.8rem; color:var(--text-light); text-align:center; margin-top:5px;'>(La derivada de 25 es 0 por ser constante).</div></div><div style='background:rgba(230, 126, 34, 0.05); border-left:4px solid var(--accent); padding:10px;'><div style='font-size:0.85rem; font-weight:bold; color:var(--accent);'>2. Ordenar (Aislar el término con y')</div><div style='font-family:monospace; font-size:1.1rem; text-align:center; margin-top:5px;'>$$2\\mathbf{\\textcolor{#E67E22}{y}}\\mathbf{\\textcolor{#E74C3C}{y'}}=-2x$$</div><div style='font-size:0.8rem; color:var(--text-light); text-align:center; margin-top:5px;'>(El $2x$ normal se fue restando a la derecha).</div></div><div style='background:rgba(46, 204, 113, 0.05); border-left:4px solid var(--success); padding:10px;'><div style='font-size:0.85rem; font-weight:bold; color:var(--success);'>3. Despejar (Pasar dividiendo)</div><div style='font-family:monospace; font-size:1.3rem; text-align:center; font-weight:bold; margin-top:5px;'>$$\\mathbf{\\textcolor{#E74C3C}{y'}}=\\frac{-2x}{2\\mathbf{\\textcolor{#E67E22}{y}}}=\\mathbf{\\textcolor{#2ECC71}{-\\frac{x}{y}}}$$</div><div style='font-size:0.8rem; color:var(--text-light); text-align:center; margin-top:5px;'>(Simplificamos eliminando los números 2).</div></div></div></div>",
+      "puntos_clave": [
+        "A diferencia de las derivadas normales, el resultado de una derivada implícita generalmente incluye tanto a la $x$ como a la $y$ en su respuesta."
+      ]
+    }
+  ]
+}

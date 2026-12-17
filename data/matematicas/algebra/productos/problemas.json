@@ -1,0 +1,1122 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "mate-algebra-productos",
+  "preguntas": [
+    {
+      "id": "mate-algebra-productos-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Binomio al Cuadrado (+)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Desarrolla el siguiente binomio: $(x + 3)^2$",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "x^2 + 6x + 9",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "x^2 + 9",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "x^2 + 3x + 9",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "2x + 6",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Revisa el procedimiento paso a paso.",
+        "formula": "\\begin{aligned} \\text{1. Cuadrado:} &\\quad x^2 \\\\ \\text{2. Doble:} &\\quad 2(x)(3) = \\mathbf{6x} \\\\ \\text{3. Cuadrado:} &\\quad 3^2 = 9 \\\\ \\text{Total:} &\\quad \\mathbf{x^2 + 6x + 9} \\end{aligned}"
+      }
+    },
+    {
+      "id": "mate-algebra-productos-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Binomio al Cuadrado (-)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Desarrolla: $(x - 5)^2$",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "x^2 - 10x + 25",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "x^2 - 25",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "x^2 - 5x + 25",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "x^2 + 10x + 25",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Recuerda: El signo menos solo afecta al **término del medio**.",
+        "formula": "\\begin{aligned} (x)^2 - 2(x)(5) + (5)^2 \\\\ = \\mathbf{x^2 - 10x + 25} \\end{aligned}"
+      }
+    },
+    {
+      "id": "mate-algebra-productos-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Binomios Conjugados",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve rápido: $(x + 7)(x - 7)$",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "x^2 - 49",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "x^2 + 49",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "x^2 - 14x + 49",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "x^2 - 7",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Al ser conjugados (gemelos con signo distinto), el centro se cancela.",
+        "formula": "\\begin{aligned} & (x)^2 - (7)^2 \\\\ = & \\mathbf{x^2 - 49} \\end{aligned}"
+      }
+    },
+    {
+      "id": "mate-algebra-productos-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Término Común",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Multiplica: $(x + 2)(x + 3)$",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "x^2 + 5x + 6",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "x^2 + 6x + 5",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "x^2 + 6",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "x^2 + 5x + 5",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Revisa el procedimiento paso a paso.",
+        "formula": "\\begin{aligned} \\text{Medio (Suma):} &\\quad 2 + 3 = \\mathbf{5} \\\\ \\text{Final (Mult):} &\\quad 2 \\cdot 3 = \\mathbf{6} \\\\ \\text{Resultado:} &\\quad \\mathbf{x^2 + 5x + 6} \\end{aligned}"
+      }
+    },
+    {
+      "id": "mate-algebra-productos-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Coeficientes",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Desarrolla: $(2x + 1)^2$",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "4x^2 + 4x + 1",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "2x^2 + 2x + 1",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "4x^2 + 1",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "4x^2 + 2x + 1",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "¡Ojo! El cuadrado afecta también al número 2.",
+        "formula": "\\begin{aligned} (2x)^2 &= \\mathbf{4}x^2 \\\\ 2(2x)(1) &= 4x \\\\ 1^2 &= 1 \\end{aligned}"
+      }
+    },
+    {
+      "id": "mate-algebra-productos-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Diferencia de Cuadrados",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿A qué es igual $(3x - 4)(3x + 4)$?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "9x^2 - 16",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "9x^2 + 16",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "3x^2 - 16",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "9x - 16",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Elevamos ambos términos al cuadrado y ponemos un menos en medio:",
+        "formula": "\\begin{aligned} (3x)^2 - (4)^2 \\\\ = \\mathbf{9x^2 - 16} \\end{aligned}"
+      }
+    },
+    {
+      "id": "mate-algebra-productos-007",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Término Común (Negativos)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve: $(x - 4)(x + 2)$",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "x^2 - 2x - 8",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "x^2 + 2x - 8",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "x^2 - 6x - 8",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "x^2 - 8",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Cuidado con los signos:",
+        "formula": "\\begin{aligned} \\text{Suma:} &\\quad -4 + 2 = \\mathbf{-2} \\\\ \\text{Mult:} &\\quad -4 \\cdot 2 = \\mathbf{-8} \\\\ \\text{Total:} &\\quad \\mathbf{x^2 - 2x - 8} \\end{aligned}"
+      }
+    },
+    {
+      "id": "mate-algebra-productos-008",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Cubo de un Binomio",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "La expansión correcta de $(a + b)^3$ es...",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "a^3 + 3a^2b + 3ab^2 + b^3",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "a^3 + b^3",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "a^3 + 3ab + b^3",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "3a + 3b",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "No olvides los coeficientes **1, 3, 3, 1**.",
+        "formula": "a^3 + \\mathbf{3}a^2b + \\mathbf{3}ab^2 + b^3"
+      }
+    },
+    {
+      "id": "mate-algebra-productos-009",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Geometría",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "El área de un cuadrado de lado $(x + 5)$ es:",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "x^2 + 10x + 25",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "x^2 + 25",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "4x + 20",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "2x + 10",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "El área de un cuadrado es $\\text{lado} \\times \\text{lado}$, es decir, un **Binomio al Cuadrado**:",
+        "formula": "(x+5)^2 = \\mathbf{x^2 + 10x + 25}"
+      }
+    },
+    {
+      "id": "mate-algebra-productos-010",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Identificación",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué producto notable genera $x^2 - 81$?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "(x+9)(x-9)",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "(x-9)^2",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "(x+9)^2",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "(x-81)(x+1)",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Es una **Diferencia de Cuadrados**. Proviene de multiplicar binomios conjugados (suma por resta) con la raíz cuadrada de 81 (que es 9)."
+      }
+    },
+    {
+      "id": "mate-algebra-productos-011",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Binomio al Cubo (Aplicación)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Calcula el volumen de un cubo de lado $(x + 2)$. O sea: $(x + 2)^3$",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "x^3 + 6x^2 + 12x + 8",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "x^3 + 8",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "x^3 + 2x^2 + 4x + 8",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "3x + 6",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Usamos coeficientes 1, 3, 3, 1:",
+        "formula": "\\begin{aligned} 1(x)^3 &= x^3 \\\\ 3(x^2)(2) &= 6x^2 \\\\ 3(x)(2^2) &= 12x \\\\ 1(2)^3 &= 8 \\end{aligned}"
+      }
+    },
+    {
+      "id": "mate-algebra-productos-012",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Binomio al Cubo (Resta)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Desarrolla con cuidado: $(x - 3)^3$",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "x^3 - 9x^2 + 27x - 27",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "x^3 - 27",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "x^3 + 9x^2 + 27x + 27",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "x^3 - 3x^2 + 3x - 27",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "En resta los signos se alternan $(+, -, +, -)$:",
+        "formula": "\\begin{aligned} & x^3 - 3(x^2)(3) + 3(x)(3^2) - 3^3 \\\\ = & \\mathbf{x^3 - 9x^2 + 27x - 27} \\end{aligned}"
+      }
+    },
+    {
+      "id": "mate-algebra-productos-013",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Término Común (Doble Negativo)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve: $(x - 5)(x - 2)$",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "x^2 - 7x + 10",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "x^2 - 3x + 10",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "x^2 - 7x - 10",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "x^2 + 10",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Revisa el procedimiento paso a paso.",
+        "formula": "\\begin{aligned} \\text{Suma de negativos:} &\\quad -5 - 2 = \\mathbf{-7} \\\\ \\text{Mult. (menos por menos):} &\\quad (-5)(-2) = \\mathbf{+10} \\\\ \\text{Resultado:} &\\quad \\mathbf{x^2 - 7x + 10} \\end{aligned}"
+      }
+    },
+    {
+      "id": "mate-algebra-productos-r-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Binomio al Cuadrado",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Desarrolla el binomio: (x + 5)²",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "x² + 25",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "x² + 10x + 25",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "x² + 5x + 25",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "2x + 10",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "Regla: Cuadrado del primero (x²) + Doble del primero por el segundo (2·x·5=10x) + Cuadrado del segundo (25)."
+      }
+    },
+    {
+      "id": "mate-algebra-productos-r-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Binomio al Cuadrado (Resta)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál es el resultado de (2x - 3)²?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "4x² - 9",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "4x² - 6x + 9",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "4x² - 12x + 9",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "2x² - 12x + 9",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "Cuadrado del primero (2x)² = 4x². Doble del primero por el segundo 2(2x)(-3) = -12x. Cuadrado del segundo (-3)² = +9."
+      }
+    },
+    {
+      "id": "mate-algebra-productos-r-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Binomio al Cuadrado (Potencias)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Desarrolla: (x³ + 2)²",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "x⁶ + 4",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "x⁶ + 4x³ + 4",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "x⁵ + 4x³ + 4",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "x⁹ + 4",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "Cuadrado del primero (x³)² = x⁶ (se multiplican exponentes). Doble del primero por segundo 2(x³)(2) = 4x³. Segundo al cuadrado 4."
+      }
+    },
+    {
+      "id": "mate-algebra-productos-r-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Completar TCP",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué valor debe tener 'k' para que x² + 12x + k sea un Trinomio Cuadrado Perfecto?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "12",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "144",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "36",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "6",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "El término central (12x) es el doble de la raíz. La raíz es 6. El tercer término debe ser el cuadrado de esa raíz: 6² = 36."
+      }
+    },
+    {
+      "id": "mate-algebra-productos-r-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Binomios Conjugados",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve el producto notable: (x - 9)(x + 9)",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "x² - 18x + 81",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "x² + 81",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "x² - 81",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "(x-9)²",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "Es una diferencia de cuadrados. El término central se cancela. Queda el primero al cuadrado (x²) MENOS el segundo al cuadrado (81)."
+      }
+    },
+    {
+      "id": "mate-algebra-productos-r-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Binomios Conjugados (Coeficientes)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve: (3x - 2y)(3x + 2y)",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "9x² - 4y²",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "3x² - 2y²",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "9x - 4y",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "6x² - 4y²",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Elevamos TODO el primer término: (3x)² = 9x². Y todo el segundo: (2y)² = 4y². Resultado: 9x² - 4y²."
+      }
+    },
+    {
+      "id": "mate-algebra-productos-r-007",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Binomios con Término Común",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Multiplica: (x + 4)(x + 2)",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "x² + 8x + 6",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "x² + 6x + 8",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "x² + 8",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "x² + 4x + 8",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "El término central es la SUMA de los no comunes (4+2=6). El término final es la MULTIPLICACIÓN (4·2=8). Resultado: x² + 6x + 8."
+      }
+    },
+    {
+      "id": "mate-algebra-productos-r-008",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Binomios con Término Común (Signos)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Multiplica con signos mixtos: (x - 7)(x + 3)",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "x² - 4x - 21",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "x² - 10x - 21",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "x² + 4x - 21",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "x² - 21",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Suma de no comunes: (-7 + 3) = -4. Producto de no comunes: (-7)(3) = -21. Resultado: x² - 4x - 21."
+      }
+    },
+    {
+      "id": "mate-algebra-productos-r-009",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Binomio al Cubo",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál es el desarrollo correcto de (x + 2)³?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "x³ + 8",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "x³ + 6x² + 12x + 8",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "x³ + 6x² + 6x + 8",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "x³ + 2x² + 4x + 8",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "Fórmula: a³ + 3a²b + 3ab² + b³. Sustituyendo: x³ + 3(x²)(2) + 3(x)(4) + 8 = x³ + 6x² + 12x + 8."
+      }
+    },
+    {
+      "id": "mate-algebra-productos-r-010",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Binomio al Cubo (Resta)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Desarrolla: (x - 1)³",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "x³ - 1",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "x³ - 3x² + 3x - 1",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "x³ + 3x² - 3x + 1",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "x³ - 3x² - 3x - 1",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "En la resta los signos se alternan: (+, -, +, -). x³ - 3x²(1) + 3x(1)² - 1³. Resultado: x³ - 3x² + 3x - 1."
+      }
+    }
+  ]
+}

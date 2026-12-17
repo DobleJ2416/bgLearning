@@ -1,0 +1,24 @@
+{
+  "meta": {
+    "materia": "Literatura",
+    "bloque": "Análisis Literario",
+    "tema": "Narrador, Personajes y Tiempo"
+  },
+  "contenido": [
+    {
+      "titulo": "1. El Narrador: La Voz que Cuenta",
+      "texto": "Lo primero es saber si la voz está DENTRO o FUERA de la historia.",
+      "formula": "<div class='example-card is-theory'><div style='display:grid; grid-template-columns: 1fr 1fr; gap:10px;'><div style='border:1px solid #3498DB; border-radius:8px; padding:10px;'><div style='text-align:center; margin-bottom:5px;'><span style='font-size:1.5em;'>☁️</span><br><b style='color:#3498DB;'>Extradiegético</b><br><span style='font-size:0.8em; opacity:0.8;'>(Fuera de la historia - 3ª Persona)</span></div><div style='font-size:0.85em;'><ul style='padding-left:15px; margin:0;'><li><b>Omnisciente:</b> Es un Dios. Lo sabe todo, incluso lo que piensan y sienten los personajes.<br><i>\"Juan sentía miedo...\"</i></li><li><b>Objetivo (Cámara):</b> Solo cuenta lo que se ve. No sabe pensamientos.</li></ul></div></div><div style='border:1px solid #E67E22; border-radius:8px; padding:10px;'><div style='text-align:center; margin-bottom:5px;'><span style='font-size:1.5em;'>👁️</span><br><b style='color:#E67E22;'>Intradiegético</b><br><span style='font-size:0.8em; opacity:0.8;'>(Dentro de la historia - 1ª Persona)</span></div><div style='font-size:0.85em;'><ul style='padding-left:15px; margin:0;'><li><b>Protagonista:</b> Cuenta SU propia historia.<br><i>\"Yo sentí miedo...\"</i></li><li><b>Testigo:</b> Cuenta la historia de OTRO, pero estaba ahí.<br><i>\"Vi cómo Juan temblaba...\"</i></li></ul></div></div></div></div>"
+    },
+    {
+      "titulo": "2. Los Personajes: Jerarquía",
+      "texto": "No todos son igual de importantes. Se clasifican según su peso en la trama.",
+      "formula": "<div class='example-card is-theory'><table style='width:100%; border-collapse:separate; border-spacing:0 5px; font-size:0.9em;'><tbody><tr><td style='background:rgba(231, 76, 60, 0.1); border-left:4px solid #E74C3C; padding:8px; border-radius:4px;'><b>👑 Principales</b></td><td style='background:rgba(231, 76, 60, 0.05); padding:8px;'><b>Protagonista:</b> El centro de la acción.<br><b>Antagonista:</b> El que se opone al protagonista.</td></tr><tr><td style='background:rgba(52, 152, 219, 0.1); border-left:4px solid #3498DB; padding:8px; border-radius:4px;'><b>🤝 Secundarios</b></td><td style='background:rgba(52, 152, 219, 0.05); padding:8px;'>Ayudan u obstaculizan, pero la historia no es sobre ellos. (El mejor amigo, el ayudante).</td></tr><tr><td style='background:rgba(149, 165, 166, 0.1); border-left:4px solid #95A5A6; padding:8px; border-radius:4px;'><b>👻 Incidentales</b></td><td style='background:rgba(149, 165, 166, 0.05); padding:8px;'>Aparecen una sola vez o para algo fugaz (El mesero, el taxista). También llamados \"ambientales\".</td></tr></tbody></table></div>"
+    },
+    {
+      "titulo": "3. El Tiempo: Jugar con el Reloj",
+      "texto": "La historia rara vez se cuenta en orden perfecto (1-2-3). Los saltos temporales se llaman <b>Anacronías</b>.",
+      "formula": "<div class='example-card is-theory'><div style='display:flex; gap:10px; flex-direction:column;'><div style='display:flex; align-items:center; gap:10px; background:rgba(46, 204, 113, 0.1); padding:8px; border-radius:6px;'><div style='font-size:1.5em;'>➡️</div><div><div style='font-weight:bold; color:#2ECC71;'>Lineal / Cronológico</div><div style='font-size:0.9em;'>Inicio $\\to$ Desarrollo $\\to$ Final. Sin saltos.</div></div></div><div style='display:flex; align-items:center; gap:10px; background:rgba(243, 156, 18, 0.1); padding:8px; border-radius:6px;'><div style='font-size:1.5em;'>⏪</div><div><div style='font-weight:bold; color:#F39C12;'>Analepsis (Flashback)</div><div style='font-size:0.9em;'>Salto al <b>pasado</b>. Recordar algo anterior.</div></div></div><div style='display:flex; align-items:center; gap:10px; background:rgba(155, 89, 182, 0.1); padding:8px; border-radius:6px;'><div style='font-size:1.5em;'>⏩</div><div><div style='font-weight:bold; color:#9B59B6;'>Prolepsis (Flashforward)</div><div style='font-size:0.9em;'>Salto al <b>futuro</b>. Premonición de lo que vendrá.</div></div></div></div></div>"
+    }
+  ]
+}

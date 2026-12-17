@@ -1,0 +1,49 @@
+{
+  "meta": {
+    "materia": "Física",
+    "bloque": "Física Moderna",
+    "tema": "Relatividad y Mecánica Cuántica"
+  },
+  "contenido": [
+    {
+      "titulo": "1.1.1 Relatividad Especial: Dilatación del Tiempo",
+      "texto": "Einstein descubrió que el tiempo no es absoluto. Si viajas muy rápido (cerca de la luz), el tiempo transcurre más lento para ti que para alguien que se queda quieto.",
+      "formula": "<div class='example-card is-theory'><div style='text-align:center; margin-bottom:8px;'>$$ \\Delta t' = \\frac{\\Delta t}{\\sqrt{1 - \\frac{v^2}{c^2}}} $$</div>$\\bullet$ $\\Delta t'$: Tiempo dilatado (viajero).<br>$\\bullet$ $\\Delta t$: Tiempo propio (observador).<br>$\\bullet$ $v$: Velocidad del objeto.<br>$\\bullet$ $c$: Velocidad de la luz ($3 \\times 10^8 m/s$).<br><br><b style='color:#3498DB;'>Ejemplo:</b> Un astronauta viaja al 95% de la velocidad de la luz. Para él pasa 1 año, pero al volver a la Tierra han pasado 3.2 años.</div>"
+    },
+    {
+      "titulo": "1.1.2 Relatividad: Contracción de Longitud",
+      "texto": "Así como el tiempo se estira, el espacio se encoge. Los objetos que se mueven rápido se acortan en la dirección de su movimiento.",
+      "formula": "<div class='example-card is-theory'><div style='text-align:center; margin-bottom:8px;'>$$ L = L_0 \\sqrt{1 - \\frac{v^2}{c^2}} $$</div>$\\bullet$ $L$: Longitud vista por el observador.<br>$\\bullet$ $L_0$: Longitud real (en reposo).<br><br><b style='color:#3498DB;'>Ejemplo:</b> Una nave de 100 metros que pase volando a $0.9c$ se vería desde la Tierra como si midiera solo 43 metros.</div>"
+    },
+    {
+      "titulo": "1.2.1 Equivalencia Masa-Energía",
+      "texto": "La masa y la energía son dos formas de lo mismo. Una pequeña cantidad de materia contiene una energía inmensa.",
+      "formula": "<div class='example-card is-theory'><div style='text-align:center; margin-bottom:8px;'><b style='color:#3498DB; font-size:1.2em;'>$$ E = m \\cdot c^2 $$</b></div>$\\bullet$ $E$: Energía (Joules).<br>$\\bullet$ $m$: Masa (kg).<br><br><b style='color:#3498DB;'>Ejemplo:</b> En la bomba atómica, una pequeña parte del Uranio desaparece (se pierde masa) y se convierte en la explosión (energía).</div>"
+    },
+    {
+      "titulo": "2.1.1 Teoría Cuántica de Planck",
+      "texto": "Max Planck propuso que la energía no es un flujo continuo, sino que viene en 'paquetes' llamados cuantos o fotones.",
+      "formula": "<div class='example-card is-theory'><div style='text-align:center; margin-bottom:8px;'>$$ E = h \\cdot f $$</div>$\\bullet$ $E$: Energía del fotón (Joules).<br>$\\bullet$ $f$: Frecuencia de la luz (Hz).<br>$\\bullet$ $h$: Constante de Planck ($6.626 \\times 10^{-34} J\\cdot s$).<br><br><b style='color:#3498DB;'>Ejemplo:</b> La luz azul tiene mayor frecuencia ($f$) que la roja, por lo tanto, sus fotones llevan más energía ($E$).</div>"
+    },
+    {
+      "titulo": "2.2.1 Efecto Fotoeléctrico",
+      "texto": "Es la emisión de electrones cuando la luz choca contra un metal. Demuestra que la luz actúa como partícula (choque de bolas de billar).",
+      "formula": "<div class='example-card is-theory'><div style='text-align:center; margin-bottom:8px;'>$$ K_{max} = hf - \\phi $$</div>$\\bullet$ $K_{max}$: Energía cinética del electrón que sale.<br>$\\bullet$ $hf$: Energía del fotón que llega.<br>$\\bullet$ $\\phi$: Función de trabajo (energía mínima para arrancar el electrón).<br><br><b style='color:#3498DB;'>Ejemplo:</b> Las celdas solares usan este principio para convertir luz solar en corriente eléctrica.</div>"
+    },
+    {
+      "titulo": "2.3.1 Dualidad Onda-Partícula (De Broglie)",
+      "texto": "Si la luz (onda) actúa como partícula... ¿la materia (partícula) puede actuar como onda? Louis de Broglie dijo que sí.",
+      "formula": "<div class='example-card is-theory'><div style='text-align:center; margin-bottom:8px;'>$$ \\lambda = \\frac{h}{m \\cdot v} $$</div>Toda materia tiene una longitud de onda ($\\lambda$).<br><br><b style='color:#3498DB;'>Ejemplo:</b> Un electrón es tan ligero ($m$ pequeña) que su comportamiento ondulatorio es notorio (se usa en microscopios electrónicos).</div>"
+    },
+    {
+      "titulo": "2.4.1 Principio de Incertidumbre de Heisenberg",
+      "texto": "Es imposible conocer con exactitud la posición y la velocidad de una partícula al mismo tiempo.",
+      "formula": "<div class='example-card is-theory'><div style='text-align:center; margin-bottom:8px;'>$$ \\Delta x \\cdot \\Delta p \\geq \\frac{h}{4\\pi} $$</div>Si sabes exactamente dónde está un electrón ($\\Delta x$ pequeño), pierdes toda información sobre a dónde va ($\\Delta p$ grande).<br><br><b style='color:#3498DB;'>Ejemplo:</b> No es por falta de instrumentos, es una propiedad fundamental de la naturaleza cuántica.</div>"
+    },
+    {
+      "titulo": "3.1.1 Vida Media (Radioactividad)",
+      "texto": "El tiempo necesario para que la mitad de los átomos de una muestra radioactiva se desintegren.",
+      "formula": "<div class='example-card is-theory'><div style='text-align:center; margin-bottom:8px;'>$$ N(t) = N_0 \\left(\\frac{1}{2}\\right)^{\\frac{t}{T_{1/2}}} $$</div>$\\bullet$ $N_0$: Cantidad inicial.<br>$\\bullet$ $T_{1/2}$: Vida media del elemento.<br><br><b style='color:#3498DB;'>Ejemplo:</b> El Carbono-14 tiene una vida media de 5730 años. Si encuentras un hueso con la mitad de C-14, sabes que el animal murió hace 5730 años.</div>"
+    }
+  ]
+}

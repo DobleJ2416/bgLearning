@@ -1,0 +1,1136 @@
+[
+    {
+        "id": "alg-121-01",
+        "nivel": "básico",
+        "tema": "Lenguaje Algebraico",
+        "pregunta": "Traduce al lenguaje algebraico: 'El cuadrado de la diferencia de dos números'.",
+        "opciones": ["x² - y²", "(x - y)²", "x - y²", "2(x - y)"],
+        "correcta": 1,
+        "explicacion": "Primero se expresa la diferencia (resta) dentro de un paréntesis (x-y) y luego se eleva todo al cuadrado."
+    },
+    {
+        "id": "alg-121-02",
+        "nivel": "básico",
+        "tema": "Lenguaje Algebraico",
+        "pregunta": "¿Cómo se escribe 'La tercera parte de un número más su consecutivo'?",
+        "opciones": ["x/3 + (x+1)", "3x + x", "x/3 + x", "(x + x+1)/3"],
+        "correcta": 0,
+        "explicacion": "La tercera parte es división entre 3 (x/3). El consecutivo de un número cualquiera 'x' es 'x+1'."
+    },
+    {
+        "id": "alg-121-03",
+        "nivel": "básico",
+        "tema": "Valor Numérico",
+        "pregunta": "Evalúa la expresión 2a² - 3b si a = 3 y b = -2.",
+        "opciones": ["12", "24", "0", "18"],
+        "correcta": 1,
+        "explicacion": "Sustituimos: 2(3)² - 3(-2). Primero potencia: 2(9) = 18. Luego resta con negativo: -3(-2) = +6. Total: 18 + 6 = 24."
+    },
+    {
+        "id": "alg-121-04",
+        "nivel": "intermedio",
+        "tema": "Leyes de Exponentes",
+        "pregunta": "Simplifica: (x³ · x⁵) / x²",
+        "opciones": ["x⁶", "x⁸", "x⁴", "x¹⁵"],
+        "correcta": 0,
+        "explicacion": "En multiplicación se suman exponentes (3+5=8). En división se restan (8-2=6). Resultado x⁶."
+    },
+    {
+        "id": "alg-121-05",
+        "nivel": "intermedio",
+        "tema": "Leyes de Exponentes",
+        "pregunta": "¿A qué es igual (2x³)²?",
+        "opciones": ["2x⁶", "4x⁶", "4x⁵", "2x⁵"],
+        "correcta": 1,
+        "explicacion": "El exponente afecta al número Y a la letra. 2 al cuadrado es 4. x³ al cuadrado (potencia de potencia) es x⁶."
+    },
+    {
+        "id": "alg-121-06",
+        "nivel": "avanzado",
+        "tema": "Leyes de Exponentes",
+        "pregunta": "Simplifica la expresión con exponente negativo: 3x⁻²",
+        "opciones": ["-6x", "1/(3x²)", "3/x²", "-3x²"],
+        "correcta": 2,
+        "explicacion": "El exponente negativo indica recíproco. Solo afecta a la x, mandándola al denominador. El 3 se queda arriba."
+    },
+    {
+        "id": "alg-121-07",
+        "nivel": "intermedio",
+        "tema": "Exponente Cero",
+        "pregunta": "¿Cuál es el valor de 5x⁰ (si x es diferente de 0)?",
+        "opciones": ["5", "1", "0", "5x"],
+        "correcta": 0,
+        "explicacion": "Por ley de exponentes, x⁰ = 1. El 5 multiplica al 1. Por lo tanto: 5(1) = 5. ¡Cuidado! No es 1 porque el 5 no está elevado a la cero."
+    },
+    {
+        "id": "alg-121-08",
+        "nivel": "avanzado",
+        "tema": "Exponentes Fraccionarios",
+        "pregunta": "Convierte la raíz a exponente fraccionario: ∛(x²)",
+        "opciones": ["x^(2/3)", "x^(3/2)", "x^(1/3)", "x⁶"],
+        "correcta": 0,
+        "explicacion": "Regla: El exponente de adentro (2) va arriba, el índice de la raíz (3) va abajo. Resultado x a la 2/3."
+    },
+    {
+        "id": "alg-122-01",
+        "nivel": "básico",
+        "tema": "Suma y Resta de Polinomios",
+        "pregunta": "Reduce los términos semejantes: 5x - 2y + 3x - 8y",
+        "opciones": ["8x - 10y", "8x + 6y", "2x - 10y", "8x² - 10y²"],
+        "correcta": 0,
+        "explicacion": "Agrupamos familias: (5x + 3x) = 8x. Y (-2y - 8y) = -10y. Resultado: 8x - 10y."
+    },
+    {
+        "id": "alg-122-02",
+        "nivel": "intermedio",
+        "tema": "Suma y Resta de Polinomios",
+        "pregunta": "Realiza la resta: (4a - 2b) - (2a - 5b)",
+        "opciones": ["2a - 7b", "2a + 3b", "6a - 7b", "2a - 3b"],
+        "correcta": 1,
+        "explicacion": "El signo negativo afecta a todo el segundo paréntesis: -2a + 5b. Sumamos: (4a-2a)=2a y (-2b+5b)=+3b."
+    },
+    {
+        "id": "alg-122-03",
+        "nivel": "básico",
+        "tema": "Multiplicación de Polinomios",
+        "pregunta": "Multiplica: -3x(2x² - 4)",
+        "opciones": ["-6x³ - 12x", "-6x³ + 12x", "6x³ + 12x", "-5x³ + 7x"],
+        "correcta": 1,
+        "explicacion": "Multiplicamos el de afuera por cada uno de adentro: (-3x)(2x²) = -6x³. (-3x)(-4) = +12x (menos por menos da más)."
+    },
+    {
+        "id": "alg-122-04",
+        "nivel": "intermedio",
+        "tema": "Multiplicación de Polinomios",
+        "pregunta": "Desarrolla el producto: (x + 2)(x - 4)",
+        "opciones": ["x² - 8", "x² - 2x - 8", "x² + 2x - 8", "x² - 6x - 8"],
+        "correcta": 1,
+        "explicacion": "Multiplicamos: x·x=x², x·(-4)=-4x, 2·x=2x, 2·(-4)=-8. Simplificamos centrales: -4x+2x = -2x."
+    },
+    {
+        "id": "alg-122-05",
+        "nivel": "avanzado",
+        "tema": "División de Polinomios",
+        "pregunta": "Divide entre monomio: (12x⁴ - 8x³) / 4x²",
+        "opciones": ["3x² - 2x", "3x² - 2", "3x⁶ - 2x⁵", "4x² - 2x"],
+        "correcta": 0,
+        "explicacion": "Separamos: 12x⁴/4x² = 3x² (se restan exponentes). Y -8x³/4x² = -2x."
+    },
+    {
+        "id": "alg-122-06",
+        "nivel": "avanzado",
+        "tema": "División Larga",
+        "pregunta": "¿Cuál es el residuo de dividir (x² + 5x + 7) entre (x + 1)?",
+        "opciones": ["0", "1", "3", "7"],
+        "correcta": 2,
+        "explicacion": "Usando la casita: x² entre x toca a x. Multiplicamos x(x+1) y restamos: (5x - x) queda 4x. Bajamos el 7. Ahora 4x entre x toca a 4. Restamos 4(x+1): (4x+7) - (4x+4) = 3."
+    },
+    {
+        "id": "alg-122-07",
+        "nivel": "intermedio",
+        "tema": "División Sintética",
+        "pregunta": "Para dividir (x³ - 2x² + x - 5) entre (x - 2) usando división sintética, ¿qué valor usas como divisor externo?",
+        "opciones": ["-2", "2", "1", "0"],
+        "correcta": 1,
+        "explicacion": "Se usa la raíz del divisor. Si el divisor es x - 2, igualamos a cero: x - 2 = 0 → x = 2."
+    },
+    {
+        "id": "alg-122-08",
+        "nivel": "avanzado",
+        "tema": "División Sintética",
+        "pregunta": "Resuelve por división sintética: (x² - 5x + 6) ÷ (x - 3)",
+        "opciones": ["x - 8", "x - 2", "x + 2", "x + 8"],
+        "correcta": 1,
+        "explicacion": "Coeficientes: [1, -5, 6]. Raíz: 3. Bajamos 1. (1)(3)=3. -5+3=-2. (-2)(3)=-6. 6-6=0. Queda x - 2."
+    },
+    {
+        "id": "alg-122-09",
+        "nivel": "intermedio",
+        "tema": "Resta de Polinomios (Lenguaje)",
+        "pregunta": "De (7x - 3) restar (3x + 2).",
+        "opciones": ["4x - 5", "4x - 1", "10x - 1", "-4x + 5"],
+        "correcta": 0,
+        "explicacion": "Cuidado con el orden: Al primero (7x-3) le quitas el segundo. Queda: 7x - 3 - (3x + 2) = 7x - 3 - 3x - 2 = 4x - 5."
+    },
+    {
+        "id": "alg-122-10",
+        "nivel": "avanzado",
+        "tema": "Multiplicación (Binomio x Trinomio)",
+        "pregunta": "Desarrolla: (x - 1)(x² + x + 1)",
+        "opciones": ["x³ - 1", "x³ + 1", "x³ - 2x² + 1", "x³ + x² - x - 1"],
+        "correcta": 0,
+        "explicacion": "Multiplicamos x por todo el trinomio (x³+x²+x) y luego -1 por todo (-x²-x-1). Al sumar, los términos centrales se cancelan. Queda x³ - 1."
+    },
+    {
+        "id": "alg-123-01",
+        "nivel": "básico",
+        "tema": "Binomio al Cuadrado",
+        "pregunta": "Desarrolla el binomio: (x + 5)²",
+        "opciones": ["x² + 25", "x² + 10x + 25", "x² + 5x + 25", "2x + 10"],
+        "correcta": 1,
+        "explicacion": "Regla: Cuadrado del primero (x²) + Doble del primero por el segundo (2·x·5=10x) + Cuadrado del segundo (25)."
+    },
+    {
+        "id": "alg-123-02",
+        "nivel": "intermedio",
+        "tema": "Binomio al Cuadrado (Resta)",
+        "pregunta": "¿Cuál es el resultado de (2x - 3)²?",
+        "opciones": ["4x² - 9", "4x² - 6x + 9", "4x² - 12x + 9", "2x² - 12x + 9"],
+        "correcta": 2,
+        "explicacion": "Cuadrado del primero (2x)² = 4x². Doble del primero por el segundo 2(2x)(-3) = -12x. Cuadrado del segundo (-3)² = +9."
+    },
+    {
+        "id": "alg-123-03",
+        "nivel": "avanzado",
+        "tema": "Binomio al Cuadrado (Potencias)",
+        "pregunta": "Desarrolla: (x³ + 2)²",
+        "opciones": ["x⁶ + 4", "x⁶ + 4x³ + 4", "x⁵ + 4x³ + 4", "x⁹ + 4"],
+        "correcta": 1,
+        "explicacion": "Cuadrado del primero (x³)² = x⁶ (se multiplican exponentes). Doble del primero por segundo 2(x³)(2) = 4x³. Segundo al cuadrado 4."
+    },
+    {
+        "id": "alg-123-04",
+        "nivel": "avanzado",
+        "tema": "Completar TCP",
+        "pregunta": "¿Qué valor debe tener 'k' para que x² + 12x + k sea un Trinomio Cuadrado Perfecto?",
+        "opciones": ["12", "144", "36", "6"],
+        "correcta": 2,
+        "explicacion": "El término central (12x) es el doble de la raíz. La raíz es 6. El tercer término debe ser el cuadrado de esa raíz: 6² = 36."
+    },
+    {
+        "id": "alg-123-05",
+        "nivel": "básico",
+        "tema": "Binomios Conjugados",
+        "pregunta": "Resuelve el producto notable: (x - 9)(x + 9)",
+        "opciones": ["x² - 18x + 81", "x² + 81", "x² - 81", "(x-9)²"],
+        "correcta": 2,
+        "explicacion": "Es una diferencia de cuadrados. El término central se cancela. Queda el primero al cuadrado (x²) MENOS el segundo al cuadrado (81)."
+    },
+    {
+        "id": "alg-123-06",
+        "nivel": "avanzado",
+        "tema": "Binomios Conjugados (Coeficientes)",
+        "pregunta": "Resuelve: (3x - 2y)(3x + 2y)",
+        "opciones": ["9x² - 4y²", "3x² - 2y²", "9x - 4y", "6x² - 4y²"],
+        "correcta": 0,
+        "explicacion": "Elevamos TODO el primer término: (3x)² = 9x². Y todo el segundo: (2y)² = 4y². Resultado: 9x² - 4y²."
+    },
+    {
+        "id": "alg-123-07",
+        "nivel": "intermedio",
+        "tema": "Binomios con Término Común",
+        "pregunta": "Multiplica: (x + 4)(x + 2)",
+        "opciones": ["x² + 8x + 6", "x² + 6x + 8", "x² + 8", "x² + 4x + 8"],
+        "correcta": 1,
+        "explicacion": "El término central es la SUMA de los no comunes (4+2=6). El término final es la MULTIPLICACIÓN (4·2=8). Resultado: x² + 6x + 8."
+    },
+    {
+        "id": "alg-123-08",
+        "nivel": "intermedio",
+        "tema": "Binomios con Término Común (Signos)",
+        "pregunta": "Multiplica con signos mixtos: (x - 7)(x + 3)",
+        "opciones": ["x² - 4x - 21", "x² - 10x - 21", "x² + 4x - 21", "x² - 21"],
+        "correcta": 0,
+        "explicacion": "Suma de no comunes: (-7 + 3) = -4. Producto de no comunes: (-7)(3) = -21. Resultado: x² - 4x - 21."
+    },
+    {
+        "id": "alg-123-09",
+        "nivel": "avanzado",
+        "tema": "Binomio al Cubo",
+        "pregunta": "¿Cuál es el desarrollo correcto de (x + 2)³?",
+        "opciones": ["x³ + 8", "x³ + 6x² + 12x + 8", "x³ + 6x² + 6x + 8", "x³ + 2x² + 4x + 8"],
+        "correcta": 1,
+        "explicacion": "Fórmula: a³ + 3a²b + 3ab² + b³. Sustituyendo: x³ + 3(x²)(2) + 3(x)(4) + 8 = x³ + 6x² + 12x + 8."
+    },
+    {
+        "id": "alg-123-10",
+        "nivel": "avanzado",
+        "tema": "Binomio al Cubo (Resta)",
+        "pregunta": "Desarrolla: (x - 1)³",
+        "opciones": ["x³ - 1", "x³ - 3x² + 3x - 1", "x³ + 3x² - 3x + 1", "x³ - 3x² - 3x - 1"],
+        "correcta": 1,
+        "explicacion": "En la resta los signos se alternan: (+, -, +, -). x³ - 3x²(1) + 3x(1)² - 1³. Resultado: x³ - 3x² + 3x - 1."
+    },
+    {
+        "id": "alg-124-01",
+        "nivel": "básico",
+        "tema": "Factor Común",
+        "pregunta": "Factoriza la expresión: 4x² - 8x",
+        "opciones": ["4x(x - 2)", "x(4x - 8)", "4(x² - 2x)", "2x(2x - 4)"],
+        "correcta": 0,
+        "explicacion": "El factor común numérico es 4 y literal es x. Dividimos cada término entre 4x: (4x²/4x = x) y (-8x/4x = -2)."
+    },
+    {
+        "id": "alg-124-02",
+        "nivel": "intermedio",
+        "tema": "Factor Común (Potencias)",
+        "pregunta": "Factoriza: 5x³y - 15xy²",
+        "opciones": ["5xy(x² - 3y)", "5x(x²y - 3y²)", "5xy(x - 3y)", "xy(5x² - 15y)"],
+        "correcta": 0,
+        "explicacion": "Sacamos el MCD de 5 y 15 (5) y las letras con MENOR exponente (x y y). Factor común: 5xy. Dividimos: 5x³y/5xy = x², 15xy²/5xy = 3y."
+    },
+    {
+        "id": "alg-124-03",
+        "nivel": "básico",
+        "tema": "Diferencia de Cuadrados",
+        "pregunta": "Factoriza: x² - 100",
+        "opciones": ["(x - 10)²", "(x - 50)(x + 50)", "(x + 10)(x - 10)", "(x + 100)(x - 1)"],
+        "correcta": 2,
+        "explicacion": "Raíz de x² es x. Raíz de 100 es 10. Se forman binomios conjugados: uno suma y otro resta."
+    },
+    {
+        "id": "alg-124-04",
+        "nivel": "intermedio",
+        "tema": "Diferencia de Cuadrados (Coeficientes)",
+        "pregunta": "¿Cuál es la factorización de 4x² - 9?",
+        "opciones": ["(2x - 3)(2x + 3)", "(4x - 3)(4x + 3)", "(2x - 9)(2x + 9)", "(2x - 3)²"],
+        "correcta": 0,
+        "explicacion": "Sacamos raíz a TODO: Raíz de 4x² es 2x. Raíz de 9 es 3. Resultado: (2x - 3)(2x + 3)."
+    },
+    {
+        "id": "alg-124-05",
+        "nivel": "avanzado",
+        "tema": "Diferencia de Cuadrados (Exponente 4)",
+        "pregunta": "Factoriza completamente: x⁴ - 1",
+        "opciones": ["(x² + 1)(x² - 1)", "(x² + 1)(x + 1)(x - 1)", "(x - 1)⁴", "x²(x² - 1)"],
+        "correcta": 1,
+        "explicacion": "Primero es (x² + 1)(x² - 1). Pero (x² - 1) se puede VOLVER a factorizar en (x+1)(x-1). La respuesta completa requiere ambos pasos."
+    },
+    {
+        "id": "alg-124-06",
+        "nivel": "intermedio",
+        "tema": "Trinomio Cuadrado Perfecto",
+        "pregunta": "Factoriza el TCP: x² + 14x + 49",
+        "opciones": ["(x + 7)(x - 7)", "(x + 7)²", "(x + 49)²", "(x + 14)²"],
+        "correcta": 1,
+        "explicacion": "Es un TCP porque las raíces de los extremos (x y 7) multiplicadas por 2 dan el del medio (14x). Se factoriza como binomio al cuadrado."
+    },
+    {
+        "id": "alg-124-07",
+        "nivel": "intermedio",
+        "tema": "Trinomio forma x² + bx + c (Positivos)",
+        "pregunta": "Encuentra los factores de: x² + 5x + 6",
+        "opciones": ["(x + 6)(x - 1)", "(x + 2)(x + 3)", "(x + 5)(x + 1)", "(x - 2)(x - 3)"],
+        "correcta": 1,
+        "explicacion": "Buscamos dos números que multiplicados den 6 y sumados den 5. Esos números son +2 y +3."
+    },
+    {
+        "id": "alg-124-08",
+        "nivel": "intermedio",
+        "tema": "Trinomio forma x² - bx + c (Negativos)",
+        "pregunta": "Factoriza: x² - 9x + 20",
+        "opciones": ["(x + 5)(x + 4)", "(x - 5)(x - 4)", "(x - 10)(x + 2)", "(x - 20)(x + 1)"],
+        "correcta": 1,
+        "explicacion": "Multiplicados dan +20 (signos iguales) y sumados dan -9. Deben ser ambos negativos: -5 y -4."
+    },
+    {
+        "id": "alg-124-09",
+        "nivel": "avanzado",
+        "tema": "Trinomio forma x² + bx - c (Mixtos)",
+        "pregunta": "Factoriza: x² - 2x - 15",
+        "opciones": ["(x - 5)(x + 3)", "(x + 5)(x - 3)", "(x - 15)(x + 1)", "(x - 3)(x - 5)"],
+        "correcta": 0,
+        "explicacion": "Multiplicados dan -15 (signos distintos). Sumados dan -2 (el mayor debe ser negativo). Números: -5 y +3."
+    },
+    {
+        "id": "alg-124-10",
+        "nivel": "avanzado",
+        "tema": "Trinomio forma ax² + bx + c",
+        "pregunta": "Factoriza el trinomio no unitario: 2x² + 7x + 3",
+        "opciones": ["(2x + 1)(x + 3)", "(2x + 3)(x + 1)", "(x + 7)(2x + 3)", "(2x - 1)(x - 3)"],
+        "correcta": 0,
+        "explicacion": "Método de tijera o agrupación: Buscamos factores de 2x² (2x · x) y de 3 (1 · 3) que cruzados sumen 7x. (2x+1)(x+3)."
+    },
+    {
+        "id": "alg-124-11",
+        "nivel": "avanzado",
+        "tema": "Trinomio forma ax² + bx + c",
+        "pregunta": "Factoriza: 3x² - 5x - 2",
+        "opciones": ["(3x + 1)(x - 2)", "(3x - 1)(x + 2)", "(3x - 2)(x + 1)", "(x - 1)(3x + 2)"],
+        "correcta": 0,
+        "explicacion": "Factores de 3x² (3x, x). Factores de -2 (+1, -2). Cruzados: (3x)(-2) = -6x; (x)(1) = x. Suma: -5x. Correcto. Queda (3x+1)(x-2)."
+    },
+    {
+        "id": "alg-124-12",
+        "nivel": "avanzado",
+        "tema": "Diferencia de Cubos",
+        "pregunta": "Factoriza: x³ - 27",
+        "opciones": ["(x - 3)³", "(x - 3)(x² + 3x + 9)", "(x + 3)(x² - 3x + 9)", "(x - 3)(x² - 9)"],
+        "correcta": 1,
+        "explicacion": "Fórmula a³-b³ = (a-b)(a²+ab+b²). Raíz cúbica de 27 es 3. Queda (x-3)(x² + 3x + 9). Nota que el trinomio tiene signos positivos."
+    },
+    {
+        "id": "alg-124-13",
+        "nivel": "avanzado",
+        "tema": "Suma de Cubos",
+        "pregunta": "¿Cómo se factoriza 8x³ + 1?",
+        "opciones": ["(2x + 1)(4x² - 2x + 1)", "(2x - 1)(4x² + 2x + 1)", "(2x + 1)³", "(2x + 1)(4x² + 1)"],
+        "correcta": 0,
+        "explicacion": "Raíz cúbica de 8x³ es 2x. De 1 es 1. Fórmula Suma: (a+b)(a²-ab+b²). El signo de en medio cambia a negativo. (2x+1)(4x²-2x+1)."
+    },
+    {
+        "id": "alg-124-14",
+        "nivel": "avanzado",
+        "tema": "Factorización por Agrupación",
+        "pregunta": "Factoriza: am + bm + an + bn",
+        "opciones": ["(a + b)(m + n)", "(a + m)(b + n)", "(ab)(mn)", "a(m+n) + b"],
+        "correcta": 0,
+        "explicacion": "Agrupamos los dos primeros: m(a+b). Y los dos últimos: n(a+b). Ahora el factor común es el paréntesis (a+b). Resultado: (a+b)(m+n)."
+    },
+    {
+        "id": "alg-124-15",
+        "nivel": "avanzado",
+        "tema": "Factorización Completa",
+        "pregunta": "Factoriza completamente: 2x² - 50",
+        "opciones": ["(2x - 10)(x + 5)", "2(x - 5)(x + 5)", "2(x² - 25)", "(x - 5)²"],
+        "correcta": 1,
+        "explicacion": "Primero sacamos Factor Común 2: 2(x² - 25). Luego factorizamos la diferencia de cuadrados que quedó adentro: 2(x-5)(x+5)."
+    },
+    {
+        "id": "alg-125-01",
+        "nivel": "básico",
+        "tema": "Simplificación de Fracciones",
+        "pregunta": "Simplifica la fracción monomia: (15x³y²) / (5xy)",
+        "opciones": ["3x²y", "3xy", "10x²y", "3x³y"],
+        "correcta": 0,
+        "explicacion": "Dividimos coeficientes: 15/5 = 3. Restamos exponentes de letras iguales: x³⁻¹ = x²; y²⁻¹ = y. Resultado: 3x²y."
+    },
+    {
+        "id": "alg-125-02",
+        "nivel": "intermedio",
+        "tema": "Simplificación (Factorización)",
+        "pregunta": "Simplifica la fracción algebraica: (x² - 9) / (x + 3)",
+        "opciones": ["x - 3", "x + 3", "x - 9", "1 / (x - 3)"],
+        "correcta": 0,
+        "explicacion": "Factorizamos el numerador (diferencia de cuadrados): (x+3)(x-3). Cancelamos el (x+3) de arriba con el de abajo. Queda x - 3."
+    },
+    {
+        "id": "alg-125-03",
+        "nivel": "avanzado",
+        "tema": "Simplificación (Factorización)",
+        "pregunta": "Reduce la expresión: (x² + 2x + 1) / (x + 1)",
+        "opciones": ["x + 1", "x - 1", "x² + 1", "1"],
+        "correcta": 0,
+        "explicacion": "El numerador es un Trinomio Cuadrado Perfecto: (x+1)². Al dividir (x+1)² entre (x+1), nos queda x + 1."
+    },
+    {
+        "id": "alg-125-04",
+        "nivel": "básico",
+        "tema": "Multiplicación de Fracciones",
+        "pregunta": "Multiplica: (2/x) · (x²/4)",
+        "opciones": ["x/2", "2x", "x²/2", "x"],
+        "correcta": 0,
+        "explicacion": "Multiplicamos directo: (2 · x²) / (x · 4) = 2x² / 4x. Simplificamos números (2/4 = 1/2) y letras (x²/x = x). Resultado x/2."
+    },
+    {
+        "id": "alg-125-05",
+        "nivel": "intermedio",
+        "tema": "División de Fracciones",
+        "pregunta": "Divide: (3x/2) ÷ (x/4)",
+        "opciones": ["6", "6x", "3/2", "3x²/8"],
+        "correcta": 0,
+        "explicacion": "Multiplicamos cruzado (o invertimos la segunda): (3x · 4) / (2 · x) = 12x / 2x. Las 'x' se cancelan. 12/2 = 6."
+    },
+    {
+        "id": "alg-125-06",
+        "nivel": "básico",
+        "tema": "Suma (Mismo Denominador)",
+        "pregunta": "Suma: (3x / 5) + (2x / 5)",
+        "opciones": ["x", "5x", "x / 5", "x² / 5"],
+        "correcta": 0,
+        "explicacion": "Como el denominador es igual, se mantiene (5). Sumamos numeradores: 3x + 2x = 5x. Queda 5x/5, que simplificado es x."
+    },
+    {
+        "id": "alg-125-07",
+        "nivel": "intermedio",
+        "tema": "Suma (Diferente Denominador)",
+        "pregunta": "Resuelve: (1/x) + (1/y)",
+        "opciones": ["(x + y) / xy", "2 / (x+y)", "xy / (x+y)", "1 / xy"],
+        "correcta": 0,
+        "explicacion": "El Común Denominador es xy. Para la primera fracción: y(1). Para la segunda: x(1). Sumamos arriba: y + x. Resultado (x+y)/xy."
+    },
+    {
+        "id": "alg-125-08",
+        "nivel": "avanzado",
+        "tema": "Resta de Fracciones",
+        "pregunta": "Resta: (x + 1)/(x - 1) - 1",
+        "opciones": ["2 / (x - 1)", "x / (x - 1)", "1 / (x - 1)", "2"],
+        "correcta": 0,
+        "explicacion": "El entero 1 se convierte en (x-1)/(x-1). La resta es: [(x + 1) - (x - 1)] / (x - 1). Cuidado con el signo: x + 1 - x + 1 = 2. Resultado: 2/(x-1)."
+    },
+    {
+        "id": "alg-125-09",
+        "nivel": "básico",
+        "tema": "Radicales con Letras",
+        "pregunta": "Simplifica la raíz cuadrada: √(36x⁴)",
+        "opciones": ["6x²", "6x", "18x²", "6x⁴"],
+        "correcta": 0,
+        "explicacion": "Raíz de 36 es 6. Para la letra, el exponente se divide entre el índice de la raíz (4 ÷ 2 = 2). Resultado 6x²."
+    },
+    {
+        "id": "alg-125-10",
+        "nivel": "intermedio",
+        "tema": "Exponentes Fraccionarios",
+        "pregunta": "¿Cómo se escribe ∛(x⁶y³) como potencia simplificada?",
+        "opciones": ["x²y", "x³y", "xy²", "xy"],
+        "correcta": 0,
+        "explicacion": "Dividimos exponentes entre 3: x^(6/3) = x². y^(3/3) = y¹. Resultado x²y."
+    },
+    {
+        "id": "alg-125-11",
+        "nivel": "avanzado",
+        "tema": "Racionalización",
+        "pregunta": "Elimina la raíz del denominador: 1 / √x",
+        "opciones": ["√x / x", "x / √x", "x", "√x"],
+        "correcta": 0,
+        "explicacion": "Multiplicamos arriba y abajo por √x. Arriba: 1·√x = √x. Abajo: √x·√x = x. Resultado: √x / x."
+    },
+    {
+        "id": "alg-125-12",
+        "nivel": "avanzado",
+        "tema": "Operaciones con Radicales",
+        "pregunta": "Multiplica: (√x)(√x³)",
+        "opciones": ["x²", "x", "√x⁴", "x³"],
+        "correcta": 0,
+        "explicacion": "Dentro de la raíz se suman exponentes: x¹ · x³ = x⁴. La raíz cuadrada de x⁴ es x²."
+    },
+    {
+        "id": "alg-125-13",
+        "nivel": "intermedio",
+        "tema": "Simplificación de Radicales (Numérico)",
+        "pregunta": "Simplifica la raíz cuadrada de 12 (√12) extrayendo factores.",
+        "opciones": ["2√3", "3√2", "4√3", "6"],
+        "correcta": 0,
+        "explicacion": "Descomponemos 12 en factores donde uno tenga raíz exacta: 4 × 3. La raíz de 4 es 2 y sale fuera. El 3 se queda adentro. Resultado 2√3."
+    },
+    {
+        "id": "alg-125-14",
+        "nivel": "avanzado",
+        "tema": "Suma de Radicales Semejantes",
+        "pregunta": "Resuelve la suma: √8 + √18",
+        "opciones": ["5√2", "√26", "2√13", "7√2"],
+        "correcta": 0,
+        "explicacion": "Simplificamos primero: √8 = √(4·2) = 2√2. √18 = √(9·2) = 3√2. Ahora sumamos peras con peras: 2√2 + 3√2 = 5√2."
+    },
+    {
+        "id": "alg-126-01",
+        "nivel": "básico",
+        "tema": "Despeje Simple (Suma/Resta)",
+        "pregunta": "Resuelve para x: x - 8 = 15",
+        "opciones": ["23", "7", "-7", "120"],
+        "correcta": 0,
+        "explicacion": "La operación inversa de restar 8 es sumar 8. Pasamos el -8 al otro lado sumando: x = 15 + 8 = 23."
+    },
+    {
+        "id": "alg-126-02",
+        "nivel": "básico",
+        "tema": "Despeje Simple (Multiplicación)",
+        "pregunta": "Encuentra el valor de x: 5x = -30",
+        "opciones": ["-6", "6", "-150", "-25"],
+        "correcta": 0,
+        "explicacion": "El 5 está multiplicando a la x. Pasa al otro lado dividiendo (con su mismo signo): x = -30 / 5 = -6."
+    },
+    {
+        "id": "alg-126-03",
+        "nivel": "básico",
+        "tema": "Ecuación de Dos Pasos",
+        "pregunta": "Resuelve: 3x + 4 = 19",
+        "opciones": ["5", "15", "7.6", "4"],
+        "correcta": 0,
+        "explicacion": "Primero quitamos sumas/restas: 3x = 19 - 4 → 3x = 15. Luego quitamos multiplicación: x = 15 / 3 = 5."
+    },
+    {
+        "id": "alg-126-04",
+        "nivel": "intermedio",
+        "tema": "Variables en ambos lados",
+        "pregunta": "Resuelve: 7x - 5 = 2x + 15",
+        "opciones": ["4", "2", "5", "3"],
+        "correcta": 0,
+        "explicacion": "Agrupamos x de un lado y números del otro. 7x - 2x = 15 + 5. Esto da 5x = 20. Dividimos: x = 20 / 5 = 4."
+    },
+    {
+        "id": "alg-126-05",
+        "nivel": "intermedio",
+        "tema": "Signos Negativos",
+        "pregunta": "Resuelve: 10 - x = 12",
+        "opciones": ["-2", "2", "22", "-22"],
+        "correcta": 0,
+        "explicacion": "Despejamos -x = 12 - 10 → -x = 2. Multiplicamos todo por -1 para hacer positiva la x: x = -2."
+    },
+    {
+        "id": "alg-126-06",
+        "nivel": "intermedio",
+        "tema": "Ecuación con Paréntesis",
+        "pregunta": "Encuentra x: 2(x + 3) = 14",
+        "opciones": ["4", "5.5", "11", "7"],
+        "correcta": 0,
+        "explicacion": "Primero dividimos entre 2 o distribuimos. Distribuyendo: 2x + 6 = 14. Restamos 6: 2x = 8. Dividimos: x = 4."
+    },
+    {
+        "id": "alg-126-07",
+        "nivel": "avanzado",
+        "tema": "Ecuación con Paréntesis y Resta",
+        "pregunta": "Resuelve: 3(x - 2) = x + 4",
+        "opciones": ["5", "3", "1", "10"],
+        "correcta": 0,
+        "explicacion": "Distribuimos: 3x - 6 = x + 4. Agrupamos x: 3x - x = 4 + 6. Queda 2x = 10. Resultado x = 5."
+    },
+    {
+        "id": "alg-126-08",
+        "nivel": "intermedio",
+        "tema": "Ecuación Fraccionaria Simple",
+        "pregunta": "Resuelve: x / 4 = 6",
+        "opciones": ["24", "1.5", "10", "2"],
+        "correcta": 0,
+        "explicacion": "El 4 está dividiendo. Pasa al otro lado multiplicando: x = 6 * 4 = 24."
+    },
+    {
+        "id": "alg-126-09",
+        "nivel": "avanzado",
+        "tema": "Proporciones (Cruzado)",
+        "pregunta": "Encuentra x: (x + 2) / 3 = (x - 1) / 2",
+        "opciones": ["7", "5", "1", "-1"],
+        "correcta": 0,
+        "explicacion": "Multiplicamos cruzado: 2(x + 2) = 3(x - 1). Desarrollamos: 2x + 4 = 3x - 3. Agrupamos: 4 + 3 = 3x - 2x. Queda 7 = x."
+    },
+    {
+        "id": "alg-126-10",
+        "nivel": "avanzado",
+        "tema": "Ecuación Fraccionaria (MCM)",
+        "pregunta": "Resuelve: x/2 + x/3 = 10",
+        "opciones": ["12", "6", "10", "5"],
+        "correcta": 0,
+        "explicacion": "Multiplicamos toda la ecuación por el mcm (6) para eliminar fracciones. 3x + 2x = 60. 5x = 60. x = 12."
+    },
+    {
+        "id": "alg-126-11",
+        "nivel": "básico",
+        "tema": "Problema Verbal (Números)",
+        "pregunta": "El doble de un número aumentado en 5 es igual a 25. ¿Cuál es el número?",
+        "opciones": ["10", "15", "20", "5"],
+        "correcta": 0,
+        "explicacion": "Planteamos: 2x + 5 = 25. Restamos 5: 2x = 20. Dividimos: x = 10."
+    },
+    {
+        "id": "alg-126-12",
+        "nivel": "intermedio",
+        "tema": "Problema Verbal (Consecutivos)",
+        "pregunta": "La suma de tres números enteros consecutivos es 63. ¿Cuál es el número menor?",
+        "opciones": ["20", "21", "19", "22"],
+        "correcta": 0,
+        "explicacion": "Planteamos: x + (x+1) + (x+2) = 63. Simplificamos: 3x + 3 = 63. 3x = 60. x = 20."
+    },
+    {
+        "id": "alg-126-13",
+        "nivel": "intermedio",
+        "tema": "Problema Verbal (Edades)",
+        "pregunta": "Ana tiene el triple de la edad de Luis. Si suman 48 años, ¿cuántos años tiene Luis?",
+        "opciones": ["12", "36", "16", "24"],
+        "correcta": 0,
+        "explicacion": "Luis = x, Ana = 3x. Ecuación: x + 3x = 48. 4x = 48. x = 12. Luis tiene 12 años."
+    },
+    {
+        "id": "alg-126-14",
+        "nivel": "avanzado",
+        "tema": "Despeje Literal (Física)",
+        "pregunta": "Despeja la variable 'm' de la fórmula F = ma.",
+        "opciones": ["m = F / a", "m = F - a", "m = Fa", "m = a / F"],
+        "correcta": 0,
+        "explicacion": "La 'a' está multiplicando a la 'm'. Para dejar sola a la 'm', la 'a' pasa dividiendo a la F."
+    },
+    {
+        "id": "alg-126-15",
+        "nivel": "avanzado",
+        "tema": "Ecuación sin solución",
+        "pregunta": "Analiza: 2x + 5 = 2x - 3",
+        "opciones": ["No tiene solución", "0", "Todos los reales", "2"],
+        "correcta": 0,
+        "explicacion": "Si restamos 2x a ambos lados, nos queda 5 = -3, lo cual es FALSO e imposible. Por tanto, no existe valor de x que cumpla la igualdad."
+    },
+    {
+        "id": "alg-127-01",
+        "nivel": "básico",
+        "tema": "Dimensiones de una Matriz",
+        "pregunta": "Si una matriz A tiene 3 filas y 2 columnas, ¿cuál es su dimensión (orden)?",
+        "opciones": ["3 x 2", "2 x 3", "6", "3 + 2"],
+        "correcta": 0,
+        "explicacion": "El orden siempre se expresa como 'Filas x Columnas'. Primero filas (3), luego columnas (2)."
+    },
+    {
+        "id": "alg-127-02",
+        "nivel": "básico",
+        "tema": "Elementos de una Matriz",
+        "pregunta": "En la matriz A, el elemento a₂₃ se refiere al número ubicado en:",
+        "opciones": ["Fila 2, Columna 3", "Fila 3, Columna 2", "Posición 23", "Fila 2 más Columna 3"],
+        "correcta": 0,
+        "explicacion": "El primer subíndice indica la Fila (i=2) y el segundo la Columna (j=3)."
+    },
+    {
+        "id": "alg-127-03",
+        "nivel": "intermedio",
+        "tema": "Suma de Matrices",
+        "pregunta": "Dadas A=[1 2] y B=[3 4], calcula A + B.",
+        "opciones": ["La matriz [4 6]", "La matriz [3 8]", "El número 10", "No se pueden sumar"],
+        "correcta": 0,
+        "explicacion": "Se suman los elementos correspondientes: (1+3)=4 y (2+4)=6. Resultado [4 6]."
+    },
+    {
+        "id": "alg-127-04",
+        "nivel": "intermedio",
+        "tema": "Producto por Escalar",
+        "pregunta": "Si la matriz A = [2 -1], ¿cuánto vale 3A?",
+        "opciones": ["[6 -3]", "[6 -1]", "[5 2]", "[2 -3]"],
+        "correcta": 0,
+        "explicacion": "El escalar (3) multiplica a TODOS los elementos de la matriz. 3(2)=6 y 3(-1)=-3."
+    },
+    {
+        "id": "alg-127-05",
+        "nivel": "básico",
+        "tema": "Determinante 2x2",
+        "pregunta": "Calcula el determinante de la matriz: | 3  1 |\n| 4  2 |",
+        "opciones": ["2", "10", "-2", "5"],
+        "correcta": 0,
+        "explicacion": "Multiplicamos diagonal principal (3x2=6) MENOS diagonal secundaria (4x1=4). 6 - 4 = 2."
+    },
+    {
+        "id": "alg-127-06",
+        "nivel": "intermedio",
+        "tema": "Determinante 2x2 (Negativos)",
+        "pregunta": "Calcula el determinante: | 5  -2 |\n| 3   4 |",
+        "opciones": ["26", "14", "20", "-2"],
+        "correcta": 0,
+        "explicacion": "Principal: (5)(4)=20. Secundaria: (3)(-2)=-6. Fórmula: Principal - Secundaria → 20 - (-6) = 20 + 6 = 26."
+    },
+    {
+        "id": "alg-127-07",
+        "nivel": "avanzado",
+        "tema": "Determinante 3x3 (Regla de Sarrus)",
+        "pregunta": "Para calcular un determinante de 3x3 por Sarrus, ¿qué se hace comúnmente?",
+        "opciones": ["Repetir las dos primeras filas abajo", "Sumar todos los números", "Multiplicar la diagonal solamente", "Dividir entre 3"],
+        "correcta": 0,
+        "explicacion": "Sarrus consiste en copiar las dos primeras filas (o columnas) para poder multiplicar las tres diagonales completas."
+    },
+    {
+        "id": "alg-127-08",
+        "nivel": "avanzado",
+        "tema": "Cálculo Determinante 3x3",
+        "pregunta": "Calcula el determinante de la matriz identidad de 3x3 (1s en diagonal, 0s en el resto).",
+        "opciones": ["1", "0", "3", "9"],
+        "correcta": 0,
+        "explicacion": "El determinante de cualquier matriz identidad siempre es 1. (1*1*1 - 0... = 1)."
+    },
+    {
+        "id": "alg-128-01",
+        "nivel": "básico",
+        "tema": "Concepto de Solución",
+        "pregunta": "Gráficamente, la solución de un sistema de ecuaciones lineales 2x2 representa:",
+        "opciones": ["El punto de intersección de dos rectas", "Dos rectas paralelas", "El área bajo la curva", "La pendiente de una recta"],
+        "correcta": 0,
+        "explicacion": "Resolver el sistema significa encontrar el punto (x, y) por donde pasan AMBAS rectas al mismo tiempo."
+    },
+    {
+        "id": "alg-128-02",
+        "nivel": "básico",
+        "tema": "Método de Reducción",
+        "pregunta": "Resuelve el sistema por suma y resta:\n x + y = 10\n x - y = 2",
+        "opciones": ["x=6, y=4", "x=5, y=5", "x=8, y=2", "x=4, y=6"],
+        "correcta": 0,
+        "explicacion": "Sumamos las ecuaciones verticalmente: (x+x)=2x, (y-y)=0, (10+2)=12. Queda 2x=12 → x=6. Si x=6, entonces 6+y=10 → y=4."
+    },
+    {
+        "id": "alg-128-03",
+        "nivel": "intermedio",
+        "tema": "Método de Sustitución",
+        "pregunta": "Dado el sistema:\n y = 2x\n x + y = 12\n¿Cuál es el valor de x?",
+        "opciones": ["4", "3", "6", "2"],
+        "correcta": 0,
+        "explicacion": "Como y=2x, sustituimos en la segunda: x + (2x) = 12. 3x = 12. x = 4."
+    },
+    {
+        "id": "alg-128-04",
+        "nivel": "básico",
+        "tema": "Método de Cramer (Teoría)",
+        "pregunta": "En la Regla de Cramer, si Δs es el determinante del sistema y Δx es el determinante de x, ¿cómo encuentras x?",
+        "opciones": ["x = Δx / Δs", "x = Δs / Δx", "x = Δx · Δs", "x = Δx - Δs"],
+        "correcta": 0,
+        "explicacion": "La regla establece que cada variable es la división de su determinante específico entre el determinante general del sistema."
+    },
+    {
+        "id": "alg-128-05",
+        "nivel": "intermedio",
+        "tema": "Método de Cramer (Cálculo)",
+        "pregunta": "Para el sistema:\n 2x + 3y = 7\n x - 4y = 2\nCalcula el determinante del sistema (Δs).",
+        "opciones": ["-11", "5", "11", "-5"],
+        "correcta": 0,
+        "explicacion": "Armamos la matriz con los coeficientes de x y y: |2  3| fila 1, |1 -4| fila 2. Calculamos: (2)(-4) - (1)(3) = -8 - 3 = -11."
+    },
+    {
+        "id": "alg-128-06",
+        "nivel": "intermedio",
+        "tema": "Problema Verbal 2x2",
+        "pregunta": "La suma de dos números es 24 y su diferencia es 6. ¿Cuáles son los números?",
+        "opciones": ["15 y 9", "12 y 12", "14 y 10", "18 y 6"],
+        "correcta": 0,
+        "explicacion": "x+y=24 y x-y=6. Sumamos: 2x=30 → x=15. Restamos para hallar y: 15-y=6 → y=9."
+    },
+    {
+        "id": "alg-128-07",
+        "nivel": "avanzado",
+        "tema": "Sistemas 3x3 (Concepto)",
+        "pregunta": "¿Cuántas incógnitas y ecuaciones tiene un sistema 3x3?",
+        "opciones": ["3 ecuaciones, 3 incógnitas (x, y, z)", "3 ecuaciones, 2 incógnitas", "9 ecuaciones", "3 soluciones"],
+        "correcta": 0,
+        "explicacion": "Un sistema 3x3 se llama así porque tiene 3 ecuaciones lineales con 3 variables desconocidas (usualmente x, y, z)."
+    },
+    {
+        "id": "alg-128-08",
+        "nivel": "avanzado",
+        "tema": "Cramer 3x3 (Planteamiento)",
+        "pregunta": "En un sistema 3x3, para hallar el determinante de Z (Δz), ¿qué columna reemplazas por los resultados de las ecuaciones?",
+        "opciones": ["La tercera columna (coeficientes de z)", "La primera columna (coeficientes de x)", "La segunda columna", "Todas las columnas"],
+        "correcta": 0,
+        "explicacion": "Para Δz, quitamos la columna de las Z y ponemos en su lugar los términos independientes (resultados) del sistema."
+    },
+    {
+        "id": "alg-128-09",
+        "nivel": "avanzado",
+        "tema": "Sistemas sin solución",
+        "pregunta": "¿Qué indica si al resolver un sistema obtienes algo como '0 = 5'?",
+        "opciones": ["El sistema no tiene solución (Rectas paralelas)", "El sistema tiene infinitas soluciones", "Hiciste mal el cálculo", "x es igual a 5"],
+        "correcta": 0,
+        "explicacion": "Llegar a una falsedad (0=5) significa que las rectas nunca se tocan; son paralelas. No hay solución."
+    },
+    {
+        "id": "alg-128-10",
+        "nivel": "avanzado",
+        "tema": "Problema de Aplicación",
+        "pregunta": "2 boletos de adulto y 1 de niño cuestan $50. 1 boleto de adulto y 3 de niño cuestan $50. ¿Cuánto cuesta el de adulto?",
+        "opciones": ["$20", "$10", "$15", "$25"],
+        "correcta": 0,
+        "explicacion": "Sistema: 2A + N = 50; A + 3N = 50. Despejamos N de la primera: N = 50 - 2A. Sustituimos en la segunda: A + 3(50 - 2A) = 50. A + 150 - 6A = 50. -5A = -100. A = 20."
+    },
+    {
+        "id": "alg-128-11",
+        "nivel": "avanzado",
+        "tema": "Tipos de Solución (Infinitas)",
+        "pregunta": "Al resolver un sistema, llegas a la expresión '0 = 0'. ¿Qué significa?",
+        "opciones": ["Tiene infinitas soluciones", "No tiene solución", "La solución es 0", "Es un error matemático"],
+        "correcta": 0,
+        "explicacion": "Si las variables desaparecen y queda una verdad absoluta (0=0), significa que las dos ecuaciones representan la MISMA recta (son coincidentes)."
+    },
+    {
+        "id": "alg-128-12",
+        "nivel": "intermedio",
+        "tema": "Método de Igualación",
+        "pregunta": "Si despejas 'x' en ambas ecuaciones y obtienes: x = 3y + 2  y  x = 2y + 5. ¿Cuál es el siguiente paso?",
+        "opciones": ["Igualar: 3y + 2 = 2y + 5", "Sumar: 5y + 7", "Restar: y - 3", "Multiplicar las ecuaciones"],
+        "correcta": 0,
+        "explicacion": "El método de igualación consiste en decir: si x vale esto y x también vale aquello, entonces 'esto' debe ser igual a 'aquello'."
+    },
+    {
+        "id": "alg-128-13",
+        "nivel": "avanzado",
+        "tema": "Comprobación 3x3 (Truco)",
+        "pregunta": "Sin resolver todo el sistema, verifica cuál opción es solución para la ecuación: x + y + z = 6",
+        "opciones": ["(1, 2, 3)", "(2, 2, 0)", "(1, 1, 1)", "(3, 0, 0)"],
+        "correcta": 0,
+        "explicacion": "Sustituimos los valores (x,y,z) en la ecuación: 1 + 2 + 3 = 6. ¡Cumple! Las otras opciones no suman 6."
+    },
+    {
+        "id": "alg-129-01",
+        "nivel": "básico",
+        "tema": "Concepto de Ecuación Cuadrática",
+        "pregunta": "¿Cuál es la característica principal de una ecuación de segundo grado?",
+        "opciones": ["El mayor exponente de la incógnita es 2", "Tiene dos incógnitas diferentes", "Siempre da resultados negativos", "No tiene término independiente"],
+        "correcta": 0,
+        "explicacion": "Una ecuación es cuadrática si la variable (x) está elevada al cuadrado (x²) como potencia máxima."
+    },
+    {
+        "id": "alg-129-02",
+        "nivel": "básico",
+        "tema": "Incompleta Pura (ax² + c = 0)",
+        "pregunta": "Resuelve: x² - 25 = 0",
+        "opciones": ["5 y -5", "Solo 5", "25 y -25", "No tiene solución"],
+        "correcta": 0,
+        "explicacion": "Despejamos: x² = 25. Sacamos raíz cuadrada a ambos lados: x = ±√25. Las soluciones son +5 y -5."
+    },
+    {
+        "id": "alg-129-03",
+        "nivel": "intermedio",
+        "tema": "Incompleta Mixta (ax² + bx = 0)",
+        "pregunta": "Encuentra las raíces de: x² - 4x = 0",
+        "opciones": ["0 y 4", "4 y -4", "0 y -4", "Solo 4"],
+        "correcta": 0,
+        "explicacion": "Factorizamos por término común: x(x - 4) = 0. Para que dé cero, o la x de afuera vale 0, o el paréntesis (x-4) vale 0 (x=4)."
+    },
+    {
+        "id": "alg-129-04",
+        "nivel": "intermedio",
+        "tema": "Solución por Factorización",
+        "pregunta": "Resuelve la ecuación cuadrática: x² + 3x + 2 = 0",
+        "opciones": ["-1 y -2", "1 y 2", "-1 y 2", "1 y -2"],
+        "correcta": 0,
+        "explicacion": "Factorizamos: (x+2)(x+1)=0. Igualamos cada paréntesis a cero: x+2=0 → x=-2; x+1=0 → x=-1."
+    },
+    {
+        "id": "alg-129-05",
+        "nivel": "básico",
+        "tema": "Fórmula General (Teoría)",
+        "pregunta": "¿Cuál es la Fórmula General para resolver ax² + bx + c = 0?",
+        "opciones": ["x = (-b ± √(b² - 4ac)) / 2a", "x = -b ± √(b² - 4ac)", "x = (b ± √(b² + 4ac)) / 2a", "x = (-b ± √(a² + b²)) / 2"],
+        "correcta": 0,
+        "explicacion": "La fórmula correcta lleva el '-b' al inicio, resta '4ac' dentro de la raíz y divide TODO entre '2a'."
+    },
+    {
+        "id": "alg-129-06",
+        "nivel": "avanzado",
+        "tema": "Aplicación Fórmula General",
+        "pregunta": "Usa la fórmula general para resolver: x² - 5x + 6 = 0",
+        "opciones": ["3 y 2", "-3 y -2", "6 y 1", "5 y 1"],
+        "correcta": 0,
+        "explicacion": "a=1, b=-5, c=6. Sustituimos: -(-5)±√((-5)² - 4(1)(6)) / 2. Queda: (5±√(25-24))/2 = (5±1)/2. x1=3, x2=2."
+    },
+    {
+        "id": "alg-129-07",
+        "nivel": "avanzado",
+        "tema": "Discriminante (Concepto)",
+        "pregunta": "Si el discriminante (b² - 4ac) es negativo (< 0), ¿cómo son las raíces?",
+        "opciones": ["Imaginarias (No tiene solución real)", "Reales y diferentes", "Reales e iguales", "Una es cero"],
+        "correcta": 0,
+        "explicacion": "No existen raíces cuadradas reales de números negativos. Por tanto, las soluciones pertenecen al campo de los números complejos."
+    },
+    {
+        "id": "alg-129-08",
+        "nivel": "intermedio",
+        "tema": "Análisis del Discriminante",
+        "pregunta": "Calcula el discriminante de x² + 4x + 4 = 0 y determina sus raíces.",
+        "opciones": ["Cero (Una raíz real única)", "Positivo (Dos raíces reales)", "Negativo (Raíces imaginarias)", "Cuatro"],
+        "correcta": 0,
+        "explicacion": "b² - 4ac = (4)² - 4(1)(4) = 16 - 16 = 0. Si el discriminante es 0, hay una sola raíz real (doble)."
+    },
+    {
+        "id": "alg-129-09",
+        "nivel": "avanzado",
+        "tema": "Propiedades de las Raíces (Suma)",
+        "pregunta": "Sin resolver la ecuación, ¿cuánto suman las raíces de 2x² - 8x + 5 = 0?",
+        "opciones": ["4", "-4", "2.5", "8"],
+        "correcta": 0,
+        "explicacion": "Propiedad: La suma de raíces (x₁ + x₂) es igual a -b/a. Aquí -(-8)/2 = 8/2 = 4."
+    },
+    {
+        "id": "alg-129-10",
+        "nivel": "avanzado",
+        "tema": "Propiedades de las Raíces (Producto)",
+        "pregunta": "¿Cuál es el producto de las raíces (x₁ · x₂) de la ecuación 3x² - x - 6 = 0?",
+        "opciones": ["-2", "2", "-6", "6"],
+        "correcta": 0,
+        "explicacion": "Propiedad: El producto de raíces es c/a. Aquí c=-6 y a=3. Entonces: -6/3 = -2."
+    },
+    {
+        "id": "alg-129-11",
+        "nivel": "intermedio",
+        "tema": "Reconstrucción de Ecuación",
+        "pregunta": "Si las raíces de una ecuación son x=3 y x=-2, ¿cuál es la ecuación?",
+        "opciones": ["(x - 3)(x + 2) = 0", "(x + 3)(x - 2) = 0", "x² + x - 6 = 0", "x² - 5x + 6 = 0"],
+        "correcta": 0,
+        "explicacion": "Si x=3, el factor es (x-3). Si x=-2, el factor es (x+2). Multiplicamos: (x-3)(x+2) = x² + 2x - 3x - 6 = x² - x - 6 = 0."
+    },
+    {
+        "id": "alg-129-12",
+        "nivel": "básico",
+        "tema": "Problema de Aplicación (Geometría)",
+        "pregunta": "El área de un cuadrado es 100 m². Plantea la ecuación para encontrar su lado x.",
+        "opciones": ["x² = 100", "4x = 100", "x + x = 100", "2x² = 100"],
+        "correcta": 0,
+        "explicacion": "El área de un cuadrado es lado por lado (x · x = x²). Por lo tanto x² = 100."
+    },
+    {
+        "id": "alg-129-13",
+        "nivel": "intermedio",
+        "tema": "Ordenamiento de Ecuación",
+        "pregunta": "Antes de resolver, lleva a la forma estándar: x(x + 3) = 5x + 3",
+        "opciones": ["x² - 2x - 3 = 0", "x² + 8x + 3 = 0", "x² + 2x - 3 = 0", "x² - 2x + 3 = 0"],
+        "correcta": 0,
+        "explicacion": "Primero multiplicamos: x² + 3x = 5x + 3. Pasamos todo a la izquierda: x² + 3x - 5x - 3 = 0. Simplificamos: x² - 2x - 3 = 0."
+    },
+    {
+        "id": "alg-129-14",
+        "nivel": "avanzado",
+        "tema": "Raíces Imaginarias",
+        "pregunta": "Resuelve la ecuación incompleta: x² + 36 = 0",
+        "opciones": ["± 6i", "± 6", "No tiene solución", "6i"],
+        "correcta": 0,
+        "explicacion": "Despejamos: x² = -36. x = ±√-36. Como la raíz es de un negativo, usamos la unidad imaginaria 'i'. Raíz de 36 es 6. Resultado: ±6i."
+    },
+    {
+        "id": "alg-129-15",
+        "nivel": "avanzado",
+        "tema": "Ecuación Bicuadrada (Introducción)",
+        "pregunta": "Resuelve la ecuación de cuarto grado usando cambio de variable: x⁴ - 5x² + 4 = 0",
+        "opciones": ["±1 y ±2", "1 y 4", "±1 y ±4", "2 y 4"],
+        "correcta": 0,
+        "explicacion": "Pensamos como si x² fuera una sola letra 'u'. Buscamos números que multiplicados den 4 y sumados -5 (-1 y -4). Entonces x²=1 y x²=4. Sacamos raíz a todo: x=±1 y x=±2."
+    },
+    {
+        "id": "alg-1210-01",
+        "nivel": "básico",
+        "tema": "Teorema Fundamental del Álgebra",
+        "pregunta": "¿Cuántas raíces (soluciones) tiene la ecuación polinomial: 5x⁴ - 3x³ + 2 = 0?",
+        "opciones": ["4 raíces", "3 raíces", "5 raíces", "Depende de x"],
+        "correcta": 0,
+        "explicacion": "El Teorema Fundamental establece que el número de raíces (contando reales y complejas) es igual al grado mayor del polinomio. Grado 4 = 4 raíces."
+    },
+    {
+        "id": "alg-1210-02",
+        "nivel": "intermedio",
+        "tema": "Teorema del Factor",
+        "pregunta": "Si al evaluar un polinomio P(x) con x = 2 el resultado es 0 (P(2)=0), ¿qué significa?",
+        "opciones": ["Que (x - 2) es un factor del polinomio", "Que el polinomio está mal", "Que el residuo es 2", "Que (x + 2) es un factor"],
+        "correcta": 0,
+        "explicacion": "Si el residuo es cero, la división es exacta. Significa que x=2 es una raíz y (x-2) es un factor divisor."
+    },
+    {
+        "id": "alg-1210-03",
+        "nivel": "avanzado",
+        "tema": "Teorema de la Raíz Racional (Candidatos)",
+        "pregunta": "Para el polinomio 2x³ + ... + 3, ¿cuáles son los posibles candidatos a raíz racional?",
+        "opciones": ["±1, ±3, ±1/2, ±3/2", "±1, ±2, ±3", "Solo 1 y 3", "±1, ±2, ±1/3"],
+        "correcta": 0,
+        "explicacion": "Los candidatos (p/q) salen de dividir los factores del término independiente (3: ±1, ±3) entre los factores del coeficiente principal (2: ±1, ±2)."
+    },
+    {
+        "id": "alg-1210-04",
+        "nivel": "intermedio",
+        "tema": "Ecuación Cúbica Incompleta",
+        "pregunta": "Resuelve: x³ - 4x = 0",
+        "opciones": ["0, 2 y -2", "2 y -2", "0 y 4", "0, 4 y -4"],
+        "correcta": 0,
+        "explicacion": "Factorizamos x: x(x² - 4) = 0. Primera raíz x=0. El paréntesis es diferencia de cuadrados (x+2)(x-2), raíces -2 y 2."
+    },
+    {
+        "id": "alg-1210-05",
+        "nivel": "avanzado",
+        "tema": "Resolución por División Sintética",
+        "pregunta": "Halla las raíces de x³ - 2x² - x + 2 = 0 sabiendo que x=1 es una raíz.",
+        "opciones": ["1, -1, 2", "1, 1, 2", "1, -2, -2", "1, 0, 2"],
+        "correcta": 0,
+        "explicacion": "Dividimos sintéticamente entre 1. El resultado es x² - x - 2. Factorizamos ese trinomio: (x-2)(x+1). Las raíces son 2 y -1. Más la original (1)."
+    },
+    {
+        "id": "alg-1210-06",
+        "nivel": "básico",
+        "tema": "Interpretación Gráfica",
+        "pregunta": "En la gráfica de un polinomio, ¿qué representan los puntos donde la curva corta al eje X?",
+        "opciones": ["Las raíces reales de la ecuación", "El término independiente", "El vértice", "Las raíces imaginarias"],
+        "correcta": 0,
+        "explicacion": "Las raíces reales son los valores de x donde y=0, es decir, las intersecciones con el eje horizontal."
+    },
+    {
+        "id": "alg-1210-07",
+        "nivel": "avanzado",
+        "tema": "Naturaleza de Raíces Complejas",
+        "pregunta": "Si un polinomio con coeficientes reales tiene una raíz compleja 3 + i, ¿cuál debe ser obligatoriamente otra raíz?",
+        "opciones": ["3 - i", "-3 + i", "-3 - i", "No tiene otra"],
+        "correcta": 0,
+        "explicacion": "Las raíces complejas siempre vienen en parejas conjugadas. Si (a+bi) es raíz, entonces (a-bi) también lo es."
+    },
+    {
+        "id": "alg-1210-08",
+        "nivel": "intermedio",
+        "tema": "Construcción de Polinomios",
+        "pregunta": "¿Qué ecuación cúbica tiene como raíces a -1, 1 y 3?",
+        "opciones": ["x³ - 3x² - x + 3 = 0", "x³ + 3x² + x + 3 = 0", "x³ - x² - 3 = 0", "x(x-1)(x-3) = 0"],
+        "correcta": 0,
+        "explicacion": "Factores: (x+1), (x-1), (x-3). Multiplicamos los primeros dos (conjugados): (x²-1). Luego por el tercero: (x²-1)(x-3) = x³ - 3x² - x + 3."
+    },
+    {
+        "id": "alg-1211-01",
+        "nivel": "básico",
+        "tema": "Regla del Negativo",
+        "pregunta": "Resuelve la desigualdad: -3x > 12",
+        "opciones": ["x < -4", "x > -4", "x < 4", "x > 4"],
+        "correcta": 0,
+        "explicacion": "Al dividir entre un número negativo (-3), el sentido de la desigualdad SE INVIERTE. De 'mayor que' pasa a 'menor que'. x < 12/-3."
+    },
+    {
+        "id": "alg-1211-02",
+        "nivel": "básico",
+        "tema": "Notación de Intervalos",
+        "pregunta": "¿Cómo se escribe en notación de intervalo la expresión 'x es mayor o igual a 5' (x ≥ 5)?",
+        "opciones": ["[5, ∞)", "(5, ∞)", "(-∞, 5]", "[5, ∞]"],
+        "correcta": 0,
+        "explicacion": "El 'igual' (≥) implica corchete [ (cerrado). El infinito siempre lleva paréntesis ). Por lo tanto: [5, ∞)."
+    },
+    {
+        "id": "alg-1211-03",
+        "nivel": "intermedio",
+        "tema": "Inecuación Lineal",
+        "pregunta": "Resuelve: 2x - 5 < x + 3",
+        "opciones": ["x < 8", "x > 8", "x < -2", "x > 2"],
+        "correcta": 0,
+        "explicacion": "Agrupamos x: 2x - x < 3 + 5. Resultado: x < 8."
+    },
+    {
+        "id": "alg-1211-04",
+        "nivel": "avanzado",
+        "tema": "Inecuación Doble",
+        "pregunta": "Resuelve la desigualdad simultánea: 4 < 2x < 10",
+        "opciones": ["2 < x < 5", "4 < x < 10", "2 > x > 5", "x < 5"],
+        "correcta": 0,
+        "explicacion": "Dividimos TODA la expresión entre 2. 4/2 < 2x/2 < 10/2. Queda 2 < x < 5."
+    },
+    {
+        "id": "alg-1211-05",
+        "nivel": "avanzado",
+        "tema": "Inecuación Cuadrática (Menor que)",
+        "pregunta": "Resuelve: x² < 9",
+        "opciones": ["-3 < x < 3", "x < 3", "x > 3", "x < -3 o x > 3"],
+        "correcta": 0,
+        "explicacion": "Buscamos números cuyo cuadrado sea MENOR que 9. Son los que están 'atrapados' entre -3 y 3."
+    },
+    {
+        "id": "alg-1211-06",
+        "nivel": "avanzado",
+        "tema": "Inecuación Cuadrática (Mayor que)",
+        "pregunta": "Resuelve: x² - 4 > 0",
+        "opciones": ["x < -2 o x > 2", "-2 < x < 2", "x > 2", "x > 4"],
+        "correcta": 0,
+        "explicacion": "Raíces son ±2. Como es MAYOR que cero, buscamos los extremos (lo de afuera). x debe ser menor que -2 o mayor que 2."
+    },
+    {
+        "id": "alg-1211-07",
+        "nivel": "intermedio",
+        "tema": "Valor Absoluto (Menor)",
+        "pregunta": "Resuelve: |x| ≤ 4",
+        "opciones": ["[-4, 4]", "(-∞, 4]", "[4, ∞)", "(-4, 4)"],
+        "correcta": 0,
+        "explicacion": "Significa que la distancia a cero es menor o igual a 4. Es el intervalo cerrado entre -4 y 4."
+    },
+    {
+        "id": "alg-1211-08",
+        "nivel": "avanzado",
+        "tema": "Valor Absoluto (Mayor)",
+        "pregunta": "Resuelve: |x| > 3",
+        "opciones": ["x < -3 o x > 3", "-3 < x < 3", "x > 3", "x > -3"],
+        "correcta": 0,
+        "explicacion": "Significa que la distancia es MAYOR a 3. O estás muy a la derecha (x > 3) o muy a la izquierda (x < -3)."
+    },
+    {
+        "id": "alg-1211-09",
+        "nivel": "avanzado",
+        "tema": "Inecuación Cuadrática (Factorización)",
+        "pregunta": "Resuelve: x² - 5x + 6 < 0",
+        "opciones": ["(2, 3)", "(-∞, 2) U (3, ∞)", "[2, 3]", "No tiene solución"],
+        "correcta": 0,
+        "explicacion": "Factorizamos: (x-2)(x-3) < 0. Puntos críticos: 2 y 3. Como buscamos donde es MENOR (negativo), es la región ENTRE los puntos: (2, 3)."
+    },
+    {
+        "id": "alg-1211-10",
+        "nivel": "avanzado",
+        "tema": "Inecuación Racional (Fracción)",
+        "pregunta": "¿Cuál es la solución de (x - 1) / (x + 2) ≥ 0?",
+        "opciones": ["(-∞, -2) U [1, ∞)", "(-∞, -2] U [1, ∞)", "(-2, 1]", "[-2, 1]"],
+        "correcta": 0,
+        "explicacion": "Puntos críticos: Numerador x=1 (cerrado, puede ser 0), Denominador x=-2 (abierto, nunca dividir por 0). Evaluando signos, es positivo en los extremos."
+    }
+]

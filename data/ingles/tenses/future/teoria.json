@@ -1,0 +1,180 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "ingl-tenses-future",
+    "materia": "Inglés",
+    "bloque": "Tiempos Verbales (Tenses)",
+    "tema": "Future (Will vs Going To)",
+    "niveles": [
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": [
+      "future",
+      "will",
+      "going-to",
+      "tenses"
+    ]
+  },
+  "secciones": [
+    {
+      "id": "will-futuro-incierto-espontaneo",
+      "titulo": "Will (Decisiones espontáneas, promesas y opiniones)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "**Will** es un auxiliar modal invariable (no cambia con he, she o it). Se usa para decisiones tomadas en el instante, promesas, ofrecimientos y predicciones basadas en una opinión personal."
+        },
+        {
+          "tipo": "tabla",
+          "titulo": "Estructuras con WILL",
+          "columnas": [
+            "Forma",
+            "Estructura",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              "**Afirmativa**",
+              "Sujeto + **will** + verbo base",
+              "Elena **will present** her prototype next week."
+            ],
+            [
+              "**Negativa**",
+              "Sujeto + **won't** (will not) + verbo base",
+              "She **won't arrive** on time."
+            ],
+            [
+              "**Pregunta**",
+              "**Will** + sujeto + verbo base + ?",
+              "**Will** they travel to Merida next month?"
+            ]
+          ],
+          "notaPie": "El verbo principal siempre va en forma base: nunca agregues **-s**, **-ing** ni **to** después de **will** o **won't**."
+        },
+        {
+          "tipo": "comparacion",
+          "titulo": "Usos clave de WILL",
+          "items": [
+            {
+              "titulo": "⚡ Decisión al momento",
+              "descripcion": "Reaccionas de inmediato a una situación inesperada que no estaba planeada.",
+              "ejemplo": "'Someone is knocking.' → 'I **will** open it.' · 'I forgot my wallet.' → 'I **will** pay for you.'",
+              "tono": "principal"
+            },
+            {
+              "titulo": "🤝 Promesas y ofrecimientos",
+              "descripcion": "Te comprometes a ayudar o aseguras una acción futura.",
+              "ejemplo": "I **will** help you carry them. · I promise I **won't** tell anyone.",
+              "tono": "exito"
+            },
+            {
+              "titulo": "🔮 Opinión o probabilidad",
+              "descripcion": "Predicciones sin evidencia física directa; suelen llevar 'I think', 'I believe' o 'probably'.",
+              "ejemplo": "I think our team **will** win. · Mom **will** probably be upset.",
+              "tono": "definicion"
+            }
+          ]
+        },
+        {
+          "tipo": "destacado",
+          "variante": "advertencia",
+          "titulo": "Trampas clásicas con WILL",
+          "texto": "• **Sin '-s' ni 'to':** Escribe 'He will **buy**' (nunca 'He will buys' ni 'He will to buy').\n• **Negación irregular:** La contracción de 'will not' es **won't** (nunca 'willn't' ni 'doesn't will').\n• **Cláusulas de tiempo:** Después de conectores como **when**, **as soon as**, **before** o **until**, usa **Presente Simple** en lugar de repetir 'will': 'I **will** call you as soon as I **arrive**'."
+        }
+      ],
+      "puntosClave": [
+        "Usa **will** para decisiones espontáneas, promesas, ofrecimientos y opiniones ('I think', 'probably').",
+        "Después de **will / won't**, el verbo siempre va en **forma base** sin '-s' ni 'to'.",
+        "Tras conectores temporales como **as soon as** o **when**, usa **Presente Simple** ('as soon as I arrive')."
+      ]
+    },
+    {
+      "id": "going-to-futuro-planeado",
+      "titulo": "Be Going To (Planes previos y predicciones con evidencia)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "**Be going to** se utiliza cuando ya existe un **plan o intención decidida antes de hablar**, o cuando ves **evidencia clara en el presente** de que algo está por suceder."
+        },
+        {
+          "tipo": "tabla",
+          "titulo": "Estructuras con BE GOING TO",
+          "columnas": [
+            "Forma",
+            "Estructura",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              "**Afirmativa**",
+              "Sujeto + **am / is / are + going to** + verbo base",
+              "I **am going to** visit my grandparents. · We **are going to** study tonight."
+            ],
+            [
+              "**Negativa**",
+              "Sujeto + **am not / isn't / aren't + going to** + verbo base",
+              "She **isn't going to** take the bus today."
+            ],
+            [
+              "**Pregunta**",
+              "**Am / Is / Are** + sujeto + **going to** + verbo base + ?",
+              "**Are** you **going to** attend the workshop tomorrow?"
+            ]
+          ],
+          "notaPie": "Nunca omitas el verbo **to be** (am/is/are) ni la preposición **to**, y recuerda que en preguntas no se usa 'Do'."
+        },
+        {
+          "tipo": "comparacion",
+          "titulo": "Contraste rápido: Going To vs. Will",
+          "items": [
+            {
+              "titulo": "📅 Plan ya preparado (Going to)",
+              "descripcion": "La decisión se tomó antes y ya existen preparativos (boletos, materiales o agenda).",
+              "ejemplo": "I bought blue paint because I **am going to** paint my bedroom.",
+              "tono": "exito"
+            },
+            {
+              "titulo": "👀 Evidencia visible (Going to)",
+              "descripcion": "Hay una señal física evidente en el presente ('Look!', 'Watch out!').",
+              "ejemplo": "Look at those dark clouds! It **is going to** rain. · Watch out! That glass **is going to** fall.",
+              "tono": "alerta"
+            },
+            {
+              "titulo": "⚡ Respuesta espontánea (Will)",
+              "descripcion": "Decides actuar en ese mismo instante al enterarte de la situación.",
+              "ejemplo": "'Really? I'm free today, so I **will** help you!'",
+              "tono": "principal"
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "Conjuga siempre **to be** según el sujeto (**I am**, **he/she/it is**, **you/we/they are**) antes de **going to**.",
+        "Usa **be going to** para planes definidos con anticipación y predicciones con **evidencia visual** ('Look!', 'Watch out!').",
+        "En preguntas con **going to**, invierte **Am/Is/Are** al principio sin usar 'Do' (**Are you going to...?**)."
+      ]
+    }
+  ]
+}

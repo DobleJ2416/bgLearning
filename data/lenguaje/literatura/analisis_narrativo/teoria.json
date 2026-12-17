@@ -1,0 +1,128 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "leng-literatura-analisis-narrativo",
+    "materia": "Lenguaje y Comunicación",
+    "bloque": "Literatura",
+    "tema": "Narrador, Personajes y Tiempo",
+    "niveles": [
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": []
+  },
+  "secciones": [
+    {
+      "id": "el-narrador-la-voz-que-cuenta",
+      "titulo": "El Narrador: La Voz que Cuenta",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Lo primero es saber si la voz está DENTRO o FUERA de la historia."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Concepto",
+              "descripcion": "☁️\n**Extradiegético**\n(Fuera de la historia - 3ª Persona)\n• **Omnisciente:** Es un Dios. Lo sabe todo, incluso lo que piensan y sienten los personajes.\n\"Juan sentía miedo...\"\n• **Objetivo (Cámara):** Solo cuenta lo que se ve. No sabe pensamientos.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Concepto",
+              "descripcion": "👁️\n**Intradiegético**\n(Dentro de la historia - 1ª Persona)\n• **Protagonista:** Cuenta SU propia historia.\n\"Yo sentí miedo...\"\n• **Testigo:** Cuenta la historia de OTRO, pero estaba ahí.\n\"Vi cómo Juan temblaba...\"",
+              "tono": "alerta"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "los-personajes-jerarquia",
+      "titulo": "Los Personajes: Jerarquía",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "No todos son igual de importantes. Se clasifican según su peso en la trama."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [],
+          "filas": [
+            [
+              "**👑 Principales**",
+              "**Protagonista:** El centro de la acción. **Antagonista:** El que se opone al protagonista."
+            ],
+            [
+              "**🤝 Secundarios**",
+              "Ayudan u obstaculizan, pero la historia no es sobre ellos. (El mejor amigo, el ayudante)."
+            ],
+            [
+              "**👻 Incidentales**",
+              "Aparecen una sola vez o para algo fugaz (El mesero, el taxista). También llamados \"ambientales\"."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "el-tiempo-jugar-con-el-reloj",
+      "titulo": "El Tiempo: Jugar con el Reloj",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La historia rara vez se cuenta en orden perfecto (1-2-3). Los saltos temporales se llaman **Anacronías**."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Punto clave",
+              "descripcion": "➡️\nLineal / Cronológico\nInicio $\\to$ Desarrollo $\\to$ Final. Sin saltos.",
+              "tono": "exito"
+            },
+            {
+              "titulo": "Punto clave",
+              "descripcion": "⏪\nAnalepsis (Flashback)\nSalto al **pasado**. Recordar algo anterior.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Punto clave",
+              "descripcion": "⏩\nProlepsis (Flashforward)\nSalto al **futuro**. Premonición de lo que vendrá.",
+              "tono": "principal"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,386 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "mate-geometria-an-parabola",
+  "preguntas": [
+    {
+      "id": "mate-geometria-an-parabola-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Identificación Visual",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si la ecuación empieza con $x^2$ (la $x$ está al cuadrado), la parábola es:",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Vertical (Arriba/Abajo)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Horizontal (Derecha/Izquierda)",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Inclinada",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Una línea recta",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Regla de oro: Si manda $\\mathbf{x^2}$ (el cuadrado) $\\to$ es **Vertical** (se abraza al eje Y). Si fuera $\\mathbf{y^2}$ sería Horizontal."
+      }
+    },
+    {
+      "id": "mate-geometria-an-parabola-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Extracción de Vértice",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Encuentra el vértice de la parábola $(x - 2)^2 = 8(y + 3)$.",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "V(2, -3)",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "V(-2, 3)",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "V(2, 3)",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "V(-3, 2)",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Igual que en la circunferencia, cambiamos los signos:\nVértice: $(\\mathbf{2}, \\mathbf{-3})$.",
+        "formula": "h=\\mathbf{+2}, \\quad k=\\mathbf{-3}"
+      }
+    },
+    {
+      "id": "mate-geometria-an-parabola-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Cálculo de p",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "En la ecuación $y^2 = 12x$, ¿cuánto vale el parámetro $p$?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "3",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "12",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "4",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "6",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "La fórmula es $4p = 12$. Despejamos $p$:",
+        "formula": "p = \\frac{12}{4} = \\mathbf{3}"
+      }
+    },
+    {
+      "id": "mate-geometria-an-parabola-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Dirección de Apertura",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si la ecuación es $y^2 = -20x$, ¿hacia dónde abre la parábola?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Izquierda",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Derecha",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Arriba",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Abajo",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Manda $\\mathbf{y^2}$ (Horizontal). Como el número es negativo ($-20$), va hacia los negativos del eje X ($\\leftarrow$ **Izquierda**)."
+      }
+    },
+    {
+      "id": "mate-geometria-an-parabola-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Definición Geométrica",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué nombre recibe la recta fija de la cual equidistan los puntos de la parábola?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Directriz",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Eje focal",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Lado Recto",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Asíntota",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "La definición de parábola es un equilibrio: distancia al **Foco** es igual a la distancia a la **Directriz**."
+      }
+    },
+    {
+      "id": "mate-geometria-an-parabola-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Longitud Lado Recto",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuánto mide el Lado Recto (ancho focal) de la parábola $x^2 = 16y$?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "16",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "4",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "8",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "32",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "El Lado Recto ($LR$) es simplemente el valor absoluto del número que acompaña a la lineal ($4p$). Aquí es $\\mathbf{16}$."
+      }
+    },
+    {
+      "id": "mate-geometria-an-parabola-007",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Coordenada del Foco",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si el vértice está en el origen $(0,0)$ y es vertical hacia arriba con $p=2$, ¿dónde está el Foco?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "(0, 2)",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "(2, 0)",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "(0, -2)",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "(-2, 0)",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Como es vertical, nos movemos en el eje $\\mathbf{Y}$ (segunda coordenada). Del origen subimos $p$:",
+        "formula": "(0, 0+2) = (0, \\mathbf{2})"
+      }
+    },
+    {
+      "id": "mate-geometria-an-parabola-008",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Ecuación Canónica",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál es la ecuación de una parábola horizontal con vértice en el origen y $p=5$ (abre a la derecha)?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "y^2 = 20x",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "x^2 = 20y",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "y^2 = 5x",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "x^2 = 5y",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Horizontal usa $\\mathbf{y^2}$. Calculamos $4p$:",
+        "formula": "4(5) = \\mathbf{20} \\to \\mathbf{y^2} = 20x"
+      }
+    }
+  ]
+}

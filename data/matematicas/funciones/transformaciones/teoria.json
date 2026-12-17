@@ -1,0 +1,148 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "mate-funciones-transformaciones",
+    "materia": "Matemáticas",
+    "bloque": "Funciones",
+    "tema": "Transformaciones de Gráficas",
+    "niveles": [
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": [
+      "traslaciones",
+      "reflexiones",
+      "estiramiento",
+      "graficas"
+    ]
+  },
+  "secciones": [
+    {
+      "id": "desplazamientos-traslaciones",
+      "titulo": "Desplazamientos (Traslaciones)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Consiste en mover la gráfica como si fuera una pieza de ajedrez, sin cambiar su forma. La regla de oro es fijarse **dónde** está el número sumado o restado:"
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Vertical (Afuera)",
+              "descripcion": "Afecta al Eje Y. Es directo y lógico.\n$y = f(x) \\mathbf{+ k}$\n• Si sumas $+3$ ⬆️ Sube 3.\n• Si restas $-2$ ⬇️ Baja 2.",
+              "tono": "exito"
+            },
+            {
+              "titulo": "Horizontal (Adentro)",
+              "descripcion": "Afecta al Eje X. ¡Funciona al **REVÉS**!\n$y = f(x \\mathbf{- h})$\n• Si ves $(x - 2)$ ➡️ Derecha.\n• Si ves $(x + 4)$ ⬅️ Izquierda.",
+              "tono": "alerta"
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "Todo lo que ocurre **afuera** del paréntesis $f(x)$ afecta la altura (Y) de manera normal.",
+        "Todo lo que ocurre **adentro** del paréntesis con la $x$ afecta el lado horizontal y siempre tiene un efecto contrario a tu intuición."
+      ]
+    },
+    {
+      "id": "reflexiones-el-espejo",
+      "titulo": "Reflexiones (El Espejo)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Es voltear la gráfica como si le dieras la vuelta a una tortilla. El responsable de este efecto siempre es un **Signo Menos**:"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Ubicación del Menos",
+            "Fórmula",
+            "Efecto Visual"
+          ],
+          "filas": [
+            [
+              "**Afuera (Eje X)**",
+              "$y = \\mathbf{-} f(x)$",
+              "De cabeza 🙃 (El espejo está en el piso)."
+            ],
+            [
+              "**Adentro (Eje Y)**",
+              "$y = f(\\mathbf{-} x)$",
+              "Espejo Lateral 🪞 (Se voltea de izquierda a derecha)."
+            ]
+          ]
+        }
+      ],
+      "puntosClave": [
+        "Ejemplo: Si tu función es una parábola que abre hacia arriba $y = x^2$, al ponerle el menos afuera $y = -x^2$, la parábola abrirá hacia abajo."
+      ]
+    },
+    {
+      "id": "estiramiento-y-compresion",
+      "titulo": "Estiramiento y Compresión",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Consiste en multiplicar toda la función por un número (factor $a$). Imagina que la gráfica está hecha de goma elástica:"
+        },
+        {
+          "tipo": "formula",
+          "latex": "y = \\mathbf{a} \\cdot f(x)",
+          "tono": "definicion"
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "🦒",
+              "descripcion": "a > 1 (Número Grande)",
+              "tono": "principal",
+              "ejemplo": "Se **ESTIRA** verticalmente. Crece más rápido (se ve más delgada)."
+            },
+            {
+              "titulo": "🥞",
+              "descripcion": "0 < a < 1 (Fracción)",
+              "tono": "principal",
+              "ejemplo": "Se **COMPRIME** verticalmente. Crece más lento (se aplasta contra el piso)."
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "Un número multiplicando afuera afecta qué tan rápido sube o baja la gráfica en el eje Y.",
+        "Si el factor es negativo (ej. $-3f(x)$), entonces tienes dos efectos al mismo tiempo: Se estira al triple de tamaño Y ADEMÁS se voltea de cabeza (reflexión)."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,260 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "hist-historia-mex-independencia",
+    "materia": "Historia",
+    "bloque": "Historia de México",
+    "tema": "El Proceso de Independencia (Análisis Profundo 1810-1821)",
+    "niveles": [
+      "secundaria",
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": []
+  },
+  "secciones": [
+    {
+      "id": "antecedentes-y-causas-el-polvorin",
+      "titulo": "Antecedentes y Causas (El Polvorín)",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La independencia no ocurrió de la noche a la mañana. Fue la suma de factores globales y locales."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "🌎 Causas Externas (Lo que pasó afuera)",
+              "descripcion": "• **La Ilustración (S. XVIII):** Filósofos como Rousseau y Voltaire cuestionan el derecho divino de los reyes. Proponen la soberanía del pueblo.\n• **Revolución Francesa (1789):** Demuestra que se puede derrocar a un rey. Lema: \"Libertad, Igualdad, Fraternidad\".\n• **Independencia de las 13 Colonias (1776):** EE.UU. pone el ejemplo de que América puede vivir sin Europa.\n• **Invasión Napoleónica a España (1808):** *EL DETONANTE.* Napoleón captura al Rey Fernando VII. España se queda sin cabeza, y los criollos dicen: \"Si no hay rey, la soberanía vuelve al pueblo\".",
+              "tono": "principal"
+            },
+            {
+              "titulo": "🇲🇽 Causas Internas (Lo que pasó adentro)",
+              "descripcion": "• **Nacionalismo Criollo:** Los hijos de españoles se sentían diferentes. Amaban su tierra y a la Virgen de Guadalupe.\n• **Rivalidad Criollos vs. Peninsulares:** Los españoles nacidos allá acaparaban los puestos altos (Virrey, Iglesia) y despreciaban a los de aquí.\n• **Desigualdad Social:** Indígenas y Castas vivían en la miseria extrema y esclavitud.",
+              "tono": "alerta"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "etapa-1-inicio-sep-1810-jul-1811",
+      "titulo": "Etapa 1: INICIO (Sep 1810 - Jul 1811)",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "El estallido violento y desorganizado. Era un movimiento popular (muchedumbre) más que un ejército."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "Cura ilustrado. Buscaba quitar el mal gobierno, pero se le salió de las manos.",
+          "titulo": "👤 Miguel Hidalgo y Costilla"
+        },
+        {
+          "tipo": "pasos",
+          "lista": [
+            {
+              "titulo": "Grito de Dolores (16 Sept 1810)",
+              "detalle": "Al ser descubierta la conspiración de Querétaro, Hidalgo llama al pueblo a levantarse.",
+              "tono": "exito"
+            },
+            {
+              "titulo": "Toma de la Alhóndiga de Granaditas",
+              "detalle": "En Guanajuato, la muchedumbre incontrolable masacra a españoles refugiados. Esto asusta a los criollos ricos.",
+              "tono": "exito"
+            },
+            {
+              "titulo": "Batalla del Monte de las Cruces",
+              "detalle": "Hidalgo VENCE al ejército realista a las puertas de la CDMX, pero decide **NO entrar** (temía otra masacre). Error fatal.",
+              "tono": "exito"
+            },
+            {
+              "titulo": "Batalla de Puente de Calderón",
+              "detalle": "Derrota total de los insurgentes. Huyen al norte.",
+              "tono": "exito"
+            },
+            {
+              "titulo": "Muerte (1811)",
+              "detalle": "Hidalgo, Allende, Aldama y Jiménez son capturados en Coahuila y decapitados en Chihuahua. Sus cabezas se exhiben 10 años.",
+              "tono": "exito"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "etapa-2-organizacion-1811-1815",
+      "titulo": "Etapa 2: ORGANIZACIÓN (1811 - 1815)",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La etapa ideológica. El movimiento deja de ser una revuelta y se convierte en un proyecto de Nación."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "truco",
+          "texto": "El \"Siervo de la Nación\". Genio militar y político. Organiza un ejército disciplinado en el Sur.\n📜 Documentos Clave:\n**Fin de la etapa:** Morelos es capturado y fusilado en San Cristóbal Ecatepec (Dic 1815).",
+          "titulo": "👤 José María Morelos y Pavón"
+        },
+        {
+          "tipo": "pasos",
+          "lista": [
+            {
+              "titulo": "Sentimientos de la Nación (1813)",
+              "detalle": "Leído en el Congreso de Chilpancingo.\n- Declara la Independencia total de España.\n- Abolición de la esclavitud y castas.\n- La soberanía dimana del pueblo.\n- Religión católica como única.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Constitución de Apatzingán (1814)",
+              "detalle": "Primera constitución de México (inspirada en la francesa), pero nunca entró en vigor por la guerra.",
+              "tono": "principal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "etapa-3-resistencia-1815-1820",
+      "titulo": "Etapa 3: RESISTENCIA (1815 - 1820)",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La guerra de guerrillas. El movimiento casi muere. Solo quedan focos aislados en las montañas."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "🏔️ Vicente Guerrero",
+              "descripcion": "Mantiene la llama viva en la Sierra del Sur. Rechaza los indultos (perdones) del Virrey Apodaca con la frase: \"La Patria es Primero\".",
+              "tono": "principal"
+            },
+            {
+              "titulo": "⚔️ Francisco Javier Mina",
+              "descripcion": "Un militar **español** que vino a luchar A FAVOR de México. Odiaba el absolutismo del Rey Fernando VII. Su campaña fue breve pero reanimó el movimiento.",
+              "tono": "principal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "el-giro-de-1820-por-que-ganaron-al-final",
+      "titulo": "El Giro de 1820: ¿Por qué ganaron al final?",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Algo pasó en España que cambió todo. Los \"malos\" decidieron volverse \"buenos\" por conveniencia."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "advertencia",
+          "titulo": "La Constitución de Cádiz (La Pepa)",
+          "texto": "En 1820, en España obligan al Rey a firmar una constitución **Liberal**. Esta constitución:\n1. Quitaba poder a la Iglesia.\n2. Quitaba fueros (privilegios) al ejército.\n3. Afectaba a los ricos.\n\n**Consecuencia en México:** Los ricos (Iglesia, Peninsulares, Criollos de clase alta) que odiaban a Hidalgo, ahora dicen: \"Mejor nos independizamos para que esas leyes liberales de España no nos afecten aquí\"."
+        }
+      ]
+    },
+    {
+      "id": "etapa-4-consumacion-1821",
+      "titulo": "Etapa 4: CONSUMACIÓN (1821)",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La unión de enemigos. La independencia se logra pactando, no disparando."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "Militar realista cruel que persiguió a Morelos. Fue elegido por los ricos para pactar la independencia (Conspiración de la Profesa).",
+          "titulo": "👤 Agustín de Iturbide"
+        },
+        {
+          "tipo": "pasos",
+          "lista": [
+            {
+              "titulo": "Abrazo de Acatempan",
+              "detalle": "Iturbide busca a Guerrero (su enemigo) y le dice: \"Unámonos\". Guerrero acepta por el bien de la nación.",
+              "tono": "exito"
+            },
+            {
+              "titulo": "Plan de Iguala (24 Feb 1821)",
+              "detalle": "Se declara la independencia formando el **Ejército Trigarante** (Religión, Unión e Independencia). Bandera: Verde, Blanco y Rojo (en diagonal).",
+              "tono": "exito"
+            },
+            {
+              "titulo": "Tratados de Córdoba (Ago 1821)",
+              "detalle": "Llega el último Virrey (Juan O'Donojú), ve que todo está perdido y firma la independencia legalmente.",
+              "tono": "exito"
+            },
+            {
+              "titulo": "Entrada a la CDMX (27 Sept 1821)",
+              "detalle": "Iturbide entra triunfante. México nace como una nación libre.",
+              "tono": "exito"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

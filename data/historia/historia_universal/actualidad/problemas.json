@@ -1,0 +1,194 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "hist-historia-uni-actualidad",
+  "preguntas": [
+    {
+      "id": "hist-historia-uni-actualidad-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Globalización",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué fenómeno económico y cultural define al mundo actual por la interconexión de mercados, la eliminación de barreras comerciales y la inmediatez de la información?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Imperialismo",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Globalización",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Totalitarismo",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Proteccionismo",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "🌐 Pista: Aldea Global\nLa **Globalización** es el proceso de integración mundial en los ámbitos económico, político, tecnológico, social y cultural, que ha convertido al mundo en un lugar cada vez más interconectado."
+      }
+    },
+    {
+      "id": "hist-historia-uni-actualidad-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Neoliberalismo",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál es una característica fundamental del modelo económico **Neoliberal** que predomina en el mundo desde finales del siglo XX?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "El control total de la economía por parte del Estado.",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "La privatización de empresas públicas y el libre comercio.",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "La prohibición de las importaciones.",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "La eliminación de la propiedad privada.",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "💸 Pista: Menos Estado, Más Mercado\nEl Neoliberalismo propone reducir la intervención del Estado en la economía, vendiendo empresas gubernamentales a particulares y abriendo las fronteras al comercio internacional."
+      }
+    },
+    {
+      "id": "hist-historia-uni-actualidad-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Caída del Bloque Socialista",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué suceso histórico simboliza el fin de la Guerra Fría y el inicio de la hegemonía de Estados Unidos?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "La caída del Muro de Berlín y la disolución de la URSS",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "La llegada del hombre a la Luna",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "El ataque a Pearl Harbor",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "La creación de la ONU",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "🧱 Pista: 1989-1991\nLa caída del Muro (1989) y la desintegración oficial de la Unión Soviética (1991) marcaron el fin del mundo bipolar, dejando al capitalismo como el sistema dominante."
+      }
+    },
+    {
+      "id": "hist-historia-uni-actualidad-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Bloques Económicos",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué organización internacional, consolidada en 1993, es el mayor ejemplo de integración económica y política, contando con una moneda única (el Euro)?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "La OTAN",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "El Mercosur",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "La Unión Europea",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "La OPEP",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "🇪🇺 Pista: Viejo Continente\nLa **Unión Europea (UE)** es el bloque más avanzado. No solo eliminaron aranceles, sino que crearon una ciudadanía común y una moneda única para competir con gigantes como EE.UU. y China."
+      }
+    }
+  ]
+}

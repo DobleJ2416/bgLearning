@@ -1,0 +1,186 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "leng-literatura-analisis-lirico",
+    "materia": "Lenguaje y Comunicación",
+    "bloque": "Literatura",
+    "tema": "Análisis Lírico (Metro, Rima y Ritmo)",
+    "niveles": [
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": []
+  },
+  "secciones": [
+    {
+      "id": "anatomia-del-poema",
+      "titulo": "Anatomía del Poema",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Antes de contar, hay que saber cómo se llaman las partes."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "El Verso",
+              "descripcion": "Es cada **línea** del poema.\n(El renglón).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Punto clave",
+              "descripcion": "✖️ 4 🟰",
+              "tono": "principal"
+            },
+            {
+              "titulo": "La Estrofa",
+              "descripcion": "Es el conjunto de versos.\n(El párrafo).",
+              "tono": "alerta"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "la-regla-de-oro-la-sinalefa",
+      "titulo": "La Regla de Oro: La Sinalefa",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Es la unión de la vocal final de una palabra con la vocal inicial de la siguiente. ¡Cuentan como UNA sola sílaba!"
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "Sin sinalefa: Es - ta - ba - en - ca - sa (6) ❌\nEs - ta - **ba‿en** - ca - sa\n✅ 5 Sílabas\nLa 'a' y la 'e' se fusionan. La 'H' muda no impide la sinalefa."
+        }
+      ]
+    },
+    {
+      "id": "ley-del-acento-final-paso-a-paso",
+      "titulo": "Ley del Acento Final (Paso a Paso)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "El conteo de dedos (gramatical) no es el definitivo. El oído exige un ajuste según la última palabra."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "CASO 1: Palabra AGUDA (+1)",
+              "descripcion": "**Diagnóstico:** La fuerza está en la última sílaba (Ej: A-**mor**).\n**¿Por qué?** Al sonar fuerte al final, el verso se corta abruptamente. El oído necesita un tiempo extra imaginario para compensar ese corte.\n2 (dedos) **+ 1 (imaginaria)** = **3 Métricas**",
+              "tono": "alerta"
+            },
+            {
+              "titulo": "CASO 2: Palabra GRAVE (=)",
+              "descripcion": "**Diagnóstico:** La fuerza está en la penúltima (Ej: **Ca**-sa).\n**¿Por qué?** Es el ritmo natural del español. El sonido cae suavemente, no necesitamos ajustar nada.\n2 (dedos) **+ 0 (ajuste)** = **2 Métricas**",
+              "tono": "principal"
+            },
+            {
+              "titulo": "CASO 3: Palabra ESDRÚJULA (-1)",
+              "descripcion": "**Diagnóstico:** La fuerza está en la antepenúltima (Ej: **Pá**-ja-ro).\n**¿Por qué?** Estas palabras son largas y rápidas al final. \"Sobran\" sonidos débiles, así que restamos una sílaba para que encaje en el ritmo.\n3 (dedos) **- 1 (sobrante)** = **2 Métricas**",
+              "tono": "principal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tipos-de-rima",
+      "titulo": "Tipos de Rima",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "¿Suenan igual o parecido? Esa es la diferencia entre Consonante y Asonante."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Consonante (Perfecta)",
+              "descripcion": "Coinciden vocales Y consonantes.\n\nCanci**ón**\npasi**ón**",
+              "tono": "definicion"
+            },
+            {
+              "titulo": "Asonante (Imperfecta)",
+              "descripcion": "Solo coinciden las vocales.\n\nC**a**s**a**\nR**a**m**a**",
+              "tono": "alerta"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clasificacion-metrica",
+      "titulo": "Clasificación Métrica",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Los versos se dividen en dos familias según su longitud. El límite es el número 8."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Arte Menor",
+              "descripcion": "**1 a 8 Sílabas**\nSon versos ligeros, rápidos y populares.\nEj: Octosílabos (8)",
+              "tono": "exito"
+            },
+            {
+              "titulo": "Arte Mayor",
+              "descripcion": "**9 o más Sílabas**\nSon versos cultos, elegantes y serios.\nEj: Endecasílabos (11)",
+              "tono": "definicion"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

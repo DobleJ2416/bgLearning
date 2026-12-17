@@ -1,0 +1,486 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "soci-civismo-derechos",
+  "preguntas": [
+    {
+      "id": "soci-civismo-derechos-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Características DDHH",
+      "seccionTeoriaId": "que-son-los-derechos-humanos",
+      "enunciado": {
+        "texto": "¿Qué característica de los Derechos Humanos establece que estos pertenecen a todas las personas por igual, sin distinción de nacionalidad, género, etnia o religión?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Inalienables", "esFormula": false },
+        { "id": "b", "texto": "Universales", "esFormula": false },
+        { "id": "c", "texto": "Temporales", "esFormula": false },
+        { "id": "d", "texto": "Políticos", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "Piensa en el principio que abarca a toda la humanidad sin excepciones.",
+      "explicacion": {
+        "texto": "La **universalidad** es el principio base de los Derechos Humanos: corresponden a toda persona por el simple hecho de ser humana, sin importar su origen, género, religión o lugar de residencia."
+      }
+    },
+    {
+      "id": "soci-civismo-derechos-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "CNDH",
+      "seccionTeoriaId": "la-defensa-cndh",
+      "enunciado": {
+        "texto": "¿Cuál es la función principal de la Comisión Nacional de los Derechos Humanos (CNDH) cuando un servidor público comete un abuso?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Destituir al servidor público inmediatamente.", "esFormula": false },
+        { "id": "b", "texto": "Meter a la cárcel al culpable.", "esFormula": false },
+        { "id": "c", "texto": "Emitir una Recomendación pública a la autoridad responsable.", "esFormula": false },
+        { "id": "d", "texto": "Modificar la Constitución.", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "La CNDH no es un tribunal penal ni un poder legislativo; su fuerza es moral y pública.",
+      "explicacion": {
+        "texto": "La CNDH investiga quejas y emite **Recomendaciones públicas** dirigidas a la autoridad responsable para exigir la reparación del daño. No dicta sentencias penales, pero si la autoridad rechaza la recomendación debe fundar y motivar públicamente su negativa."
+      }
+    },
+    {
+      "id": "soci-civismo-derechos-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Garantías de Seguridad Jurídica",
+      "seccionTeoriaId": "las-garantias-individuales-parte-dogmatica",
+      "enunciado": {
+        "texto": "Según el Artículo 16 constitucional, ¿qué se requiere para que una autoridad pueda molestar a una persona en su domicilio o posesiones?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Una orden verbal del policía.", "esFormula": false },
+        { "id": "b", "texto": "Una orden de cateo por escrito emitida por una autoridad competente (Juez).", "esFormula": false },
+        { "id": "c", "texto": "Que los vecinos lo soliciten.", "esFormula": false },
+        { "id": "d", "texto": "Tener antecedentes penales.", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "Recuerda el principio de legalidad: el acto de molestia debe constar en un documento formal y fundado.",
+      "explicacion": {
+        "texto": "El Artículo 16 consagra el principio de legalidad: nadie puede ser molestado en su persona, familia, domicilio o posesiones sino en virtud de **mandamiento escrito** de autoridad competente que funde y motive la causa legal del procedimiento (en cateos, emitido por un juez)."
+      }
+    },
+    {
+      "id": "soci-civismo-derechos-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Generaciones de Derechos",
+      "seccionTeoriaId": "que-son-los-derechos-humanos",
+      "enunciado": {
+        "texto": "¿A qué generación de Derechos Humanos pertenecen los derechos sociales, económicos y culturales (como el derecho a la salud, educación y trabajo digno)?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Primera Generación (Civiles y Políticos)", "esFormula": false },
+        { "id": "b", "texto": "Segunda Generación (Económicos y Sociales)", "esFormula": false },
+        { "id": "c", "texto": "Tercera Generación (Solidaridad y Pueblos)", "esFormula": false },
+        { "id": "d", "texto": "Cuarta Generación (Tecnología)", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "Surgieron a raíz de las luchas obreras y revoluciones sociales de inicios del siglo XX, incluida la Constitución mexicana de 1917.",
+      "explicacion": {
+        "texto": "Los derechos de **Segunda Generación** (económicos, sociales y culturales) buscan garantizar condiciones dignas de vida —salud, educación, vivienda y trabajo— y fueron pioneramente plasmados en la Constitución mexicana de 1917."
+      }
+    },
+    {
+      "id": "soci-civismo-derechos-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Características DDHH",
+      "seccionTeoriaId": "que-son-los-derechos-humanos",
+      "enunciado": {
+        "texto": "Si una persona firma un contrato aceptando trabajar como esclava a cambio de dinero, ese acuerdo es nulo porque los Derechos Humanos son:",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Inalienables", "esFormula": false },
+        { "id": "b", "texto": "Negociables", "esFormula": false },
+        { "id": "c", "texto": "Revocables", "esFormula": false },
+        { "id": "d", "texto": "Transferibles", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Significa que nadie puede arrebatártelos, ni siquiera tú mismo puedes venderlos o renunciar a ellos.",
+      "explicacion": {
+        "texto": "El carácter **inalienable** implica que los Derechos Humanos no pueden transferirse, venderse ni renunciarse voluntariamente; ningún contrato puede suprimir la dignidad o libertad de una persona."
+      }
+    },
+    {
+      "id": "soci-civismo-derechos-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Parte Dogmática",
+      "seccionTeoriaId": "las-garantias-individuales-parte-dogmatica",
+      "enunciado": {
+        "texto": "¿Qué artículos de la Constitución Política de los Estados Unidos Mexicanos integran tradicionalmente la **Parte Dogmática** (Derechos Humanos y sus garantías)?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Del Artículo 30 al 136", "esFormula": false },
+        { "id": "b", "texto": "Del Artículo 40 al 49", "esFormula": false },
+        { "id": "c", "texto": "Del Artículo 100 al 123", "esFormula": false },
+        { "id": "d", "texto": "Del Artículo 1 al 29", "esFormula": false }
+      ],
+      "correcta": "d",
+      "pista": "Son los primeros artículos de la Carta Magna, antes de pasar a la organización del Estado.",
+      "explicacion": {
+        "texto": "La **Parte Dogmática** abarca del **Artículo 1 al 29**, donde se reconocen los Derechos Humanos y las garantías que protegen a las personas frente al poder público (del 30 al 136 se ubica la parte orgánica)."
+      }
+    },
+    {
+      "id": "soci-civismo-derechos-007",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Garantías de Libertad",
+      "seccionTeoriaId": "las-garantias-individuales-parte-dogmatica",
+      "enunciado": {
+        "texto": "La libertad de expresión (Art. 6), de imprenta (Art. 7), de elegir profesión u oficio (Art. 5) y de culto religioso (Art. 24) forman parte de las garantías de:",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Propiedad", "esFormula": false },
+        { "id": "b", "texto": "Seguridad jurídica", "esFormula": false },
+        { "id": "c", "texto": "Libertad", "esFormula": false },
+        { "id": "d", "texto": "Soberanía territorial", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "Todas protegen la facultad de pensar, expresarse, creer y trabajar sin imposición estatal.",
+      "explicacion": {
+        "texto": "Los Artículos 5, 6, 7 y 24 integran las **garantías de libertad**, cuyo objetivo es resguardar la autonomía personal frente a censura o restricciones arbitrarias del Estado."
+      }
+    },
+    {
+      "id": "soci-civismo-derechos-008",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Autonomía de la CNDH",
+      "seccionTeoriaId": "la-defensa-cndh",
+      "enunciado": {
+        "texto": "¿Por qué la Comisión Nacional de los Derechos Humanos (CNDH) tiene el carácter de organismo **autónomo**?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Para investigar abusos del gobierno con independencia, sin recibir órdenes del Poder Ejecutivo.", "esFormula": false },
+        { "id": "b", "texto": "Porque pertenece a una empresa privada internacional.", "esFormula": false },
+        { "id": "c", "texto": "Porque sus funcionarios no están sujetos a ninguna ley mexicana.", "esFormula": false },
+        { "id": "d", "texto": "Para cobrar multas y financiar directamente a los partidos políticos.", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Si vigila al propio gobierno, no puede depender jerárquicamente de quien vigila.",
+      "explicacion": {
+        "texto": "La autonomía constitucional permite a la CNDH investigar presuntas violaciones cometidas por autoridades federales con **imparcialidad e independencia**, sin subordinarse al Presidente ni a las secretarías de Estado."
+      }
+    },
+    {
+      "id": "soci-civismo-derechos-009",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Indivisibilidad e Interdependencia",
+      "seccionTeoriaId": "que-son-los-derechos-humanos",
+      "enunciado": {
+        "texto": "Cuando se afirma que privar a una comunidad de agua potable y salud vulnera al mismo tiempo su derecho a la vida y a la educación, se ejemplifican los principios de:",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Exclusividad y temporalidad", "esFormula": false },
+        { "id": "b", "texto": "Jerarquía y preferencia económica", "esFormula": false },
+        { "id": "c", "texto": "Renunciabilidad y discrecionalidad", "esFormula": false },
+        { "id": "d", "texto": "Indivisibilidad e interdependencia", "esFormula": false }
+      ],
+      "correcta": "d",
+      "pista": "Ningún derecho humano vale menos que otro y todos están conectados entre sí.",
+      "explicacion": {
+        "texto": "La **indivisibilidad** establece que todos los Derechos Humanos tienen igual jerarquía y no pueden fragmentarse, mientras que la **interdependencia** señala que el cumplimiento o violación de uno repercute directamente en los demás."
+      }
+    },
+    {
+      "id": "soci-civismo-derechos-010",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Garantías de Igualdad",
+      "seccionTeoriaId": "las-garantias-individuales-parte-dogmatica",
+      "enunciado": {
+        "texto": "¿Qué artículos constitucionales sustentan las **garantías de igualdad** al prohibir la esclavitud y la discriminación, reconocer a los pueblos indígenas y establecer la igualdad entre mujer y hombre ante la ley?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Artículos 1, 2 y 4", "esFormula": false },
+        { "id": "b", "texto": "Artículos 14, 16 y 20", "esFormula": false },
+        { "id": "c", "texto": "Artículos 27 y 28", "esFormula": false },
+        { "id": "d", "texto": "Artículos 5, 6 y 7", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Ubica los primeros artículos de la Parte Dogmática dedicados a la igualdad y no discriminación.",
+      "explicacion": {
+        "texto": "El **Art. 1** prohíbe la esclavitud y toda discriminación; el **Art. 2** reconoce la composición pluricultural y derechos indígenas; y el **Art. 4** garantiza la igualdad jurídica entre la mujer y el hombre."
+      }
+    },
+    {
+      "id": "soci-civismo-derechos-011",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Garantías de Propiedad",
+      "seccionTeoriaId": "las-garantias-individuales-parte-dogmatica",
+      "enunciado": {
+        "texto": "De acuerdo con el Artículo 27 constitucional, ¿a quién corresponde originalmente la propiedad de las tierras y aguas dentro del territorio nacional?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Exclusivamente a los particulares que las compran.", "esFormula": false },
+        { "id": "b", "texto": "A los gobiernos municipales de cada entidad.", "esFormula": false },
+        { "id": "c", "texto": "A la Nación, la cual transmite su dominio a particulares creando la propiedad privada y reconoce la ejidal y comunal.", "esFormula": false },
+        { "id": "d", "texto": "Al Poder Judicial de la Federación.", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "El Artículo 27 establece la propiedad originaria del territorio y permite modalidades como la privada y la ejidal.",
+      "explicacion": {
+        "texto": "El **Artículo 27** señala que la propiedad de tierras y aguas corresponde originariamente a la **Nación**, quien puede transmitir su dominio a particulares (propiedad privada), además de reconocer la propiedad pública y la social (ejidal y comunal)."
+      }
+    },
+    {
+      "id": "soci-civismo-derechos-012",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Competencia de la CNDH",
+      "seccionTeoriaId": "la-defensa-cndh",
+      "enunciado": {
+        "texto": "¿En cuál de los siguientes casos SÍ es procedente presentar una queja ante la CNDH?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Un vecino no quiere devolver el dinero que le prestaste.", "esFormula": false },
+        { "id": "b", "texto": "Un partido político impugna el conteo de votos de una elección.", "esFormula": false },
+        { "id": "c", "texto": "Dos empresas privadas disputan la propiedad de una marca comercial.", "esFormula": false },
+        { "id": "d", "texto": "Un hospital público federal niega atención médica de urgencia de forma discriminatoria.", "esFormula": false }
+      ],
+      "correcta": "d",
+      "pista": "La CNDH atiende actos u omisiones de autoridades o servidores públicos federales, no conflictos entre particulares ni electorales.",
+      "explicacion": {
+        "texto": "La CNDH solo conoce quejas contra actos u omisiones administrativas de **autoridades o servidores públicos federales** (como un hospital público federal). Quedan fuera conflictos entre particulares y asuntos electorales o sentencias judiciales de fondo."
+      }
+    },
+    {
+      "id": "soci-civismo-derechos-013",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Artículo 14 (Irretroactividad y Audiencia)",
+      "seccionTeoriaId": "las-garantias-individuales-parte-dogmatica",
+      "enunciado": {
+        "texto": "Si hoy el Congreso aprueba una ley que aumenta la pena de un delito y un juez intenta aplicarla a alguien que cometió ese delito hace tres años, ¿qué principio del Artículo 14 constitucional se está violando?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "El principio de irretroactividad de la ley en perjuicio de persona alguna.", "esFormula": false },
+        { "id": "b", "texto": "La libertad de imprenta y manifestación de ideas.", "esFormula": false },
+        { "id": "c", "texto": "El principio de laicidad educativa.", "esFormula": false },
+        { "id": "d", "texto": "La libertad de tránsito por el territorio nacional.", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Una nueva norma no puede viajar hacia atrás en el tiempo para perjudicar a alguien.",
+      "explicacion": {
+        "texto": "El **Artículo 14** establece que a ninguna ley se le dará efecto **retroactivo en perjuicio de persona alguna**, además de garantizar el derecho de audiencia y el debido proceso antes de privar a alguien de su libertad o bienes."
+      }
+    },
+    {
+      "id": "soci-civismo-derechos-014",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Principio Pro Persona (Art. 1)",
+      "seccionTeoriaId": "que-son-los-derechos-humanos",
+      "enunciado": {
+        "texto": "Tras la reforma constitucional de 2011 al Artículo 1°, ¿qué ordena el principio **pro persona** cuando existen dos normas aplicables a un mismo caso de Derechos Humanos?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Aplicar siempre la norma más reciente aunque reduzca derechos.", "esFormula": false },
+        { "id": "b", "texto": "Ignorar los tratados internacionales firmados por México.", "esFormula": false },
+        { "id": "c", "texto": "Elegir la norma o interpretación que brinde la protección más amplia a la persona.", "esFormula": false },
+        { "id": "d", "texto": "Dejar la decisión al criterio exclusivo de la policía municipal.", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "'Pro persona' significa literalmente 'a favor de la persona'.",
+      "explicacion": {
+        "texto": "El principio **pro persona** (Art. 1° constitucional) obliga a todas las autoridades a interpretar las normas de derechos humanos —tanto constitucionales como de tratados internacionales— favoreciendo en todo tiempo la **protección más amplia** para la persona."
+      }
+    },
+    {
+      "id": "soci-civismo-derechos-015",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "CNDH vs Juicio de Amparo",
+      "seccionTeoriaId": "la-defensa-cndh",
+      "enunciado": {
+        "texto": "¿Cuál es la diferencia jurídica clave entre acudir a la **CNDH** y promover un **Juicio de Amparo** ante el Poder Judicial de la Federación?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "La CNDH solo defiende a extranjeros y el Amparo solo a servidores públicos.", "esFormula": false },
+        { "id": "b", "texto": "La CNDH dicta sentencias de prisión y el Amparo solo emite opiniones morales.", "esFormula": false },
+        { "id": "c", "texto": "Ambos organismos dependen directamente de la Presidencia de la República.", "esFormula": false },
+        { "id": "d", "texto": "La CNDH emite recomendaciones no vinculantes, mientras que el Juicio de Amparo produce una sentencia obligatoria que anula o suspende el acto inconstitucional.", "esFormula": false }
+      ],
+      "correcta": "d",
+      "pista": "Compara la vía no jurisdiccional (recomendación) con la vía jurisdiccional (sentencia de un juez federal).",
+      "explicacion": {
+        "texto": "La **CNDH** es un mecanismo no jurisdiccional cuyas **recomendaciones** no son jurídicamente obligatorias; en cambio, el **Juicio de Amparo** (Art. 103 y 107) es un medio de control constitucional ante tribunales federales cuya sentencia obliga a la autoridad a suspender o revocar el acto violatorio."
+      }
+    }
+  ]
+}

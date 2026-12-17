@@ -1,0 +1,221 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "ingl-tenses-present",
+    "materia": "Inglés",
+    "bloque": "Tiempos Verbales (Tenses)",
+    "tema": "Simple Present vs. Present Continuous",
+    "niveles": [
+      "secundaria",
+      "prepa"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": [
+      "simple-present",
+      "present-continuous",
+      "tenses",
+      "stative-verbs"
+    ]
+  },
+  "secciones": [
+    {
+      "id": "simple-present-rutinas",
+      "titulo": "Simple Present (Rutinas y hechos permanentes)",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "El **Simple Present** se usa para hábitos, rutinas diarias y verdades universales o científicas permanentes (por ejemplo: 'Water **boils** at 100°C')."
+        },
+        {
+          "tipo": "tabla",
+          "titulo": "Estructuras del Simple Present",
+          "columnas": [
+            "Forma",
+            "I / You / We / They",
+            "He / She / It"
+          ],
+          "filas": [
+            [
+              "**Afirmativa**",
+              "Verbo base ('My parents **drink** coffee.')",
+              "Verbo + **-s / -es / -ies** ('She **eats** pizza.')"
+            ],
+            [
+              "**Negativa**",
+              "**don't** + verbo base ('They **don't** work.')",
+              "**doesn't** + verbo base ('Luis **doesn't like** spicy food.')"
+            ],
+            [
+              "**Pregunta**",
+              "**Do** + sujeto + verbo base? ('**Do** you play?')",
+              "**Does** + sujeto + verbo base? ('**Does** your brother **live** in Mexico?')"
+            ]
+          ],
+          "notaPie": "Cuando usas **does** o **doesn't**, la '-s' ya está en el auxiliar: el verbo principal vuelve a su forma base (nunca 'doesn't likes')."
+        },
+        {
+          "tipo": "comparacion",
+          "titulo": "Ortografía en tercera persona singular (He / She / It)",
+          "items": [
+            {
+              "titulo": "Regla general (+S)",
+              "descripcion": "Se agrega **-s** a la mayoría de los verbos.",
+              "ejemplo": "eat → **eats** · work → **works** · take → **takes**",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Terminación -CH, -SH, -SS, -X, -O (+ES)",
+              "descripcion": "Se agrega **-es** para mantener la pronunciación.",
+              "ejemplo": "watch → **watches** · go → **goes** · miss → **misses**",
+              "tono": "exito"
+            },
+            {
+              "titulo": "Consonante + Y (-IES)",
+              "descripcion": "Cambia la **y** por **-ies** (si lleva vocal + y, solo agrega -s).",
+              "ejemplo": "study → **studies** · try → **tries** (pero play → **plays**)",
+              "tono": "definicion"
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "En afirmativa con **He / She / It**, aplica **-s**, **-es** (watches) o **-ies** (studies).",
+        "En negativas y preguntas con verbos de acción usa **do / does** (nunca 'is / are') y devuelve el verbo a su **forma base**.",
+        "Usa **Simple Present** para hábitos repetidos y leyes científicas permanentes ('Water boils at 100°C')."
+      ]
+    },
+    {
+      "id": "present-continuous-ahora-mismo",
+      "titulo": "Present Continuous (Ahora mismo y situaciones temporales)",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "El **Present Continuous** describe acciones que ocurren **en este preciso instante** y también proyectos o situaciones **temporales** ('this week', 'this semester')."
+        },
+        {
+          "tipo": "tabla",
+          "titulo": "Fórmula: To Be + Verbo-ING",
+          "columnas": [
+            "Forma",
+            "Estructura",
+            "Ejemplos"
+          ],
+          "filas": [
+            [
+              "**Afirmativa**",
+              "Sujeto + **am / is / are** + verbo-ing",
+              "Look! It **is raining**. · The students **are taking** an exam."
+            ],
+            [
+              "**Negativa**",
+              "Sujeto + **am not / isn't / aren't** + verbo-ing",
+              "I **am not using** the computer right now."
+            ],
+            [
+              "**Pregunta**",
+              "**Am / Is / Are** + sujeto + verbo-ing + ?",
+              "What song **is playing** on the radio right now?"
+            ]
+          ],
+          "notaPie": "Nunca omitas **am / is / are** antes del '-ing' y nunca mezcles 'don't' con '-ing' (escribe 'I **am not using**', jamás 'I don't using')."
+        },
+        {
+          "tipo": "comparacion",
+          "titulo": "Reglas ortográficas para agregar -ING",
+          "items": [
+            {
+              "titulo": "Consonante-Vocal-Consonante (CVC)",
+              "descripcion": "En verbos cortos de una sílaba se duplica la última consonante.",
+              "ejemplo": "run → **running** · sit → **sitting** · stop → **stopping**",
+              "tono": "alerta"
+            },
+            {
+              "titulo": "Terminación en -E muda",
+              "descripcion": "Se elimina la **-e** final antes de añadir **-ing**.",
+              "ejemplo": "make → **making** · take → **taking** · drive → **driving**",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Terminación en -IE",
+              "descripcion": "Cambia **-ie** por **-y** antes de agregar **-ing**.",
+              "ejemplo": "lie → **lying** · die → **dying**",
+              "tono": "definicion"
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "El Present Continuous siempre requiere dos piezas: **To Be (am / is / are)** + **verbo con -ing**.",
+        "Se usa tanto para acciones en progreso ahora mismo ('Look! It is raining') como para periodos temporales ('this semester we are studying...').",
+        "Cuida la ortografía del gerundio: **running** (duplica consonante), **making** (quita la -e) y **lying** (-ie → -y)."
+      ]
+    },
+    {
+      "id": "claves-para-el-examen-keywords",
+      "titulo": "Claves para el examen (Keywords, Stative Verbs y Frecuencia)",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Para elegir rápidamente entre ambos tiempos en un examen, combina tres pistas: las **palabras clave de tiempo**, la **posición de los adverbios de frecuencia** y la excepción de los **stative verbs**."
+        },
+        {
+          "tipo": "comparacion",
+          "titulo": "Palabras clave (Keywords)",
+          "items": [
+            {
+              "titulo": "🔁 Simple Present (Rutina / Hecho)",
+              "descripcion": "Indican frecuencia habitual o leyes generales.",
+              "ejemplo": "**usually · always · normally · often · never · every day / morning**",
+              "tono": "principal"
+            },
+            {
+              "titulo": "⏱️ Present Continuous (Ahora / Temporal)",
+              "descripcion": "Indican acción en curso o excepción temporal.",
+              "ejemplo": "**now · right now · at the moment · today · this semester · Look! · Listen!**",
+              "tono": "exito"
+            }
+          ]
+        },
+        {
+          "tipo": "destacado",
+          "variante": "advertencia",
+          "titulo": "Dos reglas avanzadas que suelen caer en examen",
+          "texto": "• **Stative Verbs (Verbos de estado):** Verbos mentales, de posesión o deseo como **know, understand, want, believe, like, need** normalmente **NO** se usan en '-ing' aunque aparezca 'now'. Escribe 'I **understand** the physics problem now' (nunca 'I am knowing' ni 'She is wanting').\n• **Posición de adverbios de frecuencia (always, usually, never):** Van **DESPUÉS** del verbo To Be ('He **is always** punctual'), pero **ANTES** de cualquier otro verbo ('he **never misses** class')."
+        }
+      ],
+      "puntosClave": [
+        "Contrasta hábitos con excepciones temporales: 'Normally Ana **takes** the bus, but today her dad **is driving** her'.",
+        "Los **stative verbs** (**know, understand, want, believe**) van en **Simple Present** incluso con 'now'.",
+        "Coloca los adverbios de frecuencia **después de To Be** ('is always') y **antes de verbos de acción** ('never misses')."
+      ]
+    }
+  ]
+}

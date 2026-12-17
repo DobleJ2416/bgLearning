@@ -1,0 +1,241 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "cien-quimica-equilibrio",
+  "preguntas": [
+    {
+      "id": "cien-quimica-equilibrio-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Función del Catalizador",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué hace exactamente un catalizador para acelerar una reacción química?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Aumenta la temperatura de la mezcla",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Disminuye la Energía de Activación necesaria",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Aumenta la cantidad de productos finales",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Elimina los reactivos",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**El Atajo:**\nEl catalizador NO cambia la energía final ni la cantidad de producto.\nSolo **baja la barrera** de entrada (Energía de Activación) para que las moléculas reaccionen con menos esfuerzo."
+      }
+    },
+    {
+      "id": "cien-quimica-equilibrio-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Le Châtelier (Presión)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "En la producción de Amoniaco: $N_2(g) + 3H_2(g) \\rightleftharpoons 2NH_3(g)$.\nSi **aumentas la presión** del tanque, ¿hacia dónde se desplaza el equilibrio?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Hacia la Derecha (Produce más Amoniaco)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Hacia la Izquierda (Se rompe el Amoniaco)",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "No pasa nada",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Se detiene la reacción",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Espacio vs Presión:**\nAl apretar (subir presión), el sistema huye hacia donde ocupa menos espacio $\\to$ **Derecha**.",
+        "pasos": [
+          "Izquierda: 1 mol $N_2$ + 3 moles $H_2$ = **4 moles de gas** (Ocupan mucho espacio).",
+          "Derecha: **2 moles** de $NH_3$ (Ocupan poco espacio)."
+        ]
+      }
+    },
+    {
+      "id": "cien-quimica-equilibrio-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Le Châtelier (Temperatura)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Una reacción es **Exotérmica** (libera calor al ocurrir). Si **calientas** el recipiente, ¿qué hace el sistema?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Produce más (se va a la derecha)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Se frena y regresa a reactivos (se va a la izquierda)",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Explota inmediatamente",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "El calor actúa como catalizador",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**El Calor es un Producto:**\nImagina la reacción como: $A + B \\to C + \\text{Calor}$.\nSi tú agregas Calor (que está a la derecha), el sistema se satura y trata de consumirlo yendo hacia el lado contrario $\\to$ **Izquierda** (Reactivos)."
+      }
+    },
+    {
+      "id": "cien-quimica-equilibrio-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Constante de Equilibrio ($K_{eq}$)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si calculas la constante $K_{eq}$ de una reacción y te da un valor gigante ($1.5 \\times 10^5$), ¿qué significa?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Que la reacción es muy lenta",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Que casi todo se convirtió en Productos (Reacción completa)",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Que casi no reaccionó nada (Quedaron puros Reactivos)",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Que la reacción es reversible a partes iguales",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "Si el número es enorme, significa que el numerador (Productos) es enorme comparado con los Reactivos.\nLa reacción fue un éxito total hacia la derecha.",
+        "formula": "K_{eq} = \\frac{[Productos]}{[Reactivos]}"
+      }
+    },
+    {
+      "id": "cien-quimica-equilibrio-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Factores de Velocidad",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Por qué la carne molida se echa a perder más rápido que un trozo de bistec entero, si ambos están a la misma temperatura?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Porque la carne molida tiene más bacterias de fábrica",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Porque tiene mayor Superficie de Contacto expuesta al aire",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Porque el molino le agregó calor",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Es un mito, se pudren igual",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Superficie de Contacto:**\nAl molerla, expones el interior de la carne al oxígeno y bacterias.\nMás área expuesta = Más choques = Reacción de descomposición más rápida."
+      }
+    }
+  ]
+}

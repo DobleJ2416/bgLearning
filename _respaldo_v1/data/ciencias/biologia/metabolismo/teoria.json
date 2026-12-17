@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "materia": "Biología",
+    "bloque": "Metabolismo Celular",
+    "tema": "Fotosíntesis y Respiración"
+  },
+  "contenido": [
+    {
+      "titulo": "2.1.1 Tipos de Metabolismo",
+      "texto": "Todas las reacciones químicas de la célula se dividen en dos bandos: Construir o Destruir.",
+      "formula": "<div class='example-card is-theory'><table style='width:100%; border-collapse:collapse; font-size:0.9em; text-align:center;'><tr style='border-bottom:2px solid #BDC3C7;'><th style='padding:8px; border-right:1px solid #eee;'>Característica</th><th style='padding:8px; color:#27AE60; border-right:1px solid #eee;'>🏗️ Anabolismo</th><th style='padding:8px; color:#E74C3C;'>💥 Catabolismo</th></tr><tr style='border-bottom:1px solid #eee;'><td style='padding:8px; font-weight:bold; border-right:1px solid #eee;'>Acción</td><td style='padding:8px; border-right:1px solid #eee;'>Construir moléculas complejas<br><small>(De simple a complejo)</small></td><td style='padding:8px;'>Romper moléculas complejas<br><small>(De complejo a simple)</small></td></tr><tr style='border-bottom:1px solid #eee;'><td style='padding:8px; font-weight:bold; border-right:1px solid #eee;'>Energía</td><td style='padding:8px; color:#27AE60; border-right:1px solid #eee;'>Consume Energía<br><small>(Endergónica)</small></td><td style='padding:8px; color:#E74C3C;'>Libera Energía<br><small>(Exergónica)</small></td></tr><tr><td style='padding:8px; font-weight:bold; border-right:1px solid #eee;'>Ejemplo</td><td style='padding:8px; border-right:1px solid #eee;'>Fotosíntesis, Síntesis de proteínas</td><td style='padding:8px;'>Respiración Celular, Digestión</td></tr></table></div>"
+    },
+    {
+      "titulo": "2.1.2 ATP y Enzimas",
+      "texto": "Los protagonistas invisibles.",
+      "formula": "<div class='example-card is-theory'><div style='margin-bottom:12px;'><div style='text-align:right; font-weight:bold; color:#F1C40F; font-size:1.1em; margin-bottom:4px;'>ATP (Adenosín Trifosfato)</div><div style='text-align:left; border-right:3px solid #F1C40F; padding-right:8px;'>Es la 'moneda' de energía. Tiene 3 fosfatos. Cuando se rompe el tercer enlace, libera mucha energía y se convierte en ADP.</div></div><div><div style='text-align:right; font-weight:bold; color:#3498DB; font-size:1.1em; margin-bottom:4px;'>Enzimas</div><div style='text-align:left; border-right:3px solid #3498DB; padding-right:8px;'>Son proteínas catalizadoras (aceleran reacciones). Funcionan con el modelo <b>Llave-Cerradura</b>: son específicas para un solo sustrato.</div></div></div>"
+    },
+    {
+      "titulo": "2.2.1 Fotosíntesis (Plantas)",
+      "texto": "Convertir luz en azúcar. Ocurre en el <b>Cloroplasto</b>.",
+      "formula": "<div class='example-card is-theory'><div style='text-align:center; margin-bottom:15px;'><small>$$ 6CO_2 + 6H_2O + \\text{Luz} \\to C_6H_{12}O_6 + 6O_2 $$</small></div><div style='margin-bottom:12px;'><div style='text-align:right; font-weight:bold; color:#F1C40F; margin-bottom:4px;'>1. Fase Luminosa (Tilacoides)</div><div style='text-align:left; border-right:3px solid #F1C40F; padding-right:8px;'>Rompe el agua ($H_2O$), libera Oxígeno ($O_2$) al ambiente y genera energía química.</div></div><div><div style='text-align:right; font-weight:bold; color:#8E44AD; margin-bottom:4px;'>2. Fase Oscura / Ciclo de Calvin (Estroma)</div><div style='text-align:left; border-right:3px solid #8E44AD; padding-right:8px;'>No necesita luz directa. Usa la energía de la fase anterior para atrapar $CO_2$ y fabricar Glucosa.</div></div></div>"
+    },
+    {
+      "titulo": "2.3.1 Respiración Aerobia (Con Oxígeno)",
+      "texto": "Quemar azúcar para sacar MUCHA energía (ATP). Ocurre en la <b>Mitocondria</b>.",
+      "formula": "<div class='example-card is-theory'><div style='text-align:center; margin-bottom:15px;'><small>$$ C_6H_{12}O_6 + 6O_2 \\to 6CO_2 + 6H_2O + 38 ATP $$</small></div><div style='margin-bottom:10px;'><div style='text-align:right; font-weight:bold; color:#3498DB; margin-bottom:4px;'>1. Glucólisis (Citoplasma)</div><div style='text-align:left; border-right:3px solid #3498DB; padding-right:8px;'>Rompe la glucosa a la mitad (Piruvato). Genera solo 2 ATP. No necesita oxígeno.</div></div><div style='margin-bottom:10px;'><div style='text-align:right; font-weight:bold; color:#E67E22; margin-bottom:4px;'>2. Ciclo de Krebs (Matriz)</div><div style='text-align:left; border-right:3px solid #E67E22; padding-right:8px;'>Arranca electrones y libera todo el carbono como $CO_2$. Genera 2 ATP.</div></div><div><div style='text-align:right; font-weight:bold; color:#E74C3C; margin-bottom:4px;'>3. Cadena Respiratoria (Crestas)</div><div style='text-align:left; border-right:3px solid #E74C3C; padding-right:8px;'>Usa $O_2$ para recibir los electrones y generar la gran mayoría de la energía (34 ATP).</div></div></div>"
+    },
+    {
+      "titulo": "2.3.2 Fermentación (Anaerobia)",
+      "texto": "Cuando NO hay oxígeno, la célula busca rutas de emergencia. Poca energía (2 ATP).",
+      "formula": "<div class='example-card is-theory'><div style='margin-bottom:10px;'><div style='text-align:right; font-weight:bold; color:#E67E22; margin-bottom:4px;'>Fermentación Alcohólica</div><div style='text-align:left; border-right:3px solid #E67E22; padding-right:8px;'>Rompe el azúcar en <b>Etanol + $CO_2$</b>. La usan las levaduras para hacer pan y cerveza.</div></div><div><div style='text-align:right; font-weight:bold; color:#E74C3C; margin-bottom:4px;'>Fermentación Láctica</div><div style='text-align:left; border-right:3px solid #E74C3C; padding-right:8px;'>Rompe el azúcar en <b>Ácido Láctico</b>. La usan bacterias (yogurt) y tus músculos cuando corres mucho y te cansas.</div></div></div>"
+    }
+  ]
+}

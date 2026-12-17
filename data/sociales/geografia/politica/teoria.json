@@ -1,0 +1,237 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "soci-geografia-politica",
+    "materia": "Ciencias Sociales",
+    "bloque": "Geografía",
+    "tema": "Fronteras, Conflictos y Cambios Mundiales",
+    "niveles": [
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": [
+      "geografia-politica",
+      "estado-nacion",
+      "geopolitica",
+      "conflictos-mundiales",
+      "fronteras-mexico"
+    ]
+  },
+  "secciones": [
+    {
+      "id": "el-estado-nacion-y-sus-elementos",
+      "titulo": "El Estado, la Nación y sus Elementos",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La geografía política estudia cómo las sociedades organizan y delimitan el poder sobre el espacio. Para que exista un **Estado independiente** son indispensables tres elementos constitutivos: **territorio**, **población** y **gobierno con soberanía**."
+        },
+        {
+          "tipo": "comparacion",
+          "titulo": "Los 3 elementos constitutivos del Estado",
+          "items": [
+            {
+              "titulo": "🗺️ Territorio (Carácter tridimensional)",
+              "descripcion": "Espacio geográfico delimitado donde el Estado ejerce jurisdicción. No se limita a la tierra firme: comprende el **suelo continental e insular**, el **subsuelo** (minerales e hidrocarburos), el **espacio aéreo** suprayacente y las **aguas interiores y mar territorial**.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "👥 Población",
+              "descripcion": "Conjunto de habitantes que residen dentro del territorio del Estado y están sujetos a sus leyes e instituciones.",
+              "tono": "alerta"
+            },
+            {
+              "titulo": "⚖️ Gobierno y Soberanía",
+              "descripcion": "Autoridad institucional que crea y aplica las leyes. Su atributo esencial es la **soberanía**: el poder supremo e independiente para tomar decisiones propias sin subordinación extranjera (sin soberanía, como en una colonia, no existe un Estado independiente).",
+              "tono": "exito"
+            }
+          ]
+        },
+        {
+          "tipo": "destacado",
+          "variante": "truco",
+          "titulo": "Clave de examen: Estado vs. Nación",
+          "texto": "No son sinónimos absolutos:\n• **Estado:** organización **político-jurídica soberana** con territorio, leyes y gobierno.\n• **Nación:** comunidad humana unida por **lazos históricos, culturales o lingüísticos**.\nPor ello existen **Estados plurinacionales** (como España, Canadá o Bolivia) y **naciones sin Estado propio** (como el pueblo kurdo)."
+        }
+      ],
+      "puntosClave": [
+        "Todo Estado requiere **territorio**, **población** y **gobierno** dotado de **soberanía** (capacidad de autogobierno sin intervención extranjera).",
+        "El **territorio estatal** es tridimensional: abarca suelo continental e insular, **subsuelo**, **espacio aéreo** y aguas interiores y **mar territorial**.",
+        "**Estado** es una estructura político-jurídica, mientras que **Nación** es una comunidad cultural e histórica."
+      ]
+    },
+    {
+      "id": "cambios-en-el-mapa-finales-del-s-xx",
+      "titulo": "Cambios en el Mapa Mundial y Nuevo Orden Geopolítico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "El cierre de la Guerra Fría a finales del siglo XX redibujó profundamente las fronteras de Europa y Asia. La caída del Muro de Berlín (1989), la reunificación de Alemania (1990) y el colapso del bloque socialista dieron origen a numerosos Estados independientes."
+        },
+        {
+          "tipo": "pasos",
+          "titulo": "Tres grandes reconfiguraciones territoriales de los años noventa",
+          "lista": [
+            {
+              "titulo": "Disolución de la URSS (1991)",
+              "detalle": "La Unión Soviética se fragmentó en **15 repúblicas independientes**, entre ellas **Rusia**, **Ucrania**, Bielorrusia, los **Países Bálticos** (Estonia, Letonia y Lituania) y las repúblicas de Asia Central como **Kazajistán**.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Desintegración de Yugoslavia (Balcanización)",
+              "detalle": "A través de una cruenta guerra civil en la península de los Balcanes, Yugoslavia se dividió en Eslovenia, Croacia, Bosnia y Herzegovina, Serbia, Montenegro y Macedonia del Norte. En geopolítica, **balcanización** designa la fragmentación de un Estado en unidades menores enfrentadas por tensiones étnicas o nacionalistas.",
+              "tono": "alerta"
+            },
+            {
+              "titulo": "Separación de Checoslovaquia (1993 — 'Divorcio de Terciopelo')",
+              "detalle": "A diferencia de Yugoslavia, su división fue acordada de manera **pacífica** por vía política, dando origen a dos Estados independientes: **República Checa** y **Eslovaquia**.",
+              "tono": "exito"
+            }
+          ]
+        },
+        {
+          "tipo": "destacado",
+          "variante": "definicion",
+          "titulo": "Del orden bipolar al escenario multipolar",
+          "texto": "El colapso de la URSS puso fin al mundo **bipolar** de la Guerra Fría (Estados Unidos vs. Unión Soviética), abrió durante los años noventa una breve fase de hegemonía **unipolar** estadounidense y dio paso en el siglo XXI a un equilibrio **multipolar** con múltiples polos de poder e influencia económica (Estados Unidos, China, Unión Europea, Rusia y economías emergentes)."
+        }
+      ],
+      "puntosClave": [
+        "En **1991**, la **URSS** se disolvió en **15 repúblicas** (Rusia, Ucrania, Kazajistán, Países Bálticos, entre otras).",
+        "**Yugoslavia** se fragmentó violentamente (**balcanización**), mientras **Checoslovaquia** se separó pacíficamente en **República Checa** y **Eslovaquia** ('Divorcio de Terciopelo', 1993).",
+        "Tras la Guerra Fría el sistema internacional pasó de **bipolar** a brevemente **unipolar** y luego a un orden **multipolar**."
+      ]
+    },
+    {
+      "id": "conflictos-actuales",
+      "titulo": "Conflictos Geopolíticos, Recursos y Rutas Estratégicas",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Las disputas geopolíticas contemporáneas suelen combinar factores territoriales, identitarios y económicos, destacando la competencia por **recursos estratégicos** (hidrocarburos y agua dulce) y el control de **rutas comerciales clave**."
+        },
+        {
+          "tipo": "comparacion",
+          "titulo": "Focos de tensión geopolítica más evaluados",
+          "items": [
+            {
+              "titulo": "🇮🇱🇵🇸 Conflicto Israel-Palestina",
+              "descripcion": "Prolongada disputa territorial, nacional e histórico-religiosa en el Levante mediterráneo en torno a soberanía, fronteras, asentamientos (Cisjordania y Gaza) y el estatus de **Jerusalén**.",
+              "tono": "alerta"
+            },
+            {
+              "titulo": "🛢️ Hidrocarburos en el Golfo Pérsico",
+              "descripcion": "Conflictos como la Guerra del Golfo (Irak y Kuwait) tienen como factor decisivo el control de las mayores reservas mundiales de **petróleo y gas natural** y sus rutas de exportación.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "💧 Estrés hídrico y ríos transfronterizos",
+              "descripcion": "En regiones áridas que comparten cuencas fluviales (como el **Nilo**, el **Jordán** o el **Tigris y Éufrates**), la construcción de presas río arriba reduce el caudal hacia países vecinos y genera fuertes tensiones por el reparto del **agua dulce**.",
+              "tono": "definicion"
+            }
+          ]
+        },
+        {
+          "tipo": "destacado",
+          "variante": "advertencia",
+          "titulo": "⚓ Pasos marítimos estratégicos ('chokepoints')",
+          "texto": "Estrechos y canales angostos como el **Estrecho de Ormuz** (salida del petróleo del Golfo Pérsico), el **Canal de Suez** y el **Estrecho de Malaca** funcionan como 'cuellos de botella' insustituibles del comercio mundial. Un conflicto o bloqueo en cualquiera de ellos altera de inmediato los precios energéticos y las cadenas globales de suministro."
+        }
+      ],
+      "puntosClave": [
+        "El conflicto **Israel-Palestina** gira en torno a territorio, soberanía, fronteras y el estatus histórico-religioso de **Jerusalén**.",
+        "El control del **petróleo** en el Golfo Pérsico y el reparto del **agua dulce** en ríos transfronterizos (Nilo, Tigris-Éufrates, Jordán) son detonantes clave de tensión geopolítica.",
+        "Pasos marítimos como **Ormuz, Suez y Malaca** ('chokepoints') son puntos críticos cuyo bloqueo afecta la economía global."
+      ]
+    },
+    {
+      "id": "fronteras-de-mexico",
+      "titulo": "Fronteras Terrestres y Derechos Marítimos de México",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Las fronteras de un país pueden ser **naturales** (ríos, cordilleras o mares) o **artificiales** (líneas geodésicas, monumentos limítrofes y muros). México combina ambos tipos tanto al norte como al sur, además de amplias zonas marítimas en el Pacífico, el Golfo de México y el Mar Caribe."
+        },
+        {
+          "tipo": "pasos",
+          "titulo": "Límites terrestres de México",
+          "lista": [
+            {
+              "titulo": "Frontera Norte (con Estados Unidos)",
+              "detalle": "Su principal límite natural es el **Río Bravo** (conocido como 'Rio Grande' en EE.UU., desde Ciudad Juárez hasta su desembocadura en el Golfo de México), complementado por un tramo del Río Colorado y fronteras artificiales con monumentos y muros hasta el Pacífico.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Frontera Sur (con Guatemala y Belice)",
+              "detalle": "Con **Guatemala**, los principales límites naturales son el **Río Suchiate** y el **Río Usumacinta** (más líneas geodésicas); con **Belice**, el límite fluvial principal es el **Río Hondo**.",
+              "tono": "exito"
+            }
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "titulo": "Zonas marítimas de México (Art. 27 constitucional y CONVEMAR)",
+          "columnas": [
+            "Zona marítima",
+            "Extensión desde la costa",
+            "Alcance de los derechos de México"
+          ],
+          "filas": [
+            [
+              "**Mar Territorial**",
+              "Hasta **12 millas náuticas**",
+              "**Soberanía plena** del Estado (equivalente al territorio terrestre, incluyendo espacio aéreo y lecho marino)."
+            ],
+            [
+              "**Zona Económica Exclusiva (ZEE)**",
+              "Hasta **200 millas náuticas**",
+              "Derechos soberanos exclusivos para **explorar, conservar y aprovechar recursos marinos y energéticos** (pesca, petróleo y gas), permitiendo libre navegación internacional."
+            ]
+          ]
+        }
+      ],
+      "puntosClave": [
+        "El **Río Bravo** es el límite natural principal de la **frontera norte** con Estados Unidos.",
+        "Los ríos **Suchiate** y **Usumacinta** delimitan tramos con **Guatemala**, y el **Río Hondo** marca gran parte de la frontera con **Belice**.",
+        "El **Mar Territorial** mide **12 millas náuticas** (soberanía plena) y la **Zona Económica Exclusiva (ZEE)** llega a **200 millas náuticas** (aprovechamiento exclusivo de recursos)."
+      ]
+    }
+  ]
+}

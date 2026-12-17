@@ -1,0 +1,92 @@
+[
+  {
+    "id": "porc-01",
+    "nivel": "básico",
+    "tema": "Concepto",
+    "pregunta": "¿Qué operación matemática representa fundamentalmente el símbolo <b>%</b>?",
+    "opciones": ["División entre $100$", "Multiplicación por $100$", "Suma de $100$", "Resta de $100$"],
+    "correcta": 0,
+    "explicacion": "El símbolo $\\%$ significa 'por cada cien'. Matemáticamente es una <b>División</b>:<br>$$ x\\% = \\frac{x}{100} $$"
+  },
+  {
+    "id": "porc-02",
+    "nivel": "básico",
+    "tema": "Conversión a Decimal",
+    "pregunta": "Convierte el siguiente porcentaje a número decimal:<br><br>$$ 35\\% $$",
+    "opciones": ["$3.5$", "$0.35$", "$0.035$", "$35.0$"],
+    "correcta": 1,
+    "explicacion": "Recorremos el punto decimal dos lugares a la izquierda (dividimos entre 100):<br>$$ 35.0 \\xrightarrow{\\div 100} \\textcolor{#2ECC71}{0.35} $$"
+  },
+  {
+    "id": "porc-03",
+    "nivel": "intermedio",
+    "tema": "Cálculo Directo",
+    "pregunta": "Calcula mentalmente:<br><br>$$ 10\\% \\text{ de } 500 $$",
+    "opciones": ["$5$", "$50$", "$25$", "$10$"],
+    "correcta": 1,
+    "explicacion": "<b>Truco:</b> Para obtener el $10\\%$, simplemente elimina el último cero del número.<br>$$ 500 \\rightarrow \\textcolor{#2ECC71}{\\mathbf{50}} $$"
+  },
+  {
+    "id": "porc-04",
+    "nivel": "intermedio",
+    "tema": "Fracción a Porcentaje",
+    "pregunta": "¿Qué porcentaje representa la mitad de un entero?<br><br>$$ \\frac{1}{2} $$",
+    "opciones": ["$50\\%$", "$100\\%$", "$25\\%$", "$12\\%$"],
+    "correcta": 0,
+    "explicacion": "Primero a decimal y luego a porcentaje:<br>$$ \\frac{1}{2} = 0.5 \\xrightarrow{\\times 100} \\textcolor{#2ECC71}{50\\%} $$"
+  },
+  {
+    "id": "porc-05",
+    "nivel": "avanzado",
+    "tema": "Descuentos",
+    "pregunta": "Una camisa cuesta <b>$200</b> y tiene el <b>25% de descuento</b>. ¿Cuánto pagarás?",
+    "opciones": ["$\\$150$", "$\\$175$", "$\\$50$", "$\\$25$"],
+    "correcta": 0,
+    "explicacion": "Calculamos paso a paso:<br>$$ \\begin{aligned} \\text{Descuento:} &\\quad 200 \\times 0.25 = 50 \\\\ \\text{A pagar:} &\\quad 200 - 50 = \\textcolor{#2ECC71}{\\mathbf{\\$150}} \\end{aligned} $$"
+  },
+  {
+    "id": "porc-06",
+    "nivel": "avanzado",
+    "tema": "Cálculo Mental",
+    "pregunta": "Calcula rápidamente:<br><br>$$ 1\\% \\text{ de } 3000 $$",
+    "opciones": ["$300$", "$30$", "$3$", "$0.3$"],
+    "correcta": 1,
+    "explicacion": "<b>Truco:</b> Para el $1\\%$, recorre el punto dos lugares (quita dos ceros).<br>$$ 3000 \\rightarrow \\textcolor{#2ECC71}{\\mathbf{30}} $$"
+  },
+  {
+    "id": "porc-07",
+    "nivel": "intermedio",
+    "tema": "Porcentajes Mayores",
+    "pregunta": "Calcula un porcentaje mayor al 100%:<br><br>$$ 150\\% \\text{ de } 40 $$",
+    "opciones": ["$60$", "$40$", "$80$", "$20$"],
+    "correcta": 0,
+    "explicacion": "Es el total ($100\\%$) más la mitad ($50\\%$):<br>$$ \\begin{aligned} 40 + 20 = \\textcolor{#2ECC71}{\\mathbf{60}} \\end{aligned} $$"
+  },
+  {
+    "id": "porc-08",
+    "nivel": "avanzado",
+    "tema": "Impuestos (IVA)",
+    "pregunta": "Precio base: <b>$100</b>. <br>Más <b>16% de IVA</b>. <br>¿Precio Final?",
+    "opciones": ["$\\$116$", "$\\$84$", "$\\$160$", "$\\$100.16$"],
+    "correcta": 0,
+    "explicacion": "El impuesto se suma al precio original:<br>$$ \\begin{aligned} \\text{IVA:} &\\quad 100 \\times 0.16 = 16 \\\\ \\text{Total:} &\\quad 100 + 16 = \\textcolor{#2ECC71}{\\mathbf{\\$116}} \\end{aligned} $$"
+  },
+  {
+    "id": "porc-09",
+    "nivel": "intermedio",
+    "tema": "Equivalencias",
+    "pregunta": "¿Qué fracción es equivalente al <b>75%</b>?",
+    "opciones": ["$\\frac{3}{4}$", "$\\frac{1}{4}$", "$\\frac{2}{3}$", "$\\frac{7}{5}$"],
+    "correcta": 0,
+    "explicacion": "Escribimos como fracción sobre 100 y simplificamos (dividimos entre 25):<br>$$ \\frac{75}{100} = \\textcolor{#2ECC71}{\\frac{3}{4}} $$"
+  },
+  {
+    "id": "porc-10",
+    "nivel": "básico",
+    "tema": "El Todo",
+    "pregunta": "Si te comes el <b>100%</b> de una pizza, ¿cuánto comiste?",
+    "opciones": ["Toda la pizza", "La mitad", "Nada", "Una rebanada"],
+    "correcta": 0,
+    "explicacion": "En porcentajes, el <b>100%</b> representa siempre la unidad completa (el todo)."
+  }
+]

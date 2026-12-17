@@ -1,0 +1,161 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "leng-gramatica-vicios-lenguaje",
+    "materia": "Lenguaje y Comunicación",
+    "bloque": "Gramática",
+    "tema": "Vicios del Lenguaje",
+    "niveles": [
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": []
+  },
+  "secciones": [
+    {
+      "id": "barbarismo-el-salvaje",
+      "titulo": "Barbarismo (El 'Salvaje')",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Consiste en escribir o pronunciar mal las palabras, o usar palabras extranjeras cuando no hacen falta."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "❌ Lo Incorrecto",
+              "descripcion": "\"Ojalá que no **haiga** tráfico.\"",
+              "tono": "alerta",
+              "ejemplo": "\"Me gusta tu **look**.\""
+            },
+            {
+              "titulo": "✅ Lo Correcto",
+              "descripcion": "\"Ojalá que no **haya** tráfico.\"",
+              "tono": "exito",
+              "ejemplo": "\"Me gusta tu **imagen**.\""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pleonasmo-redundancia",
+      "titulo": "Pleonasmo (Redundancia)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Usar palabras innecesarias que no añaden información nueva. Es 'repetir lo obvio'."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "Ejemplos Clásicos:\n❌ Subir para arriba➡ Subir\n❌ Mas sin embargo➡ Sin embargo\n❌ Cita previa➡ Cita"
+        }
+      ]
+    },
+    {
+      "id": "solecismo-error-de-reglas",
+      "titulo": "Solecismo (Error de Reglas)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Es romper las reglas de la sintaxis. El error más común es conjugar mal el verbo 'Haber' o usar mal las preposiciones."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "❌ Error Grave",
+              "descripcion": "\"**Hubieron** muchos gritos.\"",
+              "tono": "alerta",
+              "ejemplo": "(Plural incorrecto)"
+            },
+            {
+              "titulo": "✅ Corrección",
+              "descripcion": "\"**Hubo** muchos gritos.\"",
+              "tono": "exito",
+              "ejemplo": "('Haber' impersonal es singular)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cacofonia-mal-sonido",
+      "titulo": "Cacofonía (Mal Sonido)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Cuando se repiten sílabas o letras cercanas, generando un sonido desagradable o trabalenguas."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "Intenta leer esto rápido:\n\"Tómate tu té te digo.\"\nOtro ejemplo: \"La **a**gua\" (Lo correcto es 'El agua' para evitar el choque de 'a-a')."
+        }
+      ]
+    },
+    {
+      "id": "anfibologia-doble-sentido",
+      "titulo": "Anfibología (Doble Sentido)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Falta de claridad. La frase se puede entender de dos formas distintas."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "titulo": "Frase Confusa:",
+          "texto": "\"Vendo cuna para niños **de madera**.\"\n**¿Qué es de madera?**\n1. ¿La cuna?\n2. ¿O los niños son de madera (Pinocho)? 🤥\n\nCorrección: \"Vendo cuna de madera para niños.\""
+        }
+      ]
+    }
+  ]
+}

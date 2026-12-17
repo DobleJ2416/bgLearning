@@ -1,0 +1,72 @@
+[
+  {
+    "id": "len-var-01",
+    "nivel": "básico",
+    "tema": "Dialecto (Geográfico)",
+    "pregunta": "En España se dice 'Coche', en México 'Carro' y en algunas partes del Caribe 'Máquina'. ¿A qué tipo de variación de la lengua corresponde este fenómeno?",
+    "opciones": [
+      "Jerga",
+      "Dialecto",
+      "Idiolecto",
+      "Caló"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><b>Cuestión de mapas:</b><br>Cuando el cambio de palabras depende de la <b>región geográfica</b> donde se habla, se llama <b>Dialecto</b> o Regionalismo.<br>Ej: <span style='background:rgba(52, 152, 219, 0.2); color:#5DADE2; padding:2px 6px; border-radius:4px; font-size:0.9em;'>🇪🇸 Coche</span> vs <span style='background:rgba(52, 152, 219, 0.2); color:#5DADE2; padding:2px 6px; border-radius:4px; font-size:0.9em;'>🇲🇽 Carro</span>.</div>"
+  },
+  {
+    "id": "len-var-02",
+    "nivel": "básico",
+    "tema": "Jerga Profesional",
+    "pregunta": "Escuchas a dos ingenieros hablando: 'Necesitamos recalibrar el servomotor porque la impedancia es alta'. ¿Qué variación de la lengua están usando?",
+    "opciones": [
+      "Caló",
+      "Norma Culta",
+      "Jerga (Argot)",
+      "Dialecto"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-practice'><b>Lenguaje Técnico:</b><br>Es un vocabulario especializado y exclusivo de una <b>profesión</b>. Para alguien fuera del gremio, puede ser difícil de entender.<br>Ej: <span style='background:rgba(142, 68, 173, 0.2); color:#D2B4DE; padding:2px 6px; border-radius:4px; font-size:0.9em;'>⚙️ Impedancia</span> es jerga de ingeniería.</div>"
+  },
+  {
+    "id": "len-var-03",
+    "nivel": "intermedio",
+    "tema": "Caló (Social)",
+    "pregunta": "¿Cuál de las siguientes frases es un ejemplo de Caló?",
+    "opciones": [
+      "El paciente presenta cuadro febril.",
+      "Simón, ese vato me cae chido.",
+      "La computadora se reinició sola.",
+      "Vos sabés que te quiero, che."
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><b>Lenguaje de Barrio:</b><br>El uso de palabras codificadas para identidad de grupo se conoce como <b>Caló</b>.<br>Aquí vemos: <span style='background:rgba(211, 84, 0, 0.2); color:#F0B27A; padding:2px 6px; border-radius:4px; font-size:0.9em;'>Simón (Sí)</span>, <span style='background:rgba(211, 84, 0, 0.2); color:#F0B27A; padding:2px 6px; border-radius:4px; font-size:0.9em;'>Vato (Hombre)</span> y <span style='background:rgba(211, 84, 0, 0.2); color:#F0B27A; padding:2px 6px; border-radius:4px; font-size:0.9em;'>Chido (Bien)</span>.</div>"
+  },
+  {
+    "id": "len-var-04",
+    "nivel": "intermedio",
+    "tema": "Idiolecto (Individual)",
+    "pregunta": "Si reconoces a un amigo por teléfono solo por sus muletillas, su tono de voz y sus frases típicas, estás identificando su:",
+    "opciones": [
+      "Dialecto",
+      "Jerga",
+      "Idiolecto",
+      "Norma"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-practice'><b>Huella digital verbal:</b><br>El <b>Idiolecto</b> es la forma única, personal e irrepetible que tiene cada individuo de usar el lenguaje.<br>Incluye tu tono, tus muletillas (<span style='background:rgba(39, 174, 96, 0.2); color:#7DCEA0; padding:2px 6px; border-radius:4px; font-size:0.9em;'>'O sea', 'Este...'</span>) y vocabulario personal.</div>"
+  },
+  {
+    "id": "len-var-05",
+    "nivel": "avanzado",
+    "tema": "Norma vs Habla",
+    "pregunta": "¿Qué es la 'Norma' en el contexto lingüístico?",
+    "opciones": [
+      "La forma vulgar de hablar",
+      "El conjunto de reglas aceptadas socialmente como correctas",
+      "El lenguaje de los médicos",
+      "El idioma hablado en una región pequeña"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><b>Lo 'Correcto':</b><br>La Norma es el modelo ideal de lengua (regido por instituciones como la RAE) que se usa en la educación y documentos oficiales para mantener la unidad del idioma y evitar que los dialectos se vuelvan idiomas distintos.</div>"
+  }
+]

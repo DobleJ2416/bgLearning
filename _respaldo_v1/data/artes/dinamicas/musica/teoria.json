@@ -1,0 +1,24 @@
+{
+  "meta": {
+    "materia": "Artes",
+    "bloque": "Artes Dinámicas",
+    "tema": "Apreciación Musical"
+  },
+  "contenido": [
+    {
+      "titulo": "1. Las Cualidades del Sonido",
+      "texto": "El sonido es vibración. Tiene 4 propiedades que nos permiten distinguirlo.",
+      "formula": "<div class='example-card is-theory'><div style='display:grid; grid-template-columns: 1fr 1fr; gap:10px;'><div style='background:rgba(52, 152, 219, 0.1); border-top:4px solid #3498DB; padding:8px;'><div style='color:#2980B9; font-weight:bold;'>🔊 Intensidad</div><div style='font-size:0.9em;'>Fuerte o Débil (Volumen).</div></div><div style='background:rgba(231, 76, 60, 0.1); border-top:4px solid #C0392B; padding:8px;'><div style='color:#C0392B; font-weight:bold;'>📏 Duración</div><div style='font-size:0.9em;'>Largo o Corto (Tiempo).</div></div><div style='background:rgba(241, 196, 15, 0.1); border-top:4px solid #F1C40F; padding:8px;'><div style='color:#D35400; font-weight:bold;'>📈 Altura (Tono)</div><div style='font-size:0.9em;'>Agudo (Chillón) o Grave (Ronco).</div></div><div style='background:rgba(142, 68, 173, 0.1); border-top:4px solid #9B59B6; padding:8px;'><div style='color:#8E44AD; font-weight:bold;'>🆔 Timbre</div><div style='font-size:0.9em;'>La 'personalidad' del sonido. Es lo que te permite distinguir un piano de una guitarra aunque toquen la misma nota.</div></div></div></div>"
+    },
+    {
+      "titulo": "2. Los 3 Elementos de la Música",
+      "texto": "La receta de toda canción. Si falta uno, se siente vacía.",
+      "formula": "<div class='example-card is-theory'><ul style='padding-left:20px; margin:0; font-size:0.9em;'><li><b>Ritmo (El Esqueleto):</b> Es el pulso, lo que te hace mover el pie. Determina cuándo suena algo y cuánto dura. (Batería).</li><li><b>Melodía (El Alma):</b> Es la sucesión de notas que puedes silbar o cantar. Es lo que recuerdas de la canción. (Voz, solo de guitarra).</li><li><b>Armonía (El Cuerpo):</b> Son los acordes que acompañan a la melodía para darle profundidad y ambiente. (Guitarra rítmica, Piano).</li></ul></div>"
+    },
+    {
+      "titulo": "3. Familias de Instrumentos",
+      "texto": "Se clasifican según cómo producen la vibración.",
+      "formula": "<div class='example-card is-theory'><div style='display:flex; flex-direction:column; gap:8px;'><div style='background:rgba(46, 204, 113, 0.1); border-left:4px solid #27AE60; padding:8px;'><div style='font-weight:bold; color:#27AE60;'>🎻 Cuerda (Cordófonos)</div><div style='font-size:0.9em;'>Vibran al frotarlas (Violín), pulsarlas (Guitarra) o golpearlas (Piano).</div></div><div style='background:rgba(52, 152, 219, 0.1); border-left:4px solid #3498DB; padding:8px;'><div style='font-weight:bold; color:#2980B9;'>🎺 Viento (Aerófonos)</div><div style='font-size:0.9em;'>Vibra una columna de aire.<br><b>Madera:</b> Flauta, Clarinete, Saxofón (usan caña).<br><b>Metal:</b> Trompeta, Trombón (usan boquilla).</div></div><div style='background:rgba(243, 156, 18, 0.1); border-left:4px solid #F39C12; padding:8px;'><div style='font-weight:bold; color:#D35400;'>🥁 Percusión (Idiófonos/Membranófonos)</div><div style='font-size:0.9em;'>Vibran al ser golpeados o agitados. (Tambor, Maracas, Platillos).</div></div></div></div>"
+    }
+  ]
+}

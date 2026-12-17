@@ -1,0 +1,63 @@
+{
+  "meta": {
+    "uuid": "arit-notacion-001",
+    "bloque": "Aritmética",
+    "tema": "Notación Científica",
+    "video_info": {
+      "url": "https://youtu.be/qjX4wKUoK7E",
+      "id_youtube": "qjX4wKUoK7E",
+      "duracion": "7 min"
+    },
+    "tags": ["potencias", "fisica", "decimales"]
+  },
+  "contenido": [
+    {
+      "id": "nota-01",
+      "orden": 1,
+      "tipo_visual": "html_custom",
+      "titulo": "1. ¿Para qué sirve?",
+      "texto": "Los científicos odian escribir ceros innecesarios. Usamos potencias de 10 para abreviar números astronómicos o microscópicos.",
+      "niveles": ["secundaria", "prepa", "uni"],
+      "contenido_html": "<div class='example-card is-theory' style='padding:0;'><div class='hero-math-box' style='margin:0; border:none; border-bottom:1px solid var(--border-color); border-radius:16px 16px 0 0;'><div class='hero-formula' style='font-size:1.8rem;'>$$ 3 \\times 10^8 $$</div><div style='font-size:0.9rem; opacity:0.7;'>Velocidad de la Luz (m/s)</div></div><div style='padding:25px; text-align:center;'><div style='font-size:0.9rem; color:var(--text-light); margin-bottom:5px;'>Versión extendida (aburrida):</div><div style='font-family:monospace; font-size:1.4rem; font-weight:bold; letter-spacing:1px;'>3<span style='color:var(--text-light); opacity:0.5;'>00,000,000</span></div><div style='margin-top:15px; font-size:0.85rem;'>¡Nos ahorramos escribir 8 ceros!</div></div></div>",
+      "puntos_clave": [
+        "El exponente te dice cuántos lugares se movió el punto, no necesariamente cuántos ceros hay."
+      ]
+    },
+    {
+      "id": "nota-02",
+      "orden": 2,
+      "tipo_visual": "html_custom",
+      "titulo": "2. La Regla de Oro (1 ≤ a < 10)",
+      "texto": "Para que sea científicamente correcto, el número principal (coeficiente) debe ser **mayor o igual a 1 y menor que 10**.",
+      "niveles": ["secundaria", "prepa", "uni"],
+      "contenido_html": "<div class='example-card is-definition' style='padding:15px;'><div class='modern-table-wrapper'><table class='modern-table'><thead><tr><th>Expresión</th><th>Estado</th><th>Por qué</th></tr></thead><tbody><tr><td>$$ 1.5 \\times 10^6 $$</td><td><span class='pill-tag pill-green'>Correcto</span></td><td>1.5 está entre 1 y 10.</td></tr><tr><td>$$ 15 \\times 10^5 $$</td><td><span class='pill-tag pill-red'>Mal</span></td><td>15 es muy grande (>10).</td></tr><tr><td>$$ 0.15 \\times 10^7 $$</td><td><span class='pill-tag pill-red'>Mal</span></td><td>0.15 es muy chico (<1).</td></tr></tbody></table></div></div>",
+      "puntos_clave": [
+        "Solo puede haber UN dígito diferente de cero antes del punto decimal (Ej: 3.45, no 34.5)."
+      ]
+    },
+    {
+      "id": "nota-03",
+      "orden": 3,
+      "tipo_visual": "html_custom",
+      "titulo": "3. Moviendo el Punto Decimal",
+      "texto": "La dirección importa. Si el número original era gigante, el exponente es positivo. Si era diminuto, es negativo.",
+      "niveles": ["secundaria", "prepa"],
+      "contenido_html": "<div class='example-card is-theory' style='padding:20px;'><div class='custom-grid-row'><div class='box-result' style='border-color:var(--primary); background:rgba(74, 144, 226, 0.05);'><div style='font-weight:bold; color:var(--primary); margin-bottom:10px;'>GIGANTES</div><div style='font-size:1.5rem; margin-bottom:5px;'>$$ \\leftarrow $$</div><div style='font-size:0.85rem; margin-bottom:10px;'>Punto a la izquierda</div><span class='pill-tag pill-blue'>Exp. Positivo (+)</span><div style='margin-top:10px; font-family:monospace;'>5000 → $$ 5 \\times 10^3 $$</div></div><div class='box-result' style='border-color:var(--wrong); background:rgba(231, 76, 60, 0.05);'><div style='font-weight:bold; color:var(--wrong); margin-bottom:10px;'>MICROSCÓPICOS</div><div style='font-size:1.5rem; margin-bottom:5px;'>$$ \\rightarrow $$</div><div style='font-size:0.85rem; margin-bottom:10px;'>Punto a la derecha</div><span class='pill-tag pill-red'>Exp. Negativo (-)</span><div style='margin-top:10px; font-family:monospace;'>0.005 → $$ 5 \\times 10^{-3} $$</div></div></div></div>",
+      "puntos_clave": [
+        "Truco: Piensa en dinero. Tener $5000 es POSITIVO. Tener $0.005 (casi nada) es 'negativo' para tu cartera."
+      ]
+    },
+    {
+      "id": "nota-04",
+      "orden": 4,
+      "tipo_visual": "html_custom",
+      "titulo": "4. Prefijos de Ingeniería (Nivel Uni)",
+      "texto": "En ingeniería (Mecatrónica), a veces rompemos la regla del '1 al 10' para usar exponentes múltiplos de 3 (kilo, mega, micro).",
+      "niveles": ["uni"],
+      "contenido_html": "<div class='example-card is-engineering' style='padding:15px;'><div class='modern-table-wrapper'><table class='modern-table'><thead><tr><th>Prefijo</th><th>Potencia</th><th>Símbolo</th></tr></thead><tbody><tr><td><strong>Mega</strong></td><td>$$ 10^6 $$</td><td>$$ M $$</td></tr><tr><td><strong>Kilo</strong></td><td>$$ 10^3 $$</td><td>$$ k $$</td></tr><tr><td><strong>Mili</strong></td><td>$$ 10^{-3} $$</td><td>$$ m $$</td></tr><tr><td><strong>Micro</strong></td><td>$$ 10^{-6} $$</td><td>$$ \\mu $$</td></tr></tbody></table></div><div style='margin-top:15px; font-size:0.85rem; text-align:center;'>Ej: Una resistencia de $$ 4700 \\Omega $$ se escribe $$ 4.7 \\times 10^3 \\Omega $$ o $$ 4.7 k\\Omega $$.</div></div>",
+      "puntos_clave": [
+        "En tu calculadora, la tecla 'ENG' hace esto automáticamente."
+      ]
+    }
+  ]
+}

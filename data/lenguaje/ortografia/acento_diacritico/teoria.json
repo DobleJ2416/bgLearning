@@ -1,0 +1,162 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "leng-ortografia-acento-diacritico",
+    "materia": "Lenguaje y Comunicación",
+    "bloque": "Ortografía",
+    "tema": "Acento Diacrítico y Enfático",
+    "niveles": [
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": []
+  },
+  "secciones": [
+    {
+      "id": "que-es-la-tilde-diacritica",
+      "titulo": "¿Qué es la Tilde Diacrítica?",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Es la tilde 'rebelde'. Sirve para diferenciar pares de palabras que se escriben igual pero tienen funciones gramaticales distintas (generalmente monosílabos)."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "Misma forma, distinto significado.\n🍵\n**Té** (Bebida)\nSustantivo\nvs\n👉\n**Te** (A ti)\nPronombre"
+        }
+      ]
+    },
+    {
+      "id": "los-8-monosilabos-de-oro",
+      "titulo": "Los 8 Monosílabos de Oro",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Apréndete esta lista y tendrás el 90% del camino recorrido. Recuerda: los monosílabos NO se tildan, salvo estos 8 casos."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Con Tilde (Tónico)",
+            "Sin Tilde (Átono)"
+          ],
+          "filas": [
+            [
+              "**Él** (Persona) Él llegó tarde.",
+              "**El** (Artículo) El coche rojo."
+            ],
+            [
+              "**Tú** (Persona) Tú eres listo.",
+              "**Tu** (Posesivo) Tu casa es linda."
+            ],
+            [
+              "**Mí** (Para mí) Es para mí.",
+              "**Mi** (Posesivo) Mi gato come."
+            ],
+            [
+              "**Sé** (Saber/Ser) Lo sé todo.",
+              "**Se** (Pronombre) Se fue ayer."
+            ],
+            [
+              "**Sí** (Afirmación) Dijo que sí.",
+              "**Si** (Condicional) Si llueve, no voy."
+            ],
+            [
+              "**Dé** (Dar) Que me dé agua.",
+              "**De** (Preposición) Casa de madera."
+            ],
+            [
+              "**Más** (Cantidad) Quiero más.",
+              "**Mas** (Pero) Quise, mas no pude."
+            ],
+            [
+              "**Té** (Planta) Té verde.",
+              "**Te** (Pronombre) Te quiero."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "acento-enfatico-interrogativo",
+      "titulo": "Acento Enfático (Interrogativo)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Se usa en las palabras PREGUNTONAS (Qué, Cómo, Dónde...). Llevan tilde cuando tienen fuerza de pregunta o exclamación, aunque no haya signos."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "¡Con Tilde! 🔥",
+              "descripcion": "Fuerza interrogativa/exclamativa.",
+              "tono": "alerta",
+              "ejemplo": "\"¿**Qué** quieres?\""
+            },
+            {
+              "titulo": "Sin Tilde ❄️",
+              "descripcion": "Relativos (conectores).",
+              "tono": "principal",
+              "ejemplo": "\"El libro **que** leí.\""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "la-trampa-de-la-pregunta-indirecta",
+      "titulo": "La Trampa de la Pregunta Indirecta",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Cuidado: A veces la pregunta está escondida (sin signos ¿?), pero la palabra sigue sonando fuerte y LLEVA tilde."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "truco",
+          "titulo": "Ejemplo Clave:",
+          "texto": "\"Dime **cuándo** vendrás.\"\nAunque no hay signos de interrogación, sigues pidiendo información. La palabra 'cuándo' es tónica (enfática) y DEBE llevar tilde."
+        }
+      ]
+    }
+  ]
+}

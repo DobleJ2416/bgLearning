@@ -1,0 +1,24 @@
+{
+  "meta": {
+    "materia": "Formación Cívica y Ética",
+    "bloque": "Estructura del Estado",
+    "tema": "División de Poderes y Federalismo"
+  },
+  "contenido": [
+    {
+      "titulo": "1. Forma de Gobierno: El Nombre Completo",
+      "texto": "México no es solo una democracia. Según la Constitución (Art. 40), somos una:",
+      "formula": "<div class='example-card is-theory'><div style='border-left:4px solid #27AE60; padding-left:10px;'><div style='font-weight:bold; color:#2C3E50;'>República Representativa, Democrática, Laica y Federal</div><ul style='padding-left:20px; margin:0; font-size:0.9em;'><li><b>República:</b> El gobernante cambia periódicamente (no hay rey).</li><li><b>Representativa:</b> No gobernamos todos, elegimos a alguien que nos represente.</li><li><b>Democrática:</b> El poder viene del pueblo.</li><li><b>Laica:</b> El gobierno no tiene religión oficial.</li><li><b>Federal:</b> Estamos unidos por un Pacto Federal, pero cada Estado (Jalisco, Nuevo León, etc.) es libre y soberano en su interior.</li></ul></div></div>"
+    },
+    {
+      "titulo": "2. La División de Poderes (El Contrapeso)",
+      "texto": "Para evitar que una sola persona tenga todo el poder (Dictadura), lo partimos en tres rebanadas.",
+      "formula": "<div class='example-card is-theory'><div style='display:grid; grid-template-columns: 1fr 1fr 1fr; gap:5px;'><div style='background:rgba(231, 76, 60, 0.1); border-top:4px solid #C0392B; padding:5px;'><div style='color:#C0392B; font-weight:bold; font-size:0.9em;'>1. Ejecutivo</div><div style='font-size:0.8em;'><b>¿Quién?</b> Presidente de la República.<br><b>¿Qué hace?</b> Administra el país y ejecuta las leyes. Dura 6 años.</div></div><div style='background:rgba(241, 196, 15, 0.1); border-top:4px solid #F1C40F; padding:5px;'><div style='color:#D35400; font-weight:bold; font-size:0.9em;'>2. Legislativo</div><div style='font-size:0.8em;'><b>¿Quién?</b> Congreso de la Unión (500 Diputados y 128 Senadores).<br><b>¿Qué hace?</b> Crea, modifica y aprueba las leyes.</div></div><div style='background:rgba(52, 152, 219, 0.1); border-top:4px solid #3498DB; padding:5px;'><div style='color:#2980B9; font-weight:bold; font-size:0.9em;'>3. Judicial</div><div style='font-size:0.8em;'><b>¿Quién?</b> Suprema Corte de Justicia (Ministros y Jueces).<br><b>¿Qué hace?</b> Vigila que se cumplan las leyes y resuelve conflictos.</div></div></div></div>"
+    },
+    {
+      "titulo": "3. La Constitución: La Ley Suprema",
+      "texto": "Nadie está por encima de ella. Es el contrato que firmamos todos los mexicanos.",
+      "formula": "<div class='example-card is-theory'><div style='border:1px solid #8E44AD; padding:10px; border-radius:6px;'><div style='font-weight:bold; color:#8E44AD; text-align:center;'>📜 Constitución de 1917</div><div style='font-size:0.9em; margin-top:5px;'>Se divide en dos partes:<br><b>1. Dogmática (Art. 1-29):</b> Derechos Humanos y Garantías (Nuestra protección).<br><b>2. Orgánica (Art. 30-136):</b> Cómo se organiza el gobierno (Las reglas del juego).</div></div></div>"
+    }
+  ]
+}

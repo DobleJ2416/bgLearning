@@ -1,0 +1,480 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "ingl-vocabulary-cognates",
+  "preguntas": [
+    {
+      "id": "ingl-vocabulary-cognates-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Actually vs Currently",
+      "seccionTeoriaId": "que-son-los-falsos-cognados",
+      "enunciado": {
+        "texto": "How do you say 'Actualmente estoy trabajando' in English?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Actually I am working.", "esFormula": false },
+        { "id": "b", "texto": "Currently I am working.", "esFormula": false },
+        { "id": "c", "texto": "Really I am working.", "esFormula": false },
+        { "id": "d", "texto": "Actual I am working.", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "'Actually' es un falso amigo que significa 'en realidad', no 'actualmente'.",
+      "explicacion": {
+        "texto": "**Actually** significa 'de hecho' o 'en realidad'. Para decir 'actualmente' (en el tiempo presente) se usa **Currently** (o 'nowadays')."
+      }
+    },
+    {
+      "id": "ingl-vocabulary-cognates-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Library vs Bookstore",
+      "seccionTeoriaId": "que-son-los-falsos-cognados",
+      "enunciado": {
+        "texto": "I need to buy a book. I am going to the ______.",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "library", "esFormula": false },
+        { "id": "b", "texto": "bibliotheque", "esFormula": false },
+        { "id": "c", "texto": "bookstore", "esFormula": false },
+        { "id": "d", "texto": "office", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "Distingue entre el lugar donde compras libros (librería) y donde te los prestan (biblioteca).",
+      "explicacion": {
+        "texto": "Si vas a **comprar** ('buy') un libro, vas a una **bookstore** (librería). **Library** significa 'biblioteca' (donde se prestan libros)."
+      }
+    },
+    {
+      "id": "ingl-vocabulary-cognates-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Embarrassed vs Pregnant",
+      "seccionTeoriaId": "que-son-los-falsos-cognados",
+      "enunciado": {
+        "texto": "She felt very ______ when she fell in front of everyone.",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "pregnant", "esFormula": false },
+        { "id": "b", "texto": "embarrassed", "esFormula": false },
+        { "id": "c", "texto": "excited", "esFormula": false },
+        { "id": "d", "texto": "actually", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "Buscas la palabra que significa 'avergonzada', no 'embarazada'.",
+      "explicacion": {
+        "texto": "**Embarrassed** significa 'avergonzado/a'. El término correcto para 'embarazada' en inglés es **pregnant**."
+      }
+    },
+    {
+      "id": "ingl-vocabulary-cognates-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Exit vs Success",
+      "seccionTeoriaId": "otros-falsos-amigos-comunes",
+      "enunciado": {
+        "texto": "What does the green sign **EXIT** above a theater door mean?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Salida", "esFormula": false },
+        { "id": "b", "texto": "Éxito", "esFormula": false },
+        { "id": "c", "texto": "Entrada", "esFormula": false },
+        { "id": "d", "texto": "Examen", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Aunque se parece a 'éxito', piensa en dónde está colocado ese letrero.",
+      "explicacion": {
+        "texto": "**Exit** significa **salida**. La palabra en inglés para 'éxito' es **success**."
+      }
+    },
+    {
+      "id": "ingl-vocabulary-cognates-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Carpet vs Folder",
+      "seccionTeoriaId": "otros-falsos-amigos-comunes",
+      "enunciado": {
+        "texto": "Choose the true meaning of **carpet** in English:",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Carpeta escolar", "esFormula": false },
+        { "id": "b", "texto": "Carta formal", "esFormula": false },
+        { "id": "c", "texto": "Alfombra", "esFormula": false },
+        { "id": "d", "texto": "Cartel", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "Es algo que va en el piso de una habitación, no para guardar hojas.",
+      "explicacion": {
+        "texto": "**Carpet** significa **alfombra**. Una carpeta (física o en la computadora) se dice **folder**."
+      }
+    },
+    {
+      "id": "ingl-vocabulary-cognates-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Fabric vs Factory",
+      "seccionTeoriaId": "otros-falsos-amigos-comunes",
+      "enunciado": {
+        "texto": "Complete the sentence: 'My uncle works in a car ______.' (fábrica)",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "fabric", "esFormula": false },
+        { "id": "b", "texto": "folder", "esFormula": false },
+        { "id": "c", "texto": "college", "esFormula": false },
+        { "id": "d", "texto": "factory", "esFormula": false }
+      ],
+      "correcta": "d",
+      "pista": "'Fabric' significa 'tela / tejido', no el edificio industrial donde se arman autos.",
+      "explicacion": {
+        "texto": "'Fábrica' en inglés es **factory**. El falso cognado **fabric** significa 'tela' o 'tejido' (ej. 'cotton fabric')."
+      }
+    },
+    {
+      "id": "ingl-vocabulary-cognates-007",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "False Cognate Definition",
+      "seccionTeoriaId": "que-son-los-falsos-cognados",
+      "enunciado": {
+        "texto": "What is a **false cognate** (false friend)?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "A word that looks similar to a Spanish word but has a different meaning.", "esFormula": false },
+        { "id": "b", "texto": "An irregular verb that never changes in the past tense.", "esFormula": false },
+        { "id": "c", "texto": "A word with the exact same spelling and meaning in both languages.", "esFormula": false },
+        { "id": "d", "texto": "A slang expression used only in British English.", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Piensa en por qué 'library' y 'librería' causan confusión a hispanohablantes.",
+      "explicacion": {
+        "texto": "Un **falso cognado** (o falso amigo) es una palabra que se parece en escritura o sonido a una palabra en español, pero tiene un **significado distinto**."
+      }
+    },
+    {
+      "id": "ingl-vocabulary-cognates-008",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Rope vs Clothes",
+      "seccionTeoriaId": "otros-falsos-amigos-comunes",
+      "enunciado": {
+        "texto": "Complete the sentence: 'The climber used a strong ______ to go down the cliff.'",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "clothes", "esFormula": false },
+        { "id": "b", "texto": "rope", "esFormula": false },
+        { "id": "c", "texto": "soup", "esFormula": false },
+        { "id": "d", "texto": "carpet", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "No significa 'ropa'; se refiere a una cuerda resistente.",
+      "explicacion": {
+        "texto": "**Rope** significa **cuerda** o soga. La palabra para 'ropa' en inglés es **clothes**."
+      }
+    },
+    {
+      "id": "ingl-vocabulary-cognates-009",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Assist vs Attend",
+      "seccionTeoriaId": "otros-falsos-amigos-comunes",
+      "enunciado": {
+        "texto": "Complete the sentence: 'More than 200 students will ______ the robotics conference tomorrow.' (asistir)",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "assist", "esFormula": false },
+        { "id": "b", "texto": "pretend", "esFormula": false },
+        { "id": "c", "texto": "attend", "esFormula": false },
+        { "id": "d", "texto": "realize", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "'Assist' significa 'ayudar', no 'acudir a un evento'.",
+      "explicacion": {
+        "texto": "Para decir 'asistir a una clase o conferencia' se usa **attend** ('**attend** the conference'). **Assist** significa 'ayudar' o 'auxiliar'."
+      }
+    },
+    {
+      "id": "ingl-vocabulary-cognates-010",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Realize vs Carry Out",
+      "seccionTeoriaId": "otros-falsos-amigos-comunes",
+      "enunciado": {
+        "texto": "What does **realized** mean in: 'I suddenly realized I had left my keys inside the car'?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Me di cuenta", "esFormula": false },
+        { "id": "b", "texto": "Realicé una tarea", "esFormula": false },
+        { "id": "c", "texto": "Fabriqué algo", "esFormula": false },
+        { "id": "d", "texto": "Fingí", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Observa el contexto: las llaves quedaron adentro del coche y lo descubrió de repente.",
+      "explicacion": {
+        "texto": "**Realize** significa **darse cuenta** o comprender de pronto. Para decir 'realizar un proyecto o tarea' se usa **do**, **make** o **carry out**."
+      }
+    },
+    {
+      "id": "ingl-vocabulary-cognates-011",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Sensible vs Sensitive",
+      "seccionTeoriaId": "otros-falsos-amigos-comunes",
+      "enunciado": {
+        "texto": "Choose the right word: 'Bringing a jacket in December is a very ______ decision.' (sensata)",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "sensitive", "esFormula": false },
+        { "id": "b", "texto": "sensual", "esFormula": false },
+        { "id": "c", "texto": "sensed", "esFormula": false },
+        { "id": "d", "texto": "sensible", "esFormula": false }
+      ],
+      "correcta": "d",
+      "pista": "En inglés estos dos adjetivos están 'cruzados' respecto al español: uno es sensato y el otro es sensible.",
+      "explicacion": {
+        "texto": "**Sensible** significa **sensato / prudente** ('a sensible decision'), mientras que **sensitive** significa **sensible** (emocional o físicamente)."
+      }
+    },
+    {
+      "id": "ingl-vocabulary-cognates-012",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Actually in Context",
+      "seccionTeoriaId": "que-son-los-falsos-cognados",
+      "enunciado": {
+        "texto": "Which Spanish translation matches: 'People think he is shy, but **actually** he loves public speaking'?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "La gente cree que es tímido, pero actualmente ama hablar en público.", "esFormula": false },
+        { "id": "b", "texto": "La gente cree que es tímido, pero en realidad ama hablar en público.", "esFormula": false },
+        { "id": "c", "texto": "La gente cree que es tímido, pero actúa cuando habla en público.", "esFormula": false },
+        { "id": "d", "texto": "La gente cree que es tímido, pero ocasionalmente habla en público.", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "'Actually' corrige una suposición previa ('de hecho / en realidad').",
+      "explicacion": {
+        "texto": "En este contraste ('People think..., but actually...'), **actually** introduce una corrección y se traduce como **en realidad** o **de hecho**."
+      }
+    },
+    {
+      "id": "ingl-vocabulary-cognates-013",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Pretend vs Intend",
+      "seccionTeoriaId": "otros-falsos-amigos-comunes",
+      "enunciado": {
+        "texto": "Choose the pair that completes both sentences accurately:\n1. 'The child ______ to be asleep when his mom entered.' (fingió)\n2. 'We ______ to finish the project before Friday.' (planeamos / pretendemos)",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "intended / pretend", "esFormula": false },
+        { "id": "b", "texto": "pretended / pretend", "esFormula": false },
+        { "id": "c", "texto": "pretended / intend", "esFormula": false },
+        { "id": "d", "texto": "attended / intend", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "'Pretend' significa 'fingir'; para 'tener la intención de' se usa 'intend'.",
+      "explicacion": {
+        "texto": "No confundas estos dos verbos en exámenes de admisión:",
+        "pasos": [
+          "**pretend** = **fingir** ('The child **pretended** to be asleep').",
+          "**intend** = **tener la intención / pretender** ('We **intend** to finish')."
+        ]
+      }
+    },
+    {
+      "id": "ingl-vocabulary-cognates-014",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Support vs Put Up With",
+      "seccionTeoriaId": "que-son-los-falsos-cognados",
+      "enunciado": {
+        "texto": "What does **support** mean in: 'My family always supports my decision to study engineering'?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Apoya / respalda", "esFormula": false },
+        { "id": "b", "texto": "Soporta / aguanta con molestia", "esFormula": false },
+        { "id": "c", "texto": "Supone / imagina", "esFormula": false },
+        { "id": "d", "texto": "Suspende / detiene", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "En inglés, 'support' tiene sentido positivo de respaldo; 'aguantar' se dice 'stand' o 'put up with'.",
+      "explicacion": {
+        "texto": "**Support** significa **apoyar** o respaldar (también sostener económicamente). Si quieres decir 'no aguanto algo', en inglés se usa **can't stand** o **put up with**."
+      }
+    },
+    {
+      "id": "ingl-vocabulary-cognates-015",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Error Detection (False Cognates)",
+      "seccionTeoriaId": "que-son-los-falsos-cognados",
+      "enunciado": {
+        "texto": "Which sentence uses English vocabulary correctly WITHOUT falling into a false cognate trap?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "I went to the library to buy a new comic book.", "esFormula": false },
+        { "id": "b", "texto": "She had a big exit in her first engineering interview.", "esFormula": false },
+        { "id": "c", "texto": "He saved all his homework files inside a blue carpet.", "esFormula": false },
+        { "id": "d", "texto": "She is currently studying for her exams and attends every lecture.", "esFormula": false }
+      ],
+      "correcta": "d",
+      "pista": "Revisa cada opción: tres confunden librería/biblioteca, éxito/salida y carpeta/alfombra.",
+      "explicacion": {
+        "texto": "Solo la última oración evita todos los falsos cognados (**currently** = actualmente, **attends** = asiste). Las otras cometen errores clásicos:",
+        "pasos": [
+          "'library' es biblioteca (para comprar se usa **bookstore**).",
+          "'exit' es salida (para éxito se usa **success**).",
+          "'carpet' es alfombra (para carpeta se usa **folder**)."
+        ]
+      }
+    }
+  ]
+}

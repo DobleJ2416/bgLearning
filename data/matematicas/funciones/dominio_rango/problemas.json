@@ -1,0 +1,384 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "mate-funciones-dominio-rango",
+  "preguntas": [
+    {
+      "id": "mate-funciones-dominio-rango-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Dominio (Racional)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál es el dominio de la función $f(x) = \\frac{5}{x - 4}$?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Todos los reales excepto el 4 ($R - \\{4\\}$)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Todos los reales ($R$)",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Solo los números positivos",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "x > 4",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "El mandamiento matemático: **NO DIVIDIRÁS POR CERO**. Si la entrada es $\\mathbf{4}$, el denominador explota ($4-4=0$). Por tanto, el dominio es todo el mundo MENOS el 4."
+      }
+    },
+    {
+      "id": "mate-funciones-dominio-rango-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Dominio (Raíz)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál es el dominio de $f(x) = \\sqrt{x - 3}$?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "$x \\geq 3$ (De 3 a infinito)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "x > 3",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "Todos los reales",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "x \\leq 3",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "En los reales no existen raíces pares de negativos. Lo de adentro debe ser **Mayor o Igual a Cero**:",
+        "formula": "x - 3 \\mathbf{\\geq 0} \\to x \\mathbf{\\geq 3}"
+      }
+    },
+    {
+      "id": "mate-funciones-dominio-rango-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Rango (Imagen)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál es el Rango de la función $f(x) = x^2$?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "$y \\geq 0$ (Solo reales no negativos)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Todos los reales",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "y \\leq 0",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "y = 0",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Cualquier número (positivo o negativo) elevado al cuadrado da positivo. La gráfica es una parábola que va del origen hacia arriba. Nunca toca los negativos del eje $\\mathbf{Y}$."
+      }
+    },
+    {
+      "id": "mate-funciones-dominio-rango-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Intervalos de Crecimiento",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué significa que una función sea 'Creciente' en un intervalo?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Que al aumentar la $x$, también aumenta la $y$ (va cuesta arriba)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Que al aumentar la $x$, la $y$ disminuye",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Que es una línea horizontal",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Que es positiva",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Visualmente: si te mueves de izquierda a derecha (aumenta $\\mathbf{x}$), la gráfica sube (aumenta $\\mathbf{y}$)."
+      }
+    },
+    {
+      "id": "mate-funciones-dominio-rango-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Asíntotas Verticales",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Sin usar límites todavía, ¿dónde tiene una asíntota vertical la función $f(x) = \\frac{1}{x - 2}$?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "En $x = 2$",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "En $x = -2$",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "En $y = 0$",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "No tiene",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Las asíntotas verticales en funciones racionales suelen estar donde el denominador se hace **CERO** (el valor prohibido).",
+        "formula": "x - 2 = \\mathbf{0} \\to x = \\mathbf{2}"
+      }
+    },
+    {
+      "id": "mate-funciones-dominio-rango-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Concepto de Dominio",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "El Dominio de una función se refiere a los valores posibles de:",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "La variable independiente ($x$)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "La variable dependiente ($y$)",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Las constantes",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "El cero",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Dominio son las Entradas ($\\mathbf{x}$). Rango son las Salidas ($\\mathbf{y}$)."
+      }
+    },
+    {
+      "id": "mate-funciones-dominio-rango-007",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Dominio Polinomial",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál es el dominio de una función polinomial como $f(x) = x^3 - 2x + 1$?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Todos los números reales $(-\\infty, \\infty)$",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Solo los positivos",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Solo los enteros",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "x \\neq 0",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Las funciones polinomiales (sin divisiones ni raíces raras) son 'todoterreno': aceptan $\\mathbf{\\text{Cualquier Real}}$ sin romperse."
+      }
+    },
+    {
+      "id": "mate-funciones-dominio-rango-008",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Dominio Combinado",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Encuentra el dominio de $f(x) = \\frac{\\sqrt{x}}{x - 5}$",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "$x \\geq 0$ y $x \\neq 5$",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "x > 0",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "x \\neq 5",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "Todos los reales",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Debes cumplir DOS reglas a la vez:\n1. Raíz: $x \\mathbf{\\geq 0}$.\n2. División: $x \\mathbf{\\neq 5}$.\nUniendo ambas: $[0, 5) \\cup (5, \\infty)$."
+      }
+    }
+  ]
+}

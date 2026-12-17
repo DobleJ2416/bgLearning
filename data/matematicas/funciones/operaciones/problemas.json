@@ -1,0 +1,292 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "mate-funciones-operaciones",
+  "preguntas": [
+    {
+      "id": "mate-funciones-operaciones-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Cálculo de Composición",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si $f(x) = 2x$ y $g(x) = x + 1$, ¿cuánto vale $(f \\circ g)(x)$?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "2x + 2",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "2x + 1",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "3x",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "x + 3",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Metemos a la Roja (g) dentro de la Azul (f).\nMultiplicamos el 2 por todo el paréntesis: $\\mathbf{2x + 2}$.",
+        "formula": "f(\\mathbf{g(x)}) = 2(\\mathbf{x + 1})"
+      }
+    },
+    {
+      "id": "mate-funciones-operaciones-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Suma de Funciones",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Dadas $f(x) = x^2 + 2$ y $g(x) = 3x - 1$, encuentra $(f + g)(x)$.",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "x^2 + 3x + 1",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "x^2 + 3x + 3",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "3x^3 - x^2 + 6x - 2",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "x^2 - 3x + 3",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Simplemente sumamos las dos expresiones:\nOrdenando términos: $\\mathbf{x^2 + 3x + 1}$.",
+        "formula": "(x^2 + 2) + (3x - 1)"
+      }
+    },
+    {
+      "id": "mate-funciones-operaciones-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Orden de Composición",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Usando las mismas $f(x)=2x$ y $g(x)=x+1$, calcula ahora al revés: $(g \\circ f)(x)$.",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "2x + 1",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "2x + 2",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "2(x+1)",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "x + 2x",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Ahora metemos la Azul (f) dentro de la Roja (g).\nResultado: $\\mathbf{2x + 1}$. (Nota que $f \\circ g \\neq g \\circ f$).",
+        "formula": "g(\\mathbf{f(x)}) = (\\mathbf{2x}) + 1"
+      }
+    },
+    {
+      "id": "mate-funciones-operaciones-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Evaluación Numérica Compuesta",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si $f(x) = x^2$ y $g(x) = x - 3$, evalúa $(f \\circ g)(5)$.",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "4",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "22",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "10",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "25",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Reacción en cadena:\n1. Primero la interna: $g(5) = 5 - 3 = \\mathbf{2}$.\n2. Ese resultado entra a la externa: $f(\\mathbf{2}) = 2^2 = \\mathbf{4}$."
+      }
+    },
+    {
+      "id": "mate-funciones-operaciones-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Notación",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué significa la notación $(f \\circ g)(x)$?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "f(g(x))",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "f(x) \\cdot g(x)",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "g(f(x))",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "f(x) + g(x)",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "El circulito '$\\circ$' significa composición. La función de la derecha ($\\mathbf{g}$) va **ADENTRO** de la izquierda ($\\mathbf{f}$)."
+      }
+    },
+    {
+      "id": "mate-funciones-operaciones-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Dominio de División",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si $f(x) = x + 1$ y $g(x) = x - 2$, ¿cuál es el dominio de $(f/g)(x)$?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Todos los reales excepto $x = 2$",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Todos los reales",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "x > 2",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "x \\neq -1",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "En la división $\\frac{f(x)}{\\mathbf{g(x)}}$, el denominador NO puede ser cero (Peligro).",
+        "formula": "\\mathbf{x - 2} \\neq 0 \\to x \\neq \\mathbf{2}"
+      }
+    }
+  ]
+}

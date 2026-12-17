@@ -1,0 +1,150 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "mate-algebra-desigualdades",
+    "materia": "Matemáticas",
+    "bloque": "Álgebra",
+    "tema": "Desigualdades e Inecuaciones",
+    "niveles": [
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": {
+      "youtubeId": "C-I0VvO8X4s",
+      "duracionMin": 10,
+      "titulo": "Desigualdades"
+    },
+    "tags": [
+      "intervalos",
+      "desigualdad",
+      "rango"
+    ]
+  },
+  "secciones": [
+    {
+      "id": "que-es-una-inecuacion",
+      "titulo": "¿Qué es una Inecuación?",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Es como una ecuación, pero en lugar de buscar un valor exacto ($=$), buscas un 'terreno' o rango. La clave está en los símbolos."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Símbolo",
+            "Significado",
+            "Círculo",
+            "Intervalo"
+          ],
+          "filas": [
+            [
+              "**> <**",
+              "Mayor / Menor",
+              "○ Abierto (No toca)",
+              {
+                "texto": "( ... )",
+                "etiquetaTono": "info"
+              }
+            ],
+            [
+              "**≥ ≤**",
+              "...o Igual",
+              "● Cerrado (Sí toca)",
+              {
+                "texto": "[ ... ]",
+                "etiquetaTono": "exito"
+              }
+            ]
+          ]
+        }
+      ],
+      "puntosClave": [
+        "Círculo vacío ($\\bigcirc$): El número frontera NO es parte de la solución (es como una cerca electrificada).",
+        "Círculo lleno ($\\bullet$): El número frontera SÍ cuenta (puedes pararte en la línea)."
+      ]
+    },
+    {
+      "id": "la-regla-de-oro-peligro",
+      "titulo": "La Regla de Oro (¡PELIGRO! ⚠️)",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Se resuelven igual que las ecuaciones, PERO hay una trampa mortal: los números negativos."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "Caso: $-2x > 10$\n!\nVas a pasar dividiendo un **-2**.\n\n¡EL SIGNO SE VOLTEA!\n$x \\; \\mathbf{<} \\; \\frac{10}{-2}$\n\nResultado: $x < -5$"
+        }
+      ],
+      "puntosClave": [
+        "Si divides entre positivo, el signo se queda igual ($>$ sigue siendo $>$).",
+        "Solo cambia si el número que mueves (el que pasa dividiendo) es **negativo**."
+      ]
+    },
+    {
+      "id": "intervalos-el-idioma-final",
+      "titulo": "Intervalos (El Idioma Final)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Es la forma elegante de escribir la solución. Es un lenguaje de paréntesis y corchetes."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "**Nota:** El infinito ($\\infty$) SIEMPRE lleva paréntesis, nunca corchete."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Abierto ( )",
+              "descripcion": "Estricto ($>$ o $<$)",
+              "tono": "principal",
+              "ejemplo": "$x > 3 \\to (3, \\infty)$"
+            },
+            {
+              "titulo": "Cerrado [ ]",
+              "descripcion": "Inclusivo ($\\ge$ o $\\le$)",
+              "tono": "exito",
+              "ejemplo": "$x \\ge 3 \\to [3, \\infty)$"
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "Piensa en el corchete $[$ como una mano cerrada que agarra el número.",
+        "Piensa en el paréntesis $($ como una mano abierta que no alcanza a tocarlo."
+      ]
+    }
+  ]
+}

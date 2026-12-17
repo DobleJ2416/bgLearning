@@ -1,0 +1,124 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "leng-gramatica-sintaxis-simple",
+    "materia": "Lenguaje y Comunicación",
+    "bloque": "Gramática",
+    "tema": "Sintaxis: Sujeto y Predicado",
+    "niveles": [
+      "secundaria",
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": []
+  },
+  "secciones": [
+    {
+      "id": "la-ecuacion-de-la-oracion",
+      "titulo": "La Ecuación de la Oración",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La mayoría de las oraciones son **Bimembres**, es decir, tienen dos partes fundamentales que se necesitan mutuamente."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "titulo": "Sujeto (S)",
+          "texto": "¿Quién?\n+\n**Predicado (P)**\n¿Qué hace?\n\"El gato negro duerme en el sofá.\""
+        }
+      ]
+    },
+    {
+      "id": "tipos-de-sujeto",
+      "titulo": "Tipos de Sujeto",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "El sujeto es de quien se habla. A veces está escrito y a veces se esconde."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [],
+          "filas": [
+            [
+              "Sujeto Expreso Está escrito explícitamente en la oración. **María** canta bien.",
+              "Sujeto Tácito (Morfológico) No está escrito, pero se entiende por la terminación del verbo. Llegamos tarde. (Sujeto: Nosotros)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "el-predicado-y-su-nucleo",
+      "titulo": "El Predicado y su Núcleo",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "El predicado es todo lo que se dice del sujeto. Su palabra más importante (Núcleo) siempre es un **Verbo conjugado**."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "Para encontrarlo, pregunta: ¿Qué hace el sujeto?\nOración: \"Los alumnos **estudiaron** mucho para el examen.\"\nPredicado\nestudiaron mucho...\nNúcleo (NP)\nestudiaron"
+        }
+      ]
+    },
+    {
+      "id": "analisis-de-nucleos-ns-y-np",
+      "titulo": "Análisis de Núcleos (NS y NP)",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "El esqueleto de la oración se forma uniendo el Núcleo del Sujeto (NS) con el Núcleo del Predicado (NP)."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "NS (Sustantivo)\nNúcleo del Sujeto.\nQuien realiza la acción.\n\nNP (Verbo)\nNúcleo del Predicado.\nLa acción principal.\n\nEjemplo de Análisis:\nLa **niñacorre** rápido.\n⬆ NS⬆ NP"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "materia": "Física",
+    "bloque": "Mecánica de Fluidos",
+    "tema": "Hidráulica (Presión y Principios)"
+  },
+  "contenido": [
+    {
+      "titulo": "1.1.1 Densidad ($\\rho$)",
+      "texto": "Es la 'apretadura' de la materia. Nos dice cuánta masa cabe en un volumen determinado.",
+      "formula": "<div class='example-card is-theory'><div style='text-align:center; margin-bottom:8px;'>$$ \\rho = \\frac{m}{V} $$</div><b style='color:#3498DB;'>Valores Clave (Agua):</b><br>$\\bullet$ $1000 \\text{ kg/m}^3$ (Sistema Int.)<br>$\\bullet$ $1 \\text{ g/cm}^3$ (Común)<br><br><div style='background:rgba(245, 166, 35, 0.1); padding:5px; border-radius:4px; border-left:3px solid #F5A623;'><b style='color:#F5A623;'>⚠ Conversión:</b><br>Para pasar de $g/cm^3$ a $kg/m^3$, multiplica por <b>1000</b>.</div></div>"
+    },
+    {
+      "titulo": "1.2.1 Presión ($P$)",
+      "texto": "No es lo mismo que fuerza. Es la fuerza repartida sobre un área. (Por eso los tacones de aguja duelen más que los tenis).",
+      "formula": "<div class='example-card is-theory'><div style='text-align:center; margin-bottom:8px;'>$$ P = \\frac{F}{A} $$</div>$\\bullet$ <b style='color:#3498DB;'>$F$:</b> Fuerza perpendicular ($N$).<br>$\\bullet$ <b style='color:#3498DB;'>$A$:</b> Área de contacto ($m^2$).<br><div style='border-top:1px solid rgba(150,150,150,0.3); padding-top:5px; margin-top:5px;'> Unidad: <b style='color:#2ECC71;'>Pascal ($Pa = N/m^2$)</b></div></div>"
+    },
+    {
+      "titulo": "1.3.1 Presión Hidrostática ($P_h$)",
+      "texto": "Es el peso del agua encima de ti. Mientras más profundo nades, más presión sientes en los oídos.",
+      "formula": "<div class='example-card is-theory'><div style='text-align:center; margin-bottom:8px;'>$$ P_h = \\rho \\cdot g \\cdot h $$</div>Depende solo de la <b style='color:#3498DB;'>Profundidad ($h$)</b>, no de la forma del recipiente.<br><br><div style='background:rgba(231, 76, 60, 0.1); padding:5px; border-radius:4px; border-left:3px solid #E74C3C;'><b style='color:#E74C3C;'>🛑 Ojo:</b><br>$h$ se mide desde la superficie libre hacia abajo.</div></div>"
+    },
+    {
+      "titulo": "2.1.1 Principio de Pascal (Prensa Hidráulica)",
+      "texto": "La magia de multiplicar fuerza. 'Si aplicas presión a un líquido encerrado, se transmite igual a todas partes'.",
+      "formula": "<div class='example-card is-theory'><div style='text-align:center; margin-bottom:8px;'>$$ \\frac{F_1}{A_1} = \\frac{F_2}{A_2} $$</div><b style='color:#3498DB;'>Traducción:</b><br>Una fuerza pequeña en un émbolo chico ($A_1$) levanta un peso enorme en el émbolo grande ($A_2$).<br><small>Así funcionan los frenos y los gatos hidráulicos.</small></div>"
+    },
+    {
+      "titulo": "2.2.1 Principio de Arquímedes (Empuje)",
+      "texto": "Todo objeto sumergido recibe un empuje hacia arriba. Por eso te sientes ligero en la alberca.",
+      "formula": "<div class='example-card is-theory'><div style='text-align:center; margin-bottom:8px;'>$$ E = \\rho_{\\text{liq}} \\cdot g \\cdot V_{\\text{sum}} $$</div>El Empuje ($E$) es igual al <b>Peso del líquido desalojado</b>.<br><br><b style='color:#2ECC71;'>Flotación:</b><br>$\\bullet$ Si Peso > Empuje $\\to$ Se hunde.<br>$\\bullet$ Si Peso < Empuje $\\to$ Flota.</div>"
+    },
+    {
+      "titulo": "3.1.1 Hidrodinámica: Ecuación de Continuidad",
+      "texto": "¿Qué pasa si tapas la mitad de la manguera con el dedo? El agua sale más rápido.",
+      "formula": "<div class='example-card is-theory'><div style='text-align:center; margin-bottom:8px;'>$$ A_1 \\cdot v_1 = A_2 \\cdot v_2 $$</div>El caudal ($Q$) se conserva.<br>Si el área se reduce ($A \\downarrow$), la velocidad aumenta ($v \\uparrow$) obligatoriamente.</div>"
+    },
+    {
+      "titulo": "3.1.2 Principio de Bernoulli (Concepto)",
+      "texto": "Explica por qué vuelan los aviones. Relaciona presión y velocidad en un fluido.",
+      "formula": "<div class='example-card is-theory'><b style='color:#3498DB;'>Regla de Oro:</b><br>Donde la velocidad del fluido es <b>MAYOR</b>, la presión es <b>MENOR</b>.<br><br>$$ P + \\frac{1}{2}\\rho v^2 + \\rho gh = \\text{cte} $$<br><small>(Conservación de energía en fluidos).</small></div>"
+    }
+  ]
+}

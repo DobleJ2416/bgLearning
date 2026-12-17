@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "uuid": "arit-fracciones-001",
+    "bloque": "Aritmética",
+    "tema": "Fracciones y Decimales",
+    "video_info": {
+      "url": "https://youtu.be/y2VNh9_352k?si=JzSyMDgUlQc3TXIT",
+      "id_youtube": "y2VNh9_352k",
+      "duracion": "5 min"
+    },
+    "tags": ["fracciones", "decimales", "fundamentos"]
+  },
+  "contenido": [
+    {
+      "id": "frac-01",
+      "orden": 1,
+      "tipo_visual": "html_custom",
+      "titulo": "1. Anatomía de una Fracción",
+      "texto": "Una fracción es una división sin resolver. Es la forma más precisa de expresar partes de un objeto incompleto.",
+      "niveles": ["secundaria", "prepa", "uni"],
+      "contenido_html": "<div class='example-card is-theory' style='padding:0;'><div class='hero-math-box' style='margin:0; border:none; border-bottom:1px solid var(--border-color); border-radius:16px 16px 0 0;'><div class='hero-formula'>$$ \\frac{a}{b} $$</div><div style='font-size:0.9rem; opacity:0.7;'>Estructura Básica</div></div><div style='padding:20px;'><div class='concept-grid'><div class='concept-card-mini'><span class='concept-title' style='color:var(--primary);'>Numerador</span><div style='font-size:0.85rem;'>Partes que tomas</div><div style='margin-top:5px; font-weight:bold; opacity:0.5;'>$$ a $$</div></div><div class='concept-card-mini'><span class='concept-title' style='color:var(--accent);'>Denominador</span><div style='font-size:0.85rem;'>Partes totales</div><div style='margin-top:5px; font-weight:bold; opacity:0.5;'>$$ b $$</div></div></div></div></div>",
+      "puntos_clave": [
+        "El denominador nunca puede ser cero ($b \\neq 0$).",
+        "Es como cortar un pastel: abajo dices en cuántos trozos lo cortas, arriba cuántos te comes."
+      ]
+    },
+    {
+      "id": "frac-02",
+      "orden": 2,
+      "tipo_visual": "html_custom",
+      "titulo": "2. Clasificación y Magnitud",
+      "texto": "Solo con ver los números, puedes saber si la fracción vale más o menos que 1 entero.",
+      "niveles": ["secundaria", "prepa", "uni"],
+      "contenido_html": "<div class='example-card is-theory' style='padding:20px;'><div style='display:flex; flex-direction:column; gap:12px;'><div style='display:flex; align-items:center; justify-content:space-between; padding:12px; background:var(--background); border-radius:10px; border-left:4px solid var(--success);'><div style='font-weight:800; color:var(--text);'>Propia</div><div style='font-family:monospace; font-size:1.1em;'>$$ a < b $$</div><span class='pill-tag pill-green'>&lt; 1</span></div><div style='display:flex; align-items:center; justify-content:space-between; padding:12px; background:var(--background); border-radius:10px; border-left:4px solid var(--wrong);'><div style='font-weight:800; color:var(--text);'>Impropia</div><div style='font-family:monospace; font-size:1.1em;'>$$ a \\geq b $$</div><span class='pill-tag pill-red'>&ge; 1</span></div><div style='display:flex; align-items:center; justify-content:space-between; padding:12px; background:var(--background); border-radius:10px; border-left:4px solid var(--primary);'><div style='font-weight:800; color:var(--text);'>Mixta</div><div style='font-family:monospace; font-size:1.1em;'>$$ C \\frac{a}{b} $$</div><span class='pill-tag pill-blue'>Entero+</span></div></div></div>",
+      "puntos_clave": [
+        "Las fracciones mixtas son otra forma de escribir las impropias."
+      ]
+    },
+    {
+      "id": "frac-03",
+      "orden": 3,
+      "tipo_visual": "html_custom",
+      "titulo": "3. Fracciones Equivalentes",
+      "texto": "Aunque los números cambien, el valor es el mismo. Es como cortar una pizza en 4 trozos o en 8: comes la misma cantidad.",
+      "niveles": ["secundaria", "prepa", "uni"],
+      "contenido_html": "<div class='example-card is-engineering' style='padding:20px;'><div style='text-align:center; margin-bottom:15px;'><span class='pill-tag pill-blue'>Amplificación (x2)</span></div><div style='font-size:1.8em; text-align:center; margin-bottom:20px;'>$$ \\frac{1}{2} = \\frac{2}{4} = \\frac{4}{8} $$</div><div class='concept-grid'><div class='concept-card-mini' style='border-color:var(--success); background:rgba(46, 204, 113, 0.05);'><span class='concept-title' style='color:var(--success);'>Simplificar</span><small>Dividir hasta el mínimo</small></div><div class='concept-card-mini' style='border-color:var(--primary); background:rgba(74, 144, 226, 0.05);'><span class='concept-title' style='color:var(--primary);'>Amplificar</span><small>Multiplicar ambos</small></div></div></div>",
+      "puntos_clave": [
+        "Simplificar: Es dividir arriba y abajo por el mismo número hasta que ya no se pueda.",
+        "Amplificar: Multiplicar arriba y abajo para igualar denominadores."
+      ]
+    },
+    {
+      "id": "frac-04",
+      "orden": 4,
+      "tipo_visual": "html_custom",
+      "titulo": "4. Conversión Exacta y Periódica 🔄",
+      "texto": "Todo racional se convierte en decimal dividiendo. La clave es ver si el ciclo termina o se repite por siempre.",
+      "niveles": ["prepa", "uni"],
+      "contenido_html": "<div class='example-card is-engineering' style='padding:15px;'><div class='modern-table-wrapper'><table class='modern-table'><thead><tr><th>Tipo</th><th>Fracción</th><th>Decimal</th></tr></thead><tbody><tr><td><strong>Exacto</strong></td><td>$$ \\frac{1}{4} $$</td><td><span class='pill-tag pill-green'>0.25</span></td></tr><tr><td><strong>P. Puro</strong></td><td>$$ \\frac{1}{3} $$</td><td><span class='pill-tag pill-red'>0.333...</span></td></tr><tr><td><strong>P. Mixto</strong></td><td>$$ \\frac{1}{6} $$</td><td><span class='pill-tag pill-yellow'>0.166...</span></td></tr></tbody></table></div></div>",
+      "puntos_clave": [
+        "Exacto: El residuo llega a cero.",
+        "Periódico: El residuo se empieza a repetir infinitamente."
+      ]
+    },
+    {
+      "id": "frac-05",
+      "orden": 5,
+      "tipo_visual": "html_custom",
+      "titulo": "5. De Decimal a Fracción",
+      "texto": "El camino inverso. Escribimos el número sobre una potencia de 10 (10, 100, 1000) según cuantos decimales tenga.",
+      "niveles": ["prepa", "uni"],
+      "contenido_html": "<div class='example-card is-theory' style='padding:25px; text-align:center;'><div style='font-size:2rem; font-weight:800; color:var(--text); margin-bottom:10px;'>0.75</div><div style='display:flex; justify-content:center; align-items:center; gap:15px; margin-bottom:10px;'><div style='font-size:1.5rem; color:var(--text-light);'>⬇</div><div style='font-size:0.8rem; background:var(--background); padding:4px 8px; border-radius:4px; border:1px solid var(--border-color);'>2 decimales = 2 ceros</div></div><div class='hero-formula' style='font-size:1.8rem;'>$$ \\frac{75}{100} $$</div><div style='margin-top:15px; padding-top:15px; border-top:1px dashed var(--border-color);'><span style='font-size:0.9rem; color:var(--success); font-weight:bold;'>Simplificado (÷25): </span><span style='font-size:1.2rem; font-weight:bold; margin-left:5px;'>$$ \\frac{3}{4} $$</span></div></div>",
+      "puntos_clave": [
+        "1 decimal = sobre 10",
+        "2 decimales = sobre 100",
+        "3 decimales = sobre 1000"
+      ]
+    },
+    {
+      "id": "frac-06",
+      "orden": 6,
+      "tipo_visual": "html_custom",
+      "titulo": "6. El Conjunto Racional (ℚ)",
+      "texto": "Definición formal para ingeniería. Los racionales son densos: siempre puedes encontrar un número en medio de otros dos.",
+      "niveles": ["uni"],
+      "contenido_html": "<div class='example-card is-engineering' style='padding:25px; background:var(--surface); border:1px dashed var(--primary); position:relative;'><div style='position:absolute; top:10px; right:10px; opacity:0.1; font-size:3rem; font-weight:bold; color:var(--text);'>ℚ</div><div style='text-align:center; margin-bottom:15px;'><span class='concept-title' style='color:var(--text-light);'>Notación de Conjuntos</span></div><div style='text-align:center; font-size:1.2em;'>$$ \\mathbb{Q} = \\left\\{ \\frac{p}{q} \\mid p, q \\in \\mathbb{Z}, q \\neq 0 \\right\\} $$</div><div style='margin-top:20px; text-align:center; font-size:0.9rem; color:var(--text-light); font-style:italic;'>\"Todo número que puede escribirse como cociente de dos enteros\"</div></div>",
+      "puntos_clave": [
+        "Propiedad de Densidad: Entre $ \\frac{1}{2} $ y $ \\frac{1}{3} $ hay infinitos números racionales.",
+        "Cierre: Sumar dos racionales siempre da otro racional."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+[
+  {
+    "id": "alg-126-01",
+    "nivel": "básico",
+    "tema": "Despeje Simple",
+    "pregunta": "Resuelve para $x$: $$ x + 5 = 12 $$",
+    "opciones": [
+      "7",
+      "17",
+      "-7",
+      "5"
+    ],
+    "correcta": 0,
+    "explicacion": "El 5 está sumando, así que pasa al otro lado <b>restando</b>: $$ \\begin{aligned} x &= 12 - 5 \\\\ x &= \\mathbf{7} \\end{aligned} $$"
+  },
+  {
+    "id": "alg-126-02",
+    "nivel": "básico",
+    "tema": "Multiplicación",
+    "pregunta": "Encuentra el valor de $x$: $$ 3x = 15 $$",
+    "opciones": [
+      "5",
+      "45",
+      "12",
+      "3"
+    ],
+    "correcta": 0,
+    "explicacion": "El 3 está multiplicando a la $x$ (están pegados), así que pasa <b>dividiendo</b>: $$ \\begin{aligned} x &= \\frac{15}{3} \\\\ x &= \\mathbf{5} \\end{aligned} $$"
+  },
+  {
+    "id": "alg-126-03",
+    "nivel": "intermedio",
+    "tema": "Dos Pasos",
+    "pregunta": "Resuelve: $$ 2x - 4 = 10 $$",
+    "opciones": [
+      "7",
+      "3",
+      "14",
+      "6"
+    ],
+    "correcta": 0,
+    "explicacion": "Orden inverso: 1. Mueve sumas/restas. 2. Mueve mult/div. $$ \\begin{aligned} 2x &= 10 + 4 \\\\ 2x &= 14 \\\\ x &= \\frac{14}{2} \\to \\mathbf{7} \\end{aligned} $$"
+  },
+  {
+    "id": "alg-126-04",
+    "nivel": "intermedio",
+    "tema": "Variables en ambos lados",
+    "pregunta": "Resuelve: $$ 5x = 2x + 12 $$",
+    "opciones": [
+      "4",
+      "6",
+      "2",
+      "3"
+    ],
+    "correcta": 0,
+    "explicacion": "Llevamos las letras al lado izquierdo (el $2x$ pasa <b>restando</b>): $$ \\begin{aligned} 5x - 2x &= 12 \\\\ 3x &= 12 \\\\ x &= \\frac{12}{3} \\to \\mathbf{4} \\end{aligned} $$"
+  },
+  {
+    "id": "alg-126-05",
+    "nivel": "avanzado",
+    "tema": "Con Paréntesis",
+    "pregunta": "Resuelve: $$ 2(x + 1) = 8 $$",
+    "opciones": [
+      "3",
+      "4",
+      "2",
+      "5"
+    ],
+    "correcta": 0,
+    "explicacion": "Primero eliminamos paréntesis multiplicando (distributiva): $$ \\begin{aligned} 2 \\cdot x + 2 \\cdot 1 &= 8 \\\\ 2x + 2 &= 8 \\\\ 2x &= 6 \\to \\mathbf{x=3} \\end{aligned} $$"
+  },
+  {
+    "id": "alg-126-06",
+    "nivel": "básico",
+    "tema": "División",
+    "pregunta": "Si $\\frac{x}{2} = 10$, ¿cuánto vale $x$?",
+    "opciones": [
+      "20",
+      "5",
+      "12",
+      "100"
+    ],
+    "correcta": 0,
+    "explicacion": "El 2 está abajo (dividiendo), así que sube al otro lado <b>multiplicando</b>: $$ \\begin{aligned} x &= 10 \\cdot 2 \\\\ x &= \\mathbf{20} \\end{aligned} $$"
+  },
+  {
+    "id": "alg-126-07",
+    "nivel": "avanzado",
+    "tema": "Problema Verbal",
+    "pregunta": "El doble de un número más 3 es igual a 11. ¿Cuál es el número?",
+    "opciones": [
+      "4",
+      "7",
+      "5",
+      "8"
+    ],
+    "correcta": 0,
+    "explicacion": "Traducimos a lenguaje matemático: $$ \\begin{aligned} \\text{Doble} (2x) + 3 &= 11 \\\\ 2x &= 11 - 3 \\\\ 2x &= 8 \\to \\mathbf{x=4} \\end{aligned} $$"
+  },
+  {
+    "id": "alg-126-08",
+    "nivel": "avanzado",
+    "tema": "Signos Negativos",
+    "pregunta": "Resuelve: $$ -x + 4 = 0 $$",
+    "opciones": [
+      "4",
+      "-4",
+      "0",
+      "1"
+    ],
+    "correcta": 0,
+    "explicacion": "Movemos la $x$ negativa al otro lado para volverla <b>positiva</b>: $$ \\begin{aligned} 4 &= x \\\\ x &= \\mathbf{4} \\end{aligned} $$"
+  },
+  {
+    "id": "alg-126-09",
+    "nivel": "intermedio",
+    "tema": "Agrupación",
+    "pregunta": "Resuelve: $$ 3x + x = 20 $$",
+    "opciones": [
+      "5",
+      "10",
+      "4",
+      "6"
+    ],
+    "correcta": 0,
+    "explicacion": "Recuerda que $x$ solita cuenta como $1x$. Sumamos términos semejantes: $$ \\begin{aligned} (3+1)x &= 20 \\\\ 4x &= 20 \\\\ x &= \\mathbf{5} \\end{aligned} $$"
+  },
+  {
+    "id": "alg-126-10",
+    "nivel": "avanzado",
+    "tema": "Consecutivos",
+    "pregunta": "La suma de dos números consecutivos es 15. ¿Cuáles son?",
+    "opciones": [
+      "7 y 8",
+      "6 y 9",
+      "10 y 5",
+      "7.5"
+    ],
+    "correcta": 0,
+    "explicacion": "Un número es $x$, el siguiente es $x+1$. $$ \\begin{aligned} x + (x+1) &= 15 \\\\ 2x + 1 &= 15 \\\\ 2x &= 14 \\to \\mathbf{x=7} \\end{aligned} $$ Los números son 7 y 8."
+  }
+]

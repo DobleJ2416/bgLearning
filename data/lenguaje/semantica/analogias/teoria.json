@@ -1,0 +1,143 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "leng-semantica-analogias",
+    "materia": "Lenguaje y Comunicación",
+    "bloque": "Semántica",
+    "tema": "Analogías Verbales",
+    "niveles": [
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": []
+  },
+  "secciones": [
+    {
+      "id": "el-secreto-la-frase-puente",
+      "titulo": "El Secreto: La Frase Puente",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "No adivines. Construye una oración lógica que una las dos palabras y úsala como molde."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "Caso: **PILOTO : AVIÓN**\nPaso 1: Crea la frase (Relación)\n\"El piloto **conduce** el avión.\"\n\n⬇️\nPaso 2: Prueba la frase en las opciones\nA) Maestro : Escuela $\\to$ \"¿El maestro **conduce** la escuela?\" ❌ No\nB) Maquinista : Tren $\\to$ \"¿El maquinista **conduce** el tren?\" ✅ Sí"
+        }
+      ]
+    },
+    {
+      "id": "estrategia-roc-los-3-filtros",
+      "titulo": "Estrategia ROC (Los 3 Filtros)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Para asegurar tu respuesta, verifica siempre estos tres puntos en orden."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "R",
+              "descripcion": "Relación",
+              "tono": "alerta",
+              "ejemplo": "¿Qué tienen que ver? (Causa, Parte...)"
+            },
+            {
+              "titulo": "O",
+              "descripcion": "Orden",
+              "tono": "principal",
+              "ejemplo": "Si es A $\\to$ B, la respuesta debe ser A $\\to$ B."
+            },
+            {
+              "titulo": "C",
+              "descripcion": "Carácter",
+              "tono": "definicion",
+              "ejemplo": "Naturaleza. (Líquidos, Personas...)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tipos-clasicos-de-analogias",
+      "titulo": "Tipos Clásicos de Analogías",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Estas son las 6 relaciones que aparecen en el 90% de los exámenes."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Tipo",
+            "Ejemplo Base",
+            "Lógica"
+          ],
+          "filas": [
+            [
+              "Sinonimia",
+              "Apretar : Oprimir",
+              "Significan lo mismo. (=)"
+            ],
+            [
+              "Antonimia",
+              "Albo : Azabache",
+              "Opuestos (Blanco : Negro). (≠)"
+            ],
+            [
+              "Parte - Todo",
+              "Página : Libro",
+              "Uno integra al otro. (⊂)"
+            ],
+            [
+              "Causa - Efecto",
+              "Virus : Enfermedad",
+              "Uno provoca al otro. ($\\to$)"
+            ],
+            [
+              "Agente - Lugar",
+              "Juez : Juzgado",
+              "Donde trabaja o está. (📍)"
+            ],
+            [
+              "Herramienta",
+              "Pintor : Pincel",
+              "Lo que usa para trabajar. (🛠️)"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

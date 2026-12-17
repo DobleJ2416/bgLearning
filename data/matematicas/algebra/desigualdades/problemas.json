@@ -1,0 +1,952 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "mate-algebra-desigualdades",
+  "preguntas": [
+    {
+      "id": "mate-algebra-desigualdades-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Lectura de Símbolos",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué significa la expresión $x \\le 5$?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "$x$ es menor o igual a 5",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "$x$ es mayor a 5",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "$x$ es solo menor a 5",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "$x$ es igual a 5",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "El símbolo $\\le$ incluye todos los números que están **abajo** del 5 y también al propio 5 (corchete). Se lee: **Menor o igual**."
+      }
+    },
+    {
+      "id": "mate-algebra-desigualdades-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Despeje Simple",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve la inecuación:",
+        "formula": "x + 4 > 10",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "x > 6",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "x < 6",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "x > 14",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "x = 6",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Despejamos la $x$ moviendo el 4:",
+        "formula": "\\begin{aligned} x &> 10 - 4 \\\\ x &> \\mathbf{6} \\end{aligned}"
+      }
+    },
+    {
+      "id": "mate-algebra-desigualdades-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Regla del Negativo",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve con cuidado:",
+        "formula": "-3x < 12",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "x > -4",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "x < -4",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "x > 4",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "x < 4",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "¡Alerta! Al pasar el $-3$ dividiendo, el signo $<$ se **INVIERTE** a $>$:",
+        "formula": "\\begin{aligned} x &\\mathbf{>} \\frac{12}{-3} \\\\ x &> \\mathbf{-4} \\end{aligned}"
+      }
+    },
+    {
+      "id": "mate-algebra-desigualdades-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Intervalos",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cómo se escribe $x \\ge 2$ en notación de intervalos?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "[2, \\infty)",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "(2, \\infty)",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "[2, \\infty]",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "(-\\infty, 2]",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "El 'igual' ($\\ge$) usa **corchete [** para indicar que toca el 2. El infinito ($\\infty$) **SIEMPRE** lleva paréntesis."
+      }
+    },
+    {
+      "id": "mate-algebra-desigualdades-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Inecuación Doble",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve:",
+        "formula": "4 < x + 1 < 9",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "3 < x < 8",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "5 < x < 10",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "3 > x > 8",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "4 < x < 8",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Restamos 1 en las **TRES** partes al mismo tiempo para dejar la $x$ sola en medio:",
+        "formula": "\\begin{aligned} 4-1 &< x &< 9-1 \\\\ \\mathbf{3} &\\mathbf{< x <} &\\mathbf{8} \\end{aligned}"
+      }
+    },
+    {
+      "id": "mate-algebra-desigualdades-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Cuadrática (Signos)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Para qué valores se cumple $x^2 > 0$?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Todos excepto $x=0$",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Todos los reales",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "x > 0",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "Ninguno",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Cualquier número (positivo o negativo) elevado al cuadrado da positivo. El único que falla es el 0, porque $0$ no es mayor que $0$."
+      }
+    },
+    {
+      "id": "mate-algebra-desigualdades-007",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Valor Absoluto",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve:",
+        "formula": "|x| < 3",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "-3 < x < 3",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "x < 3",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "x > 3",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "x < -3",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Significa que la distancia al cero es menor que 3. Estás atrapado 'dentro' del intervalo:",
+        "formula": "-3 < x < 3"
+      }
+    },
+    {
+      "id": "mate-algebra-desigualdades-008",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Gráfica",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "En la recta numérica, un círculo vacío ($\\circ$) significa:",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Estricto ($>$ o $<$)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Incluido ($\\ge$ o $\\le$)",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Cero",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Infinito",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Círculo vacío significa que **NO tocas** ese punto (es una frontera exclusiva)."
+      }
+    },
+    {
+      "id": "mate-algebra-desigualdades-009",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Despeje Complejo",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve:",
+        "formula": "5 - 2x \\ge 1",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "x \\le 2",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "x \\ge 2",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "x \\le -2",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "x \\ge -2",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Paso a paso con cambio de signo:",
+        "formula": "\\begin{aligned} -2x &\\ge 1 - 5 \\\\ -2x &\\ge -4 \\\\ x &\\mathbf{\\le} \\frac{-4}{-2} \\\\ x &\\le \\mathbf{2} \\end{aligned}"
+      }
+    },
+    {
+      "id": "mate-algebra-desigualdades-010",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Dominio de Raíz",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Para que $\\sqrt{x - 5}$ exista en los reales, ¿qué debe cumplir $x$?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "x \\ge 5",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "x > 5",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "x \\le 5",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "x = 5",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Lo de adentro de una raíz par no puede ser negativo. Planteamos la inecuación:",
+        "formula": "\\begin{aligned} x - 5 &\\ge 0 \\\\ x &\\ge \\mathbf{5} \\end{aligned}"
+      }
+    },
+    {
+      "id": "mate-algebra-desigualdades-r-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Regla del Negativo",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve la desigualdad: -3x > 12",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "x < -4",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "x > -4",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "x < 4",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "x > 4",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Al dividir entre un número negativo (-3), el sentido de la desigualdad SE INVIERTE. De 'mayor que' pasa a 'menor que'. x < 12/-3."
+      }
+    },
+    {
+      "id": "mate-algebra-desigualdades-r-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Notación de Intervalos",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cómo se escribe en notación de intervalo la expresión 'x es mayor o igual a 5' (x ≥ 5)?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "[5, ∞)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "(5, ∞)",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "(-∞, 5]",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "[5, ∞]",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "El 'igual' (≥) implica corchete [ (cerrado). El infinito siempre lleva paréntesis ). Por lo tanto: [5, ∞)."
+      }
+    },
+    {
+      "id": "mate-algebra-desigualdades-r-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Inecuación Lineal",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve: 2x - 5 < x + 3",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "x < 8",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "x > 8",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "x < -2",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "x > 2",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Agrupamos x: 2x - x < 3 + 5. Resultado: x < 8."
+      }
+    },
+    {
+      "id": "mate-algebra-desigualdades-r-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Inecuación Doble",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve la desigualdad simultánea: 4 < 2x < 10",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "2 < x < 5",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "4 < x < 10",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "2 > x > 5",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "x < 5",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Dividimos TODA la expresión entre 2. 4/2 < 2x/2 < 10/2. Queda 2 < x < 5."
+      }
+    },
+    {
+      "id": "mate-algebra-desigualdades-r-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Inecuación Cuadrática (Menor que)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve: x² < 9",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "-3 < x < 3",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "x < 3",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "x > 3",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "x < -3 o x > 3",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Buscamos números cuyo cuadrado sea MENOR que 9. Son los que están 'atrapados' entre -3 y 3."
+      }
+    },
+    {
+      "id": "mate-algebra-desigualdades-r-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Inecuación Cuadrática (Mayor que)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve: x² - 4 > 0",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "x < -2 o x > 2",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "-2 < x < 2",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "x > 2",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "x > 4",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Raíces son ±2. Como es MAYOR que cero, buscamos los extremos (lo de afuera). x debe ser menor que -2 o mayor que 2."
+      }
+    },
+    {
+      "id": "mate-algebra-desigualdades-r-007",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Valor Absoluto (Menor)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve: |x| ≤ 4",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "[-4, 4]",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "(-∞, 4]",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "[4, ∞)",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "(-4, 4)",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Significa que la distancia a cero es menor o igual a 4. Es el intervalo cerrado entre -4 y 4."
+      }
+    },
+    {
+      "id": "mate-algebra-desigualdades-r-008",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Valor Absoluto (Mayor)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve: |x| > 3",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "x < -3 o x > 3",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "-3 < x < 3",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "x > 3",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "x > -3",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Significa que la distancia es MAYOR a 3. O estás muy a la derecha (x > 3) o muy a la izquierda (x < -3)."
+      }
+    },
+    {
+      "id": "mate-algebra-desigualdades-r-009",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Inecuación Cuadrática (Factorización)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve: x² - 5x + 6 < 0",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "(2, 3)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "(-∞, 2) U (3, ∞)",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "[2, 3]",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "No tiene solución",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Factorizamos: (x-2)(x-3) < 0. Puntos críticos: 2 y 3. Como buscamos donde es MENOR (negativo), es la región ENTRE los puntos: (2, 3)."
+      }
+    },
+    {
+      "id": "mate-algebra-desigualdades-r-010",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Inecuación Racional (Fracción)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál es la solución de (x - 1) / (x + 2) ≥ 0?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "(-∞, -2) U [1, ∞)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "(-∞, -2] U [1, ∞)",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "(-2, 1]",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "[-2, 1]",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Puntos críticos: Numerador x=1 (cerrado, puede ser 0), Denominador x=-2 (abierto, nunca dividir por 0). Evaluando signos, es positivo en los extremos."
+      }
+    }
+  ]
+}

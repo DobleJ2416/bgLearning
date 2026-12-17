@@ -1,0 +1,189 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "soci-civismo-valores",
+    "materia": "Ciencias Sociales",
+    "bloque": "Civismo y Ética",
+    "tema": "Ética, Moral y Convivencia",
+    "niveles": [
+      "secundaria",
+      "prepa"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": [
+      "etica",
+      "moral",
+      "valores",
+      "democracia",
+      "cultura-de-la-legalidad"
+    ]
+  },
+  "secciones": [
+    {
+      "id": "etica-o-moral-no-son-lo-mismo",
+      "titulo": "¿Ética o Moral? Autonomía y Tipos de Normas",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Aunque en el lenguaje cotidiano suelen usarse como sinónimos, la **ética** y la **moral** cumplen funciones distintas: una nace de la reflexión racional interna y la otra de las costumbres y reglas compartidas por una comunidad."
+        },
+        {
+          "tipo": "comparacion",
+          "titulo": "Ética vs. Moral",
+          "items": [
+            {
+              "titulo": "🧠 Ética (Reflexión y crítica)",
+              "descripcion": "Es la disciplina filosófica y la **reflexión racional interna** que cuestiona qué es lo bueno, lo justo y por qué. Permite evaluar críticamente las costumbres heredadas y transformar tradiciones injustas.",
+              "ejemplo": "Cuestionar racionalmente si una tradición o ley vulnera la dignidad humana.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "👥 Moral (Costumbres y práctica)",
+              "descripcion": "Es el conjunto de **normas, costumbres y valores** que rigen la conducta práctica en una sociedad concreta. Cambia según la cultura y la época.",
+              "ejemplo": "Seguir las reglas de etiqueta en la mesa o los códigos de cortesía de tu comunidad.",
+              "tono": "alerta"
+            }
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "titulo": "Autonomía vs. Heteronomía y Normas Morales vs. Jurídicas",
+          "columnas": [
+            "Contraste",
+            "Concepto A",
+            "Concepto B"
+          ],
+          "filas": [
+            [
+              "**Motivación del acto**",
+              "**Autonomía moral:** actúas por convicción propia y reflexión consciente (ej. no copiar porque valoras aprender con honestidad).",
+              "**Heteronomía moral:** obedeces solo por presión externa o temor al castigo."
+            ],
+            [
+              "**Tipo de norma**",
+              "**Norma moral (incoercible):** es interna y apela a la conciencia; su sanción es el remordimiento o la desaprobación social.",
+              "**Norma jurídica / ley (coercible):** la emite el Estado y puede exigir su cumplimiento mediante sanciones legales (multas o prisión)."
+            ]
+          ]
+        }
+      ],
+      "puntosClave": [
+        "La **ética** es reflexión racional y crítica (teoría); la **moral** son las costumbres y normas sociales prácticas que varían por cultura.",
+        "La **autonomía moral** guía tus actos por convicción propia, mientras que la **heteronomía** depende del miedo al castigo externo.",
+        "Las **normas jurídicas** son **coercibles** (sancionadas por el Estado), mientras que las **normas morales** son **incoercibles** (apelan a la conciencia)."
+      ]
+    },
+    {
+      "id": "los-valores-fundamentales",
+      "titulo": "Los Valores Fundamentales de la Convivencia",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Los **valores cívicos y éticos** son los pilares que hacen posible la convivencia pacífica y respetuosa en una sociedad plural."
+        },
+        {
+          "tipo": "pasos",
+          "titulo": "Cuatro pilares de la convivencia",
+          "lista": [
+            {
+              "titulo": "Libertad con Responsabilidad",
+              "detalle": "Es la capacidad de elegir y decidir tus actos asumiendo siempre sus consecuencias. No existe libertad genuina sin **responsabilidad**; actuar sin responder por el daño causado no es libertad, sino libertinaje.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Justicia",
+              "detalle": "Se define clásicamente como dar a cada quien lo que le corresponde con imparcialidad, según sus derechos, mérito o necesidad, evitando privilegios arbitrarios.",
+              "tono": "exito"
+            },
+            {
+              "titulo": "Tolerancia",
+              "detalle": "Es la capacidad de aceptar y respetar las ideas, creencias o prácticas de otras personas aun cuando sean distintas o contrarias a las propias, sin discriminar ni agredir.",
+              "tono": "definicion"
+            },
+            {
+              "titulo": "Equidad",
+              "detalle": "No consiste en dar exactamente lo mismo a todos, sino en otorgar apoyos diferenciados (como rampas de acceso o becas) para compensar desigualdades y lograr **igualdad de oportunidades**.",
+              "tono": "principal"
+            }
+          ]
+        },
+        {
+          "tipo": "destacado",
+          "variante": "advertencia",
+          "titulo": "Límites éticos de la libertad y la tolerancia",
+          "texto": "Ni la libertad ni la tolerancia son absolutas: su límite ético y legal es el **respeto a los derechos humanos, la dignidad y la integridad de las demás personas**. Nunca puede invocarse la tolerancia para justificar la violencia o la discriminación."
+        }
+      ],
+      "puntosClave": [
+        "La **responsabilidad** es condición indispensable de la **libertad** genuina.",
+        "La **justicia** da a cada quien lo que le corresponde; la **equidad** ofrece apoyos diferenciados (becas, rampas) para garantizar igualdad de oportunidades.",
+        "El límite de la **libertad** y la **tolerancia** es el respeto a la dignidad y los derechos de terceros."
+      ]
+    },
+    {
+      "id": "la-democracia-mas-que-votar",
+      "titulo": "La Democracia: Régimen Político, Forma de Vida y Legalidad",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La palabra **democracia** proviene del griego ('demos' = pueblo, 'kratos' = poder). Comprende tanto un sistema de gobierno basado en la **soberanía popular** como una manera cotidiana de convivir."
+        },
+        {
+          "tipo": "comparacion",
+          "titulo": "Las dos dimensiones de la democracia",
+          "items": [
+            {
+              "titulo": "🗳️ Como Régimen Político",
+              "descripcion": "El poder reside en el pueblo (**soberanía popular**), que elige representantes mediante **voto universal, libre, secreto y directo** y exige **rendición de cuentas** entre elecciones.",
+              "tono": "exito"
+            },
+            {
+              "titulo": "🤝 Como Forma de Vida",
+              "descripcion": "Se practica todos los días en la familia, escuela y comunidad: resolver conflictos mediante el **diálogo**, respetar acuerdos, escuchar a todos y promover la **participación ciudadana** (comités vecinales, consultas públicas e iniciativas).",
+              "tono": "definicion"
+            }
+          ]
+        },
+        {
+          "tipo": "destacado",
+          "variante": "truco",
+          "titulo": "Claves avanzadas: Minorías y Cultura de la Legalidad",
+          "texto": "• **Regla de la mayoría con respeto a las minorías:** Votar por mayoría no autoriza a suprimir derechos básicos del resto (eso sería 'tiranía de la mayoría'); toda decisión democrática debe respetar el pluralismo y los derechos fundamentales de las minorías.\n• **Cultura de la legalidad:** Significa que tanto ciudadanía como gobernantes conocen, respetan y cumplen leyes justas por convicción, rechazan la corrupción y la impunidad, y usan vías pacíficas e institucionales para reformar normas."
+        }
+      ],
+      "puntosClave": [
+        "La democracia es **régimen político** (soberanía popular y voto libre, secreto y directo) y **forma de vida** (diálogo y participación cotidiana).",
+        "La **participación ciudadana** se ejerce también entre elecciones mediante consultas, organización vecinal y **rendición de cuentas**.",
+        "Una democracia auténtica respeta los **derechos de las minorías** y se sostiene en la **cultura de la legalidad**."
+      ]
+    }
+  ]
+}

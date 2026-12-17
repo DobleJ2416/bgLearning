@@ -1,0 +1,245 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "leng-literatura-generos-literarios",
+  "preguntas": [
+    {
+      "id": "leng-literatura-generos-literarios-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Género Lírico",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Lee el fragmento e identifica el género literario:\n\n\"Volverán las oscuras golondrinas\nen tu balcón sus nidos a colgar,\ny otra vez con el ala a sus cristales\njugando llamarán...\"",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Épico",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Dramático",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Lírico",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Didáctico",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "💖 Pista: Sentimiento y Verso\nEl texto está escrito en verso y expresa una emoción íntima (nostalgia/amor) desde el \"yo\".\nNo cuenta una hazaña heroica ni es un diálogo teatral. Es **Lírico** (Poesía)."
+      }
+    },
+    {
+      "id": "leng-literatura-generos-literarios-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Género Dramático",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál es la característica fundamental del género **Dramático**?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "La presencia de un narrador omnisciente.",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "El uso exclusivo de la rima y el metro.",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "El uso del diálogo para ser representado ante un público.",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "La narración de hechos históricos antiguos.",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "🎭 Pista: Teatro\nLo \"dramático\" no significa \"triste\", significa **acción**.\nEste género elimina al narrador y deja que los personajes hablen directamente (diálogo) frente a los espectadores."
+      }
+    },
+    {
+      "id": "leng-literatura-generos-literarios-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Subgéneros: Tragedia",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "En la obra 'Edipo Rey', el protagonista intenta escapar de su destino pero termina cumpliéndolo y arrancándose los ojos. ¿A qué subgénero dramático pertenece?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Comedia",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Tragedia",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Entremés",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Sainete",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "😭 Pista: Fatalidad\nLa **Tragedia** se caracteriza por personajes nobles que luchan inútilmente contra un destino fatal e inevitable.\nEl final es siempre funesto (muerte, destrucción o castigo físico)."
+      }
+    },
+    {
+      "id": "leng-literatura-generos-literarios-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Género Épico (Narrativo)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Identifica el género de este fragmento:\n\n\"En un lugar de la Mancha, de cuyo nombre no quiero acordarme, no ha mucho tiempo que vivía un hidalgo de los de lanza en astillero...\"",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Lírico",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Dramático",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Épico (Narrativo)",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Poético",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "📘 Pista: El Narrador\nAquí alguien nos está \"contando\" una historia. Hay un lugar, un tiempo y un personaje.\nEs el inicio de la novela más famosa (El Quijote), y la novela pertenece al género **Épico/Narrativo**."
+      }
+    },
+    {
+      "id": "leng-literatura-generos-literarios-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Diferencia Cuento vs. Novela",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Tanto el Cuento como la Novela son narrativos, pero ¿cuál es su principal diferencia estructural?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "El cuento está en verso y la novela en prosa.",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "La novela es breve y tiene pocos personajes.",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "El cuento busca intensidad y brevedad; la novela busca desarrollo y complejidad.",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "El cuento siempre es fantástico y la novela realista.",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "⚡ Pista: Intensidad vs. Extensión",
+        "pasos": [
+          "El **Cuento** es como una fotografía: rápido, intenso, pocos personajes, un solo conflicto.",
+          "La **Novela** es como una película larga: tramas secundarias, muchos personajes y evolución psicológica."
+        ]
+      }
+    }
+  ]
+}

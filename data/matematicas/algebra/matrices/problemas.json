@@ -1,0 +1,862 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "mate-algebra-matrices",
+  "preguntas": [
+    {
+      "id": "mate-algebra-matrices-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Despeje Simple",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve para $x$:",
+        "formula": "x + 5 = 12",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "7",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "17",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "-7",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "5",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "El 5 está sumando, así que pasa al otro lado **restando**:",
+        "formula": "\\begin{aligned} x &= 12 - 5 \\\\ x &= \\mathbf{7} \\end{aligned}"
+      }
+    },
+    {
+      "id": "mate-algebra-matrices-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Multiplicación",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Encuentra el valor de $x$:",
+        "formula": "3x = 15",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "5",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "45",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "12",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "3",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "El 3 está multiplicando a la $x$ (están pegados), así que pasa **dividiendo**:",
+        "formula": "\\begin{aligned} x &= \\frac{15}{3} \\\\ x &= \\mathbf{5} \\end{aligned}"
+      }
+    },
+    {
+      "id": "mate-algebra-matrices-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Dos Pasos",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve:",
+        "formula": "2x - 4 = 10",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "7",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "3",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "14",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "6",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Orden inverso: 1. Mueve sumas/restas. 2. Mueve mult/div.",
+        "formula": "\\begin{aligned} 2x &= 10 + 4 \\\\ 2x &= 14 \\\\ x &= \\frac{14}{2} \\to \\mathbf{7} \\end{aligned}"
+      }
+    },
+    {
+      "id": "mate-algebra-matrices-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Variables en ambos lados",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve:",
+        "formula": "5x = 2x + 12",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "4",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "6",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "2",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "3",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Llevamos las letras al lado izquierdo (el $2x$ pasa **restando**):",
+        "formula": "\\begin{aligned} 5x - 2x &= 12 \\\\ 3x &= 12 \\\\ x &= \\frac{12}{3} \\to \\mathbf{4} \\end{aligned}"
+      }
+    },
+    {
+      "id": "mate-algebra-matrices-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Con Paréntesis",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve:",
+        "formula": "2(x + 1) = 8",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "3",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "4",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "2",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "5",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Primero eliminamos paréntesis multiplicando (distributiva):",
+        "formula": "\\begin{aligned} 2 \\cdot x + 2 \\cdot 1 &= 8 \\\\ 2x + 2 &= 8 \\\\ 2x &= 6 \\to \\mathbf{x=3} \\end{aligned}"
+      }
+    },
+    {
+      "id": "mate-algebra-matrices-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "División",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si $\\frac{x}{2} = 10$, ¿cuánto vale $x$?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "20",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "5",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "12",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "100",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "El 2 está abajo (dividiendo), así que sube al otro lado **multiplicando**:",
+        "formula": "\\begin{aligned} x &= 10 \\cdot 2 \\\\ x &= \\mathbf{20} \\end{aligned}"
+      }
+    },
+    {
+      "id": "mate-algebra-matrices-007",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Problema Verbal",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "El doble de un número más 3 es igual a 11. ¿Cuál es el número?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "4",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "7",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "5",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "8",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Traducimos a lenguaje matemático:",
+        "formula": "\\begin{aligned} \\text{Doble} (2x) + 3 &= 11 \\\\ 2x &= 11 - 3 \\\\ 2x &= 8 \\to \\mathbf{x=4} \\end{aligned}"
+      }
+    },
+    {
+      "id": "mate-algebra-matrices-008",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Signos Negativos",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve:",
+        "formula": "-x + 4 = 0",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "4",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "-4",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "0",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "1",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Movemos la $x$ negativa al otro lado para volverla **positiva**:",
+        "formula": "\\begin{aligned} 4 &= x \\\\ x &= \\mathbf{4} \\end{aligned}"
+      }
+    },
+    {
+      "id": "mate-algebra-matrices-009",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Agrupación",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve:",
+        "formula": "3x + x = 20",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "5",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "10",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "4",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "6",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Recuerda que $x$ solita cuenta como $1x$. Sumamos términos semejantes:",
+        "formula": "\\begin{aligned} (3+1)x &= 20 \\\\ 4x &= 20 \\\\ x &= \\mathbf{5} \\end{aligned}"
+      }
+    },
+    {
+      "id": "mate-algebra-matrices-010",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Consecutivos",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "La suma de dos números consecutivos es 15. ¿Cuáles son?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "7 y 8",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "6 y 9",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "10 y 5",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "7.5",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Un número es $x$, el siguiente es $x+1$.\nLos números son 7 y 8.",
+        "formula": "\\begin{aligned} x + (x+1) &= 15 \\\\ 2x + 1 &= 15 \\\\ 2x &= 14 \\to \\mathbf{x=7} \\end{aligned}"
+      }
+    },
+    {
+      "id": "mate-algebra-matrices-r-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Dimensiones de una Matriz",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si una matriz A tiene 3 filas y 2 columnas, ¿cuál es su dimensión (orden)?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "3 x 2",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "2 x 3",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "6",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "3 + 2",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "El orden siempre se expresa como 'Filas x Columnas'. Primero filas (3), luego columnas (2)."
+      }
+    },
+    {
+      "id": "mate-algebra-matrices-r-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Elementos de una Matriz",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "En la matriz A, el elemento a₂₃ se refiere al número ubicado en:",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Fila 2, Columna 3",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Fila 3, Columna 2",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Posición 23",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Fila 2 más Columna 3",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "El primer subíndice indica la Fila (i=2) y el segundo la Columna (j=3)."
+      }
+    },
+    {
+      "id": "mate-algebra-matrices-r-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Suma de Matrices",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Dadas A=[1 2] y B=[3 4], calcula A + B.",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "La matriz [4 6]",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "La matriz [3 8]",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "El número 10",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "No se pueden sumar",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Se suman los elementos correspondientes: (1+3)=4 y (2+4)=6. Resultado [4 6]."
+      }
+    },
+    {
+      "id": "mate-algebra-matrices-r-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Producto por Escalar",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si la matriz A = [2 -1], ¿cuánto vale 3A?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "[6 -3]",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "[6 -1]",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "[5 2]",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "[2 -3]",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "El escalar (3) multiplica a TODOS los elementos de la matriz. 3(2)=6 y 3(-1)=-3."
+      }
+    },
+    {
+      "id": "mate-algebra-matrices-r-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Determinante 2x2",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Calcula el determinante de la matriz: | 3 1 |\n| 4 2 |",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "2",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "10",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "-2",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "5",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Multiplicamos diagonal principal (3x2=6) MENOS diagonal secundaria (4x1=4). 6 - 4 = 2."
+      }
+    },
+    {
+      "id": "mate-algebra-matrices-r-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Determinante 2x2 (Negativos)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Calcula el determinante: | 5 -2 |\n| 3 4 |",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "26",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "14",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "20",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "-2",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Principal: (5)(4)=20. Secundaria: (3)(-2)=-6. Fórmula: Principal - Secundaria → 20 - (-6) = 20 + 6 = 26."
+      }
+    },
+    {
+      "id": "mate-algebra-matrices-r-007",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Determinante 3x3 (Regla de Sarrus)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Para calcular un determinante de 3x3 por Sarrus, ¿qué se hace comúnmente?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Repetir las dos primeras filas abajo",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Sumar todos los números",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Multiplicar la diagonal solamente",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Dividir entre 3",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Sarrus consiste en copiar las dos primeras filas (o columnas) para poder multiplicar las tres diagonales completas."
+      }
+    },
+    {
+      "id": "mate-algebra-matrices-r-008",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Cálculo Determinante 3x3",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Calcula el determinante de la matriz identidad de 3x3 (1s en diagonal, 0s en el resto).",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "1",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "0",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "3",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "9",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "El determinante de cualquier matriz identidad siempre es 1. (1*1*1 - 0... = 1)."
+      }
+    }
+  ]
+}

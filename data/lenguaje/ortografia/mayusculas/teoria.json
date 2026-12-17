@@ -1,0 +1,167 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "leng-ortografia-mayusculas",
+    "materia": "Lenguaje y Comunicación",
+    "bloque": "Ortografía",
+    "tema": "Uso de Mayúsculas",
+    "niveles": [
+      "secundaria",
+      "prepa"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": []
+  },
+  "secciones": [
+    {
+      "id": "nombres-propios-vs-comunes",
+      "titulo": "Nombres Propios vs Comunes",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Lo básico: Si es el nombre único de alguien o algo, lleva mayúscula. Si es la clase de cosa, va en minúscula."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Mayúscula (Propios)",
+              "descripcion": "María\nMéxico\nAmazonas (Río)",
+              "tono": "exito"
+            },
+            {
+              "titulo": "Minúscula (Comunes)",
+              "descripcion": "mujer\npaís\nrío",
+              "tono": "principal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dias-y-meses-ojo",
+      "titulo": "Días y Meses (¡Ojo!)",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Diferencia clave con el inglés: En español, los días de la semana y los meses se escriben en **minúscula**."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "❌ Incorrecto (English Style)",
+              "descripcion": "\"Hoy es **L**unes.\"",
+              "tono": "alerta",
+              "ejemplo": "\"Nací en **E**nero.\""
+            },
+            {
+              "titulo": "✅ Correcto (Español)",
+              "descripcion": "\"Hoy es **l**unes.\"",
+              "tono": "exito",
+              "ejemplo": "\"Nací en **e**nero.\""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cargos-y-titulos",
+      "titulo": "Cargos y Títulos",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La RAE actual dice: Los cargos (presidente, rey, papa, director) van en **minúscula**, incluso si van solos."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Cargo",
+            "❌ Así NO",
+            "✅ Así SÍ"
+          ],
+          "filas": [
+            [
+              "Presidencia",
+              "El **P**residente",
+              "El **p**residente"
+            ],
+            [
+              "Religioso",
+              "El **P**apa Francisco",
+              "El **p**apa Francisco"
+            ],
+            [
+              "Monarquía",
+              "El **R**ey Felipe",
+              "El **r**ey Felipe"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "titulos-de-obras-libros-cine",
+      "titulo": "Títulos de Obras (Libros/Cine)",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Otra diferencia con el inglés: Solo la **primera letra** va en mayúscula (y los nombres propios si los hay)."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Forma Escrita",
+            "Explicación"
+          ],
+          "filas": [
+            [
+              "❌ Cien Años De Soledad",
+              "Demasiadas mayúsculas. (Estilo Inglés)"
+            ],
+            [
+              "✅ Cien años de soledad",
+              "Correcto. (Solo la primera letra)"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

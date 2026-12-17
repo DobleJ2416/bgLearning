@@ -1,0 +1,72 @@
+[
+  {
+    "id": "quim-sol-01",
+    "nivel": "básico",
+    "tema": "Cálculo de Molaridad",
+    "pregunta": "Disuelves $2 \\text{ moles}$ de glucosa en agua hasta completar $500 \\text{ mL}$ de solución. ¿Cuál es la Molaridad?",
+    "opciones": [
+      "4 M",
+      "2.5 M",
+      "1 M",
+      "0.004 M"
+    ],
+    "correcta": 0,
+    "explicacion": "<div class='example-card is-practice'><b style='color:#E74C3C;'>¡Cuidado con el Volumen!:</b><br>La fórmula exige <b>LITROS</b>.<br>$500 \\text{ mL} = 0.5 \\text{ L}$.<br>$$ M = \\frac{2 \\text{ moles}}{0.5 \\text{ L}} = \\mathbf{4 \\text{ M}} $$</div>"
+  },
+  {
+    "id": "quim-sol-02",
+    "nivel": "básico",
+    "tema": "Concepto de pH",
+    "pregunta": "Si una sustancia tiene un pH de 13, podemos afirmar que es...",
+    "opciones": [
+      "Un ácido muy fuerte",
+      "Una base muy fuerte",
+      "Neutro",
+      "Ligeramente ácida"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><b style='color:#3498DB;'>Escala de pH:</b><br>$\\bullet$ 0 a 6.9: Ácido.<br>$\\bullet$ 7: Neutro.<br>$\\bullet$ 7.1 a 14: Base.<br>El 13 está en el extremo de las <b>Bases Fuertes</b> (como la lejía o sosa cáustica).</div>"
+  },
+  {
+    "id": "quim-sol-03",
+    "nivel": "intermedio",
+    "tema": "Cálculo de pH (Potencias)",
+    "pregunta": "La concentración de iones hidrógeno $[H^+]$ en una solución es $1 \\times 10^{-4} \\text{ M}$. ¿Cuál es su pH?",
+    "opciones": [
+      "pH = 4",
+      "pH = -4",
+      "pH = 10",
+      "pH = 1"
+    ],
+    "correcta": 0,
+    "explicacion": "<div class='example-card is-practice'><div style='text-align:center; margin-bottom:8px;'><b>Fórmula:</b> $$ pH = -\\log[10^{-4}] $$</div>En logaritmos base 10, simplemente 'bajas' el exponente y le cambias el signo.<br>Si la potencia es $-4$, el pH es <b>4</b>.</div>"
+  },
+  {
+    "id": "quim-sol-04",
+    "nivel": "intermedio",
+    "tema": "Relación pH / pOH",
+    "pregunta": "Una solución tiene un pOH de 5. ¿Cuál es su pH y qué tipo de solución es?",
+    "opciones": [
+      "pH = 5, Ácida",
+      "pH = 9, Básica",
+      "pH = 9, Ácida",
+      "pH = 5, Básica"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-practice'><b style='color:#2ECC71;'>La suma mágica 14:</b><br>$$ pH + pOH = 14 $$<br>$$ pH = 14 - 5 = 9 $$<br>Como el pH es 9 (mayor a 7), es una <b>Base</b>.</div>"
+  },
+  {
+    "id": "quim-sol-05",
+    "nivel": "avanzado",
+    "tema": "Escala Logarítmica",
+    "pregunta": "¿Qué diferencia real de concentración hay entre una solución de pH 2 y una de pH 4?",
+    "opciones": [
+      "La de pH 2 es el doble de ácida",
+      "La de pH 2 tiene 2 veces menos iones",
+      "La de pH 2 es 100 veces más ácida",
+      "Son casi iguales"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-theory'><b style='color:#F5A623;'>Saltos de 10 en 10:</b><br>El pH es logarítmico.<br>$\\bullet$ De pH 4 a pH 3 $\\to$ $\\times 10$ acidez.<br>$\\bullet$ De pH 3 a pH 2 $\\to$ $\\times 10$ otra vez.<br>Total: $10 \\times 10 = \\mathbf{100}$ veces más concentración de $H^+$.</div>"
+  }
+]

@@ -1,0 +1,121 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "hist-historia-uni-entreguerras",
+    "materia": "Historia",
+    "bloque": "Historia Universal",
+    "tema": "Crisis del 29 y Totalitarismos",
+    "niveles": [
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": []
+  },
+  "secciones": [
+    {
+      "id": "la-revolucion-rusa-y-la-urss-1917-1922",
+      "titulo": "La Revolución Rusa y la URSS (1917-1922)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Mientras el mundo peleaba la 1ª Guerra Mundial, Rusia se rompió por dentro. Fue la primera revolución socialista de la historia."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "advertencia",
+          "titulo": "☭ De Zares a Camaradas",
+          "texto": "El pueblo moría de hambre y frío. **Vladimir Lenin** y los **Bolcheviques** derrocaron al Zar Nicolás II.\n**Resultado:** Nace la **URSS** (Unión de Repúblicas Socialistas Soviéticas).\n**Modelo:** Socialismo (No hay propiedad privada, todo es del Estado). Esto aterrorizó a los países capitalistas."
+        }
+      ]
+    },
+    {
+      "id": "los-felices-anos-20-y-el-crack-del-29",
+      "titulo": "Los \"Felices Años 20\" y el Crack del 29",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Estados Unidos salió rico de la guerra. Todo era fiesta, jazz y gastos... hasta que la burbuja explotó."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "📉 Jueves Negro (Octubre 1929)",
+              "descripcion": "La Bolsa de Valores de Nueva York (Wall Street) se desplomó. Millones perdieron sus ahorros en horas.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "La Gran Depresión",
+              "descripcion": "Desempleo mundial. La gente no tenía para comer. Esta crisis hizo que la gente dejara de creer en la democracia y buscara líderes \"fuertes\" (dictadores) que prometieran salvarlos.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "La Solución: New Deal",
+              "descripcion": "El presidente **F.D. Roosevelt** creó empleos públicos (construir presas, carreteras) para reactivar la economía.",
+              "tono": "exito"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "el-ascenso-de-los-totalitarismos",
+      "titulo": "El Ascenso de los Totalitarismos",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Ante el miedo al comunismo y la pobreza de la crisis, surgieron regímenes de ultra-derecha."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "🇮🇹 Fascismo (Italia)",
+              "descripcion": "**Benito Mussolini** (\"Il Duce\").\nNacionalismo extremo, violencia militar y control total del Estado.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "🇩🇪 Nazismo (Alemania)",
+              "descripcion": "**Adolf Hitler** (\"Führer\").\nCulpó a los judíos de la crisis. Prometió recuperar el orgullo alemán perdido en el Tratado de Versalles.",
+              "tono": "alerta"
+            },
+            {
+              "titulo": "Guerra Civil Española (1936-1939):",
+              "descripcion": "**Francisco Franco**",
+              "tono": "principal"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

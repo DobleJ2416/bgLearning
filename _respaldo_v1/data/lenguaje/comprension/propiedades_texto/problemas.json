@@ -1,0 +1,72 @@
+[
+  {
+    "id": "comp-prop-01",
+    "nivel": "básico",
+    "tema": "Adecuación (Contexto)",
+    "pregunta": "Estás escribiendo un correo a un posible empleador para solicitar trabajo. ¿Cuál de las siguientes frases rompe la propiedad de <b>Adecuación</b>?",
+    "opciones": [
+      "Quedo a la espera de su respuesta.",
+      "Le adjunto mi currículum vitae para su revisión.",
+      "¿Qué onda? A ver si me dan la chamba, ¿no?",
+      "Agradezco de antemano su atención."
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-theory'><b>Error de Registro:</b><br>La <b>Adecuación</b> exige usar el lenguaje correcto para el destinatario.<br>Usar jerga coloquial (\"Qué onda\", \"chamba\") con un empleador es inadecuado, aunque se entienda el mensaje.</div>"
+  },
+  {
+    "id": "comp-prop-02",
+    "nivel": "básico",
+    "tema": "Coherencia (Lógica)",
+    "pregunta": "Identifica el error en el siguiente texto: \"Hacía un calor insoportable en la playa, por eso decidimos ponernos nuestros abrigos de lana.\"",
+    "opciones": [
+      "Falta de Cohesión (falta un conector).",
+      "Falta de Adecuación (muy formal).",
+      "Falta de Coherencia (contradicción lógica).",
+      "Falta de Ortografía."
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-practice'><b>Contradicción Causa-Efecto:</b><br>Gramaticalmente la frase está bien construida (tiene conectores y verbos).<br>El error es <b>mental/lógico</b>: Si hace calor (causa), no te pones abrigo (efecto). Eso es una falla de <b>Coherencia</b>.</div>"
+  },
+  {
+    "id": "comp-prop-03",
+    "nivel": "intermedio",
+    "tema": "Cohesión (Conectores)",
+    "pregunta": "Elige el conector que completa correctamente la oración para darle cohesión: \"Estudió durante toda la noche; _______, no logró aprobar el examen.\"",
+    "opciones": [
+      "por lo tanto",
+      "además",
+      "sin embargo",
+      "debido a que"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-theory'><b>Relación de Contraste:</b><br>Tenemos una acción positiva (estudiar) y un resultado negativo (reprobar).<br>Necesitamos un conector adversativo que indique oposición.<br>$\\bullet$ 'Por lo tanto' indicaría consecuencia lógica (aprobar).<br>$\\bullet$ <b>'Sin embargo'</b> introduce el contraste necesario.</div>"
+  },
+  {
+    "id": "comp-prop-04",
+    "nivel": "intermedio",
+    "tema": "Cohesión (Referencia/Sustitución)",
+    "pregunta": "En la frase: \"María y Pedro fueron al cine. <b>Ella</b> compró las palomitas\", ¿qué mecanismo de cohesión se utiliza?",
+    "opciones": [
+      "Elipsis (omitir)",
+      "Sustitución pronominal (referencia)",
+      "Conector temporal",
+      "Sinonimia léxica"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><b>Evitar repeticiones:</b><br>Para no decir \"María\" dos veces, usamos el pronombre \"Ella\".<br>Esto es un mecanismo de <b>sustitución</b> (referencia anafórica) que mantiene el hilo del texto sin ser repetitivo.</div>"
+  },
+  {
+    "id": "comp-prop-05",
+    "nivel": "avanzado",
+    "tema": "Distinción Coherencia vs Cohesión",
+    "pregunta": "Lee el texto: \"El perro ladró fuertemente. El gato maulló suavemente. La mesa es de madera. Mi tía cocina bien.\"",
+    "opciones": [
+      "El texto no tiene Cohesión (le faltan conectores).",
+      "El texto no tiene Coherencia (no hay un tema global/unidad).",
+      "El texto es adecuado pero tiene faltas de ortografía.",
+      "El texto es perfecto."
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-practice'><b>El \"Texto Ensalada\":</b><br>Las oraciones por separado están bien escritas.<br>Pero el texto falla en la <b>Unidad Temática</b> (Coherencia Global). Saltamos de animales a muebles y luego a cocina sin hilo conductor. Un texto debe tratar sobre un tema central.</div>"
+  }
+]

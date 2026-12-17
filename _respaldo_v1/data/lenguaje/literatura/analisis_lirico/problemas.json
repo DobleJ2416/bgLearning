@@ -1,0 +1,72 @@
+[
+  {
+    "id": "lit-lir-01",
+    "nivel": "básico",
+    "tema": "La Sinalefa",
+    "pregunta": "Cuenta las sílabas gramaticales del siguiente verso aplicando la <b>Sinalefa</b> correctamente:\n\n\"Estaba en casa\"",
+    "opciones": [
+      "6 sílabas",
+      "5 sílabas",
+      "4 sílabas",
+      "7 sílabas"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #2ECC71; padding-left:10px; background:rgba(46, 204, 113, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#2ECC71; font-weight:bold; margin-bottom:5px;'>🔗 Pista: Unión de Vocales</div><div style='font-size:0.9em;'>Debes unir la última vocal de una palabra con la primera de la siguiente:<br><br><div style='font-family:monospace; text-align:center;'>Es - ta - <b style='border-bottom:2px solid #2ECC71;'>ba‿en</b> - ca - sa</div><br>Resultado: 1 + 1 + 1 + 1 + 1 = <b>5 sílabas</b>.</div></div></div>"
+  },
+  {
+    "id": "lit-lir-02",
+    "nivel": "básico",
+    "tema": "Ley del Acento Final (Aguda)",
+    "pregunta": "¿Cuál es el conteo métrico final del verso: \"Su amor\"?",
+    "opciones": [
+      "2 sílabas",
+      "3 sílabas",
+      "4 sílabas",
+      "1 sílaba"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #E74C3C; padding-left:10px; background:rgba(231, 76, 60, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#E74C3C; font-weight:bold; margin-bottom:5px;'>🔴 Pista: Palabra Aguda (+1)</div><div style='font-size:0.9em;'>1. <b>Sinalefa:</b> Su‿a - mor (2 sílabas fonéticas).<br>2. <b>Ley del Acento:</b> \"Amor\" es aguda (fuerza al final) $\\to$ Sumamos 1.<br><div style='background:rgba(0,0,0,0.1); padding:5px; border-radius:4px; text-align:center; margin-top:5px; font-weight:bold;'>2 (sinalefa) + 1 (Ley) = 3 sílabas</div></div></div></div>"
+  },
+  {
+    "id": "lit-lir-03",
+    "nivel": "intermedio",
+    "tema": "Ley del Acento Final (Esdrújula)",
+    "pregunta": "Si un verso termina en la palabra \"lágrimas\" y tiene 12 sílabas gramaticales (contando con los dedos), ¿cuál es su métrica final?",
+    "opciones": [
+      "13 sílabas",
+      "12 sílabas",
+      "11 sílabas",
+      "10 sílabas"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #3498DB; padding-left:10px; background:rgba(52, 152, 219, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#3498DB; font-weight:bold; margin-bottom:5px;'>🔵 Pista: Palabra Esdrújula (-1)</div><div style='font-size:0.9em;'>La palabra \"Lá-gri-mas\" tiene la fuerza en la antepenúltima sílaba.<br>La regla dice que se debe <b>restar</b> una sílaba.<br><div style='background:rgba(0,0,0,0.1); padding:5px; border-radius:4px; text-align:center; margin-top:5px; font-weight:bold;'>12 (dedos) - 1 (Ley) = 11 sílabas</div></div></div></div>"
+  },
+  {
+    "id": "lit-lir-04",
+    "nivel": "intermedio",
+    "tema": "Arte Menor vs. Arte Mayor",
+    "pregunta": "¿Cómo se clasifica un verso que tiene <b>11 sílabas</b> métricas (Endecasílabo)?",
+    "opciones": [
+      "Arte Menor",
+      "Arte Mayor",
+      "Verso Libre",
+      "Verso Blanco"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #8E44AD; padding-left:10px; background:rgba(142, 68, 173, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#8E44AD; font-weight:bold; margin-bottom:5px;'>📏 Pista: El límite es 8</div><div style='font-size:0.9em;'>$\\bullet$ <b>Arte Menor:</b> 1 a 8 sílabas (cortos).<br>$\\bullet$ <b>Arte Mayor:</b> 9 en adelante (largos).<br>Al tener 11, supera el límite y entra en la categoría de Arte Mayor.</div></div></div>"
+  },
+  {
+    "id": "lit-lir-05",
+    "nivel": "avanzado",
+    "tema": "Identificación de Rima",
+    "pregunta": "Identifica el tipo de rima entre las palabras: \"C<b>asa</b>\" y \"R<b>ama</b>\".",
+    "opciones": [
+      "Rima Consonante",
+      "Rima Asonante",
+      "Rima Libre",
+      "No hay rima"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-practice'><div style='border-left:4px solid #F39C12; padding-left:10px; background:rgba(243, 156, 18, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#F39C12; font-weight:bold; margin-bottom:5px;'>👂 Pista: Solo Vocales</div><div style='font-size:0.9em;'>Analiza los sonidos a partir de la última vocal tónica ('a'):<br>C - <b>a</b> - s - <b>a</b><br>R - <b>a</b> - m - <b>a</b><br>Solo coinciden las vocales (a-a). Las consonantes (s/m) son diferentes. Por tanto, es <b>Rima Asonante</b>.</div></div></div>"
+  }
+]

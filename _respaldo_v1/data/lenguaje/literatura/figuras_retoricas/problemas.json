@@ -1,0 +1,72 @@
+[
+  {
+    "id": "lit-fig-01",
+    "nivel": "básico",
+    "tema": "Símil (Comparación)",
+    "pregunta": "Identifica la figura retórica en la siguiente frase:\n\n\"Sus cabellos eran blancos <b>como</b> la nieve.\"",
+    "opciones": [
+      "Metáfora",
+      "Símil",
+      "Hipérbaton",
+      "Prosopopeya"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #3498DB; padding-left:10px; background:rgba(52, 152, 219, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#3498DB; font-weight:bold; margin-bottom:5px;'>👀 Pista: El nexo \"Como\"</div><div style='font-size:0.9em;'>Aunque se parece a la metáfora, aquí hay una palabra clave: <b>\"como\"</b>.<br>Siempre que veas un nexo comparativo explícito (<i>como, cual, parece, tal</i>), se trata de un <b>Símil</b> o Comparación.</div></div></div>"
+  },
+  {
+    "id": "lit-fig-02",
+    "nivel": "básico",
+    "tema": "Hipérbole",
+    "pregunta": "¿Qué figura literaria se usa para exagerar la realidad, como en la frase: \"Te he dicho mil millones de veces que no hagas eso\"?",
+    "opciones": [
+      "Antítesis",
+      "Hipérbole",
+      "Metáfora",
+      "Símil"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #E74C3C; padding-left:10px; background:rgba(231, 76, 60, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#E74C3C; font-weight:bold; margin-bottom:5px;'>😱 Pista: Drama Total</div><div style='font-size:0.9em;'>Es físicamente imposible decir algo \"mil millones\" de veces.<br>Esta deformación exagerada de la realidad (aumentar o disminuir algo desproporcionadamente) se llama <b>Hipérbole</b>.</div></div></div>"
+  },
+  {
+    "id": "lit-fig-03",
+    "nivel": "intermedio",
+    "tema": "Prosopopeya (Personificación)",
+    "pregunta": "Lee el verso: \"La luna nos miraba tristemente desde el cielo\". ¿Qué figura retórica predomina?",
+    "opciones": [
+      "Hipérbaton",
+      "Prosopopeya",
+      "Símil",
+      "Oxímoron"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #2ECC71; padding-left:10px; background:rgba(46, 204, 113, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#2ECC71; font-weight:bold; margin-bottom:5px;'>🧸 Pista: Humanización</div><div style='font-size:0.9em;'>La luna es un objeto inanimado; no puede \"mirar\" ni estar \"triste\".<br>Atribuir cualidades humanas (sentimientos, acciones) a cosas o animales es una <b>Prosopopeya</b> (o Personificación).</div></div></div>"
+  },
+  {
+    "id": "lit-fig-04",
+    "nivel": "intermedio",
+    "tema": "Metáfora Pura",
+    "pregunta": "En la frase: \"Las perlas de tu boca\", ¿a qué figura retórica corresponde y qué significan las \"perlas\"?",
+    "opciones": [
+      "Símil (significa labios)",
+      "Metáfora (significa dientes)",
+      "Hipérbole (significa lengua)",
+      "Hipérbaton (significa sonrisa)"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #9B59B6; padding-left:10px; background:rgba(155, 89, 182, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#9B59B6; font-weight:bold; margin-bottom:5px;'>🌹 Pista: Sustitución Directa</div><div style='font-size:0.9em;'>No dice \"tus dientes son como perlas\" (eso sería Símil).<br>Dice directamente \"Las perlas\". Ha sustituido la palabra real por la figurada. Esto es una <b>Metáfora</b> pura.</div></div></div>"
+  },
+  {
+    "id": "lit-fig-05",
+    "nivel": "avanzado",
+    "tema": "Hipérbaton",
+    "pregunta": "Identifica la figura en el verso de Bécquer: \"Del salón en el ángulo oscuro...\"",
+    "opciones": [
+      "Metáfora",
+      "Hipérbaton",
+      "Antítesis",
+      "Símil"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-practice'><div style='border-left:4px solid #F1C40F; padding-left:10px; background:rgba(241, 196, 15, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#F39C12; font-weight:bold; margin-bottom:5px;'>👽 Pista: Desorden Gramatical</div><div style='font-size:0.9em;'>El orden lógico sería: \"En el ángulo oscuro del salón\".<br>Al invertir el orden sujeto-verbo-predicado para darle elegancia o rima, estamos ante un <b>Hipérbaton</b> (muy común en poesía clásica).</div></div></div>"
+  }
+]

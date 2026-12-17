@@ -1,0 +1,76 @@
+{
+  "area": "Ciencias Experimentales",
+  "subtitulo": "El estudio de la naturaleza y la materia",
+  "icono": "🔬",
+  "ruta_base": "data/ciencias",
+  "bloques": [
+    {
+      "titulo_corto": "Física",
+      "carpeta": "fisica",
+      "icono": "⚡",
+      "descripcion": "La ciencia de la energía y el movimiento",
+      "es_contenedor_especial": false,
+      "temas": [
+        { "nombre": "Mediciones y Vectores", "carpeta": "intro_vectores", "icono": "📏", "niveles": ["secundaria", "prepa", "uni"] },
+        { "nombre": "Cinemática (Movimiento)", "carpeta": "cinematica", "icono": "🏎️", "niveles": ["secundaria", "prepa", "uni"] },
+        { "nombre": "Dinámica (Leyes de Newton)", "carpeta": "dinamica", "icono": "🍎", "niveles": ["secundaria", "prepa", "uni"] },
+        { "nombre": "Estática (Equilibrio)", "carpeta": "estatica", "icono": "⚖️", "niveles": ["prepa", "uni"] },
+        { "nombre": "Trabajo y Energía", "carpeta": "energia", "icono": "🔋", "niveles": ["secundaria", "prepa", "uni"] },
+        { "nombre": "Hidráulica (Fluidos)", "carpeta": "hidraulica", "icono": "💧", "niveles": ["prepa", "uni"] },
+        { "nombre": "Termodinámica (Calor)", "carpeta": "termodinamica", "icono": "🔥", "niveles": ["prepa", "uni"] },
+        { "nombre": "Electricidad y Circuitos", "carpeta": "electricidad", "icono": "💡", "niveles": ["secundaria", "prepa", "uni"] },
+        { "nombre": "Magnetismo", "carpeta": "magnetismo", "icono": "🧲", "niveles": ["prepa", "uni"] },
+        { "nombre": "Electromagnetismo", "carpeta": "electromagnetismo", "icono": "🌀", "niveles": ["prepa", "uni"] },
+        { "nombre": "Ondas y Sonido", "carpeta": "ondas", "icono": "🔊", "niveles": ["prepa", "uni"] },
+        { "nombre": "Óptica (Luz)", "carpeta": "optica", "icono": "🌈", "niveles": ["prepa", "uni"] },
+        { "nombre": "Física Moderna", "carpeta": "fisica_moderna", "icono": "⚛️", "niveles": ["prepa", "uni"] }
+      ]
+    },
+    {
+      "titulo_corto": "Química",
+      "carpeta": "quimica",
+      "icono": "🧪",
+      "descripcion": "Composición y cambios de la materia",
+      "es_contenedor_especial": false,
+      "temas": [
+        { "nombre": "Materia y Átomos", "carpeta": "materia", "icono": "⚛️", "niveles": ["secundaria", "prepa", "uni"] },
+        { "nombre": "Tabla Periódica", "carpeta": "tabla_periodica", "icono": "📊", "niveles": ["secundaria", "prepa", "uni"] },
+        { "nombre": "Enlaces Químicos", "carpeta": "enlaces", "icono": "🔗", "niveles": ["prepa", "uni"] },
+        { "nombre": "Nomenclatura Química", "carpeta": "nomenclatura", "icono": "📝", "niveles": ["prepa", "uni"] },
+        { "nombre": "Estequiometría (Reacciones)", "carpeta": "estequiometria", "icono": "⚖️", "niveles": ["prepa", "uni"] },
+        { "nombre": "Gases y sus Leyes", "carpeta": "gases", "icono": "🎈", "niveles": ["prepa", "uni"] },
+        { "nombre": "Soluciones y pH", "carpeta": "soluciones", "icono": "🧪", "niveles": ["prepa", "uni"] },
+        { "nombre": "Cinética y Equilibrio", "carpeta": "equilibrio", "icono": "⏳", "niveles": ["uni"] },
+        { "nombre": "Química Orgánica", "carpeta": "organica", "icono": "💎", "niveles": ["prepa", "uni"] }
+      ]
+    },
+    {
+      "titulo_corto": "Biología",
+      "carpeta": "biologia",
+      "icono": "🌿",
+      "descripcion": "El estudio de la vida",
+      "es_contenedor_especial": false,
+      "temas": [
+        { "nombre": "La Célula (Estructura)", "carpeta": "celula", "icono": "🦠", "niveles": ["secundaria", "prepa", "uni"] },
+        { "nombre": "Metabolismo (Energía)", "carpeta": "metabolismo", "icono": "⚡", "niveles": ["prepa", "uni"] },
+        { "nombre": "Genética y Herencia", "carpeta": "genetica", "icono": "🧬", "niveles": ["secundaria", "prepa", "uni"] },
+        { "nombre": "Reproducción", "carpeta": "reproduccion", "icono": "🐣", "niveles": ["secundaria", "prepa", "uni"] },
+        { "nombre": "Taxonomía (Reinos)", "carpeta": "taxonomia", "icono": "🍄", "niveles": ["secundaria", "prepa", "uni"] },
+        { "nombre": "Evolución", "carpeta": "evolucion", "icono": "🦕", "niveles": ["secundaria", "prepa", "uni"] },
+        { "nombre": "Fisiología Humana", "carpeta": "cuerpo_humano", "icono": "🫀", "niveles": ["secundaria", "prepa", "uni"] }
+      ]
+    },
+    {
+      "titulo_corto": "Ecología",
+      "carpeta": "ecologia",
+      "icono": "🌍",
+      "descripcion": "Interacción de los seres vivos",
+      "es_contenedor_especial": false,
+      "temas": [
+        { "nombre": "Ecosistemas", "carpeta": "ecosistemas", "icono": "🌲", "niveles": ["secundaria", "prepa", "uni"] },
+        { "nombre": "Ciclos Biogeoquímicos", "carpeta": "ciclos", "icono": "🔄", "niveles": ["prepa", "uni"] },
+        { "nombre": "Impacto Ambiental", "carpeta": "impacto_ambiental", "icono": "🏭", "niveles": ["secundaria", "prepa", "uni"] }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "meta": {
+    "uuid": "calc-integral-def-001",
+    "bloque": "Cálculo Integral",
+    "tema": "Integral Definida (Visual Pro)",
+    "video_info": {
+      "url": "https://youtu.be/dummy",
+      "id_youtube": "dummy",
+      "duracion": "14 min"
+    },
+    "tags": ["integral-definida", "area", "barrow", "teorema-fundamental", "propiedades"]
+  },
+  "contenido": [
+    {
+      "id": "int-def-01",
+      "orden": 1,
+      "tipo_visual": "html_custom",
+      "titulo": "1. Teorema Fundamental del Cálculo",
+      "texto": "Es la regla de oro (Regla de Barrow). Para calcular el área exacta, evalúas la función ya integrada en el límite final y le restas la evaluación del límite inicial. El cántico es: <b>'El de arriba menos el de abajo'</b>.",
+      "niveles": ["prepa", "uni"],
+      "contenido_html": "<div class='example-card is-theory' style='padding:20px;'><div class='hero-math-box' style='background:var(--surface); border:1px solid var(--border-color); padding:15px; margin-bottom:15px;'><div class='hero-formula' style='font-size:1.5rem;'>$$ \\int_{\\mathbf{\\textcolor{#4A90E2}{a}}}^{\\mathbf{\\textcolor{#E67E22}{b}}} f(x) \\, dx = F(\\mathbf{\\textcolor{#E67E22}{b}}) - F(\\mathbf{\\textcolor{#4A90E2}{a}}) $$</div></div><div style='text-align:center; font-size:0.95rem; color:var(--text);'>Límite Superior (Naranja) <strong>MENOS</strong> Límite Inferior (Azul).<br>¡Nota que aquí la constante $+C$ se cancela y desaparece por completo!</div></div>",
+      "puntos_clave": [
+        "Paso 1: Integra la función normal (sin evaluar nada).",
+        "Paso 2: Sustituye la $x$ por el número de arriba.",
+        "Paso 3: Sustituye la $x$ por el número de abajo y RÉSTALO al resultado anterior."
+      ]
+    },
+    {
+      "id": "int-def-02",
+      "orden": 2,
+      "tipo_visual": "html_custom",
+      "titulo": "2. El Signo del Área (Montañas y Valles)",
+      "texto": "A diferencia de la geometría básica, en el cálculo el área <b>SÍ</b> tiene signo. Esto depende completamente de si la curva viaja por encima o por debajo del piso (el Eje X).",
+      "niveles": ["prepa", "uni"],
+      "contenido_html": "<div class='example-card is-definition' style='padding:15px;'><div style='display:flex; flex-direction:row; flex-wrap:nowrap; gap:15px; width:100%; align-items:stretch;'><div class='box-result' style='flex:1; border-color:var(--success); background:rgba(46, 204, 113, 0.05); text-align:center;'><div style='font-size:2rem; margin-bottom:5px;'>⛰️</div><div style='font-weight:900; color:var(--success); margin-bottom:5px;'>La Montaña (Positiva)</div><div style='font-family:monospace; font-size:1.2rem; font-weight:bold; margin-bottom:5px;'>$$ \\int f(x) \\, dx > \\mathbf{\\textcolor{#2ECC71}{0}} $$</div><div style='font-size:0.8rem; color:var(--text);'>Si la curva está por <b>ENCIMA</b> del eje X, el cálculo suma área a tu total.</div></div><div class='box-result' style='flex:1; border-color:var(--wrong); background:rgba(231, 76, 60, 0.05); text-align:center;'><div style='font-size:2rem; margin-bottom:5px;'>🕳️</div><div style='font-weight:900; color:var(--wrong); margin-bottom:5px;'>El Valle (Negativa)</div><div style='font-family:monospace; font-size:1.2rem; font-weight:bold; margin-bottom:5px;'>$$ \\int f(x) \\, dx < \\mathbf{\\textcolor{#E74C3C}{0}} $$</div><div style='font-size:0.8rem; color:var(--text);'>Si la curva está por <b>DEBAJO</b> del eje X, el área se resta de tu total (cuenta en negativo).</div></div></div></div>",
+      "puntos_clave": [
+        "Si una función tiene una montaña y un valle del mismo tamaño exacto (como $\\sin(x)$ de $0$ a $2\\pi$), al calcular la integral total el resultado será $0$, porque se cancelan entre sí."
+      ]
+    },
+    {
+      "id": "int-def-03",
+      "orden": 3,
+      "tipo_visual": "html_custom",
+      "titulo": "3. Propiedades Clave (Los Atajos)",
+      "texto": "Estas tres reglas son trucos que te salvarán la vida en los exámenes cuando las integrales parezcan imposibles de resolver o necesites manipular los límites:",
+      "niveles": ["prepa", "uni"],
+      "contenido_html": "<div class='example-card is-engineering' style='padding:15px;'><div style='display:flex; flex-direction:row; flex-wrap:nowrap; gap:10px; width:100%; align-items:stretch;'><div class='box-result' style='flex:1; border-color:var(--text); background:var(--surface); text-align:center;'><div style='font-weight:900; color:var(--text); margin-bottom:5px;'>Ancho Cero</div><div style='font-family:monospace; font-size:1rem; font-weight:bold; margin-bottom:5px;'>$$ \\int_{\\mathbf{\\textcolor{#4A90E2}{a}}}^{\\mathbf{\\textcolor{#4A90E2}{a}}} f(x) \\, dx = \\mathbf{\\textcolor{#2ECC71}{0}} $$</div><div style='font-size:0.75rem; color:var(--text-light);'>Si empiezas y terminas en el mismo punto, no hay viaje. El área de una simple línea vertical es nula.</div></div><div class='box-result' style='flex:1; border-color:var(--text); background:var(--surface); text-align:center;'><div style='font-weight:900; color:var(--text); margin-bottom:5px;'>Invertir Límites</div><div style='font-family:monospace; font-size:1rem; font-weight:bold; margin-bottom:5px;'>$$ \\int_{\\mathbf{\\textcolor{#E67E22}{b}}}^{\\mathbf{\\textcolor{#4A90E2}{a}}} = \\mathbf{\\textcolor{#E74C3C}{-}} \\int_{\\mathbf{\\textcolor{#4A90E2}{a}}}^{\\mathbf{\\textcolor{#E67E22}{b}}} $$</div><div style='font-size:0.75rem; color:var(--text-light);'>Si caminas hacia atrás en el Eje X (de derecha a izquierda), debes pagar un 'impuesto' de un signo menos.</div></div><div class='box-result' style='flex:1; border-color:var(--text); background:var(--surface); text-align:center;'><div style='font-weight:900; color:var(--text); margin-bottom:5px;'>Parada Técnica</div><div style='font-family:monospace; font-size:1rem; font-weight:bold; margin-bottom:5px;'>$$ \\int_a^b = \\int_a^{\\mathbf{\\textcolor{#9B59B6}{c}}} + \\int_{\\mathbf{\\textcolor{#9B59B6}{c}}}^b $$</div><div style='font-size:0.75rem; color:var(--text-light);'>Puedes dividir un área gigante haciendo una parada en un punto intermedio $c$ y sumando ambos pedazos.</div></div></div></div>"
+    }
+  ]
+}

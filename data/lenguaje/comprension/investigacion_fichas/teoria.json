@@ -1,0 +1,150 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "leng-comprension-investigacion-fichas",
+    "materia": "Lenguaje y Comunicación",
+    "bloque": "Comprensión",
+    "tema": "Investigación Documental (Fichas y APA)",
+    "niveles": [
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": []
+  },
+  "secciones": [
+    {
+      "id": "bibliografica-vs-hemerografica",
+      "titulo": "Bibliográfica vs. Hemerográfica",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La distinción número uno. Todo depende de la fuente: ¿Es un libro o una publicación periódica?"
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Punto clave",
+              "descripcion": "📚\nFicha Bibliográfica\nPara **Libros**.\nBiblio = Libro\nDatos clave:\n• Autor\n• Título (Cursiva)\n• Edición\n• Editorial",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Punto clave",
+              "descripcion": "📰\nFicha Hemerográfica\nPara **Periódicos y Revistas**.\nHemera = Día\nDatos clave:\n• Nombre del Artículo\n• Nombre de la Revista\n• Número / Volumen\n• Fecha exacta",
+              "tono": "alerta"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fichas-de-trabajo-contenido",
+      "titulo": "Fichas de Trabajo (Contenido)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "No guardan solo los datos del libro, sino la información que investigaste. Hay tres tipos principales."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Tipo",
+            "Características"
+          ],
+          "filas": [
+            [
+              "Cita Textual",
+              "Copias **exactamente** lo que dice el autor. Debe ir entre comillas (\"\")."
+            ],
+            [
+              "Paráfrasis",
+              "Explicas la idea del autor con **tus propias palabras**. No lleva comillas."
+            ],
+            [
+              "Resumen",
+              "Sintetizas las ideas principales reduciendo el texto original."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "citas-apa-en-el-texto",
+      "titulo": "Citas APA en el Texto",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "¿Corta o Larga? El formato cambia si la cita tiene más o menos de 40 palabras."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Cita Corta (< 40 palabras)",
+              "descripcion": "Va dentro del párrafo y **con comillas**.\nComo afirma Freud (1915): \"El sueño es la liberación del inconsciente\" (p. 23).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Cita Larga (> 40 palabras)",
+              "descripcion": "Va en bloque aparte, **sin comillas** y con sangría.\nFreud (1915) afirma:\nEl sueño representa una realización de deseo... [texto largo]... por lo que es vital interpretarlo. (p. 23)",
+              "tono": "alerta"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "la-formula-de-referencia-apa",
+      "titulo": "La Fórmula de Referencia APA",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "El orden sagrado para la lista final de referencias (Bibliografía)."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "titulo": "Apellido, Inicial. (Año). Título en cursiva. Editorial.",
+          "texto": "García, G. (1967). Cien años de soledad. Sudamericana."
+        }
+      ]
+    }
+  ]
+}

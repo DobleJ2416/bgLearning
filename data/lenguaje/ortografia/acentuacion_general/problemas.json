@@ -1,0 +1,250 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "leng-ortografia-acentuacion-general",
+  "preguntas": [
+    {
+      "id": "leng-ortografia-acentuacion-general-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Regla de las Agudas",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál de las siguientes palabras debe llevar tilde obligatoriamente?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Reloj",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Pared",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Cancion",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Tambor",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Aguda terminada en N:**\nTodas son agudas (fuerza al final).\nLa regla dice: Tildar si termina en **N, S o Vocal**.",
+        "pasos": [
+          "Reloj (J) $\\to$ No.",
+          "Canción (N) $\\to$ **SÍ** (Can-ción)."
+        ]
+      }
+    },
+    {
+      "id": "leng-ortografia-acentuacion-general-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Regla de las Graves",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "La palabra 'Examen' no lleva tilde. ¿Por qué?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Porque es una palabra esdrújula.",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Porque es grave y termina en N.",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Porque es aguda y no termina en vocal.",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Porque las mayúsculas nunca se tildan.",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**La trampa clásica:**\nSe pronuncia E-**xa**-men (Grave).\nRegla de Graves: **NO** tildar si termina en N, S o Vocal.\nComo termina en **N**, se queda limpia. (Ojo: Su plural E-**xá**-me-nes sí lleva porque se vuelve esdrújula)."
+      }
+    },
+    {
+      "id": "leng-ortografia-acentuacion-general-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Esdrújulas",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Identifica la palabra esdrújula en la siguiente lista:",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Cráter",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Héroe",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Jardín",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Búho",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Antepenúltima sílaba:**\nSepara en sílabas: **Hé**-ro-e.\nLa fuerza está en la antepenúltima, por lo tanto es Esdrújula y **siempre** se tilda.\n(Cráter es grave, Jardín es aguda, Búho es grave con hiato)."
+      }
+    },
+    {
+      "id": "leng-ortografia-acentuacion-general-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Tilde Diacrítica (Concepto)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "La palabra 'Té' lleva tilde cuando se refiere a la bebida, pero 'Te' no la lleva cuando es pronombre. ¿Cómo se llama este tipo de acento?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Acento Prosódico",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Acento Diacrítico",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Acento Enfático",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Acento Rítmico",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Diferenciador:**\nLa **Tilde Diacrítica** sirve para distinguir palabras que se escriben igual pero tienen significados o funciones gramaticales diferentes (El/Él, Tu/Tú, Si/Sí)."
+      }
+    },
+    {
+      "id": "leng-ortografia-acentuacion-general-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Hiato (Romper el diptongo)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Por qué la palabra 'María' lleva tilde si es grave y termina en vocal?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Es una excepción a la regla por ser nombre propio.",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Porque es una palabra esdrújula.",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Para romper el diptongo (Hiato Acentual).",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Está mal escrita, no debería llevar tilde.",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "**La fuerza del débil:**\nNormalmente ia formaría una sola sílaba (diptongo).\nPero como cargamos la voz en la vocal débil (í), necesitamos ponerle tilde para **separarla** de la fuerte (a). Esto crea un **Hiato**: Ma-r**í**-a."
+      }
+    }
+  ]
+}

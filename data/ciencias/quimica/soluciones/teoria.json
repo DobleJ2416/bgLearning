@@ -1,0 +1,230 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "cien-quimica-soluciones",
+    "materia": "Ciencias Experimentales",
+    "bloque": "Química",
+    "tema": "Concentración y Acidez",
+    "niveles": [
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": []
+  },
+  "secciones": [
+    {
+      "id": "componentes-de-una-solucion",
+      "titulo": "Componentes de una Solución",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Una mezcla homogénea tiene dos partes. El que disuelve y el que es disuelto."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Solvente",
+              "descripcion": "El que está en mayor cantidad (ej: Agua).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Soluto",
+              "descripcion": "El que está en menor cantidad (ej: Sal, Azúcar).",
+              "tono": "principal"
+            }
+          ]
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "Nota: El agua es el 'Solvente Universal'."
+        }
+      ]
+    },
+    {
+      "id": "concentracion-molaridad-m",
+      "titulo": "Concentración: Molaridad ($M$)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La unidad química por excelencia. Mide qué tan 'fuerte' está una solución."
+        },
+        {
+          "tipo": "formula",
+          "latex": "M = \\frac{n}{V}",
+          "tono": "principal"
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "$n$",
+              "descripcion": "Moles de soluto.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "$V$",
+              "descripcion": "Litros de solución (¡SIEMPRE en Litros!).",
+              "tono": "principal"
+            }
+          ]
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "**Ejemplo:**\nSi disuelves 2 moles de sal en 1 Litro de agua, tienes una solución $2 M$ (2 Molar)."
+        }
+      ]
+    },
+    {
+      "id": "teorias-acido-base",
+      "titulo": "Teorías Ácido-Base",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "¿Qué define si algo es un ácido? Hay dos definiciones que debes conocer."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Arrhenius (Clásica)",
+              "descripcion": "• Ácido: Libera $H^+$ en agua.\n• Base: Libera $OH^-$ en agua.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Brønsted-Lowry (Moderna)",
+              "descripcion": "• Ácido: **Dona** protones ($H^+$).\n• Base: **Acepta** protones.\n• (Explica por qué el Amoniaco $NH_3$ es base sin tener OH).",
+              "tono": "definicion"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "la-escala-de-ph",
+      "titulo": "La Escala de pH",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Mide la concentración de iones Hidrógeno ($H^+$). Va del 0 al 14."
+        },
+        {
+          "tipo": "formula",
+          "latex": "pH = -\\log[H^+]",
+          "tono": "principal"
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "0-6.9 (Ácido)",
+              "descripcion": "Limón, Vinagre, Ácido estomacal.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "7 (Neutro)",
+              "descripcion": "Agua pura.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "7.1-14 (Base/Alcalino)",
+              "descripcion": "Jabón, Cloro, Leche de Magnesia.",
+              "tono": "principal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "relacion-ph-y-poh",
+      "titulo": "Relación pH y pOH",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "A veces te dan los datos de la Base (OH) y te piden el pH. Usamos esta suma mágica."
+        },
+        {
+          "tipo": "formula",
+          "latex": "pH + pOH = 14",
+          "tono": "principal"
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "Si sabes que el pOH es 3, entonces el pH es:\n$14 - 3 = 11$\n(Es una base fuerte)."
+        }
+      ]
+    },
+    {
+      "id": "neutralizacion",
+      "titulo": "Neutralización",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "El resultado de mezclar a los enemigos naturales."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "titulo": "**Ácido + Base** $\\to$ **Sal + Agua**",
+          "texto": "Ejemplo clásico:\n$HCl + NaOH \\to NaCl + H_2O$\nEl $H^+$ del ácido y el $OH^-$ de la base se unen para formar agua, cancelando sus propiedades peligrosas."
+        }
+      ]
+    }
+  ]
+}

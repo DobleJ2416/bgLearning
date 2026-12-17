@@ -1,0 +1,198 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "leng-comunicacion-circuito-habla",
+    "materia": "Lenguaje y Comunicación",
+    "bloque": "Comunicación",
+    "tema": "El Circuito del Habla",
+    "niveles": [
+      "secundaria",
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": []
+  },
+  "secciones": [
+    {
+      "id": "definicion-del-proceso-comunicativo",
+      "titulo": "Definición del Proceso Comunicativo",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La comunicación no es un acto solitario. Es un proceso dinámico de transmisión de información entre dos o más participantes."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "titulo": "El Ciclo Básico",
+          "texto": "Emisor 🗣️\n➡\nMensaje ✉️\n➡\nReceptor 👂\nPara que el ciclo se cierre, debe haber **Retroalimentación** (Respuesta)."
+        }
+      ]
+    },
+    {
+      "id": "los-protagonistas-emisor-y-receptor",
+      "titulo": "Los Protagonistas (Emisor y Receptor)",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "¿Quién inicia y quién termina? La clave está en la codificación."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Emisor (Codificador)",
+              "descripcion": "Es quien **tiene la intención** de comunicar. Su trabajo mental es **Codificar**: transformar sus ideas abstractas en un código específico (palabras, gestos).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Receptor (Decodificador)",
+              "descripcion": "Es quien recibe el mensaje. Su trabajo mental es **Decodificar**: traducir los signos recibidos para interpretar la idea original del emisor.",
+              "tono": "exito"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "el-como-y-el-por-donde-codigo-y-canal",
+      "titulo": "El 'Cómo' y el 'Por dónde' (Código y Canal)",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Dos elementos que suelen confundirse, pero son muy distintos."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Elemento",
+            "Definición",
+            "Ejemplos"
+          ],
+          "filas": [
+            [
+              "Código",
+              "Sistema de **signos y reglas** que se usa para armar el mensaje.",
+              "Idioma Español, Clave Morse, Lenguaje de Señas, Sistema Binario."
+            ],
+            [
+              "Canal",
+              "El **medio físico** por donde viaja el mensaje.",
+              "Ondas sonoras (Aire), Papel (Carta), Cable de fibra óptica (Internet)."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "contexto-y-referente",
+      "titulo": "Contexto y Referente",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Nada ocurre en el vacío. La situación define el significado."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Contexto Situacional",
+              "descripcion": "Es el conjunto de circunstancias (lugar, tiempo, cultura) que rodean al acto.\nEjemplo: Gritar \"¡Fuego!\" en un incendio (aviso) vs. gritarlo en un campo de tiro (orden de disparar).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Referente",
+              "descripcion": "Es la **realidad** o el objeto al que alude el mensaje.\nSi digo \"La silla es roja\", el referente es el objeto físico donde te sientas.",
+              "tono": "alerta"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ruido-y-barreras-de-comunicacion",
+      "titulo": "Ruido y Barreras de Comunicación",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Cualquier interferencia que distorsione el mensaje. Se clasifica según su origen."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Ruido Físico",
+              "descripcion": "Fallas en el medio ambiente o el canal.\nEj: 🚧 Obras ruidosas 📵 Sin señal",
+              "tono": "alerta"
+            },
+            {
+              "titulo": "Ruido Semántico",
+              "descripcion": "Problemas con el significado o el código (idioma).\nEj: 🈚 Idioma desconocido 🤷 Tecnicismos",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Ruido Psicológico",
+              "descripcion": "Estado mental o emocional del emisor/receptor.\nEj: 😴 Distracción 😠 Prejuicios",
+              "tono": "definicion"
+            },
+            {
+              "titulo": "Ruido Fisiológico",
+              "descripcion": "Defectos corporales o enfermedades de los sentidos.\nEj: 👂 Sordera 🤕 Migraña",
+              "tono": "exito"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

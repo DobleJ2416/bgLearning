@@ -1,0 +1,110 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "leng-semantica-denotacion-connotacion",
+    "materia": "Lenguaje y Comunicación",
+    "bloque": "Semántica",
+    "tema": "Denotación y Connotación",
+    "niveles": [
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": []
+  },
+  "secciones": [
+    {
+      "id": "denotacion-la-realidad",
+      "titulo": "Denotación (La Realidad)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Es el significado **objetivo** y universal. Es lo que encuentras en el diccionario. No depende de sentimientos ni interpretaciones."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "📖\nD de Diccionario\nSignificado literal.\n\"El sol es una estrella.\""
+        }
+      ]
+    },
+    {
+      "id": "connotacion-la-interpretacion",
+      "titulo": "Connotación (La Interpretación)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Es el significado **subjetivo** o figurado. Depende de la cultura, el contexto o la intención del hablante."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "🎨\nC de Contexto\nSignificado emocional.\n\"Eres un sol (eres buena persona).\""
+        }
+      ]
+    },
+    {
+      "id": "tabla-comparativa-mismo-termino-distinto-s",
+      "titulo": "Tabla Comparativa: Mismo Término, Distinto Sentido",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Mira cómo una misma palabra cambia radicalmente según si la usas denotativa o connotativamente."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Palabra",
+            "Denotación (Literal)",
+            "Connotación (Figurado)"
+          ],
+          "filas": [
+            [
+              "Zorro 🦊",
+              "Mamífero carnívoro de la familia de los cánidos.",
+              "Persona astuta, taimada o tramposa. \"¡Qué zorro eres!\""
+            ],
+            [
+              "Mano 🤚",
+              "Parte del cuerpo humano unida al antebrazo.",
+              "Ayuda o castigo. \"Dame una mano\" (Ayuda) \"Mano dura\" (Severidad)"
+            ],
+            [
+              "Invierno ❄️",
+              "Estación fría del año.",
+              "Tristeza, soledad, vejez. \"El invierno de su vida.\""
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

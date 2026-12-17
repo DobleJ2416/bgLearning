@@ -1,0 +1,169 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "mate-calculo-dife-derivada-def",
+    "materia": "Matemáticas",
+    "bloque": "Cálculo Diferencial",
+    "tema": "La Derivada (Definición)",
+    "niveles": [
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": [
+      "derivada",
+      "tangente",
+      "limite",
+      "pendiente",
+      "lagrange",
+      "leibniz"
+    ]
+  },
+  "secciones": [
+    {
+      "id": "interpretacion-geometrica",
+      "titulo": "Interpretación Geométrica",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La derivada es, simple y sencillamente, la **PENDIENTE** de la recta tangente (la rampa) en un punto exacto de la curva. Nos dice qué tan rápido está cambiando la función en ese microsegundo."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Punto clave",
+              "descripcion": "📈\n$f' > 0$\nPendiente Positiva.\nSube la montaña.",
+              "tono": "exito"
+            },
+            {
+              "titulo": "Punto clave",
+              "descripcion": "📉\n$f' < 0$\nPendiente Negativa.\nBaja la montaña.",
+              "tono": "alerta"
+            },
+            {
+              "titulo": "Punto clave",
+              "descripcion": "➖\n$f' = 0$\nPendiente Cero.\nPico o valle plano.",
+              "tono": "principal"
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "Si vas en un auto, la función normal sería el odómetro (distancia recorrida), y la derivada sería el velocímetro (tu velocidad en ese instante exacto)."
+      ]
+    },
+    {
+      "id": "de-promedio-a-instantaneo-la-definicion",
+      "titulo": "De Promedio a Instantáneo (La Definición)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Para calcularla, tomamos la fórmula clásica de la pendiente entre dos puntos separados por una distancia $h$, y usamos la magia de los límites para obligar a que esa distancia desaparezca ($h \\to 0$)."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "1. Secante (Promedio)",
+              "descripcion": "La distancia $h$ es visible.\n$m = \\frac{f(x+h) - f(x)}{h}$",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Punto clave",
+              "descripcion": "➡️",
+              "tono": "principal"
+            },
+            {
+              "titulo": "2. Tangente (Derivada)",
+              "descripcion": "Aplicamos el límite $h \\to 0$.\n$f'(x) = \\lim_{h \\to 0} \\frac{f(x+h) - f(x)}{h}$",
+              "tono": "principal"
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "Esta es la **Definición Formal de la Derivada**. Antes de aprender las reglas rápidas, los matemáticos tenían que resolver este límite gigante para cada función."
+      ]
+    },
+    {
+      "id": "ejemplo-real-derivar-f-x-x-2",
+      "titulo": "Ejemplo Real: Derivar $f(x) = x^2$",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Veamos cómo funciona la máquina de límites paso a paso para encontrar la derivada de la parábola más famosa:"
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "Objetivo: $f(x) = x^2$\n1. Sustituimos en la definición:\n$f'(x) = \\lim_{h \\to 0} \\frac{\\mathbf{(x+h)^2} - x^2}{h}$\n2. Desarrollamos el binomio al cuadrado:\n$= \\lim_{h \\to 0} \\frac{x^2 + 2xh + h^2 - x^2}{h}$\n3. Cancelamos $x^2$ y factorizamos la $h$:\n$= \\lim_{h \\to 0} \\frac{h(2x + h)}{h}$\n4. Eliminamos la fracción y evaluamos $h=0$:\n$f'(x) = \\mathbf{2x}$"
+        }
+      ],
+      "puntosClave": [
+        "¡Magia! Ese $2x$ es una nueva función que sirve para calcular la pendiente de $x^2$ en cualquier lugar que se te antoje."
+      ]
+    },
+    {
+      "id": "notacion-los-apodos",
+      "titulo": "Notación (Los 'Apodos')",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Dependiendo del libro, profesor o universidad, verás a la derivada disfrazada de diferentes formas. ¡Todas significan exactamente lo mismo!"
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Joseph-Louis Lagrange",
+              "descripcion": "$y' \\quad \\text{o} \\quad f'(x)$\nUsa una **comilla** (prima). Es la más rápida y común para escribir a mano.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Gottfried Leibniz",
+              "descripcion": "$\\frac{dy}{dx} \\quad \\text{o} \\quad \\frac{d}{dx}f(x)$\nUsa **fracciones** (diferenciales). Te recuerda que es una división. Muy útil en física.",
+              "tono": "principal"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

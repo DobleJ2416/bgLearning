@@ -1,0 +1,194 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "arte-plasticas-teoria-color",
+  "preguntas": [
+    {
+      "id": "arte-plasticas-teoria-color-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Colores Primarios",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "En la teoría del color tradicional (RYB) utilizada en pintura, ¿cuáles son los tres colores **Primarios** que no pueden obtenerse mediante mezcla?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Verde, Naranja y Violeta",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Cian, Magenta y Amarillo",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Rojo, Amarillo y Azul",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Blanco, Negro y Gris",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "🔴 Pista: La base de todo\nEl **Rojo, Amarillo y Azul** son los padres de todos los demás colores en la mezcla de pigmentos. Si los tienes, puedes crear (casi) cualquier otro color."
+      }
+    },
+    {
+      "id": "arte-plasticas-teoria-color-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Colores Secundarios",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué color secundario se obtiene al mezclar cantidades iguales de **Azul** y **Amarillo**?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Naranja",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Verde",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Violeta",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Café",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "🟢 Pista: Vegetación\nLa unión del color del sol (Amarillo) y el color del mar (Azul) crea el **Verde**. Es uno de los tres colores secundarios junto con el Naranja y el Violeta."
+      }
+    },
+    {
+      "id": "arte-plasticas-teoria-color-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Temperatura del Color",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál de los siguientes grupos de colores se clasifica como **Cálidos**, generando sensación de cercanía, energía y calor?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Azul, Verde y Violeta",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Negro, Blanco y Gris",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Rojo, Naranja y Amarillo",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Rosa, Celeste y Lima",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "🔥 Pista: Fuego\nLos colores **Cálidos** recuerdan al fuego y al atardecer. Son estimulantes y captan la atención rápidamente (por eso las señales de peligro son rojas o amarillas)."
+      }
+    },
+    {
+      "id": "arte-plasticas-teoria-color-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Colores Complementarios",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué nombre reciben los pares de colores que se encuentran opuestos en el círculo cromático y que, al colocarse juntos, generan el máximo contraste visual (ej. Rojo y Verde)?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Colores Análogos",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Colores Complementarios",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Colores Terciarios",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Colores Monocromáticos",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "☯️ Pista: Opuestos que se atraen\nLos **Complementarios** se \"completan\" entre sí. El ojo humano descansa cuando ve ambos juntos. Son usados en publicidad para resaltar productos."
+      }
+    }
+  ]
+}

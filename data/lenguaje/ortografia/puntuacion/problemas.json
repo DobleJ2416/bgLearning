@@ -1,0 +1,240 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "leng-ortografia-puntuacion",
+  "preguntas": [
+    {
+      "id": "leng-ortografia-puntuacion-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Coma Vocativa",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál oración está correctamente puntuada?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Hola Juan cómo estás.",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Hola, Juan, cómo estás.",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Hola Juan, cómo estás.",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Hola, Juan cómo estás.",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**El Vocativo se encierra:**\nCuando llamas a alguien por su nombre (Juan), debes aislarlo con comas del resto de la frase.\nLo correcto es: \"Hola**,** Juan**,** cómo estás\".\nSi estuviera al final: \"¿Cómo estás**,** Juan?\"."
+      }
+    },
+    {
+      "id": "leng-ortografia-puntuacion-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Coma Criminal",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Identifica el error en la frase: 'Los alumnos que estudiaron toda la noche, aprobaron el examen'.",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Falta un punto final.",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Sobra la coma después de 'noche'.",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Falta una coma después de 'alumnos'.",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "No hay ningún error.",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Jamás separes al Sujeto del Verbo:**\nEl sujeto es todo el bloque: \"Los alumnos que estudiaron toda la noche\".\nEl verbo es \"aprobaron\".\nPoner una coma entre ellos es un **error grave** (Coma Criminal), aunque hagas una pausa al hablar."
+      }
+    },
+    {
+      "id": "leng-ortografia-puntuacion-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Cambio de Significado",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si quieres salvar a alguien, ¿qué frase debes escribir?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "No tenga piedad.",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "No, tenga piedad.",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**El poder de la coma:**\nLa coma después del 'No' cambia la negación al verbo anterior y convierte la frase en una súplica.",
+        "pasos": [
+          "\"No tenga piedad\" = Mátelo (Niega la piedad).",
+          "\"No, tenga piedad\" = **Detente**, por favor ten piedad."
+        ]
+      }
+    },
+    {
+      "id": "leng-ortografia-puntuacion-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Uso del Punto y Coma",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "En la enumeración: 'Juan trajo pan, María vino y Pedro postre', ¿dónde sería ideal usar punto y coma si agregamos detalles?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Juan trajo pan; María, vino; y Pedro, postre.",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Juan, trajo pan; María, vino; y Pedro, postre.",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Juan trajo pan, María vino; y Pedro postre.",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "No es necesario el punto y coma.",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Listas con comas internas:**\nComo ya usamos comas para omitir el verbo (María, vino), necesitamos un separador más fuerte para distinguir a las personas.\nEl **punto y coma (;)** separa los bloques grandes: \"Juan trajo pan**;** María, vino...\""
+      }
+    },
+    {
+      "id": "leng-ortografia-puntuacion-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Dos Puntos",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿En qué caso están MAL usados los dos puntos?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Querido papá: Te escribo para...",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Dijo entonces: \"Vámonos\".",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Mis colores favoritos son: rojo y azul.",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Compré: pan, leche y huevos.",
+          "esFormula": false
+        }
+      ],
+      "correcta": "d",
+      "pista": null,
+      "explicacion": {
+        "texto": "**No cortes la frase:**\nNo se ponen dos puntos entre el verbo y sus objetos directos si no hay una palabra anticipadora.\nIncorrecto: \"Compré: pan...\" ❌\nCorrecto: \"Compré **dos cosas**: pan y leche\" ✅ o simplemente \"Compré pan y leche\"."
+      }
+    }
+  ]
+}

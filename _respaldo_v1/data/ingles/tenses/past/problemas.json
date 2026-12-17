@@ -1,0 +1,44 @@
+[
+  {
+    "id": "ing-past-01",
+    "nivel": "básico",
+    "tema": "Regular Verbs",
+    "pregunta": "Yesterday, I ______ football with my friends.",
+    "opciones": [
+      "play",
+      "played",
+      "plaied",
+      "playing"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #27AE60; padding-left:10px; background:rgba(46, 204, 113, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#27AE60; font-weight:bold; margin-bottom:5px;'>⚽ Pista: Ayer</div><div style='font-size:0.9em;'>La palabra 'Yesterday' indica pasado. 'Play' es un verbo regular, así que solo agregamos <b>-ed</b>.</div></div></div>"
+  },
+  {
+    "id": "ing-past-02",
+    "nivel": "intermedio",
+    "tema": "Irregular Verbs",
+    "pregunta": "She ______ to Paris last year. (Verb: Go)",
+    "opciones": [
+      "goed",
+      "gone",
+      "went",
+      "going"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #E74C3C; padding-left:10px; background:rgba(231, 76, 60, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#C0392B; font-weight:bold; margin-bottom:5px;'>✈️ Pista: Irregular</div><div style='font-size:0.9em;'>El verbo 'Go' es irregular. Su pasado no es 'goed', es <b>Went</b>. ('Gone' es participio, se usa con Have).</div></div></div>"
+  },
+  {
+    "id": "ing-past-03",
+    "nivel": "avanzado",
+    "tema": "Negative Past",
+    "pregunta": "I ______ the answer.",
+    "opciones": [
+      "didn't knew",
+      "don't knew",
+      "didn't know",
+      "not know"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #8E44AD; padding-left:10px; background:rgba(142, 68, 173, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#8E44AD; font-weight:bold; margin-bottom:5px;'>🧠 Pista: Did + Base</div><div style='font-size:0.9em;'>Al usar el auxiliar negativo de pasado <b>didn't</b>, el verbo principal debe ir en su forma simple. Por eso es 'didn't know', no 'didn't knew'.</div></div></div>"
+  }
+]

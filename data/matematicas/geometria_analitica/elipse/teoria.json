@@ -1,0 +1,230 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "mate-geometria-an-elipse",
+    "materia": "Matemáticas",
+    "bloque": "Geom. Analítica",
+    "tema": "La Elipse (Visual Pro)",
+    "niveles": [
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": [
+      "eje-mayor",
+      "focos",
+      "ecuacion-canonica",
+      "excentricidad",
+      "conversiones"
+    ]
+  },
+  "secciones": [
+    {
+      "id": "definicion-y-elementos-base",
+      "titulo": "Definición y Elementos Base",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Es como un círculo aplastado. Su magia es que, si sumas la distancia desde cualquier punto del borde hacia los dos Focos, el resultado **siempre es el mismo**."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El Pitágoras Modificado\n$\\mathbf{a}^2 = \\mathbf{b}^2 + \\mathbf{c}^2$\n¡Ojo! Aquí la letra **a** es la hipotenusa (es el lado más grande)."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Eje Mayor (a)",
+              "descripcion": "El largo (El Jefe).\nLargo Total = $2a$",
+              "tono": "exito"
+            },
+            {
+              "titulo": "Eje Menor (b)",
+              "descripcion": "El ancho.\nAncho Total = $2b$",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Focal (c)",
+              "descripcion": "Dist. al Foco.\nFoco a Foco = $2c$",
+              "tono": "principal"
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "En la elipse, la letra $\\mathbf{a}$ **SIEMPRE** es el número más grande de los tres.",
+        "Si conoces dos letras, usas ese Pitágoras modificado para encontrar la tercera."
+      ]
+    },
+    {
+      "id": "ecuacion-ordinaria-canonica",
+      "titulo": "Ecuación Ordinaria (Canónica)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Siempre está igualada a 1. El truco maestro para graficar es buscar dónde está escondido el número **MAYOR** ($a^2$), porque él decide la dirección."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Apertura",
+            "¿Dónde está el Mayor?",
+            "Ecuación Ordinaria"
+          ],
+          "filas": [
+            [
+              "**Horizontal ↔️**",
+              "Debajo de las $\\mathbf{X}$",
+              "$\\frac{(x-h)^2}{\\mathbf{a^2}} + \\frac{(y-k)^2}{b^2} = 1$"
+            ],
+            [
+              "**Vertical ↕️**",
+              "Debajo de las $\\mathbf{Y}$",
+              "$\\frac{(x-h)^2}{b^2} + \\frac{(y-k)^2}{\\mathbf{a^2}} = 1$"
+            ]
+          ]
+        }
+      ],
+      "puntosClave": [
+        "Ejemplo: Si ves denominadores de 25 y 9... el 25 es $a^2$. Si el 25 está debajo de la $x$, la elipse es horizontal.",
+        "El Centro $(h, k)$ se esconde junto a la $x$ y la $y$ en los numeradores, con los signos contrarios."
+      ]
+    },
+    {
+      "id": "excentricidad-e",
+      "titulo": "Excentricidad (e)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Es el índice de 'aplastamiento'. Es una competencia directa entre la distancia al Foco ($c$) y el Eje Mayor ($a$):"
+        },
+        {
+          "tipo": "formula",
+          "latex": "e = \\frac{\\mathbf{c}}{\\mathbf{a}}",
+          "tono": "principal"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "e ≈ 0\nGordita (Círculo)\n\n0.5\nElipse Normal\n\ne ≈ 1\nAplastasdísima"
+        }
+      ],
+      "puntosClave": [
+        "En la elipse, la excentricidad **SIEMPRE** es menor que 1 ($0 < e < 1$).",
+        "Si la excentricidad fuera exactamente 0, los focos chocarían en el centro y se convertiría en un Círculo perfecto."
+      ]
+    },
+    {
+      "id": "la-ecuacion-general",
+      "titulo": "La Ecuación General",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Cuando eliminas las fracciones e igualas a cero. ¿Cómo sabes que es una elipse y no una circunferencia?"
+        },
+        {
+          "tipo": "formula",
+          "latex": "\\mathbf{A}x^2 + \\mathbf{C}y^2 + Dx + Ey + F = 0",
+          "tono": "principal"
+        },
+        {
+          "tipo": "formula",
+          "latex": "\\mathbf{A \\neq C}",
+          "tono": "principal",
+          "etiqueta": "La Clave de Oro",
+          "nota": "Tanto como tienen que estar presentes y con el **MISMO SIGNO** (usualmente positivos), pero los números que las acompañan deben ser **DIFERENTES**."
+        }
+      ],
+      "puntosClave": [
+        "Ejemplo: $\\mathbf{4}x^2 + \\mathbf{9}y^2 - 16x + 18y - 11 = 0$. Como 4 y 9 son diferentes pero ambos positivos, es una Elipse."
+      ]
+    },
+    {
+      "id": "conversiones-doble-cuadrado",
+      "titulo": "Conversiones (Doble Cuadrado)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "En la elipse debes agrupar, sacar factor común y 'completar el cuadrado' DOS veces. Al final, el objetivo es dividir para igualar a 1."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "A Ordinaria (Dividir al 1)",
+            "A General (Multiplicar)"
+          ],
+          "filas": [
+            [
+              "1. Tienes la General: $4x^2+9y^2-16x+18y-11=0$",
+              "1. Tienes la Ordinaria: $\\frac{(x-2)^2}{9} + \\frac{(y+1)^2}{4} = 1$"
+            ],
+            [
+              "2. Agrupa y saca factor común: $4(x^2-4x) + 9(y^2+2y) = 11$",
+              "2. Multiplica por el MCM (36): $4(x-2)^2 + 9(y+1)^2 = 36$"
+            ],
+            [
+              "3. Completa y balancea (¡Ojo al factor!): $4(x^2-4x\\mathbf{+4}) + 9(y^2+2y\\mathbf{+1}) = 11\\mathbf{+16+9}$",
+              "3. Desarrolla los binomios: $4(x^2-4x+4) + 9(y^2+2y+1) = 36$"
+            ],
+            [
+              "4. Factoriza: $4(x-2)^2 + 9(y+1)^2 = 36$",
+              "4. Multiplica y acomoda letras: $4x^2-16x+16 + 9y^2+18y+9 = 36$"
+            ],
+            [
+              "5. Divide TODO entre 36 para igualar a 1: $\\frac{(x-2)^2}{9} + \\frac{(y+1)^2}{4} = 1$",
+              "5. Iguala a cero y simplifica números: $4x^2+9y^2-16x+18y-11=0$"
+            ]
+          ]
+        }
+      ],
+      "puntosClave": [
+        "**Trampa mortal en el Paso 3:** Al agregar el +4 dentro del paréntesis de las X, en realidad estás sumando $4 \\times 4 = 16$. Por eso sumas 16 del otro lado.",
+        "Para ir de Ordinaria a General, el Mínimo Común Múltiplo suele ser la multiplicación de los dos denominadores (ej. $9 \\times 4 = 36$)."
+      ]
+    }
+  ]
+}

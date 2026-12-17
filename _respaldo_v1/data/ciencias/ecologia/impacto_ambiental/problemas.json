@@ -1,0 +1,72 @@
+[
+  {
+    "id": "eco-sus-01",
+    "nivel": "básico",
+    "tema": "Recursos Naturales",
+    "pregunta": "¿Cuál de los siguientes es un ejemplo de recurso NO renovable (que existe en cantidad limitada y no se regenera a escala humana)?",
+    "opciones": [
+      "Energía Solar",
+      "Viento (Eólica)",
+      "Petróleo",
+      "Madera (Biomasa)"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-theory'><b style='color:#E74C3C;'>Millones de años:</b><br>El sol y el viento son inagotables. Los árboles vuelven a crecer.<br>El <b>Petróleo</b> tardó millones de años en formarse bajo tierra; una vez que lo quemamos, desaparece para siempre.</div>"
+  },
+  {
+    "id": "eco-sus-02",
+    "nivel": "básico",
+    "tema": "Desarrollo Sustentable",
+    "pregunta": "Según el Informe Brundtland, el Desarrollo Sustentable busca satisfacer las necesidades del presente...",
+    "opciones": [
+      "...sin importar el costo económico.",
+      "...sin comprometer la capacidad de las futuras generaciones para satisfacer las suyas.",
+      "...explotando al máximo los recursos actuales.",
+      "...prohibiendo todo tipo de industria."
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-practice'><b style='color:#27AE60;'>La Regla de Oro:</b><br>No se trata de no usar nada (conservacionismo extremo) ni de gastarlo todo (explotación).<br>Es el <b>equilibrio</b>: úsalo hoy, pero deja suficiente para que tus nietos también puedan vivir.</div>"
+  },
+  {
+    "id": "eco-sus-03",
+    "nivel": "intermedio",
+    "tema": "Cambio Climático",
+    "pregunta": "El Efecto Invernadero es un fenómeno natural que mantiene la Tierra caliente. ¿Cuál es el problema actual que causa el Calentamiento Global?",
+    "opciones": [
+      "Que el sol está brillando más fuerte",
+      "Que la capa de ozono se rompió",
+      "El exceso de gases ($CO_2$) por quema de combustibles fósiles, que retiene demasiado calor",
+      "Que los volcanes están inactivos"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-theory'><b style='color:#C0392B;'>Demasiada cobija:</b><br>El efecto invernadero es como una cobija necesaria.<br>El problema es que al quemar gasolina/carbón, le ponemos <b>tres cobijas extra</b> a la Tierra ($CO_2$), y empieza a sudar (derretimiento de polos).</div>"
+  },
+  {
+    "id": "eco-sus-04",
+    "nivel": "intermedio",
+    "tema": "Pérdida de Biodiversidad (HIPPO)",
+    "pregunta": "¿Por qué las Especies Invasoras (como las ratas en una isla virgen) son tan destructivas para la biodiversidad local?",
+    "opciones": [
+      "Porque traen enfermedades contagiosas",
+      "Porque no tienen depredadores naturales y se comen a las especies nativas sin control",
+      "Porque contaminan el agua",
+      "Porque se comen las plantas venenosas"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-practice'><b style='color:#8E44AD;'>Competencia Desleal:</b><br>Las especies locales no saben defenderse del invasor.<br>Además, como nadie se come al invasor, este se reproduce explosivamente y acapara todo el alimento.</div>"
+  },
+  {
+    "id": "eco-sus-05",
+    "nivel": "avanzado",
+    "tema": "Impacto Ambiental",
+    "pregunta": "La Fragmentación del Hábitat (ej. construir una autopista en medio de un bosque) afecta a las especies principalmente porque:",
+    "opciones": [
+      "Aumenta el ruido y las asusta",
+      "Divide a las poblaciones, impidiendo que busquen pareja y comida, causando endogamia",
+      "Atrae a más turistas",
+      "Mejora el transporte de los animales"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><b style='color:#E67E22;'>Islas de tierra:</b><br>Aunque queden árboles, si el bosque está cortado en pedazos, los animales quedan aislados.<br>Si no pueden cruzar para buscar pareja genética distinta, la población se debilita y extingue.</div>"
+  }
+]

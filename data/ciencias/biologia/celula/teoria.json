@@ -1,0 +1,238 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "cien-biologia-celula",
+    "materia": "Ciencias Experimentales",
+    "bloque": "Biología",
+    "tema": "Estructura y Función Celular",
+    "niveles": [
+      "secundaria",
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": []
+  },
+  "secciones": [
+    {
+      "id": "teoria-celular",
+      "titulo": "Teoría Celular",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Es la base de la biología. Fue propuesta por Schleiden y Schwann, y rematada por Virchow."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Anatómico",
+              "descripcion": "• Todos los seres vivos están formados por una o más células.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Fisiológico",
+              "descripcion": "• En la célula ocurren todas las reacciones metabólicas.",
+              "tono": "definicion"
+            },
+            {
+              "titulo": "Origen",
+              "descripcion": "• Toda célula proviene de otra célula preexistente (Omnis cellula e cellula).",
+              "tono": "principal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "procariota-vs-eucariota",
+      "titulo": "Procariota vs Eucariota",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La división más importante de la vida. ¿Tiene núcleo o no?"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "🦠 Procariota (Antes del núcleo)",
+            "🧬 Eucariota (Verdadero núcleo)"
+          ],
+          "filas": [
+            [
+              "🚫 **SIN Núcleo** (ADN disperso en citoplasma)",
+              "✅ **CON Núcleo** (ADN protegido por membrana)"
+            ],
+            [
+              "❌ Sin organelos membranosos",
+              "✅ Con organelos complejos (Mitocondrias, etc.)"
+            ],
+            [
+              "Pequeñas y Simples (Bacterias, Arqueas)",
+              "Grandes y Complejas (Animales, Plantas, Hongos)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "celula-animal-vs-vegetal",
+      "titulo": "Célula Animal vs Vegetal",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Ambas son Eucariotas, pero las plantas tienen 'extras' para sobrevivir sin moverse."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Estructura",
+            "🦁 Animal",
+            "🌵 Vegetal"
+          ],
+          "filas": [
+            [
+              "Pared Celular",
+              "❌ No (Solo membrana)",
+              "✅ Sí (De Celulosa)"
+            ],
+            [
+              "Cloroplastos",
+              "❌ No",
+              "✅ Sí (Fotosíntesis)"
+            ],
+            [
+              "Vacuola",
+              "Pequeñas",
+              "🔵 GIGANTE (Agua y soporte)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "organelos-clave-la-fabrica",
+      "titulo": "Organelos Clave (La Fábrica)",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Cada parte de la célula cumple una función vital."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Núcleo",
+              "descripcion": "El Director. Contiene el ADN (instrucciones).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Mitocondria",
+              "descripcion": "Planta de Energía. Realiza la respiración celular (genera ATP).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Ribosoma",
+              "descripcion": "Obreros. Fabrican proteínas.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Lisosoma",
+              "descripcion": "Basureros. Digieren desechos y reciclan.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Aparato de Golgi",
+              "descripcion": "Paquetería. Empaqueta y distribuye proteínas.",
+              "tono": "principal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transporte-celular",
+      "titulo": "Transporte Celular",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "¿Cómo entran y salen cosas de la célula?"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Característica",
+            "🍃 Pasivo",
+            "⚡ Activo"
+          ],
+          "filas": [
+            [
+              "Energía (ATP)",
+              "🚫 NO Gasta",
+              "✅ SÍ Gasta"
+            ],
+            [
+              "Dirección",
+              "A favor del gradiente (De donde hay más a menos)",
+              "En contra del gradiente (De donde hay menos a más)"
+            ],
+            [
+              "Ejemplos",
+              "Difusión, Ósmosis",
+              "Bomba Sodio-Potasio"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

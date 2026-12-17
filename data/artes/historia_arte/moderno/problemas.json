@@ -1,0 +1,198 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "arte-historia-art-moderno",
+  "preguntas": [
+    {
+      "id": "arte-historia-art-moderno-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Objetivo del Muralismo",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál fue el propósito principal del movimiento Muralista Mexicano iniciado en la década de 1920 por José Vasconcelos?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Decorar las casas de la clase alta.",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Vender cuadros en Europa.",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Educar al pueblo (que en su mayoría era analfabeta) sobre la historia nacional a través de imágenes en edificios públicos.",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Promover la religión católica.",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "🇲🇽 Pista: Libros abiertos en la pared\nEl **Muralismo** nació con una función social y didáctica. Al terminar la Revolución, se necesitaba unificar al país y enseñar la historia a quienes no sabían leer."
+      }
+    },
+    {
+      "id": "arte-historia-art-moderno-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Vanguardias (Surrealismo)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué vanguardia artística del siglo XX, representada por Salvador Dalí, buscaba plasmar el mundo de los sueños, el inconsciente y lo irracional?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Cubismo",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Surrealismo",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Impresionismo",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Futurismo",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "🕰️ Pista: Sueños\nEl **Surrealismo** (inspirado por el psicoanálisis de Freud) exploraba lo que está \"por encima de la realidad\": los sueños y las alucinaciones."
+      }
+    },
+    {
+      "id": "arte-historia-art-moderno-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Diego Rivera",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál de \"Los Tres Grandes\" del muralismo se caracteriza por un estilo folclórico, colorido y por plasmar la vida indígena, las flores y la historia industrial de México?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "José Clemente Orozco",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Rufino Tamayo",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "David Alfaro Siqueiros",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Diego Rivera",
+          "esFormula": false
+        }
+      ],
+      "correcta": "d",
+      "pista": null,
+      "explicacion": {
+        "texto": "🌺 Pista: Catrinas y Alcatraces\n**Diego Rivera** es el más famoso por sus murales en Palacio Nacional y sus pinturas de vendedoras de flores. Su estilo idealizaba el pasado prehispánico y la revolución."
+      }
+    },
+    {
+      "id": "arte-historia-art-moderno-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Siqueiros",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué muralista se distinguió por su activismo político radical, el uso de materiales industriales (como piroxilina) y la creación de perspectivas dinámicas (poliangularidad)?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Diego Rivera",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "David Alfaro Siqueiros",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Frida Kahlo",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Gerardo Murillo (Dr. Atl)",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "🔥 Pista: Arte Moderno y Agresivo\n**Siqueiros** no solo pintaba, experimentaba. Creía que el arte debía ser revolucionario también en su técnica. Sus murales parecen moverse cuando caminas frente a ellos (como en el Polyforum Siqueiros)."
+      }
+    }
+  ]
+}

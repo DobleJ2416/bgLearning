@@ -1,0 +1,48 @@
+{
+  "meta": {
+    "uuid": "calc-optimizacion-001",
+    "bloque": "Cálculo Diferencial",
+    "tema": "Máximos, Mínimos y Optimización (Visual Pro)",
+    "video_info": {
+      "url": "https://youtu.be/dummy",
+      "id_youtube": "dummy",
+      "duracion": "18 min"
+    },
+    "tags": ["maximos", "minimos", "primera-derivada", "segunda-derivada", "optimizacion"]
+  },
+  "contenido": [
+    {
+      "id": "opt-01",
+      "orden": 1,
+      "tipo_visual": "html_custom",
+      "titulo": "1. Criterio de la Primera Derivada",
+      "texto": "Aquí usamos la primera derivada ($f'$) para rastrear cómo cambia la pendiente a medida que avanzamos por la curva. Piensa en el recorrido de una montaña rusa:",
+      "niveles": ["prepa", "uni"],
+      "contenido_html": "<div class='example-card is-theory' style='padding:15px;'><div style='display:flex; flex-direction:row; flex-wrap:nowrap; gap:15px; width:100%; align-items:stretch;'><div class='box-result' style='flex:1; border-color:var(--wrong); background:rgba(231, 76, 60, 0.05); text-align:center;'><div style='font-weight:900; color:var(--wrong); margin-bottom:5px;'>La Cima (MÁXIMO Local)</div><div style='font-family:monospace; font-size:1.3rem; margin-bottom:5px; font-weight:bold;'>$$\\mathbf{\\textcolor{#2ECC71}{+}} \\rightarrow \\mathbf{\\textcolor{#4A90E2}{0}} \\rightarrow \\mathbf{\\textcolor{#E74C3C}{-}}$$</div><div style='font-size:0.85rem; color:var(--text);'>La pendiente sube (verde), se aplana en la cima (azul) y luego baja (rojo).</div></div><div class='box-result' style='flex:1; border-color:var(--success); background:rgba(46, 204, 113, 0.05); text-align:center;'><div style='font-weight:900; color:var(--success); margin-bottom:5px;'>El Fondo (MÍNIMO Local)</div><div style='font-family:monospace; font-size:1.3rem; margin-bottom:5px; font-weight:bold;'>$$\\mathbf{\\textcolor{#E74C3C}{-}} \\rightarrow \\mathbf{\\textcolor{#4A90E2}{0}} \\rightarrow \\mathbf{\\textcolor{#2ECC71}{+}}$$</div><div style='font-size:0.85rem; color:var(--text);'>La pendiente baja al valle (rojo), se aplana en el fondo (azul) y vuelve a subir (verde).</div></div></div></div>",
+      "puntos_clave": [
+        "A los puntos exactos donde la derivada vale cero ($f'(x) = 0$) se les llama <b>Puntos Críticos</b>. Son tus candidatos a máximo o mínimo."
+      ]
+    },
+    {
+      "id": "opt-02",
+      "orden": 2,
+      "tipo_visual": "html_custom",
+      "titulo": "2. Criterio de la Segunda Derivada",
+      "texto": "Es el método más rápido para saber si tu punto crítico es máximo o mínimo. Analiza la 'Concavidad' (la curvatura). El mejor truco es usar la <b>Lógica Emocional</b>:",
+      "niveles": ["prepa", "uni"],
+      "contenido_html": "<div class='example-card is-definition' style='padding:15px;'><div style='display:flex; flex-direction:row; flex-wrap:nowrap; gap:15px; width:100%; align-items:stretch;'><div class='box-result' style='flex:1; border-color:var(--primary); background:rgba(74, 144, 226, 0.05); text-align:center;'><div style='font-size:2rem; margin-bottom:5px;'>∪ 🙂</div><div style='font-weight:900; color:var(--primary); margin-bottom:5px;'>Positiva = MÍNIMO</div><div style='font-family:monospace; font-size:1.2rem; margin-bottom:5px;'>$$f''(c) > 0$$</div><div style='font-size:0.85rem; color:var(--text);'>Una segunda derivada positiva es una <b>Carita Feliz</b>. Su punto crítico (la nariz) está hasta abajo.</div></div><div class='box-result' style='flex:1; border-color:var(--accent); background:rgba(230, 126, 34, 0.05); text-align:center;'><div style='font-size:2rem; margin-bottom:5px;'>∩ ☹️</div><div style='font-weight:900; color:var(--accent); margin-bottom:5px;'>Negativa = MÁXIMO</div><div style='font-family:monospace; font-size:1.2rem; margin-bottom:5px;'>$$f''(c) < 0$$</div><div style='font-size:0.85rem; color:var(--text);'>Una segunda derivada negativa es una <b>Carita Triste</b>. Su punto crítico (la nariz) está hasta arriba.</div></div></div></div>",
+      "puntos_clave": [
+        "¡Cuidado, parece al revés de lo que dicta la intuición! Si te da <b>+</b> es Mínimo, si te da <b>-</b> es Máximo."
+      ]
+    },
+    {
+      "id": "opt-03",
+      "orden": 3,
+      "tipo_visual": "html_custom",
+      "titulo": "3. Optimización (La Receta Maestra)",
+      "texto": "Optimizar es resolver problemas de la vida real (como fabricar la caja más grande con menos cartón). Todo se reduce a este flujo de trabajo de 3 pasos:",
+      "niveles": ["prepa", "uni"],
+      "contenido_html": "<div class='example-card is-engineering' style='padding:15px;'><div style='display:flex; flex-direction:row; flex-wrap:nowrap; gap:10px; width:100%; align-items:stretch;'><div class='box-result' style='flex:1; border-color:var(--text); background:var(--surface); text-align:left;'><div style='font-weight:900; color:var(--text); margin-bottom:5px; text-align:center;'>1. Modelar</div><div style='font-size:0.8rem; margin-bottom:5px; text-align:center;'>Traduce español a mate.</div><div style='font-family:monospace; font-size:1.1rem; text-align:center; font-weight:bold; color:var(--primary); margin-bottom:5px;'>$$f(x) = ...$$</div><div style='font-size:0.75rem; text-align:center; color:var(--text-light);'>Crea una función con UNA sola variable que represente el Costo, Área o Volumen.</div></div><div class='box-result' style='flex:1; border-color:var(--text); background:var(--surface); text-align:left;'><div style='font-weight:900; color:var(--text); margin-bottom:5px; text-align:center;'>2. Calcular</div><div style='font-size:0.8rem; margin-bottom:5px; text-align:center;'>Busca los puntos clave.</div><div style='font-family:monospace; font-size:1.1rem; text-align:center; font-weight:bold; color:var(--wrong); margin-bottom:5px;'>$$f'(x) = 0$$</div><div style='font-size:0.75rem; text-align:center; color:var(--text-light);'>Deriva tu ecuación original y despéjala igualándola a cero. Esos son tus candidatos.</div></div><div class='box-result' style='flex:1; border-color:var(--text); background:var(--surface); text-align:left;'><div style='font-weight:900; color:var(--text); margin-bottom:5px; text-align:center;'>3. Verificar</div><div style='font-size:0.8rem; margin-bottom:5px; text-align:center;'>Confirma tu hallazgo.</div><div style='font-family:monospace; font-size:1.1rem; text-align:center; font-weight:bold; color:var(--success); margin-bottom:5px;'>$$f''(x)$$</div><div style='font-size:0.75rem; text-align:center; color:var(--text-light);'>Usa la segunda derivada (Carita feliz/triste) para asegurar que hallaste un máximo o un mínimo.</div></div></div></div>"
+    }
+  ]
+}

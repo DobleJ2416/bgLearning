@@ -1,0 +1,149 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "mate-funciones-algebraicas",
+    "materia": "Matemáticas",
+    "bloque": "Funciones",
+    "tema": "Polinomiales y Racionales (Visual Pro)",
+    "niveles": [
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": [
+      "polinomios",
+      "raices",
+      "racionales",
+      "asintotas",
+      "grados"
+    ]
+  },
+  "secciones": [
+    {
+      "id": "funciones-polinomiales",
+      "titulo": "Funciones Polinomiales",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Son las curvas más amigables: suaves, continuas y sin cortes. Su comportamiento depende totalmente de su término más poderoso (el líder)."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "👑",
+              "descripcion": "Grado (n)",
+              "tono": "principal",
+              "ejemplo": "El exponente mayor. Define la forma general de la curva."
+            },
+            {
+              "titulo": "🔢",
+              "descripcion": "Coef. Principal",
+              "tono": "principal",
+              "ejemplo": "El número pegado a la $x$ mayor. Dicta si abre hacia arriba o abajo."
+            },
+            {
+              "titulo": "🎯",
+              "descripcion": "Raíces (Ceros)",
+              "tono": "exito",
+              "ejemplo": "Los puntos exactos donde choca con el Eje X ($y=0$)."
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "Un polinomio de grado $n$ puede tener, como máximo, $n-1$ curvas (vueltas) y $n$ raíces cruzando el eje X."
+      ]
+    },
+    {
+      "id": "funciones-racionales",
+      "titulo": "Funciones Racionales",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Son funciones creadas al dividir dos polinomios. Su característica principal es que tienen fracturas y 'zonas prohibidas' llamadas Asíntotas."
+        },
+        {
+          "tipo": "formula",
+          "latex": "f(x) = \\frac{\\mathbf{P(x)}}{\\mathbf{Q(x)}}",
+          "tono": "principal",
+          "etiqueta": "Polinomio arriba, Polinomio abajo"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Las **Asíntotas** son líneas invisibles (como muros de contención) a las que la gráfica se acerca infinitamente, pero que **jamás** logra tocar o cruzar."
+        }
+      ],
+      "puntosClave": [
+        "El dominio de estas funciones se rompe justo en las asíntotas verticales (donde el denominador se vuelve cero)."
+      ]
+    },
+    {
+      "id": "reglas-de-las-asintotas",
+      "titulo": "Reglas de las Asíntotas",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "¡El truco maestro para los exámenes! Para encontrar los 'muros invisibles' rápido, solo necesitas analizar los denominadores y los grados:"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Condición",
+            "¿Quién gana?",
+            "Asíntota Horizontal"
+          ],
+          "filas": [
+            [
+              "$n < m$",
+              "Gana Abajo",
+              "$y = 0$ (El Eje X)"
+            ],
+            [
+              "$n = m$",
+              "Empate",
+              "$y = \\frac{a}{b}$ (Divides sus coeficientes)"
+            ],
+            [
+              "$n > m$",
+              "Gana Arriba",
+              "**No hay** (Hay asíntota oblicua)"
+            ]
+          ],
+          "notaPie": "1. Verticales (Peligro Abajo ⚠️) Busca qué números 'rompen' la fracción. Toma todo lo de abajo e iguálalo a cero. $\\mathbf{Q(x) = 0}$"
+        }
+      ],
+      "puntosClave": [
+        "En el 'Empate', si tienes $\\frac{6x^2}{3x^2}$, la asíntota horizontal está exactamente en $y = 2$ (porque $6/3 = 2$)."
+      ]
+    }
+  ]
+}

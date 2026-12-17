@@ -1,0 +1,182 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "mate-probabilidad-conjuntos",
+    "materia": "Matemáticas",
+    "bloque": "Probabilidad",
+    "tema": "Teoría de Conjuntos (Corregido)",
+    "niveles": [
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": []
+  },
+  "secciones": [
+    {
+      "id": "el-escenario-universo",
+      "titulo": "El Escenario: Universo",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Antes de empezar, necesitamos un marco de referencia que contenga todo."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "**Símbolo:** $U$\n\n**Significado:**\nEs el rectángulo gigante que encierra a todos los demás conjuntos. Nada existe fuera de él."
+        }
+      ]
+    },
+    {
+      "id": "casos-especiales-vacio",
+      "titulo": "Casos Especiales: Vacío",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "¿Qué pasa si un conjunto no tiene elementos? (Ej: 'Perros que vuelan')."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "**Símbolo:** $\\emptyset$ (o $\\{\\}$)\n\n**Significado:**\nEl 'Conjunto Fantasma'. Existe, pero no tiene nada adentro."
+        }
+      ]
+    },
+    {
+      "id": "relacion-subconjunto",
+      "titulo": "Relación: Subconjunto",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Cuando un grupo pequeño es parte de uno más grande (Ej: 'Gatos' dentro de 'Animales')."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "**Símbolo:** $A \\subset B$\n\n**Significado:**\nEl conjunto $A$ vive totalmente **dentro** del círculo de $B$."
+        }
+      ]
+    },
+    {
+      "id": "operacion-union-la-suma",
+      "titulo": "Operación: Unión (La Suma)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Imagina que vacías dos bolsas de canicas en una sola caja."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "**Símbolo:** $A \\cup B$\n\n**Acción:**\nJuntas **TODO** lo de $A$ más **TODO** lo de $B$.\n(Palabra clave: 'O')."
+        }
+      ]
+    },
+    {
+      "id": "operacion-interseccion-el-cruce",
+      "titulo": "Operación: Intersección (El Cruce)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Buscamos solo lo que se repite en ambos grupos."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "**Símbolo:** $A \\cap B$\n\n**Acción:**\nEs la zona central donde los círculos se solapan.\n(Palabra clave: 'Y')."
+        }
+      ]
+    },
+    {
+      "id": "operacion-diferencia-la-resta",
+      "titulo": "Operación: Diferencia (La Resta)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Tener elementos de un lado, pero prohibir los del otro."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "**Símbolo:** $A - B$\n\n**Acción:**\nTomas el círculo $A$ y le das un 'mordisco' quitándole todo lo que toque a $B$."
+        }
+      ]
+    },
+    {
+      "id": "operacion-complemento-lo-ajeno",
+      "titulo": "Operación: Complemento (Lo Ajeno)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Todo lo que le falta a tu conjunto para ser el Universo entero."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "**Símbolo:** $A^c$ (o $A'$)\n\n**Acción:**\nEs todo lo que está **FUERA** del círculo de $A$. (El exterior)."
+        }
+      ]
+    }
+  ]
+}

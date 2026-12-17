@@ -1,0 +1,251 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "hist-historia-mex-revolucion",
+  "preguntas": [
+    {
+      "id": "hist-historia-mex-revolucion-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Inicio de la Revolución",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Con qué documento Francisco I. Madero convocó al levantamiento armado para el 20 de noviembre de 1910 bajo el lema \"Sufragio Efectivo, No Reelección\"?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Plan de Ayala",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Plan de Guadalupe",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Plan de San Luis",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Plan de Tuxtepec",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "🗳️ Pista: El Llamado a las Armas\nMadero redactó el **Plan de San Luis** desde el exilio (San Antonio, Texas). En él declaraba nulas las elecciones de Porfirio Díaz y convocaba al pueblo a levantarse a las 6 de la tarde."
+      }
+    },
+    {
+      "id": "hist-historia-mex-revolucion-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Ideología Zapatista",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué caudillo del sur proclamó el **Plan de Ayala** desconociendo a Madero por no cumplir con la restitución de tierras a los campesinos?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Pancho Villa",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Emiliano Zapata",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Venustiano Carranza",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Álvaro Obregón",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "🌾 Pista: Tierra y Libertad\n**Emiliano Zapata** se sintió traicionado porque Madero le pidió que \"esperara\" para la reforma agraria. Con el Plan de Ayala exigió la devolución inmediata de las tierras robadas por los hacendados."
+      }
+    },
+    {
+      "id": "hist-historia-mex-revolucion-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "La Traición de Huerta",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿A qué personaje histórico se le conoce como \"El Usurpador\" por traicionar y ordenar el asesinato de Francisco I. Madero durante la Decena Trágica?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Porfirio Díaz",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Félix Díaz",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Victoriano Huerta",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Bernardo Reyes",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "💀 Pista: El Traidor\n**Victoriano Huerta** era el jefe del ejército de Madero. Se alió con los rebeldes y el embajador de EE.UU. para dar un golpe de estado, apresar al presidente y usurpar el poder en 1913."
+      }
+    },
+    {
+      "id": "hist-historia-mex-revolucion-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Constitución de 1917",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué artículo de la Constitución de 1917 establece que la educación impartida por el Estado debe ser laica, gratuita y obligatoria?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Artículo 27",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Artículo 123",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Artículo 3",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Artículo 130",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "📚 Pista: Educación\nEl **Artículo 3º** es fundamental.",
+        "pasos": [
+          "Art. 27: Tierras y Petróleo.",
+          "Art. 123: Trabajo y Salarios.",
+          "Art. 130: Iglesia y Estado."
+        ]
+      }
+    },
+    {
+      "id": "hist-historia-mex-revolucion-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Facciones Revolucionarias",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Quién fue el líder del Ejército Constitucionalista que convocó al Congreso Constituyente y promulgó la Constitución de 1917?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Álvaro Obregón",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Venustiano Carranza",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Plutarco Elías Calles",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Adolfo de la Huerta",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "⚖️ Pista: El Barón de Cuatro Ciénegas\n**Venustiano Carranza**. Tras derrotar a Huerta y luego a Villa/Zapata, su objetivo principal fue regresar al orden legal mediante una nueva Constitución, convirtiéndose en el primer presidente de la nueva etapa."
+      }
+    }
+  ]
+}

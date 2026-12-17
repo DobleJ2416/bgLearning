@@ -1,0 +1,24 @@
+{
+  "meta": {
+    "materia": "Filosofía",
+    "bloque": "Lógica",
+    "tema": "Argumentos y Falacias"
+  },
+  "contenido": [
+    {
+      "titulo": "1. Estructura del Argumento",
+      "texto": "Un argumento no es gritar. Es una estructura ordenada de ideas para llegar a una verdad.",
+      "formula": "<div class='example-card is-theory'><div style='border-left:4px solid #3498DB; padding-left:10px;'><div style='font-weight:bold; color:#2980B9;'>La Fórmula Mágica</div><ul style='padding-left:20px; margin:0; font-size:0.9em;'><li><b>Premisas:</b> Son las ideas o datos de los que partes (P1, P2...).</li><li><b>Conclusión:</b> Es la verdad nueva a la que llegas conectando las premisas.</li></ul><div style='background:rgba(52, 152, 219, 0.1); padding:8px; margin-top:5px; border-radius:4px;'><i>Ejemplo Clásico (Silogismo):</i><br>P1: Todos los hombres son mortales.<br>P2: Sócrates es hombre.<br><b>Conclusión:</b> Sócrates es mortal.</div></div></div>"
+    },
+    {
+      "titulo": "2. Tipos de Argumentos: Deductivo vs. Inductivo",
+      "texto": "Hay dos formas de pensar. De arriba a abajo o de abajo a arriba.",
+      "formula": "<div class='example-card is-theory'><div style='display:grid; grid-template-columns: 1fr 1fr; gap:10px;'><div style='background:rgba(46, 204, 113, 0.1); border-top:4px solid #27AE60; padding:8px;'><div style='color:#27AE60; font-weight:bold;'>⬇️ Deductivo (Seguro)</div><div style='font-size:0.9em;'>Vas de lo <b>General</b> a lo <b>Particular</b>.<br>Si las premisas son verdaderas, la conclusión es 100% segura.<br><i>Ej:</i> Todos los perros ladran $\\to$ Firulais es perro $\\to$ Firulais ladra.</div></div><div style='background:rgba(231, 76, 60, 0.1); border-top:4px solid #C0392B; padding:8px;'><div style='color:#C0392B; font-weight:bold;'>⬆️ Inductivo (Probable)</div><div style='font-size:0.9em;'>Vas de lo <b>Particular</b> a lo <b>General</b>.<br>No es 100% seguro, solo probable.<br><i>Ej:</i> Vi un cisne blanco, vi otro, vi otro $\\to$ Conclusión: \"Todos\" los cisnes son blancos (Error: existen cisnes negros).</div></div></div></div>"
+    },
+    {
+      "titulo": "3. Las Falacias: Trampas Mentales",
+      "texto": "Son argumentos que parecen válidos, pero están mal construidos. Se usan para engañar.",
+      "formula": "<div class='example-card is-theory'><div style='display:flex; flex-direction:column; gap:8px;'><div style='border:1px solid #E67E22; padding:8px; border-radius:4px;'><div style='font-weight:bold; color:#D35400;'>🗣️ Ad Hominem (Contra el Hombre)</div><div style='font-size:0.9em;'>Atacar a la persona en lugar de su idea.<br><i>\"Lo que dices es mentira porque eres feo/tonto/pobre\".</i></div></div><div style='border:1px solid #8E44AD; padding:8px; border-radius:4px;'><div style='font-weight:bold; color:#8E44AD;'>👑 Ad Verecundiam (Autoridad Falsa)</div><div style='font-size:0.9em;'>Creer algo solo porque lo dijo alguien famoso (aunque no sepa del tema).<br><i>\"Este shampoo es bueno porque lo usa Messi\".</i></div></div><div style='border:1px solid #2C3E50; padding:8px; border-radius:4px;'><div style='font-weight:bold; color:#2C3E50;'>🤷 Ad Ignorantiam (Por Ignorancia)</div><div style='font-size:0.9em;'>Decir que algo es verdad porque nadie ha probado que sea falso.<br><i>\"Los fantasmas existen porque nadie ha probado que NO existen\".</i></div></div></div></div>"
+    }
+  ]
+}

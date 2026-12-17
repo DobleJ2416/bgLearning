@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "materia": "Historia Universal",
+    "bloque": "Guerra Fría",
+    "tema": "Mundo Bipolar: Capitalismo vs. Socialismo"
+  },
+  "contenido": [
+    {
+      "titulo": "1. El Mundo Bipolar: ¿Azul o Rojo?",
+      "texto": "El planeta se partió a la mitad. O estabas con uno o estabas con el otro.",
+      "formula": "<div class='example-card is-theory'><div style='display:grid; grid-template-columns: 1fr 1fr; gap:10px;'><div style='background:rgba(52, 152, 219, 0.1); border-top:4px solid #3498DB; padding:10px;'><div style='color:#2980B9; font-weight:bold;'>🇺🇸 Bloque Capitalista</div><div style='font-size:0.9em;'><b>Líder:</b> Estados Unidos.<br><b>Ideología:</b> Libertad de mercado, democracia, propiedad privada.<br><b>Alianza Militar:</b> OTAN (1949).<br><b>Plan Económico:</b> Plan Marshall (Ayuda a Europa).</div></div><div style='background:rgba(192, 57, 43, 0.1); border-top:4px solid #C0392B; padding:10px;'><div style='color:#C0392B; font-weight:bold;'>☭ Bloque Socialista</div><div style='font-size:0.9em;'><b>Líder:</b> URSS (Unión Soviética).<br><b>Ideología:</b> Igualdad social, economía planificada, partido único.<br><b>Alianza Militar:</b> Pacto de Varsovia (1955).<br><b>Plan Económico:</b> COMECON.</div></div></div></div>"
+    },
+    {
+      "titulo": "2. Conflictos Calientes (Proxy Wars)",
+      "texto": "Aunque ellos no peleaban directo, usaban otros países como tablero de ajedrez.",
+      "formula": "<div class='example-card is-theory'><div style='border-left:4px solid #F39C12; padding-left:10px;'><ul style='padding-left:20px; margin:0; font-size:0.9em;'><li><b>Guerra de Corea (1950-53):</b> El Norte (Comunista) invadió al Sur (Capitalista). Terminó en empate. Siguen divididos hoy.</li><li><b>Guerra de Vietnam (1955-75):</b> EE.UU. intentó frenar al comunismo en la selva, pero <b>perdió</b>. Vietnam se unificó bajo el comunismo.</li><li><b>Crisis de los Misiles en Cuba (1962):</b> El momento más peligroso. La URSS puso misiles nucleares en Cuba apuntando a EE.UU. Casi estalla la 3ª Guerra Mundial.</li></ul></div></div>"
+    },
+    {
+      "titulo": "3. La Carrera Espacial: La Pelea por el Cielo",
+      "texto": "La tecnología era poder. Quien dominara el espacio, dominaba el mundo.",
+      "formula": "<div class='example-card is-theory'><div style='display:flex; flex-direction:column; gap:8px;'><div style='background:rgba(231, 76, 60, 0.1); border-left:4px solid #E74C3C; padding:8px;'><div style='font-weight:bold; color:#C0392B;'>1. El Primer Golpe (URSS)</div><div style='font-size:0.9em;'>Lanzan el <b>Sputnik</b> (primer satélite, 1957) y a <b>Yuri Gagarin</b> (primer hombre en el espacio, 1961).</div></div><div style='background:rgba(52, 152, 219, 0.1); border-left:4px solid #3498DB; padding:8px;'><div style='font-weight:bold; color:#2980B9;'>2. La Victoria Final (EE.UU.)</div><div style='font-size:0.9em;'>La misión <b>Apolo 11</b> pone a Neil Armstrong en la <b>Luna</b> (1969). EE.UU. gana la carrera.</div></div></div></div>"
+    },
+    {
+      "titulo": "4. El Símbolo: El Muro de Berlín (1961-1989)",
+      "texto": "Alemania estaba dividida. La gente huía del lado comunista (Pobre) al capitalista (Rico).",
+      "formula": "<div class='example-card is-theory'><div style='border:1px solid #7F8C8D; background:rgba(0,0,0,0.05); padding:10px; border-radius:6px;'><div style='font-weight:bold; color:#2C3E50; text-align:center;'>🧱 El Telón de Acero</div><div style='font-size:0.9em; margin-top:5px;'>Para evitar que la gente escapara, la URSS construyó un muro en Berlín de la noche a la mañana. Separó familias por 28 años. Fue el símbolo físico de la Guerra Fría.</div></div></div>"
+    },
+    {
+      "titulo": "5. El Fin: La Caída (1989-1991)",
+      "texto": "La URSS quebró económicamente. No podía mantener el ritmo de gastos militares.",
+      "formula": "<div class='example-card is-theory'><div style='border-left:4px solid #27AE60; padding-left:10px;'><div style='font-weight:bold; color:#27AE60;'>Mikhail Gorbachov</div><div style='font-size:0.9em; margin-bottom:5px;'>Intentó salvar a la URSS con reformas: <b>Perestroika</b> (apertura económica) y <b>Glasnost</b> (libertad de expresión).<br><b>Resultado:</b> Se le salió de las manos. La gente exigió libertad.<br>$\\bullet$ <b>9 Nov 1989:</b> Cae el Muro de Berlín.<br>$\\bullet$ <b>1991:</b> La URSS desaparece. EE.UU. gana la Guerra Fría.</div></div></div>"
+    }
+  ]
+}

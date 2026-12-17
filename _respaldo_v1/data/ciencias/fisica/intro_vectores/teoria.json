@@ -1,0 +1,48 @@
+{
+  "meta": {
+    "bloque": "Física",
+    "tema": "Mediciones y Vectores (Modular)"
+  },
+  "contenido": [
+    {
+      "titulo": "1.1.1 Sistema Internacional (SI): Teoría",
+      "texto": "Es el lenguaje universal de la ciencia. Se basa en 7 magnitudes fundamentales. ¡Ojo con las unidades oficiales!",
+      "formula": "<div class='example-card is-theory'><b>Las 3 Grandes (Mecánica):</b><br>$\\bullet$ Longitud ($L$) $\\to$ Metro ($m$)<br>$\\bullet$ Masa ($M$) $\\to$ Kilogramo ($kg$)<br>$\\bullet$ Tiempo ($T$) $\\to$ Segundo ($s$)<br><br><b>Otras vitales:</b><br>Temperatura ($K$), Corriente ($A$), Mol ($mol$).</div>"
+    },
+    {
+      "titulo": "1.2.1 Conversión de Unidades: Teoría",
+      "texto": "Usamos el 'Factor de Conversión'. El truco es multiplicar por una fracción que valga 1, colocando la unidad que quieres eliminar en el lado opuesto.",
+      "formula": "<div class='example-card is-theory'><b>Regla de Oro:</b><br>Si tengo $km$ arriba, pongo $km$ abajo en el factor para que se cancelen.<br>$$ \\frac{\\text{Dato}}{1} \\times \\frac{\\text{Unidad Deseada}}{\\text{Unidad a Eliminar}} $$</div>"
+    },
+    {
+      "titulo": "1.2.2 Conversión de Unidades: Práctica",
+      "texto": "Convierte la velocidad de un auto: $72 \\text{ km/h}$ a $\\text{m/s}$.",
+      "formula": "<div class='example-card is-practice'><b>Paso a Paso:</b><br>$$ 72 \\frac{km}{h} \\times \\frac{1000 m}{1 km} \\times \\frac{1 h}{3600 s} $$<br>1. Multiplicar arriba: $72 \\times 1000 = 72,000$<br>2. Dividir abajo: $3,600$<br>$$ \\frac{72,000}{3,600} = \\mathbf{\\textcolor{#2ECC71}{20 \\text{ m/s}}} $$</div>"
+    },
+    {
+      "titulo": "2.1.1 Escalares vs Vectores: Teoría",
+      "texto": "No es lo mismo decir 'hace 30 grados' (Escalar) que 'camina 10 metros al Norte' (Vector).",
+      "formula": "<div class='example-card is-theory'><b>Escalar:</b> Solo Magnitud.<br>(Masa, Tiempo, Temperatura, Energía).<br><br><b>Vector:</b> Magnitud + Dirección + Sentido.<br>(Velocidad, Fuerza, Desplazamiento).</div>"
+    },
+    {
+      "titulo": "2.2.1 Descomposición Vectorial: Teoría",
+      "texto": "Cualquier vector diagonal se separa en dos sombras: una en el piso ($x$) y una en la pared ($y$).",
+      "formula": "<div class='example-card is-theory'><b>Fórmulas (respecto a X):</b><br>$\\bullet$ Eje X (Adyacente): $F_x = F \\cdot \\cos(\\theta)$<br>$\\bullet$ Eje Y (Opuesto): $F_y = F \\cdot \\sin(\\theta)$<br><br><small>Tip: Recuerda 'Cos-tado' (lado acostado).</small></div> "
+    },
+    {
+      "titulo": "2.2.2 Descomposición Vectorial: Práctica",
+      "texto": "Una fuerza de $100 N$ jala una caja con un ángulo de $60^{\\circ}$. Calcula sus componentes.",
+      "formula": "<div class='example-card is-practice'><b>Solución:</b><br>$\\bullet$ $F_x = 100 \\cdot \\cos(60^{\\circ}) = 100(0.5) = \\mathbf{\\textcolor{#3498DB}{50 N}}$<br>$\\bullet$ $F_y = 100 \\cdot \\sin(60^{\\circ}) = 100(0.866) = \\mathbf{\\textcolor{#3498DB}{86.6 N}}$</div>"
+    },
+    {
+      "titulo": "2.3.1 Vector Resultante: Teoría",
+      "texto": "Si tenemos las componentes $x$ e $y$, usamos a Pitágoras para reconstruir el vector original.",
+      "formula": "<div class='example-card is-theory'><b>Magnitud (Hipotenusa):</b><br>$$ R = \\sqrt{R_x^2 + R_y^2} $$<br><b>Dirección (Ángulo):</b><br>$$ \\theta = \\tan^{-1}\\left(\\frac{R_y}{R_x}\\right) $$</div>"
+    },
+    {
+      "titulo": "2.3.2 Vector Resultante: Práctica",
+      "texto": "Si una persona camina $3m$ al Este ($x$) y luego $4m$ al Norte ($y$), ¿cuánto se desplazó realmente?",
+      "formula": "<div class='example-card is-practice'><b>Cálculo de R:</b><br>$$ R = \\sqrt{3^2 + 4^2} = \\sqrt{9 + 16} = \\sqrt{25} $$<br>$$ R = \\mathbf{\\textcolor{#2ECC71}{5 \\text{ metros}}} $$<br><b>Ángulo:</b> $\\tan^{-1}(4/3) \\approx 53.1^{\\circ}$</div>"
+    }
+  ]
+}

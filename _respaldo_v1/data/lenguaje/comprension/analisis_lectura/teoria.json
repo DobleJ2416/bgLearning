@@ -1,0 +1,29 @@
+{
+  "meta": {
+    "materia": "Lenguaje",
+    "bloque": "Comprensión",
+    "tema": "Ideas Principales e Inferencia"
+  },
+  "contenido": [
+    {
+      "titulo": "1. Jerarquía del Texto: El Jefe y los Empleados",
+      "texto": "Un texto no es una lista plana de frases. Tiene una estructura jerárquica que debes respetar.",
+      "formula": "<div class='example-card is-theory'><div style='display:flex; flex-direction:column; gap:10px;'><div style='background:rgba(241, 196, 15, 0.1); border-left:4px solid #F1C40F; padding:10px; border-radius:4px;'><div style='color:#F39C12; font-weight:bold; font-size:1.1em;'>👑 Idea Principal</div><div style='font-size:0.9em;'>Es la afirmación más general. Abarca todo el texto. Si la quitas, el texto pierde su sentido.<br><i>Ej: \"Los seres vivos necesitan agua para sobrevivir.\"</i></div></div><div style='background:rgba(52, 152, 219, 0.1); border-left:4px solid #3498DB; padding:10px; border-radius:4px; margin-left:20px;'><div style='color:#3498DB; font-weight:bold; font-size:1em;'>🧱 Ideas Secundarias</div><div style='font-size:0.9em;'>Son detalles, ejemplos o datos que apoyan al jefe. Pueden eliminarse y la idea central sigue siendo cierta.<br><i>Ej: \"Las plantas la absorben por las raíces.\" / \"Los camellos la almacenan.\"</i></div></div></div></div>"
+    },
+    {
+      "titulo": "2. ¿Cómo poner un Título?",
+      "texto": "El título perfecto debe funcionar como una etiqueta que cubra todo el contenido, sin que sobre ni falte nada.",
+      "formula": "<div class='example-card is-theory'><div style='display:grid; grid-template-columns: 1fr 1fr; gap:10px;'><div style='background:rgba(231, 76, 60, 0.1); border:1px solid #E74C3C; padding:8px; border-radius:6px; text-align:center;'><div style='color:#E74C3C; font-weight:bold; margin-bottom:5px;'>❌ Muy Específico</div><div style='font-size:0.8em;'>Solo cubre una parte del texto.<br>Texto: Ciclo del agua.<br>Título malo: <i>\"La Lluvia\"</i>.</div></div><div style='background:rgba(155, 89, 182, 0.1); border:1px solid #9B59B6; padding:8px; border-radius:6px; text-align:center;'><div style='color:#9B59B6; font-weight:bold; margin-bottom:5px;'>❌ Muy General</div><div style='font-size:0.8em;'>Es demasiado vago.<br>Texto: Ciclo del agua.<br>Título malo: <i>\"La Naturaleza\"</i>.</div></div><div style='grid-column: span 2; background:rgba(46, 204, 113, 0.1); border:1px solid #2ECC71; padding:8px; border-radius:6px; text-align:center;'><div style='color:#2ECC71; font-weight:bold; margin-bottom:5px;'>✅ El Título Correcto</div><div style='font-size:0.9em;'>Abarca el tema central completo.<br>Título ideal: <i>\"Las Fases del Ciclo Hidrológico\"</i>.</div></div></div></div>"
+    },
+    {
+      "titulo": "3. Inferencia: Leer entre líneas",
+      "texto": "Inferir es llegar a una conclusión lógica a partir de pistas, aunque el texto no lo diga explícitamente.",
+      "formula": "<div class='example-card is-theory'><table style='width:100%; border-collapse:collapse; font-size:0.9em;'><thead style='background:#34495E; color:white;'><tr style='border-bottom:1px solid #555;'><th style='padding:8px; width:50%; border:1px solid #444;'>Lo que dice el texto (Explícito)</th><th style='padding:8px; border:1px solid #444; color:#F39C12;'>Lo que infieres (Implícito)</th></tr></thead><tbody><tr><td style='padding:10px; border:1px solid #ddd; background:rgba(255,255,255,0.05);'>\"María llegó con el abrigo mojado y cerrando el paraguas.\"</td><td style='padding:10px; border:1px solid #ddd; font-weight:bold; color:#F39C12;'>Está lloviendo afuera.</td></tr><tr><td style='padding:10px; border:1px solid #ddd; background:rgba(255,255,255,0.05);'>\"El alumno miraba el reloj cada dos minutos y suspiraba.\"</td><td style='padding:10px; border:1px solid #ddd; font-weight:bold; color:#F39C12;'>Está aburrido o tiene prisa.</td></tr></tbody></table></div>"
+    },
+    {
+      "titulo": "4. Resumen vs. Síntesis",
+      "texto": "Aunque parecen lo mismo, técnicamente tienen una diferencia sutil que a veces preguntan.",
+      "formula": "<div class='example-card is-theory'><div style='display:flex; gap:10px;'><div style='flex:1; border-top:4px solid #E67E22; background:rgba(230, 126, 34, 0.05); padding:10px; border-radius:0 0 4px 4px;'><div style='font-weight:bold; color:#E67E22; margin-bottom:5px;'>✂️ Resumen</div><div style='font-size:0.9em;'>Es reducir el texto respetando las <b>mismas palabras</b> y el orden del autor. Es 'cortar y pegar' lo importante.</div></div><div style='flex:1; border-top:4px solid #1ABC9C; background:rgba(26, 188, 156, 0.05); padding:10px; border-radius:0 0 4px 4px;'><div style='font-weight:bold; color:#1ABC9C; margin-bottom:5px;'>🧠 Síntesis</div><div style='font-size:0.9em;'>Es captar la idea global y explicarla con <b>tus propias palabras</b> y estructura. Es un proceso de análisis personal.</div></div></div></div>"
+    }
+  ]
+}

@@ -1,0 +1,471 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "soci-filosofia-logica",
+  "preguntas": [
+    {
+      "id": "soci-filosofia-logica-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Estructura del Argumento",
+      "seccionTeoriaId": "estructura-del-argumento",
+      "enunciado": {
+        "texto": "¿Cómo se le llama a las proposiciones o afirmaciones iniciales de las cuales se parte para llegar a una conclusión en un argumento lógico?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Falacias", "esFormula": false },
+        { "id": "b", "texto": "Hipótesis", "esFormula": false },
+        { "id": "c", "texto": "Premisas", "esFormula": false },
+        { "id": "d", "texto": "Silogismos", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "Son los enunciados base que aportan las razones o datos previos antes de inferir el resultado.",
+      "explicacion": {
+        "texto": "Las **premisas** son las proposiciones iniciales que funcionan como punto de partida y respaldo lógico para sostener una conclusión dentro de un argumento."
+      }
+    },
+    {
+      "id": "soci-filosofia-logica-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Tipos de Argumento",
+      "seccionTeoriaId": "tipos-de-argumentos-deductivo-vs-inductivo",
+      "enunciado": {
+        "texto": "Si digo: 'El oro se funde con calor, la plata se funde con calor, el cobre se funde con calor... por lo tanto, TODOS los metales se funden con calor'. ¿Qué tipo de razonamiento estoy usando?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Deductivo (De lo general a lo particular)", "esFormula": false },
+        { "id": "b", "texto": "Inductivo (De lo particular a lo general)", "esFormula": false },
+        { "id": "c", "texto": "Falacia Ad Hominem", "esFormula": false },
+        { "id": "d", "texto": "Analógico", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "Observa que partes de casos específicos (oro, plata, cobre) para formular una regla universal ('todos los metales').",
+      "explicacion": {
+        "texto": "Es un razonamiento **inductivo**: parte de la observación de casos particulares (oro, plata, cobre) para generalizar una conclusión probable aplicable a todo el conjunto de los metales."
+      }
+    },
+    {
+      "id": "soci-filosofia-logica-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Falacias",
+      "seccionTeoriaId": "las-falacias-trampas-mentales",
+      "enunciado": {
+        "texto": "¿Qué falacia se comete al decir: 'No debes creer en la opinión política de Juan porque él ni siquiera terminó la secundaria'?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Ad Populum (Apelación a la mayoría)", "esFormula": false },
+        { "id": "b", "texto": "Ad Misericordiam (Apelación a la piedad)", "esFormula": false },
+        { "id": "c", "texto": "Ad Hominem (Contra el hombre)", "esFormula": false },
+        { "id": "d", "texto": "Ad Verecundiam (Apelación a la autoridad)", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "En lugar de refutar las razones de Juan, se descalifica directamente a su persona.",
+      "explicacion": {
+        "texto": "Se trata de una falacia **Ad Hominem** ('contra el hombre'): descalifica a quien emite la afirmación (su nivel escolar) en vez de evaluar la validez o falsedad de sus argumentos."
+      }
+    },
+    {
+      "id": "soci-filosofia-logica-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Falacias",
+      "seccionTeoriaId": "las-falacias-trampas-mentales",
+      "enunciado": {
+        "texto": "Cuando alguien afirma: 'Los extraterrestres existen porque nadie ha podido demostrar que NO existen', está cayendo en la falacia:",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Ad Ignorantiam (Por la ignorancia)", "esFormula": false },
+        { "id": "b", "texto": "Ad Baculum (Por la fuerza)", "esFormula": false },
+        { "id": "c", "texto": "Petición de principio", "esFormula": false },
+        { "id": "d", "texto": "Hombre de paja", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Confunde la ausencia de pruebas en contra con una prueba definitiva a favor.",
+      "explicacion": {
+        "texto": "Es la falacia **Ad Ignorantiam** ('apelación a la ignorancia'): pretende dar por verdadera una afirmación únicamente porque no se ha demostrado su falsedad (o viceversa)."
+      }
+    },
+    {
+      "id": "soci-filosofia-logica-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Conclusión e Indicadores Lógicos",
+      "seccionTeoriaId": "estructura-del-argumento",
+      "enunciado": {
+        "texto": "En el siguiente argumento: 'Todos los mamíferos son vertebrados y los delfines son mamíferos; por lo tanto, los delfines son vertebrados', ¿qué función cumple la expresión 'por lo tanto'?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Introduce la conclusión que se infiere de las premisas.", "esFormula": false },
+        { "id": "b", "texto": "Señala una falacia de autoridad.", "esFormula": false },
+        { "id": "c", "texto": "Indica que las premisas son falsas.", "esFormula": false },
+        { "id": "d", "texto": "Sustituye a todas las premisas del razonamiento.", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Identifica qué parte del argumento viene después de conectores como 'por lo tanto', 'en consecuencia' o 'luego'.",
+      "explicacion": {
+        "texto": "Expresiones como **'por lo tanto'**, 'en consecuencia' o 'por consiguiente' son **indicadores de conclusión**: señalan la proposición final que se deriva lógicamente de las premisas."
+      }
+    },
+    {
+      "id": "soci-filosofia-logica-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Definición de Argumento",
+      "seccionTeoriaId": "estructura-del-argumento",
+      "enunciado": {
+        "texto": "Desde el punto de vista de la lógica, ¿qué es un **argumento**?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Una discusión emocional en la que gana quien habla más fuerte.", "esFormula": false },
+        { "id": "b", "texto": "Una opinión personal que no necesita ninguna justificación.", "esFormula": false },
+        { "id": "c", "texto": "Una pregunta retórica sin respuesta posible.", "esFormula": false },
+        { "id": "d", "texto": "Un conjunto estructurado de proposiciones en el que unas (premisas) ofrecen razones para apoyar otra (conclusión).", "esFormula": false }
+      ],
+      "correcta": "d",
+      "pista": "Un argumento lógico requiere una relación de inferencia entre razones y tesis sostenida.",
+      "explicacion": {
+        "texto": "En lógica, un **argumento** es una estructura racional compuesta por **premisas** (razones o evidencias) vinculadas mediante inferencia a una **conclusión**."
+      }
+    },
+    {
+      "id": "soci-filosofia-logica-007",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Razonamiento Deductivo",
+      "seccionTeoriaId": "tipos-de-argumentos-deductivo-vs-inductivo",
+      "enunciado": {
+        "texto": "Observa el silogismo: 'Todos los seres humanos son mortales. Sócrates es un ser humano. Por consiguiente, Sócrates es mortal'. ¿Por qué este argumento es **deductivo**?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Porque parte de un caso individual para inventar una ley general.", "esFormula": false },
+        { "id": "b", "texto": "Porque aplica una regla general ('todos los seres humanos') a un caso particular ('Sócrates') garantizando la conclusión.", "esFormula": false },
+        { "id": "c", "texto": "Porque compara dos personajes históricos sin relación lógica.", "esFormula": false },
+        { "id": "d", "texto": "Porque su conclusión es meramente probable y no necesaria.", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "Fíjate en la dirección del pensamiento: de lo universal ('todos') hacia lo particular ('Sócrates').",
+      "explicacion": {
+        "texto": "Un argumento **deductivo** desciende de premisas generales a una conclusión particular: si las premisas son verdaderas y la forma es válida, la conclusión se sigue de manera **necesaria**."
+      }
+    },
+    {
+      "id": "soci-filosofia-logica-008",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Falacia Ad Verecundiam",
+      "seccionTeoriaId": "las-falacias-trampas-mentales",
+      "enunciado": {
+        "texto": "Un anuncio afirma: 'Debes invertir todo tu dinero en esta criptomoneda porque la recomienda un famoso futbolista'. ¿Qué falacia se utiliza?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Ad Verecundiam (Apelación a una autoridad falsa o ajena al tema)", "esFormula": false },
+        { "id": "b", "texto": "Ad Hominem (Ataque personal)", "esFormula": false },
+        { "id": "c", "texto": "Ad Ignorantiam (Por la ignorancia)", "esFormula": false },
+        { "id": "d", "texto": "División", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Se usa la fama de una celebridad deportiva para respaldar una afirmación financiera fuera de su especialidad.",
+      "explicacion": {
+        "texto": "La falacia **Ad Verecundiam** (apelación a la autoridad) ocurre cuando se defiende una idea citando a alguien famoso o prestigioso que **no es experto en la materia** en discusión."
+      }
+    },
+    {
+      "id": "soci-filosofia-logica-009",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Validez vs Verdad",
+      "seccionTeoriaId": "estructura-del-argumento",
+      "enunciado": {
+        "texto": "Analiza el argumento: 'Todos los peces vuelan. El tiburón es un pez. Por lo tanto, el tiburón vuela'. En lógica formal, este razonamiento es:",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Inválido y con conclusión verdadera.", "esFormula": false },
+        { "id": "b", "texto": "Válido y sólido, porque todas sus premisas son verdaderas.", "esFormula": false },
+        { "id": "c", "texto": "Válido en su estructura formal, aunque no sólido porque su primera premisa es falsa.", "esFormula": false },
+        { "id": "d", "texto": "Un argumento inductivo basado en observación directa.", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "Distingue entre la corrección de la estructura lógica ('validez') y la correspondencia de cada enunciado con la realidad ('verdad').",
+      "explicacion": {
+        "texto": "La **validez** depende únicamente de la estructura lógica: si fuera cierto que todos los peces vuelan, sería forzoso que el tiburón volara. Por ello es formalmente **válido**, pero **no sólido** al partir de una premisa empíricamente falsa."
+      }
+    },
+    {
+      "id": "soci-filosofia-logica-010",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Certeza Deductiva vs Probabilidad Inductiva",
+      "seccionTeoriaId": "tipos-de-argumentos-deductivo-vs-inductivo",
+      "enunciado": {
+        "texto": "¿Por qué en un argumento **inductivo** (como concluir que 'todos los cisnes son blancos' tras observar mil cisnes blancos) la conclusión es **probable** y no 100% necesaria?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Porque la conclusión afirma más de lo que contienen las premisas, y un solo caso contrario futuro puede refutarla.", "esFormula": false },
+        { "id": "b", "texto": "Porque los argumentos inductivos nunca utilizan observaciones reales.", "esFormula": false },
+        { "id": "c", "texto": "Porque en lógica inductiva las premisas siempre son contradictorias entre sí.", "esFormula": false },
+        { "id": "d", "texto": "Porque todo razonamiento inductivo es una falacia formal prohibida en la ciencia.", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Piensa en qué ocurre cuando aparece un cisne negro en Australia después de haber visto miles de cisnes blancos.",
+      "explicacion": {
+        "texto": "En la **inducción**, la conclusión generaliza hacia casos aún no observados: aunque todas las premisas sean verdaderas, siempre existe la posibilidad de encontrar un contraejemplo (como los cisnes negros), por lo que su conclusión es **probable**, no necesaria."
+      }
+    },
+    {
+      "id": "soci-filosofia-logica-011",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Argumento Analógico",
+      "seccionTeoriaId": "tipos-de-argumentos-deductivo-vs-inductivo",
+      "enunciado": {
+        "texto": "'La Tierra y Marte son planetas rocosos, tienen atmósfera y presentan hielo en sus polos; como en la Tierra hay vida microbiana, probablemente también exista en Marte'. ¿Qué tipo de argumento es?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Silogismo disyuntivo", "esFormula": false },
+        { "id": "b", "texto": "Falacia Ad Baculum", "esFormula": false },
+        { "id": "c", "texto": "Deducción matemática exacta", "esFormula": false },
+        { "id": "d", "texto": "Argumento analógico (por semejanza)", "esFormula": false }
+      ],
+      "correcta": "d",
+      "pista": "Compara dos entidades que comparten varias características conocidas para inferir una nueva propiedad probable.",
+      "explicacion": {
+        "texto": "El **argumento analógico** traslada una propiedad conocida de un caso a otro basándose en sus semejanzas relevantes; al igual que la inducción, ofrece conclusiones **probables** que deben verificarse empíricamente."
+      }
+    },
+    {
+      "id": "soci-filosofia-logica-012",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Falacias Ad Populum y Ad Baculum",
+      "seccionTeoriaId": "las-falacias-trampas-mentales",
+      "enunciado": {
+        "texto": "¿Qué diferencia existe entre la falacia **Ad Populum** y la falacia **Ad Baculum**?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Ad Populum apela a la fuerza o amenaza, mientras que Ad Baculum apela a la opinión de los científicos.", "esFormula": false },
+        { "id": "b", "texto": "Ad Populum sostiene que algo es cierto porque la mayoría lo cree o lo hace, mientras que Ad Baculum recurre al miedo, amenaza o coacción para imponer una conclusión.", "esFormula": false },
+        { "id": "c", "texto": "Ambas consisten únicamente en atacar la apariencia física del interlocutor.", "esFormula": false },
+        { "id": "d", "texto": "Ad Baculum se usa para elogiar al público y Ad Populum para citar libros antiguos.", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "'Populum' significa pueblo/mayoría, mientras que 'baculum' significa bastón o garrote (amenaza).",
+      "explicacion": {
+        "texto": "**Ad Populum** ('al pueblo') apela al entusiasmo o consenso de la mayoría ('millones no pueden equivocarse'), mientras que **Ad Baculum** ('al bastón') sustituye las razones por amenazas de daño o represalia."
+      }
+    },
+    {
+      "id": "soci-filosofia-logica-013",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Silogismo Categórico y Término Medio",
+      "seccionTeoriaId": "estructura-del-argumento",
+      "enunciado": {
+        "texto": "En el silogismo categórico: 'Ningún reptil tiene plumas. Todas las iguanas son reptiles. Por lo tanto, ninguna iguana tiene plumas', ¿cuál es el **término medio** que enlaza ambas premisas?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Reptil / reptiles", "esFormula": false },
+        { "id": "b", "texto": "Plumas", "esFormula": false },
+        { "id": "c", "texto": "Iguanas", "esFormula": false },
+        { "id": "d", "texto": "Ninguna", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Busca el concepto que aparece en las dos premisas como puente lógico, pero desaparece en la conclusión.",
+      "explicacion": {
+        "texto": "En un silogismo categórico clásico, el **término medio** ('reptil') conecta al término menor ('iguanas', sujeto de la conclusión) con el término mayor ('plumas', predicado de la conclusión) y **nunca aparece en la conclusión**."
+      }
+    },
+    {
+      "id": "soci-filosofia-logica-014",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Reglas de Inferencia (Modus Tollens)",
+      "seccionTeoriaId": "tipos-de-argumentos-deductivo-vs-inductivo",
+      "enunciado": {
+        "texto": "Partiendo de la premisa condicional: 'Si el circuito está cerrado, entonces el LED se enciende', y sabiendo que 'el LED NO se encendió', ¿qué conclusión deductiva válida se obtiene mediante **Modus Tollens**?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "El circuito está cerrado.", "esFormula": false },
+        { "id": "b", "texto": "El LED está fundido necesariamente.", "esFormula": false },
+        { "id": "c", "texto": "No se puede concluir nada sobre el circuito.", "esFormula": false },
+        { "id": "d", "texto": "El circuito NO está cerrado.", "esFormula": false }
+      ],
+      "correcta": "d",
+      "pista": "En un condicional 'Si P, entonces Q', negar el consecuente ('no Q') permite negar válidamente el antecedente ('no P').",
+      "explicacion": {
+        "texto": "La regla deductiva **Modus Tollens** ('negando el consecuente') establece que si 'P implica Q' es verdadero y 'Q es falso', entonces 'P también debe ser falso': si el LED no encendió, el circuito **no está cerrado**."
+      }
+    },
+    {
+      "id": "soci-filosofia-logica-015",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Falacia del Hombre de Paja",
+      "seccionTeoriaId": "las-falacias-trampas-mentales",
+      "enunciado": {
+        "texto": "Ana propone: 'Deberíamos invertir más en transporte público para reducir el tráfico'. Luis responde: 'Así que quieres prohibir todos los automóviles particulares y dejar sin trabajo a los mecánicos; esa idea es absurda'. ¿Qué falacia comete Luis?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Falacia Ad Verecundiam (Apelación a la autoridad)", "esFormula": false },
+        { "id": "b", "texto": "Falacia del Hombre de Paja (Espantapájaros)", "esFormula": false },
+        { "id": "c", "texto": "Falacia Ad Ignorantiam (Por la ignorancia)", "esFormula": false },
+        { "id": "d", "texto": "Silogismo hipotético válido", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "Luis exagera y distorsiona la propuesta original de Ana para atacar una versión extrema que ella nunca defendió.",
+      "explicacion": {
+        "texto": "La falacia del **Hombre de Paja** consiste en caricaturizar, exagerar o deformar la postura del oponente para atacar una versión débil o absurda en lugar de responder al argumento real."
+      }
+    }
+  ]
+}

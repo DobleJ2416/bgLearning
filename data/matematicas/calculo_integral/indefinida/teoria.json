@@ -1,0 +1,135 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "mate-calculo-inte-indefinida",
+    "materia": "Matemáticas",
+    "bloque": "Cálculo Integral",
+    "tema": "La Integral Indefinida (Visual Pro)",
+    "niveles": [
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": [
+      "integral",
+      "antiderivada",
+      "constante-c",
+      "regla-potencia"
+    ]
+  },
+  "secciones": [
+    {
+      "id": "que-es-integrar",
+      "titulo": "¿Qué es Integrar?",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Es la **ingeniería inversa** del cálculo (la antiderivada). Si derivar es destruir, integrar es reconstruir. Si la derivada te da la velocidad, la integral te devuelve la posición original."
+        },
+        {
+          "tipo": "formula",
+          "latex": "\\int \\mathbf{f(x)} \\, dx = \\mathbf{F(x)} + \\mathbf{C}",
+          "tono": "principal"
+        },
+        {
+          "tipo": "formula",
+          "latex": "\\int",
+          "tono": "principal",
+          "etiqueta": "El símbolo (una 'S' alargada) significa suma. El te avisa con respecto a qué letra estás integrando. Y la es la función original rescatada."
+        }
+      ],
+      "puntosClave": [
+        "Comprobar tus resultados es facilísimo: si derivas tu respuesta final, debes obtener exactamente lo que estaba adentro de la integral."
+      ]
+    },
+    {
+      "id": "el-misterio-de-la-constante-c",
+      "titulo": "El Misterio de la Constante (+C)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "¿Por qué siempre agregamos una $+C$ al final? Porque al derivar, los números fijos se destruyen y borran su evidencia. Sigue el rastro del crimen:"
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "1. El Crimen",
+              "descripcion": "$(x^2 + \\mathbf{5})' = 2x$\n$(x^2 - \\mathbf{100})' = 2x$\nLos números fijos desaparecen y ambos dan $2x$.",
+              "tono": "alerta"
+            },
+            {
+              "titulo": "2. La Confusión",
+              "descripcion": "$\\int 2x \\, dx = \\text{?}$\nAl viajar al pasado, ¡es imposible saber qué número estaba ahí originalmente!",
+              "tono": "principal"
+            },
+            {
+              "titulo": "3. La Solución (+C)",
+              "descripcion": "$x^2 + \\mathbf{C}$\nLa letra C es un comodín que significa: 'Aquí había un número, pero no sé cuál'.",
+              "tono": "exito"
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "En un examen, olvidar poner la $+C$ al final de una integral indefinida es un error fatal que te restará puntos."
+      ]
+    },
+    {
+      "id": "reglas-basicas-de-integracion",
+      "titulo": "Reglas Básicas de Integración",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Hacer lo opuesto a la derivada significa invertir los pasos: en lugar de 'bajar el exponente y restar 1', aquí la regla es **'Sumar 1 al exponente y Dividir entre el resultado'**."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Regla de la Potencia",
+              "descripcion": "$\\int x^{\\mathbf{n}} \\, dx = \\frac{x^{\\mathbf{n+1}}}{\\mathbf{n+1}} + \\mathbf{C}$\nSumas 1 a la potencia y pones ese mismo número dividiendo abajo.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "La Excepción Peligrosa",
+              "descripcion": "$\\int \\frac{1}{x} \\, dx = \\ln|\\mathbf{x}| + \\mathbf{C}$\nSi $n=-1$, la regla explota (división por cero). ¡Ahí revive como Logaritmo Natural!",
+              "tono": "alerta"
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "**Regla de la Constante Sola:** Si integras un número solo, simplemente le 'pegas' una $x$. Ejemplo: $\\int 7 \\, dx = 7x + C$."
+      ]
+    }
+  ]
+}

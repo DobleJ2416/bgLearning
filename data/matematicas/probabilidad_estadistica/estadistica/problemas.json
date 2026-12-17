@@ -1,0 +1,341 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "mate-probabilidad-estadistica",
+  "preguntas": [
+    {
+      "id": "mate-probabilidad-estadistica-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Medidas de Tendencia Central",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál es la medida que representa el valor que más se repite en un conjunto de datos?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Moda",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Media (Promedio)",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Mediana",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Rango",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Concepto:**\nLa Moda ($Mo$) es la reina de la popularidad. Es el valor con mayor **frecuencia absoluta** (el que más veces aparece)."
+      }
+    },
+    {
+      "id": "mate-probabilidad-estadistica-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Cálculo de Mediana",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Calcula la mediana de los datos: $\\{2, 5, 1, 9, 6\\}$.",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "5",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "4.6",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "6",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "1",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Paso a Paso:**\n1. **ORDENAR** (¡Vital!): $\\{1, 2, \\mathbf{5}, 6, 9\\}$\n2. El centro exacto es el 5.",
+        "formula": "\\tilde{x} = \\mathbf{5}"
+      }
+    },
+    {
+      "id": "mate-probabilidad-estadistica-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Varianza y Desviación",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál es la relación matemática entre Varianza ($\\sigma^2$) y Desviación Estándar ($\\sigma$)?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "La Desviación es la raíz cuadrada de la Varianza",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "La Varianza es la raíz de la Desviación",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Son lo mismo",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "La Varianza es el doble",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Relación:**\nLa Varianza queda en 'unidades cuadradas' (difícil de leer).\nLa desviación nos devuelve a la unidad original.",
+        "formula": "\\sigma = \\sqrt{\\text{Varianza}}"
+      }
+    },
+    {
+      "id": "mate-probabilidad-estadistica-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Media Ponderada",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si sacas $10$ en tareas (valen $20\\%$) y $5$ en examen (vale $80\\%$), ¿cuál es tu promedio real?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "6.0",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "7.5",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "5.0",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "8.0",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Cálculo por Pesos:**\n$(10 \\cdot 0.20) + (5 \\cdot 0.80)$\n$= 2 + 4 = \\mathbf{6.0}$\nNota: El examen tiene más peso, por eso 'jala' la nota hacia abajo."
+      }
+    },
+    {
+      "id": "mate-probabilidad-estadistica-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Tipos de Muestreo",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si eliges a cada $10^a$ persona que entra a un supermercado siguiendo un orden, ¿qué tipo de muestreo es?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Sistemático",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Aleatorio Simple",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Estratificado",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Por Conglomerados",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Clave:** Hay una regla fija o intervalo ($k$).\nNo es al azar puro, sino que sigue un **sistema** (ej: 'uno sí, diez no')."
+      }
+    },
+    {
+      "id": "mate-probabilidad-estadistica-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Muestreo Estratificado",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si divides la población en grupos (ej. Hombre/Mujer) y sacas muestra proporcional de cada uno, es muestreo...",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Estratificado",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Aleatorio Simple",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Por conveniencia",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Sistemático",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Clave:** Creas capas o 'Estratos'.\nGarantiza que todos los subgrupos importantes estén representados justamente."
+      }
+    },
+    {
+      "id": "mate-probabilidad-estadistica-007",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Población vs Muestra",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál es la diferencia técnica entre Población y Muestra?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Población es el total, Muestra es una parte representativa",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Son lo mismo",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Población es pequeña, Muestra es grande",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Muestra son los humanos, Población los objetos",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Definición:**",
+        "pasos": [
+          "**Población (**$N$**):** El Universo completo (Todos).",
+          "**Muestra (**$n$**):** Un subconjunto seleccionado para estudiarlo."
+        ]
+      }
+    }
+  ]
+}

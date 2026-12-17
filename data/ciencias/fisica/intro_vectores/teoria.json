@@ -1,0 +1,266 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "cien-fisica-intro-vectores",
+    "materia": "Ciencias Experimentales",
+    "bloque": "Física",
+    "tema": "Mediciones y Vectores (Modular)",
+    "niveles": [
+      "secundaria",
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": []
+  },
+  "secciones": [
+    {
+      "id": "sistema-internacional-si-teoria",
+      "titulo": "Sistema Internacional (SI): Teoría",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Es el lenguaje universal de la ciencia. Se basa en 7 magnitudes fundamentales. ¡Ojo con las unidades oficiales!"
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Longitud ($L$) $\\to$ Metro ($m$)",
+              "descripcion": "",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Masa ($M$) $\\to$ Kilogramo ($kg$)",
+              "descripcion": "",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Tiempo ($T$) $\\to$ Segundo ($s$)",
+              "descripcion": "",
+              "tono": "principal"
+            }
+          ],
+          "titulo": "Las 3 Grandes (Mecánica)"
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "**Otras vitales:**\nTemperatura ($K$), Corriente ($A$), Mol ($mol$)."
+        }
+      ]
+    },
+    {
+      "id": "conversion-de-unidades-teoria",
+      "titulo": "Conversión de Unidades: Teoría",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Usamos el 'Factor de Conversión'. El truco es multiplicar por una fracción que valga 1, colocando la unidad que quieres eliminar en el lado opuesto."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "titulo": "Regla de Oro",
+          "texto": "Si tengo $km$ arriba, pongo $km$ abajo en el factor para que se cancelen.\n$\\frac{\\text{Dato}}{1} \\times \\frac{\\text{Unidad Deseada}}{\\text{Unidad a Eliminar}}$"
+        }
+      ]
+    },
+    {
+      "id": "conversion-de-unidades-practica",
+      "titulo": "Conversión de Unidades: Práctica",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Convierte la velocidad de un auto: $72 \\text{ km/h}$ a $\\text{m/s}$."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "titulo": "Paso a Paso",
+          "texto": "$72 \\frac{km}{h} \\times \\frac{1000 m}{1 km} \\times \\frac{1 h}{3600 s}$\n1. Multiplicar arriba: $72 \\times 1000 = 72,000$\n2. Dividir abajo: $3,600$\n$\\frac{72,000}{3,600} = \\mathbf{20 \\text{ m/s}}$"
+        }
+      ]
+    },
+    {
+      "id": "escalares-vs-vectores-teoria",
+      "titulo": "Escalares vs Vectores: Teoría",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "No es lo mismo decir 'hace 30 grados' (Escalar) que 'camina 10 metros al Norte' (Vector)."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "**Escalar:** Solo Magnitud.\n(Masa, Tiempo, Temperatura, Energía).\n\n**Vector:** Magnitud + Dirección + Sentido.\n(Velocidad, Fuerza, Desplazamiento)."
+        }
+      ]
+    },
+    {
+      "id": "descomposicion-vectorial-teoria",
+      "titulo": "Descomposición Vectorial: Teoría",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Cualquier vector diagonal se separa en dos sombras: una en el piso ($x$) y una en la pared ($y$)."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Eje X (Adyacente)",
+              "descripcion": "$F_x = F \\cdot \\cos(\\theta)$",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Eje Y (Opuesto)",
+              "descripcion": "$F_y = F \\cdot \\sin(\\theta)$",
+              "tono": "principal"
+            }
+          ],
+          "titulo": "Fórmulas (respecto a X)"
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "Tip: Recuerda 'Cos-tado' (lado acostado)."
+        }
+      ]
+    },
+    {
+      "id": "descomposicion-vectorial-practica",
+      "titulo": "Descomposición Vectorial: Práctica",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Una fuerza de $100 N$ jala una caja con un ángulo de $60^{\\circ}$. Calcula sus componentes."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "$F_x = 100 \\cdot \\cos(60^{\\circ}) = 100(0.5) = \\mathbf{50 N}$",
+              "descripcion": "",
+              "tono": "principal"
+            },
+            {
+              "titulo": "$F_y = 100 \\cdot \\sin(60^{\\circ}) = 100(0.866) = \\mathbf{86.6 N}$",
+              "descripcion": "",
+              "tono": "principal"
+            }
+          ],
+          "titulo": "Solución"
+        }
+      ]
+    },
+    {
+      "id": "vector-resultante-teoria",
+      "titulo": "Vector Resultante: Teoría",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Si tenemos las componentes $x$ e $y$, usamos a Pitágoras para reconstruir el vector original."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "titulo": "Magnitud (Hipotenusa)",
+          "texto": "$R = \\sqrt{R_x^2 + R_y^2}$\n**Dirección (Ángulo):**\n$\\theta = \\tan^{-1}\\left(\\frac{R_y}{R_x}\\right)$"
+        }
+      ]
+    },
+    {
+      "id": "vector-resultante-practica",
+      "titulo": "Vector Resultante: Práctica",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Si una persona camina $3m$ al Este ($x$) y luego $4m$ al Norte ($y$), ¿cuánto se desplazó realmente?"
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "titulo": "Cálculo de R",
+          "texto": "$R = \\sqrt{3^2 + 4^2} = \\sqrt{9 + 16} = \\sqrt{25}$\n$R = \\mathbf{5 \\text{ metros}}$\n**Ángulo:** $\\tan^{-1}(4/3) \\approx 53.1^{\\circ}$"
+        }
+      ]
+    }
+  ]
+}

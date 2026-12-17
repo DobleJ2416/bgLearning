@@ -1,0 +1,24 @@
+{
+  "meta": {
+    "materia": "Literatura",
+    "bloque": "Géneros Literarios",
+    "tema": "Clasificación (Épico, Lírico, Dramático)"
+  },
+  "contenido": [
+    {
+      "titulo": "1. Los 3 Géneros Mayores (Aristoteles)",
+      "texto": "Aristóteles fue el primero en clasificar las obras literarias. Esta división sigue vigente hoy en día.",
+      "formula": "<div class='example-card is-theory'><div style='display:grid; grid-template-columns: 1fr 1fr 1fr; gap:10px;'><div style='background:rgba(52, 152, 219, 0.1); border-top:4px solid #3498DB; padding:10px; border-radius:4px; text-align:center;'><div style='font-size:2em;'>⚔️</div><div style='color:#3498DB; font-weight:bold; margin-bottom:5px;'>Épico (Narrativo)</div><div style='font-size:0.85em;'><b>Objetivo</b><br>Contar hechos o hazañas.<br><i>(Novelas, Cuentos)</i></div></div><div style='background:rgba(231, 76, 60, 0.1); border-top:4px solid #E74C3C; padding:10px; border-radius:4px; text-align:center;'><div style='font-size:2em;'>💖</div><div style='color:#E74C3C; font-weight:bold; margin-bottom:5px;'>Lírico (Poético)</div><div style='font-size:0.85em;'><b>Subjetivo</b><br>Expresar sentimientos.<br><i>(Poemas, Canciones)</i></div></div><div style='background:rgba(155, 89, 182, 0.1); border-top:4px solid #9B59B6; padding:10px; border-radius:4px; text-align:center;'><div style='font-size:2em;'>🎭</div><div style='color:#9B59B6; font-weight:bold; margin-bottom:5px;'>Dramático (Teatro)</div><div style='font-size:0.85em;'><b>Acción</b><br>Diálogo para ser actuado.<br><i>(Tragedias, Comedias)</i></div></div></div></div>"
+    },
+    {
+      "titulo": "2. Subgéneros Narrativos (Contar)",
+      "texto": "Dependiendo de su extensión y tema, la narrativa se divide en:",
+      "formula": "<div class='example-card is-theory'><ul style='list-style:none; padding:0; margin:0;'><li style='margin-bottom:8px; background:rgba(255,255,255,0.05); padding:8px; border-radius:6px; border-left:4px solid #3498DB;'><b>📘 Novela:</b> Narración extensa, compleja, con muchos personajes y tramas secundarias. (<i>Don Quijote</i>).</li><li style='margin-bottom:8px; background:rgba(255,255,255,0.05); padding:8px; border-radius:6px; border-left:4px solid #2ECC71;'><b>📄 Cuento:</b> Narración breve, pocos personajes y un final rápido. (<i>El Gato Negro</i>).</li><li style='margin-bottom:8px; background:rgba(255,255,255,0.05); padding:8px; border-radius:6px; border-left:4px solid #F1C40F;'><b>🏛️ Epopeya:</b> Relato antiguo de héroes y dioses fundadores de naciones. (<i>La Ilíada</i>).</li></ul></div>"
+    },
+    {
+      "titulo": "3. Subgéneros Dramáticos (Actuar)",
+      "texto": "El teatro se clasifica según el destino de sus protagonistas. ¿Lloras o ríes?",
+      "formula": "<div class='example-card is-theory'><table style='width:100%; border-collapse:collapse; font-size:0.9em;'><tr style='border-bottom:1px solid #555;'><th style='padding:6px; width:30%;'>Tipo</th><th style='padding:6px;'>Características</th></tr><tr><td style='padding:8px; border-bottom:1px solid #444; font-weight:bold; color:#E74C3C;'>Tragedia 😭</td><td style='padding:8px; border-bottom:1px solid #444;'>Personajes nobles luchan contra un <b>destino fatal</b>. El final siempre es funesto (muerte/destrucción).<br><i>Ej: Edipo Rey.</i></td></tr><tr><td style='padding:8px; border-bottom:1px solid #444; font-weight:bold; color:#F39C12;'>Comedia 😂</td><td style='padding:8px; border-bottom:1px solid #444;'>Tono humorístico. Critica vicios sociales mediante la risa. Final feliz.<br><i>Ej: Las nubes.</i></td></tr><tr><td style='padding:8px; font-weight:bold; color:#9B59B6;'>Drama 😐</td><td style='padding:8px;'>Mezcla lo trágico y lo cómico. Es lo más parecido a la vida real.<br><i>Ej: Fuenteovejuna.</i></td></tr></table></div>"
+    }
+  ]
+}

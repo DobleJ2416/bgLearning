@@ -1,0 +1,479 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "ingl-tenses-past",
+  "preguntas": [
+    {
+      "id": "ingl-tenses-past-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Regular Verbs",
+      "seccionTeoriaId": "verbos-regulares-e-irregulares",
+      "enunciado": {
+        "texto": "Yesterday, I ______ football with my friends.",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "play", "esFormula": false },
+        { "id": "b", "texto": "played", "esFormula": false },
+        { "id": "c", "texto": "plaied", "esFormula": false },
+        { "id": "d", "texto": "playing", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "'Yesterday' indica pasado, y 'play' termina en vocal + 'y'.",
+      "explicacion": {
+        "texto": "'Yesterday' marca pasado simple. Como 'play' es regular y termina en vocal + y, solo agregamos **-ed**: **played** (nunca 'plaied')."
+      }
+    },
+    {
+      "id": "ingl-tenses-past-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Irregular Verbs",
+      "seccionTeoriaId": "verbos-regulares-e-irregulares",
+      "enunciado": {
+        "texto": "She ______ to Paris last year. (Verb: Go)",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "goed", "esFormula": false },
+        { "id": "b", "texto": "gone", "esFormula": false },
+        { "id": "c", "texto": "went", "esFormula": false },
+        { "id": "d", "texto": "going", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "'Go' es irregular y cambia por completo en pasado simple (no uses su participio).",
+      "explicacion": {
+        "texto": "El pasado simple irregular de 'go' es **went** ('She **went** to Paris'). 'Gone' es el participio pasado y requiere 'have/has'."
+      }
+    },
+    {
+      "id": "ingl-tenses-past-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Negative Past",
+      "seccionTeoriaId": "el-auxiliar-did",
+      "enunciado": {
+        "texto": "I ______ the answer.",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "didn't knew", "esFormula": false },
+        { "id": "b", "texto": "don't knew", "esFormula": false },
+        { "id": "c", "texto": "didn't know", "esFormula": false },
+        { "id": "d", "texto": "not know", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "Recuerda: cuando aparece 'didn't', el verbo principal vuelve a su forma base.",
+      "explicacion": {
+        "texto": "El auxiliar **didn't** ya marca el pasado, por lo que el verbo regresa a su forma base: **didn't know** (nunca 'didn't knew')."
+      }
+    },
+    {
+      "id": "ingl-tenses-past-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Regular Verbs (-ed)",
+      "seccionTeoriaId": "verbos-regulares-e-irregulares",
+      "enunciado": {
+        "texto": "Complete the sentence: 'Last weekend, we ______ hard to finish the prototype.' (work)",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "worked", "esFormula": false },
+        { "id": "b", "texto": "work", "esFormula": false },
+        { "id": "c", "texto": "working", "esFormula": false },
+        { "id": "d", "texto": "works", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "'Last weekend' señala una acción terminada en el pasado y 'work' es regular.",
+      "explicacion": {
+        "texto": "Con la clave de pasado **Last weekend** y el verbo regular 'work', simplemente añadimos **-ed**: **worked**."
+      }
+    },
+    {
+      "id": "ingl-tenses-past-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Irregular Verbs (Buy)",
+      "seccionTeoriaId": "verbos-regulares-e-irregulares",
+      "enunciado": {
+        "texto": "Complete the sentence: 'Two days ago, Marco ______ a new calculator for his exam.' (buy)",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "buyed", "esFormula": false },
+        { "id": "b", "texto": "buys", "esFormula": false },
+        { "id": "c", "texto": "buying", "esFormula": false },
+        { "id": "d", "texto": "bought", "esFormula": false }
+      ],
+      "correcta": "d",
+      "pista": "'Buy' es un verbo irregular muy común en pasado simple.",
+      "explicacion": {
+        "texto": "'Buy' es irregular y su pasado simple es **bought** ('buyed' no existe en inglés)."
+      }
+    },
+    {
+      "id": "ingl-tenses-past-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Questions with Did",
+      "seccionTeoriaId": "el-auxiliar-did",
+      "enunciado": {
+        "texto": "Complete the question: '______ you watch the documentary last night?'",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Did", "esFormula": false },
+        { "id": "b", "texto": "Do", "esFormula": false },
+        { "id": "c", "texto": "Were", "esFormula": false },
+        { "id": "d", "texto": "Was", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "'Last night' indica pasado y la pregunta tiene un verbo de acción ('watch').",
+      "explicacion": {
+        "texto": "Para hacer preguntas en pasado simple con verbos de acción ('watch'), siempre usamos el auxiliar **Did** al inicio: '**Did** you watch...?'."
+      }
+    },
+    {
+      "id": "ingl-tenses-past-007",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Negative Past (Didn't)",
+      "seccionTeoriaId": "el-auxiliar-did",
+      "enunciado": {
+        "texto": "Complete the negative sentence: 'She ______ to the concert because she had a cold.' (go)",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "didn't went", "esFormula": false },
+        { "id": "b", "texto": "didn't go", "esFormula": false },
+        { "id": "c", "texto": "wasn't go", "esFormula": false },
+        { "id": "d", "texto": "not went", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "Usa el auxiliar negativo de pasado seguido de la forma base del verbo.",
+      "explicacion": {
+        "texto": "Como **didn't** absorbe la marca de pasado, el verbo debe ir en forma base: 'She **didn't go**' (nunca 'didn't went')."
+      }
+    },
+    {
+      "id": "ingl-tenses-past-008",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Regular Verbs Spelling (-ied / doubled consonant)",
+      "seccionTeoriaId": "verbos-regulares-e-irregulares",
+      "enunciado": {
+        "texto": "Choose the pair with the CORRECT past simple spelling of 'study' and 'stop':",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "studyed / stoped", "esFormula": false },
+        { "id": "b", "texto": "studied / stoped", "esFormula": false },
+        { "id": "c", "texto": "studyed / stopped", "esFormula": false },
+        { "id": "d", "texto": "studied / stopped", "esFormula": false }
+      ],
+      "correcta": "d",
+      "pista": "Consonante + 'y' cambia antes de '-ed', y un verbo corto consonante-vocal-consonante duplica su última letra.",
+      "explicacion": {
+        "texto": "Ambas son reglas ortográficas clave de los verbos regulares en pasado:",
+        "pasos": [
+          "**study → studied** (consonante + y cambia a **-ied**).",
+          "**stop → stopped** (verbo corto consonante-vocal-consonante duplica la consonante final)."
+        ]
+      }
+    },
+    {
+      "id": "ingl-tenses-past-009",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Irregular Verbs (See / Write)",
+      "seccionTeoriaId": "verbos-regulares-e-irregulares",
+      "enunciado": {
+        "texto": "Complete the sentence: 'We ______ a shooting star last night and ______ about it in our journal.' (see / write)",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "saw / wrote", "esFormula": false },
+        { "id": "b", "texto": "seen / writed", "esFormula": false },
+        { "id": "c", "texto": "seed / wrote", "esFormula": false },
+        { "id": "d", "texto": "saw / written", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Ambos son irregulares; evita usar los participios ('seen', 'written') en pasado simple.",
+      "explicacion": {
+        "texto": "Las formas correctas en **Simple Past** son **see → saw** y **write → wrote** ('seen' y 'written' son participios pasados)."
+      }
+    },
+    {
+      "id": "ingl-tenses-past-010",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "WH- Questions in Past Simple",
+      "seccionTeoriaId": "el-auxiliar-did",
+      "enunciado": {
+        "texto": "Select the grammatically CORRECT question in Simple Past:",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Where did you went yesterday?", "esFormula": false },
+        { "id": "b", "texto": "Where did you go yesterday?", "esFormula": false },
+        { "id": "c", "texto": "Where you went yesterday?", "esFormula": false },
+        { "id": "d", "texto": "Where were you go yesterday?", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "Estructura: WH + did + sujeto + verbo en forma base.",
+      "explicacion": {
+        "texto": "En preguntas WH en pasado usamos **WH + did + sujeto + verbo base**: '**Where did you go yesterday?**'. No se conjuga 'went' cuando ya está 'did'."
+      }
+    },
+    {
+      "id": "ingl-tenses-past-011",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Past Simple of To Be (Was / Were)",
+      "seccionTeoriaId": "el-auxiliar-did",
+      "enunciado": {
+        "texto": "Complete the sentence: 'The library ______ closed yesterday, so we ______ able to borrow the book.'",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "was / didn't be", "esFormula": false },
+        { "id": "b", "texto": "were / wasn't", "esFormula": false },
+        { "id": "c", "texto": "did / weren't", "esFormula": false },
+        { "id": "d", "texto": "was / weren't", "esFormula": false }
+      ],
+      "correcta": "d",
+      "pista": "El verbo To Be en pasado usa 'was / were' y NUNCA se combina con 'did' ni 'didn't'.",
+      "explicacion": {
+        "texto": "En pasado simple, **To Be** se conjuga como **was** (singular: 'The library **was**') y **were** (plural: 'we **weren't**'). Jamás se usa 'didn't be'."
+      }
+    },
+    {
+      "id": "ingl-tenses-past-012",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Short Answers with Did",
+      "seccionTeoriaId": "el-auxiliar-did",
+      "enunciado": {
+        "texto": "Complete the dialogue: 'Did Sofia finish her report on time?' — 'Yes, ______.'",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "she finished", "esFormula": false },
+        { "id": "b", "texto": "she was", "esFormula": false },
+        { "id": "c", "texto": "she did", "esFormula": false },
+        { "id": "d", "texto": "did she", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "Las respuestas cortas repiten el mismo auxiliar con el que comenzó la pregunta.",
+      "explicacion": {
+        "texto": "Como la pregunta inicia con **Did**, la respuesta corta afirmativa usa **Yes, + pronombre + did**: 'Yes, **she did**'."
+      }
+    },
+    {
+      "id": "ingl-tenses-past-013",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Irregular Verbs (Simple Past vs Participle)",
+      "seccionTeoriaId": "verbos-regulares-e-irregulares",
+      "enunciado": {
+        "texto": "Choose the sentence where ALL past simple verb forms are correct:",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "He took the train, came home early, and ate dinner.", "esFormula": false },
+        { "id": "b", "texto": "He taken the train, comed home early, and eaten dinner.", "esFormula": false },
+        { "id": "c", "texto": "He took the train, come home early, and eated dinner.", "esFormula": false },
+        { "id": "d", "texto": "He taked the train, came home early, and ate dinner.", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Comprueba el pasado simple de 'take', 'come' y 'eat' sin confundir con participios.",
+      "explicacion": {
+        "texto": "Los tres pasados simples irregulares correctos son **take → took**, **come → came** y **eat → ate** ('taken' y 'eaten' son participios, y 'taked / comed / eated' no existen)."
+      }
+    },
+    {
+      "id": "ingl-tenses-past-014",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Did vs Was/Were in Questions",
+      "seccionTeoriaId": "el-auxiliar-did",
+      "enunciado": {
+        "texto": "Choose the pair that completes both questions correctly:\n'______ you tired after the trip?' — '______ you sleep well last night?'",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Did / Did", "esFormula": false },
+        { "id": "b", "texto": "Were / Did", "esFormula": false },
+        { "id": "c", "texto": "Did / Were", "esFormula": false },
+        { "id": "d", "texto": "Was / Did", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "Fíjate si después de 'you' hay un adjetivo ('tired') o un verbo de acción ('sleep').",
+      "explicacion": {
+        "texto": "La elección entre **Were** y **Did** depende de si hay otro verbo de acción:",
+        "pasos": [
+          "'tired' es un adjetivo (no hay verbo de acción) → usamos To Be en pasado: **Were** you tired?",
+          "'sleep' es un verbo de acción → usamos el auxiliar **Did**: **Did** you sleep well?"
+        ]
+      }
+    },
+    {
+      "id": "ingl-tenses-past-015",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Error Detection (Double Past)",
+      "seccionTeoriaId": "verbos-regulares-e-irregulares",
+      "enunciado": {
+        "texto": "Identify the sentence that contains a grammatical ERROR:",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "They built a small solar car three months ago.", "esFormula": false },
+        { "id": "b", "texto": "We didn't have enough time to visit the museum.", "esFormula": false },
+        { "id": "c", "texto": "Did your sister enjoyed the concert last Saturday?", "esFormula": false },
+        { "id": "d", "texto": "Were your classmates ready for the chemistry lab?", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "Busca un error de 'doble pasado' donde aparezca 'Did' junto a un verbo con '-ed'.",
+      "explicacion": {
+        "texto": "'Did your sister **enjoyed**' tiene doble marca de pasado. Como ya está el auxiliar **Did**, el verbo principal debe ir en forma base: 'Did your sister **enjoy** the concert last Saturday?'."
+      }
+    }
+  ]
+}

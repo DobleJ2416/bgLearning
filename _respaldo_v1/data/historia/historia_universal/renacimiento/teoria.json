@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "materia": "Historia Universal",
+    "bloque": "Edad Media y Renacimiento",
+    "tema": "El paso del Teocentrismo al Humanismo"
+  },
+  "contenido": [
+    {
+      "titulo": "1. La Edad Media (S. V - XV): El Sistema Feudal",
+      "texto": "Una época dominada por la religión y la tierra. No existían los países como hoy, sino reinos divididos.",
+      "formula": "<div class='example-card is-theory'><div style='display:flex; flex-direction:column; gap:10px;'><div style='background:rgba(52, 152, 219, 0.1); border-left:4px solid #3498DB; padding:10px;'><div style='font-weight:bold; color:#2980B9;'>🏰 Feudalismo</div><div style='font-size:0.9em;'>El rey tenía poca autoridad. El poder real lo tenían los <b>Señores Feudales</b> (dueños de la tierra). Los campesinos (siervos) pagaban tributo a cambio de protección.</div></div><div style='background:rgba(142, 68, 173, 0.1); border-left:4px solid #9B59B6; padding:10px;'><div style='font-weight:bold; color:#8E44AD;'>✝️ Teocentrismo</div><div style='font-size:0.9em;'><b>Dios es el centro del universo.</b> La Iglesia Católica tenía el control total del conocimiento, la moral y la política. Todo lo que pasaba era \"voluntad divina\".</div></div></div></div>"
+    },
+    {
+      "titulo": "2. El Fin de la Edad Media (1453 y 1492)",
+      "texto": "Dos eventos clave derribaron el viejo mundo y obligaron a Europa a cambiar.",
+      "formula": "<div class='example-card is-theory'><div style='display:grid; grid-template-columns: 1fr 1fr; gap:10px;'><div style='border:1px solid #C0392B; padding:8px; border-radius:6px;'><div style='color:#C0392B; font-weight:bold; text-align:center;'>1453: Caída de Constantinopla</div><div style='font-size:0.85em; margin-top:5px;'>Los turcos toman la ciudad. <b>Cierran la ruta comercial</b> a Asia (Especias). Europa necesita nuevas rutas urgentemente.</div></div><div style='border:1px solid #27AE60; padding:8px; border-radius:6px;'><div style='color:#27AE60; font-weight:bold; text-align:center;'>1492: Descubrimiento de América</div><div style='font-size:0.85em; margin-top:5px;'>Buscando esas nuevas rutas, Colón llega a América. El mundo se hace enorme y global.</div></div></div></div>"
+    },
+    {
+      "titulo": "3. El Renacimiento: El Despertar",
+      "texto": "Surgió en Italia (Florencia). La gente dejó de mirar solo al cielo y empezó a mirarse a sí misma.",
+      "formula": "<div class='example-card is-theory'><div style='border-left:4px solid #F1C40F; padding-left:10px;'><div style='font-weight:bold; color:#D35400;'>🧠 Humanismo (Antropocentrismo)</div><div style='font-size:0.9em; margin-bottom:10px;'>El <b>Ser Humano</b> se vuelve el centro y la medida de todas las cosas. Se rescata la cultura de Grecia y Roma (lo Clásico).</div><div style='background:rgba(241, 196, 15, 0.1); padding:8px; border-radius:4px;'><div style='font-weight:bold; font-size:0.9em;'>Genios del Periodo:</div><ul style='padding-left:20px; margin:0; font-size:0.85em;'><li><b>Leonardo da Vinci:</b> El hombre universal (Pintor, ingeniero, anatomista).</li><li><b>Miguel Ángel:</b> Capilla Sixtina y El David.</li><li><b>Nicolás Copérnico:</b> Teoría Heliocéntrica (El Sol es el centro, no la Tierra).</li></ul></div></div></div>"
+    },
+    {
+      "titulo": "4. La Revolución Tecnológica: La Imprenta",
+      "texto": "El invento más importante del milenio. Antes, los libros se copiaban a mano (tardaban años).",
+      "formula": "<div class='example-card is-theory'><div style='display:flex; align-items:center; gap:15px; background:rgba(44, 62, 80, 0.1); padding:10px; border-radius:6px;'><div style='font-size:2em;'>📚</div><div><div style='font-weight:bold; color:#2C3E50;'>Johannes Gutenberg (1440)</div><div style='font-size:0.9em;'>Inventa la imprenta de tipos móviles. El conocimiento se vuelve barato y accesible. Sin esto, la ciencia y la Reforma Protestante no hubieran sido posibles.</div></div></div></div>"
+    },
+    {
+      "titulo": "5. La Reforma Protestante (1517)",
+      "texto": "La Iglesia Católica se rompe. Un monje alemán desafía al Papa.",
+      "formula": "<div class='example-card is-theory'><div style='border-left:4px solid #E74C3C; padding-left:10px;'><div style='font-weight:bold; color:#C0392B;'>🔨 Martín Lutero</div><div style='font-size:0.9em;'>Pegó sus <b>95 Tesis</b> en la iglesia de Wittenberg.<br><b>¿Qué criticaba?</b> La venta de indulgencias (pagar para ir al cielo) y la corrupción del clero.<br><b>Consecuencia:</b> Nacen las iglesias protestantes (Luterana, Calvinista, Anglicana) y Europa se divide en guerras religiosas.</div></div></div>"
+    }
+  ]
+}

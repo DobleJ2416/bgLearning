@@ -1,0 +1,322 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "mate-aritmetica-jerarquia",
+    "materia": "Matemáticas",
+    "bloque": "Aritmética",
+    "tema": "Jerarquía de Operaciones",
+    "niveles": [
+      "secundaria",
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": {
+      "youtubeId": "FIjylO9QmPE",
+      "duracionMin": 5,
+      "titulo": "Jerarquía de Operaciones"
+    },
+    "tags": [
+      "pemdas",
+      "orden",
+      "aritmetica"
+    ]
+  },
+  "secciones": [
+    {
+      "id": "por-que-existe-un-orden",
+      "titulo": "¿Por qué existe un orden?",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Sin reglas, las matemáticas serían un caos. Observa cómo cambia el resultado si ignoramos la jerarquía."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "El Problema\n2 + 3 × 4\n\n20\n❌ Sin Orden\n(Sumaste primero)\n14\n✅ Correcto\n(Multiplicaste primero)"
+        }
+      ],
+      "puntosClave": [
+        "Regla de oro: Las operaciones complejas (×, ÷) pesan más que las simples (+, -)."
+      ]
+    },
+    {
+      "id": "tabla-maestra-pemdas",
+      "titulo": "Tabla Maestra PEMDAS",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Memoriza esta estructura. Se lee de arriba hacia abajo."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Concepto",
+              "descripcion": "P",
+              "tono": "definicion"
+            },
+            {
+              "titulo": "Concepto",
+              "descripcion": "( )",
+              "tono": "definicion"
+            },
+            {
+              "titulo": "Paréntesis",
+              "descripcion": "",
+              "tono": "principal",
+              "ejemplo": "Agrupación"
+            },
+            {
+              "titulo": "Concepto",
+              "descripcion": "$(2+5)$",
+              "tono": "definicion"
+            },
+            {
+              "titulo": "Concepto",
+              "descripcion": "E",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Concepto",
+              "descripcion": "x²",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Exponentes",
+              "descripcion": "",
+              "tono": "principal",
+              "ejemplo": "Potencias/Raíces"
+            },
+            {
+              "titulo": "Concepto",
+              "descripcion": "$3^2$",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Concepto",
+              "descripcion": "MD",
+              "tono": "alerta"
+            },
+            {
+              "titulo": "Concepto",
+              "descripcion": "× ÷",
+              "tono": "alerta"
+            },
+            {
+              "titulo": "Mult. y Div.",
+              "descripcion": "",
+              "tono": "principal",
+              "ejemplo": "¡Empate! ➡️"
+            },
+            {
+              "titulo": "Concepto",
+              "descripcion": "$10 \\div 2$",
+              "tono": "alerta"
+            },
+            {
+              "titulo": "Concepto",
+              "descripcion": "AS",
+              "tono": "exito"
+            },
+            {
+              "titulo": "Concepto",
+              "descripcion": "+ -",
+              "tono": "exito"
+            },
+            {
+              "titulo": "Suma y Resta",
+              "descripcion": "",
+              "tono": "principal",
+              "ejemplo": "Al final"
+            },
+            {
+              "titulo": "Concepto",
+              "descripcion": "$5 - 1$",
+              "tono": "exito"
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "Las siglas MD y AS están en el mismo nivel de color porque tienen la misma jerarquía."
+      ]
+    },
+    {
+      "id": "la-regla-del-empate",
+      "titulo": "La Regla del Empate (➡️)",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Peligro: Multiplicación y División valen lo mismo. No gana la 'M', gana quien esté primero a la izquierda."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Ejemplo Trampa\n20 ÷ 4 × 5"
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Mal (Der a Izq)",
+              "descripcion": "20 ÷ 20",
+              "tono": "principal",
+              "ejemplo": "1"
+            },
+            {
+              "titulo": "Bien (Izq a Der)",
+              "descripcion": "5 × 5",
+              "tono": "principal",
+              "ejemplo": "25"
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "Aplica igual para Suma y Resta.",
+        "Imagina que estás leyendo un libro: siempre avanzas hacia la derecha."
+      ]
+    },
+    {
+      "id": "multiplicacion-implicita",
+      "titulo": "Multiplicación Implícita",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Los matemáticos ahorran tinta. Un número pegado a un paréntesis significa multiplicación."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "2(5 + 1)\n⬇️\n2 × (5 + 1)"
+        }
+      ],
+      "puntosClave": [
+        "3a significa '3 veces a'.",
+        "(2)(4) significa '2 por 4'."
+      ]
+    },
+    {
+      "id": "ejemplo-maestro-boss-level",
+      "titulo": "Ejemplo Maestro (Boss Level)",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Desglose paso a paso. Observa cómo la ecuación se simplifica."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Ejercicio Completo\n$10 + (2^3 - 4) \\times 5$"
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Concepto",
+              "descripcion": "Lógica",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Concepto",
+              "descripcion": "Ecuación",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Concepto",
+              "descripcion": "1.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Concepto",
+              "descripcion": "$10 + (8-4) \\times 5$",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Concepto",
+              "descripcion": "2.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Concepto",
+              "descripcion": "$10 + \\mathbf{4} \\times 5$",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Concepto",
+              "descripcion": "3.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Concepto",
+              "descripcion": "$10 + \\mathbf{20}$",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Concepto",
+              "descripcion": "4.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Concepto",
+              "descripcion": "$30$",
+              "tono": "exito"
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "Escribe cada paso en una línea nueva.",
+        "Si te saltas pasos, es más fácil cometer errores."
+      ]
+    }
+  ]
+}

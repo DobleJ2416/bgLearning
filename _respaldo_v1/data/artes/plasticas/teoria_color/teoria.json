@@ -1,0 +1,24 @@
+{
+  "meta": {
+    "materia": "Artes",
+    "bloque": "Artes Plásticas",
+    "tema": "Teoría del Color y Composición"
+  },
+  "contenido": [
+    {
+      "titulo": "1. El Círculo Cromático (Modelo RYB)",
+      "texto": "Es la rueda que organiza los colores. Para los pintores, todo nace de tres colores 'padres'.",
+      "formula": "<div class='example-card is-theory'><div style='display:grid; grid-template-columns: 1fr 1fr; gap:10px;'><div style='background:rgba(231, 76, 60, 0.1); border-top:4px solid #C0392B; padding:8px;'><div style='color:#C0392B; font-weight:bold;'>🔴 Primarios</div><div style='font-size:0.9em;'>No se pueden crear mezclando otros. Son la base.<br><b>Rojo, Amarillo y Azul.</b></div></div><div style='background:rgba(142, 68, 173, 0.1); border-top:4px solid #8E44AD; padding:8px;'><div style='color:#8E44AD; font-weight:bold;'>🟣 Secundarios</div><div style='font-size:0.9em;'>Nacen de mezclar dos primarios al 50%.<br>Amarillo + Azul = <b>Verde</b><br>Rojo + Amarillo = <b>Naranja</b><br>Rojo + Azul = <b>Violeta</b></div></div><div style='grid-column: span 2; background:rgba(44, 62, 80, 0.1); border-left:4px solid #2C3E50; padding:8px;'><div style='font-weight:bold; color:#2C3E50;'>Complementarios</div><div style='font-size:0.9em;'>Son los colores opuestos en el círculo. Al ponerlos juntos, vibran y resaltan al máximo.<br><i>Ejemplos:</i> Rojo vs. Verde (Navidad), Azul vs. Naranja (Cine de acción), Amarillo vs. Violeta (Lakers).</div></div></div></div>"
+    },
+    {
+      "titulo": "2. Temperatura del Color",
+      "texto": "Los colores transmiten sensaciones físicas de clima y emoción.",
+      "formula": "<div class='example-card is-theory'><div style='display:flex; flex-direction:column; gap:8px;'><div style='background:rgba(230, 126, 34, 0.1); border-left:4px solid #E67E22; padding:8px;'><div style='font-weight:bold; color:#D35400;'>🔥 Colores Cálidos</div><div style='font-size:0.9em;'>Rojos, Naranjas, Amarillos. Se asocian al fuego, sol y pasión. Visualmente parecen <b>acercarse</b> (se ven más grandes).</div></div><div style='background:rgba(52, 152, 219, 0.1); border-left:4px solid #3498DB; padding:8px;'><div style='font-weight:bold; color:#2980B9;'>❄️ Colores Fríos</div><div style='font-size:0.9em;'>Azules, Verdes, Violetas. Se asocian al agua, hielo y calma. Visualmente parecen <b>alejarse</b> (dar profundidad).</div></div></div></div>"
+    },
+    {
+      "titulo": "3. Composición: La Regla de los Tercios",
+      "texto": "¿Dónde pongo lo importante en mi dibujo? No siempre es en el centro.",
+      "formula": "<div class='example-card is-theory'><div style='border:1px solid #7F8C8D; padding:10px; border-radius:6px;'><div style='font-weight:bold; color:#2C3E50; text-align:center;'>📱 La Cuadrícula Mágica</div><div style='font-size:0.9em; margin-top:5px;'>Divide tu imagen en 9 cuadros iguales (como un gato #).<br>Los puntos donde se cruzan las líneas son los <b>Puntos Áureos</b> o de interés. El ojo humano busca esos puntos naturalmente, no el centro exacto.</div></div></div>"
+    }
+  ]
+}

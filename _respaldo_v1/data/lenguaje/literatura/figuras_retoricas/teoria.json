@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "materia": "Literatura",
+    "bloque": "Análisis Literario",
+    "tema": "Figuras Retóricas (Metáfora, Símil, Hipérbaton, etc.)"
+  },
+  "contenido": [
+    {
+      "titulo": "1. Metáfora vs. Símil (Comparación)",
+      "texto": "Ambas comparan dos cosas, pero una usa 'pegamento' y la otra es directa.",
+      "formula": "<div class='example-card is-theory'><div style='display:grid; grid-template-columns: 1fr 1fr; gap:10px;'><div style='background:rgba(52, 152, 219, 0.1); border-top:4px solid #3498DB; padding:10px; border-radius:4px;'><div style='color:#3498DB; font-weight:bold; margin-bottom:5px;'>Símil (Comparación)</div><div style='font-size:0.9em;'>Usa un nexo explícito: <b>como, cual, parece</b>.<br><br><i>\"Tus ojos son <b>como</b> el mar.\"</i></div></div><div style='background:rgba(155, 89, 182, 0.1); border-top:4px solid #9B59B6; padding:10px; border-radius:4px;'><div style='color:#9B59B6; font-weight:bold; margin-bottom:5px;'>Metáfora</div><div style='font-size:0.9em;'>Comparación directa. Sustituye la realidad.<br><br><i>\"Las perlas de tu boca\" (Dientes).</i></div></div></div></div>"
+    },
+    {
+      "titulo": "2. Hipérbole (La Exageración)",
+      "texto": "Es deformar la realidad aumentándola o disminuyéndola exageradamente para dar énfasis.",
+      "formula": "<div class='example-card is-theory'><div style='background:rgba(231, 76, 60, 0.1); border-left:4px solid #E74C3C; padding:10px; border-radius:4px; display:flex; align-items:center; gap:10px;'><div style='font-size:2em;'>😱</div><div><div style='font-weight:bold; color:#E74C3C;'>Drama Queen</div><div style='font-size:0.9em;'><i>\"Te lloré todo un río.\"</i><br><i>\"Me muero de hambre.\"</i><br>Físicamente imposible, pero emocionalmente real.</div></div></div></div>"
+    },
+    {
+      "titulo": "3. Prosopopeya (Personificación)",
+      "texto": "Darle cualidades humanas a objetos, animales o ideas abstractas.",
+      "formula": "<div class='example-card is-theory'><div style='background:rgba(46, 204, 113, 0.1); border-left:4px solid #2ECC71; padding:10px; border-radius:4px; display:flex; align-items:center; gap:10px;'><div style='font-size:2em;'>🧸</div><div><div style='font-weight:bold; color:#2ECC71;'>Efecto Disney</div><div style='font-size:0.9em;'><i>\"La luna nos sonreía.\"</i><br><i>\"El viento susurraba tu nombre.\"</i><br>Los objetos inanimados cobran vida, sienten o hablan.</div></div></div></div>"
+    },
+    {
+      "titulo": "4. Hipérbaton (El Desorden)",
+      "texto": "Alterar el orden lógico de las palabras (Sujeto + Verbo + Predicado) para que suene más elegante.",
+      "formula": "<div class='example-card is-theory'><div style='background:rgba(241, 196, 15, 0.1); border-left:4px solid #F1C40F; padding:10px; border-radius:4px; display:flex; align-items:center; gap:10px;'><div style='font-size:2em;'>👽</div><div><div style='font-weight:bold; color:#F39C12;'>Modo Yoda</div><div style='font-size:0.9em;'><b>Normal:</b> \"Las golondrinas volverán.\"<br><b>Hipérbaton:</b> \"Volverán las oscuras golondrinas.\"<br>Muy usado en el Barroco y por Sor Juana.</div></div></div></div>"
+    },
+    {
+      "titulo": "5. Antítesis y Oxímoron (Contraste)",
+      "texto": "Jugar con los opuestos para crear un conflicto o una nueva idea.",
+      "formula": "<div class='example-card is-theory'><div style='display:flex; flex-direction:column; gap:8px;'><div style='border-left:4px solid #7F8C8D; padding-left:10px;'><div style='font-weight:bold; color:#7F8C8D;'>Antítesis</div><div style='font-size:0.9em;'>Oponer dos frases contrarias.<br><i>\"Es tan corto el amor, y es tan largo el olvido.\"</i></div></div><div style='border-left:4px solid #34495E; padding-left:10px;'><div style='font-weight:bold; color:#34495E;'>Oxímoron</div><div style='font-size:0.9em;'>Unir dos palabras contradictorias en una misma idea.<br><i>\"Un silencio ensordecedor.\" / \"Fuego helado.\"</i></div></div></div></div>"
+    }
+  ]
+}

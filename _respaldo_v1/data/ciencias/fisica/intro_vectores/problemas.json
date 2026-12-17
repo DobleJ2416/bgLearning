@@ -1,0 +1,114 @@
+[
+  {
+    "id": "fis-01",
+    "nivel": "básico",
+    "tema": "Magnitudes Fundamentales",
+    "pregunta": "¿Cuál de las siguientes <b>NO</b> es una magnitud fundamental del Sistema Internacional (SI)?",
+    "opciones": [
+      "Velocidad ($m/s$)",
+      "Masa ($kg$)",
+      "Tiempo ($s$)",
+      "Temperatura ($K$)"
+    ],
+    "correcta": 0,
+    "explicacion": "<b>Análisis:</b><br>La velocidad es una magnitud <b>DERIVADA</b> porque necesitas medir dos cosas para obtenerla: Longitud y Tiempo ($d/t$)."
+  },
+  {
+    "id": "fis-02",
+    "nivel": "intermedio",
+    "tema": "Conversión de Unidades",
+    "pregunta": "Convierte la velocidad de un auto de $90 \\text{ km/h}$ a $m/s$.",
+    "opciones": [
+      "$25 \\text{ m/s}$",
+      "$30 \\text{ m/s}$",
+      "$15 \\text{ m/s}$",
+      "$900 \\text{ m/s}$"
+    ],
+    "correcta": 0,
+    "explicacion": "<b>Truco Rápido:</b><br>Para pasar de $km/h$ a $m/s$, solo divide entre <b>3.6</b>.<br>$$ \\frac{90}{3.6} = \\mathbf{\\textcolor{#2ECC71}{25 \\text{ m/s}}} $$"
+  },
+  {
+    "id": "fis-03",
+    "nivel": "avanzado",
+    "tema": "Análisis Dimensional",
+    "pregunta": "Si la ecuación es $x = at^2$ (donde $x$=distancia, $t$=tiempo), ¿cuáles son las dimensiones de $a$?",
+    "opciones": [
+      "$LT^{-2}$ (Aceleración)",
+      "$LT^{-1}$ (Velocidad)",
+      "$L^2T$",
+      "$M$"
+    ],
+    "correcta": 0,
+    "explicacion": "<b>Despeje Dimensional:</b><br>Queremos dejar a la '$a$' sola.<br>$$ [L] = [a][T]^2 \\rightarrow [a] = \\frac{[L]}{[T]^2} $$<br>Al subir el tiempo, el exponente se vuelve negativo: $\\mathbf{\\textcolor{#2ECC71}{LT^{-2}}}$."
+  },
+  {
+    "id": "fis-04",
+    "nivel": "básico",
+    "tema": "Escalar vs Vector",
+    "pregunta": "¿Cuál de las siguientes magnitudes se clasifica como <b>VECTOR</b>?",
+    "opciones": [
+      "Desplazamiento",
+      "Distancia",
+      "Temperatura",
+      "Tiempo"
+    ],
+    "correcta": 0,
+    "explicacion": "<b>Diferencia Clave:</b><br>$\\bullet$ Distancia: 'Caminé 10 pasos' (Escalar).<br>$\\bullet$ Desplazamiento: 'Caminé 10 pasos <b>hacia el Norte</b>' (Vector).<br>Los vectores necesitan dirección."
+  },
+  {
+    "id": "fis-05",
+    "nivel": "intermedio",
+    "tema": "Componentes de un Vector",
+    "pregunta": "Si un vector tiene magnitud $10$ y ángulo $30^{\\circ}$, ¿cómo calculas su componente en $X$?",
+    "opciones": [
+      "$10 \\cos(30^{\\circ})$",
+      "$10 \\sin(30^{\\circ})$",
+      "$10 \\tan(30^{\\circ})$",
+      "$10 / \\cos(30^{\\circ})$"
+    ],
+    "correcta": 0,
+    "explicacion": "<b>Mnemotecnia:</b><br>El eje $X$ suele ser el cateto <b>adyacente</b> (el que está pegado al ángulo).<br>Adyacente va con <b>Coseno</b> ($Vx = V \\cos \\theta$)."
+  },
+  {
+    "id": "fis-06",
+    "nivel": "intermedio",
+    "tema": "Suma de Vectores (Gráfica)",
+    "pregunta": "En el método del polígono, ¿cómo se deben conectar los vectores?",
+    "opciones": [
+      "Punta con Cola (Uno detrás del otro)",
+      "Punta con Punta",
+      "Cola con Cola",
+      "Paralelos"
+    ],
+    "correcta": 0,
+    "explicacion": "Imagina un camino. Donde termina el primer vector (punta), empieza el siguiente (cola).<br>El resultado es la línea directa desde el <b>Inicio</b> hasta el <b>Final</b>."
+  },
+  {
+    "id": "fis-07",
+    "nivel": "avanzado",
+    "tema": "Conversión Compuesta (Densidad)",
+    "pregunta": "La densidad del agua es $1 \\text{ g/cm}^3$. ¿Cuánto equivale en el Sistema Internacional ($kg/m^3$)?",
+    "opciones": [
+      "$1000 \\text{ kg/m}^3$",
+      "$1 \\text{ kg/m}^3$",
+      "$0.001 \\text{ kg/m}^3$",
+      "$100 \\text{ kg/m}^3$"
+    ],
+    "correcta": 0,
+    "explicacion": "<b>Lógica de Escala:</b><br>Un metro cúbico es ENORME comparado con un centímetro cúbico (un dado).<br>Aunque $1g$ es poco, $1m^3$ de agua pesa una tonelada:<br>$$ 1 \\times 1000 = \\mathbf{\\textcolor{#2ECC71}{1000 \\text{ kg/m}^3}} $$"
+  },
+  {
+    "id": "fis-08",
+    "nivel": "intermedio",
+    "tema": "Notación Científica",
+    "pregunta": "¿Cómo se escribe $0.000052$ en notación científica correcta?",
+    "opciones": [
+      "$5.2 \\times 10^{-5}$",
+      "$5.2 \\times 10^{5}$",
+      "$52 \\times 10^{-6}$",
+      "$0.5 \\times 10^{-4}$"
+    ],
+    "correcta": 0,
+    "explicacion": "Movemos el punto decimal 5 lugares a la derecha para dejar un solo número entero ($5.2$).<br>Al mover a la derecha (número pequeño), el exponente es negativo ($-5$)."
+  }
+]

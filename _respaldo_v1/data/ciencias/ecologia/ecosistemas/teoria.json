@@ -1,0 +1,59 @@
+{
+  "meta": {
+    "materia": "Ecología",
+    "bloque": "Ecosistemas y Biomas",
+    "tema": "Estructura del Medio Ambiente"
+  },
+  "contenido": [
+    {
+      "titulo": "1.1.1 Niveles de Organización",
+      "texto": "La ecología estudia la vida en una jerarquía, desde uno solo hasta todo el planeta.",
+      "formula": "<div class='example-card is-theory'><div style='margin-bottom:10px;'><div style='text-align:right; font-weight:bold; color:#3498DB; margin-bottom:4px;'>1. Población</div><div style='text-align:left; border-right:3px solid #3498DB; padding-right:8px;'>Conjunto de individuos de la <b>misma especie</b> que viven en el mismo lugar y tiempo (Ej. Manada de lobos).</div></div><div style='margin-bottom:10px;'><div style='text-align:right; font-weight:bold; color:#E67E22; margin-bottom:4px;'>2. Comunidad</div><div style='text-align:left; border-right:3px solid #E67E22; padding-right:8px;'>Conjunto de <b>diferentes poblaciones</b> interactuando (Ej. Lobos + Pinos + Conejos).</div></div><div><div style='text-align:right; font-weight:bold; color:#27AE60; margin-bottom:4px;'>3. Ecosistema</div><div style='text-align:left; border-right:3px solid #27AE60; padding-right:8px;'>La Comunidad (vivos) + El Medio Físico (clima, suelo, agua). Es la interacción total.</div></div></div> "
+    },
+    {
+      "titulo": "1.2.1 Factores del Ecosistema",
+      "texto": "¿Qué compone un ecosistema? Lo que vive y lo que no.",
+      "formula": "<div class='example-card is-theory'><table style='width:100%; border-collapse:collapse; font-size:0.9em; text-align:center;'><tr style='border-bottom:2px solid #BDC3C7;'><th style='padding:8px; border-right:1px solid #eee;'>Tipo</th><th style='padding:8px; color:#2ECC71; border-right:1px solid #eee;'>🐰 Bióticos<br><small>(Vivos)</small></th><th style='padding:8px; color:#95A5A6;'>☀️ Abióticos<br><small>(No Vivos)</small></th></tr><tr style='border-bottom:1px solid #eee;'><td style='padding:8px; font-weight:bold; border-right:1px solid #eee;'>Definición</td><td style='padding:8px; border-right:1px solid #eee;'>Todos los seres vivos y sus interacciones.</td><td style='padding:8px;'>Factores físicos y químicos que permiten la vida.</td></tr><tr style='border-bottom:1px solid #eee;'><td style='padding:8px; font-weight:bold; border-right:1px solid #eee;'>Ejemplos</td><td style='padding:8px; border-right:1px solid #eee;'>Animales, Plantas, Hongos, Bacterias.</td><td style='padding:8px;'>Luz solar, Temperatura, Agua, pH del suelo, Aire.</td></tr></table></div>"
+    },
+    {
+      "titulo": "1.3.1 Cadena Trófica (Energía)",
+      "texto": "¿Quién se come a quién? El flujo de energía en el ecosistema.",
+      "formula": "<div class='example-card is-theory'><div style='margin-bottom:10px;'><div style='text-align:right; font-weight:bold; color:#27AE60; margin-bottom:4px;'>Productores (Autótrofos)</div><div style='text-align:left; border-right:3px solid #27AE60; padding-right:8px;'>La base. Plantas y algas que fabrican su propia comida usando el sol (Fotosíntesis).</div></div><div style='margin-bottom:10px;'><div style='text-align:right; font-weight:bold; color:#E74C3C; margin-bottom:4px;'>Consumidores (Heterótrofos)</div><div style='text-align:left; border-right:3px solid #E74C3C; padding-right:8px;'>Comen a otros. <b>Primarios</b> (Herbívoros), <b>Secundarios</b> (Carnívoros) y <b>Terciarios</b> (Depredadores tope).</div></div><div><div style='text-align:right; font-weight:bold; color:#8E44AD; margin-bottom:4px;'>Descomponedores</div><div style='text-align:left; border-right:3px solid #8E44AD; padding-right:8px;'>Hongos y bacterias. Reciclan la materia muerta y devuelven nutrientes al suelo.</div></div></div>"
+    },
+    {
+      "titulo": "1.4.1 Relaciones Ecológicas",
+      "texto": "Cómo interactúan las especies. Simbiosis y competencia.",
+      "formula": "<div class='example-card is-theory'><table style='width:100%; border-collapse:collapse; font-size:0.9em; text-align:center;'><tr style='border-bottom:2px solid #BDC3C7;'><th style='padding:8px; border-right:1px solid #eee;'>Relación</th><th style='padding:8px; border-right:1px solid #eee;'>Efecto</th><th style='padding:8px;'>Ejemplo</th></tr><tr style='border-bottom:1px solid #eee;'><td style='padding:8px; font-weight:bold; border-right:1px solid #eee; color:#27AE60;'>Mutualismo</td><td style='padding:8px; border-right:1px solid #eee;'>$(+/+)$<br>Ambos ganan</td><td style='padding:8px;'>Abeja y Flor.<br>(Polen a cambio de néctar).</td></tr><tr style='border-bottom:1px solid #eee;'><td style='padding:8px; font-weight:bold; border-right:1px solid #eee; color:#F39C12;'>Comensalismo</td><td style='padding:8px; border-right:1px solid #eee;'>$(+/0)$<br>Uno gana, otro igual</td><td style='padding:8px;'>Rémora y Tiburón.<br>(Rémora come sobras, tiburón ni se entera).</td></tr><tr style='border-bottom:1px solid #eee;'><td style='padding:8px; font-weight:bold; border-right:1px solid #eee; color:#E74C3C;'>Parasitismo</td><td style='padding:8px; border-right:1px solid #eee;'>$(+/-)$<br>Uno gana, otro pierde</td><td style='padding:8px;'>Piojo y Humano.<br>(Piojo chupa sangre, humano sufre).</td></tr><tr><td style='padding:8px; font-weight:bold; border-right:1px solid #eee; color:#C0392B;'>Competencia</td><td style='padding:8px; border-right:1px solid #eee;'>$(-/-)$<br>Ambos gastan energía</td><td style='padding:8px;'>Dos leones peleando por territorio.</td></tr></table></div>"
+    },
+    {
+      "titulo": "1.5.1 Biomas Terrestres: Visión General",
+      "texto": "Zonas bioclimáticas definidas por su clima y vegetación dominante.",
+      "formula": "<div class='example-card is-theory'><div style='text-align:center; margin-bottom:10px;'><b>Los 2 factores clave:</b></div><div style='display:flex; justify-content:space-around; margin-bottom:12px;'><div style='color:#E74C3C;'>🌡️ Temperatura</div><div style='color:#3498DB;'>💧 Precipitación (Lluvia)</div></div><div style='text-align:justify;'>La combinación de cuánto llueve y qué temperatura hace determina qué plantas pueden crecer y qué animales pueden vivir ahí.</div></div> "
+    },
+    {
+      "titulo": "1.5.2 Tundra (El Desierto Helado)",
+      "texto": "El bioma más frío de todos. Cerca de los polos.",
+      "formula": "<div class='example-card is-theory'><div style='margin-bottom:8px;'><div style='text-align:right; font-weight:bold; color:#3498DB; margin-bottom:2px;'>Clima</div><div style='text-align:left; border-right:3px solid #3498DB; padding-right:8px;'>Frío extremo. Inviernos largos y oscuros. Poca lluvia (nieve).</div></div><div style='margin-bottom:8px;'><div style='text-align:right; font-weight:bold; color:#95A5A6; margin-bottom:2px;'>Suelo</div><div style='text-align:left; border-right:3px solid #95A5A6; padding-right:8px;'><b>Permafrost:</b> Una capa de tierra permanentemente congelada.</div></div><div><div style='text-align:right; font-weight:bold; color:#2ECC71; margin-bottom:2px;'>Vida</div><div style='text-align:left; border-right:3px solid #2ECC71; padding-right:8px;'>Sin árboles (no pueden echar raíces). Solo musgos y líquenes. Osos polares, renos.</div></div></div> "
+    },
+    {
+      "titulo": "1.5.3 Bosque Templado (Deciduo)",
+      "texto": "El bioma de las 4 estaciones bien marcadas.",
+      "formula": "<div class='example-card is-theory'><div style='margin-bottom:8px;'><div style='text-align:right; font-weight:bold; color:#E67E22; margin-bottom:2px;'>Clima</div><div style='text-align:left; border-right:3px solid #E67E22; padding-right:8px;'>Veranos cálidos, inviernos fríos. Lluvia moderada todo el año.</div></div><div style='margin-bottom:8px;'><div style='text-align:right; font-weight:bold; color:#27AE60; margin-bottom:2px;'>Flora</div><div style='text-align:left; border-right:3px solid #27AE60; padding-right:8px;'>Árboles <b>Caducifolios</b> (pierden sus hojas en otoño para ahorrar agua y energía), como Robles y Arces.</div></div><div><div style='text-align:right; font-weight:bold; color:#8E44AD; margin-bottom:2px;'>Fauna</div><div style='text-align:left; border-right:3px solid #8E44AD; padding-right:8px;'>Osos, ciervos, ardillas. Muchos animales hibernan.</div></div></div> "
+    },
+    {
+      "titulo": "1.5.4 Selva Tropical (Húmeda)",
+      "texto": "El pulmón del planeta. Cerca del ecuador. Máxima biodiversidad.",
+      "formula": "<div class='example-card is-theory'><div style='margin-bottom:8px;'><div style='text-align:right; font-weight:bold; color:#E74C3C; margin-bottom:2px;'>Clima</div><div style='text-align:left; border-right:3px solid #E74C3C; padding-right:8px;'>Calor y mucha lluvia todo el año. No hay invierno.</div></div><div style='margin-bottom:8px;'><div style='text-align:right; font-weight:bold; color:#2ECC71; margin-bottom:2px;'>Flora</div><div style='text-align:left; border-right:3px solid #2ECC71; padding-right:8px;'>Vegetación densa y estratificada (por capas). Árboles gigantes, lianas, orquídeas.</div></div><div><div style='text-align:right; font-weight:bold; color:#F1C40F; margin-bottom:2px;'>Fauna</div><div style='text-align:left; border-right:3px solid #F1C40F; padding-right:8px;'>La mayor variedad del mundo. Monos, jaguares, tucanes, insectos gigantes.</div></div></div>"
+    },
+    {
+      "titulo": "1.5.5 Desierto",
+      "texto": "El bioma de los extremos. Escasez crítica de agua.",
+      "formula": "<div class='example-card is-theory'><div style='margin-bottom:8px;'><div style='text-align:right; font-weight:bold; color:#F39C12; margin-bottom:2px;'>Clima</div><div style='text-align:left; border-right:3px solid #F39C12; padding-right:8px;'>Precipitación muy baja ($<250$ mm/año). Días muy calurosos, noches muy frías.</div></div><div><div style='text-align:right; font-weight:bold; color:#27AE60; margin-bottom:2px;'>Adaptaciones</div><div style='text-align:left; border-right:3px solid #27AE60; padding-right:8px;'><b>Plantas (Xerófitas):</b> Cactus con espinas (para no perder agua) y tallos carnosos.<br><b>Animales:</b> Nocturnos (salen cuando refresca), reptiles, camellos.</div></div></div> "
+    },
+    {
+      "titulo": "1.5.6 Pastizal / Sabana",
+      "texto": "Tierras de hierba donde los árboles son escasos.",
+      "formula": "<div class='example-card is-theory'><div style='margin-bottom:8px;'><div style='text-align:right; font-weight:bold; color:#F1C40F; margin-bottom:2px;'>Características</div><div style='text-align:left; border-right:3px solid #F1C40F; padding-right:8px;'>Lluvias estacionales (una época seca larga y una húmeda corta). Incendios naturales frecuentes.</div></div><div><div style='text-align:right; font-weight:bold; color:#8E44AD; margin-bottom:2px;'>Vida</div><div style='text-align:left; border-right:3px solid #8E44AD; padding-right:8px;'>Grandes extensiones de pasto (gramíneas). Hogar de grandes herbívoros (Bisoñes en pastizal, Cebras/Leones en sabana).</div></div></div>"
+    }
+  ]
+}

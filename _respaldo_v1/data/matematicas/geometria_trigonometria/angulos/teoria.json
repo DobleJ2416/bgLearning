@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "uuid": "geo-angulos-001",
+    "bloque": "Geometría",
+    "tema": "Ángulos y Rectas (Visual)",
+    "video_info": {
+      "url": "https://youtu.be/-zLWJYY42GU",
+      "id_youtube": "-zLWJYY42GU",
+      "duracion": "8 min"
+    },
+    "tags": ["agudo", "obtuso", "paralelas", "transversal"]
+  },
+  "contenido": [
+    {
+      "id": "geo-01",
+      "orden": 1,
+      "tipo_visual": "html_custom",
+      "titulo": "1. Clasificación por Apertura",
+      "texto": "Los ángulos se definen por cuánto se abren. Imagina un abanico o las manecillas del reloj.",
+      "niveles": ["secundaria", "prepa"],
+      "contenido_html": "<div class='example-card is-theory' style='padding:15px;'><div class='modern-table-wrapper'><table class='modern-table'><thead><tr><th>Nombre</th><th>Apertura</th><th>Pista Visual</th></tr></thead><tbody><tr><td><strong style='color:var(--primary);'>Agudo</strong></td><td><span class='pill-tag pill-blue'>\\( < 90^\\circ \\)</span></td><td>Cerrado (Punta)</td></tr><tr><td><strong style='color:var(--text);'>Recto</strong></td><td><span class='pill-tag pill-blue'>\\( = 90^\\circ \\)</span></td><td>Forma de <strong>L</strong> (Esquina)</td></tr><tr><td><strong style='color:var(--accent);'>Obtuso</strong></td><td><span class='pill-tag pill-yellow'>\\( > 90^\\circ \\)</span></td><td>Abierto</td></tr><tr><td><strong style='color:var(--wrong);'>Llano</strong></td><td><span class='pill-tag pill-red'>\\( = 180^\\circ \\)</span></td><td>Plano (Suelo)</td></tr></tbody></table></div></div>",
+      "puntos_clave": [
+        "El ángulo de una vuelta completa es de \\( 360^\\circ \\).",
+        "El recto (\\( 90^\\circ \\)) siempre se marca con un cuadradito en la esquina."
+      ]
+    },
+    {
+      "id": "geo-02",
+      "orden": 2,
+      "tipo_visual": "html_custom",
+      "titulo": "2. Parejas de Ángulos (Reglas de Oro)",
+      "texto": "Relaciones fundamentales para resolver ecuaciones (hallar x). Usa la mnemotecnia de la inicial:",
+      "niveles": ["secundaria", "prepa"],
+      "contenido_html": "<div class='example-card is-definition' style='padding:20px;'><div style='display:flex; flex-direction:column; gap:15px;'><div style='display:flex; align-items:center; gap:15px; border-bottom:1px solid var(--border-color); padding-bottom:10px;'><div style='font-size:2rem; font-weight:bold; color:var(--primary); width:40px; text-align:center;'>C</div><div><div style='font-weight:bold;'>Complementarios (Corner)</div><div style='font-size:0.9rem;'>Suman <strong style='color:var(--primary);'>\\( 90^\\circ \\)</strong> (Forman esquina).</div></div></div><div style='display:flex; align-items:center; gap:15px; border-bottom:1px solid var(--border-color); padding-bottom:10px;'><div style='font-size:2rem; font-weight:bold; color:var(--wrong); width:40px; text-align:center;'>S</div><div><div style='font-weight:bold;'>Suplementarios (Suelo)</div><div style='font-size:0.9rem;'>Suman <strong style='color:var(--wrong);'>\\( 180^\\circ \\)</strong> (Forman un llano).</div></div></div><div style='display:flex; align-items:center; gap:15px;'><div style='font-size:2rem; font-weight:bold; color:var(--success); width:40px; text-align:center;'>X</div><div><div style='font-weight:bold;'>Opuestos por el Vértice</div><div style='font-size:0.9rem;'>Son <strong style='color:var(--success);'>IGUALES</strong> (Efecto Espejo).</div></div></div></div></div>",
+      "puntos_clave": [
+        "<b>C</b>omplementarios = Forman <b style='color:var(--primary)'>C</b>orner (\\( 90^\\circ \\)).",
+        "<b>S</b>uplementarios = Forman <b style='color:var(--wrong)'>S</b>uelo (\\( 180^\\circ \\))."
+      ]
+    },
+    {
+      "id": "geo-03",
+      "orden": 3,
+      "tipo_visual": "html_custom",
+      "titulo": "3. Paralelas y Transversal",
+      "texto": "Cuando una recta corta a dos paralelas, se forman 8 ángulos. Busca las letras ocultas para saber si igualas o sumas:",
+      "niveles": ["secundaria", "prepa"],
+      "contenido_html": "<div class='example-card is-engineering' style='padding:20px;'><div style='display:flex; justify-content:space-around; align-items:center; gap:10px;'><div style='text-align:center; padding:10px; border:1px dashed var(--primary); border-radius:10px; flex:1;'><div style='font-size:0.9rem; margin-bottom:5px; color:var(--primary); font-weight:bold;'>Alternos (La Z)</div><div style='font-size:2rem; line-height:1;'>Z</div><div style='font-size:0.8rem; margin-top:5px;'>Son <strong style='color:var(--success);'>IGUALES</strong></div></div><div style='text-align:center; padding:10px; border:1px dashed var(--wrong); border-radius:10px; flex:1;'><div style='font-size:0.9rem; margin-bottom:5px; color:var(--wrong); font-weight:bold;'>Colaterales (La C)</div><div style='font-size:2rem; line-height:1;'>C</div><div style='font-size:0.8rem; margin-top:5px;'>Suman <strong style='color:var(--wrong);'>\\( 180^\\circ \\)</strong></div></div></div><div style='margin-top:15px; font-size:0.9rem; text-align:center;'><strong>Nota:</strong> Los Correspondientes (misma posición) también son <span style='color:var(--success); font-weight:bold;'>IGUALES</span>.</div></div>",
+      "puntos_clave": [
+        "Alternos Internos: Forman las 'axilas' de la <b style='color:var(--primary)'>Z</b>.",
+        "Colaterales: Están del mismo lado y dentro de las paralelas (la <b style='color:var(--wrong)'>C</b>)."
+      ]
+    }
+  ]
+}

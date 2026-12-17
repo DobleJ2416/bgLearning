@@ -1,0 +1,103 @@
+{
+  "meta": {
+    "uuid": "alg-polinomios-001",
+    "bloque": "Álgebra",
+    "tema": "Operaciones con Polinomios",
+    "video_info": {
+      "url": "https://youtu.be/S7oXJc2Q9_k",
+      "id_youtube": "S7oXJc2Q9_k",
+      "duracion": "15 min"
+    },
+    "tags": ["suma", "multiplicacion", "division", "ruffini"]
+  },
+  "contenido": [
+    {
+      "id": "poli-01",
+      "orden": 1,
+      "tipo_visual": "html_custom",
+      "titulo": "1. Anatomía de un Polinomio",
+      "texto": "Antes de operar, conoce las partes. El 'Grado' es el exponente más alto y define quién manda.",
+      "niveles": ["secundaria", "prepa"],
+      "contenido_html": "<div class='example-card is-theory' style='padding:0;'><div class='hero-math-box' style='margin:0; border:none; border-bottom:1px solid var(--border-color); border-radius:16px 16px 0 0;'><div class='hero-formula'>$$ \\textcolor{#4A90E2}{3}x^{\\textcolor{#F39C12}{2}} - \\textcolor{#4A90E2}{5}x + \\textcolor{#4A90E2}{7} $$</div><div style='font-size:0.9rem; opacity:0.7;'>Trinomio de Segundo Grado</div></div><div style='padding:20px;'><div class='concept-grid'><div class='concept-card-mini' style='border-color:var(--accent);'><span class='concept-title' style='color:var(--accent);'>$$ 2 $$ Grado</span><div style='font-size:0.85rem;'>El exponente mayor</div></div><div class='concept-card-mini' style='border-color:var(--primary);'><span class='concept-title' style='color:var(--primary);'>$$ 3, -5, 7 $$</span><div style='font-size:0.85rem;'>Coeficientes</div></div><div class='concept-card-mini' style='border-color:var(--text-light);'><span class='concept-title' style='color:var(--text);'>$$ 7 $$</span><div style='font-size:0.85rem;'>Término Indep.</div></div></div></div></div>",
+      "puntos_clave": [
+        "Monomio: 1 término ($$ 3x $$)",
+        "Binomio: 2 términos ($$ x-5 $$)",
+        "Orden: Siempre escribe del exponente mayor al menor."
+      ]
+    },
+    {
+      "id": "poli-02",
+      "orden": 2,
+      "tipo_visual": "html_custom",
+      "titulo": "2. Suma y Resta (Familias)",
+      "texto": "Regla de Oro: Solo sumas términos semejantes (misma letra, mismo exponente). Peras con peras.",
+      "niveles": ["secundaria", "prepa"],
+      "contenido_html": "<div class='example-card is-engineering' style='padding:20px;'><div style='text-align:center; margin-bottom:15px; font-weight:bold;'>$$ (2x^2 + 4x) + (3x^2 - x) $$</div><div class='custom-grid-row'><div class='box-result' style='border-color:var(--primary); background:rgba(74, 144, 226, 0.05);'><div style='font-weight:900; color:var(--primary); margin-bottom:5px;'>Cuadrados</div><div style='font-family:monospace;'>$$ 2x^2 + 3x^2 $$</div><div style='font-size:1.5rem; font-weight:bold; margin-top:5px; color:var(--primary);'>$$ 5x^2 $$</div></div><div class='box-result' style='border-color:var(--accent); background:rgba(255, 209, 102, 0.05);'><div style='font-weight:900; color:var(--accent); margin-bottom:5px;'>Lineales</div><div style='font-family:monospace;'>$$ 4x - 1x $$</div><div style='font-size:1.5rem; font-weight:bold; margin-top:5px; color:var(--accent);'>$$ 3x $$</div></div></div><div style='margin-top:15px; text-align:center; font-size:1.2rem; font-weight:bold; color:var(--success); border-top:1px dashed var(--border-color); padding-top:10px;'>Resultado: $$ 5x^2 + 3x $$</div></div>",
+      "puntos_clave": [
+        "Los exponentes NO cambian en la suma ($$ x^2 + x^2 = 2x^2 $$)."
+      ]
+    },
+    {
+      "id": "poli-03",
+      "orden": 3,
+      "tipo_visual": "html_custom",
+      "titulo": "3. Multiplicación (Todos contra Todos)",
+      "texto": "Aquí los exponentes SÍ cambian (se suman). El término de afuera multiplica a CADA uno de los de adentro.",
+      "niveles": ["secundaria", "prepa"],
+      "contenido_html": "<div class='example-card is-definition' style='padding:20px;'><div style='text-align:center; font-weight:bold; margin-bottom:15px;'>$$ \\textcolor{#F39C12}{2x} \\cdot (x^2 - 3x + 4) $$</div><div style='display:flex; flex-direction:column; gap:10px;'><div style='display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid var(--border-color); padding-bottom:5px;'><span style='font-size:0.9rem;'>1. Primero:</span><span style='font-family:monospace;'>$$ 2x \\cdot x^2 = \\mathbf{2x^3} $$</span></div><div style='display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid var(--border-color); padding-bottom:5px;'><span style='font-size:0.9rem;'>2. Segundo:</span><span style='font-family:monospace;'>$$ 2x \\cdot -3x = \\mathbf{-6x^2} $$</span></div><div style='display:flex; justify-content:space-between; align-items:center;'><span style='font-size:0.9rem;'>3. Tercero:</span><span style='font-family:monospace;'>$$ 2x \\cdot 4 = \\mathbf{8x} $$</span></div></div><div style='margin-top:15px; text-align:center;'><span class='pill-tag pill-green' style='font-size:1.1rem;'>$$ 2x^3 - 6x^2 + 8x $$</span></div></div>",
+      "puntos_clave": [
+        "Regla: Multiplica coeficientes, suma exponentes ($$ x \\cdot x = x^2 $$)."
+      ]
+    },
+    {
+      "id": "poli-04",
+      "orden": 4,
+      "tipo_visual": "html_custom",
+      "titulo": "4. División Larga: El Ciclo Infinito",
+      "texto": "Es un ciclo de 4 pasos que se repite hasta que el residuo sea cero o menor que el divisor.",
+      "niveles": ["prepa", "uni"],
+      "contenido_html": "<div class='example-card is-theory' style='padding:25px;'><div style='display:flex; flex-direction:column; align-items:center; gap:15px;'><div style='background:var(--primary); color:white; padding:12px 20px; border-radius:30px; font-weight:bold; width:200px; text-align:center; box-shadow:0 4px 10px rgba(74, 144, 226, 0.3);'>1. DIVIDIR <br><small style='font-weight:normal; opacity:0.9;'>(Líder entre Líder)</small></div><div style='font-size:1.5rem; color:var(--text-light);'>↓</div><div style='background:var(--success); color:white; padding:12px 20px; border-radius:30px; font-weight:bold; width:200px; text-align:center; box-shadow:0 4px 10px rgba(46, 204, 113, 0.3);'>2. MULTIPLICAR <br><small style='font-weight:normal; opacity:0.9;'>(Por el divisor)</small></div><div style='font-size:1.5rem; color:var(--text-light);'>↓</div><div style='background:var(--wrong); color:white; padding:12px 20px; border-radius:30px; font-weight:bold; width:200px; text-align:center; box-shadow:0 4px 10px rgba(231, 76, 60, 0.3);'>3. RESTAR <br><small style='font-weight:normal; opacity:0.9;'>(¡Cambia signo!)</small></div><div style='font-size:1.5rem; color:var(--text-light);'>↓</div><div style='border:2px dashed var(--text-light); padding:10px 20px; border-radius:30px; font-weight:bold; width:200px; text-align:center; color:var(--text-light);'>4. BAJAR y REPETIR ↻</div></div></div>",
+      "puntos_clave": [
+        "Es idéntico a dividir números en 'casita', pero con letras."
+      ]
+    },
+    {
+      "id": "poli-05",
+      "orden": 5,
+      "tipo_visual": "html_custom",
+      "titulo": "5. División Larga: Paso a Paso",
+      "texto": "Vamos a dividir $$ (x^2 + 5x + 6) \\div (x + 2) $$. Sigue el rastro de colores.",
+      "niveles": ["prepa", "uni"],
+      "contenido_html": "<div class='example-card is-engineering' style='padding:20px; text-align:center;'><div style='font-family:monospace; font-size:1.1rem; line-height:1.6; display:inline-block; text-align:left;'><div style='text-align:right; margin-bottom:5px; border-bottom:2px solid var(--text); display:inline-block; padding-right:10px; width:100%;'><span style='color:var(--success); font-weight:bold;'>x</span> <span style='color:var(--success); font-weight:bold;'>+ 3</span></div><br><span style='color:var(--text-light);'>x + 2</span> &nbsp;│&nbsp; <span style='font-weight:bold;'>x² + 5x + 6</span><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span style='color:var(--wrong); text-decoration:underline;'>-x² - 2x</span><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span style='font-weight:bold;'>3x + 6</span><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span style='color:var(--wrong); text-decoration:underline;'>-3x - 6</span><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span style='color:var(--success); font-weight:bold;'>0</span></div></div>",
+      "puntos_clave": [
+        "El truco es el cambio de signo (rojo) al ponerlo abajo para restar.",
+        "Si el residuo es 0, la división es exacta."
+      ]
+    },
+    {
+      "id": "poli-06",
+      "orden": 6,
+      "tipo_visual": "html_custom",
+      "titulo": "6. Ruffini: El Atajo Maestro",
+      "texto": "Si divides entre algo simple como $$ (x - 2) $$, usa Ruffini. Es más rápido porque solo usas los coeficientes.",
+      "niveles": ["prepa", "uni"],
+      "contenido_html": "<div class='example-card is-theory' style='padding:20px;'><div style='margin-bottom:20px; font-size:0.9rem; text-align:center;'>Dividir $$ (1x^2 - 5x + 6) \\div (x $$ <span style='color:var(--wrong); font-weight:bold;'>-2</span>$$ ) $$</div><div class='hero-math-box' style='margin:0; background:var(--surface); border:1px solid var(--border-color); padding:15px;'><div style='font-family:monospace; font-size:1.2rem; display:flex; gap:15px; justify-content:center;'><div style='display:flex; flex-direction:column; justify-content:center; border-right:2px solid var(--text); padding-right:15px;'><div style='color:var(--success); font-weight:bold; font-size:1.3rem;'>+2</div><small style='color:var(--text-light); font-size:0.7rem;'>Signo cambiado</small></div><div style='display:flex; flex-direction:column; gap:5px;'><div style='border-bottom:2px solid var(--text); padding-bottom:10px; letter-spacing: 10px;'>1 -5 6</div><div style='letter-spacing: 10px; color:var(--text-light);'>↓ <span style='color:var(--success);'>2</span> <span style='color:var(--success);'>-6</span></div><div><span style='font-weight:bold; letter-spacing: 10px;'>1 -3 0</span></div></div></div></div><div style='margin-top:20px; text-align:center; font-size:0.9rem;'><span class='pill-tag pill-blue' style='font-size:1.1rem;'>Resultado: $$ 1x - 3 $$</span></div></div>",
+      "puntos_clave": [
+        "1. Cambia el signo del divisor (de <span style='color:var(--wrong)'>-2</span> a <span style='color:var(--success)'>+2</span>).",
+        "2. Baja el primero, multiplica en diagonal, suma en vertical."
+      ]
+    },
+    {
+      "id": "poli-07",
+      "orden": 7,
+      "tipo_visual": "html_custom",
+      "titulo": "7. ¿Y si sobra Residuo?",
+      "texto": "No te asustes. Si al final sobra un número (ej. 5), se escribe como una fracción.",
+      "niveles": ["prepa", "uni"],
+      "contenido_html": "<div class='example-card is-definition' style='padding:20px; border-left:4px solid var(--wrong);'><div style='text-align:center; margin-bottom:10px;'>Si divides entre $$ (x-2) $$ y sobra <strong style='color:var(--wrong);'>5</strong>:</div><div class='hero-formula' style='font-size:1.3rem;'>$$ \\text{Cociente} + \\frac{\\mathbf{\\textcolor{#E74C3C}{5}}}{x - 2} $$</div><div style='text-align:center; font-size:0.85rem; opacity:0.7; margin-top:10px;'>El residuo nunca se tira, se pone sobre el divisor.</div></div>",
+      "puntos_clave": [
+        "Prueba: (Divisor × Cociente) + Residuo = Polinomio original."
+      ]
+    }
+  ]
+}

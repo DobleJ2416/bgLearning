@@ -1,0 +1,137 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "mate-calculo-dife-aplicaciones-2",
+    "materia": "Matemáticas",
+    "bloque": "Cálculo Diferencial",
+    "tema": "Máximos, Mínimos y Optimización (Visual Pro)",
+    "niveles": [
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": [
+      "maximos",
+      "minimos",
+      "primera-derivada",
+      "segunda-derivada",
+      "optimizacion"
+    ]
+  },
+  "secciones": [
+    {
+      "id": "criterio-de-la-primera-derivada",
+      "titulo": "Criterio de la Primera Derivada",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Aquí usamos la primera derivada ($f'$) para rastrear cómo cambia la pendiente a medida que avanzamos por la curva. Piensa en el recorrido de una montaña rusa:"
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "La Cima (MÁXIMO Local)",
+              "descripcion": "$\\mathbf{+} \\rightarrow \\mathbf{0} \\rightarrow \\mathbf{-}$\nLa pendiente sube (verde), se aplana en la cima (azul) y luego baja (rojo).",
+              "tono": "alerta"
+            },
+            {
+              "titulo": "El Fondo (MÍNIMO Local)",
+              "descripcion": "$\\mathbf{-} \\rightarrow \\mathbf{0} \\rightarrow \\mathbf{+}$\nLa pendiente baja al valle (rojo), se aplana en el fondo (azul) y vuelve a subir (verde).",
+              "tono": "exito"
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "A los puntos exactos donde la derivada vale cero ($f'(x) = 0$) se les llama **Puntos Críticos**. Son tus candidatos a máximo o mínimo."
+      ]
+    },
+    {
+      "id": "criterio-de-la-segunda-derivada",
+      "titulo": "Criterio de la Segunda Derivada",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Es el método más rápido para saber si tu punto crítico es máximo o mínimo. Analiza la 'Concavidad' (la curvatura). El mejor truco es usar la **Lógica Emocional**:"
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Punto clave",
+              "descripcion": "∪ 🙂\nPositiva = MÍNIMO\n$f''(c) > 0$\nUna segunda derivada positiva es una **Carita Feliz**. Su punto crítico (la nariz) está hasta abajo.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Punto clave",
+              "descripcion": "∩ ☹️\nNegativa = MÁXIMO\n$f''(c) < 0$\nUna segunda derivada negativa es una **Carita Triste**. Su punto crítico (la nariz) está hasta arriba.",
+              "tono": "principal"
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "¡Cuidado, parece al revés de lo que dicta la intuición! Si te da **+** es Mínimo, si te da **-** es Máximo."
+      ]
+    },
+    {
+      "id": "optimizacion-la-receta-maestra",
+      "titulo": "Optimización (La Receta Maestra)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Optimizar es resolver problemas de la vida real (como fabricar la caja más grande con menos cartón). Todo se reduce a este flujo de trabajo de 3 pasos:"
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "1. Modelar",
+              "descripcion": "Traduce español a mate.\n$f(x) = ...$\nCrea una función con UNA sola variable que represente el Costo, Área o Volumen.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "2. Calcular",
+              "descripcion": "Busca los puntos clave.\n$f'(x) = 0$\nDeriva tu ecuación original y despéjala igualándola a cero. Esos son tus candidatos.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "3. Verificar",
+              "descripcion": "Confirma tu hallazgo.\n$f''(x)$\nUsa la segunda derivada (Carita feliz/triste) para asegurar que hallaste un máximo o un mínimo.",
+              "tono": "principal"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+[
+  {
+    "id": "ort-may-01",
+    "nivel": "básico",
+    "tema": "Días y Meses",
+    "pregunta": "¿Cuál de las siguientes oraciones está escrita correctamente según la norma del español?",
+    "opciones": [
+      "Nos vemos el próximo Martes.",
+      "Mi cumpleaños es en Octubre.",
+      "El examen es el viernes 12 de marzo.",
+      "Odiamos los Lunes."
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-theory'><b>Calendario en minúscula:</b><br>A diferencia del inglés, en español los días de la semana y los meses del año son <b>sustantivos comunes</b>.<br>Siempre se escriben en minúscula: \"viernes\", \"marzo\".<br><span style='font-size:0.9em; color:#aaa;'>(Solo van en mayúscula si empiezan la frase).</span></div>"
+  },
+  {
+    "id": "ort-may-02",
+    "nivel": "básico",
+    "tema": "Cargos y Títulos",
+    "pregunta": "Identifica la frase con el uso correcto de mayúsculas para cargos:",
+    "opciones": [
+      "El Presidente de la República dará un discurso.",
+      "El presidente anunció nuevas medidas.",
+      "La Reina Isabel viajó ayer.",
+      "El Papa Francisco visitará México."
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-practice'><b>El cargo es común:</b><br>La RAE establece que los cargos (presidente, rey, papa, director) se escriben en <b>minúscula</b>, vayan acompañados del nombre propio o no.<br>Correcto: \"El <b style='color:#2ECC71;'>p</b>residente anunció...\"</div>"
+  },
+  {
+    "id": "ort-may-03",
+    "nivel": "intermedio",
+    "tema": "Títulos de Obras",
+    "pregunta": "¿Cómo se debe escribir el título de esta famosa novela?",
+    "opciones": [
+      "Crónica De Una Muerte Anunciada",
+      "Crónica de una Muerte Anunciada",
+      "Crónica de una muerte anunciada",
+      "crónica de una muerte anunciada"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-theory'><b>Solo la primera:</b><br>En los títulos creativos (libros, películas, canciones), solo se pone mayúscula en la <b>primera palabra</b> (y en los nombres propios si los hubiera).<br>El resto va en minúscula: \"<b style='color:#2ECC71;'>C</b>rónica de una muerte anunciada\".</div>"
+  },
+  {
+    "id": "ort-may-04",
+    "nivel": "intermedio",
+    "tema": "Geografía (Común vs Propio)",
+    "pregunta": "Selecciona la opción correcta:",
+    "opciones": [
+      "Visitamos el Río Nilo.",
+      "Visitamos el río Nilo.",
+      "Visitamos el Río nilo.",
+      "Visitamos el río nilo."
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-practice'><b>El accidente vs el nombre:</b><br>El sustantivo genérico (río, mar, monte, ciudad) va en minúscula.<br>El nombre propio específico va en mayúscula.<br>Correcto: \"el <b style='color:#2ECC71;'>r</b>ío <b style='color:#2ECC71;'>N</b>ilo\".</div>"
+  },
+  {
+    "id": "ort-may-05",
+    "nivel": "avanzado",
+    "tema": "Instituciones vs Cargos",
+    "pregunta": "¿Por qué 'Gobierno' lleva mayúscula en: 'El Gobierno aprobó la ley'?",
+    "opciones": [
+      "Porque es una palabra muy importante.",
+      "Porque se refiere a la Institución como entidad.",
+      "Está mal escrito, debería ir en minúscula.",
+      "Porque funciona como sujeto."
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><b>La excepción institucional:</b><br>Cuando nos referimos a la <b>entidad</b> o institución (Estado, Gobierno, Iglesia, Ejército) usamos mayúscula.<br>Pero si hablamos del edificio o de la acción general, va en minúscula (\"el gobierno de ese país fue malo\").</div>"
+  }
+]

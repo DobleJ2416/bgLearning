@@ -1,0 +1,259 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "leng-semantica-analogias",
+  "preguntas": [
+    {
+      "id": "leng-semantica-analogias-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Parte - Todo",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Identifica la pareja análoga a: **PÁGINA : LIBRO**",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Pájaro : Vuelo",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Tecla : Piano",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Madera : Mueble",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Hijo : Padre",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Técnica de la Frase:**\n\"La página es una **parte física** integrante del libro.\"\nRespuesta: **Tecla : Piano**.",
+        "pasos": [
+          "¿El pájaro es parte del vuelo? No (Agente/Acción).",
+          "¿La madera es parte del mueble? No (Es material).",
+          "¿La tecla es parte del piano? **Sí**."
+        ]
+      }
+    },
+    {
+      "id": "leng-semantica-analogias-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Causa - Efecto",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Identifica la pareja análoga a: **VIRUS : ENFERMEDAD**",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Inundación : Lluvia",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Vela : Luz",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Terremoto : Destrucción",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Médico : Curación",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Relación Lógica:**\n\"El virus **provoca** la enfermedad.\" (Causa $\\to$ Efecto negativo).\nRespuesta: **Terremoto : Destrucción**.",
+        "pasos": [
+          "Inundación : Lluvia (Efecto $\\to$ Causa). ¡Orden inverso! ❌",
+          "Terremoto : Destrucción (Causa $\\to$ Efecto negativo). ✅"
+        ]
+      }
+    },
+    {
+      "id": "leng-semantica-analogias-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "La Trampa del Orden (ROC)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Identifica la pareja análoga a: **GUANTE : MANO**",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Cabeza : Sombrero",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Zapato : Pie",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Reloj : Muñeca",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Bufanda : Cuello",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Ojo con el Orden (O del ROC):**\nRelación: Prenda $\\to$ Lugar del cuerpo.\nA) Cabeza : Sombrero (Lugar $\\to$ Prenda). ❌ ¡Al revés!\nB) Zapato : Pie (Prenda $\\to$ Lugar). ✅ Correcto.\nC) Reloj : Muñeca (Accesorio, no prenda de vestir estricta).\nRespuesta: **Zapato : Pie**."
+      }
+    },
+    {
+      "id": "leng-semantica-analogias-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Intensidad",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Identifica la pareja análoga a: **LLOVIZNA : TORMENTA**",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Terremoto : Temblor",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Risa : Carcajada",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Viento : Huracán",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Correr : Trotar",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Grados de Intensidad:**\nRelación: Fenómeno suave $\\to$ Fenómeno intenso.\nRespuesta: **Risa : Carcajada**.",
+        "pasos": [
+          "Terremoto : Temblor (Intenso $\\to$ Suave). ❌ Orden inverso.",
+          "Viento : Huracán (Podría ser, pero Viento es genérico).",
+          "Risa : Carcajada (Suave $\\to$ Intenso). ✅ Es la más precisa."
+        ]
+      }
+    },
+    {
+      "id": "leng-semantica-analogias-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Analogía Abstracta",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Identifica la pareja análoga a: **EPÍLOGO : NOVELA**",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Inauguración : Festival",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Postre : Almuerzo",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Título : Cuento",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Firma : Carta",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Parte Final:**\n\"El epílogo es la **última parte** que cierra una novela.\"\nLa relación es de finalización o cierre de un proceso/obra.",
+        "pasos": [
+          "Inauguración (Parte inicial). ❌",
+          "Postre (Última parte que cierra un almuerzo). ✅"
+        ]
+      }
+    }
+  ]
+}

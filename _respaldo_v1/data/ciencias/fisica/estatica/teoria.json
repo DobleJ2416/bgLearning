@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "materia": "Física",
+    "bloque": "Mecánica",
+    "tema": "Estática (Equilibrio y Torque)"
+  },
+  "contenido": [
+    {
+      "titulo": "1.1.1 ¿Qué es la Estática?",
+      "texto": "Es la parte de la mecánica que estudia los cuerpos en <b>Equilibrio</b>. O sea, cuerpos que NO aceleran.",
+      "formula": "<div class='example-card is-theory'><div style='margin-bottom:8px;'><b style='color:#3498DB;'>Condición de Equilibrio:</b></div>Para que algo esté en equilibrio, la suma de todas las fuerzas debe ser CERO.<br>$$ \\sum F = 0 $$<br><div style='background:rgba(245, 166, 35, 0.1); padding:5px; border-radius:4px; border-left:3px solid #F5A623; margin-top:5px;'><b style='color:#F5A623;'>⚠ OJO:</b><br>Equilibrio no siempre significa 'quieto'. También aplica si se mueve a <b>Velocidad Constante</b> (MRU).</div></div>"
+    },
+    {
+      "titulo": "1.2.1 1ª Condición de Equilibrio (Traslación)",
+      "texto": "Para que el objeto no se mueva de su lugar (no se traslade), las fuerzas deben cancelarse en todos los ejes.",
+      "formula": "<div class='example-card is-theory'><div style='text-align:center; margin-bottom:8px;'>$$ \\sum F_x = 0 \\quad \\text{y} \\quad \\sum F_y = 0 $$</div><b>Traducción:</b><br>$\\bullet$ Lo que jala a la derecha = Lo que jala a la izquierda.<br>$\\bullet$ Lo que jala arriba = Lo que jala abajo.<br><i>(Si esto se cumple, el objeto no va a ningún lado).</i></div>"
+    },
+    {
+      "titulo": "2.1.1 Torque o Momento (El 'Giro')",
+      "texto": "A veces las fuerzas suman cero, pero el objeto <b>gira</b>. El Torque ($\\tau$) mide la capacidad de una fuerza para producir rotación.",
+      "formula": "<div class='example-card is-theory'><b style='color:#3498DB;'>Analogía de la Puerta:</b><br>¿Por qué la manija está lejos de las bisagras?<br>Porque mientras más lejos empujes (más brazo de palanca), más fácil es girarla.<br><br>$$ \\tau = F \\cdot d $$</div>"
+    },
+    {
+      "titulo": "2.1.2 Fórmula del Torque",
+      "texto": "Depende de dos cosas: Qué tan fuerte empujas y DÓNDE empujas.",
+      "formula": "<div class='example-card is-theory'><div style='text-align:center; margin-bottom:8px;'><b style='color:#3498DB;'>$$ \\tau = F \\cdot d \\cdot \\sin(\\theta) $$</b></div>$\\bullet$ <b style='color:#3498DB;'>$F$:</b> Fuerza aplicada ($N$).<br>$\\bullet$ <b style='color:#3498DB;'>$d$:</b> Brazo de palanca (distancia al giro).<br>$\\bullet$ <b style='color:#3498DB;'>$\\theta$:</b> Ángulo de aplicación.<br><div style='border-top:1px solid rgba(150,150,150,0.3); padding-top:5px; margin-top:5px;'> Unidad: <b style='color:#2ECC71;'>Newton-metro ($N \\cdot m$)</b></div></div>"
+    },
+    {
+      "titulo": "2.2.1 Signos del Torque (Convención)",
+      "texto": "Como el torque es un vector, necesita signo. ¡Cuidado con esto en el examen!",
+      "formula": "<div class='example-card is-theory'><ul style='padding-left:15px; margin:0;'><li style='margin-bottom:5px;'><b>Giro Anti-horario (↺):</b> <b style='color:#2ECC71;'>Positivo (+)</b>.<br><small>Contrario a las manecillas.</small></li><li><b>Giro Horario (↻):</b> <b style='color:#E74C3C;'>Negativo (-)</b>.<br><small>Como las manecillas del reloj.</small></li></ul></div>"
+    },
+    {
+      "titulo": "2.3.1 2ª Condición de Equilibrio (Rotación)",
+      "texto": "Para que un objeto no gire (como un puente o una viga), los torques también deben anularse.",
+      "formula": "<div class='example-card is-theory'><div style='text-align:center; margin-bottom:8px;'>$$ \\sum \\tau = 0 $$</div><b>Ley de la Palanca:</b><br>Los giros a la izquierda deben ser iguales a los giros a la derecha.<br>$$ F_1 \\cdot d_1 = F_2 \\cdot d_2 $$</div>"
+    },
+    {
+      "titulo": "3.1.1 Estrategia para Resolver Problemas",
+      "texto": "¿Te ponen una viga o un subibaja? Sigue estos pasos sagrados.",
+      "formula": "<div class='example-card is-theory'><ol style='padding-left:20px; margin:0;'><li><b>DCL:</b> Dibuja todas las fuerzas.</li><li><b>Elige un Pivote:</b> Pon el punto de giro donde haya una fuerza desconocida (así su distancia es 0 y la eliminas).</li><li><b>Suma Torques:</b> Iguala a cero ($\\sum \\tau = 0$).</li><li><b>Despeja:</b> Encuentra la incógnita.</li></ol></div>"
+    }
+  ]
+}

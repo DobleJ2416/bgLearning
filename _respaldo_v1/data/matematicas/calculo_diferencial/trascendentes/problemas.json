@@ -1,0 +1,142 @@
+[
+  {
+    "id": "calc-163-14",
+    "nivel": "básico",
+    "tema": "Trigonométrica Básica (Coseno)",
+    "pregunta": "Deriva la función: $$ f(x) = \\cos(5x) $$",
+    "opciones": [
+      "$-5\\sin(5x)$",
+      "$5\\sin(5x)$",
+      "$-\\sin(5x)$",
+      "$\\cos(5x)$"
+    ],
+    "correcta": 0,
+    "explicacion": "Recuerda la regla 'CO' (Coseno $\\to$ Negativo) y la cadena:<br>1. Deriva afuera: $\\mathbf{\\textcolor{#E67E22}{-}}\\sin(5x)$<br>2. Multiplica por derivada adentro ($5x$): $\\mathbf{\\textcolor{#E74C3C}{5}}$<br>Resultado: $\\mathbf{\\textcolor{#2ECC71}{-5\\sin(5x)}}$"
+  },
+  {
+    "id": "calc-163-13",
+    "nivel": "intermedio",
+    "tema": "Exponencial Compuesta",
+    "pregunta": "Deriva la función: $$ f(x) = e^{3x^2} $$",
+    "opciones": [
+      "$6x \\cdot e^{3x^2}$",
+      "$e^{3x^2}$",
+      "$3x^2 \\cdot e^{3x^2}$",
+      "$6x$"
+    ],
+    "correcta": 0,
+    "explicacion": "La exponencial es 'copiar y pegar' + cadena:<br>$$ e^{\\mathbf{\\textcolor{#4A90E2}{3x^2}}} \\cdot (\\mathbf{\\textcolor{#4A90E2}{3x^2}})' = e^{3x^2} \\cdot \\mathbf{\\textcolor{#E74C3C}{6x}} $$"
+  },
+  {
+    "id": "calc-163-15",
+    "nivel": "intermedio",
+    "tema": "Logaritmo Natural",
+    "pregunta": "Deriva la función: $$ f(x) = \\ln(x^2 + 1) $$",
+    "opciones": [
+      "$\\frac{2x}{x^2 + 1}$",
+      "$\\frac{1}{x^2 + 1}$",
+      "$2x$",
+      "$\\ln(2x)$"
+    ],
+    "correcta": 0,
+    "explicacion": "La regla es $\\frac{u'}{u}$ (Derivada sobre Original):<br>$$ \\frac{(\\mathbf{\\textcolor{4A90E2}{x^2+1}})'}{\\mathbf{\\textcolor{4A90E2}{x^2+1}}} = \\mathbf{\\textcolor{#2ECC71}{\\frac{2x}{x^2+1}}} $$"
+  },
+  {
+    "id": "calc-163-10",
+    "nivel": "avanzado",
+    "tema": "Tangente (Demostración)",
+    "pregunta": "Usando que $\\tan(x) = \\frac{\\sin(x)}{\\cos(x)}$, ¿cuál es su derivada?",
+    "opciones": [
+      "$\\sec^2(x)$",
+      "$\\cos^2(x)$",
+      "$\\cot(x)$",
+      "$\\sin^2(x)$"
+    ],
+    "correcta": 0,
+    "explicacion": "Por regla del cociente:<br>$$ \\frac{\\cos(\\cos) - \\sin(-\\sin)}{\\cos^2} = \\frac{\\cos^2 + \\sin^2}{\\cos^2} $$<br>Como $\\cos^2+\\sin^2=1$, queda $\\frac{1}{\\cos^2}$, que es $\\mathbf{\\textcolor{#2ECC71}{\\sec^2(x)}}$."
+  },
+  {
+    "id": "calc-163-06",
+    "nivel": "avanzado",
+    "tema": "Producto con Exponencial",
+    "pregunta": "Deriva el producto: $$ f(x) = x^2 \\cdot e^x $$",
+    "opciones": [
+      "$e^x(2x + x^2)$",
+      "$2x \\cdot e^x$",
+      "$x^2 \\cdot e^x$",
+      "$2x + e^x$"
+    ],
+    "correcta": 0,
+    "explicacion": "Regla del Producto ($u'v + uv'$):<br>$$ (\\mathbf{\\textcolor{#E74C3C}{2x}})(e^x) + (x^2)(\\mathbf{\\textcolor{#E74C3C}{e^x}}) $$<br>Factorizando $e^x$: $\\mathbf{\\textcolor{#2ECC71}{e^x(2x + x^2)}}$."
+  },
+  {
+    "id": "calc-163-16",
+    "nivel": "intermedio",
+    "tema": "Logaritmo con Propiedad",
+    "pregunta": "Deriva usando propiedades: $$ f(x) = \\ln(x^3) $$",
+    "opciones": [
+      "$\\frac{3}{x}$",
+      "$\\frac{1}{x^3}$",
+      "$3x^2$",
+      "$\\ln(x)$"
+    ],
+    "correcta": 0,
+    "explicacion": "¡Truco! Baja el exponente antes de derivar:<br>1. Reescribe: $f(x) = \\mathbf{\\textcolor{#E74C3C}{3}} \\ln(x)$<br>2. Deriva: $3 \\cdot \\frac{1}{x} = \\mathbf{\\textcolor{#2ECC71}{\\frac{3}{x}}}$<br>(Es mucho más rápido que la regla de la cadena)."
+  },
+  {
+    "id": "calc-163-19",
+    "nivel": "avanzado",
+    "tema": "Exponencial Base General",
+    "pregunta": "Deriva la función: $$ f(x) = 2^x $$",
+    "opciones": [
+      "$2^x \\cdot \\ln(2)$",
+      "$2^x$",
+      "$x \\cdot 2^{x-1}$",
+      "$\\ln(2)$"
+    ],
+    "correcta": 0,
+    "explicacion": "¡No es una potencia ($x^n$)! Es una exponencial ($a^x$).<br>Al no ser base $e$, paga el impuesto:<br>$$ a^x \\cdot \\ln(\\text{base}) \\to \\mathbf{\\textcolor{#2ECC71}{2^x \\ln(2)}} $$"
+  },
+  {
+    "id": "calc-163-20",
+    "nivel": "avanzado",
+    "tema": "Trigonométrica Inversa",
+    "pregunta": "¿Cuál es la derivada de $f(x) = \\arctan(x)$?",
+    "opciones": [
+      "$\\frac{1}{1 + x^2}$",
+      "$\\frac{1}{1 - x^2}$",
+      "$\\sec^2(x)$",
+      "$\\cos(x)$"
+    ],
+    "correcta": 0,
+    "explicacion": "Es una de las fórmulas más importantes para cálculo integral.<br>La derivada del arco tangente no tiene raíces, es simple:<br>$$ \\mathbf{\\textcolor{#2ECC71}{\\frac{1}{1+x^2}}} $$"
+  },
+  {
+    "id": "calc-163-21",
+    "nivel": "avanzado",
+    "tema": "Cociente con Exponencial",
+    "pregunta": "Deriva la división: $$ f(x) = \\frac{e^x}{x} $$",
+    "opciones": [
+      "$\\frac{e^x(x - 1)}{x^2}$",
+      "$\\frac{e^x}{x^2}$",
+      "$\\frac{e^x}{1}$",
+      "$\\frac{e^x(x + 1)}{x^2}$"
+    ],
+    "correcta": 0,
+    "explicacion": "Regla del Cociente (El de abajo al cuadrado):<br>$$ \\frac{(e^x \\cdot x) - (e^x \\cdot 1)}{x^2} $$<br>Factorizando el numerador: $\\mathbf{\\textcolor{#2ECC71}{\\frac{e^x(x-1)}{x^2}}}$"
+  },
+  {
+    "id": "calc-163-22",
+    "nivel": "avanzado",
+    "tema": "Regla de la Cadena Anidada",
+    "pregunta": "Deriva la función 'cebolla': $$ f(x) = \\sin(\\cos(x)) $$",
+    "opciones": [
+      "$-\\cos(\\cos(x)) \\cdot \\sin(x)$",
+      "$\\cos(\\cos(x)) \\cdot \\sin(x)$",
+      "$-\\sin(\\cos(x))$",
+      "$\\cos(\\sin(x))$"
+    ],
+    "correcta": 0,
+    "explicacion": "Derivamos por capas (Afuera $\\to$ Adentro):<br>1. Derivada de $\\sin(\\dots)$ es $\\cos(\\dots)$.<br>2. Derivada de adentro $\\cos(x)$ es $\\mathbf{\\textcolor{#E74C3C}{-\\sin(x)}}$.<br>Multiplicamos todo: $\\mathbf{\\textcolor{#2ECC71}{-\\sin(x)\\cos(\\cos(x))}}$"
+  }
+]

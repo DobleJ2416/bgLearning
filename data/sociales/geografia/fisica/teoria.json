@@ -1,0 +1,252 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "soci-geografia-fisica",
+    "materia": "Ciencias Sociales",
+    "bloque": "Geografía",
+    "tema": "Litósfera, Tectónica y Clima",
+    "niveles": [
+      "secundaria",
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": [
+      "geografia-fisica",
+      "capas-de-la-tierra",
+      "tectonica-de-placas",
+      "sismicidad",
+      "clima"
+    ]
+  },
+  "secciones": [
+    {
+      "id": "capas-de-la-tierra-el-huevo-duro",
+      "titulo": "Capas de la Tierra: Estructura Interna y Motor Tectónico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La estructura interna de la Tierra se organiza en capas concéntricas de distinta composición, densidad y comportamiento físico, desde el núcleo metálico central hasta la corteza rocosa superficial."
+        },
+        {
+          "tipo": "pasos",
+          "titulo": "Del centro a la superficie",
+          "lista": [
+            {
+              "titulo": "Núcleo (Hierro y Níquel / Nife)",
+              "detalle": "Es la capa más interna y densa, compuesta principalmente por **hierro y níquel**. Se divide en **núcleo interno sólido** (a más de 5,000 °C, pero mantenido sólido por presiones extremas) y **núcleo externo líquido**, cuyo movimiento y rotación generan el **campo magnético terrestre**.",
+              "tono": "alerta"
+            },
+            {
+              "titulo": "Manto y Astenósfera",
+              "detalle": "Capa intermedia de rocas silicatadas a gran temperatura. Su porción superior plástica (**astenósfera**) presenta **corrientes de convección térmica** que actúan como el motor principal del movimiento de las placas tectónicas.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Litósfera (Corteza rígida)",
+              "detalle": "Del griego 'lithos' (piedra), abarca la corteza terrestre y la parte más externa y rígida del manto superior. Es la capa sólida donde habitamos y se encuentra fragmentada en bloques llamados **placas tectónicas**.",
+              "tono": "exito"
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "El **núcleo** se compone de **hierro y níquel**: el interno es **sólido** por la altísima presión y el externo es **líquido**, originando el campo magnético terrestre.",
+        "Las **corrientes de convección** en el manto (**astenósfera**) impulsan el desplazamiento de las placas tectónicas.",
+        "La **litósfera** es la capa externa, sólida y rígida dividida en placas tectónicas."
+      ]
+    },
+    {
+      "id": "tectonica-de-placas-por-que-tiembla",
+      "titulo": "Tectónica de Placas y Escalas Sísmicas",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Las placas de la litósfera se desplazan lentamente sobre la astenósfera e interactúan en sus fronteras mediante tres tipos de movimientos que moldean el relieve y provocan sismos y vulcanismo."
+        },
+        {
+          "tipo": "comparacion",
+          "titulo": "Los 3 tipos de límites tectónicos",
+          "items": [
+            {
+              "titulo": "💥 Convergente (Choque)",
+              "descripcion": "Dos placas chocan de frente. Cuando una placa oceánica se hunde bajo otra (**subducción**), la roca se funde formando volcanes y la fricción libera terremotos de gran magnitud; el choque continental levanta grandes cordilleras (como el Himalaya).",
+              "tono": "alerta"
+            },
+            {
+              "titulo": "↔️ Divergente (Separación)",
+              "descripcion": "Las placas se alejan entre sí, permitiendo que ascienda magma del manto y se solidifique creando nueva corteza oceánica y cordilleras submarinas llamadas **dorsales oceánicas**.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "🔃 Transformante (Roce lateral)",
+              "descripcion": "Las placas se deslizan horizontalmente en sentidos opuestos sin crear ni destruir corteza, pero acumulando intensa fricción sísmica. Ejemplo clásico: la **Falla de San Andrés**.",
+              "tono": "definicion"
+            }
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "titulo": "Cómo se mide un sismo: Magnitud vs. Intensidad",
+          "columnas": [
+            "Concepto",
+            "Escala utilizada",
+            "Qué mide y comportamiento"
+          ],
+          "filas": [
+            [
+              "**Magnitud**",
+              "Escala de **Richter** o de **Magnitud de Momento (Mw)**",
+              "Mide la **energía liberada** en el foco. Es un **valor único** y objetivo para cada sismo."
+            ],
+            [
+              "**Intensidad**",
+              "Escala de **Mercalli Modificada** (grados romanos I a XII)",
+              "Evalúa la percepción humana y los **daños locales**. Varía según la distancia y el tipo de suelo de cada ciudad."
+            ]
+          ]
+        }
+      ],
+      "puntosClave": [
+        "Límite **convergente** = choque y **subducción** (sismos fuertes y volcanes); **divergente** = separación y dorsales oceánicas; **transformante** = roce lateral (Falla de San Andrés).",
+        "La **magnitud** (Richter / Mw) mide la energía liberada y tiene un solo valor por sismo.",
+        "La **intensidad** (Mercalli Modificada, I a XII) mide los daños locales y varía de una ciudad a otra."
+      ]
+    },
+    {
+      "id": "sismicidad-en-mexico",
+      "titulo": "Sismicidad en México: Placas, Hipocentro y Epicentro",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "México forma parte del **Cinturón de Fuego del Pacífico** debido a que su territorio interactúa con **cinco placas tectónicas**: **Norteamericana, del Pacífico, de Cocos, de Rivera y del Caribe**."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "advertencia",
+          "titulo": "🇲🇽 Placa de Cocos vs. Placa Norteamericana",
+          "texto": "La **Placa de Cocos** (oceánica) se subduce por debajo de la **Placa Norteamericana** a lo largo de la Trinchera Mesoamericana, frente a las costas de Michoacán, Guerrero, Oaxaca y Chiapas. Esta subducción origina la mayor actividad sísmica del centro y sur del país y alimenta la Faja Volcánica Transmexicana."
+        },
+        {
+          "tipo": "comparacion",
+          "titulo": "Ubicación de un sismo: Hipocentro vs. Epicentro",
+          "items": [
+            {
+              "titulo": "⬇️ Hipocentro o Foco ('hypo' = debajo)",
+              "descripcion": "Es el punto profundo en el **interior de la Tierra** donde ocurre la ruptura de la roca y se libera la energía sísmica.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "📍 Epicentro ('epi' = sobre)",
+              "descripcion": "Es la **proyección vertical en la superficie terrestre** ubicada exactamente encima del hipocentro, usada como referencia geográfica en los reportes sísmicos.",
+              "tono": "exito"
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "México interactúa con cinco placas: **Norteamericana, del Pacífico, de Cocos, de Rivera y del Caribe**.",
+        "La subducción de la **Placa de Cocos** bajo la **Placa Norteamericana** provoca la mayor sismicidad y vulcanismo del centro y sur de México.",
+        "El **hipocentro** es el punto subterráneo de ruptura y el **epicentro** es su proyección directa en la superficie."
+      ]
+    },
+    {
+      "id": "clima-vs-estado-del-tiempo",
+      "titulo": "Clima, Estado del Tiempo y Factores Climáticos",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "En geografía es fundamental no confundir las condiciones pasajeras de la atmósfera con el comportamiento promedio de una región a lo largo de décadas."
+        },
+        {
+          "tipo": "comparacion",
+          "titulo": "Estado del Tiempo vs. Clima",
+          "items": [
+            {
+              "titulo": "🌦️ Estado del Tiempo (Corto plazo)",
+              "descripcion": "Condiciones atmosféricas **momentáneas** de un lugar en horas o días concretos. Cambia con rapidez.\nEjemplo: 'Hoy por la tarde se esperan lluvias intensas y ráfagas de viento'.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "🌍 Clima (Largo plazo)",
+              "descripcion": "Promedio estadístico de las condiciones atmosféricas de una región registrado durante al menos **30 años**.\nEjemplo: 'El promedio de temperatura en Tabasco en los últimos 40 años es de 30 °C'.",
+              "tono": "exito"
+            }
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "titulo": "Elementos vs. Factores modificadores del clima",
+          "columnas": [
+            "Categoría",
+            "Definición",
+            "Ejemplos"
+          ],
+          "filas": [
+            [
+              "**Elementos del clima**",
+              "Variables atmosféricas que se miden directamente.",
+              "Temperatura, precipitación, humedad, presión atmosférica y viento."
+            ],
+            [
+              "**Factores del clima**",
+              "Características geográficas que modifican o alteran a los elementos.",
+              "**Latitud, altitud, relieve**, continentalidad y **corrientes marinas**."
+            ]
+          ]
+        },
+        {
+          "tipo": "destacado",
+          "variante": "truco",
+          "titulo": "Relieve y Sombra Orográfica (Efecto Foehn)",
+          "texto": "Cuando vientos húmedos del mar chocan contra una cordillera alta (como la Sierra Madre Oriental), ascienden, se enfrían y descargan lluvias abundantes en la ladera de **barlovento** (húmeda). Al cruzar la cumbre, el aire desciende seco y cálido por la ladera opuesta (**sotavento**), creando zonas áridas o semiáridas detrás de la sierra (como el Altiplano Mexicano)."
+        }
+      ],
+      "puntosClave": [
+        "El **estado del tiempo** describe condiciones momentáneas (horas/días), mientras que el **clima** es el promedio de al menos **30 años**.",
+        "Los **elementos** son variables atmosféricas medibles (temperatura, lluvia, presión); los **factores** son rasgos geográficos que los modifican (**latitud, altitud, relieve, corrientes marinas**).",
+        "La **sombra orográfica (efecto Foehn)** produce laderas húmedas a **barlovento** y regiones secas a **sotavento**."
+      ]
+    }
+  ]
+}

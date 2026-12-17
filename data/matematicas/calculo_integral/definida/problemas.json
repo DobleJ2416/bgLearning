@@ -1,0 +1,481 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "mate-calculo-inte-definida",
+  "preguntas": [
+    {
+      "id": "mate-calculo-inte-definida-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Teorema Fundamental del Cálculo",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cómo se evalúa la integral definida $\\int_{a}^{b} f(x) \\, dx$ si $F$ es la antiderivada?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "F(b) - F(a)",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "F(a) - F(b)",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "f(b) - f(a)",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "F(b) + F(a)",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Es la Regla de Barrow (El de arriba menos el de abajo):\nEvaluamos en el límite superior $\\mathbf{b}$ y restamos el límite inferior $\\mathbf{a}$.",
+        "formula": "F(\\mathbf{b}) - F(\\mathbf{a})"
+      }
+    },
+    {
+      "id": "mate-calculo-inte-definida-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Evaluación Simple",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Calcula la integral:",
+        "formula": "\\int_{0}^{2} 3x^2 \\, dx",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "8",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "6",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "12",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "0",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "1. Antiderivada: $x^3$\n2. Evaluar ($2$ y $0$):",
+        "formula": "(\\mathbf{2})^3 - (\\mathbf{0})^3 = 8 - 0 = \\mathbf{8}"
+      }
+    },
+    {
+      "id": "mate-calculo-inte-definida-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Significado Geométrico",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si $f(x) > 0$ (siempre positiva), ¿qué representa $\\int_{a}^{b} f(x) \\, dx$?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "El área exacta bajo la curva y el eje X",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "La pendiente de la curva",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "La longitud de la cuerda",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "El volumen del sólido",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Es la suma de infinitos rectángulos infinitesimales (Sumas de Riemann). El resultado es la superficie pintada bajo la gráfica."
+      }
+    },
+    {
+      "id": "mate-calculo-inte-definida-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Propiedad de Inversión",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué pasa si invertimos los límites?",
+        "formula": "\\int_{b}^{a} f(x) \\, dx = \\text{ ?}",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "$- \\int_{a}^{b} f(x) \\, dx$ (Cambia de signo)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Es exactamente igual",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Es el inverso multiplicativo (1/x)",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Es cero",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Si caminas 'hacia atrás' (de $b$ a $a$), el diferencial $dx$ se vuelve negativo.\nPor tanto, el resultado total cambia de signo ($\\mathbf{-}$)."
+      }
+    },
+    {
+      "id": "mate-calculo-inte-definida-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Integral de Área Negativa",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "El resultado de $\\int_{0}^{2\\pi} \\sin(x) \\, dx$ es 0. ¿Cuál es la razón geométrica?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "El área positiva (monte) se cancela con el área negativa (valle)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Porque sin(x) siempre vale cero",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Porque es un error de cálculo",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Porque es una función par",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "La integral es 'Área Neta'.\nEn un ciclo completo, la montaña $\\mathbf{(+)}$ es idéntica al valle $\\mathbf{(-)}$.",
+        "formula": "(+1) + (-1) = 0"
+      }
+    },
+    {
+      "id": "mate-calculo-inte-definida-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Evaluación con Exponencial",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Calcula la integral:",
+        "formula": "\\int_{0}^{1} e^x \\, dx",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "e - 1",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "e",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "1",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "e + 1",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "1. Antiderivada: $e^x$\n2. Evaluar ($1$ y $0$):\n(Recuerda que $e^0 = 1$).",
+        "formula": "e^{\\mathbf{1}} - e^{\\mathbf{0}} = e - 1"
+      }
+    },
+    {
+      "id": "mate-calculo-inte-definida-007",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Propiedad de Punto",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Sin calcular nada, ¿cuánto vale esta integral?",
+        "formula": "\\int_{5}^{5} (x^2 + 10x) \\, dx",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "0",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "5",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "10",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Indefinido",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Si el inicio es igual al final, el ancho del intervalo es cero.\nEl área de una línea es $\\mathbf{0}$."
+      }
+    },
+    {
+      "id": "mate-calculo-inte-definida-008",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Derivada de una Integral",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si $g(x) = \\int_{0}^{x} t^2 \\, dt$, ¿cuál es la derivada $g'(x)$?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "x^2",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "2x",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "t^2",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "x^3/3",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "El Teorema Fundamental (Parte 1) dice que derivar anula integrar.\nSimplemente recuperas la función original evaluada en $x$: $\\mathbf{x^2}$."
+      }
+    },
+    {
+      "id": "mate-calculo-inte-definida-009",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Área Total vs Integral Neta",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Para hallar el ÁREA FÍSICA total (superficie pintable) de $y=x$ entre $-1$ y $1$, ¿qué debemos hacer?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Separar y usar valor absoluto: $\\int_{-1}^{0} |x| dx + \\int_{0}^{1} |x| dx$",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Calcular directo $\\int_{-1}^{1} x dx$",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Multiplicar por 2 la integral simple",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "No se puede calcular",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "La integral directa da 0 (se cancelan).\nPara saber cuánta pintura necesitamos, debemos convertir la parte negativa en positiva usando **Valor Absoluto**."
+      }
+    },
+    {
+      "id": "mate-calculo-inte-definida-010",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Evaluación Fraccionaria",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Calcula la integral:",
+        "formula": "\\int_{1}^{4} \\frac{1}{\\sqrt{x}} \\, dx",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "2",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "1",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "3",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "0.5",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "1. Antiderivada ($x^{-1/2} \\to 2x^{1/2}$): $2\\sqrt{x}$\n2. Evaluar:",
+        "formula": "2\\sqrt{\\mathbf{4}} - 2\\sqrt{\\mathbf{1}} = 2(2) - 2(1) = 4 - 2 = \\mathbf{2}"
+      }
+    }
+  ]
+}

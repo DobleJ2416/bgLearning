@@ -1,0 +1,78 @@
+{
+  "meta": {
+    "uuid": "arit-jerarquia-001",
+    "bloque": "Aritmética",
+    "tema": "Jerarquía de Operaciones",
+    "video_info": {
+      "url": "https://youtu.be/FIjylO9QmPE",
+      "id_youtube": "FIjylO9QmPE",
+      "duracion": "5 min"
+    },
+    "tags": ["pemdas", "orden", "aritmetica"]
+  },
+  "contenido": [
+    {
+      "id": "card-01",
+      "orden": 1,
+      "tipo_visual": "html_custom",
+      "titulo": "1. ¿Por qué existe un orden?",
+      "texto": "Sin reglas, las matemáticas serían un caos. Observa cómo cambia el resultado si ignoramos la jerarquía.",
+      "niveles": ["secundaria", "prepa", "uni"],
+      "contenido_html": "<div class='example-card is-theory' style='padding:0; border:1px solid rgba(255,255,255,0.1); border-radius:12px; overflow:hidden; background:var(--surface);'><div style='padding:15px; text-align:center; border-bottom:1px solid rgba(255,255,255,0.1); background:rgba(0,0,0,0.02);'><div style='font-size:0.85em; letter-spacing:1px; opacity:0.6; margin-bottom:5px; text-transform:uppercase;'>El Problema</div><div style='font-size:1.8em; font-weight:bold; letter-spacing:2px; color:var(--text);'>2 + 3 × 4</div></div><div style='display:flex;'><div style='flex:1; padding:20px; text-align:center; border-right:1px solid rgba(255,255,255,0.1); background:rgba(231, 76, 60, 0.1);'><div style='color:var(--wrong); font-size:2em; font-weight:bold;'>20</div><div style='color:var(--wrong); font-weight:bold; margin-top:5px; font-size:0.7em; text-transform:uppercase;'>❌ Sin Orden</div><small style='opacity:0.7; display:block; margin-top:5px; font-size:0.85em;'>(Sumaste primero)</small></div><div style='flex:1; padding:20px; text-align:center; background:rgba(46, 204, 113, 0.1);'><div style='color:var(--success); font-size:2em; font-weight:bold;'>14</div><div style='color:var(--success); font-weight:bold; margin-top:5px; font-size:0.7em; text-transform:uppercase;'>✅ Correcto</div><small style='opacity:0.7; display:block; margin-top:5px; font-size:0.85em;'>(Multiplicaste primero)</small></div></div></div>",
+      "puntos_clave": [
+        "Regla de oro: Las operaciones complejas (×, ÷) pesan más que las simples (+, -)."
+      ]
+    },
+    {
+      "id": "card-02",
+      "orden": 2,
+      "tipo_visual": "html_custom",
+      "titulo": "2. Tabla Maestra PEMDAS",
+      "texto": "Memoriza esta estructura. Se lee de arriba hacia abajo.",
+      "niveles": ["secundaria", "prepa", "uni"],
+      "contenido_html": "<div class='example-card is-theory' style='padding:15px; background:var(--surface); border:1px solid var(--border-color);'><div style='display:grid; grid-template-columns: auto auto 1fr auto; gap:10px; align-items:center;'><div style='background:#8E44AD; color:white; font-weight:900; font-size:1.2em; padding:10px; border-radius:8px; text-align:center; width:40px;'>P</div><div style='color:#8E44AD; font-family:monospace; font-size:1.2em; font-weight:bold;'>( )</div><div style='font-size:0.9em; opacity:0.9;'><strong>Paréntesis</strong><br><small>Agrupación</small></div><div style='background:rgba(142,68,173,0.1); border:1px solid #8E44AD; padding:5px 10px; border-radius:4px; font-family:monospace; font-size:0.9em;'>$$ (2+5) $$</div><div style='background:#2980B9; color:white; font-weight:900; font-size:1.2em; padding:10px; border-radius:8px; text-align:center; width:40px;'>E</div><div style='color:#2980B9; font-family:monospace; font-size:1.2em; font-weight:bold;'>x²</div><div style='font-size:0.9em; opacity:0.9;'><strong>Exponentes</strong><br><small>Potencias/Raíces</small></div><div style='background:rgba(41,128,185,0.1); border:1px solid #2980B9; padding:5px 10px; border-radius:4px; font-family:monospace; font-size:0.9em;'>$$ 3^2 $$</div><div style='background:#D35400; color:white; font-weight:900; font-size:0.9em; padding:10px 5px; border-radius:8px; text-align:center; width:40px; display:flex; align-items:center;'>MD</div><div style='color:#D35400; font-family:monospace; font-size:1.2em; font-weight:bold;'>× ÷</div><div style='font-size:0.9em; opacity:0.9;'><strong>Mult. y Div.</strong><br><small>¡Empate! ➡️</small></div><div style='background:rgba(211,84,0,0.1); border:1px solid #D35400; padding:5px 10px; border-radius:4px; font-family:monospace; font-size:0.9em;'>$$ 10 \\div 2 $$</div><div style='background:#27AE60; color:white; font-weight:900; font-size:0.9em; padding:10px 5px; border-radius:8px; text-align:center; width:40px; display:flex; align-items:center;'>AS</div><div style='color:#27AE60; font-family:monospace; font-size:1.2em; font-weight:bold;'>+ -</div><div style='font-size:0.9em; opacity:0.9;'><strong>Suma y Resta</strong><br><small>Al final</small></div><div style='background:rgba(39,174,96,0.1); border:1px solid #27AE60; padding:5px 10px; border-radius:4px; font-family:monospace; font-size:0.9em;'>$$ 5 - 1 $$</div></div></div>",
+      "puntos_clave": [
+        "Las siglas MD y AS están en el mismo nivel de color porque tienen la misma jerarquía."
+      ]
+    },
+    {
+      "id": "card-03",
+      "orden": 3,
+      "tipo_visual": "html_custom",
+      "titulo": "3. La Regla del Empate (➡️)",
+      "texto": "Peligro: Multiplicación y División valen lo mismo. No gana la 'M', gana quien esté primero a la izquierda.",
+      "niveles": ["secundaria", "prepa", "uni"],
+      "contenido_html": "<div class='example-card is-theory' style='padding:20px; border:1px dashed #f39c12; border-radius:12px; background:rgba(243, 156, 18, 0.05);'><div style='text-align:center; margin-bottom:20px;'><div style='font-size:0.85em; color:#f39c12; font-weight:bold; letter-spacing:1px; text-transform:uppercase;'>Ejemplo Trampa</div><div style='font-size:1.6em; font-family:monospace; font-weight:bold; color:#f39c12; margin-top:5px;'>20 ÷ 4 × 5</div></div><div style='display:grid; grid-template-columns: 1fr 1fr; gap:15px;'><div style='background:rgba(192, 57, 43, 0.1); padding:12px; border-radius:8px; text-align:center; border:1px solid rgba(192, 57, 43, 0.3); opacity:0.7;'><div style='color:#ff6b6b; font-weight:bold; font-size:0.8em; text-transform:uppercase; margin-bottom:8px;'>Mal (Der a Izq)</div><div style='font-family:monospace; margin-bottom:5px; font-size:0.9em;'>20 ÷ <span style='border-bottom:2px solid #ff6b6b;'>20</span></div><div style='font-size:1.5em; font-weight:bold; color:#ff6b6b;'>1</div></div><div style='background:rgba(39, 174, 96, 0.1); padding:12px; border-radius:8px; text-align:center; border:1px solid rgba(39, 174, 96, 0.5); box-shadow:0 4px 15px rgba(39, 174, 96, 0.1);'><div style='color:#58d68d; font-weight:bold; font-size:0.8em; text-transform:uppercase; margin-bottom:8px;'>Bien (Izq a Der)</div><div style='font-family:monospace; margin-bottom:5px; font-size:0.9em;'><span style='border-bottom:2px solid #58d68d;'>5</span> × 5</div><div style='font-size:1.5em; font-weight:bold; color:#58d68d;'>25</div></div></div></div>",
+      "puntos_clave": [
+        "Aplica igual para Suma y Resta.",
+        "Imagina que estás leyendo un libro: siempre avanzas hacia la derecha."
+      ]
+    },
+    {
+      "id": "card-04",
+      "orden": 4,
+      "tipo_visual": "html_custom",
+      "titulo": "4. Multiplicación Implícita",
+      "texto": "Los matemáticos ahorran tinta. Un número pegado a un paréntesis significa multiplicación.",
+      "niveles": ["secundaria", "prepa", "uni"],
+      "contenido_html": "<div class='example-card is-theory' style='padding:20px; background:rgba(52, 152, 219, 0.05); border:1px solid #3498DB; border-radius:10px; text-align:center;'><div style='font-size:1.8em; color:#3498DB; font-family:monospace; margin-bottom:10px;'>2(5 + 1)</div><div style='font-size:1.5em; margin-bottom:10px;'>⬇️</div><div style='font-size:1.4em; color:var(--text); font-family:monospace;'>2 <span style='color:#3498DB; font-weight:bold;'>×</span> (5 + 1)</div></div>",
+      "puntos_clave": [
+        "3a significa '3 veces a'.",
+        "(2)(4) significa '2 por 4'."
+      ]
+    },
+    {
+      "id": "card-05",
+      "orden": 5,
+      "tipo_visual": "html_custom",
+      "titulo": "5. Ejemplo Maestro (Boss Level)",
+      "texto": "Desglose paso a paso. Observa cómo la ecuación se simplifica.",
+      "niveles": ["secundaria", "prepa", "uni"],
+      "contenido_html": "<div class='example-card is-theory' style='padding:0; overflow:hidden; border-radius:12px; border:1px solid #F1C40F;'><div style='background:rgba(241, 196, 15, 0.1); padding:15px; text-align:center; border-bottom:1px solid rgba(241, 196, 15, 0.2);'><div style='font-size:0.8em; color:#F1C40F; text-transform:uppercase; letter-spacing:1px; margin-bottom:5px; font-weight:bold;'>Ejercicio Completo</div><div style='font-family:monospace; font-size:1.4em; font-weight:bold;'>$$ 10 + (2^3 - 4) \\times 5 $$</div></div><div style='display:grid; grid-template-columns: 1fr 1.5fr; background:rgba(0,0,0,0.02);'><div style='padding:12px 15px; border-bottom:1px solid var(--border-color); border-right:1px solid var(--border-color); color:var(--text-light); font-size:0.85em; text-transform:uppercase; font-weight:bold; display:flex; align-items:center;'>Lógica</div><div style='padding:12px 15px; border-bottom:1px solid var(--border-color); color:var(--text-light); font-size:0.85em; text-transform:uppercase; font-weight:bold; display:flex; align-items:center;'>Ecuación</div><div style='padding:12px 15px; border-right:1px solid var(--border-color); border-bottom:1px solid var(--border-color); font-size:0.9em; color:var(--text);'><span style='color:#8E44AD; font-weight:bold;'>1.</span> Paréntesis y Potencia</div><div style='padding:12px 15px; border-bottom:1px solid var(--border-color); font-family:monospace; font-size:1.1em; color:var(--text);'>$$ 10 + (8-4) \\times 5 $$</div><div style='padding:12px 15px; border-right:1px solid var(--border-color); border-bottom:1px solid var(--border-color); font-size:0.9em; color:var(--text);'><span style='color:#3498DB; font-weight:bold;'>2.</span> Resolver Paréntesis</div><div style='padding:12px 15px; border-bottom:1px solid var(--border-color); font-family:monospace; font-size:1.1em; color:var(--text);'>$$ 10 + \\mathbf{4} \\times 5 $$</div><div style='padding:12px 15px; border-right:1px solid var(--border-color); border-bottom:1px solid var(--border-color); font-size:0.9em; color:var(--text);'><span style='color:#E67E22; font-weight:bold;'>3.</span> Multiplicación</div><div style='padding:12px 15px; border-bottom:1px solid var(--border-color); font-family:monospace; font-size:1.1em; color:var(--text);'>$$ 10 + \\mathbf{20} $$</div><div style='padding:12px 15px; border-right:1px solid var(--border-color); font-size:0.9em; color:var(--text);'><span style='color:#2ECC71; font-weight:bold;'>4.</span> Suma Final</div><div style='padding:12px 15px; font-family:monospace; font-size:1.2em; font-weight:bold; color:#2ECC71;'>$$ 30 $$</div></div></div>",
+      "puntos_clave": [
+        "Escribe cada paso en una línea nueva.",
+        "Si te saltas pasos, es más fácil cometer errores."
+      ]
+    }
+  ]
+}

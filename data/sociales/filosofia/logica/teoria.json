@@ -1,0 +1,216 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "soci-filosofia-logica",
+    "materia": "Ciencias Sociales",
+    "bloque": "Filosofía y Humanidades",
+    "tema": "Argumentos y Falacias",
+    "niveles": [
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": [
+      "logica",
+      "argumentos",
+      "silogismo",
+      "deductivo-inductivo",
+      "falacias"
+    ]
+  },
+  "secciones": [
+    {
+      "id": "estructura-del-argumento",
+      "titulo": "Estructura del Argumento, Silogismo y Validez",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "En lógica, un **argumento** no es una discusión emocional, sino un conjunto estructurado de proposiciones en el que unas afirmaciones (**premisas**) ofrecen razones o evidencia para sostener otra (**conclusión**) mediante una relación de inferencia."
+        },
+        {
+          "tipo": "pasos",
+          "titulo": "Componentes e indicadores lógicos",
+          "lista": [
+            {
+              "titulo": "Premisas (Punto de partida)",
+              "detalle": "Son las proposiciones iniciales que aportan los datos o razones del argumento. Suelen introducirse con indicadores como 'porque', 'puesto que' o 'dado que'.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Conclusión (Tesis inferida)",
+              "detalle": "Es la proposición final que se deriva lógicamente de las premisas. Se reconoce por **indicadores de conclusión** como **'por lo tanto'**, 'en consecuencia', 'por consiguiente' o 'luego'.",
+              "tono": "exito"
+            }
+          ]
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "titulo": "Silogismo Categórico y sus tres términos",
+          "texto": "P1: Todos los seres humanos son mortales.\nP2: Sócrates es un ser humano.\n**Conclusión:** Por lo tanto, Sócrates es mortal.\n\nEn todo silogismo categórico intervienen tres términos: el **término menor** (sujeto de la conclusión: 'Sócrates'), el **término mayor** (predicado de la conclusión: 'mortal') y el **término medio** ('ser humano'), que sirve de puente en ambas premisas pero **nunca aparece en la conclusión**."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "advertencia",
+          "titulo": "Trampa de examen: Validez formal vs. Verdad y Solidez",
+          "texto": "La **validez** depende únicamente de la estructura lógica, mientras que la **verdad** depende de los hechos reales.\n• Ejemplo: 'Todos los peces vuelan. El tiburón es un pez. Por lo tanto, el tiburón vuela'. Es **formalmente válido** (si las premisas fueran ciertas, la conclusión sería forzosa), pero **no es sólido** porque parte de una premisa falsa.\n• Un argumento es **sólido** solo cuando es **válido** y además todas sus premisas son **verdaderas**."
+        }
+      ],
+      "puntosClave": [
+        "Todo argumento consta de **premisas** (razones) y una **conclusión** señalada por conectores como 'por lo tanto' o 'en consecuencia'.",
+        "En un silogismo categórico, el **término medio** conecta ambas premisas y desaparece en la conclusión.",
+        "**Validez** evalúa la forma lógica y **verdad** evalúa el contenido; un argumento **sólido** reúne ambas cualidades."
+      ]
+    },
+    {
+      "id": "tipos-de-argumentos-deductivo-vs-inductivo",
+      "titulo": "Tipos de Argumentos y Reglas de Inferencia",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Según la dirección del razonamiento y el grado de certeza que garantizan sus premisas, los argumentos se clasifican principalmente en **deductivos**, **inductivos** y **analógicos**."
+        },
+        {
+          "tipo": "comparacion",
+          "titulo": "Deductivo, Inductivo y Analógico",
+          "items": [
+            {
+              "titulo": "⬇️ Deductivo (Necesario)",
+              "descripcion": "Parte de una regla **general** hacia un caso **particular**. Si las premisas son verdaderas y la estructura es válida, la conclusión es **necesaria** (100% segura).",
+              "ejemplo": "Todos los mamíferos son vertebrados → los delfines son mamíferos → los delfines son vertebrados.",
+              "tono": "exito"
+            },
+            {
+              "titulo": "⬆️ Inductivo (Probable)",
+              "descripcion": "Parte de casos **particulares** observados hacia una regla **general**. Como afirma más de lo contenido en las premisas, un solo contraejemplo futuro puede refutarla.",
+              "ejemplo": "El oro, la plata y el cobre se funden con calor → todos los metales se funden con calor. (O ver mil cisnes blancos y hallar luego un cisne negro).",
+              "tono": "alerta"
+            },
+            {
+              "titulo": "🔀 Analógico (Por semejanza)",
+              "descripcion": "Compara dos entidades que comparten varias características relevantes para inferir que probablemente comparten una nueva propiedad. Al igual que la inducción, es **probable** y requiere verificación empírica.",
+              "ejemplo": "La Tierra y Marte son rocosos, tienen atmósfera y hielo polar → si hay microbios en la Tierra, probablemente existan en Marte.",
+              "tono": "principal"
+            }
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "titulo": "Dos reglas deductivas clave con condicionales (Si P, entonces Q)",
+          "columnas": [
+            "Regla de inferencia",
+            "Estructura lógica",
+            "Ejemplo aplicado"
+          ],
+          "filas": [
+            [
+              "**Modus Ponens** (Afirmando el antecedente)",
+              "Si P → Q; ocurre P → concluyo Q",
+              "Si el circuito está cerrado, el LED enciende. El circuito está cerrado → **el LED enciende**."
+            ],
+            [
+              "**Modus Tollens** (Negando el consecuente)",
+              "Si P → Q; NO ocurre Q → concluyo NO P",
+              "Si el circuito está cerrado, el LED enciende. El LED **no** encendió → **el circuito no está cerrado**."
+            ]
+          ]
+        }
+      ],
+      "puntosClave": [
+        "El argumento **deductivo** va de lo general a lo particular y produce conclusiones **necesarias**; el **inductivo** va de lo particular a lo general y produce conclusiones **probables**.",
+        "El argumento **analógico** infiere una propiedad probable a partir de semejanzas relevantes entre dos casos.",
+        "Mediante **Modus Tollens**, negar el consecuente ('no Q') en una premisa condicional permite negar válidamente el antecedente ('no P')."
+      ]
+    },
+    {
+      "id": "las-falacias-trampas-mentales",
+      "titulo": "Las Falacias Informales: Trampas del Razonamiento",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Una **falacia** es un razonamiento lógicamente incorrecto que aparenta ser válido y persuasivo. Reconocerlas permite detectar engaños en debates políticos, publicidad y discursos cotidianos."
+        },
+        {
+          "tipo": "tabla",
+          "titulo": "Las 6 falacias más frecuentes en exámenes",
+          "columnas": [
+            "Falacia",
+            "En qué consiste",
+            "Ejemplo típico"
+          ],
+          "filas": [
+            [
+              "**Ad Hominem** (Contra el hombre)",
+              "Descalificar a la persona (su estudio, apariencia o carácter) en lugar de refutar su argumento.",
+              "'No creas en la opinión de Juan porque ni terminó la secundaria'."
+            ],
+            [
+              "**Ad Verecundiam** (Autoridad falsa)",
+              "Respaldar una tesis citando a alguien famoso o prestigioso que **no es experto** en ese tema.",
+              "'Invierte en esta criptomoneda porque la recomienda un futbolista famoso'."
+            ],
+            [
+              "**Ad Ignorantiam** (Por la ignorancia)",
+              "Afirmar que algo es verdadero solo porque nadie ha probado que es falso (o viceversa).",
+              "'Los extraterrestres existen porque nadie ha demostrado que no existen'."
+            ],
+            [
+              "**Ad Populum** (Apelación a la mayoría)",
+              "Sostener que una idea es cierta únicamente porque mucha gente la cree o la practica.",
+              "'Millones de personas usan este remedio, así que debe funcionar'."
+            ],
+            [
+              "**Ad Baculum** (Apelación a la fuerza)",
+              "Sustituir las razones por amenazas, miedo o coacción ('al bastón').",
+              "'Acepta mi postura si no quieres perder tu empleo'."
+            ],
+            [
+              "**Hombre de Paja** (Espantapájaros)",
+              "Distorsionar, exagerar o caricaturizar la postura del rival para atacar una versión absurda.",
+              "'Si pides mejorar el transporte público, entonces quieres prohibir todos los autos'."
+            ]
+          ]
+        },
+        {
+          "tipo": "destacado",
+          "variante": "truco",
+          "titulo": "Atajo de memorización por raíz latina",
+          "texto": "• **Hominem** = hombre (ataque personal) · **Verecundiam** = reverencia/autoridad · **Ignorantiam** = falta de prueba.\n• **Populum** = pueblo/mayoría · **Baculum** = bastón/amenaza · **Hombre de Paja** = fabricar un muñeco fácil de derribar deformando lo que dijo el otro."
+        }
+      ],
+      "puntosClave": [
+        "**Ad Hominem** ataca a la persona, **Ad Verecundiam** apela a una autoridad ajena al tema y **Ad Ignorantiam** usa la falta de prueba como prueba.",
+        "Distingue **Ad Populum** (presión de la mayoría) de **Ad Baculum** (amenaza o fuerza).",
+        "La falacia del **Hombre de Paja** deforma o exagera el argumento del oponente en lugar de refutar su propuesta real."
+      ]
+    }
+  ]
+}

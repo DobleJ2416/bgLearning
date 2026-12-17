@@ -1,0 +1,241 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "leng-comprension-analisis-lectura",
+  "preguntas": [
+    {
+      "id": "leng-comprension-analisis-lectura-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Idea Principal vs. Secundaria",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Lee el texto: \"Los tiburones son depredadores eficientes. El Gran Tiburón Blanco, por ejemplo, puede oler sangre a kilómetros. El Tiburón Martillo tiene una visión de 360 grados.\"\n¿Cuál es la **Idea Principal**?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "El Tiburón Blanco huele sangre a distancia.",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "El Tiburón Martillo tiene visión panorámica.",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Los tiburones tienen características que los hacen grandes depredadores.",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Los animales marinos son peligrosos.",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "👑 Idea Principal (El Jefe)\nAbarca todo el texto. Es la afirmación general.\n\"Los tiburones son depredadores eficientes.\"\n🧱 Ideas Secundarias (Los Ladrillos)\nSon solo ejemplos o detalles de apoyo.\n(El Blanco huele sangre / El Martillo ve bien)."
+      }
+    },
+    {
+      "id": "leng-comprension-analisis-lectura-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Elegir un Título",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué título es el más adecuado para el siguiente texto?\n\"El ciclo del agua comienza con la evaporación de los océanos. El vapor sube y forma nubes (condensación). Finalmente, el agua cae como lluvia o nieve (precipitación) y regresa al mar.\"",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "La importancia de la lluvia.",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Las fases del ciclo hidrológico.",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "¿Por qué se evaporan los océanos?",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Los tipos de nubes.",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "🏷️ La Regla del Título\nUn buen título debe ser como un sombrero: ni muy grande, ni muy chico.\n❌ **Opción A:** Muy específica (solo habla de lluvia).\n❌ **Opción C:** Muy parcial (solo habla de evaporación).\n✅ **Opción B:** Abarca todo el proceso descrito (Evaporación + Condensación + Precipitación)."
+      }
+    },
+    {
+      "id": "leng-comprension-analisis-lectura-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Inferencia (Deducción)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Lee: \"Juan llegó a la oficina con el paraguas goteando y los zapatos llenos de lodo. Se sacudió el abrigo en la entrada.\"\n¿Qué se puede **inferir**?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Juan venía corriendo.",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Está lloviendo afuera.",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Juan vive cerca de la oficina.",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Juan odia su trabajo.",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "🕵️‍♂️\nTrabajo de Detective\nEl texto **NO** dice \"llueve\". Pero nos da pistas:\n1. Paraguas goteando ☔\n2. Lodo 👞\n**Conclusión lógica:** Está lloviendo. Esto es inferir: leer lo que no está escrito explícitamente."
+      }
+    },
+    {
+      "id": "leng-comprension-analisis-lectura-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Diferenciar Hecho de Inferencia",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Basado en la frase: \"El coche rojo tiene el parachoques abollado\", selecciona la opción que sea una **inferencia** (no un hecho explícito).",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "El coche es de color rojo.",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "El parachoques tiene un daño.",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "El coche tuvo un choque recientemente.",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "El coche tiene cuatro ruedas.",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "Hecho (Está escrito)Inferencia (Suposición)\n\"Es rojo.\"\n\"Está abollado.\"\"Chocó hace poco.\"\n(Podría haberlo comprado así, o chocado hace años. Es una suposición lógica, no un dato visual)."
+      }
+    },
+    {
+      "id": "leng-comprension-analisis-lectura-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Síntesis (Resumen)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál es la mejor síntesis del texto?\n\"A pesar de que muchos creen que los murciélagos son ciegos, estos animales poseen una visión funcional. Sin embargo, su principal mecanismo de orientación es la ecolocalización, que les permite 'ver' con sonido en la oscuridad total.\"",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Los murciélagos usan la ecolocalización porque son ciegos.",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Los murciélagos no son ciegos, pero dependen principalmente de la ecolocalización para orientarse.",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "La ecolocalización es un mecanismo para ver en la oscuridad.",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Los murciélagos ven mejor que los humanos.",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "🧩 Armando el Rompecabezas\nUna buena síntesis debe unir las dos ideas clave sin mentir:\n1. **No** son ciegos (corrección de mito).\n2. Usan **ecolocalización** (mecanismo principal).\nLa opción B es la única que conecta ambas ideas con el conector correcto (\"pero\")."
+      }
+    }
+  ]
+}

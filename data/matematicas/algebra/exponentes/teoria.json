@@ -1,0 +1,196 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "mate-algebra-exponentes",
+    "materia": "Matemáticas",
+    "bloque": "Álgebra",
+    "tema": "Leyes de Exponentes",
+    "niveles": [
+      "secundaria",
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": {
+      "youtubeId": "6Jzb8Xg37H0",
+      "duracionMin": 12,
+      "titulo": "Leyes de Exponentes"
+    },
+    "tags": [
+      "potencias",
+      "reglas",
+      "algebra"
+    ]
+  },
+  "secciones": [
+    {
+      "id": "anatomia-de-una-potencia",
+      "titulo": "Anatomía de una Potencia",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Un exponente es la 'taquigrafía' de las matemáticas. Indica cuántas veces se multiplica la base por sí misma."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "$x^{n}$\nLa notación compacta"
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "$x$ Base",
+              "descripcion": "El número que se multiplica.",
+              "tono": "principal",
+              "ejemplo": "(El protagonista)"
+            },
+            {
+              "titulo": "$n$ Exponente",
+              "descripcion": "Las veces que se repite.",
+              "tono": "principal",
+              "ejemplo": "(La instrucción)"
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "$5^3$ significa $5 \\cdot 5 \\cdot 5$ (tres veces), no $5 \\cdot 3$."
+      ]
+    },
+    {
+      "id": "las-reglas-de-oro-misma-base",
+      "titulo": "Las Reglas de Oro (Misma Base)",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Cuando las letras (bases) son iguales, los exponentes interactúan siguiendo una lógica estricta. Memoriza las acciones:"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Operación",
+            "Acción con Exp.",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              "Multiplicación $x^a \\cdot x^b$",
+              {
+                "texto": "SUMAR (+)",
+                "etiquetaTono": "exito"
+              },
+              "$x^{2+3} = \\mathbf{x^5}$"
+            ],
+            [
+              "División $\\frac{x^a}{x^b}$",
+              {
+                "texto": "RESTAR (-)",
+                "etiquetaTono": "alerta"
+              },
+              "$x^{5-2} = \\mathbf{x^3}$"
+            ],
+            [
+              "Potencia $(x^a)^b$",
+              {
+                "texto": "MULTIPLICAR (×)",
+                "etiquetaTono": "info"
+              },
+              "$x^{2 \\cdot 3} = \\mathbf{x^6}$"
+            ]
+          ]
+        }
+      ],
+      "puntosClave": [
+        "Estas reglas SOLO aplican si la base ($x$) es la misma.",
+        "Si multiplicas $x^2 \\cdot y^3$, no se puede hacer nada."
+      ]
+    },
+    {
+      "id": "casos-especiales-memorizalos",
+      "titulo": "Casos Especiales (Memorízalos) ⚠️",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Aquí es donde ocurren la mayoría de los errores en los exámenes. Estas dos reglas no cambian nunca."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Exp. Cero",
+              "descripcion": "$x^0 = 1$",
+              "tono": "exito",
+              "ejemplo": "Cualquier cosa a la cero es 1."
+            },
+            {
+              "titulo": "Exp. Negativo",
+              "descripcion": "$x^{-n} = \\frac{1}{x^n}$",
+              "tono": "alerta",
+              "ejemplo": "El negativo te manda al sótano."
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "Excepción: $0^0$ es indeterminado.",
+        "Si el negativo está abajo ($\\frac{1}{x^{-2}}$), sube positivo ($x^2$)."
+      ]
+    },
+    {
+      "id": "distributiva-cuidado",
+      "titulo": "Distributiva: ¡Cuidado! 🚫",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "El exponente es 'amable' con la multiplicación, pero 'celoso' con la suma. No confundas estas dos situaciones."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "Multiplicación (Sí se reparte)OK\n$(xy)^n = x^n y^n$\n\nSuma (NO se reparte)ERROR\n$(x+y)^n \\neq x^n + y^n$\n¡Eso es un binomio al cuadrado!"
+        }
+      ],
+      "puntosClave": [
+        "$(3x)^2 = 9x^2$ (Correcto)",
+        "$(3+x)^2 = 9 + 6x + x^2$ (Binomio)"
+      ]
+    }
+  ]
+}

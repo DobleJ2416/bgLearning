@@ -1,0 +1,387 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "mate-geometria-an-elipse",
+  "preguntas": [
+    {
+      "id": "mate-geometria-an-elipse-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Identificación de Ejes",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "En la ecuación $\\frac{x^2}{25} + \\frac{y^2}{16} = 1$, ¿cuánto valen $a^2$ y $b^2$?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "a^2=25, \\; b^2=16",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "a^2=16, \\; b^2=25",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "a=25, \\; b=16",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "Son iguales",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "En la elipse, $\\mathbf{a^2}$ SIEMPRE es el número mayor. Como $25 > 16$, el jefe es $\\mathbf{25}$."
+      }
+    },
+    {
+      "id": "mate-geometria-an-elipse-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Orientación",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿La elipse $\\frac{x^2}{9} + \\frac{y^2}{36} = 1$ es horizontal o vertical?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Vertical",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Horizontal",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Inclinada",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Circular",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Busca al mayor ($\\mathbf{36}$). Como está debajo de la $\\mathbf{y}$, la elipse se estira verticalmente."
+      }
+    },
+    {
+      "id": "mate-geometria-an-elipse-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Cálculo de Foco (c)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si $a = 5$ y $b = 3$, ¿cuánto vale la distancia del centro al foco ($c$)?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "4",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "2",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "8",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "\\sqrt{34}",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Usamos Pitágoras modificado ($a$ es la hipotenusa):",
+        "formula": "c^2 = \\mathbf{5}^2 - 3^2 \\to c = \\sqrt{25 - 9} = \\sqrt{16} = \\mathbf{4}"
+      }
+    },
+    {
+      "id": "mate-geometria-an-elipse-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Longitud Eje Mayor",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Dada la ecuación $\\frac{x^2}{100} + \\frac{y^2}{36} = 1$, ¿cuánto mide el Eje Mayor completo?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "20",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "10",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "100",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "200",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "El mayor es $a^2 = 100$, así que $a = 10$. El Eje Mayor completo es $2a$:",
+        "formula": "2(10) = \\mathbf{20}"
+      }
+    },
+    {
+      "id": "mate-geometria-an-elipse-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Excentricidad",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Calcula la excentricidad de una elipse si $a=10$ y $c=8$.",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "0.8",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "1.25",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "0.2",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "80",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Fórmula: $e = \\frac{c}{a}$.",
+        "formula": "e = \\frac{\\mathbf{8}}{\\mathbf{10}} = 0.8"
+      }
+    },
+    {
+      "id": "mate-geometria-an-elipse-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Coordenadas del Vértice",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Para la elipse $\\frac{x^2}{16} + \\frac{y^2}{4} = 1$, ¿cuáles son las coordenadas de los vértices del eje mayor?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "$(4, 0)$ y $(-4, 0)$",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "$(0, 2)$ y $(0, -2)$",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "$(16, 0)$ y $(-16, 0)$",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "$(2, 0)$ y $(-2, 0)$",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "El mayor ($\\mathbf{16}$) está en $\\mathbf{x}$. Sacamos raíz: $a=4$. Los vértices se mueven en horizontal:",
+        "formula": "(\\mathbf{\\pm 4}, 0)"
+      }
+    },
+    {
+      "id": "mate-geometria-an-elipse-007",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Definición Geométrica",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "La suma de las distancias de un punto cualquiera a los dos focos es igual a:",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "La longitud del Eje Mayor ($2a$)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "La longitud del Eje Menor ($2b$)",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "La distancia focal ($2c$)",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Cero",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Es la definición misma de la elipse. Si sumas los hilos tensados a los focos, obtienes el largo total de la elipse ($\\mathbf{2a}$)."
+      }
+    },
+    {
+      "id": "mate-geometria-an-elipse-008",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Lado Recto",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál es la fórmula para calcular el Lado Recto de una elipse?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "\\frac{2b^2}{a}",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "\\frac{2a^2}{b}",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "4p",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "\\frac{b}{a}",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Fórmula específica para la elipse (que involucra el ancho y el largo):",
+        "formula": "LR = \\frac{2b^2}{\\mathbf{a}}"
+      }
+    }
+  ]
+}

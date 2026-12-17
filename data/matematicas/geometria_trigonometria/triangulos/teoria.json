@@ -1,0 +1,182 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "mate-geometria-tr-triangulos",
+    "materia": "Matemáticas",
+    "bloque": "Geom. y Trigonometría",
+    "tema": "Triángulos y Pitágoras",
+    "niveles": [
+      "secundaria",
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": {
+      "youtubeId": "2yfkEAt2ew0",
+      "duracionMin": 9,
+      "titulo": "Triángulos y Pitágoras"
+    },
+    "tags": [
+      "pitagoras",
+      "hipotenusa",
+      "catetos",
+      "puntos-notables"
+    ]
+  },
+  "secciones": [
+    {
+      "id": "la-regla-de-oro-180",
+      "titulo": "La Regla de Oro (180°)",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "No importa la forma o tamaño: la suma de los tres ángulos internos de **CUALQUIER** triángulo siempre es $180^\\circ$."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Tipo",
+            "Lados Iguales",
+            "Ángulos"
+          ],
+          "filas": [
+            [
+              "**Equilátero**",
+              {
+                "texto": "3",
+                "etiquetaTono": "exito"
+              },
+              "$60^\\circ$ c/u"
+            ],
+            [
+              "**Isósceles**",
+              {
+                "texto": "2",
+                "etiquetaTono": "info"
+              },
+              "2 iguales (gemelos)"
+            ],
+            [
+              "**Escaleno**",
+              {
+                "texto": "0",
+                "etiquetaTono": "alerta"
+              },
+              "Todos distintos"
+            ]
+          ],
+          "notaPie": "Suma Interna = $180^\\circ$"
+        }
+      ],
+      "puntosClave": [
+        "Si conoces dos ángulos, el tercero sale restando a 180.",
+        "A lados iguales se oponen ángulos iguales (regla del isósceles)."
+      ]
+    },
+    {
+      "id": "lineas-y-puntos-notables",
+      "titulo": "Líneas y Puntos Notables",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "El triángulo tiene líneas internas especiales. Cada familia de líneas se cruza en un punto con un nombre único:"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Línea Notable",
+            "¿Qué hace?",
+            "Punto de Cruce"
+          ],
+          "filas": [
+            [
+              "**Altura**",
+              "Cae a $90^\\circ$ (perpendicular)",
+              "Ortocentro"
+            ],
+            [
+              "**Mediana**",
+              "Va al punto medio del lado opuesto",
+              "Baricentro"
+            ],
+            [
+              "**Bisectriz**",
+              "Corta el ángulo a la mitad exacta",
+              "Incentro"
+            ],
+            [
+              "**Mediatriz**",
+              "A $90^\\circ$ desde el punto medio",
+              "Circuncentro"
+            ]
+          ]
+        }
+      ],
+      "puntosClave": [
+        "El **Baricentro** es el centro de gravedad (punto de equilibrio físico).",
+        "El **Incentro** es el centro de un círculo que cabe justo adentro del triángulo."
+      ]
+    },
+    {
+      "id": "teorema-de-pitagoras",
+      "titulo": "Teorema de Pitágoras",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Solo funciona en **Triángulos Rectángulos** (con un ángulo de 90°). Relaciona los catetos con la hipotenusa."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "$c^2 = a^2 + b^2$\nFórmula Maestra"
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Buscar Hipotenusa",
+              "descripcion": "Se SUMAN los cuadrados",
+              "tono": "principal",
+              "ejemplo": "$c = \\sqrt{a^2 + b^2}$"
+            },
+            {
+              "titulo": "Buscar Cateto",
+              "descripcion": "Se RESTAN (Mayor - Menor)",
+              "tono": "alerta",
+              "ejemplo": "$a = \\sqrt{c^2 - b^2}$"
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "La Hipotenusa ($c$) es el lado más largo y siempre está frente al ángulo de $90^\\circ$."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1215 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "mate-algebra-cuadraticas",
+  "preguntas": [
+    {
+      "id": "mate-algebra-cuadraticas-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Identificación",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "En la ecuación $3x^2 - 5x + 2 = 0$, ¿cuánto valen $a$, $b$ y $c$?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "a=3, b=-5, c=2",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "a=3, b=5, c=2",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "a=3x², b=-5x, c=2",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "a=2, b=-5, c=3",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Comparamos con la forma estándar $ax^2 + bx + c$:",
+        "formula": "\\begin{aligned} a &= 3 \\\\ b &= \\mathbf{-5} \\quad \\text{(¡Incluye el signo!)} \\\\ c &= 2 \\end{aligned}"
+      }
+    },
+    {
+      "id": "mate-algebra-cuadraticas-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Despeje Puro",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve: $x^2 - 36 = 0$",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "6 y -6",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Solo 6",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "36",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "18",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Despejamos la $x$:",
+        "formula": "\\begin{aligned} x^2 &= 36 \\\\ x &= \\pm\\sqrt{36} \\\\ x &= \\mathbf{6 \\text{ y } -6} \\end{aligned}"
+      }
+    },
+    {
+      "id": "mate-algebra-cuadraticas-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Factorización",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve factorizando: $x^2 - 7x + 12 = 0$",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "3 y 4",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "-3 y -4",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "2 y 6",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "12 y 1",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Buscamos dos números que sumados den $-7$ y multiplicados $12$:\nFactores: $(x-3)(x-4)=0$. Las soluciones son los opuestos: **3 y 4**.",
+        "formula": "(-3) + (-4) = -7 \\\\ (-3)(-4) = 12"
+      }
+    },
+    {
+      "id": "mate-algebra-cuadraticas-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Discriminante",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuántas soluciones reales tiene $x^2 + x + 5 = 0$?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Ninguna",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Dos",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Una",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Infinitas",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Calculamos el discriminante ($b^2 - 4ac$):\nComo es **negativo**, no existen raíces reales.",
+        "formula": "(1)^2 - 4(1)(5) = 1 - 20 = \\mathbf{-19}"
+      }
+    },
+    {
+      "id": "mate-algebra-cuadraticas-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Incompleta Mixta",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve: $x^2 - 5x = 0$",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "0 y 5",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "5",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "0 y -5",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "1 y 5",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Sacamos Factor Común $x$: $x(x - 5) = 0$ Para que esto sea verdad, hay dos opciones:",
+        "formula": "x_1 = \\mathbf{0} \\quad \\text{o} \\quad x_2 = \\mathbf{5}"
+      }
+    },
+    {
+      "id": "mate-algebra-cuadraticas-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Aplicación Fórmula General",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Usando la fórmula general para $x^2 + 2x - 8 = 0$, ¿cómo queda la sustitución?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "\\frac{-2 \\pm \\sqrt{4 - 4(1)(-8)}}{2}",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "\\frac{2 \\pm \\sqrt{4 - 32}}{2}",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "\\frac{-2 \\pm \\sqrt{2 - 4(1)(8)}}{2}",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "Directo 2 y 4",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Fórmula: $\\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$. Sustituyendo $a=1, b=2, c=-8$:",
+        "formula": "x = \\frac{-(2) \\pm \\sqrt{(2)^2 - 4(1)(-8)}}{2(1)}"
+      }
+    },
+    {
+      "id": "mate-algebra-cuadraticas-007",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Trinomio Cuadrado Perfecto",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve: $x^2 + 10x + 25 = 0$",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "-5 (única)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "5 y -5",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "5 (única)",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "10 y 25",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Es un TCP, se factoriza como binomio al cuadrado:\nLa única solución posible es $x = \\mathbf{-5}$ (raíz repetida).",
+        "formula": "(x + 5)^2 = 0"
+      }
+    },
+    {
+      "id": "mate-algebra-cuadraticas-008",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Raíz",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si $x^2 = 100$, $x$ puede ser...",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "10 o -10",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Solo 10",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "50",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "100",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "¡No olvides el doble signo!\nTanto $(10)^2$ como $(-10)^2$ dan 100.",
+        "formula": "\\sqrt{100} = \\pm 10"
+      }
+    },
+    {
+      "id": "mate-algebra-cuadraticas-009",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Problema Geométrico",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "El área de un cuadrado es $81 m^2$. ¿Cuánto mide su lado?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "9 m",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "-9 m",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "40.5 m",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "20 m",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Matemáticamente $x^2=81$ da $\\pm 9$. Pero en geometría, **una distancia no puede ser negativa**, así que la única respuesta válida es $\\mathbf{9}$."
+      }
+    },
+    {
+      "id": "mate-algebra-cuadraticas-010",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Despeje complejo",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve: $2x^2 = 50$",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "5 y -5",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "25",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "50",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "10 y -10",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Primero pasamos el 2 dividiendo (¡muy importante!):",
+        "formula": "\\begin{aligned} x^2 &= \\frac{50}{2} \\\\ x^2 &= 25 \\\\ x &= \\pm 5 \\end{aligned}"
+      }
+    },
+    {
+      "id": "mate-algebra-cuadraticas-r-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Concepto de Ecuación Cuadrática",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál es la característica principal de una ecuación de segundo grado?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "El mayor exponente de la incógnita es 2",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Tiene dos incógnitas diferentes",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Siempre da resultados negativos",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "No tiene término independiente",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Una ecuación es cuadrática si la variable (x) está elevada al cuadrado (x²) como potencia máxima."
+      }
+    },
+    {
+      "id": "mate-algebra-cuadraticas-r-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Incompleta Pura (ax² + c = 0)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve: x² - 25 = 0",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "5 y -5",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Solo 5",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "25 y -25",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "No tiene solución",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Despejamos: x² = 25. Sacamos raíz cuadrada a ambos lados: x = ±√25. Las soluciones son +5 y -5."
+      }
+    },
+    {
+      "id": "mate-algebra-cuadraticas-r-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Incompleta Mixta (ax² + bx = 0)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Encuentra las raíces de: x² - 4x = 0",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "0 y 4",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "4 y -4",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "0 y -4",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Solo 4",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Factorizamos por término común: x(x - 4) = 0. Para que dé cero, o la x de afuera vale 0, o el paréntesis (x-4) vale 0 (x=4)."
+      }
+    },
+    {
+      "id": "mate-algebra-cuadraticas-r-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Solución por Factorización",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve la ecuación cuadrática: x² + 3x + 2 = 0",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "-1 y -2",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "1 y 2",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "-1 y 2",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "1 y -2",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Factorizamos: (x+2)(x+1)=0. Igualamos cada paréntesis a cero: x+2=0 → x=-2; x+1=0 → x=-1."
+      }
+    },
+    {
+      "id": "mate-algebra-cuadraticas-r-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Fórmula General (Teoría)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál es la Fórmula General para resolver ax² + bx + c = 0?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "x = (-b ± √(b² - 4ac)) / 2a",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "x = -b ± √(b² - 4ac)",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "x = (b ± √(b² + 4ac)) / 2a",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "x = (-b ± √(a² + b²)) / 2",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "La fórmula correcta lleva el '-b' al inicio, resta '4ac' dentro de la raíz y divide TODO entre '2a'."
+      }
+    },
+    {
+      "id": "mate-algebra-cuadraticas-r-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Aplicación Fórmula General",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Usa la fórmula general para resolver: x² - 5x + 6 = 0",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "3 y 2",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "-3 y -2",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "6 y 1",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "5 y 1",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "a=1, b=-5, c=6. Sustituimos: -(-5)±√((-5)² - 4(1)(6)) / 2. Queda: (5±√(25-24))/2 = (5±1)/2. x1=3, x2=2."
+      }
+    },
+    {
+      "id": "mate-algebra-cuadraticas-r-007",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Discriminante (Concepto)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si el discriminante (b² - 4ac) es negativo (< 0), ¿cómo son las raíces?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Imaginarias (No tiene solución real)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Reales y diferentes",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Reales e iguales",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Una es cero",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "No existen raíces cuadradas reales de números negativos. Por tanto, las soluciones pertenecen al campo de los números complejos."
+      }
+    },
+    {
+      "id": "mate-algebra-cuadraticas-r-008",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Análisis del Discriminante",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Calcula el discriminante de x² + 4x + 4 = 0 y determina sus raíces.",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Cero (Una raíz real única)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Positivo (Dos raíces reales)",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Negativo (Raíces imaginarias)",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Cuatro",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "b² - 4ac = (4)² - 4(1)(4) = 16 - 16 = 0. Si el discriminante es 0, hay una sola raíz real (doble)."
+      }
+    },
+    {
+      "id": "mate-algebra-cuadraticas-r-009",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Propiedades de las Raíces (Suma)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Sin resolver la ecuación, ¿cuánto suman las raíces de 2x² - 8x + 5 = 0?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "4",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "-4",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "2.5",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "8",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Propiedad: La suma de raíces (x₁ + x₂) es igual a -b/a. Aquí -(-8)/2 = 8/2 = 4."
+      }
+    },
+    {
+      "id": "mate-algebra-cuadraticas-r-010",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Propiedades de las Raíces (Producto)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál es el producto de las raíces (x₁ · x₂) de la ecuación 3x² - x - 6 = 0?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "-2",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "2",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "-6",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "6",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Propiedad: El producto de raíces es c/a. Aquí c=-6 y a=3. Entonces: -6/3 = -2."
+      }
+    },
+    {
+      "id": "mate-algebra-cuadraticas-r-011",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Reconstrucción de Ecuación",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si las raíces de una ecuación son x=3 y x=-2, ¿cuál es la ecuación?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "(x - 3)(x + 2) = 0",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "(x + 3)(x - 2) = 0",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "x² + x - 6 = 0",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "x² - 5x + 6 = 0",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Si x=3, el factor es (x-3). Si x=-2, el factor es (x+2). Multiplicamos: (x-3)(x+2) = x² + 2x - 3x - 6 = x² - x - 6 = 0."
+      }
+    },
+    {
+      "id": "mate-algebra-cuadraticas-r-012",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Problema de Aplicación (Geometría)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "El área de un cuadrado es 100 m². Plantea la ecuación para encontrar su lado x.",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "x² = 100",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "4x = 100",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "x + x = 100",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "2x² = 100",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "El área de un cuadrado es lado por lado (x · x = x²). Por lo tanto x² = 100."
+      }
+    },
+    {
+      "id": "mate-algebra-cuadraticas-r-013",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Ordenamiento de Ecuación",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Antes de resolver, lleva a la forma estándar: x(x + 3) = 5x + 3",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "x² - 2x - 3 = 0",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "x² + 8x + 3 = 0",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "x² + 2x - 3 = 0",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "x² - 2x + 3 = 0",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Primero multiplicamos: x² + 3x = 5x + 3. Pasamos todo a la izquierda: x² + 3x - 5x - 3 = 0. Simplificamos: x² - 2x - 3 = 0."
+      }
+    },
+    {
+      "id": "mate-algebra-cuadraticas-r-014",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Raíces Imaginarias",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve la ecuación incompleta: x² + 36 = 0",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "± 6i",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "± 6",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "No tiene solución",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "6i",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Despejamos: x² = -36. x = ±√-36. Como la raíz es de un negativo, usamos la unidad imaginaria 'i'. Raíz de 36 es 6. Resultado: ±6i."
+      }
+    },
+    {
+      "id": "mate-algebra-cuadraticas-r-015",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Ecuación Bicuadrada (Introducción)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve la ecuación de cuarto grado usando cambio de variable: x⁴ - 5x² + 4 = 0",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "±1 y ±2",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "1 y 4",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "±1 y ±4",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "2 y 4",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Pensamos como si x² fuera una sola letra 'u'. Buscamos números que multiplicados den 4 y sumados -5 (-1 y -4). Entonces x²=1 y x²=4. Sacamos raíz a todo: x=±1 y x=±2."
+      }
+    }
+  ]
+}

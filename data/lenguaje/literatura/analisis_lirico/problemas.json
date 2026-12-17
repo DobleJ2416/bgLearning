@@ -1,0 +1,245 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "leng-literatura-analisis-lirico",
+  "preguntas": [
+    {
+      "id": "leng-literatura-analisis-lirico-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "La Sinalefa",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Cuenta las sílabas gramaticales del siguiente verso aplicando la **Sinalefa** correctamente:\n\n\"Estaba en casa\"",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "6 sílabas",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "5 sílabas",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "4 sílabas",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "7 sílabas",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "🔗 Pista: Unión de Vocales\nDebes unir la última vocal de una palabra con la primera de la siguiente:\nEs - ta - **ba‿en** - ca - sa\nResultado: 1 + 1 + 1 + 1 + 1 = **5 sílabas**."
+      }
+    },
+    {
+      "id": "leng-literatura-analisis-lirico-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Ley del Acento Final (Aguda)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál es el conteo métrico final del verso: \"Su amor\"?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "2 sílabas",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "3 sílabas",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "4 sílabas",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "1 sílaba",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "🔴 Pista: Palabra Aguda (+1)\n1. **Sinalefa:** Su‿a - mor (2 sílabas fonéticas).\n2. **Ley del Acento:** \"Amor\" es aguda (fuerza al final) $\\to$ Sumamos 1.\n2 (sinalefa) + 1 (Ley) = 3 sílabas"
+      }
+    },
+    {
+      "id": "leng-literatura-analisis-lirico-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Ley del Acento Final (Esdrújula)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si un verso termina en la palabra \"lágrimas\" y tiene 12 sílabas gramaticales (contando con los dedos), ¿cuál es su métrica final?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "13 sílabas",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "12 sílabas",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "11 sílabas",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "10 sílabas",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "🔵 Pista: Palabra Esdrújula (-1)\nLa palabra \"Lá-gri-mas\" tiene la fuerza en la antepenúltima sílaba.\nLa regla dice que se debe **restar** una sílaba.\n12 (dedos) - 1 (Ley) = 11 sílabas"
+      }
+    },
+    {
+      "id": "leng-literatura-analisis-lirico-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Arte Menor vs. Arte Mayor",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cómo se clasifica un verso que tiene **11 sílabas** métricas (Endecasílabo)?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Arte Menor",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Arte Mayor",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Verso Libre",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Verso Blanco",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "📏 Pista: El límite es 8\nAl tener 11, supera el límite y entra en la categoría de Arte Mayor.",
+        "pasos": [
+          "**Arte Menor:** 1 a 8 sílabas (cortos).",
+          "**Arte Mayor:** 9 en adelante (largos)."
+        ]
+      }
+    },
+    {
+      "id": "leng-literatura-analisis-lirico-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Identificación de Rima",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Identifica el tipo de rima entre las palabras: \"C**asa**\" y \"R**ama**\".",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Rima Consonante",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Rima Asonante",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Rima Libre",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "No hay rima",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "👂 Pista: Solo Vocales\nAnaliza los sonidos a partir de la última vocal tónica ('a'):\nC - **a** - s - **a**\nR - **a** - m - **a**\nSolo coinciden las vocales (a-a). Las consonantes (s/m) son diferentes. Por tanto, es **Rima Asonante**."
+      }
+    }
+  ]
+}

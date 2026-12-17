@@ -1,0 +1,479 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "ingl-grammar-basi-to-be",
+  "preguntas": [
+    {
+      "id": "ingl-grammar-basi-to-be-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Verb To Be Conjugation",
+      "seccionTeoriaId": "verb-to-be-ser-o-estar",
+      "enunciado": {
+        "texto": "Complete the sentence with the correct form of the verb To Be:\n'My brother and I ______ students.'",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "am", "esFormula": false },
+        { "id": "b", "texto": "is", "esFormula": false },
+        { "id": "c", "texto": "are", "esFormula": false },
+        { "id": "d", "texto": "be", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "Sustituye 'My brother and I' por un solo pronombre personal antes de conjugar.",
+      "explicacion": {
+        "texto": "El sujeto 'My brother and I' equivale al pronombre plural **We** (nosotros). La conjugación de To Be para 'We' es **are** (no caigas en la trampa de ver 'I' y elegir 'am')."
+      }
+    },
+    {
+      "id": "ingl-grammar-basi-to-be-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Pronoun 'It'",
+      "seccionTeoriaId": "subject-pronouns-los-sujetos",
+      "enunciado": {
+        "texto": "Which pronoun should be used to replace 'The big table' in a sentence?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "He", "esFormula": false },
+        { "id": "b", "texto": "She", "esFormula": false },
+        { "id": "c", "texto": "It", "esFormula": false },
+        { "id": "d", "texto": "They", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "'The big table' es un solo objeto, no una persona.",
+      "explicacion": {
+        "texto": "En inglés, los objetos, animales o lugares en singular se reemplazan con **It**. 'He' y 'She' se reservan para personas (o mascotas nombradas)."
+      }
+    },
+    {
+      "id": "ingl-grammar-basi-to-be-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Interrogative Structure",
+      "seccionTeoriaId": "estructura-negativa-e-interrogativa",
+      "enunciado": {
+        "texto": "Choose the correct question structure:",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "You are from Mexico?", "esFormula": false },
+        { "id": "b", "texto": "Are you from Mexico?", "esFormula": false },
+        { "id": "c", "texto": "You from Mexico are?", "esFormula": false },
+        { "id": "d", "texto": "Is you from Mexico?", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "Para preguntar con To Be, el verbo salta al inicio antes del sujeto.",
+      "explicacion": {
+        "texto": "En preguntas con el verbo To Be se invierte el orden: **To Be + Sujeto + Complemento?** → **Are you from Mexico?**."
+      }
+    },
+    {
+      "id": "ingl-grammar-basi-to-be-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Contractions",
+      "seccionTeoriaId": "estructura-negativa-e-interrogativa",
+      "enunciado": {
+        "texto": "Select the correct contraction for: 'She is not my teacher.'",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "She not's my teacher.", "esFormula": false },
+        { "id": "b", "texto": "She isn't my teacher.", "esFormula": false },
+        { "id": "c", "texto": "She amn't my teacher.", "esFormula": false },
+        { "id": "d", "texto": "She aren't my teacher.", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "Une 'is' + 'not' reemplazando la 'o' por un apóstrofo.",
+      "explicacion": {
+        "texto": "La contracción negativa correcta de **is not** es **isn't**: 'She **isn't** my teacher' (también existe 'She's not', pero no 'not's' ni 'aren't' con 'she')."
+      }
+    },
+    {
+      "id": "ingl-grammar-basi-to-be-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Verb To Be Conjugation",
+      "seccionTeoriaId": "verb-to-be-ser-o-estar",
+      "enunciado": {
+        "texto": "Complete the sentence: 'I ______ very excited about our science project.'",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "am", "esFormula": false },
+        { "id": "b", "texto": "is", "esFormula": false },
+        { "id": "c", "texto": "are", "esFormula": false },
+        { "id": "d", "texto": "be", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "El pronombre 'I' tiene una forma exclusiva del verbo To Be en presente.",
+      "explicacion": {
+        "texto": "En presente simple, **am** se utiliza exclusivamente con el pronombre **I**: 'I **am** very excited'."
+      }
+    },
+    {
+      "id": "ingl-grammar-basi-to-be-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Subject Pronouns (Plural)",
+      "seccionTeoriaId": "subject-pronouns-los-sujetos",
+      "enunciado": {
+        "texto": "Which subject pronoun replaces 'Carlos and Diego' in the sentence: 'Carlos and Diego are in the library'?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "He", "esFormula": false },
+        { "id": "b", "texto": "We", "esFormula": false },
+        { "id": "c", "texto": "It", "esFormula": false },
+        { "id": "d", "texto": "They", "esFormula": false }
+      ],
+      "correcta": "d",
+      "pista": "Son dos personas distintas al hablante ('ellos').",
+      "explicacion": {
+        "texto": "'Carlos and Diego' son dos personas en tercera persona plural ('ellos'), por lo que se reemplazan por **They** ('**They** are in the library')."
+      }
+    },
+    {
+      "id": "ingl-grammar-basi-to-be-007",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Subject Pronouns (Plural Objects)",
+      "seccionTeoriaId": "subject-pronouns-los-sujetos",
+      "enunciado": {
+        "texto": "Complete the sentence: 'Where are my keys? ______ on the desk.'",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "They are", "esFormula": false },
+        { "id": "b", "texto": "It is", "esFormula": false },
+        { "id": "c", "texto": "It are", "esFormula": false },
+        { "id": "d", "texto": "Are", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Atención: 'It' solo sirve para objetos en singular; cuando son varios objetos cambia el pronombre.",
+      "explicacion": {
+        "texto": "Aunque 'keys' son objetos, están en **plural**. El plural de 'it' es **they**, que lleva **are**: '**They are** on the desk'."
+      }
+    },
+    {
+      "id": "ingl-grammar-basi-to-be-008",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Short Answers",
+      "seccionTeoriaId": "estructura-negativa-e-interrogativa",
+      "enunciado": {
+        "texto": "Complete the dialogue: 'Is your laptop new?' — 'Yes, ______.'",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "it's", "esFormula": false },
+        { "id": "b", "texto": "is it", "esFormula": false },
+        { "id": "c", "texto": "it is", "esFormula": false },
+        { "id": "d", "texto": "she is", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "En respuestas cortas afirmativas en inglés NO se usan contracciones al final.",
+      "explicacion": {
+        "texto": "Para responder brevemente en afirmativo se usa **Yes, + pronombre + To Be sin contraer**: 'Yes, **it is**' (nunca 'Yes, it's')."
+      }
+    },
+    {
+      "id": "ingl-grammar-basi-to-be-009",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Obligatory Subject (Weather / Time)",
+      "seccionTeoriaId": "subject-pronouns-los-sujetos",
+      "enunciado": {
+        "texto": "Choose the grammatically CORRECT way to say 'Hace mucho frío hoy' in English:",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Is very cold today.", "esFormula": false },
+        { "id": "b", "texto": "Has very cold today.", "esFormula": false },
+        { "id": "c", "texto": "Are very cold today.", "esFormula": false },
+        { "id": "d", "texto": "It is very cold today.", "esFormula": false }
+      ],
+      "correcta": "d",
+      "pista": "En inglés el sujeto es obligatorio incluso al hablar del clima o la hora.",
+      "explicacion": {
+        "texto": "A diferencia del español, el inglés no permite omitir el sujeto. Para hablar del clima se usa el sujeto **It** + **is**: '**It is** very cold today'."
+      }
+    },
+    {
+      "id": "ingl-grammar-basi-to-be-010",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Negative Contractions",
+      "seccionTeoriaId": "estructura-negativa-e-interrogativa",
+      "enunciado": {
+        "texto": "Complete the negative sentence: 'The math exercises ______ difficult; they are actually simple.'",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "aren't", "esFormula": false },
+        { "id": "b", "texto": "isn't", "esFormula": false },
+        { "id": "c", "texto": "don't are", "esFormula": false },
+        { "id": "d", "texto": "not are", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "'The math exercises' está en plural y con To Be nunca se usa 'don't'.",
+      "explicacion": {
+        "texto": "'The math exercises' equivale a **they** (plural). Su negación con To Be es **are not** o **aren't** (nunca 'don't are' ni 'not are')."
+      }
+    },
+    {
+      "id": "ingl-grammar-basi-to-be-011",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Verb To Be Conjugation (Singular Nouns)",
+      "seccionTeoriaId": "verb-to-be-ser-o-estar",
+      "enunciado": {
+        "texto": "Complete the sentence: 'The new history museum ______ near the central square, and its tickets ______ affordable.'",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "are / is", "esFormula": false },
+        { "id": "b", "texto": "is / are", "esFormula": false },
+        { "id": "c", "texto": "is / is", "esFormula": false },
+        { "id": "d", "texto": "are / are", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "Identifica si cada sujeto es singular ('museum') o plural ('tickets').",
+      "explicacion": {
+        "texto": "Revisa el número de cada sujeto:",
+        "pasos": [
+          "**The new history museum** = singular (**it**) → **is**.",
+          "**its tickets** = plural (**they**) → **are**."
+        ]
+      }
+    },
+    {
+      "id": "ingl-grammar-basi-to-be-012",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Age & States with To Be",
+      "seccionTeoriaId": "verb-to-be-ser-o-estar",
+      "enunciado": {
+        "texto": "Choose the natural and grammatically CORRECT English sentence:",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "My cousin has 19 years old and has hungry.", "esFormula": false },
+        { "id": "b", "texto": "My cousin is 19 years old and has hungry.", "esFormula": false },
+        { "id": "c", "texto": "My cousin has 19 years old and is hungry.", "esFormula": false },
+        { "id": "d", "texto": "My cousin is 19 years old and is hungry.", "esFormula": false }
+      ],
+      "correcta": "d",
+      "pista": "En inglés, la edad y estados físicos como el hambre o el frío NO usan 'have', sino el verbo To Be.",
+      "explicacion": {
+        "texto": "Es uno de los errores más comunes al traducir desde el español: tanto la **edad** ('is 19 years old') como estados físicos (**hungry, thirsty, cold, sleepy**) se expresan con **To Be**, nunca con 'have'."
+      }
+    },
+    {
+      "id": "ingl-grammar-basi-to-be-013",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Subject-Verb Agreement",
+      "seccionTeoriaId": "verb-to-be-ser-o-estar",
+      "enunciado": {
+        "texto": "Complete the sentence carefully: 'The color of those shoes ______ bright blue.'",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "is", "esFormula": false },
+        { "id": "b", "texto": "are", "esFormula": false },
+        { "id": "c", "texto": "am", "esFormula": false },
+        { "id": "d", "texto": "be", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Identifica el núcleo real del sujeto: ¿hablamos de 'those shoes' o de 'the color'?",
+      "explicacion": {
+        "texto": "El núcleo del sujeto es **The color** (singular, equivale a **it**), no 'shoes'. Por lo tanto, el verbo debe ir en singular: 'The color of those shoes **is** bright blue'."
+      }
+    },
+    {
+      "id": "ingl-grammar-basi-to-be-014",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Negative Contractions (I am not)",
+      "seccionTeoriaId": "estructura-negativa-e-interrogativa",
+      "enunciado": {
+        "texto": "Which negative sentence with 'I' is grammatically CORRECT?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "I amn't ready for the presentation yet.", "esFormula": false },
+        { "id": "b", "texto": "I'm not ready for the presentation yet.", "esFormula": false },
+        { "id": "c", "texto": "I don't am ready for the presentation yet.", "esFormula": false },
+        { "id": "d", "texto": "I not am ready for the presentation yet.", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "'Am' y 'not' NO pueden contraerse juntos en 'amn't'.",
+      "explicacion": {
+        "texto": "En inglés estándar no existe 'amn't'. La única contracción válida para 'I am not' es unir el pronombre con el verbo: **I'm not** ('**I'm not** ready yet')."
+      }
+    },
+    {
+      "id": "ingl-grammar-basi-to-be-015",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Questions & Short Answers",
+      "seccionTeoriaId": "estructura-negativa-e-interrogativa",
+      "enunciado": {
+        "texto": "Choose the dialogue where BOTH the question and the short answer are grammatically correct:",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "'Do you a student?' — 'Yes, I do.'", "esFormula": false },
+        { "id": "b", "texto": "'Are you and Ana tired?' — 'Yes, we're.'", "esFormula": false },
+        { "id": "c", "texto": "'Are you and Ana tired?' — 'No, we aren't.'", "esFormula": false },
+        { "id": "d", "texto": "'Is Carlos and Ana tired?' — 'No, they isn't.'", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "Verifica tres reglas: no usar 'Do' con To Be, concordancia plural y evitar contracción en 'Yes, we're'.",
+      "explicacion": {
+        "texto": "Solo la opción **'Are you and Ana tired?' — 'No, we aren't'** cumple todas las reglas:",
+        "pasos": [
+          "'you and Ana' es plural → **Are** en la pregunta y **we** en la respuesta.",
+          "Las respuestas cortas negativas sí aceptan contracción (**No, we aren't**), mientras que las afirmativas no (**Yes, we are**, nunca 'Yes, we're')."
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "mate-algebra-sistemas",
+    "materia": "Matemáticas",
+    "bloque": "Álgebra",
+    "tema": "Sistemas de Ecuaciones Lineales",
+    "niveles": [
+      "secundaria",
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": {
+      "youtubeId": "oHQUxG0wzQE",
+      "duracionMin": 12,
+      "titulo": "Sistemas de Ecuaciones"
+    },
+    "tags": [
+      "2x2",
+      "eliminacion",
+      "sustitucion",
+      "grafico"
+    ]
+  },
+  "secciones": [
+    {
+      "id": "que-es-un-sistema",
+      "titulo": "¿Qué es un Sistema?",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Es un equipo de ecuaciones que comparten las mismas incógnitas. Resolverlo significa encontrar el **punto exacto** $(x, y)$ donde las líneas se cruzan."
+        },
+        {
+          "tipo": "formula",
+          "latex": "\\begin{cases} 2x + y = 10 \\\\ x - y = 4 \\end{cases}",
+          "tono": "principal",
+          "etiqueta": "Dos condiciones simultáneas"
+        },
+        {
+          "tipo": "formula",
+          "latex": "(x, y)",
+          "tono": "principal",
+          "etiqueta": "Buscas esto:",
+          "nota": "Coordenada El único punto donde ambas rectas chocan."
+        }
+      ],
+      "puntosClave": [
+        "Gráficamente: Es la intersección (cruce) de dos rectas.",
+        "El valor de $x$ e $y$ debe funcionar en **AMBAS** ecuaciones a la vez."
+      ]
+    },
+    {
+      "id": "metodo-de-suma-y-resta-eliminacion",
+      "titulo": "Método de Suma y Resta (Eliminación)",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "El truco es sumar las ecuaciones verticalmente para que una variable se 'suicide' (se cancele). Es el método más rápido."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "x + y = 10\nx - y = 2\n\n2x + 0 = 12\nx = 6\n\n¡Adiós a la Y!"
+        }
+      ],
+      "puntosClave": [
+        "Si no se cancelan directo, multiplica una ecuación por $-1$ (cambia los signos).",
+        "Al final, sustituye el valor hallado ($x=6$) para encontrar la otra letra."
+      ]
+    },
+    {
+      "id": "metodo-de-sustitucion-la-inyeccion",
+      "titulo": "Método de Sustitución (La Inyección)",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Ideal cuando una letra ya está sola o despejada. Tomas su valor y lo 'inyectas' dentro de la otra ecuación."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "1. Tenemos el valor de Y:\n$y = \\mathbf{2x}$\n\n2. Lo inyectamos en la otra:\n$x + (\\mathbf{2x}) = 30$\n\n$3x = 30 \\to x=10$"
+        }
+      ],
+      "puntosClave": [
+        "Usa paréntesis siempre al sustituir para no equivocarte con los signos.",
+        "Es el método más lógico cuando tienes algo como $y = 2x+1$."
+      ]
+    }
+  ]
+}

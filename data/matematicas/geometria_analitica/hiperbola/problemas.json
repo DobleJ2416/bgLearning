@@ -1,0 +1,383 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "mate-geometria-an-hiperbola",
+  "preguntas": [
+    {
+      "id": "mate-geometria-an-hiperbola-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Diferencia con Elipse",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué signo separa a los términos $x^2$ y $y^2$ en la ecuación de una hipérbola?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Menos ($-$)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Más ($+$)",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Igual ($=$)",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Multiplicación",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Es la diferencia fundamental: La Elipse suma ($+$), la Hipérbola resta ($\\mathbf{-}$)."
+      }
+    },
+    {
+      "id": "mate-geometria-an-hiperbola-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Identificación de Orientación",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Dada la ecuación $\\frac{y^2}{16} - \\frac{x^2}{9} = 1$, la hipérbola es:",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Vertical (Abre sobre Y)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Horizontal (Abre sobre X)",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Inclinada",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Es una elipse",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Nos fijamos en el **POSITIVO**. Como la $\\mathbf{y^2}$ es la positiva, la hipérbola es Vertical (sigue al eje Y)."
+      }
+    },
+    {
+      "id": "mate-geometria-an-hiperbola-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Identificar a y b",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "En la hipérbola $\\frac{x^2}{16} - \\frac{y^2}{25} = 1$, ¿cuánto vale $a^2$?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "16",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "25",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "9",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "41",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "¡Trampa! En la hipérbola, $a^2$ NO es necesariamente el mayor. $a^2$ es **SIEMPRE** el que está bajo el positivo. Aquí está bajo la $x$, así que $\\mathbf{a^2 = 16}$."
+      }
+    },
+    {
+      "id": "mate-geometria-an-hiperbola-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Cálculo de Foco (c)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si $a=3$ y $b=4$, ¿cuánto vale la distancia al foco ($c$)?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "5",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "7",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "1",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "\\sqrt{7}",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Aquí se cumple Pitágoras directo ($c$ es la hipotenusa):",
+        "formula": "c^2 = 3^2 + 4^2 = 9 + 16 = 25 \\to c = \\mathbf{5}"
+      }
+    },
+    {
+      "id": "mate-geometria-an-hiperbola-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Hipérbola Equilátera",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué pasa si $a = b$ en una hipérbola?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Sus asíntotas son perpendiculares (rectangulares)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Se convierte en un círculo",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Es una línea recta",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "No existe",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Se llama **Hipérbola Equilátera**. El rectángulo central se vuelve un cuadrado perfecto y las asíntotas se cruzan a $90^\\circ$."
+      }
+    },
+    {
+      "id": "mate-geometria-an-hiperbola-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Cálculo de Asíntota",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Para la hipérbola horizontal $\\frac{x^2}{9} - \\frac{y^2}{4} = 1$, ¿cuál es la pendiente de una de sus asíntotas?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "\\frac{2}{3}",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "\\frac{3}{2}",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "\\frac{4}{9}",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "\\frac{9}{4}",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Para Horizontal, la pendiente es $m = \\frac{b}{a}$. Tenemos $a^2=9 \\to \\mathbf{a=3}$ y $b^2=4 \\to b=2$. Resultado: $\\frac{2}{3}$."
+      }
+    },
+    {
+      "id": "mate-geometria-an-hiperbola-007",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Relación de Elementos",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "En la hipérbola, ¿quién es el más grande de los tres parámetros ($a, b, c$)?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "$c$ (distancia focal)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "$a$ (semieje transverso)",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "$b$ (semieje conjugado)",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Son iguales",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Como $c^2 = a^2 + b^2$, $\\mathbf{c}$ es la hipotenusa y siempre es mayor que $a$ y que $b$ (los catetos)."
+      }
+    },
+    {
+      "id": "mate-geometria-an-hiperbola-008",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Definición Geométrica",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "La hipérbola es el lugar geométrico donde la _______ de distancias a los focos es constante.",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Diferencia (resta)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Suma",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Multiplicación",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "División",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Definición clave: $|d_1 - d_2| = \\mathbf{2a}$."
+      }
+    }
+  ]
+}

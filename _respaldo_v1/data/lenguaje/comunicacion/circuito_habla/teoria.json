@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "materia": "Lenguaje",
+    "bloque": "Comunicación",
+    "tema": "El Circuito del Habla"
+  },
+  "contenido": [
+    {
+      "titulo": "1. Definición del Proceso Comunicativo",
+      "texto": "La comunicación no es un acto solitario. Es un proceso dinámico de transmisión de información entre dos o más participantes.",
+      "formula": "<div class='example-card is-theory'><div style='text-align:center; margin-bottom:10px;'><b>El Ciclo Básico</b></div><div style='display:flex; justify-content:space-around; align-items:center;'><div style='color:#3498DB; font-weight:bold;'>Emisor 🗣️</div><div style='font-size:1.2em;'>➡</div><div style='color:#E67E22; font-weight:bold;'>Mensaje ✉️</div><div style='font-size:1.2em;'>➡</div><div style='color:#2ECC71; font-weight:bold;'>Receptor 👂</div></div><div style='text-align:center; margin-top:10px; font-size:0.9em; font-style:italic;'>Para que el ciclo se cierre, debe haber <b>Retroalimentación</b> (Respuesta).</div></div>"
+    },
+    {
+      "titulo": "2. Los Protagonistas (Emisor y Receptor)",
+      "texto": "¿Quién inicia y quién termina? La clave está en la codificación.",
+      "formula": "<div class='example-card is-theory'><div style='margin-bottom:12px;'><div style='text-align:right; font-weight:bold; color:#3498DB; margin-bottom:4px;'>Emisor (Codificador)</div><div style='text-align:left; border-right:3px solid #3498DB; padding-right:8px;'>Es quien <b>tiene la intención</b> de comunicar. Su trabajo mental es <b>Codificar</b>: transformar sus ideas abstractas en un código específico (palabras, gestos).</div></div><div><div style='text-align:right; font-weight:bold; color:#2ECC71; margin-bottom:4px;'>Receptor (Decodificador)</div><div style='text-align:left; border-right:3px solid #2ECC71; padding-right:8px;'>Es quien recibe el mensaje. Su trabajo mental es <b>Decodificar</b>: traducir los signos recibidos para interpretar la idea original del emisor.</div></div></div>"
+    },
+    {
+      "titulo": "3. El 'Cómo' y el 'Por dónde' (Código y Canal)",
+      "texto": "Dos elementos que suelen confundirse, pero son muy distintos.",
+      "formula": "<div class='example-card is-theory'><table style='width:100%; border-collapse:collapse; font-size:0.9em; text-align:center;'><tr style='border-bottom:2px solid #BDC3C7;'><th style='padding:8px; border-right:1px solid #eee;'>Elemento</th><th style='padding:8px; border-right:1px solid #eee;'>Definición</th><th style='padding:8px;'>Ejemplos</th></tr><tr style='border-bottom:1px solid #eee;'><td style='padding:8px; font-weight:bold; border-right:1px solid #eee; color:#9B59B6;'>Código</td><td style='padding:8px; border-right:1px solid #eee;'>Sistema de <b>signos y reglas</b> que se usa para armar el mensaje.</td><td style='padding:8px;'>Idioma Español, Clave Morse, Lenguaje de Señas, Sistema Binario.</td></tr><tr><td style='padding:8px; font-weight:bold; border-right:1px solid #eee; color:#E67E22;'>Canal</td><td style='padding:8px; border-right:1px solid #eee;'>El <b>medio físico</b> por donde viaja el mensaje.</td><td style='padding:8px;'>Ondas sonoras (Aire), Papel (Carta), Cable de fibra óptica (Internet).</td></tr></table></div>"
+    },
+    {
+      "titulo": "4. Contexto y Referente",
+      "texto": "Nada ocurre en el vacío. La situación define el significado.",
+      "formula": "<div class='example-card is-theory'><div style='margin-bottom:12px;'><div style='text-align:right; font-weight:bold; color:#F1C40F; margin-bottom:4px;'>Contexto Situacional</div><div style='text-align:left; border-right:3px solid #F1C40F; padding-right:8px;'>Es el conjunto de circunstancias (lugar, tiempo, cultura) que rodean al acto.<br><i>Ejemplo: Gritar \"¡Fuego!\" en un incendio (aviso) vs. gritarlo en un campo de tiro (orden de disparar).</i></div></div><div><div style='text-align:right; font-weight:bold; color:#D35400; margin-bottom:4px;'>Referente</div><div style='text-align:left; border-right:3px solid #D35400; padding-right:8px;'>Es la <b>realidad</b> o el objeto al que alude el mensaje.<br><i>Si digo \"La silla es roja\", el referente es el objeto físico donde te sientas.</i></div></div></div>"
+    },
+    {
+      "titulo": "5. Ruido y Barreras de Comunicación",
+      "texto": "Cualquier interferencia que distorsione el mensaje. Se clasifica según su origen.",
+      "formula": "<div class='example-card is-theory'><div style='margin-bottom:12px;'><div style='text-align:right; font-weight:bold; color:#E74C3C; margin-bottom:4px;'>Ruido Físico</div><div style='text-align:left; border-right:3px solid #E74C3C; padding-right:8px;'>Fallas en el medio ambiente o el canal.<br>Ej: <span style='background:rgba(231, 76, 60, 0.2); color:#F1948A; border:1px solid #F1948A; padding:2px 6px; border-radius:10px; font-size:0.9em;'>🚧 Obras ruidosas</span> <span style='background:rgba(231, 76, 60, 0.2); color:#F1948A; border:1px solid #F1948A; padding:2px 6px; border-radius:10px; font-size:0.9em;'>📵 Sin señal</span></div></div><div style='margin-bottom:12px;'><div style='text-align:right; font-weight:bold; color:#F39C12; margin-bottom:4px;'>Ruido Semántico</div><div style='text-align:left; border-right:3px solid #F39C12; padding-right:8px;'>Problemas con el significado o el código (idioma).<br>Ej: <span style='background:rgba(243, 156, 18, 0.2); color:#F8C471; border:1px solid #F8C471; padding:2px 6px; border-radius:10px; font-size:0.9em;'>🈚 Idioma desconocido</span> <span style='background:rgba(243, 156, 18, 0.2); color:#F8C471; border:1px solid #F8C471; padding:2px 6px; border-radius:10px; font-size:0.9em;'>🤷 Tecnicismos</span></div></div><div style='margin-bottom:12px;'><div style='text-align:right; font-weight:bold; color:#8E44AD; margin-bottom:4px;'>Ruido Psicológico</div><div style='text-align:left; border-right:3px solid #8E44AD; padding-right:8px;'>Estado mental o emocional del emisor/receptor.<br>Ej: <span style='background:rgba(142, 68, 173, 0.2); color:#D2B4DE; border:1px solid #D2B4DE; padding:2px 6px; border-radius:10px; font-size:0.9em;'>😴 Distracción</span> <span style='background:rgba(142, 68, 173, 0.2); color:#D2B4DE; border:1px solid #D2B4DE; padding:2px 6px; border-radius:10px; font-size:0.9em;'>😠 Prejuicios</span></div></div><div><div style='text-align:right; font-weight:bold; color:#27AE60; margin-bottom:4px;'>Ruido Fisiológico</div><div style='text-align:left; border-right:3px solid #27AE60; padding-right:8px;'>Defectos corporales o enfermedades de los sentidos.<br>Ej: <span style='background:rgba(39, 174, 96, 0.2); color:#7DCEA0; border:1px solid #7DCEA0; padding:2px 6px; border-radius:10px; font-size:0.9em;'>👂 Sordera</span> <span style='background:rgba(39, 174, 96, 0.2); color:#7DCEA0; border:1px solid #7DCEA0; padding:2px 6px; border-radius:10px; font-size:0.9em;'>🤕 Migraña</span></div></div></div>"
+    }
+  ]
+}

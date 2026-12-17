@@ -1,0 +1,194 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "arte-plasticas-escultura",
+  "preguntas": [
+    {
+      "id": "arte-plasticas-escultura-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Concepto de Escultura",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué característica fundamental diferencia a la escultura de la pintura?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "El uso de colores brillantes.",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "La tridimensionalidad (volumen real: alto, ancho y profundo).",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Que siempre representa figuras religiosas.",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Que se hace sobre papel.",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "📦 Pista: 3D\nMientras la pintura simula profundidad en una superficie plana (2D), la **Escultura** ocupa un espacio real en el mundo físico. Tiene volumen y se puede tocar desde distintos ángulos."
+      }
+    },
+    {
+      "id": "arte-plasticas-escultura-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Técnica de Tallado",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿En qué consiste la técnica escultórica del **Tallado** (usada en piedra o madera)?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Agregar material blando poco a poco hasta formar la figura.",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Derretir metal y vaciarlo en un molde.",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Sustraer (quitar) el material sobrante de un bloque duro golpeándolo o cortándolo.",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Pegar diferentes objetos encontrados (collage).",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "🔨 Pista: Restar\nEs un proceso **sustractivo**. Miguel Ángel decía que la estatua ya estaba adentro de la piedra y su trabajo era solo \"quitar lo que sobraba\" para liberarla."
+      }
+    },
+    {
+      "id": "arte-plasticas-escultura-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Relieve",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cómo se llama el tipo de escultura que no es independiente, sino que sobresale de una superficie plana de fondo (como el diseño en una moneda)?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Bulto redondo",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Relieve",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Instalación",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Ensamblaje",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "🪙 Pista: Pegado al muro\nEl **Relieve** está adherido a un plano. Si sobresale menos de la mitad del volumen real, es \"Bajo Relieve\" (monedas). Si sobresale mucho, es \"Alto Relieve\"."
+      }
+    },
+    {
+      "id": "arte-plasticas-escultura-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Modelado",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué ventaja principal ofrece la técnica del **Modelado** (con arcilla o cera) frente al tallado en piedra?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Es más caro.",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Es un proceso aditivo que permite corregir, agregar y quitar material libremente.",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "El resultado final es indestructible.",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Solo sirve para hacer vasijas.",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "👐 Pista: Flexibilidad\nAl usar materiales blandos y ser un proceso **aditivo** (sumar), el artista tiene control total para cambiar de opinión. Si no le gusta la nariz, la aplasta y la hace de nuevo, algo imposible en el mármol."
+      }
+    }
+  ]
+}

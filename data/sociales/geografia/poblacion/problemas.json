@@ -1,0 +1,486 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "soci-geografia-poblacion",
+  "preguntas": [
+    {
+      "id": "soci-geografia-poblacion-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Conceptos de Migración",
+      "seccionTeoriaId": "migracion-el-movimiento-humano",
+      "enunciado": {
+        "texto": "¿Cómo se le llama al desplazamiento de personas que cambian su residencia habitual desde su lugar de origen hacia otro destino?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Turismo", "esFormula": false },
+        { "id": "b", "texto": "Migración", "esFormula": false },
+        { "id": "c", "texto": "Trashumancia", "esFormula": false },
+        { "id": "d", "texto": "Explosión demográfica", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "Implica mudarse y establecer residencia en un nuevo lugar, a diferencia de un viaje breve de recreación.",
+      "explicacion": {
+        "texto": "La **migración** es el cambio de residencia habitual de un lugar de origen a otro de destino; puede ser interna (dentro del mismo país) o externa (internacional). El turismo no es migración porque es temporal."
+      }
+    },
+    {
+      "id": "soci-geografia-poblacion-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Consecuencias Económicas de la Migración",
+      "seccionTeoriaId": "migracion-el-movimiento-humano",
+      "enunciado": {
+        "texto": "¿Cómo se le denomina al dinero que los trabajadores migrantes envían a sus familiares en sus países de origen, representando una fuente importante de divisas para naciones como México?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Impuestos", "esFormula": false },
+        { "id": "b", "texto": "Aranceles", "esFormula": false },
+        { "id": "c", "texto": "Remesas", "esFormula": false },
+        { "id": "d", "texto": "Subsidios", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "Son transferencias económicas directas enviadas desde el extranjero hacia las familias en el país de origen.",
+      "explicacion": {
+        "texto": "Las **remesas** son los recursos monetarios que los migrantes envían periódicamente a sus familias en su país de origen; en México constituyen una de las principales fuentes de ingreso de divisas."
+      }
+    },
+    {
+      "id": "soci-geografia-poblacion-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Problemas de la Urbanización",
+      "seccionTeoriaId": "urbanizacion-del-campo-a-la-ciudad",
+      "enunciado": {
+        "texto": "¿Cuál es una consecuencia social negativa del crecimiento acelerado y desordenado de las grandes ciudades (urbanización)?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Aumento de la biodiversidad urbana", "esFormula": false },
+        { "id": "b", "texto": "Formación de cinturones de miseria y falta de servicios básicos", "esFormula": false },
+        { "id": "c", "texto": "Disminución de la contaminación atmosférica", "esFormula": false },
+        { "id": "d", "texto": "Aumento de la producción agrícola dentro de las zonas céntricas", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "Cuando la población urbana crece más rápido que la planeación e infraestructura, aparecen asentamientos irregulares en la periferia.",
+      "explicacion": {
+        "texto": "La urbanización acelerada sin planeación suele generar **cinturones de miseria** (asentamientos irregulares en las periferias) caracterizados por carencia de agua potable, drenaje, transporte y vivienda digna."
+      }
+    },
+    {
+      "id": "soci-geografia-poblacion-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Pirámides Poblacionales",
+      "seccionTeoriaId": "indicadores-demograficos",
+      "enunciado": {
+        "texto": "En una pirámide poblacional, si la base es muy ancha y la cúspide muy estrecha (forma progresiva), ¿qué indica sobre esa población?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Que es una población envejecida con muy pocos nacimientos.", "esFormula": false },
+        { "id": "b", "texto": "Que es una población joven y en rápido crecimiento con alta natalidad.", "esFormula": false },
+        { "id": "c", "texto": "Que la población total está disminuyendo drásticamente.", "esFormula": false },
+        { "id": "d", "texto": "Que la esperanza de vida supera los 100 años.", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "En una pirámide de población, los grupos de menor edad (niños) se grafican en la base y los adultos mayores en la punta.",
+      "explicacion": {
+        "texto": "Una pirámide de **base ancha y cúspide estrecha** (progresiva o expansiva) refleja **alta natalidad** (gran proporción de niños y jóvenes) y menor proporción de adultos mayores, rasgo típico de países en desarrollo."
+      }
+    },
+    {
+      "id": "soci-geografia-poblacion-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Causas de la Explosión Demográfica",
+      "seccionTeoriaId": "explosion-demografica-somos-demasiados",
+      "enunciado": {
+        "texto": "¿Qué factor explica principalmente la **explosión demográfica** mundial del siglo XX, cuando la población pasó de menos de 2,000 millones a más de 8,000 millones de habitantes?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Los avances en medicina, vacunas, antibióticos e higiene que redujeron drásticamente la mortalidad mientras la natalidad seguía alta.", "esFormula": false },
+        { "id": "b", "texto": "El aumento simultáneo de epidemias y guerras en todos los continentes.", "esFormula": false },
+        { "id": "c", "texto": "La prohibición total de la migración entre ciudades y zonas rurales.", "esFormula": false },
+        { "id": "d", "texto": "La desaparición de la agricultura y el regreso a la caza y recolección.", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Piensa en qué pasó cuando la gente dejó de morir joven gracias a la salud pública, pero las familias aún tenían muchos hijos.",
+      "explicacion": {
+        "texto": "Los **avances médicos y sanitarios** (vacunas, antibióticos, agua potable) desplomaron la tasa de mortalidad y elevaron la esperanza de vida, generando un crecimiento poblacional acelerado mientras la natalidad permanecía elevada."
+      }
+    },
+    {
+      "id": "soci-geografia-poblacion-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Emigración vs Inmigración",
+      "seccionTeoriaId": "migracion-el-movimiento-humano",
+      "enunciado": {
+        "texto": "Si una familia nacida en Michoacán se muda definitivamente a vivir a Chicago, ¿cómo se le clasifica respecto a México y respecto a Estados Unidos?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Inmigrante en México y emigrante en Estados Unidos.", "esFormula": false },
+        { "id": "b", "texto": "Turista en México y residente temporal en ambos países.", "esFormula": false },
+        { "id": "c", "texto": "Emigrante desde México (sale) e inmigrante en Estados Unidos (llega).", "esFormula": false },
+        { "id": "d", "texto": "Emigrante en ambos países sin distinción.", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "Recuerda los prefijos: 'E-' (ex) indica salida y 'In-' indica entrada o llegada.",
+      "explicacion": {
+        "texto": "Un mismo desplazamiento se llama **emigración** desde el punto de vista del país del que se sale (México) e **inmigración** desde el punto de vista del país al que se llega (Estados Unidos)."
+      }
+    },
+    {
+      "id": "soci-geografia-poblacion-007",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Éxodo Rural y Cambio Sectorial",
+      "seccionTeoriaId": "urbanizacion-del-campo-a-la-ciudad",
+      "enunciado": {
+        "texto": "El proceso histórico de **urbanización** (éxodo campo-ciudad) se caracteriza económicamente porque millones de personas dejan actividades del campo para emplearse principalmente en:",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "La caza y la pesca de autoconsumo exclusivamente.", "esFormula": false },
+        { "id": "b", "texto": "La silvicultura y la ganadería extensiva.", "esFormula": false },
+        { "id": "c", "texto": "La minería artesanal en zonas deshabitadas.", "esFormula": false },
+        { "id": "d", "texto": "La industria (sector secundario) y los servicios y comercio (sector terciario).", "esFormula": false }
+      ],
+      "correcta": "d",
+      "pista": "Identifica qué sectores económicos se concentran en las ciudades frente al sector primario rural.",
+      "explicacion": {
+        "texto": "La **urbanización** traslada población del **sector primario** (agricultura y ganadería en el campo) hacia las ciudades, donde predominan la **industria (secundario)** y el **comercio y servicios (terciario)**."
+      }
+    },
+    {
+      "id": "soci-geografia-poblacion-008",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Esperanza de Vida",
+      "seccionTeoriaId": "indicadores-demograficos",
+      "enunciado": {
+        "texto": "¿Qué indicador demográfico representa el **promedio de años** que se espera que viva una persona al nacer bajo las condiciones sanitarias y sociales de un país?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Esperanza de vida", "esFormula": false },
+        { "id": "b", "texto": "Tasa de natalidad", "esFormula": false },
+        { "id": "c", "texto": "Densidad de población", "esFormula": false },
+        { "id": "d", "texto": "Saldo migratorio neto", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "En México este promedio ronda los 75 años y refleja directamente la calidad de la salud y nutrición.",
+      "explicacion": {
+        "texto": "La **esperanza de vida al nacer** estima cuántos años vivirá en promedio una persona en una población determinada y constituye un indicador clave de salud pública y desarrollo."
+      }
+    },
+    {
+      "id": "soci-geografia-poblacion-009",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Impacto de la Sobrepoblación",
+      "seccionTeoriaId": "explosion-demografica-somos-demasiados",
+      "enunciado": {
+        "texto": "¿Cuál de las siguientes situaciones representa una presión socioambiental directa causada por la **explosión demográfica** acelerada?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Sobrepoblación de bosques nativos y desaparición total de la demanda de agua.", "esFormula": false },
+        { "id": "b", "texto": "Sobreexplotación de acuíferos, mayor demanda de alimentos y energía, y aumento en la generación de residuos.", "esFormula": false },
+        { "id": "c", "texto": "Reducción automática de las emisiones contaminantes en todas las metrópolis.", "esFormula": false },
+        { "id": "d", "texto": "Eliminación definitiva de la desigualdad económica a escala mundial.", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "Más habitantes implican mayor consumo de agua dulce, suelo agrícola, energía y mayor volumen de desechos.",
+      "explicacion": {
+        "texto": "El crecimiento acelerado de la población presiona los ecosistemas mediante la **sobreexplotación de agua y suelos**, el incremento en el consumo energético y el aumento de la contaminación y los residuos."
+      }
+    },
+    {
+      "id": "soci-geografia-poblacion-010",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Conurbación y Zonas Metropolitanas",
+      "seccionTeoriaId": "urbanizacion-del-campo-a-la-ciudad",
+      "enunciado": {
+        "texto": "Cuando varias ciudades o municipios cercanos crecen físicamente hasta unir sus manchas urbanas formando una gran área continua (como la Zona Metropolitana del Valle de México), ¿cómo se denomina este fenómeno?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Ruralización", "esFormula": false },
+        { "id": "b", "texto": "Emigración estacional", "esFormula": false },
+        { "id": "c", "texto": "Conurbación", "esFormula": false },
+        { "id": "d", "texto": "Deforestación", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "La palabra combina el prefijo 'con-' (junto) con 'urbe' (ciudad).",
+      "explicacion": {
+        "texto": "La **conurbación** ocurre cuando dos o más localidades urbanas se expanden hasta fusionarse físicamente, integrando **zonas metropolitanas** o extensas **megalópolis** que comparten infraestructura y movilidad laboral."
+      }
+    },
+    {
+      "id": "soci-geografia-poblacion-011",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Población Económicamente Activa (PEA)",
+      "seccionTeoriaId": "indicadores-demograficos",
+      "enunciado": {
+        "texto": "¿Qué grupo integra la **Población Económicamente Activa (PEA)** de un país?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Las personas en edad de trabajar que tienen un empleo o que se encuentran buscándolo activamente.", "esFormula": false },
+        { "id": "b", "texto": "Únicamente los empresarios dueños de grandes industrias.", "esFormula": false },
+        { "id": "c", "texto": "Todos los niños menores de 12 años y personas jubiladas.", "esFormula": false },
+        { "id": "d", "texto": "Solo los trabajadores extranjeros con permiso temporal.", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Incluye tanto a la población ocupada como a la desocupada en edad productiva que busca integrarse al mercado laboral.",
+      "explicacion": {
+        "texto": "La **PEA** abarca a todas las personas en edad productiva (por ejemplo, de 15 años en adelante) que participan en el mercado laboral, ya sea porque **tienen empleo (ocupados)** o porque **lo buscan activamente (desocupados)**."
+      }
+    },
+    {
+      "id": "soci-geografia-poblacion-012",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Densidad de Población",
+      "seccionTeoriaId": "indicadores-demograficos",
+      "enunciado": {
+        "texto": "La **densidad de población** (población relativa) se calcula dividiendo el total de habitantes entre la superficie territorial (hab/km²). Si una región tiene **600,000 habitantes** en una superficie de **2,000 km²**, ¿cuál es su densidad de población?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "30 hab/km²", "esFormula": false },
+        { "id": "b", "texto": "3,000 hab/km²", "esFormula": false },
+        { "id": "c", "texto": "120 hab/km²", "esFormula": false },
+        { "id": "d", "texto": "300 hab/km²", "esFormula": false }
+      ],
+      "correcta": "d",
+      "pista": "Divide 600,000 habitantes entre 2,000 km² (puedes cancelar tres ceros en ambos números).",
+      "explicacion": {
+        "texto": "La **densidad de población** mide qué tan concentrada está la gente en el espacio: 600,000 ÷ 2,000 = **300 habitantes por kilómetro cuadrado (300 hab/km²)**."
+      }
+    },
+    {
+      "id": "soci-geografia-poblacion-013",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Modelo de Transición Demográfica",
+      "seccionTeoriaId": "explosion-demografica-somos-demasiados",
+      "enunciado": {
+        "texto": "De acuerdo con el modelo de **transición demográfica**, muchos países altamente desarrollados (como Japón o Alemania) muestran hoy una pirámide regresiva (base estrecha y cúspide ancha). ¿Qué reto socioeconómico enfrentan principalmente?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Un crecimiento explosivo de escuelas primarias por exceso de natalidad.", "esFormula": false },
+        { "id": "b", "texto": "El envejecimiento poblacional, la reducción de la fuerza laboral joven y la presión financiera sobre los sistemas de pensiones y salud.", "esFormula": false },
+        { "id": "c", "texto": "El desplome de la esperanza de vida por debajo de los 40 años.", "esFormula": false },
+        { "id": "d", "texto": "La desaparición completa de las ciudades industriales.", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "Cuando nacen pocos niños y los adultos viven muchos años, cada vez menos jóvenes sostienen a más personas jubiladas.",
+      "explicacion": {
+        "texto": "En la fase avanzada de la **transición demográfica**, la baja natalidad combinada con alta esperanza de vida produce **envejecimiento poblacional**, lo que reduce la fuerza laboral joven y presiona los sistemas de pensiones y atención geriátrica."
+      }
+    },
+    {
+      "id": "soci-geografia-poblacion-014",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Fuga de Cerebros y Migración Calificada",
+      "seccionTeoriaId": "migracion-el-movimiento-humano",
+      "enunciado": {
+        "texto": "¿Qué fenómeno migratorio ocurre cuando científicos, médicos, ingenieros y profesionistas formados en países en desarrollo emigran permanentemente hacia países con mayores salarios e infraestructura tecnológica?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Fuga de cerebros (migración altamente calificada)", "esFormula": false },
+        { "id": "b", "texto": "Bono demográfico rural", "esFormula": false },
+        { "id": "c", "texto": "Migración pendular diaria", "esFormula": false },
+        { "id": "d", "texto": "Inmigración de retorno", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Representa la pérdida de capital humano especializado para el país de origen que invirtió en su educación.",
+      "explicacion": {
+        "texto": "La **fuga de cerebros** consiste en la emigración de capital humano altamente calificado hacia economías más desarrolladas, lo que priva al país de origen de talento estratégico para su innovación científica y productiva."
+      }
+    },
+    {
+      "id": "soci-geografia-poblacion-015",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Macrocefalia Urbana y Segregación",
+      "seccionTeoriaId": "urbanizacion-del-campo-a-la-ciudad",
+      "enunciado": {
+        "texto": "En diversos países de América Latina, una sola ciudad o área metropolitana concentra un porcentaje desproporcionado de la población, la industria, las universidades y el presupuesto nacional frente a regiones rurales rezagadas. ¿Cómo se conoce este desequilibrio territorial?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Descentralización equitativa", "esFormula": false },
+        { "id": "b", "texto": "Rururbanización equilibrada", "esFormula": false },
+        { "id": "c", "texto": "Macrocefalia urbana (hiperconcentración metropolitana)", "esFormula": false },
+        { "id": "d", "texto": "Transición agraria", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "Su nombre alude metafóricamente a una 'cabeza gigante' (la metrópoli dominante) sobre un cuerpo territorial desigual.",
+      "explicacion": {
+        "texto": "La **macrocefalia urbana** describe la concentración excesiva de habitantes, servicios, poder político y actividad económica en una sola gran metrópoli, profundizando las brechas regionales y la saturación de infraestructura."
+      }
+    }
+  ]
+}

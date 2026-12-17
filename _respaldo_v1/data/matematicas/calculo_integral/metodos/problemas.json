@@ -1,0 +1,352 @@
+[
+  {
+    "id": "calc-173-01",
+    "nivel": "básico",
+    "tema": "Concepto Sustitución",
+    "pregunta": "¿Cuándo se usa el método de sustitución (cambio de variable)?",
+    "opciones": [
+      "Cuando una parte de la integral es la derivada de otra parte (Madre e Hija)",
+      "Cuando hay productos de funciones sin relación",
+      "Cuando hay divisiones de polinomios",
+      "Siempre funciona"
+    ],
+    "correcta": 0,
+    "explicacion": "Buscas el patrón 'Cadena':<br>Una función interna $\\mathbf{\\textcolor{#4A90E2}{g(x)}}$ cuya derivada $\\mathbf{\\textcolor{#E74C3C}{g'(x)}}$ esté multiplicando afuera."
+  },
+  {
+    "id": "calc-173-02",
+    "nivel": "intermedio",
+    "tema": "Sustitución Básica",
+    "pregunta": "Resuelve: $$ \\int 2x(x^2 + 1)^5 \\, dx $$ (Usa $u = x^2 + 1$)",
+    "opciones": [
+      "$\\frac{(x^2 + 1)^6}{6} + C$",
+      "$\\frac{(x^2 + 1)^5}{5} + C$",
+      "$2(x^2 + 1)^6 + C$",
+      "$(x^2 + 1)^6 + C$"
+    ],
+    "correcta": 0,
+    "explicacion": "1. Cambio: $\\mathbf{\\textcolor{#4A90E2}{u}} = x^2+1$ y $\\mathbf{\\textcolor{#E74C3C}{du}} = 2x dx$<br>2. Integra: $\\int u^5 du = u^6/6$<br>3. Regresa: $\\mathbf{\\textcolor{#2ECC71}{\\frac{(x^2+1)^6}{6} + C}}$"
+  },
+  {
+    "id": "calc-173-06",
+    "nivel": "intermedio",
+    "tema": "Fórmula Por Partes",
+    "pregunta": "¿Cuál es la fórmula correcta de integración por partes?",
+    "opciones": [
+      "$\\int u \\, dv = uv - \\int v \\, du$",
+      "$\\int u \\, dv = uv + \\int v \\, du$",
+      "$\\int u \\, dv = u'v - uv'$",
+      "$\\int u \\, dv = v \\, du - u \\, dv$"
+    ],
+    "correcta": 0,
+    "explicacion": "Mnemotecnia de la Vaca:<br>'<b>U</b>n Día Vi = <b>U</b>na <b>V</b>aca Vestida De <b>U</b>niforme'<br>$$ \\int u \\, dv = uv - \\int v \\, du $$"
+  },
+  {
+    "id": "calc-173-07",
+    "nivel": "avanzado",
+    "tema": "Por Partes: $x e^x$",
+    "pregunta": "Resuelve la integral: $$ \\int x e^x \\, dx $$",
+    "opciones": [
+      "$xe^x - e^x + C$",
+      "$xe^x + e^x + C$",
+      "$e^x(x+1) + C$",
+      "$\\frac{x^2 e^x}{2} + C$"
+    ],
+    "correcta": 0,
+    "explicacion": "1. ILATE: $\\mathbf{\\textcolor{#4A90E2}{u}} = x$, $\\mathbf{\\textcolor{#E74C3C}{dv}} = e^x dx$<br>2. Deriva/Integra: $du=dx$, $\\mathbf{\\textcolor{#2ECC71}{v}}=e^x$<br>3. Fórmula: $xe^x - \\int e^x dx = \\mathbf{\\textcolor{#2ECC71}{xe^x - e^x + C}}$"
+  },
+  {
+    "id": "calc-173-03",
+    "nivel": "intermedio",
+    "tema": "Sustitución Trigonométrica Simple",
+    "pregunta": "Resuelve: $$ \\int \\cos(3x) \\, dx $$",
+    "opciones": [
+      "$\\frac{\\sin(3x)}{3} + C$",
+      "$3\\sin(3x) + C$",
+      "$-\\frac{\\sin(3x)}{3} + C$",
+      "$\\frac{\\sin(x)}{3} + C$"
+    ],
+    "correcta": 0,
+    "explicacion": "Si $u=3x$, entonces $du=3dx$.<br>Nos falta un 3 multiplicando, así que compensamos dividiendo por 3:<br>$$ \\mathbf{\\textcolor{#E67E22}{\\frac{1}{3}}} \\sin(3x) + C $$"
+  },
+  {
+    "id": "calc-173-04",
+    "nivel": "avanzado",
+    "tema": "Sustitución con Exponencial",
+    "pregunta": "Resuelve: $$ \\int x \\cdot e^{x^2} \\, dx $$",
+    "opciones": [
+      "$\\frac{1}{2}e^{x^2} + C$",
+      "$e^{x^2} + C$",
+      "$2e^{x^2} + C$",
+      "$x^2 e^x + C$"
+    ],
+    "correcta": 0,
+    "explicacion": "1. $u=x^2 \\to du=2x dx$.<br>2. Falta el 2, así que sale un $\\mathbf{\\textcolor{#E67E22}{1/2}}$.<br>3. Resultado: $\\mathbf{\\textcolor{#2ECC71}{\\frac{1}{2}e^{x^2} + C}}$"
+  },
+  {
+    "id": "calc-173-05",
+    "nivel": "avanzado",
+    "tema": "Sustitución Logarítmica",
+    "pregunta": "Resuelve: $$ \\int \\frac{1}{x \\ln(x)} \\, dx $$",
+    "opciones": [
+      "$\\ln|\\ln(x)| + C$",
+      "$\\ln(x) + C$",
+      "$\\frac{(\\ln x)^2}{2} + C$",
+      "$\\frac{1}{\\ln(x)} + C$"
+    ],
+    "correcta": 0,
+    "explicacion": "Truco visual: Reescribe como $\\int \\frac{1}{\\ln x} \\cdot \\frac{1}{x} dx$.<br>Si $\\mathbf{\\textcolor{#4A90E2}{u}} = \\ln x$, entonces $\\mathbf{\\textcolor{#E74C3C}{du}} = \\frac{1}{x} dx$.<br>Queda $\\int \\frac{du}{u} = \\ln|u| = \\mathbf{\\textcolor{#2ECC71}{\\ln|\\ln x| + C}}$."
+  },
+  {
+    "id": "calc-173-08",
+    "nivel": "avanzado",
+    "tema": "Por Partes: Logaritmo",
+    "pregunta": "Resuelve la integral: $$ \\int \\ln(x) \\, dx $$",
+    "opciones": [
+      "$x \\ln(x) - x + C$",
+      "$x \\ln(x) + x + C$",
+      "$\\frac{\\ln(x)}{x} + C$",
+      "$\\frac{1}{x} + C$"
+    ],
+    "correcta": 0,
+    "explicacion": "¡Es por partes! $\\mathbf{\\textcolor{#4A90E2}{u}} = \\ln x, \\mathbf{\\textcolor{#E74C3C}{dv}} = dx$.<br>Entonces $du = \\frac{1}{x}dx, v = x$.<br>Fórmula: $x\\ln x - \\int x(\\frac{1}{x})dx = \\mathbf{\\textcolor{#2ECC71}{x\\ln x - x + C}}$."
+  },
+  {
+    "id": "calc-173-09",
+    "nivel": "avanzado",
+    "tema": "Potencias de Seno",
+    "pregunta": "Para integrar $\\int \\sin^3(x) \\, dx$, ¿qué estrategia usamos?",
+    "opciones": [
+      "Separar $\\sin^2(x) \\cdot \\sin(x)$ y usar $\\sin^2 = 1 - \\cos^2$",
+      "Usar $\\sin(2x) = 2\\sin(x)\\cos(x)$",
+      "Usar identidad de ángulo mitad",
+      "No se puede integrar"
+    ],
+    "correcta": 0,
+    "explicacion": "Estrategia Impar: Apartas una oveja (un seno) para que sea el $du$, y conviertes el resto a cosenos."
+  },
+  {
+    "id": "calc-173-10",
+    "nivel": "avanzado",
+    "tema": "Potencias Pares (Coseno)",
+    "pregunta": "Para integrar $\\int \\cos^2(x) \\, dx$, ¿qué identidad es obligatoria?",
+    "opciones": [
+      "Ángulo Mitad: $\\cos^2(x) = \\frac{1 + \\cos(2x)}{2}$",
+      "Pitágoras: $\\cos^2 = 1 - \\sin^2$",
+      "Integración por partes",
+      "Sustitución simple"
+    ],
+    "correcta": 0,
+    "explicacion": "Las potencias pares son tercas. Necesitas bajarles el grado usando la fórmula del ángulo doble/mitad."
+  },
+  {
+    "id": "calc-173-11",
+    "nivel": "avanzado",
+    "tema": "Sustitución Trigonométrica (Seno)",
+    "pregunta": "Si ves la raíz $\\sqrt{9 - x^2}$, ¿qué sustitución geométrica conviene?",
+    "opciones": [
+      "$x = 3\\sin(\\theta)$",
+      "$x = 3\\tan(\\theta)$",
+      "$x = 3\\sec(\\theta)$",
+      "$x = 9\\sin(\\theta)$"
+    ],
+    "correcta": 0,
+    "explicacion": "Forma $a^2 - x^2$ (Hipotenusa constante).<br>Usamos <b>Seno</b> para que $1 - \\sin^2$ se convierta en $\\cos^2$."
+  },
+  {
+    "id": "calc-173-12",
+    "nivel": "avanzado",
+    "tema": "Sustitución Trigonométrica (Tangente)",
+    "pregunta": "Si ves la raíz $\\sqrt{x^2 + 16}$, ¿qué sustitución conviene?",
+    "opciones": [
+      "$x = 4\\tan(\\theta)$",
+      "$x = 4\\sin(\\theta)$",
+      "$x = 4\\sec(\\theta)$",
+      "$x = 16\\tan(\\theta)$"
+    ],
+    "correcta": 0,
+    "explicacion": "Forma $x^2 + a^2$ (Suma de catetos).<br>Usamos <b>Tangente</b> para usar la identidad $1 + \\tan^2 = \\sec^2$."
+  },
+  {
+    "id": "calc-173-13",
+    "nivel": "avanzado",
+    "tema": "Concepto Fracciones Parciales",
+    "pregunta": "¿Cuál es la meta del método de Fracciones Parciales?",
+    "opciones": [
+      "Romper una división compleja en una suma de fracciones simples",
+      "Multiplicar polinomios para simplificar",
+      "Derivar el cociente",
+      "Eliminar raíces cuadradas"
+    ],
+    "correcta": 0,
+    "explicacion": "Es la estrategia 'Divide y Vencerás'.<br>Transforma $\\frac{1}{Mounstruo}$ en $\\frac{A}{Simple} + \\frac{B}{Simple}$."
+  },
+  {
+    "id": "calc-173-14",
+    "nivel": "avanzado",
+    "tema": "Descomposición Fracciones",
+    "pregunta": "¿Cómo se plantea la descomposición de $\\frac{1}{x(x+1)}$?",
+    "opciones": [
+      "$\\frac{A}{x} + \\frac{B}{x+1}$",
+      "$\\frac{A}{x} + \\frac{Bx}{x+1}$",
+      "$\\frac{A}{x^2+x}$",
+      "$Ax + B$"
+    ],
+    "correcta": 0,
+    "explicacion": "Como son factores lineales distintos abajo, a cada uno le toca una constante simple arriba ($A$ y $B$)."
+  },
+  {
+    "id": "calc-173-15",
+    "nivel": "avanzado",
+    "tema": "Integral Arco Tangente",
+    "pregunta": "Esta es de memoria. Resuelve: $$ \\int \\frac{dx}{1 + x^2} $$",
+    "opciones": [
+      "$\\arctan(x) + C$",
+      "$\\arcsin(x) + C$",
+      "$\\ln(1+x^2) + C$",
+      "$\\tan(x) + C$"
+    ],
+    "correcta": 0,
+    "explicacion": "Es una integral inmediata fundamental.<br>La derivada de $\\arctan(x)$ es exactamente $\\frac{1}{1+x^2}$."
+  },
+  {
+    "id": "calc-173-16",
+    "nivel": "avanzado",
+    "tema": "Integral Arco Seno",
+    "pregunta": "Resuelve: $$ \\int \\frac{dx}{\\sqrt{1 - x^2}} $$",
+    "opciones": [
+      "$\\arcsin(x) + C$",
+      "$\\arccos(x) + C$",
+      "$\\arctan(x) + C$",
+      "$\\ln(x) + C$"
+    ],
+    "correcta": 0,
+    "explicacion": "Integral inmediata. Corresponde a la función seno inverso (arco seno)."
+  },
+  {
+    "id": "calc-173-17",
+    "nivel": "avanzado",
+    "tema": "Sustitución con Ajuste",
+    "pregunta": "Resuelve: $\\int x\\sqrt{x + 1} \\, dx$ haciendo $u = x+1$.",
+    "opciones": [
+      "$\\frac{2}{5}(x+1)^{5/2} - \\frac{2}{3}(x+1)^{3/2} + C$",
+      "$(x+1)^2 + C$",
+      "Imposible de resolver",
+      "0"
+    ],
+    "correcta": 0,
+    "explicacion": "Truco Algebraico: Si $u=x+1$, entonces $\\mathbf{\\textcolor{#4A90E2}{x = u-1}}$.<br>La integral queda $\\int (u-1)\\sqrt{u} du$. Se separan las potencias y listo."
+  },
+  {
+    "id": "calc-173-18",
+    "nivel": "intermedio",
+    "tema": "Integral de Tangente",
+    "pregunta": "Resuelve: $$ \\int \\tan(x) \\, dx $$",
+    "opciones": [
+      "$\\ln|\\sec(x)| + C$",
+      "$\\ln|\\cos(x)| + C$",
+      "$\\sec^2(x) + C$",
+      "$\\ln|\\sin(x)| + C$"
+    ],
+    "correcta": 0,
+    "explicacion": "Escribe $\\tan = \\frac{\\sin}{\\cos}$.<br>Usa $u=\\cos x, du=-\\sin x dx$.<br>Resultado: $-\\ln|\\cos x| = \\mathbf{\\textcolor{#2ECC71}{\\ln|\\sec x|}}$."
+  },
+  {
+    "id": "calc-173-19",
+    "nivel": "avanzado",
+    "tema": "Integral Impropia (Infinito)",
+    "pregunta": "Calcula el límite: $$ \\int_{1}^{\\infty} \\frac{1}{x^2} \\, dx $$",
+    "opciones": [
+      "1",
+      "Infinito",
+      "0",
+      "Indefinido"
+    ],
+    "correcta": 0,
+    "explicacion": "1. Integra: $-1/x$.<br>2. Evalúa en $\\infty$: $-1/\\infty \\to 0$.<br>3. Evalúa en 1: $-1/1 = -1$.<br>Resta: $0 - (-1) = \\mathbf{\\textcolor{#2ECC71}{1}}$."
+  },
+  {
+    "id": "calc-173-20",
+    "nivel": "avanzado",
+    "tema": "Integral Impropia (Discontinuidad)",
+    "pregunta": "Calcula: $$ \\int_{0}^{1} \\frac{1}{\\sqrt{x}} \\, dx $$",
+    "opciones": [
+      "2",
+      "Infinito",
+      "1",
+      "0"
+    ],
+    "correcta": 0,
+    "explicacion": "Aunque en $0$ explota, el área es finita.<br>Antiderivada: $2\\sqrt{x}$.<br>Evalúa: $2\\sqrt{1} - 2\\sqrt{0} = \\mathbf{\\textcolor{#2ECC71}{2}}$."
+  },
+  {
+    "id": "calc-173-21",
+    "nivel": "avanzado",
+    "tema": "Por Partes Cíclica",
+    "pregunta": "La integral $\\int e^x \\sin(x) \\, dx$ es famosa por ser 'Cíclica'. ¿Qué significa?",
+    "opciones": [
+      "Al integrar por partes dos veces, vuelve a aparecer la integral original y se despeja",
+      "Nunca termina de integrarse",
+      "El resultado siempre es cero",
+      "Se resuelve mejor por sustitución"
+    ],
+    "correcta": 0,
+    "explicacion": "Es como un boomerang. Vuelve a salir $\\int e^x \\sin x$ con signo cambiado. La pasas sumando al otro lado y divides por 2."
+  },
+  {
+    "id": "calc-173-22",
+    "nivel": "avanzado",
+    "tema": "Fracciones Parciales (Cuadrático)",
+    "pregunta": "En $\\frac{1}{x(x^2 + 1)}$, ¿qué numerador le corresponde al término cuadrático $(x^2 + 1)$?",
+    "opciones": [
+      "$Bx + C$",
+      "$B$",
+      "$Bx$",
+      "$C$"
+    ],
+    "correcta": 0,
+    "explicacion": "Regla: Si el denominador es cuadrático irreducible ($x^2+1$), arriba va un polinomio lineal ($\\mathbf{\\textcolor{#E67E22}{Bx+C}}$)."
+  },
+  {
+    "id": "calc-173-23",
+    "nivel": "intermedio",
+    "tema": "Integral Secante Cuadrada",
+    "pregunta": "Resuelve: $$ \\int \\sec^2(x) \\, dx $$",
+    "opciones": [
+      "$\\tan(x) + C$",
+      "$\\sec(x) + C$",
+      "$\\cos(x) + C$",
+      "$\\cot(x) + C$"
+    ],
+    "correcta": 0,
+    "explicacion": "Inmediata. Solo recuerda: ¿Quién tiene derivada $\\sec^2$? La $\\mathbf{\\textcolor{#2ECC71}{\\tan(x)}}$."
+  },
+  {
+    "id": "calc-173-24",
+    "nivel": "intermedio",
+    "tema": "Cambio de Variable Definido",
+    "pregunta": "Si haces $u = x^2$ en la integral definida $\\int_{0}^{2} \\dots dx$, ¿cuáles son los nuevos límites para $u$?",
+    "opciones": [
+      "De 0 a 4",
+      "De 0 a 2",
+      "De 0 a 1",
+      "No cambian"
+    ],
+    "correcta": 0,
+    "explicacion": "Debes transformar los límites:<br>$\\bullet$ Si $x=0 \\to u=0^2=0$.<br>$\\bullet$ Si $x=2 \\to u=2^2=\\mathbf{\\textcolor{#E67E22}{4}}$."
+  },
+  {
+    "id": "calc-173-25",
+    "nivel": "avanzado",
+    "tema": "Completar Cuadrado",
+    "pregunta": "Para integrar $\\frac{1}{x^2 + 2x + 2}$, ¿qué técnica inicial usas?",
+    "opciones": [
+      "Completar el trinomio cuadrado perfecto",
+      "Fracciones parciales",
+      "Por partes",
+      "Sustitución simple"
+    ],
+    "correcta": 0,
+    "explicacion": "El denominador no factoriza bonito.<br>Completas el cuadrado para que se vea como $\\frac{1}{(x+1)^2 + 1}$ y sea una arco tangente."
+  }
+]

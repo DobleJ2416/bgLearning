@@ -1,0 +1,688 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "mate-aritmetica-notacion-cientifica",
+  "preguntas": [
+    {
+      "id": "mate-aritmetica-notacion-cientifica-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Concepto",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál es la notación científica correcta para este número?",
+        "formula": "5,000",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "5 \\times 10^3",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "5 \\times 10^2",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "50 \\times 10^2",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "0.5 \\times 10^4",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "El punto decimal (invisible al final) se mueve **3 lugares a la izquierda** hasta quedar después del 5:",
+        "formula": "5000 \\rightarrow 5 \\times 10^3"
+      }
+    },
+    {
+      "id": "mate-aritmetica-notacion-cientifica-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Números Pequeños",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Convierte a notación científica:",
+        "formula": "0.0008",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "8 \\times 10^{-4}",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "8 \\times 10^4",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "8 \\times 10^{-3}",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "0.8 \\times 10^{-3}",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Movemos el punto **4 lugares a la DERECHA**. Al mover a la derecha, el exponente es negativo:",
+        "formula": "0.0008 \\rightarrow 8 \\times 10^{-4}"
+      }
+    },
+    {
+      "id": "mate-aritmetica-notacion-cientifica-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Regla del Coeficiente",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Por qué esta expresión **NO** es correcta?",
+        "formula": "45 \\times 10^2",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Porque $45$ es mayor que $10$",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Porque el exponente es muy chico",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Sí está correcto",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Porque no tiene decimales",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "La regla de oro dice que el coeficiente ($a$) debe estar entre 1 y 10:\nEl $45$ se pasa del límite.",
+        "formula": "1 \\leq a < 10"
+      }
+    },
+    {
+      "id": "mate-aritmetica-notacion-cientifica-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Multiplicación",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Realiza la multiplicación:",
+        "formula": "(2 \\times 10^3) \\times (3 \\times 10^5)",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "6 \\times 10^8",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "6 \\times 10^{15}",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "5 \\times 10^8",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "6 \\times 10^2",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Agrupamos números con números y potencias con potencias:",
+        "formula": "\\begin{aligned} \\text{Num:} &\\quad 2 \\times 3 = 6 \\\\ \\text{Exp:} &\\quad 3 + 5 = 8 \\\\ \\text{Total:} &\\quad \\mathbf{6 \\times 10^8} \\end{aligned}"
+      }
+    },
+    {
+      "id": "mate-aritmetica-notacion-cientifica-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "División",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve la división:",
+        "formula": "\\frac{8 \\times 10^6}{2 \\times 10^2}",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "4 \\times 10^4",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "4 \\times 10^3",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "4 \\times 10^8",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "4 \\times 10^{12}",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Dividimos los coeficientes y **RESTAMOS** los exponentes:",
+        "formula": "\\frac{8}{2} = 4 \\quad \\text{y} \\quad 10^{6-2} = 10^4 \\\\ \\text{Resultado: } \\mathbf{4 \\times 10^4}"
+      }
+    },
+    {
+      "id": "mate-aritmetica-notacion-cientifica-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Suma (Mismo Exponente)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Suma:",
+        "formula": "(2 \\times 10^4) + (3 \\times 10^4)",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "5 \\times 10^4",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "5 \\times 10^8",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "6 \\times 10^4",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "6 \\times 10^{16}",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Como tienen la misma 'etiqueta' ($10^4$), solo sumamos los coeficientes y dejamos la potencia igual:",
+        "formula": "(2+3) \\times 10^4 = \\mathbf{5 \\times 10^4}"
+      }
+    },
+    {
+      "id": "mate-aritmetica-notacion-cientifica-007",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Conversión Inversa",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué número decimal representa?",
+        "formula": "1.2 \\times 10^{-2}",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "0.012",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "120",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "0.12",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "0.0012",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "El exponente negativo $-2$ nos dice que movamos el punto 2 lugares a la **izquierda**:",
+        "formula": "1.2 \\xrightarrow{\\text{2 saltos izq.}} \\mathbf{0.012}"
+      }
+    },
+    {
+      "id": "mate-aritmetica-notacion-cientifica-008",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Potencia",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Eleva al cuadrado:",
+        "formula": "(3 \\times 10^2)^2",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "9 \\times 10^4",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "6 \\times 10^4",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "9 \\times 10^2",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "3 \\times 10^4",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "El cuadrado afecta a ambos:\n1. El número: $3^2 = 9$\n2. El exponente se multiplica: $2 \\times 2 = 4$",
+        "formula": "\\text{Resultado: } \\mathbf{9 \\times 10^4}"
+      }
+    },
+    {
+      "id": "mate-aritmetica-notacion-cientifica-009",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Identificación",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "La velocidad de la luz es:\nEn notación científica es:",
+        "formula": "300,000,000 \\text{ m/s}",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "3 \\times 10^8",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "3 \\times 10^7",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "30 \\times 10^7",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "0.3 \\times 10^9",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Hay **8 ceros** después del 3. Movemos el punto 8 lugares a la izquierda:",
+        "formula": "\\mathbf{3 \\times 10^8}"
+      }
+    },
+    {
+      "id": "mate-aritmetica-notacion-cientifica-010",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Exponente Cero",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿A qué equivale?",
+        "formula": "4.5 \\times 10^0",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "4.5",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "45",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "0.45",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "1",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Cualquier número elevado a la 0 es 1. Por lo tanto:",
+        "formula": "10^0 = 1 \\implies 4.5 \\times 1 = \\mathbf{4.5}"
+      }
+    },
+    {
+      "id": "mate-aritmetica-notacion-cientifica-r-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Notación Científica",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Expresa el número 0.000052 en notación científica:",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "5.2 x 10^5",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "5.2 x 10^-5",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "52 x 10^-6",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "0.52 x 10^-4",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "Al mover el punto 5 lugares a la derecha, el exponente se vuelve -5."
+      }
+    },
+    {
+      "id": "mate-aritmetica-notacion-cientifica-r-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Notación Científica",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué número decimal representa 3.8 x 10^4?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "38,000",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "0.00038",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "3,800",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "380,000",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Exponente positivo 4 mueve el punto 4 lugares a la derecha: 3.8 -> 38000."
+      }
+    },
+    {
+      "id": "mate-aritmetica-notacion-cientifica-r-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Notación Científica",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Realiza la suma: (4.2 x 10^3) + (0.5 x 10^3)",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "4.7 x 10^6",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "4.7 x 10^3",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "9.2 x 10^3",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "2.1 x 10^3",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "Como tienen la misma base (10^3), solo se suman los coeficientes: 4.2 + 0.5 = 4.7. La base se mantiene."
+      }
+    },
+    {
+      "id": "mate-aritmetica-notacion-cientifica-r-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Notación Científica",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Multiplica: (2 x 10^5) x (3 x 10^-2)",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "6 x 10^3",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "6 x 10^-10",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "5 x 10^3",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "6 x 10^7",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Multiplicamos números: 2*3=6. Sumamos exponentes: 5 + (-2) = 3. Resultado 6 x 10^3."
+      }
+    }
+  ]
+}

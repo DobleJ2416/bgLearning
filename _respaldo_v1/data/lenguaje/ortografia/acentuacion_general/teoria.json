@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "materia": "Lenguaje",
+    "bloque": "Ortografía",
+    "tema": "Reglas de Acentuación"
+  },
+  "contenido": [
+    {
+      "titulo": "1. Acento vs Tilde",
+      "texto": "No es lo mismo. Todas las palabras tienen acento (golpe de voz), pero no todas llevan tilde (rayita).",
+      "formula": "<div class='example-card is-theory'><div style='display:flex; gap:10px;'><div style='flex:1; border:1px solid #7F8C8D; border-radius:8px; padding:10px; text-align:center;'><div style='color:#7F8C8D; font-weight:bold; margin-bottom:4px;'>Acento Prosódico</div><div style='font-size:0.9em; margin-bottom:6px;'>Solo se escucha.</div><div style='background:rgba(127, 140, 141, 0.1); padding:4px; border-radius:4px;'>Me-<b>sa</b><br>Can-<b>tar</b></div></div><div style='flex:1; border:1px solid #E74C3C; border-radius:8px; padding:10px; text-align:center;'><div style='color:#E74C3C; font-weight:bold; margin-bottom:4px;'>Tilde (Ortográfico)</div><div style='font-size:0.9em; margin-bottom:6px;'>Se escribe ( ´ ).</div><div style='background:rgba(231, 76, 60, 0.1); padding:4px; border-radius:4px;'>Can-<b>ción</b><br>Ár-<b>bol</b></div></div></div></div>"
+    },
+    {
+      "titulo": "2. La Tabla SEGA",
+      "texto": "Para saber si lleva tilde, primero ubica dónde suena fuerte (sílaba tónica). Cuenta de atrás hacia adelante.",
+      "formula": "<div class='example-card is-theory'><table style='width:100%; text-align:center; border-collapse:collapse; font-size:0.9em;'><tr style='background:#2C3E50; color:white;'><th style='padding:6px;'>Sílaba Tónica</th><th style='padding:6px;'>Tipo</th><th style='padding:6px;'>Ejemplo</th></tr><tr><td style='padding:8px; border-bottom:1px solid #444;'>Ante-antepenúltima</td><td style='padding:8px; font-weight:bold; color:#9B59B6; border-bottom:1px solid #444;'>Sobresdrújula</td><td style='padding:8px; border-bottom:1px solid #444;'><b>Cóm</b>-pra-te-lo</td></tr><tr><td style='padding:8px; border-bottom:1px solid #444;'>Antepenúltima</td><td style='padding:8px; font-weight:bold; color:#3498DB; border-bottom:1px solid #444;'>Esdrújula</td><td style='padding:8px; border-bottom:1px solid #444;'><b>Mú</b>-si-ca</td></tr><tr><td style='padding:8px; border-bottom:1px solid #444;'>Penúltima</td><td style='padding:8px; font-weight:bold; color:#F39C12; border-bottom:1px solid #444;'>Grave (Llana)</td><td style='padding:8px; border-bottom:1px solid #444;'><b>Ár</b>-bol</td></tr><tr><td style='padding:8px;'>Última</td><td style='padding:8px; font-weight:bold; color:#E74C3C;'>Aguda</td><td style='padding:8px;'>Pa-<b>red</b></td></tr></table></div>"
+    },
+    {
+      "titulo": "3. Reglas de las Agudas",
+      "texto": "Son las que suenan fuerte al final. Llevan tilde si terminan en vocal, N o S.",
+      "formula": "<div class='example-card is-theory'><div style='display:flex; align-items:center; gap:10px; margin-bottom:8px;'><div style='background:#E74C3C; color:white; padding:4px 8px; border-radius:4px; font-weight:bold;'>Última Sílaba</div><div>= Aguda</div></div><div style='border-left:3px solid #E74C3C; padding-left:10px;'><div style='margin-bottom:6px;'><b>¿Cuándo tildo?</b> <span style='color:#E74C3C;'>Si termina en N, S o Vocal.</span></div><div style='display:flex; gap:10px; font-size:0.9em;'><span style='background:rgba(231, 76, 60, 0.1); padding:2px 6px; border-radius:4px;'>Mamá (Vocal) ✅</span><span style='background:rgba(231, 76, 60, 0.1); padding:2px 6px; border-radius:4px;'>Canción (N) ✅</span><span style='background:rgba(231, 76, 60, 0.1); padding:2px 6px; border-radius:4px;'>Reloj (J) ❌</span></div></div></div>"
+    },
+    {
+      "titulo": "4. Reglas de las Graves",
+      "texto": "Son las que suenan fuerte en la penúltima. Llevan tilde al revés de las agudas: cuando NO terminan en N, S o Vocal.",
+      "formula": "<div class='example-card is-theory'><div style='display:flex; align-items:center; gap:10px; margin-bottom:8px;'><div style='background:#F39C12; color:white; padding:4px 8px; border-radius:4px; font-weight:bold;'>Penúltima Sílaba</div><div>= Grave</div></div><div style='border-left:3px solid #F39C12; padding-left:10px;'><div style='margin-bottom:6px;'><b>¿Cuándo tildo?</b> <span style='color:#F39C12;'>Si NO termina en N, S o Vocal.</span></div><div style='display:flex; gap:10px; font-size:0.9em;'><span style='background:rgba(243, 156, 18, 0.1); padding:2px 6px; border-radius:4px;'>Lápiz (Z) ✅</span><span style='background:rgba(243, 156, 18, 0.1); padding:2px 6px; border-radius:4px;'>Álbum (M) ✅</span><span style='background:rgba(243, 156, 18, 0.1); padding:2px 6px; border-radius:4px;'>Mesa (Vocal) ❌</span></div></div></div>"
+    },
+    {
+      "titulo": "5. Esdrújulas y Sobresdrújulas",
+      "texto": "Las más fáciles: SIEMPRE llevan tilde. Sin excepciones.",
+      "formula": "<div class='example-card is-theory'><div style='text-align:center; font-size:1.1em; margin-bottom:10px;'>¡Tildar sin miedo!</div><div style='display:flex; justify-content:space-around;'><div style='text-align:center;'><div style='color:#3498DB; font-weight:bold;'>Esdrújulas</div><span style='background:rgba(52, 152, 219, 0.1); padding:2px 8px; border-radius:4px;'>Pá-ja-ro</span><br><span style='background:rgba(52, 152, 219, 0.1); padding:2px 8px; border-radius:4px;'>Ma-te-má-ti-ca</span></div><div style='text-align:center;'><div style='color:#9B59B6; font-weight:bold;'>Sobresdrújulas</div><span style='background:rgba(155, 89, 182, 0.1); padding:2px 8px; border-radius:4px;'>Dí-ga-me-lo</span><br><span style='background:rgba(155, 89, 182, 0.1); padding:2px 8px; border-radius:4px;'>Cóm-pra-te-las</span></div></div></div>"
+    }
+  ]
+}

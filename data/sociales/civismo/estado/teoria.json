@@ -1,0 +1,201 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "soci-civismo-estado",
+    "materia": "Ciencias Sociales",
+    "bloque": "Civismo y Ética",
+    "tema": "División de Poderes y Federalismo",
+    "niveles": [
+      "secundaria",
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": [
+      "estado",
+      "division-de-poderes",
+      "federalismo",
+      "constitucion",
+      "republica"
+    ]
+  },
+  "secciones": [
+    {
+      "id": "forma-de-gobierno-el-nombre-completo",
+      "titulo": "El Estado y la Forma de Gobierno de México",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Antes de analizar cómo se gobierna México, conviene recordar que todo **Estado** se integra por tres elementos indispensables: **población** (elemento humano), **territorio** (espacio terrestre, marítimo y aéreo delimitado) y **gobierno** (autoridad con orden jurídico y soberanía)."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "definicion",
+          "titulo": "Artículo 40 Constitucional",
+          "texto": "Es voluntad del pueblo mexicano constituirse en una **República Representativa, Democrática, Laica y Federal**."
+        },
+        {
+          "tipo": "pasos",
+          "titulo": "Los 5 pilares de la forma de gobierno",
+          "lista": [
+            {
+              "titulo": "República",
+              "detalle": "El poder público es temporal y se renueva periódicamente (en México, seis años sin reelección presidencial); no es vitalicio ni hereditario como en una monarquía.",
+              "tono": "exito"
+            },
+            {
+              "titulo": "Democrática",
+              "detalle": "La soberanía nacional reside esencial y originariamente en el **pueblo** (Art. 39); todo poder público dimana del pueblo y se instituye para su beneficio.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Representativa",
+              "detalle": "Como no podemos votar directamente cada decisión, los ciudadanos ejercemos la soberanía eligiendo representantes (presidente, diputados, senadores) mediante voto libre y secreto.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Laica",
+              "detalle": "El Estado es independiente y neutral frente a cualquier iglesia o doctrina religiosa: no tiene religión oficial y garantiza tanto la libertad de culto como la libertad de no profesar ninguna.",
+              "tono": "definicion"
+            },
+            {
+              "titulo": "Federal",
+              "detalle": "Se basa en un **Pacto Federal**: las entidades federativas son libres y soberanas en su régimen interior (tienen constitución, congreso y gobernador propios), pero permanecen unidas bajo una Constitución General.",
+              "tono": "exito"
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "Todo **Estado** requiere tres elementos: **población**, **territorio** y **gobierno** con orden jurídico soberano.",
+        "No confundas **democrática** (el poder viene del pueblo, Art. 39) con **representativa** (el pueblo elige gobernantes mediante el voto).",
+        "El **federalismo** combina autonomía interna de los Estados con unidad nacional bajo la Constitución General, y la **laicidad** garantiza neutralidad religiosa del Estado."
+      ]
+    },
+    {
+      "id": "la-division-de-poderes-el-contrapeso",
+      "titulo": "La División de Poderes (Frenos y Contrapesos)",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Inspirado en Montesquieu, el **Artículo 49** divide el Supremo Poder de la Federación en tres órganos independientes para impedir la concentración absoluta del poder (dictadura) y crear **frenos y contrapesos** mutuos."
+        },
+        {
+          "tipo": "comparacion",
+          "titulo": "Los Tres Poderes de la Unión",
+          "items": [
+            {
+              "titulo": "1. Poder Ejecutivo (Art. 80)",
+              "descripcion": "**Titular:** Unipersonal, depositado en el **Presidente de los Estados Unidos Mexicanos** (periodo de 6 años).\n**Función:** Administra el país, dirige la política exterior y promulga y ejecuta las leyes.",
+              "tono": "alerta"
+            },
+            {
+              "titulo": "2. Poder Legislativo (Art. 50)",
+              "descripcion": "**Titular:** **Congreso de la Unión** (bicameral): **Cámara de Diputados** (500 integrantes, renovados cada 3 años) y **Cámara de Senadores** (128 integrantes, cada 6 años).\n**Función:** Discute, elabora, modifica y aprueba las leyes federales.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "3. Poder Judicial (Art. 94)",
+              "descripcion": "**Titular:** Encabezado por la **Suprema Corte de Justicia de la Nación (SCJN)**, junto con tribunales y juzgados federales.\n**Función:** Imparte justicia, interpreta la Constitución y puede invalidar leyes o actos contrarios a ella.",
+              "tono": "exito"
+            }
+          ]
+        },
+        {
+          "tipo": "destacado",
+          "variante": "truco",
+          "titulo": "Ejemplo clave de frenos y contrapesos (Art. 72)",
+          "texto": "Cuando el Congreso aprueba una ley, el Presidente puede ejercer el **derecho de veto** devolviéndola con observaciones; a su vez, el Congreso puede superar ese veto si vuelve a aprobar la ley por **mayoría calificada (dos terceras partes)** en ambas cámaras. Además, si una ley viola derechos constitucionales, la **SCJN** puede invalidarla."
+        }
+      ],
+      "puntosClave": [
+        "El **Art. 49** prohíbe reunir dos o más poderes en una sola persona o corporación.",
+        "El **Ejecutivo** es unipersonal (Presidente); el **Legislativo** es bicameral (500 diputados y 128 senadores); el **Judicial** lo encabeza la **SCJN**.",
+        "El **veto presidencial** y su superación por dos terceras partes del Congreso (Art. 72) ejemplifican el equilibrio de contrapesos."
+      ]
+    },
+    {
+      "id": "la-constitucion-la-ley-suprema",
+      "titulo": "La Constitución: Ley Suprema, Municipio Libre y Reformas",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Por el principio de **supremacía constitucional** (**Artículo 133**), la Constitución de 1917 es la **Ley Suprema** de toda la Unión: ninguna ley federal, constitución local, reglamento o acto de autoridad puede contradecirla ni colocarse por encima de ella."
+        },
+        {
+          "tipo": "tabla",
+          "titulo": "Estructura de la Constitución Política de 1917",
+          "columnas": [
+            "Parte",
+            "Artículos",
+            "Contenido principal"
+          ],
+          "filas": [
+            [
+              "**Parte Dogmática**",
+              "Artículos **1 al 29**",
+              "Reconoce los **Derechos Humanos** y las garantías que protegen a las personas frente al Estado."
+            ],
+            [
+              "**Parte Orgánica**",
+              "Artículos **30 al 136**",
+              "Define nacionalidad, ciudadanía, forma de gobierno, **división de poderes**, orden municipal y supremacía constitucional."
+            ]
+          ]
+        },
+        {
+          "tipo": "comparacion",
+          "titulo": "Dos pilares de la Parte Orgánica en exámenes",
+          "items": [
+            {
+              "titulo": "🏘️ Municipio Libre (Art. 115)",
+              "descripcion": "Es la base de la división territorial y de la organización política y administrativa de los Estados. Lo gobierna un **Ayuntamiento** (presidente municipal, síndicos y regidores) electo por voto popular directo, sin autoridad intermedia con el gobernador.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "📜 Constitución Rígida y Reforma (Art. 135)",
+              "descripcion": "No puede reformarse como una ley ordinaria. Requiere la intervención del **Constituyente Permanente**: aprobación por las **dos terceras partes** de los legisladores presentes en el Congreso de la Unión y ratificación por la **mayoría de las legislaturas de los Estados** (y de la Ciudad de México).",
+              "tono": "definicion"
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "El **Art. 133** consagra la **supremacía constitucional**: toda norma o acto de autoridad debe sujetarse a la Constitución.",
+        "La **Parte Dogmática** (Art. 1-29) contiene derechos y garantías; la **Parte Orgánica** (Art. 30-136) organiza el Estado y sus poderes.",
+        "El **Municipio Libre** (Art. 115) es la base territorial de los Estados, y reformar la Constitución (Art. 135) exige **dos terceras partes del Congreso** más la **mayoría de las legislaturas estatales**."
+      ]
+    }
+  ]
+}

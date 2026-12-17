@@ -1,0 +1,1629 @@
+{
+  "meta": {
+    "materia": "Matemáticas",
+    "tema": "Propiedades de los Reales",
+    "descripcion": "Lote 1 (Secundaria): Aplicación práctica de propiedades en aritmética básica."
+  },
+  "preguntas": [
+    {
+      "id": 2001,
+      "pregunta": "¿Qué propiedad nos dice que $$ 8 + 5 $$ es igual a $$ 5 + 8 $$?",
+      "opciones": ["Asociativa", "Conmutativa", "Distributiva", "Clausura"],
+      "correcta": 1,
+      "niveles": ["secundaria"],
+      "tema": "Conmutatividad",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #33b5e5; border-radius:12px; background:rgba(51, 181, 229, 0.1); text-align:center;'><div style='color:#33b5e5; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Propiedad Conmutativa</div><div style='font-size:0.9em; margin-bottom:10px;'>'Conmutar' = Cambiar de lugar.</div><div style='font-family:monospace; font-size:1.2em;'>El orden de los sumandos no altera la suma.</div></div>"
+    },
+    {
+      "id": 2002,
+      "pregunta": "Si aplicas la propiedad Distributiva en $$ 3(x + 5) $$, ¿cuál es el resultado correcto?",
+      "opciones": ["$$ 3x + 5 $$", "$$ 3x + 15 $$", "$$ x + 15 $$", "$$ 3x + 8 $$"],
+      "correcta": 1,
+      "niveles": ["secundaria"],
+      "tema": "Distributiva",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #ff4757; border-radius:12px; background:rgba(255, 71, 87, 0.1); text-align:center;'><div style='color:#ff4757; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Multiplica a TODOS</div><div style='font-size:0.9em; margin-bottom:10px;'>El 3 multiplica a la x Y TAMBIÉN al 5.</div><div style='font-family:monospace; font-size:1.2em;'>3 · 5 = 15 <span style='opacity:0.7'>(No olvides este paso)</span></div></div>"
+    },
+    {
+      "id": 2003,
+      "pregunta": "¿Cuál de las siguientes sumas da como resultado $$ 0 $$ (Elemento Neutro)?",
+      "opciones": ["$$ 7 + 0 $$", "$$ 7 + 7 $$", "$$ 7 + (-7) $$", "$$ 7 \\cdot 0 $$"],
+      "correcta": 2,
+      "niveles": ["secundaria"],
+      "tema": "Inverso Aditivo",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #D980FA; border-radius:12px; background:rgba(217, 128, 250, 0.1); text-align:center;'><div style='color:#D980FA; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Inverso Aditivo (El Opuesto)</div><div style='font-size:0.9em;'>Para anular un número positivo, necesitas su negativo.</div><div style='font-family:monospace;'>Tienes 7, te quitan 7 = 0.</div></div>"
+    },
+    {
+      "id": 2004,
+      "pregunta": "Identifica la propiedad Asociativa:",
+      "opciones": ["$$ (2+3)+4 = 2+(3+4) $$", "$$ 2+3 = 3+2 $$", "$$ 2(3+4) = 6+8 $$", "$$ 5+0 = 5 $$"],
+      "correcta": 0,
+      "niveles": ["secundaria"],
+      "tema": "Asociatividad",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px dashed #ff9f43; border-radius:12px; background:rgba(255, 159, 67, 0.1); text-align:center;'><div style='color:#ff9f43; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Asociativa = Paréntesis</div><div style='font-size:0.9em;'>Fíjate que los números están en el mismo orden (2, 3, 4). Solo cambiamos a quién agrupamos primero.</div></div>"
+    },
+    {
+      "id": 2005,
+      "pregunta": "¿Qué número hace que la multiplicación no cambie? Ejemplo: $$ 9 \\cdot \\_\\_ = 9 $$",
+      "opciones": ["0", "1", "-1", "9"],
+      "correcta": 1,
+      "niveles": ["secundaria"],
+      "tema": "Neutro Multiplicativo",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #00e676; border-radius:12px; background:rgba(0, 230, 118, 0.1); text-align:center;'><div style='color:#00e676; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>El Uno (1)</div><div style='font-size:0.9em;'>El 1 es el elemento neutro de la multiplicación. Es como un espejo, refleja el mismo número.</div></div>"
+    },
+    {
+      "id": 2006,
+      "pregunta": "¿Es cierto que $$ 10 - 4 $$ es igual a $$ 4 - 10 $$?",
+      "opciones": ["Sí, por la propiedad Conmutativa", "No, la resta NO es conmutativa", "Sí, porque los números son iguales", "Depende del signo"],
+      "correcta": 1,
+      "niveles": ["secundaria"],
+      "tema": "Excepciones",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #e74c3c; border-radius:12px; background:rgba(231, 76, 60, 0.1); text-align:center;'><div style='color:#e74c3c; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>¡Cuidado!</div><div style='font-size:0.9em; margin-bottom:5px;'>La Conmutativa NO funciona en la resta.</div><div style='font-family:monospace;'>10 - 4 = 6 <br> 4 - 10 = -6</div><div style='font-size:0.9em;'>¡Son números diferentes!</div></div>"
+    },
+    {
+      "id": 2007,
+      "pregunta": "Para resolver $$ 4 \\cdot (5 \\cdot 2) $$, es más fácil multiplicar primero $$ 5 \\cdot 2 $$. ¿Qué propiedad nos deja hacer esto?",
+      "opciones": ["Distributiva", "Conmutativa", "Asociativa", "Clausura"],
+      "correcta": 2,
+      "niveles": ["secundaria"],
+      "tema": "Estrategia Mental",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #ff9f43; border-radius:12px; background:rgba(255, 159, 67, 0.1); text-align:center;'><div style='color:#ff9f43; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Asociativa a tu favor</div><div style='font-size:0.9em;'>La propiedad Asociativa te permite elegir qué pareja multiplicar primero para facilitar el cálculo mental (5x2=10 es fácil).</div></div>"
+    },
+    {
+      "id": 2008,
+      "pregunta": "¿Cuál es el recíproco (inverso multiplicativo) de $$ 2 $$?",
+      "opciones": ["$$ -2 $$", "$$ 0.2 $$", "$$ 1/2 $$", "$$ 1 $$"],
+      "correcta": 2,
+      "niveles": ["secundaria"],
+      "tema": "Inverso Multiplicativo",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #D980FA; border-radius:12px; background:rgba(217, 128, 250, 0.1); text-align:center;'><div style='color:#D980FA; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Voltea el número</div><div style='font-size:0.9em;'>El 2 es lo mismo que $$ 2/1 $$. Si lo volteas, te queda $$ 1/2 $$. Al multiplicarlos dan 1.</div></div>"
+    },
+    {
+      "id": 2009,
+      "pregunta": "Al simplificar $$ 5x + 3x $$ a $$ 8x $$, en realidad estás usando la propiedad:",
+      "opciones": ["Asociativa", "Distributiva (al revés)", "Conmutativa", "Neutro"],
+      "correcta": 1,
+      "niveles": ["secundaria"],
+      "tema": "Factorización Básica",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #ff4757; border-radius:12px; background:rgba(255, 71, 87, 0.1); text-align:center;'><div style='color:#ff4757; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Factorización</div><div style='font-size:0.9em;'>Es la Distributiva inversa: $$ x(5+3) = 8x $$. Sacas la $$x$$ que tienen en común.</div></div>"
+    },
+    {
+      "id": 2010,
+      "pregunta": "¿Qué pasa si multiplicas cualquier número por Cero?",
+      "opciones": ["Queda el mismo número", "Se vuelve negativo", "Da Cero", "Da Uno"],
+      "correcta": 2,
+      "niveles": ["secundaria"],
+      "tema": "Propiedad del Cero",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #a55eea; border-radius:12px; background:rgba(165, 94, 234, 0.1); text-align:center;'><div style='color:#a55eea; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Anulador</div><div style='font-size:0.9em;'>El cero es el 'agujero negro' de la multiplicación. Todo lo que toca lo convierte en nada (0).</div></div>"
+    },
+    {
+      "id": 2011,
+      "pregunta": "En la expresión $$ 4(2a + 3b) $$, el 4 debe multiplicar a:",
+      "opciones": ["Solo al 2a", "Solo al 3b", "Al 2a y al 3b", "Se suman primero a y b"],
+      "correcta": 2,
+      "niveles": ["secundaria"],
+      "tema": "Distributiva",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #ff4757; border-radius:12px; background:rgba(255, 71, 87, 0.1); text-align:center;'><div style='color:#ff4757; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Repartir a todos</div><div style='font-size:0.9em;'>El número de afuera es como un repartidor: tiene que entregar el paquete a CADA casa dentro del paréntesis.</div></div>"
+    },
+    {
+      "id": 2012,
+      "pregunta": "¿Qué propiedad se usa en este paso? <br> $$ 3 + 5 + 7 \\rightarrow 3 + 7 + 5 $$",
+      "opciones": ["Asociativa", "Conmutativa", "Distributiva", "Ninguna"],
+      "correcta": 1,
+      "niveles": ["secundaria"],
+      "tema": "Conmutatividad",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #33b5e5; border-radius:12px; background:rgba(51, 181, 229, 0.1); text-align:center;'><div style='color:#33b5e5; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Cambio de Lugar</div><div style='font-size:0.9em;'>Observa que el 5 y el 7 intercambiaron sus asientos. Eso es conmutar.</div></div>"
+    },
+    {
+      "id": 2013,
+      "pregunta": "Calcula: $$ -1(x - 4) $$",
+      "opciones": ["$$ -x - 4 $$", "$$ -x + 4 $$", "$$ x - 4 $$", "$$ -x - 1 $$"],
+      "correcta": 1,
+      "niveles": ["secundaria"],
+      "tema": "Distributiva Signos",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #e74c3c; border-radius:12px; background:rgba(231, 76, 60, 0.1); text-align:center;'><div style='color:#e74c3c; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Cuidado con el Signo</div><div style='font-size:0.9em; margin-bottom:5px;'>El -1 multiplica a TODO lo de adentro.</div><div style='font-family:monospace;'>(-1) · (-4) = +4</div><div style='font-size:0.9em;'>Menos por menos da más.</div></div>"
+    },
+    {
+      "id": 2014,
+      "pregunta": "¿Cuál es el Neutro Aditivo (de la suma)?",
+      "opciones": ["1", "0", "-1", "10"],
+      "correcta": 1,
+      "niveles": ["secundaria"],
+      "tema": "Neutro Aditivo",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #00e676; border-radius:12px; background:rgba(0, 230, 118, 0.1); text-align:center;'><div style='color:#00e676; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>El Cero</div><div style='font-size:0.9em;'>Si sumas cero, te quedas igual. Es el elemento que no afecta la suma.</div></div>"
+    },
+    {
+      "id": 2015,
+      "pregunta": "Si tienes $$ 1/3 $$ de pastel, ¿por cuánto debes multiplicar para tener 1 pastel entero?",
+      "opciones": ["Por 3", "Por 1/3", "Por 0", "Por -3"],
+      "correcta": 0,
+      "niveles": ["secundaria"],
+      "tema": "Inverso Multiplicativo",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #D980FA; border-radius:12px; background:rgba(217, 128, 250, 0.1); text-align:center;'><div style='color:#D980FA; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Inverso Visual</div><div style='font-size:0.9em;'>Si tienes la tercera parte (1/3), necesitas 3 de esos pedazos para completar el entero (1).</div><div style='font-family:monospace;'>3 · (1/3) = 1</div></div>"
+    },
+    {
+      "id": 2016,
+      "pregunta": "¿Es válida la propiedad: $$ (8 \\div 4) = (4 \\div 8) $$?",
+      "opciones": ["Sí", "No"],
+      "correcta": 1,
+      "niveles": ["secundaria"],
+      "tema": "Excepciones",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #e74c3c; border-radius:12px; background:rgba(231, 76, 60, 0.1); text-align:center;'><div style='color:#e74c3c; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>No Conmutativa</div><div style='font-family:monospace;'>8 ÷ 4 = 2 <br> 4 ÷ 8 = 0.5</div><div style='font-size:0.9em;'>La división NO permite cambiar el orden.</div></div>"
+    },
+    {
+      "id": 2017,
+      "pregunta": "¿Qué propiedad usas para comprobar que $$ 5 \\times 6 $$ es lo mismo que $$ 6 \\times 5 $$?",
+      "opciones": ["Conmutativa", "Asociativa", "Distributiva", "Identidad"],
+      "correcta": 0,
+      "niveles": ["secundaria"],
+      "tema": "Tablas de Multiplicar",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #33b5e5; border-radius:12px; background:rgba(51, 181, 229, 0.1); text-align:center;'><div style='color:#33b5e5; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Ahorra Memoria</div><div style='font-size:0.9em;'>Gracias a la Conmutativa, solo tienes que memorizar la mitad de las tablas de multiplicar.</div></div>"
+    },
+    {
+      "id": 2018,
+      "pregunta": "Completa la frase: La propiedad ________ nos permite agrupar sumas de formas diferentes.",
+      "opciones": ["Conmutativa", "Distributiva", "Asociativa", "Clausura"],
+      "correcta": 2,
+      "niveles": ["secundaria"],
+      "tema": "Definición Básica",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #ff9f43; border-radius:12px; background:rgba(255, 159, 67, 0.1); text-align:center;'><div style='color:#ff9f43; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Asociativa</div><div style='font-size:0.9em;'>La palabra clave es 'Agrupar' o 'Asociar' (usando paréntesis).</div></div>"
+    },
+    {
+      "id": 2019,
+      "pregunta": "Si sumas dos números enteros (ej. $$ 5 + 8 $$), el resultado siempre es otro número entero. Esto se llama:",
+      "opciones": ["Propiedad de Cerradura", "Propiedad Inversa", "Propiedad Neutra", "Propiedad Distributiva"],
+      "correcta": 0,
+      "niveles": ["secundaria"],
+      "tema": "Cerradura",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #a55eea; border-radius:12px; background:rgba(165, 94, 234, 0.1); text-align:center;'><div style='color:#a55eea; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Cerradura</div><div style='font-size:0.9em;'>Significa que el conjunto está 'cerrado'. No te puedes escapar de él sumando números del mismo tipo.</div></div>"
+    },
+    {
+      "id": 2020,
+      "pregunta": "¿Qué expresión muestra correctamente la propiedad Distributiva?",
+      "opciones": ["$$ 2(3+4) = 2\\cdot3 + 2\\cdot4 $$", "$$ 2(3+4) = 2\\cdot7 $$", "$$ 2(3+4) = 3(2+4) $$", "$$ 2+(3+4) = (2+3)+4 $$"],
+      "correcta": 0,
+      "niveles": ["secundaria"],
+      "tema": "Identificación Visual",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #ff4757; border-radius:12px; background:rgba(255, 71, 87, 0.1); text-align:center;'><div style='color:#ff4757; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Distributiva</div><div style='font-size:0.9em;'>Es la única opción donde el número de afuera (2) se multiplica por los dos de adentro por separado.</div></div>"
+    },
+    {
+      "id": 2021,
+      "pregunta": "¿Cuál es el error en esta operación? $$ 3(x + 2) = 3x + 2 $$",
+      "opciones": ["No hay error", "Faltó multiplicar el 3 por el 2", "La x no se puede multiplicar", "Debe ser suma, no multiplicación"],
+      "correcta": 1,
+      "niveles": ["secundaria"],
+      "tema": "Error Distributiva",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #ff4757; border-radius:12px; background:rgba(255, 71, 87, 0.1); text-align:center;'><div style='color:#ff4757; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Error Clásico</div><div style='font-size:0.9em;'>El 3 debe multiplicar a TODO lo de adentro.</div><div style='font-family:monospace;'>Correcto: 3x + 6</div></div>"
+    },
+    {
+      "id": 2022,
+      "pregunta": "¿Qué propiedad te permite cambiar $$ (4 \\times 25) \\times 7 $$ a $$ 100 \\times 7 $$ mentalmente?",
+      "opciones": ["Asociativa", "Distributiva", "Inverso", "Cerradura"],
+      "correcta": 0,
+      "niveles": ["secundaria"],
+      "tema": "Cálculo Mental",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px dashed #ff9f43; border-radius:12px; background:rgba(255, 159, 67, 0.1); text-align:center;'><div style='color:#ff9f43; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Agrupar para ganar</div><div style='font-size:0.9em;'>Usas la Asociativa para resolver primero la pareja fácil (4x25) y simplificar tu vida.</div></div>"
+    },
+    {
+      "id": 2023,
+      "pregunta": "Si $$ a + b = b + a $$, ¿funciona también para la resta ($$ a - b = b - a $$)?",
+      "opciones": ["Sí, siempre", "No, nunca da lo mismo (salvo si son iguales)", "Sí, si son positivos", "Depende del día"],
+      "correcta": 1,
+      "niveles": ["secundaria"],
+      "tema": "Excepciones",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #e74c3c; border-radius:12px; background:rgba(231, 76, 60, 0.1); text-align:center;'><div style='color:#e74c3c; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>La Resta es Rebelde</div><div style='font-family:monospace;'>10 - 2 = 8 <br> 2 - 10 = -8</div><div style='font-size:0.9em;'>El signo cambia, así que NO es conmutativa.</div></div>"
+    },
+    {
+      "id": 2024,
+      "pregunta": "¿Cuál es el inverso aditivo de $$ -15 $$?",
+      "opciones": ["$$ -15 $$", "$$ 0 $$", "$$ 15 $$", "$$ 1/15 $$"],
+      "correcta": 2,
+      "niveles": ["secundaria"],
+      "tema": "Inverso Aditivo",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #D980FA; border-radius:12px; background:rgba(217, 128, 250, 0.1); text-align:center;'><div style='color:#D980FA; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>El Opuesto</div><div style='font-size:0.9em;'>Si debes 15 (-15), necesitas ganar 15 (+15) para quedar en ceros.</div></div>"
+    },
+    {
+      "id": 2025,
+      "pregunta": "Identifica la propiedad: $$ 1 \\cdot x = x $$",
+      "opciones": ["Neutro Aditivo", "Neutro Multiplicativo", "Inverso", "Distributiva"],
+      "correcta": 1,
+      "niveles": ["secundaria"],
+      "tema": "Identidad",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #00e676; border-radius:12px; background:rgba(0, 230, 118, 0.1); text-align:center;'><div style='color:#00e676; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>El Espejo (1)</div><div style='font-size:0.9em;'>El Uno es el neutro de la multiplicación porque 'refleja' el valor de X sin cambiarlo.</div></div>"
+    },
+    {
+      "id": 2026,
+      "pregunta": "Al simplificar $$ 4x + 4y $$ como $$ 4(x + y) $$, ¿qué hiciste?",
+      "opciones": ["Factorizar (Distributiva inversa)", "Sumar términos", "Asociar", "Conmutar"],
+      "correcta": 0,
+      "niveles": ["secundaria"],
+      "tema": "Factorización",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #ff4757; border-radius:12px; background:rgba(255, 71, 87, 0.1); text-align:center;'><div style='color:#ff4757; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Factor Común</div><div style='font-size:0.9em;'>Sacaste el 4 que se repetía. Es la Propiedad Distributiva usada al revés.</div></div>"
+    },
+    {
+      "id": 2027,
+      "pregunta": "¿Qué ejemplo representa mejor la propiedad Conmutativa en la vida real?",
+      "opciones": ["Ponerse calcetín izquierdo y luego derecho", "Ponerse calcetín y luego zapato", "Hacer un sándwich", "Abrir la puerta y salir"],
+      "correcta": 0,
+      "niveles": ["secundaria"],
+      "tema": "Analogía",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #33b5e5; border-radius:12px; background:rgba(51, 181, 229, 0.1); text-align:center;'><div style='color:#33b5e5; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>El orden no importa</div><div style='font-size:0.9em;'>Da igual qué calcetín te pongas primero, el resultado final es el mismo. (Zapato y calcetín NO son conmutativos).</div></div>"
+    },
+    {
+      "id": 2028,
+      "pregunta": "¿Por qué $$ 0 $$ no tiene inverso multiplicativo?",
+      "opciones": ["Porque es par", "Porque no se puede dividir entre cero", "Porque es neutro", "Sí tiene, es 0"],
+      "correcta": 1,
+      "niveles": ["secundaria"],
+      "tema": "Excepciones",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #e74c3c; border-radius:12px; background:rgba(231, 76, 60, 0.1); text-align:center;'><div style='color:#e74c3c; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Error Matemático</div><div style='font-size:0.9em;'>No existe ningún número que multiplicado por 0 te de 1. Dividir entre cero está prohibido.</div></div>"
+    },
+    {
+      "id": 2029,
+      "pregunta": "¿Qué pasa si aplicas la Distributiva en $$ -2(3 - x) $$?",
+      "opciones": ["$$ -6 - x $$", "$$ -6 + 2x $$", "$$ -6 - 2x $$", "$$ 6 + 2x $$"],
+      "correcta": 1,
+      "niveles": ["secundaria"],
+      "tema": "Distributiva Compleja",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #ff4757; border-radius:12px; background:rgba(255, 71, 87, 0.1); text-align:center;'><div style='color:#ff4757; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Doble Signo</div><div style='font-family:monospace;'>(-2)·3 = -6 <br> (-2)·(-x) = +2x</div><div style='font-size:0.9em;'>Menos por menos es más.</div></div>"
+    },
+    {
+      "id": 2030,
+      "pregunta": "Completa: $$ 5 + \\_\\_ = 0 $$",
+      "opciones": ["0", "1", "-5", "5"],
+      "correcta": 2,
+      "niveles": ["secundaria"],
+      "tema": "Inverso Aditivo",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #D980FA; border-radius:12px; background:rgba(217, 128, 250, 0.1); text-align:center;'><div style='color:#D980FA; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Anular</div><div style='font-size:0.9em;'>Para llegar al cero, necesitas restar exactamente lo mismo que tienes.</div></div>"
+    },
+    {
+      "id": 2031,
+      "pregunta": "¿Es $$ (8-2) $$ un número natural? ¿Qué propiedad lo confirma?",
+      "opciones": ["Sí, Clausura", "No es natural", "Sí, Asociativa", "Sí, Distributiva"],
+      "correcta": 0,
+      "niveles": ["secundaria"],
+      "tema": "Cerradura",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #a55eea; border-radius:12px; background:rgba(165, 94, 234, 0.1); text-align:center;'><div style='color:#a55eea; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Dentro del Conjunto</div><div style='font-size:0.9em;'>6 es un número natural. La operación se mantuvo 'dentro' del universo de los naturales.</div></div>"
+    },
+    {
+      "id": 2032,
+      "pregunta": "¿Qué propiedad justifica: $$ 3x + 2y = 2y + 3x $$?",
+      "opciones": ["Asociativa", "Distributiva", "Conmutativa", "Identidad"],
+      "correcta": 2,
+      "niveles": ["secundaria"],
+      "tema": "Conmutativa Álgebra",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #33b5e5; border-radius:12px; background:rgba(51, 181, 229, 0.1); text-align:center;'><div style='color:#33b5e5; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Mover términos</div><div style='font-size:0.9em;'>Aunque sean letras, representan números. Puedes cambiar el orden de la suma libremente.</div></div>"
+    },
+    {
+      "id": 2033,
+      "pregunta": "¿Cuál es el recíproco de $$ 1/4 $$?",
+      "opciones": ["4", "-4", "0.25", "1"],
+      "correcta": 0,
+      "niveles": ["secundaria"],
+      "tema": "Inverso Multiplicativo",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #D980FA; border-radius:12px; background:rgba(217, 128, 250, 0.1); text-align:center;'><div style='color:#D980FA; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Invertir</div><div style='font-size:0.9em;'>Si tienes 'un cuarto', su inverso es 'cuatro enteros'. $$ (1/4) \\cdot 4 = 1 $$</div></div>"
+    },
+    {
+      "id": 2034,
+      "pregunta": "Identifica la Asociativa de la Suma:",
+      "opciones": ["$$ (a+b)+c = a+(b+c) $$", "$$ a+b = b+a $$", "$$ a(b+c) = ab+ac $$", "$$ a+0=a $$"],
+      "correcta": 0,
+      "niveles": ["secundaria"],
+      "tema": "Asociatividad",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px dashed #ff9f43; border-radius:12px; background:rgba(255, 159, 67, 0.1); text-align:center;'><div style='color:#ff9f43; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Mover Paréntesis</div><div style='font-size:0.9em;'>La única opción que mueve los paréntesis sin cambiar el orden de las letras.</div></div>"
+    },
+    {
+      "id": 2035,
+      "pregunta": "Si $$ x \\cdot y = 0 $$, ¿qué podemos asegurar?",
+      "opciones": ["Que x es 0, o y es 0 (o ambos)", "Que x es 1", "Que y es negativo", "Que x es inverso de y"],
+      "correcta": 0,
+      "niveles": ["secundaria"],
+      "tema": "Propiedad Cero",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #a55eea; border-radius:12px; background:rgba(165, 94, 234, 0.1); text-align:center;'><div style='color:#a55eea; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Factor Cero</div><div style='font-size:0.9em;'>La única forma de multiplicar dos cosas y obtener nada, es que alguna de ellas sea nada (Cero).</div></div>"
+    },
+    {
+      "id": 2036,
+      "pregunta": "¿Qué propiedad falla aquí? $$ 2 \\cdot (3 \\cdot 4) \\rightarrow (2 \\cdot 3) \\cdot 4 $$",
+      "opciones": ["Ninguna, es correcta (Asociativa)", "Falla la Conmutativa", "Falla la Distributiva", "Está mal operado"],
+      "correcta": 0,
+      "niveles": ["secundaria"],
+      "tema": "Asociatividad",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px dashed #00e676; border-radius:12px; background:rgba(0, 230, 118, 0.1); text-align:center;'><div style='color:#00e676; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Correcto</div><div style='font-size:0.9em;'>Es un uso perfecto de la propiedad Asociativa. Reagrupaste los factores.</div></div>"
+    },
+    {
+      "id": 2037,
+      "pregunta": "¿Cuál es el resultado de $$ 6(x - 2) + 12 $$ aplicando distributiva y simplificando?",
+      "opciones": ["$$ 6x $$", "$$ 6x + 24 $$", "$$ 6x - 12 $$", "$$ x $$"],
+      "correcta": 0,
+      "niveles": ["secundaria"],
+      "tema": "Simplificación",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #ff4757; border-radius:12px; background:rgba(255, 71, 87, 0.1); text-align:center;'><div style='color:#ff4757; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Paso a paso</div><div style='font-family:monospace;'>1. Distribuir: 6x - 12 <br> 2. Sumar el 12: 6x - 12 + 12 <br> 3. Resultado: 6x</div></div>"
+    },
+    {
+      "id": 2038,
+      "pregunta": "¿El número 1 tiene inverso aditivo?",
+      "opciones": ["Sí, es -1", "No tiene", "Sí, es 1", "Sí, es 0"],
+      "correcta": 0,
+      "niveles": ["secundaria"],
+      "tema": "Inverso Aditivo",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #D980FA; border-radius:12px; background:rgba(217, 128, 250, 0.1); text-align:center;'><div style='color:#D980FA; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Sí existe</div><div style='font-size:0.9em;'>Todo número real tiene su opuesto. El opuesto de 1 es -1.</div></div>"
+    },
+    {
+      "id": 2039,
+      "pregunta": "Si $$ a $$ es un número real, entonces $$ a + 0 = a $$. Esto se conoce como:",
+      "opciones": ["Existencia del Neutro Aditivo", "Existencia del Inverso", "Conmutativa", "Clausura"],
+      "correcta": 0,
+      "niveles": ["secundaria"],
+      "tema": "Definición Neutro",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #00e676; border-radius:12px; background:rgba(0, 230, 118, 0.1); text-align:center;'><div style='color:#00e676; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Neutro</div><div style='font-size:0.9em;'>Es la definición formal de que el cero no altera la suma.</div></div>"
+    },
+    {
+      "id": 2040,
+      "pregunta": "¿Qué propiedad falla aquí? $$ (10 \\div 2) \\div 5 \\neq 10 \\div (2 \\div 5) $$",
+      "opciones": ["Asociativa", "Conmutativa", "Distributiva", "Ninguna"],
+      "correcta": 0,
+      "niveles": ["secundaria"],
+      "tema": "Excepciones",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #e74c3c; border-radius:12px; background:rgba(231, 76, 60, 0.1); text-align:center;'><div style='color:#e74c3c; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>No Asociativa</div><div style='font-size:0.9em;'>La división NO permite reagrupar. <br> (5) ÷ 5 = 1 <br> 10 ÷ (0.4) = 25 <br> ¡Dan diferente!</div></div>"
+    },
+    {
+      "id": 2041,
+      "pregunta": "Para calcular mentalmente $$ 7 \\times 99 $$, puedes hacer $$ 7(100 - 1) $$. ¿Qué propiedad estás usando?",
+      "opciones": ["Distributiva", "Asociativa", "Conmutativa", "Clausura"],
+      "correcta": 0,
+      "niveles": ["secundaria"],
+      "tema": "Cálculo Mental",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #ff4757; border-radius:12px; background:rgba(255, 71, 87, 0.1); text-align:center;'><div style='color:#ff4757; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Truco Matemático</div><div style='font-size:0.9em;'>Estás distribuyendo el 7: <br> $$ 7(100) - 7(1) = 700 - 7 = 693 $$. <br> ¡Es la Distributiva en acción!</div></div>"
+    },
+    {
+      "id": 2042,
+      "pregunta": "Si calculas el área de dos rectángulos pegados $$ 5(2 + 4) $$, es lo mismo que sumar sus áreas individuales $$ 5(2) + 5(4) $$. Esto demuestra la:",
+      "opciones": ["Propiedad Distributiva", "Propiedad Conmutativa", "Propiedad Asociativa", "Propiedad Inversa"],
+      "correcta": 0,
+      "niveles": ["secundaria"],
+      "tema": "Geometría",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #ff4757; border-radius:12px; background:rgba(255, 71, 87, 0.1); text-align:center;'><div style='color:#ff4757; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Áreas</div><div style='font-size:0.9em;'>La propiedad distributiva se puede ver geométricamente como el área total de rectángulos unidos.</div></div>"
+    },
+    {
+      "id": 2043,
+      "pregunta": "¿Qué expresión es igual a $$ -(x + 5) $$?",
+      "opciones": ["$$ -x - 5 $$", "$$ -x + 5 $$", "$$ x - 5 $$", "$$ -5x $$"],
+      "correcta": 0,
+      "niveles": ["secundaria"],
+      "tema": "Signos",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #e74c3c; border-radius:12px; background:rgba(231, 76, 60, 0.1); text-align:center;'><div style='color:#e74c3c; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Reparte el negativo</div><div style='font-size:0.9em;'>El signo menos cambia el signo de TODOS los de adentro. El +5 se vuelve -5.</div></div>"
+    },
+    {
+      "id": 2044,
+      "pregunta": "Identifica la propiedad: $$ 8 + (-8) = 0 $$",
+      "opciones": ["Inverso Aditivo", "Inverso Multiplicativo", "Neutro", "Clausura"],
+      "correcta": 0,
+      "niveles": ["secundaria"],
+      "tema": "Inverso Aditivo",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #D980FA; border-radius:12px; background:rgba(217, 128, 250, 0.1); text-align:center;'><div style='color:#D980FA; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Suma Cero</div><div style='font-size:0.9em;'>Sumar un número con su opuesto siempre resulta en el Neutro (Cero).</div></div>"
+    },
+    {
+      "id": 2045,
+      "pregunta": "¿Cuál operación NO cumple la propiedad Conmutativa?",
+      "opciones": ["$$ 5 - 3 $$", "$$ 5 + 3 $$", "$$ 5 \\times 3 $$", "$$ -5 + (-3) $$"],
+      "correcta": 0,
+      "niveles": ["secundaria"],
+      "tema": "Excepciones",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #e74c3c; border-radius:12px; background:rgba(231, 76, 60, 0.1); text-align:center;'><div style='color:#e74c3c; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>La Resta</div><div style='font-family:monospace;'>5 - 3 = 2 <br> 3 - 5 = -2</div><div style='font-size:0.9em;'>Son diferentes. La resta NO es conmutativa.</div></div>"
+    },
+    {
+      "id": 2046,
+      "pregunta": "Al simplificar $$ 2x + 5y + 3x $$ a $$ 5x + 5y $$, ¿qué propiedad usaste primero para juntar las x?",
+      "opciones": ["Conmutativa", "Distributiva", "Identidad", "Inversa"],
+      "correcta": 0,
+      "niveles": ["secundaria"],
+      "tema": "Álgebra Básica",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #33b5e5; border-radius:12px; background:rgba(51, 181, 229, 0.1); text-align:center;'><div style='color:#33b5e5; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Reordenar</div><div style='font-size:0.9em;'>Primero tuviste que mover el $$3x$$ junto al $$2x$$ (Conmutativa) para poder sumarlos.</div></div>"
+    },
+    {
+      "id": 2047,
+      "pregunta": "¿Qué número multiplicado por $$ 5 $$ da $$ 1 $$?",
+      "opciones": ["$$ 1/5 $$", "$$ -5 $$", "$$ 0 $$", "$$ 1 $$"],
+      "correcta": 0,
+      "niveles": ["secundaria"],
+      "tema": "Inverso Multiplicativo",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #D980FA; border-radius:12px; background:rgba(217, 128, 250, 0.1); text-align:center;'><div style='color:#D980FA; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Recíproco</div><div style='font-size:0.9em;'>Solo $$ 1/5 $$ logra convertir al 5 en un 1.</div></div>"
+    },
+    {
+      "id": 2048,
+      "pregunta": "¿Es válida la propiedad Asociativa en la resta: $$ (10 - 5) - 2 = 10 - (5 - 2) $$?",
+      "opciones": ["No, da resultados distintos", "Sí, siempre funciona", "Solo con números pares", "Sí, es igual que la suma"],
+      "correcta": 0,
+      "niveles": ["secundaria"],
+      "tema": "Excepciones",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #e74c3c; border-radius:12px; background:rgba(231, 76, 60, 0.1); text-align:center;'><div style='color:#e74c3c; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Prueba</div><div style='font-family:monospace;'>(5) - 2 = 3 <br> 10 - (3) = 7</div><div style='font-size:0.9em;'>¡3 no es igual a 7! La resta NO es asociativa.</div></div>"
+    },
+    {
+      "id": 2049,
+      "pregunta": "Si $$ a $$ es un número real cualquiera, ¿cuánto es $$ 0 \\div a $$ (si $$ a $$ no es cero)?",
+      "opciones": ["0", "a", "Indefinido", "1"],
+      "correcta": 0,
+      "niveles": ["secundaria"],
+      "tema": "Cero",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #a55eea; border-radius:12px; background:rgba(165, 94, 234, 0.1); text-align:center;'><div style='color:#a55eea; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Cero entre algo</div><div style='font-size:0.9em;'>Si repartes 'nada' entre 5 amigos, a cada uno le toca 'nada'.</div></div>"
+    },
+    {
+      "id": 2050,
+      "pregunta": "¿Qué propiedad justifica que $$ 1x $$ es simplemente $$ x $$?",
+      "opciones": ["Neutro Multiplicativo", "Neutro Aditivo", "Inverso", "Asociativa"],
+      "correcta": 0,
+      "niveles": ["secundaria"],
+      "tema": "Neutros",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #00e676; border-radius:12px; background:rgba(0, 230, 118, 0.1); text-align:center;'><div style='color:#00e676; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>El 1 invisible</div><div style='font-size:0.9em;'>En álgebra, el 1 que multiplica no se escribe porque es el Elemento Neutro.</div></div>"
+    },
+    {
+      "id": 2051,
+      "pregunta": "Completa la igualdad de la propiedad Distributiva: $$ a(b + c) = \\_\\_\\_ $$",
+      "opciones": ["$$ ab + ac $$", "$$ ab + c $$", "$$ a + bc $$", "$$ ab \\cdot ac $$"],
+      "correcta": 0,
+      "niveles": ["secundaria"],
+      "tema": "Fórmula Básica",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #ff4757; border-radius:12px; background:rgba(255, 71, 87, 0.1); text-align:center;'><div style='color:#ff4757; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Fórmula Clave</div><div style='font-size:0.9em;'>El factor 'a' se reparte a ambos términos de la suma.</div></div>"
+    },
+    {
+      "id": 2052,
+      "pregunta": "¿Cuál es el opuesto de $$ -7 $$?",
+      "opciones": ["7", "-7", "1/7", "0"],
+      "correcta": 0,
+      "niveles": ["secundaria"],
+      "tema": "Inverso Aditivo",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #D980FA; border-radius:12px; background:rgba(217, 128, 250, 0.1); text-align:center;'><div style='color:#D980FA; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Doble Negativo</div><div style='font-size:0.9em;'>El opuesto de un negativo es positivo. $$ -(-7) = 7 $$.</div></div>"
+    },
+    {
+      "id": 2053,
+      "pregunta": "Si en el supermercado cambias el orden de los productos en la caja, el precio total es el mismo. ¿Qué propiedad es?",
+      "opciones": ["Conmutativa", "Asociativa", "Distributiva", "Identidad"],
+      "correcta": 0,
+      "niveles": ["secundaria"],
+      "tema": "Vida Real",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #33b5e5; border-radius:12px; background:rgba(51, 181, 229, 0.1); text-align:center;'><div style='color:#33b5e5; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Orden de Suma</div><div style='font-size:0.9em;'>El orden de los sumandos (precios) no altera la suma total.</div></div>"
+    },
+    {
+      "id": 2054,
+      "pregunta": "¿Qué número multiplicado por cualquier otro siempre da $$ 0 $$?",
+      "opciones": ["0", "1", "-1", "10"],
+      "correcta": 0,
+      "niveles": ["secundaria"],
+      "tema": "Propiedad Cero",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #a55eea; border-radius:12px; background:rgba(165, 94, 234, 0.1); text-align:center;'><div style='color:#a55eea; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Absorbente</div><div style='font-size:0.9em;'>El cero absorbe cualquier valor en la multiplicación.</div></div>"
+    },
+    {
+      "id": 2055,
+      "pregunta": "¿Cuál es el resultado de $$ (2+3)^2 $$?",
+      "opciones": ["25", "13", "10", "6"],
+      "correcta": 0,
+      "niveles": ["secundaria"],
+      "tema": "Jerarquía vs Distributiva",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #e74c3c; border-radius:12px; background:rgba(231, 76, 60, 0.1); text-align:center;'><div style='color:#e74c3c; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>¡Cuidado!</div><div style='font-size:0.9em;'>La potencia NO se distribuye en la suma. <br> Correcto: $$ (5)^2 = 25 $$ <br> Incorrecto: $$ 2^2 + 3^2 = 13 $$</div></div>"
+    },
+    {
+      "id": 2056,
+      "pregunta": "Identifica la propiedad: $$ 2 \\cdot (3 \\cdot 5) = (2 \\cdot 3) \\cdot 5 $$",
+      "opciones": ["Asociativa", "Conmutativa", "Distributiva", "Clausura"],
+      "correcta": 0,
+      "niveles": ["secundaria"],
+      "tema": "Asociatividad",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px dashed #ff9f43; border-radius:12px; background:rgba(255, 159, 67, 0.1); text-align:center;'><div style='color:#ff9f43; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Agrupación</div><div style='font-size:0.9em;'>Solo cambiaron los paréntesis de lugar. El orden 2, 3, 5 sigue igual.</div></div>"
+    },
+    {
+      "id": 2057,
+      "pregunta": "¿Qué número es su propio inverso multiplicativo (recíproco)?",
+      "opciones": ["1", "0", "2", "5"],
+      "correcta": 0,
+      "niveles": ["secundaria"],
+      "tema": "Curiosidad",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #D980FA; border-radius:12px; background:rgba(217, 128, 250, 0.1); text-align:center;'><div style='color:#D980FA; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>El Uno</div><div style='font-size:0.9em;'>El recíproco de 1 es $$ 1/1 $$, que sigue siendo 1. (También funciona con -1).</div></div>"
+    },
+    {
+      "id": 2058,
+      "pregunta": "Si $$ a(b+c) = ab + ac $$, ¿qué operación conecta $$ a $$ con el paréntesis?",
+      "opciones": ["Multiplicación", "Suma", "División", "Resta"],
+      "correcta": 0,
+      "niveles": ["secundaria"],
+      "tema": "Notación",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #ff4757; border-radius:12px; background:rgba(255, 71, 87, 0.1); text-align:center;'><div style='color:#ff4757; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Multiplicación Implícita</div><div style='font-size:0.9em;'>Cuando un número toca un paréntesis, significa multiplicación.</div></div>"
+    },
+    {
+      "id": 2059,
+      "pregunta": "¿Cuál de estas NO es una propiedad de los números reales?",
+      "opciones": ["Propiedad Impaciente", "Propiedad Conmutativa", "Propiedad Asociativa", "Propiedad Distributiva"],
+      "correcta": 0,
+      "niveles": ["secundaria"],
+      "tema": "Repaso",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #a55eea; border-radius:12px; background:rgba(165, 94, 234, 0.1); text-align:center;'><div style='color:#a55eea; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Falso</div><div style='font-size:0.9em;'>La 'Propiedad Impaciente' no existe en matemáticas (aunque muchos estudiantes la tienen).</div></div>"
+    },
+    {
+      "id": 2060,
+      "pregunta": "En la expresión $$ 3 + 4 \\cdot 5 $$, ¿podemos sumar $$ 3+4 $$ primero usando la propiedad asociativa?",
+      "opciones": ["No, la jerarquía gana", "Sí, siempre se puede", "Sí, si son positivos", "No, porque no hay paréntesis"],
+      "correcta": 0,
+      "niveles": ["secundaria"],
+      "tema": "Jerarquía vs Axiomas",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #e74c3c; border-radius:12px; background:rgba(231, 76, 60, 0.1); text-align:center;'><div style='color:#e74c3c; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Jerarquía Manda</div><div style='font-size:0.9em;'>La Asociativa solo sirve si todo es suma o todo es multiplicación. Aquí hay mezcla, así que Jerarquía (PEMDAS) tiene prioridad.</div></div>"
+    },
+    {
+      "id": 2061,
+      "pregunta": "Al resolver la ecuación $$ 3x + 5 = 11 $$, el primer paso es sumar $$ -5 $$ a ambos lados. ¿Qué axioma justifica esto?",
+      "opciones": ["Inverso Aditivo", "Inverso Multiplicativo", "Neutro", "Asociativa"],
+      "correcta": 0,
+      "niveles": ["prepa"],
+      "tema": "Justificación de Despeje",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #D980FA; border-radius:12px; background:rgba(217, 128, 250, 0.1); text-align:center;'><div style='color:#D980FA; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Propiedad de la Igualdad</div><div style='font-size:0.9em;'>No 'pasa restando' mágicamente. Agregas el inverso aditivo (-5) a ambos lados para cancelar el +5.</div></div>"
+    },
+    {
+      "id": 2062,
+      "pregunta": "¿Qué propiedad falla si afirmamos que $$ (x+y)^2 = x^2 + y^2 $$?",
+      "opciones": ["Distributiva", "Conmutativa", "Asociativa", "Clausura"],
+      "correcta": 0,
+      "niveles": ["prepa"],
+      "tema": "Error Algebraico",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #e74c3c; border-radius:12px; background:rgba(231, 76, 60, 0.1); text-align:center;'><div style='color:#e74c3c; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>El Binomio Asesino</div><div style='font-size:0.9em;'>La potencia NO se distribuye con la suma. <br> Correcto: $$ (x+y)(x+y) = x^2 + 2xy + y^2 $$</div></div>"
+    },
+    {
+      "id": 2063,
+      "pregunta": "Si $$ a < b $$ y $$ c < 0 $$ (negativo), al multiplicar ambos lados por $$ c $$, ¿qué ocurre?",
+      "opciones": ["$$ ac < bc $$", "$$ ac > bc $$", "$$ ac = bc $$", "No se puede saber"],
+      "correcta": 1,
+      "niveles": ["prepa"],
+      "tema": "Axiomas de Orden",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #ff4757; border-radius:12px; background:rgba(255, 71, 87, 0.1); text-align:center;'><div style='color:#ff4757; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Inversión de Desigualdad</div><div style='font-size:0.9em;'>Multiplicar por un negativo voltea el sentido de la desigualdad. El 'menor que' se vuelve 'mayor que'.</div></div>"
+    },
+    {
+      "id": 2064,
+      "pregunta": "Identifica el axioma: $$ \\forall x \\in \\mathbb{R}, x + (-x) = 0 $$",
+      "opciones": ["Existencia de Inverso Aditivo", "Existencia de Neutro", "Conmutativa", "Cerradura"],
+      "correcta": 0,
+      "niveles": ["prepa"],
+      "tema": "Notación Formal",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #D980FA; border-radius:12px; background:rgba(217, 128, 250, 0.1); text-align:center;'><div style='color:#D980FA; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Lectura Matemática</div><div style='font-size:0.9em;'>Se lee: 'Para todo número real x, existe su negativo tal que al sumarlos da cero'.</div></div>"
+    },
+    {
+      "id": 2065,
+      "pregunta": "¿Qué propiedad justifica que $$ 3x + 4y + 5x $$ sea igual a $$ 8x + 4y $$?",
+      "opciones": ["Conmutativa y Distributiva", "Solo Asociativa", "Solo Clausura", "Propiedad del Cero"],
+      "correcta": 0,
+      "niveles": ["prepa"],
+      "tema": "Simplificación Algebraica",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #33b5e5; border-radius:12px; background:rgba(51, 181, 229, 0.1); text-align:center;'><div style='color:#33b5e5; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Doble Jugada</div><div style='font-size:0.9em;'>1. Conmutas para juntar (3x + 5x). <br> 2. Distribuyes (factorizas x) para sumar (3+5)x.</div></div>"
+    },
+    {
+      "id": 2066,
+      "pregunta": "La afirmación 'Si $$ ab = 0 $$, entonces $$ a=0 $$ o $$ b=0 $$' se basa en:",
+      "opciones": ["Propiedad del Producto Cero", "Inverso Multiplicativo", "Tricotomía", "Cerradura"],
+      "correcta": 0,
+      "niveles": ["prepa"],
+      "tema": "Ecuaciones Cuadráticas",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #a55eea; border-radius:12px; background:rgba(165, 94, 234, 0.1); text-align:center;'><div style='color:#a55eea; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Clave para Factorizar</div><div style='font-size:0.9em;'>Es la base para resolver ecuaciones como $$ (x-2)(x+3) = 0 $$. Uno de los dos paréntesis DEBE ser cero.</div></div>"
+    },
+    {
+      "id": 2067,
+      "pregunta": "¿El conjunto de los Números Irracionales cumple la propiedad de Clausura (Cerradura) bajo la suma?",
+      "opciones": ["No", "Sí, siempre", "Solo si son positivos", "Depende de la raíz"],
+      "correcta": 0,
+      "niveles": ["prepa"],
+      "tema": "Contraejemplo",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #e74c3c; border-radius:12px; background:rgba(231, 76, 60, 0.1); text-align:center;'><div style='color:#e74c3c; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Falso</div><div style='font-size:0.9em;'>Contraejemplo: $$ \\sqrt{2} $$ y $$ -\\sqrt{2} $$ son irracionales. <br> Pero su suma $$ \\sqrt{2} + (-\\sqrt{2}) = 0 $$... ¡Y el 0 es Racional! Te saliste del conjunto.</div></div>"
+    },
+    {
+      "id": 2068,
+      "pregunta": "Si $$ a = b $$ y $$ b = c $$, entonces $$ a = c $$. Esta propiedad se llama:",
+      "opciones": ["Transitividad", "Reflexividad", "Simetría", "Tricotomía"],
+      "correcta": 0,
+      "niveles": ["prepa"],
+      "tema": "Lógica",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #12CBC4; border-radius:12px; background:rgba(18, 203, 196, 0.1); text-align:center;'><div style='color:#12CBC4; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Cadena</div><div style='font-size:0.9em;'>Si A conecta con B, y B conecta con C, entonces A conecta con C. Es vital para sistemas de ecuaciones.</div></div>"
+    },
+    {
+      "id": 2069,
+      "pregunta": "¿Qué expresión equivale a $$ - (3x - 2y + z) $$?",
+      "opciones": ["$$ -3x + 2y - z $$", "$$ -3x - 2y - z $$", "$$ -3x + 2y + z $$", "$$ 3x - 2y + z $$"],
+      "correcta": 0,
+      "niveles": ["prepa"],
+      "tema": "Distributiva Signos",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #ff4757; border-radius:12px; background:rgba(255, 71, 87, 0.1); text-align:center;'><div style='color:#ff4757; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Cambio Total</div><div style='font-size:0.9em;'>El signo negativo afecta a LOS TRES términos. <br> - con +3x = -3x <br> - con -2y = +2y <br> - con +z = -z</div></div>"
+    },
+    {
+      "id": 2070,
+      "pregunta": "Para despejar $$ x $$ en $$ \\frac{2}{3}x = 8 $$, multiplicamos ambos lados por:",
+      "opciones": ["$$ 3/2 $$", "$$ -2/3 $$", "$$ 3 $$", "$$ 2 $$"],
+      "correcta": 0,
+      "niveles": ["prepa"],
+      "tema": "Inverso Multiplicativo",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #D980FA; border-radius:12px; background:rgba(217, 128, 250, 0.1); text-align:center;'><div style='color:#D980FA; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Multiplicar por el Recíproco</div><div style='font-size:0.9em;'>Usamos el inverso $$ 3/2 $$ para convertir la fracción $$ 2/3 $$ en un 1.</div></div>"
+    },
+    {
+      "id": 2071,
+      "pregunta": "¿Qué propiedad justifica que $$ \\frac{a}{b} + \\frac{c}{b} = \\frac{a+c}{b} $$?",
+      "opciones": ["Distributiva", "Asociativa", "Conmutativa", "Identidad"],
+      "correcta": 0,
+      "niveles": ["prepa"],
+      "tema": "Fracciones Algebraicas",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #ff4757; border-radius:12px; background:rgba(255, 71, 87, 0.1); text-align:center;'><div style='color:#ff4757; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Factor Común 1/b</div><div style='font-size:0.9em;'>En realidad estás factorizando $$ \\frac{1}{b} $$: <br> $$ a(\\frac{1}{b}) + c(\\frac{1}{b}) = (a+c)(\\frac{1}{b}) $$</div></div>"
+    },
+    {
+      "id": 2072,
+      "pregunta": "Si $$ x $$ y $$ y $$ son reales positivos, entonces $$ x + y > 0 $$. Esto deriva de:",
+      "opciones": ["Axiomas de Orden", "Axioma de Identidad", "Axioma Inverso", "Tricotomía"],
+      "correcta": 0,
+      "niveles": ["prepa"],
+      "tema": "Orden y Clausura Positiva",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #12CBC4; border-radius:12px; background:rgba(18, 203, 196, 0.1); text-align:center;'><div style='color:#12CBC4; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Suma de Positivos</div><div style='font-size:0.9em;'>La suma de dos números positivos siempre es positiva. Es una regla básica de orden.</div></div>"
+    },
+    {
+      "id": 2073,
+      "pregunta": "¿Qué expresión NO es equivalente a $$ (x+2)(x+3) $$?",
+      "opciones": ["$$ x^2 + 6 $$", "$$ x^2 + 5x + 6 $$", "$$ x(x+3) + 2(x+3) $$", "$$ x^2 + 3x + 2x + 6 $$"],
+      "correcta": 0,
+      "niveles": ["prepa"],
+      "tema": "Doble Distributiva",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #e74c3c; border-radius:12px; background:rgba(231, 76, 60, 0.1); text-align:center;'><div style='color:#e74c3c; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Error Común</div><div style='font-size:0.9em;'>$$ x^2 + 6 $$ surge de multiplicar solo los primeros y los últimos. Faltan los términos de en medio (3x y 2x).</div></div>"
+    },
+    {
+      "id": 2074,
+      "pregunta": "¿Por qué $$ |x| $$ siempre es mayor o igual a cero?",
+      "opciones": ["Por definición y Tricotomía", "Por la propiedad distributiva", "Porque es un número natural", "No siempre es cierto"],
+      "correcta": 0,
+      "niveles": ["prepa"],
+      "tema": "Valor Absoluto",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #12CBC4; border-radius:12px; background:rgba(18, 203, 196, 0.1); text-align:center;'><div style='color:#12CBC4; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Distancia</div><div style='font-size:0.9em;'>El valor absoluto mide distancia al origen. Las distancias no pueden ser negativas.</div></div>"
+    },
+    {
+      "id": 2075,
+      "pregunta": "Simplifica aplicando propiedades: $$ 5(x - 2) - 2(x - 5) $$",
+      "opciones": ["$$ 3x $$", "$$ 3x - 20 $$", "$$ 3x + 10 $$", "$$ 7x $$"],
+      "correcta": 0,
+      "niveles": ["prepa"],
+      "tema": "Simplificación Avanzada",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #ff4757; border-radius:12px; background:rgba(255, 71, 87, 0.1); text-align:center;'><div style='color:#ff4757; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Cuidado con los signos</div><div style='font-family:monospace; text-align:left; padding-left:10px;'>5x - 10 <br> -2x + 10 <br> -------- <br> 3x + 0</div></div>"
+    },
+    {
+      "id": 2076,
+      "pregunta": "La propiedad $$ x + y = y + x $$ es útil en álgebra para:",
+      "opciones": ["Ordenar polinomios", "Eliminar paréntesis", "Resolver raíces", "Ninguna"],
+      "correcta": 0,
+      "niveles": ["prepa"],
+      "tema": "Aplicación Algebraica",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #33b5e5; border-radius:12px; background:rgba(51, 181, 229, 0.1); text-align:center;'><div style='color:#33b5e5; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Orden Canónico</div><div style='font-size:0.9em;'>Nos permite reordenar términos para poner primero las potencias más altas ($$ x^2 + x + 1 $$) sin alterar el valor.</div></div>"
+    },
+    {
+      "id": 2077,
+      "pregunta": "¿Qué axioma garantiza que entre el 1 y el 2 existe otro número (como 1.5)?",
+      "opciones": ["Densidad", "Cerradura", "Identidad", "Discreción"],
+      "correcta": 0,
+      "niveles": ["prepa"],
+      "tema": "Propiedad de Densidad",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #a55eea; border-radius:12px; background:rgba(165, 94, 234, 0.1); text-align:center;'><div style='color:#a55eea; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Infinitos puntos</div><div style='font-size:0.9em;'>Los Reales son 'densos'. No hay huecos vacíos; siempre puedes encontrar un promedio entre dos números.</div></div>"
+    },
+    {
+      "id": 2078,
+      "pregunta": "¿Cuál es el inverso multiplicativo de $$ \\sqrt{3} $$?",
+      "opciones": ["$$ \\frac{\\sqrt{3}}{3} $$", "$$ -\\sqrt{3} $$", "$$ 3 $$", "$$ 1 $$"],
+      "correcta": 0,
+      "niveles": ["prepa"],
+      "tema": "Racionalización",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #D980FA; border-radius:12px; background:rgba(217, 128, 250, 0.1); text-align:center;'><div style='color:#D980FA; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Racionalizado</div><div style='font-size:0.9em;'>El inverso es $$ 1/\\sqrt{3} $$. Si racionalizas (multiplicas por raíz de 3 arriba y abajo), obtienes $$ \\frac{\\sqrt{3}}{3} $$.</div></div>"
+    },
+    {
+      "id": 2079,
+      "pregunta": "Si $$ a > b $$, entonces $$ a - b $$ es:",
+      "opciones": ["Positivo", "Negativo", "Cero", "Indefinido"],
+      "correcta": 0,
+      "niveles": ["prepa"],
+      "tema": "Definición de Orden",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #12CBC4; border-radius:12px; background:rgba(18, 203, 196, 0.1); text-align:center;'><div style='color:#12CBC4; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Definición de Mayor</div><div style='font-size:0.9em;'>Decir que A es mayor que B, es lo mismo que decir que la diferencia (A-B) es positiva.</div></div>"
+    },
+    {
+      "id": 2080,
+      "pregunta": "¿Qué propiedad nos dice que $$ (x-1) $$ es un número real si $$ x $$ es real?",
+      "opciones": ["Cerradura", "Conmutativa", "Inverso", "Identidad"],
+      "correcta": 0,
+      "niveles": ["prepa"],
+      "tema": "Cerradura",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #a55eea; border-radius:12px; background:rgba(165, 94, 234, 0.1); text-align:center;'><div style='color:#a55eea; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Seguridad</div><div style='font-size:0.9em;'>Si restas reales, el resultado sigue existiendo en la recta real.</div></div>"
+    },
+    {
+      "id": 2081,
+      "pregunta": "¿Qué pasa con la desigualdad $$ -3x < 12 $$ si multiplicamos ambos lados por $$ -1/3 $$?",
+      "opciones": ["$$ x < -4 $$", "$$ x > -4 $$", "$$ x < 4 $$", "$$ x > 4 $$"],
+      "correcta": 1,
+      "niveles": ["prepa", "uni"],
+      "tema": "Axiomas de Orden",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #ff4757; border-radius:12px; background:rgba(255, 71, 87, 0.1); text-align:center;'><div style='color:#ff4757; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>¡Vuelta en U!</div><div style='font-size:0.9em;'>Al multiplicar o dividir por un NEGATIVO, el signo de la desigualdad se invierte. El '<' se vuelve '>'.</div></div>"
+    },
+    {
+      "id": 2082,
+      "pregunta": "¿Cuál es la justificación para cancelar: $$ \\frac{3x}{3} = 1x $$?",
+      "opciones": ["Inverso Multiplicativo", "Inverso Aditivo", "Propiedad del Cero", "Conmutativa"],
+      "correcta": 0,
+      "niveles": ["prepa"],
+      "tema": "Inversos",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #D980FA; border-radius:12px; background:rgba(217, 128, 250, 0.1); text-align:center;'><div style='color:#D980FA; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>No es magia</div><div style='font-size:0.9em;'>Estás multiplicando $$ 3 \\cdot (1/3) $$, lo cual da 1 (el Neutro). 'Cancelar' es solo un atajo visual para esto.</div></div>"
+    },
+    {
+      "id": 2083,
+      "pregunta": "¿La potenciación es asociativa? Es decir: $$ (2^3)^2 = 2^{(3^2)} $$",
+      "opciones": ["Sí, siempre", "No, da diferente", "Solo con el 1", "Solo con el 0"],
+      "correcta": 1,
+      "niveles": ["prepa", "uni"],
+      "tema": "Contraejemplo",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #e74c3c; border-radius:12px; background:rgba(231, 76, 60, 0.1); text-align:center;'><div style='color:#e74c3c; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Falso</div><div style='font-family:monospace;'>(2^3)^2 = 8^2 = 64 <br> 2^(3^2) = 2^9 = 512</div><div style='font-size:0.9em;'>¡La potencia NO es asociativa!</div></div>"
+    },
+    {
+      "id": 2084,
+      "pregunta": "La Desigualdad del Triángulo establece que: $$ |a + b| \\leq |a| + |b| $$. Esto significa que:",
+      "opciones": ["La distancia directa es menor o igual que la suma de las partes", "Los valores absolutos siempre se suman", "El valor absoluto distribuye", "Es igual al teorema de Pitágoras"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Valor Absoluto",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #12CBC4; border-radius:12px; background:rgba(18, 203, 196, 0.1); text-align:center;'><div style='color:#12CBC4; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>El camino más corto</div><div style='font-size:0.9em;'>Ir de A a B directo ($$|a+b|$$) es más corto que ir de A a C y luego a B ($$|a|+|b|$$).</div></div>"
+    },
+    {
+      "id": 2085,
+      "pregunta": "¿Por qué $$ \\sqrt{2} \\cdot \\sqrt{2} = 2 $$ es un ejemplo interesante de Clausura?",
+      "opciones": ["Porque demuestra que el producto de irracionales puede ser RACIONAL", "Porque demuestra que los irracionales son cerrados", "Porque 2 es irracional", "No tiene nada de especial"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Fallo de Clausura",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #a55eea; border-radius:12px; background:rgba(165, 94, 234, 0.1); text-align:center;'><div style='color:#a55eea; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Escape del Conjunto</div><div style='font-size:0.9em;'>Operaste dos números 'feos' (irracionales) y obtuviste uno 'bonito' (racional). ¡Los irracionales NO tienen propiedad de cerradura!</div></div>"
+    },
+    {
+      "id": 2086,
+      "pregunta": "Si $$ a > b $$ y $$ b > c $$, entonces $$ a > c $$. ¿Cómo se llama esta propiedad?",
+      "opciones": ["Transitividad", "Tricotomía", "Simetría", "Reflexividad"],
+      "correcta": 0,
+      "niveles": ["prepa"],
+      "tema": "Axiomas de Orden",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #12CBC4; border-radius:12px; background:rgba(18, 203, 196, 0.1); text-align:center;'><div style='color:#12CBC4; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Puente Lógico</div><div style='font-size:0.9em;'>Si A es más grande que B, y B más grande que C, por lógica A es más grande que C.</div></div>"
+    },
+    {
+      "id": 2087,
+      "pregunta": "¿Qué propiedad nos permite factorizar $$ x^2 + 5x $$ como $$ x(x+5) $$?",
+      "opciones": ["Distributiva (inversa)", "Asociativa", "Conmutativa", "Identidad"],
+      "correcta": 0,
+      "niveles": ["prepa"],
+      "tema": "Factorización",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #ff4757; border-radius:12px; background:rgba(255, 71, 87, 0.1); text-align:center;'><div style='color:#ff4757; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Factor Común</div><div style='font-size:0.9em;'>Es la misma propiedad distributiva, pero leída de derecha a izquierda.</div></div>"
+    },
+    {
+      "id": 2088,
+      "pregunta": "Si afirmamos que $$ (a+b)(a-b) = a^2 - b^2 $$, estamos aplicando:",
+      "opciones": ["Doble Distributiva", "Asociativa", "Ley de Cancelación", "Inverso"],
+      "correcta": 0,
+      "niveles": ["prepa"],
+      "tema": "Productos Notables",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #ff4757; border-radius:12px; background:rgba(255, 71, 87, 0.1); text-align:center;'><div style='color:#ff4757; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Todos contra todos</div><div style='font-size:0.9em;'>Multiplicas término a término. Los términos del medio ($$ -ab + ab $$) se cancelan por ser inversos aditivos.</div></div>"
+    },
+    {
+      "id": 2089,
+      "pregunta": "Para que $$ ab = ac $$ implique que $$ b = c $$, es necesario que:",
+      "opciones": ["$$ a \\neq 0 $$", "$$ a = 1 $$", "$$ a $$ sea positivo", "No se necesita nada"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Ley de Cancelación",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #e74c3c; border-radius:12px; background:rgba(231, 76, 60, 0.1); text-align:center;'><div style='color:#e74c3c; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>El peligro del cero</div><div style='font-size:0.9em;'>Si $$ a=0 $$, entonces $$ 0=0 $$ siempre es verdad sin importar que $$ b $$ y $$ c $$ sean diferentes. Por eso no puedes cancelar ceros.</div></div>"
+    },
+    {
+      "id": 2090,
+      "pregunta": "¿Qué axioma garantiza que $$ 1 > 0 $$?",
+      "opciones": ["Axiomas de Orden (Positividad)", "Tricotomía", "Cerradura", "Identidad"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Teoría Avanzada",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #12CBC4; border-radius:12px; background:rgba(18, 203, 196, 0.1); text-align:center;'><div style='color:#12CBC4; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Cuadrados Positivos</div><div style='font-size:0.9em;'>En los reales, cualquier número al cuadrado (como $$ 1^2=1 $$) es positivo. Por tanto, 1 debe ser positivo.</div></div>"
+    },
+    {
+      "id": 2091,
+      "pregunta": "Simplifica $$ -(x - y - z) $$ usando propiedades:",
+      "opciones": ["$$ -x + y + z $$", "$$ -x - y - z $$", "$$ -x + y - z $$", "$$ x - y - z $$"],
+      "correcta": 0,
+      "niveles": ["prepa"],
+      "tema": "Signos",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #ff4757; border-radius:12px; background:rgba(255, 71, 87, 0.1); text-align:center;'><div style='color:#ff4757; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Inversión Total</div><div style='font-size:0.9em;'>El signo menos invierte a todos: $$ x \\to -x $$, $$ -y \\to +y $$, $$ -z \\to +z $$.</div></div>"
+    },
+    {
+      "id": 2092,
+      "pregunta": "¿Cuál es el inverso aditivo de la expresión $$ (a+b) $$?",
+      "opciones": ["$$ -(a+b) $$ o $$ -a-b $$", "$$ a-b $$", "$$ \\frac{1}{a+b} $$", "No existe"],
+      "correcta": 0,
+      "niveles": ["prepa"],
+      "tema": "Inverso de Polinomio",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #D980FA; border-radius:12px; background:rgba(217, 128, 250, 0.1); text-align:center;'><div style='color:#D980FA; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>El bloque completo</div><div style='font-size:0.9em;'>Considera $$ (a+b) $$ como un solo bloque. Su opuesto es ponerle un menos enfrente.</div></div>"
+    },
+    {
+      "id": 2093,
+      "pregunta": "Si $$ x^2 = 25 $$, usamos propiedades para decir que:",
+      "opciones": ["$$ x=5 $$ o $$ x=-5 $$", "$$ x=5 $$ solamente", "$$ x=25 $$", "No tiene solución"],
+      "correcta": 0,
+      "niveles": ["prepa"],
+      "tema": "Soluciones Reales",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #a55eea; border-radius:12px; background:rgba(165, 94, 234, 0.1); text-align:center;'><div style='color:#a55eea; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Dos caminos</div><div style='font-size:0.9em;'>Tanto $$ 5 \\cdot 5 $$ como $$ (-5) \\cdot (-5) $$ dan 25 positivo. Ambas son soluciones válidas en los Reales.</div></div>"
+    },
+    {
+      "id": 2094,
+      "pregunta": "¿Qué propiedad permite afirmar que $$ \\frac{a}{b} \\cdot \\frac{c}{d} = \\frac{ac}{bd} $$?",
+      "opciones": ["Definición de mult. de fracciones (Cerradura)", "Distributiva", "Asociativa", "Inversa"],
+      "correcta": 0,
+      "niveles": ["prepa"],
+      "tema": "Operaciones Racionales",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #33b5e5; border-radius:12px; background:rgba(51, 181, 229, 0.1); text-align:center;'><div style='color:#33b5e5; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Multiplicación Directa</div><div style='font-size:0.9em;'>En los racionales, el producto se define 'el de arriba por el de arriba' y 'el de abajo por el de abajo'.</div></div>"
+    },
+    {
+      "id": 2095,
+      "pregunta": "La expresión $$ \\frac{1}{x+y} = \\frac{1}{x} + \\frac{1}{y} $$ es:",
+      "opciones": ["Falsa", "Verdadera", "Verdadera si x,y son 1", "Verdadera por Distributiva"],
+      "correcta": 0,
+      "niveles": ["prepa", "uni"],
+      "tema": "Error Algebraico",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #e74c3c; border-radius:12px; background:rgba(231, 76, 60, 0.1); text-align:center;'><div style='color:#e74c3c; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>El Error del Novato</div><div style='font-size:0.9em;'>El inverso NO se distribuye con la suma. <br> Ejemplo: $$ 1/(2+2) = 1/4 $$. <br> Pero $$ 1/2 + 1/2 = 1 $$. ¡Son diferentes!</div></div>"
+    },
+    {
+      "id": 2096,
+      "pregunta": "¿Cuál es el resultado de $$ | -x | $$ si $$ x $$ es un número positivo?",
+      "opciones": ["$$ x $$", "$$ -x $$", "$$ 0 $$", "Indefinido"],
+      "correcta": 0,
+      "niveles": ["prepa"],
+      "tema": "Valor Absoluto",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #12CBC4; border-radius:12px; background:rgba(18, 203, 196, 0.1); text-align:center;'><div style='color:#12CBC4; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Siempre Positivo</div><div style='font-size:0.9em;'>El valor absoluto 'quita' el signo negativo. La distancia de -5 al cero es 5.</div></div>"
+    },
+    {
+      "id": 2097,
+      "pregunta": "Si $$ a < b $$, entonces $$ a + c < b + c $$. Esto se llama:",
+      "opciones": ["Propiedad Monótona de la Suma", "Tricotomía", "Distributiva", "Identidad"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Axiomas de Orden",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #12CBC4; border-radius:12px; background:rgba(18, 203, 196, 0.1); text-align:center;'><div style='color:#12CBC4; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Equilibrio</div><div style='font-size:0.9em;'>Si tienes una balanza desequilibrada y agregas el mismo peso a ambos lados, el desequilibrio se mantiene igual.</div></div>"
+    },
+    {
+      "id": 2098,
+      "pregunta": "¿Qué axioma nos permite decir que $$ 2x + 3y $$ es un número real único y existente?",
+      "opciones": ["Cerradura (Suma y Mult.)", "Conmutativa", "Asociativa", "Inverso"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Fundamentos",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #a55eea; border-radius:12px; background:rgba(165, 94, 234, 0.1); text-align:center;'><div style='color:#a55eea; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Garantía de Existencia</div><div style='font-size:0.9em;'>La Cerradura nos asegura que al combinar reales (multiplicando y sumando), el resultado sigue existiendo en el universo real.</div></div>"
+    },
+    {
+      "id": 2099,
+      "pregunta": "Simplifica $$ \\frac{a \\cdot c + b \\cdot c}{c} $$ asumiendo $$ c \\neq 0 $$:",
+      "opciones": ["$$ a + b $$", "$$ a + b + c $$", "$$ ab $$", "$$ a + bc $$"],
+      "correcta": 0,
+      "niveles": ["prepa"],
+      "tema": "Simplificación Racional",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #ff4757; border-radius:12px; background:rgba(255, 71, 87, 0.1); text-align:center;'><div style='color:#ff4757; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Factorizar y Cancelar</div><div style='font-size:0.9em;'>1. Factorizas c: $$ c(a+b) / c $$ <br> 2. Cancelas c/c (que es 1). <br> 3. Queda $$ a+b $$.</div></div>"
+    },
+    {
+      "id": 2100,
+      "pregunta": "¿Cuál es la diferencia entre un AXIOMA y un TEOREMA?",
+      "opciones": ["Axioma se asume verdad, Teorema se demuestra", "Son lo mismo", "El Teorema es más importante", "El Axioma requiere pruebas"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Filosofía Matemática",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #fff; border-radius:12px; background:rgba(255, 255, 255, 0.05); text-align:center;'><div style='font-weight:bold; margin-bottom:5px;'>Cimientos vs Edificio</div><div style='font-size:0.9em;'>Los Axiomas son los ladrillos base (se aceptan sin dudar). Los Teoremas son las construcciones que demostramos usando esos ladrillos.</div></div>"
+    },
+    {
+      "id": 2101,
+      "pregunta": "¿Qué significa geométricamente la expresión $$ |x - 3| < 5 $$?",
+      "opciones": ["La distancia entre x y 3 es menor a 5", "x es menor que 8", "x es mayor que -2", "x menos 3 es negativo"],
+      "correcta": 0,
+      "niveles": ["prepa", "uni"],
+      "tema": "Geometría Analítica",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #12CBC4; border-radius:12px; background:rgba(18, 203, 196, 0.1); text-align:center;'><div style='color:#12CBC4; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Distancia</div><div style='font-size:0.9em;'>El valor absoluto $$ |a - b| $$ siempre representa la distancia física entre dos puntos en la recta numérica.</div></div>"
+    },
+    {
+      "id": 2102,
+      "pregunta": "Si $$ a^2 + b^2 = 0 $$ con $$ a, b \\in \\mathbb{R} $$, entonces necesariamente:",
+      "opciones": ["$$ a=0 $$ y $$ b=0 $$", "$$ a $$ es inverso de $$ b $$", "$$ a $$ es negativo", "No se puede determinar"],
+      "correcta": 0,
+      "niveles": ["prepa", "uni"],
+      "tema": "Propiedad de Suma de Cuadrados",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #ff4757; border-radius:12px; background:rgba(255, 71, 87, 0.1); text-align:center;'><div style='color:#ff4757; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Sin Negativos</div><div style='font-size:0.9em;'>Los cuadrados reales nunca son negativos. La única forma de sumar dos cantidades no negativas y que dé cero, es que AMBAS sean cero.</div></div>"
+    },
+    {
+      "id": 2103,
+      "pregunta": "¿Por qué el número imaginario $$ i $$ ($$ \\sqrt{-1} $$) no cumple el Axioma de Tricotomía?",
+      "opciones": ["Porque no es un número real", "Porque es positivo y negativo a la vez", "Porque es cero", "Sí lo cumple"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Límites del Campo Real",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #a55eea; border-radius:12px; background:rgba(165, 94, 234, 0.1); text-align:center;'><div style='color:#a55eea; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Sin Orden</div><div style='font-size:0.9em;'>El orden ($$ <, > $$) es exclusivo de los Reales. En los Complejos no puedes decir 'i es mayor que 0' sin romper las reglas de la aritmética.</div></div>"
+    },
+    {
+      "id": 2104,
+      "pregunta": "La propiedad $$ (a^n)^m = a^{nm} $$ se deriva de:",
+      "opciones": ["Asociativa de la multiplicación", "Distributiva", "Conmutativa", "Identidad"],
+      "correcta": 0,
+      "niveles": ["prepa"],
+      "tema": "Leyes de Exponentes",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px dashed #ff9f43; border-radius:12px; background:rgba(255, 159, 67, 0.1); text-align:center;'><div style='color:#ff9f43; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Repetición de Grupos</div><div style='font-size:0.9em;'>$$ (a \\cdot a)^3 $$ es agrupar $$ (aa)(aa)(aa) $$. Al quitar paréntesis (Asociativa), tienes 6 veces a.</div></div>"
+    },
+    {
+      "id": 2105,
+      "pregunta": "Si queremos demostrar que $$ \\sqrt{2} $$ es irracional, usamos el método de:",
+      "opciones": ["Reducción al Absurdo (Contradicción)", "Inducción Matemática", "Contraejemplo", "Axioma Directo"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Lógica Matemática",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #fff; border-radius:12px; background:rgba(255, 255, 255, 0.05); text-align:center;'><div style='font-weight:bold; margin-bottom:5px;'>Suponer lo contrario</div><div style='font-size:0.9em;'>Asumes que $$ \\sqrt{2} $$ SÍ es racional ($$ p/q $$), operas lógicamente hasta llegar a algo imposible (una contradicción), lo que prueba que tu suposición inicial era falsa.</div></div>"
+    },
+    {
+      "id": 2106,
+      "pregunta": "¿Qué propiedad justifica $$ \\frac{a+b}{c} = \\frac{a}{c} + \\frac{b}{c} $$?",
+      "opciones": ["Distributiva del inverso multiplicativo", "Asociativa de la suma", "Inverso Aditivo", "Propiedad de Fracciones"],
+      "correcta": 0,
+      "niveles": ["prepa"],
+      "tema": "Álgebra Racional",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #ff4757; border-radius:12px; background:rgba(255, 71, 87, 0.1); text-align:center;'><div style='color:#ff4757; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Es Distributiva</div><div style='font-size:0.9em;'>Dividir por c es multiplicar por $$ (1/c) $$. <br> $$ (a+b) \\cdot (1/c) = a(1/c) + b(1/c) $$.</div></div>"
+    },
+    {
+      "id": 2107,
+      "pregunta": "El intervalo $$ (2, 5] $$ es equivalente a la desigualdad:",
+      "opciones": ["$$ 2 < x \\leq 5 $$", "$$ 2 \\leq x < 5 $$", "$$ 2 < x < 5 $$", "$$ 2 \\leq x \\leq 5 $$"],
+      "correcta": 0,
+      "niveles": ["prepa"],
+      "tema": "Notación de Intervalos",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #33b5e5; border-radius:12px; background:rgba(51, 181, 229, 0.1); text-align:center;'><div style='color:#33b5e5; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Abierto vs Cerrado</div><div style='font-size:0.9em;'>Paréntesis ( ) es estricto ($$ < $$). <br> Corchete [ ] incluye el igual ($$ \\leq $$).</div></div>"
+    },
+    {
+      "id": 2108,
+      "pregunta": "Si $$ x $$ es real, $$ x^0 = 1 $$ es verdadero siempre que:",
+      "opciones": ["$$ x \\neq 0 $$", "$$ x > 0 $$", "$$ x $$ sea entero", "Siempre es verdadero"],
+      "correcta": 0,
+      "niveles": ["prepa", "uni"],
+      "tema": "Indeterminaciones",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #e74c3c; border-radius:12px; background:rgba(231, 76, 60, 0.1); text-align:center;'><div style='color:#e74c3c; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Cero a la cero</div><div style='font-size:0.9em;'>$$ 0^0 $$ es una indeterminación matemática. La regla solo vale para bases distintas de cero.</div></div>"
+    },
+    {
+      "id": 2109,
+      "pregunta": "¿Qué axioma usamos al decir: 'Si $$ x=5 $$, entonces $$ 5=x $$'?",
+      "opciones": ["Simetría de la Igualdad", "Reflexividad", "Transitividad", "Conmutatividad"],
+      "correcta": 0,
+      "niveles": ["prepa"],
+      "tema": "Lógica de Igualdad",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #D980FA; border-radius:12px; background:rgba(217, 128, 250, 0.1); text-align:center;'><div style='color:#D980FA; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Espejo</div><div style='font-size:0.9em;'>La igualdad funciona en ambas direcciones. No confundir con conmutatividad (que es para operaciones + o *).</div></div>"
+    },
+    {
+      "id": 2110,
+      "pregunta": "Si $$ a > b $$, entonces $$ -a < -b $$. Esto ocurre por:",
+      "opciones": ["Propiedad Monótona de la Multiplicación (por negativo)", "Inverso Aditivo", "Tricotomía", "Reflexividad"],
+      "correcta": 0,
+      "niveles": ["prepa"],
+      "tema": "Desigualdades",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #ff4757; border-radius:12px; background:rgba(255, 71, 87, 0.1); text-align:center;'><div style='color:#ff4757; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>El Mundo al Revés</div><div style='font-size:0.9em;'>Al multiplicar por -1, todo se invierte. El más grande se vuelve el más negativo (el más pequeño).</div></div>"
+    },
+    {
+      "id": 2111,
+      "pregunta": "¿Qué conjunto numérico es 'Denso' pero no 'Completo' (tiene huecos)?",
+      "opciones": ["Racionales (Q)", "Enteros (Z)", "Naturales (N)", "Reales (R)"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Topología",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #33b5e5; border-radius:12px; background:rgba(51, 181, 229, 0.1); text-align:center;'><div style='color:#33b5e5; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Queso Gruyère</div><div style='font-size:0.9em;'>Entre dos fracciones siempre hay otra fracción (Densidad), pero faltan los irracionales como $$ \\sqrt{2} $$ (Huecos). Por eso no está 'Completo'.</div></div>"
+    },
+    {
+      "id": 2112,
+      "pregunta": "El Supremo de un conjunto es:",
+      "opciones": ["La menor de las cotas superiores", "El número más grande del conjunto", "Cualquier número mayor al conjunto", "El infinito"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Análisis Real",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #a55eea; border-radius:12px; background:rgba(165, 94, 234, 0.1); text-align:center;'><div style='color:#a55eea; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>El Techo Perfecto</div><div style='font-size:0.9em;'>Es el borde exacto superior. El intervalo (0, 1) no tiene máximo (nunca tocas el 1), pero su Supremo es 1.</div></div>"
+    },
+    {
+      "id": 2113,
+      "pregunta": "Racionalizar el denominador de $$ \\frac{1}{\\sqrt{2}} $$ usa la propiedad de:",
+      "opciones": ["Neutro Multiplicativo (multiplicar por 1)", "Inverso Aditivo", "Asociativa", "Distributiva"],
+      "correcta": 0,
+      "niveles": ["prepa"],
+      "tema": "Trucos Algebraicos",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #00e676; border-radius:12px; background:rgba(0, 230, 118, 0.1); text-align:center;'><div style='color:#00e676; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>El 'Uno' Inteligente</div><div style='font-size:0.9em;'>Multiplicas por $$ \\frac{\\sqrt{2}}{\\sqrt{2}} $$. Eso vale 1, así que no cambias el valor, solo la 'ropa' del número.</div></div>"
+    },
+    {
+      "id": 2114,
+      "pregunta": "¿Qué propiedad permite afirmar que $$ \\sqrt{x^2} = |x| $$?",
+      "opciones": ["Definición de Raíz Principal", "Cancelación de exponentes", "Propiedad Conmutativa", "Tricotomía"],
+      "correcta": 0,
+      "niveles": ["prepa", "uni"],
+      "tema": "Definiciones Rigurosas",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #12CBC4; border-radius:12px; background:rgba(18, 203, 196, 0.1); text-align:center;'><div style='color:#12CBC4; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Raíz Positiva</div><div style='font-size:0.9em;'>La raíz cuadrada de un número real siempre debe ser positiva. $$ \\sqrt{(-3)^2} = \\sqrt{9} = 3 $$ (no -3). Por eso usamos valor absoluto.</div></div>"
+    },
+    {
+      "id": 2115,
+      "pregunta": "Si $$ x $$ es un número real, $$ x + 1 > x $$. ¿Qué axioma soporta esto?",
+      "opciones": ["Compatibilidad de la Suma y Orden", "Neutro", "Inverso", "Asociativa"],
+      "correcta": 0,
+      "niveles": ["prepa"],
+      "tema": "Orden",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #12CBC4; border-radius:12px; background:rgba(18, 203, 196, 0.1); text-align:center;'><div style='color:#12CBC4; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Siempre sube</div><div style='font-size:0.9em;'>Sabemos que $$ 1 > 0 $$. Si sumamos $$ x $$ a ambos lados, obtenemos $$ x+1 > x $$.</div></div>"
+    },
+    {
+      "id": 2116,
+      "pregunta": "¿Qué sucede con la expresión $$ \\frac{x}{x} $$ si $$ x = 0 $$?",
+      "opciones": ["Indefinido", "Es 1", "Es 0", "Es infinito"],
+      "correcta": 0,
+      "niveles": ["prepa"],
+      "tema": "Dominio",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #e74c3c; border-radius:12px; background:rgba(231, 76, 60, 0.1); text-align:center;'><div style='color:#e74c3c; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Agujero</div><div style='font-size:0.9em;'>No puedes usar el inverso multiplicativo del cero porque no existe. Por tanto, la división no está definida.</div></div>"
+    },
+    {
+      "id": 2117,
+      "pregunta": "La transitividad de la igualdad ($$ a=b $$ y $$ b=c \\implies a=c $$) es la base del método de:",
+      "opciones": ["Sustitución", "Reducción", "Graficación", "Determinantes"],
+      "correcta": 0,
+      "niveles": ["prepa"],
+      "tema": "Sistemas de Ecuaciones",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #33b5e5; border-radius:12px; background:rgba(51, 181, 229, 0.1); text-align:center;'><div style='color:#33b5e5; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Reemplazo</div><div style='font-size:0.9em;'>Si sabes que 'y' vale '2x+1', puedes poner '2x+1' donde veas una 'y'. Eso es transitividad pura.</div></div>"
+    },
+    {
+      "id": 2118,
+      "pregunta": "¿Qué propiedad nos permite separar $$ \\sqrt{ab} = \\sqrt{a}\\sqrt{b} $$ (si a,b positivos)?",
+      "opciones": ["Distributiva de la potencia respecto al producto", "Asociativa", "Conmutativa", "Clausura"],
+      "correcta": 0,
+      "niveles": ["prepa"],
+      "tema": "Radicales",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #ff9f43; border-radius:12px; background:rgba(255, 159, 67, 0.1); text-align:center;'><div style='color:#ff9f43; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Exponentes</div><div style='font-size:0.9em;'>Las raíces son potencias fraccionarias ($$ 1/2 $$). Las potencias SÍ se distribuyen en multiplicaciones (no en sumas).</div></div>"
+    },
+    {
+      "id": 2119,
+      "pregunta": "¿Por qué $$ |x| < a $$ equivale a $$ -a < x < a $$?",
+      "opciones": ["Por interpretación de distancia al origen", "Por propiedad conmutativa", "Por definición de raíz", "Es un axioma"],
+      "correcta": 0,
+      "niveles": ["prepa", "uni"],
+      "tema": "Inecuaciones",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #12CBC4; border-radius:12px; background:rgba(18, 203, 196, 0.1); text-align:center;'><div style='color:#12CBC4; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Zona Segura</div><div style='font-size:0.9em;'>Significa que la distancia de x al cero es menor que 'a'. Estás atrapado entre -a y a.</div></div>"
+    },
+    {
+      "id": 2120,
+      "pregunta": "Si un sistema matemático cumple los 11 axiomas de campo, se garantiza que:",
+      "opciones": ["Se pueden realizar operaciones aritméticas con seguridad", "Existen los números imaginarios", "Solo existen números enteros", "No hay negativos"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Definición de Campo",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #00e676; border-radius:12px; background:rgba(0, 230, 118, 0.1); text-align:center;'><div style='color:#00e676; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Estructura Sólida</div><div style='font-size:0.9em;'>Un 'Campo' es el escenario perfecto donde suma, resta, multiplicación y división funcionan sin romperse.</div></div>"
+    },
+    {
+      "id": 2121,
+      "pregunta": "Para demostrar formalmente que $$ a \\cdot 0 = 0 $$, partimos de $$ a(0) = a(0+0) $$ y aplicamos:",
+      "opciones": ["Propiedad Distributiva y Cancelación", "Propiedad Conmutativa", "Inverso Multiplicativo", "Definición de Resta"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Demostración",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #33b5e5; border-radius:12px; background:rgba(51, 181, 229, 0.1); text-align:center;'><div style='color:#33b5e5; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Paso Clave</div><div style='font-size:0.9em;'>$$ a(0) = a(0)+a(0) $$. Sumamos el inverso aditivo $$-a(0)$$ a ambos lados para cancelar.</div></div>"
+    },
+    {
+      "id": 2122,
+      "pregunta": "La proposición 'El elemento neutro aditivo ($$ 0 $$) es único' se demuestra asumiendo que existen dos ($$ 0 $$ y $$ 0' $$) y probando que:",
+      "opciones": ["$$ 0 = 0 + 0' = 0' $$", "$$ 0 \\cdot 0' = 0 $$", "$$ 0 + 0 = 0' $$", "Es imposible"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Unicidad",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #D980FA; border-radius:12px; background:rgba(217, 128, 250, 0.1); text-align:center;'><div style='color:#D980FA; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Doble Vía</div><div style='font-size:0.9em;'>Usamos la propiedad de neutro del 0 sobre el 0', y la del 0' sobre el 0. Ambos resultados deben coincidir.</div></div>"
+    },
+    {
+      "id": 2123,
+      "pregunta": "¿Por qué el axioma de Inverso Multiplicativo exige que $$ a \\neq 0 $$?",
+      "opciones": ["Para evitar la contradicción $$ 0 = 1 $$", "Porque el cero es muy pequeño", "Porque la división es resta repetida", "Es una convención arbitraria"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Estructura de Campo",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #e74c3c; border-radius:12px; background:rgba(231, 76, 60, 0.1); text-align:center;'><div style='color:#e74c3c; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Colapso</div><div style='font-size:0.9em;'>Si $$ 0^{-1} $$ existiera, entonces $$ 1 = 0 \\cdot 0^{-1} = 0 $$. Si $$ 1=0 $$, el campo solo tendría un elemento.</div></div>"
+    },
+    {
+      "id": 2124,
+      "pregunta": "La identidad $$ (-1)(-1) = 1 $$ no es una regla arbitraria, sino una consecuencia de:",
+      "opciones": ["La propiedad Distributiva sobre el cero", "La definición de raíz cuadrada", "La conmutatividad", "El axioma de cerradura"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Signos",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #2ECC71; border-radius:12px; background:rgba(46, 204, 113, 0.1); text-align:center;'><div style='color:#2ECC71; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Demostración</div><div style='font-size:0.9em;'>Desarrollamos $$ -1(1 + (-1)) = 0 $$ y despejamos. Es pura lógica de inversos aditivos.</div></div>"
+    },
+    {
+      "id": 2125,
+      "pregunta": "Si $$ ab = 0 $$, concluimos que $$ a=0 $$ o $$ b=0 $$. Esto es posible gracias a:",
+      "opciones": ["La existencia de inversos multiplicativos (si $$ a \\neq 0 $$)", "La propiedad asociativa", "La cerradura", "La definición de resta"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Integridad",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #a55eea; border-radius:12px; background:rgba(165, 94, 234, 0.1); text-align:center;'><div style='color:#a55eea; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Sin Divisores de Cero</div><div style='font-size:0.9em;'>Si $$ a $$ no es cero, podemos multiplicar por $$ a^{-1} $$ y demostrar que forzosamente $$ b $$ debe ser cero.</div></div>"
+    },
+    {
+      "id": 2126,
+      "pregunta": "¿Qué axioma justifica que $$ -(a+b) = -a + (-b) $$?",
+      "opciones": ["Unicidad del Inverso Aditivo", "Conmutativa", "Asociativa", "Distributiva"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Inverso de Suma",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #ff9f43; border-radius:12px; background:rgba(255, 159, 67, 0.1); text-align:center;'><div style='color:#ff9f43; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>El Opuesto Único</div><div style='font-size:0.9em;'>Demostramos que al sumar $$ (-a-b) $$ con $$ (a+b) $$ el resultado es cero.</div></div>"
+    },
+    {
+      "id": 2127,
+      "pregunta": "Para justificar que $$ (ab)^{-1} = a^{-1}b^{-1} $$, verificamos que:",
+      "opciones": ["$$ (ab)(a^{-1}b^{-1}) = 1 $$", "$$ ab + a^{-1}b^{-1} = 0 $$", "$$ ab = a^{-1}b^{-1} $$", "a y b son positivos"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Inverso de Producto",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #33b5e5; border-radius:12px; background:rgba(51, 181, 229, 0.1); text-align:center;'><div style='color:#33b5e5; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Definición de Inverso</div><div style='font-size:0.9em;'>Si multiplicas algo por su supuesto inverso, debe dar el neutro (1). Usamos conmutatividad para lograrlo.</div></div>"
+    },
+    {
+      "id": 2128,
+      "pregunta": "La Ley de Cancelación $$ x+y = x+z \\implies y=z $$ se basa en:",
+      "opciones": ["Sumar el inverso aditivo ($$-x$$) a ambos lados", "Dividir por x", "La propiedad conmutativa", "La tricotomía"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Cancelación",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #D980FA; border-radius:12px; background:rgba(217, 128, 250, 0.1); text-align:center;'><div style='color:#D980FA; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Operación Inversa</div><div style='font-size:0.9em;'>No 'tachamos' mágicamente. Añadimos formalmente $$ -x $$ a la izquierda en ambas ecuaciones.</div></div>"
+    },
+    {
+      "id": 2129,
+      "pregunta": "Si definimos la resta como $$ a - b = a + (-b) $$, entonces $$ a - (b - c) $$ equivale a:",
+      "opciones": ["$$ a - b + c $$", "$$ a - b - c $$", "$$ a + b - c $$", "$$ a - bc $$"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Álgebra Axiomática",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #ff4757; border-radius:12px; background:rgba(255, 71, 87, 0.1); text-align:center;'><div style='color:#ff4757; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Distribuir el negativo</div><div style='font-size:0.9em;'>$$ - (b + (-c)) = -b + -(-c) = -b + c $$. Aplicamos la propiedad del doble inverso.</div></div>"
+    },
+    {
+      "id": 2130,
+      "pregunta": "La expresión $$ (a^n)^m = a^{nm} $$ para exponentes naturales se demuestra usando:",
+      "opciones": ["Inducción Matemática y Asociatividad", "Propiedad Conmutativa solamente", "Definición de Logaritmo", "Axioma del Supremo"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Inducción",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #12CBC4; border-radius:12px; background:rgba(18, 203, 196, 0.1); text-align:center;'><div style='color:#12CBC4; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Repetición</div><div style='font-size:0.9em;'>Es contar cuántas veces aparece 'a'. $$ (a...a) $$ m veces. Se formaliza mediante Inducción.</div></div>"
+    },
+    {
+      "id": 2131,
+      "pregunta": "Si $$ x = -x $$, podemos demostrar algebraicamente que $$ x $$ debe ser:",
+      "opciones": ["0", "1", "-1", "Indeterminado"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Propiedades del Cero",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #a55eea; border-radius:12px; background:rgba(165, 94, 234, 0.1); text-align:center;'><div style='color:#a55eea; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Prueba</div><div style='font-size:0.9em;'>Sumamos x a ambos lados: $$ x+x = 0 \\implies 2x=0 $$. Como $$ 2 \\neq 0 $$, entonces $$ x=0 $$.</div></div>"
+    },
+    {
+      "id": 2132,
+      "pregunta": "¿Qué axioma garantiza que $$ 1 \\neq 0 $$ en un Campo?",
+      "opciones": ["Axioma de Identidad (No trivialidad)", "Tricotomía", "Inversos", "Clausura"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Definición de Campo",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #ff4757; border-radius:12px; background:rgba(255, 71, 87, 0.1); text-align:center;'><div style='color:#ff4757; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Regla Explícita</div><div style='font-size:0.9em;'>La definición de Campo exige que el neutro de la suma y el de la multiplicación sean distintos.</div></div>"
+    },
+    {
+      "id": 2133,
+      "pregunta": "¿Qué falla en $$ \\mathbb{Z} $$ (Enteros) para no ser un Campo?",
+      "opciones": ["Falta de Inversos Multiplicativos", "Falta de Cerradura", "Falta de Conmutatividad", "Falta de Neutro"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Estructuras Algebraicas",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #e74c3c; border-radius:12px; background:rgba(231, 76, 60, 0.1); text-align:center;'><div style='color:#e74c3c; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Solo Anillo</div><div style='font-size:0.9em;'>No puedes dividir en los enteros. El inverso de 3 es 1/3, que no es entero.</div></div>"
+    },
+    {
+      "id": 2134,
+      "pregunta": "La propiedad $$ (a^{-1})^{-1} = a $$ es análoga a:",
+      "opciones": ["$$ -(-a) = a $$", "$$ a + 0 = a $$", "$$ a \\cdot 1 = a $$", "$$ a + b = b + a $$"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Involución",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #33b5e5; border-radius:12px; background:rgba(51, 181, 229, 0.1); text-align:center;'><div style='color:#33b5e5; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Doble Negación</div><div style='font-size:0.9em;'>El opuesto del opuesto es el original. El inverso del inverso es el original.</div></div>"
+    },
+    {
+      "id": 2135,
+      "pregunta": "La distributividad generalizada $$ a(b+c+d) = ab+ac+ad $$ se prueba mediante:",
+      "opciones": ["Inducción sobre el número de términos", "Definición directa", "Axioma de orden", "Propiedad Conmutativa"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Inducción",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #ff9f43; border-radius:12px; background:rgba(255, 159, 67, 0.1); text-align:center;'><div style='color:#ff9f43; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Extensión</div><div style='font-size:0.9em;'>El axioma solo habla de dos términos (b+c). Para más términos, necesitamos aplicar inducción.</div></div>"
+    },
+    {
+      "id": 2136,
+      "pregunta": "La 'Resta' no es asociativa $$ (a-b)-c \\neq a-(b-c) $$ porque:",
+      "opciones": ["Al distribuir el signo negativo, cambian los signos internos", "La suma tampoco es asociativa", "Falta cerradura", "Depende de los números"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Contraejemplo",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #2ECC71; border-radius:12px; background:rgba(46, 204, 113, 0.1); text-align:center;'><div style='color:#2ECC71; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Análisis</div><div style='font-size:0.9em;'>$$ a-(b-c) = a-b+c $$, mientras que $$ (a-b)-c = a-b-c $$. El signo de 'c' cambia.</div></div>"
+    },
+    {
+      "id": 2137,
+      "pregunta": "Si $$ a^2 = b^2 $$, axiomáticamente esto implica que:",
+      "opciones": ["$$ a = b $$ o $$ a = -b $$", "$$ a = b $$ necesariamente", "$$ a $$ y $$ b $$ son positivos", "$$ a = 0 $$"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Ecuaciones Cuadráticas",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #12CBC4; border-radius:12px; background:rgba(18, 203, 196, 0.1); text-align:center;'><div style='color:#12CBC4; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Factorización</div><div style='font-size:0.9em;'>$$ a^2 - b^2 = 0 \\implies (a-b)(a+b)=0 $$. Por integridad, uno de los paréntesis es cero.</div></div>"
+    },
+    {
+      "id": 2138,
+      "pregunta": "Formalmente, la división $$ a \\div b $$ se define como:",
+      "opciones": ["$$ a \\cdot b^{-1} $$", "Una resta repetida", "El inverso de la multiplicación", "$$ b \\cdot a^{-1} $$"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Definición de División",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #a55eea; border-radius:12px; background:rgba(165, 94, 234, 0.1); text-align:center;'><div style='color:#a55eea; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>No es primitiva</div><div style='font-size:0.9em;'>La división no es un axioma. Es una operación derivada de multiplicar por el recíproco.</div></div>"
+    },
+    {
+      "id": 2139,
+      "pregunta": "¿Qué axioma usamos para decir que $$ x = x $$?",
+      "opciones": ["Reflexividad de la Igualdad", "Identidad Aditiva", "Simetría", "Tricotomía"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Lógica de Igualdad",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #D980FA; border-radius:12px; background:rgba(217, 128, 250, 0.1); text-align:center;'><div style='color:#D980FA; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Espejo</div><div style='font-size:0.9em;'>Todo elemento es igual a sí mismo. Es una propiedad de la relación de igualdad, no de los números.</div></div>"
+    },
+    {
+      "id": 2140,
+      "pregunta": "La propiedad $$ -(a^{-1}) = (-a)^{-1} $$ indica que:",
+      "opciones": ["El inverso aditivo del multiplicativo es el multiplicativo del aditivo", "Los inversos se cancelan", "El signo no importa", "Es falso"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Conmutación de Inversos",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #ff4757; border-radius:12px; background:rgba(255, 71, 87, 0.1); text-align:center;'><div style='color:#ff4757; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Compatibilidad</div><div style='font-size:0.9em;'>Demuestra que las operaciones de 'tomar inverso' y 'tomar opuesto' conmutan entre sí.</div></div>"
+    },
+    {
+      "id": 2141,
+      "pregunta": "La propiedad $$ -(-a) = a $$ se demuestra sumando $$ -a $$ a ambos lados y usando la unicidad del:",
+      "opciones": ["Inverso Aditivo", "Inverso Multiplicativo", "Neutro Multiplicativo", "Elemento Absorbente"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Doble Negación",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #33b5e5; border-radius:12px; background:rgba(51, 181, 229, 0.1); text-align:center;'><div style='color:#33b5e5; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Unicidad</div><div style='font-size:0.9em;'>Como $$ (-a) + a = 0 $$ y $$ (-a) + (-(-a)) = 0 $$, y el inverso es único, entonces $$ a $$ debe ser igual a $$ -(-a) $$.</div></div>"
+    },
+    {
+      "id": 2142,
+      "pregunta": "¿Qué axiomas justifican el desarrollo $$ (a+b)^2 = a^2 + 2ab + b^2 $$?",
+      "opciones": ["Distributiva (doble) y Conmutativa", "Solo Asociativa", "Identidad", "Inversos"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Binomio",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #ff4757; border-radius:12px; background:rgba(255, 71, 87, 0.1); text-align:center;'><div style='color:#ff4757; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Distributiva Doble</div><div style='font-size:0.9em;'>$$ (a+b)(a+b) = a(a+b) + b(a+b) = a^2 + ab + ba + b^2 $$. Luego usas conmutativa $$ (ab=ba) $$ para sumar $$ 2ab $$.</div></div>"
+    },
+    {
+      "id": 2143,
+      "pregunta": "Para demostrar la regla de suma de fracciones $$ \\frac{a}{b} + \\frac{c}{d} = \\frac{ad+bc}{bd} $$, convertimos la división en multiplicación por inversos y usamos:",
+      "opciones": ["Neutro Multiplicativo 'inteligente' ($$ dd^{-1} $$ y $$ bb^{-1} $$)", "Asociatividad solamente", "Tricotomía", "Definición de resta"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Fracciones Axiomáticas",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #00e676; border-radius:12px; background:rgba(0, 230, 118, 0.1); text-align:center;'><div style='color:#00e676; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Común Denominador</div><div style='font-size:0.9em;'>Multiplicas $$ a/b $$ por $$ 1 (d d^{-1}) $$ y $$ c/d $$ por $$ 1 (b b^{-1}) $$. Luego factorizas $$ (bd)^{-1} $$ usando distributiva.</div></div>"
+    },
+    {
+      "id": 2144,
+      "pregunta": "La afirmación 'El inverso multiplicativo de un número es único' se demuestra suponiendo $$ x $$ e $$ y $$ son inversos de $$ a $$ y probando que:",
+      "opciones": ["$$ x = x(ay) = (xa)y = 1y = y $$", "$$ x + y = 0 $$", "$$ x/y = 1 $$", "Es un axioma"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Unicidad de Inversos",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #D980FA; border-radius:12px; background:rgba(217, 128, 250, 0.1); text-align:center;'><div style='color:#D980FA; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Truco del Neutro</div><div style='font-size:0.9em;'>Insertamos el neutro de forma inteligente. Es la prueba estándar de unicidad en estructuras algebraicas.</div></div>"
+    },
+    {
+      "id": 2145,
+      "pregunta": "Si $$ x^2 = y^2 $$, axiomáticamente esto implica:",
+      "opciones": ["$$ (x-y)(x+y) = 0 $$", "$$ x = y $$", "$$ x = -y $$", "x e y son cero"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Diferencia de Cuadrados",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #a55eea; border-radius:12px; background:rgba(165, 94, 234, 0.1); text-align:center;'><div style='color:#a55eea; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Factorización</div><div style='font-size:0.9em;'>Restamos $$ y^2 $$: $$ x^2 - y^2 = 0 $$. Factorizamos: $$ (x-y)(x+y)=0 $$. Esto lleva a dos posibles soluciones.</div></div>"
+    },
+    {
+      "id": 2146,
+      "pregunta": "¿Qué propiedad justifica $$ -(a-b) = b-a $$?",
+      "opciones": ["Distributiva del -1 y Conmutativa", "Asociativa", "Inverso Multiplicativo", "Cerradura"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Signos en Resta",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #ff9f43; border-radius:12px; background:rgba(255, 159, 67, 0.1); text-align:center;'><div style='color:#ff9f43; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Inversión</div><div style='font-size:0.9em;'>$$ -1(a + (-b)) = -a + b $$. Por conmutativa, es $$ b - a $$.</div></div>"
+    },
+    {
+      "id": 2147,
+      "pregunta": "La expresión $$ (a^{-1}b)^{-1} $$ es equivalente a:",
+      "opciones": ["$$ ab^{-1} $$", "$$ a^{-1}b^{-1} $$", "$$ b^{-1}a $$", "$$ a/b $$"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Inversos Compuestos",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #33b5e5; border-radius:12px; background:rgba(51, 181, 229, 0.1); text-align:center;'><div style='color:#33b5e5; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Recíproco del Recíproco</div><div style='font-size:0.9em;'>El inverso de un producto es el producto de los inversos: $$ (a^{-1})^{-1} \\cdot b^{-1} = a \\cdot b^{-1} $$.</div></div>"
+    },
+    {
+      "id": 2148,
+      "pregunta": "¿Por qué no es válido decir que $$ \\frac{a+b}{c+d} = \\frac{a}{c} + \\frac{b}{d} $$?",
+      "opciones": ["Viola la distributiva del inverso", "Es válido si c,d no son cero", "Falla la asociativa", "Falla la cerradura"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Error Algebraico",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #e74c3c; border-radius:12px; background:rgba(231, 76, 60, 0.1); text-align:center;'><div style='color:#e74c3c; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Falso Amigo</div><div style='font-size:0.9em;'>El inverso $$ (c+d)^{-1} $$ no se distribuye. $$ 1/(2+2) \\neq 1/2 + 1/2 $$.</div></div>"
+    },
+    {
+      "id": 2149,
+      "pregunta": "Si $$ a+c = b+c $$, deducimos $$ a=b $$ sumando $$ -c $$. Esto demuestra que la suma tiene la propiedad:",
+      "opciones": ["Cancelativa", "Absorbente", "Distributiva", "Reflexiva"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Cancelación",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #2ECC71; border-radius:12px; background:rgba(46, 204, 113, 0.1); text-align:center;'><div style='color:#2ECC71; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Reversible</div><div style='font-size:0.9em;'>Toda operación con elemento inverso es cancelable (reversible). La multiplicación por 0 no lo es porque 0 no tiene inverso.</div></div>"
+    },
+    {
+      "id": 2150,
+      "pregunta": "Demostrar $$ (-a)^2 = a^2 $$ se basa en:",
+      "opciones": ["$$ (-a)(-a) = (-1)a(-1)a = (-1)(-1)a^2 = 1a^2 $$", "Definición de cuadrado", "Tricotomía", "Axioma de Completitud"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Signos en Potencias",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #D980FA; border-radius:12px; background:rgba(217, 128, 250, 0.1); text-align:center;'><div style='color:#D980FA; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Menos por Menos</div><div style='font-size:0.9em;'>Agrupamos los coeficientes $$ -1 $$ y usamos que su producto es el neutro $$ 1 $$.</div></div>"
+    },
+    {
+      "id": 2151,
+      "pregunta": "La ecuación $$ ax = b $$ tiene solución única si $$ a \\neq 0 $$. La solución es:",
+      "opciones": ["$$ x = a^{-1}b $$", "$$ x = b - a $$", "$$ x = ab^{-1} $$", "$$ x = 0 $$"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Resolución Lineal",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #ff4757; border-radius:12px; background:rgba(255, 71, 87, 0.1); text-align:center;'><div style='color:#ff4757; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Existencia y Unicidad</div><div style='font-size:0.9em;'>Multiplicamos por $$ a^{-1} $$ a la izquierda. La unicidad del inverso garantiza que la solución es única.</div></div>"
+    },
+    {
+      "id": 2152,
+      "pregunta": "¿Qué axioma permite decir que $$ 2(x+3) - 2x = 6 $$?",
+      "opciones": ["Distributiva y luego Inverso Aditivo", "Solo Asociativa", "Identidad", "Tricotomía"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Simplificación",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #33b5e5; border-radius:12px; background:rgba(51, 181, 229, 0.1); text-align:center;'><div style='color:#33b5e5; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Paso a Paso</div><div style='font-size:0.9em;'>1. Distribuyes: $$ 2x + 6 - 2x $$. <br> 2. Conmutas y cancelas $$ 2x - 2x = 0 $$. <br> 3. Queda 6.</div></div>"
+    },
+    {
+      "id": 2153,
+      "pregunta": "Si definimos $$ a^0 = 1 $$ (para $$ a \\neq 0 $$), esto es necesario para preservar:",
+      "opciones": ["La ley de exponentes $$ a^m a^n = a^{m+n} $$", "La conmutatividad", "La distributiva", "La cerradura"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Consistencia",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #12CBC4; border-radius:12px; background:rgba(18, 203, 196, 0.1); text-align:center;'><div style='color:#12CBC4; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Consistencia</div><div style='font-size:0.9em;'>Si queremos que $$ a^n a^0 = a^{n+0} = a^n $$, entonces obligatoriamente $$ a^0 $$ debe comportarse como el 1 (neutro).</div></div>"
+    },
+    {
+      "id": 2154,
+      "pregunta": "¿Cuál de las siguientes igualdades es FALSA en los Reales?",
+      "opciones": ["$$ (a+b)^2 = a^2 + b^2 $$", "$$ -(a+b) = -a-b $$", "$$ (ab)^2 = a^2b^2 $$", "$$ a(b-c) = ab-ac $$"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Errores Comunes",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #e74c3c; border-radius:12px; background:rgba(231, 76, 60, 0.1); text-align:center;'><div style='color:#e74c3c; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>El error del estudiante</div><div style='font-size:0.9em;'>Olvidar el término cruzado $$ 2ab $$ es el error más famoso del álgebra. La potencia no distribuye en suma.</div></div>"
+    },
+    {
+      "id": 2155,
+      "pregunta": "El conjunto $$ \\{0, 1\\} $$ con suma módulo 2 es un Campo. En este campo, $$ 1+1 $$ es igual a:",
+      "opciones": ["0", "2", "1", "Indefinido"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Campos Finitos",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #a55eea; border-radius:12px; background:rgba(165, 94, 234, 0.1); text-align:center;'><div style='color:#a55eea; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Campo Binario</div><div style='font-size:0.9em;'>En $$ \\mathbb{F}_2 $$, el inverso aditivo de 1 es 1. Por tanto $$ 1+1=0 $$. Cumple todos los axiomas de campo.</div></div>"
+    },
+    {
+      "id": 2156,
+      "pregunta": "Para probar que $$ (a^{-1})^{-1} = a $$, verificamos que:",
+      "opciones": ["$$ a^{-1} \\cdot a = 1 $$", "$$ a \\cdot a = a^2 $$", "$$ a + a^{-1} = 0 $$", "$$ a^{-1} = 1/a $$"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Definición Inversa",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #ff9f43; border-radius:12px; background:rgba(255, 159, 67, 0.1); text-align:center;'><div style='color:#ff9f43; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Rol del Inverso</div><div style='font-size:0.9em;'>¿Quién es el inverso de $$ a^{-1} $$? Es aquel que multiplicado por él da 1. Ese es $$ a $$.</div></div>"
+    },
+    {
+      "id": 2157,
+      "pregunta": "La propiedad asociativa generalizada nos permite escribir $$ a_1 + a_2 + ... + a_n $$ sin:",
+      "opciones": ["Paréntesis", "Signos", "Números", "Orden"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Notación",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #2ECC71; border-radius:12px; background:rgba(46, 204, 113, 0.1); text-align:center;'><div style='color:#2ECC71; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Ambigüedad resuelta</div><div style='font-size:0.9em;'>Como $$ (a+b)+c = a+(b+c) $$, el resultado no depende de cómo agrupemos, así que borramos los paréntesis.</div></div>"
+    },
+    {
+      "id": 2158,
+      "pregunta": "Si $$ a^2 = a $$ para un número real $$ a $$, usando axiomas deducimos que:",
+      "opciones": ["$$ a=0 $$ o $$ a=1 $$", "$$ a=1 $$ solamente", "$$ a=0 $$ solamente", "$$ a $$ puede ser cualquiera"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Idempotencia",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #12CBC4; border-radius:12px; background:rgba(18, 203, 196, 0.1); text-align:center;'><div style='color:#12CBC4; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Solución</div><div style='font-size:0.9em;'>$$ a^2 - a = 0 \\implies a(a-1) = 0 $$. Por integridad, $$ a=0 $$ o $$ a-1=0 $$.</div></div>"
+    },
+    {
+      "id": 2159,
+      "pregunta": "¿Qué axioma nos permite decir que $$ 3x + 2x = (3+2)x = 5x $$?",
+      "opciones": ["Distributiva", "Asociativa", "Conmutativa", "Cerradura"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Términos Semejantes",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #ff4757; border-radius:12px; background:rgba(255, 71, 87, 0.1); text-align:center;'><div style='color:#ff4757; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Factor Común</div><div style='font-size:0.9em;'>Sumar términos semejantes no es más que aplicar la propiedad distributiva a la inversa.</div></div>"
+    },
+    {
+      "id": 2160,
+      "pregunta": "En un Campo, la ecuación $$ x^2 + 1 = 0 $$:",
+      "opciones": ["Puede no tener solución (como en R)", "Siempre tiene solución", "Nunca tiene solución", "Tiene solución única"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Existencia de Soluciones",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #8E44AD; border-radius:12px; background:rgba(142, 68, 173, 0.1); text-align:center;'><div style='color:#8E44AD; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Depende del Campo</div><div style='font-size:0.9em;'>En $$ \\mathbb{R} $$ no hay solución. En $$ \\mathbb{C} $$ (Complejos) sí. En $$ \\mathbb{F}_2 $$, $$ 1+1=0 $$, así que $$ 1 $$ es solución.</div></div>"
+    },
+    {
+      "id": 2161,
+      "pregunta": "Para demostrar que $$ -(a+b) = -a + (-b) $$, utilizamos:",
+      "opciones": ["La unicidad del inverso aditivo", "La propiedad conmutativa solamente", "La definición de resta", "Axioma de orden"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Inverso de la Suma",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #ff4757; border-radius:12px; background:rgba(255, 71, 87, 0.1); text-align:center;'><div style='color:#ff4757; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Estrategia</div><div style='font-size:0.9em;'>Demostramos que si sumamos $$ (-a-b) $$ a $$ (a+b) $$, el resultado es cero. Como el inverso es único, esa expresión debe ser el inverso.</div></div>"
+    },
+    {
+      "id": 2162,
+      "pregunta": "¿Qué axioma impide que los Números Naturales ($$\\mathbb{N}$$) formen un Grupo bajo la suma?",
+      "opciones": ["Falta de Inversos Aditivos (negativos)", "Falta de Cerradura", "Falta de Asociatividad", "Falta de Conmutatividad"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Estructuras Algebraicas",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #e74c3c; border-radius:12px; background:rgba(231, 76, 60, 0.1); text-align:center;'><div style='color:#e74c3c; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Solo positivos</div><div style='font-size:0.9em;'>Si tienes $$ 5 $$, no existe un número natural $$ x $$ tal que $$ 5+x=0 $$. Faltan los negativos.</div></div>"
+    },
+    {
+      "id": 2163,
+      "pregunta": "La propiedad $$ a(b - c) = ab - ac $$ se demuestra reescribiendo la resta como suma de inversos y aplicando:",
+      "opciones": ["Propiedad Distributiva $$ a(b + (-c)) $$", "Propiedad Asociativa", "Tricotomía", "Definición de división"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Distributiva con Resta",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #33b5e5; border-radius:12px; background:rgba(51, 181, 229, 0.1); text-align:center;'><div style='color:#33b5e5; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Formalidad</div><div style='font-size:0.9em;'>En axiomas puros, la resta no existe. Es $$ a(b + (-c)) = ab + a(-c) = ab - ac $$.</div></div>"
+    },
+    {
+      "id": 2164,
+      "pregunta": "Si $$ a < b $$ y $$ c < d $$, ¿podemos concluir que $$ a+c < b+d $$?",
+      "opciones": ["Sí, sumando las desigualdades", "No siempre", "Solo si son positivos", "Solo si c=d"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Aritmética de Desigualdades",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #12CBC4; border-radius:12px; background:rgba(18, 203, 196, 0.1); text-align:center;'><div style='color:#12CBC4; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Suma Segura</div><div style='font-size:0.9em;'>$$ a < b $$ y $$ c < d $$. Sumando: $$ a+c < b+c $$ y $$ b+c < b+d $$. Por transitividad: $$ a+c < b+d $$.</div></div>"
+    },
+    {
+      "id": 2165,
+      "pregunta": "La expresión $$ a^{-1} + b^{-1} $$ es igual a:",
+      "opciones": ["$$ (a+b)(ab)^{-1} $$", "$$ (a+b)^{-1} $$", "$$ a^{-1}b^{-1} $$", "$$ (ab)(a+b)^{-1} $$"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Manipulación Algebraica",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #ff9f43; border-radius:12px; background:rgba(255, 159, 67, 0.1); text-align:center;'><div style='color:#ff9f43; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Suma de Fracciones</div><div style='font-size:0.9em;'>Es la forma elegante de escribir $$ \\frac{1}{a} + \\frac{1}{b} = \\frac{b+a}{ab} $$.</div></div>"
+    },
+    {
+      "id": 2166,
+      "pregunta": "¿Qué axioma garantiza que la ecuación $$ x + a = b $$ tiene solución única en $$ \\mathbb{R} $$?",
+      "opciones": ["Existencia de Inversos Aditivos", "Existencia de Inversos Multiplicativos", "Distributiva", "Cerradura de la multiplicación"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Resolución de Ecuaciones",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #D980FA; border-radius:12px; background:rgba(217, 128, 250, 0.1); text-align:center;'><div style='color:#D980FA; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Solubilidad</div><div style='font-size:0.9em;'>Podemos sumar $$ -a $$ a ambos lados. La solución es $$ x = b + (-a) $$.</div></div>"
+    },
+    {
+      "id": 2167,
+      "pregunta": "El conjunto de matrices $$ 2 \\times 2 $$ NO es un Campo porque:",
+      "opciones": ["No todas las matrices no nulas tienen inversa", "La suma no es conmutativa", "No tiene neutro", "No es cerrado"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Contraejemplo Estructural",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #e74c3c; border-radius:12px; background:rgba(231, 76, 60, 0.1); text-align:center;'><div style='color:#e74c3c; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Determinante Cero</div><div style='font-size:0.9em;'>Existen matrices distintas de la matriz cero (como $$ \\begin{smallmatrix} 1 & 0 \\\\ 0 & 0 \\end{smallmatrix} $$) que no se pueden invertir. Un campo exige inversos para todos (salvo el 0).</div></div>"
+    },
+    {
+      "id": 2168,
+      "pregunta": "Si $$ a $$ es un número real, $$ |-a| = |a| $$ se justifica porque:",
+      "opciones": ["La distancia al origen es la misma para $$ a $$ y $$ -a $$", "El signo menos se cancela", "Por tricotomía", "Es un axioma"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Simetría del Valor Absoluto",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #12CBC4; border-radius:12px; background:rgba(18, 203, 196, 0.1); text-align:center;'><div style='color:#12CBC4; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Espejo</div><div style='font-size:0.9em;'>$$ a $$ y $$ -a $$ están a la misma distancia del cero. El valor absoluto mide esa magnitud sin dirección.</div></div>"
+    },
+    {
+      "id": 2169,
+      "pregunta": "La propiedad $$ a < b \\iff b - a > 0 $$ define:",
+      "opciones": ["El orden en términos de positividad", "La resta", "El valor absoluto", "La densidad"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Definición de Orden",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #2ECC71; border-radius:12px; background:rgba(46, 204, 113, 0.1); text-align:center;'><div style='color:#2ECC71; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Positividad</div><div style='font-size:0.9em;'>En matemáticas avanzadas, no se define '<' como axioma primario, sino que se define el conjunto de 'Números Positivos' P, y $$ a < b $$ significa $$ b-a \\in P $$.</div></div>"
+    },
+    {
+      "id": 2170,
+      "pregunta": "¿Qué axioma garantiza que $$ 1 + 1 \\neq 1 $$?",
+      "opciones": ["Neutro Aditivo Único (0)", "Tricotomía", "Inversos", "Distributiva"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Propiedades del Neutro",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #a55eea; border-radius:12px; background:rgba(165, 94, 234, 0.1); text-align:center;'><div style='color:#a55eea; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Identidad</div><div style='font-size:0.9em;'>Si $$ 1+1=1 $$, sumaríamos $$ -1 $$ a ambos lados y obtendríamos $$ 1=0 $$, lo cual viola la definición de Campo.</div></div>"
+    },
+    {
+      "id": 2171,
+      "pregunta": "La desigualdad $$ x^2 + 1 > 0 $$ es verdadera para todo $$ x \\in \\mathbb{R} $$ porque:",
+      "opciones": ["$$ x^2 \\geq 0 $$ y $$ 1 > 0 $$", "Tricotomía", "Es un axioma", "$$ x $$ es positivo"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Sumas Positivas",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #33b5e5; border-radius:12px; background:rgba(51, 181, 229, 0.1); text-align:center;'><div style='color:#33b5e5; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Suma de Positivos</div><div style='font-size:0.9em;'>Un cuadrado (no negativo) más un positivo estricto (1) siempre da un positivo estricto.</div></div>"
+    },
+    {
+      "id": 2172,
+      "pregunta": "Si $$ a \\cdot b = a $$ y $$ a \\neq 0 $$, entonces $$ b = 1 $$. Esto se prueba multiplicando por:",
+      "opciones": ["$$ a^{-1} $$", "$$ a $$", "0", "1"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Unicidad del Neutro",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #D980FA; border-radius:12px; background:rgba(217, 128, 250, 0.1); text-align:center;'><div style='color:#D980FA; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Cancelación</div><div style='font-size:0.9em;'>$$ a^{-1}(ab) = a^{-1}(a) \\implies 1b = 1 \\implies b=1 $$.</div></div>"
+    },
+    {
+      "id": 2173,
+      "pregunta": "La expresión $$ \\sqrt{a^2 + b^2} = a + b $$ es falsa en general. El contraejemplo axiomático más simple es:",
+      "opciones": ["Tomar $$ a=1, b=1 $$", "Tomar $$ a=0, b=0 $$", "Tomar $$ a=0 $$", "No es falsa"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Falsas Propiedades",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #e74c3c; border-radius:12px; background:rgba(231, 76, 60, 0.1); text-align:center;'><div style='color:#e74c3c; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Prueba numérica</div><div style='font-size:0.9em;'>Si $$ a=3, b=4 $$: <br> Izq: $$ \\sqrt{9+16} = 5 $$. <br> Der: $$ 3+4=7 $$. <br> $$ 5 \\neq 7 $$. La raíz no distribuye en suma.</div></div>"
+    },
+    {
+      "id": 2174,
+      "pregunta": "En un Campo, $$ -(a^{-1}) $$ es igual a:",
+      "opciones": ["$$ (-a)^{-1} $$", "$$ a $$", "$$ -a $$", "$$ a^{-1} $$"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Juego de Inversos",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #ff9f43; border-radius:12px; background:rgba(255, 159, 67, 0.1); text-align:center;'><div style='color:#ff9f43; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Equivalencia</div><div style='font-size:0.9em;'>El negativo del inverso es igual al inverso del negativo. Ambos dan -1 al multiplicarse por 'a'.</div></div>"
+    },
+    {
+      "id": 2175,
+      "pregunta": "¿Qué axioma nos permite asegurar que $$ 2x $$ significa $$ x + x $$?",
+      "opciones": ["Definición recursiva de multiplicación en N", "Axioma del Supremo", "Inverso", "Cerradura"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Construcción",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #8E44AD; border-radius:12px; background:rgba(142, 68, 173, 0.1); text-align:center;'><div style='color:#8E44AD; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Distributiva</div><div style='font-size:0.9em;'>$$ 2x = (1+1)x = 1x + 1x = x + x $$. Es una consecuencia de la propiedad distributiva.</div></div>"
+    },
+    {
+      "id": 2176,
+      "pregunta": "Si $$ a < b $$, entonces $$ a < \\frac{a+b}{2} < b $$. Esto demuestra:",
+      "opciones": ["La densidad de los Reales (punto medio)", "La tricotomía", "La cerradura", "La asociatividad"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Punto Medio",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #2ECC71; border-radius:12px; background:rgba(46, 204, 113, 0.1); text-align:center;'><div style='color:#2ECC71; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Promedio</div><div style='font-size:0.9em;'>Siempre existe un número justo en medio de dos reales distintos.</div></div>"
+    },
+    {
+      "id": 2177,
+      "pregunta": "La proposición 'Si $$ a^2 $$ es par, entonces $$ a $$ es par' (para $$ a \\in \\mathbb{Z} $$) se usa para probar:",
+      "opciones": ["La irracionalidad de $$ \\sqrt{2} $$", "La cerradura", "La asociatividad", "El orden"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Lema Fundamental",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #33b5e5; border-radius:12px; background:rgba(51, 181, 229, 0.1); text-align:center;'><div style='color:#33b5e5; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Paridad</div><div style='font-size:0.9em;'>Es el lema clave. Si $$ a $$ fuera impar, su cuadrado sería impar. Por contrapositiva, si el cuadrado es par, la base es par.</div></div>"
+    },
+    {
+      "id": 2178,
+      "pregunta": "¿Qué axioma garantiza que $$ 0.999... = 1 $$?",
+      "opciones": ["Axioma del Supremo (límites)", "Tricotomía", "Inversos", "No son iguales"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Series Infinitas",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #ff4757; border-radius:12px; background:rgba(255, 71, 87, 0.1); text-align:center;'><div style='color:#ff4757; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Convergencia</div><div style='font-size:0.9em;'>La diferencia $$ 1 - 0.999... $$ es infinitesimalmente pequeña (cero). Es una consecuencia de la completitud de R.</div></div>"
+    },
+    {
+      "id": 2179,
+      "pregunta": "En un Campo, $$ (a+b)(a-b) = a^2 - b^2 $$ es válido gracias a:",
+      "opciones": ["La conmutatividad de la suma y multiplicación", "Solo asociatividad", "Solo existencia de inversos", "Tricotomía"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Conmutatividad Cruzada",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #ff9f43; border-radius:12px; background:rgba(255, 159, 67, 0.1); text-align:center;'><div style='color:#ff9f43; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Cancelación</div><div style='font-size:0.9em;'>Al expandir obtienes $$ -ab + ba $$. Para que se cancelen y den 0, necesitas que $$ ab = ba $$ (Conmutatividad).</div></div>"
+    },
+    {
+      "id": 2180,
+      "pregunta": "La definición formal de $$ a < b $$ es:",
+      "opciones": ["$$ b - a $$ es un número positivo", "$$ a $$ está a la izquierda de $$ b $$", "$$ a - b $$ es positivo", "$$ a $$ es pequeño"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Definición de Orden",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #12CBC4; border-radius:12px; background:rgba(18, 203, 196, 0.1); text-align:center;'><div style='color:#12CBC4; font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Positividad</div><div style='font-size:0.9em;'>Un número es menor que otro si le falta una cantidad 'positiva' para alcanzarlo.</div></div>"
+    }
+  ]
+}

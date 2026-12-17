@@ -1,0 +1,24 @@
+{
+  "meta": {
+    "materia": "Artes",
+    "bloque": "Historia del Arte",
+    "tema": "Vanguardias y Muralismo Mexicano"
+  },
+  "contenido": [
+    {
+      "titulo": "1. Las Vanguardias (S. XX): Rompiendo las reglas",
+      "texto": "Los artistas se cansaron de copiar la realidad (para eso ya existía la cámara de fotos). Empezaron a pintar ideas y sentimientos.",
+      "formula": "<div class='example-card is-theory'><div style='display:grid; grid-template-columns: 1fr 1fr; gap:10px;'><div style='background:rgba(231, 76, 60, 0.1); border-top:4px solid #C0392B; padding:8px;'><div style='color:#C0392B; font-weight:bold;'>🧊 Cubismo</div><div style='font-size:0.9em;'><b>Pablo Picasso.</b> Rompe los objetos en figuras geométricas. Muestra varios ángulos a la vez (de frente y de perfil).</div></div><div style='background:rgba(142, 68, 173, 0.1); border-top:4px solid #8E44AD; padding:8px;'><div style='color:#8E44AD; font-weight:bold;'>🕰️ Surrealismo</div><div style='font-size:0.9em;'><b>Salvador Dalí.</b> Pinta el mundo de los sueños y el inconsciente. Relojes derretidos, elefantes con patas de araña.</div></div></div></div>"
+    },
+    {
+      "titulo": "2. Muralismo Mexicano: Arte para el Pueblo",
+      "texto": "Tras la Revolución Mexicana (1910-1920), el gobierno (Vasconcelos) contrató artistas para pintar la historia en los muros, porque la mayoría de la gente no sabía leer.",
+      "formula": "<div class='example-card is-theory'><div style='border-left:4px solid #27AE60; padding-left:10px;'><div style='font-weight:bold; color:#27AE60;'>Objetivo Social</div><div style='font-size:0.9em;'>El arte ya no era para decorar casas de ricos, sino para estar en escuelas y edificios públicos. Buscaba crear una identidad nacional (orgullo indígena y obrero).</div></div></div>"
+    },
+    {
+      "titulo": "3. Los Tres Grandes",
+      "texto": "Los pilares del arte mexicano. Cada uno tenía su estilo:",
+      "formula": "<div class='example-card is-theory'><div style='display:flex; flex-direction:column; gap:8px;'><div style='background:rgba(241, 196, 15, 0.1); border-left:4px solid #F1C40F; padding:8px;'><div style='font-weight:bold; color:#D35400;'>Diego Rivera (El Historiador)</div><div style='font-size:0.9em;'>Pintó la historia de México, la industria y las flores. Estilo colorido, figuras redondeadas y folclóricas.</div></div><div style='background:rgba(44, 62, 80, 0.1); border-left:4px solid #2C3E50; padding:8px;'><div style='font-weight:bold; color:#2C3E50;'>José Clemente Orozco (El Trágico)</div><div style='font-size:0.9em;'>Pintó el sufrimiento humano, la guerra y el fuego. Estilo expresionista, oscuro y crítico (sin idealizar).</div></div><div style='background:rgba(192, 57, 43, 0.1); border-left:4px solid #C0392B; padding:8px;'><div style='font-weight:bold; color:#C0392B;'>David Alfaro Siqueiros (El Moderno)</div><div style='font-size:0.9em;'>Pintó la lucha social con tecnología. Usaba pintura de autos (duco), pistolas de aire y perspectivas muy locas (poliangularidad).</div></div></div></div>"
+    }
+  ]
+}

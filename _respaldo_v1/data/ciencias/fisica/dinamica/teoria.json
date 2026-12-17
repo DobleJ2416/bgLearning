@@ -1,0 +1,49 @@
+{
+  "meta": {
+    "materia": "Física",
+    "bloque": "Mecánica",
+    "tema": "Dinámica (Leyes de Newton)"
+  },
+  "contenido": [
+    {
+      "titulo": "1.1.1 La Pregunta del Millón: ¿POR QUÉ se mueve?",
+      "texto": "La Cinemática solo describe el movimiento. La Dinámica es el **detective** que busca a los culpables.",
+      "formula": "<div class='example-card is-theory'><div style='margin-bottom:8px;'><b style='color:#3498DB; font-size:1.1em;'>El Culpable: La Fuerza ($F$)</b></div>Es cualquier empujón o jalón capaz de:<br>1. Cambiar la velocidad (Acelerar).<br>2. Deformar un objeto.<br><br><div style='border-top:1px solid rgba(150,150,150,0.3); padding-top:8px;'><b>Unidad SI:</b> <b style='color:#2ECC71;'>Newton ($N$)</b><br>$$ 1 N = 1 kg \\cdot m/s^2 $$</div></div>"
+    },
+    {
+      "titulo": "1.2.1 1ª Ley: Inercia (La Ley de la Pereza)",
+      "texto": "La materia es obstinada. Si está quieta, quiere seguir quieta. Si se mueve, no quiere parar.",
+      "formula": "<div class='example-card is-theory'><div style='margin-bottom:8px;'><b style='color:#3498DB;'>Definición de Inercia:</b></div>Es la resistencia de un cuerpo a cambiar su estado.<br><br><div style='background:rgba(231, 76, 60, 0.1); padding:8px; border-radius:4px; border-left: 3px solid #E74C3C;'><b style='color:#E74C3C;'>⚠ Ejemplo Real:</b><br>Si el auto frena de golpe, tu cuerpo sigue avanzando (por inercia) y te vas contra el parabrisas.</div></div>"
+    },
+    {
+      "titulo": "1.3.1 2ª Ley: La Ecuación Maestra",
+      "texto": "Conectamos la Causa (Fuerza) con el Efecto (Aceleración). Es la fórmula más importante de la mecánica.",
+      "formula": "<div class='example-card is-theory'><div style='text-align:center; margin-bottom:10px;'><b style='color:#3498DB;'>$$ F_{neta} = m \\cdot a $$</b></div><b>Traducción:</b><br>$\\bullet$ Más Fuerza = <b style='color:#2ECC71;'>Más Aceleración</b>.<br>$\\bullet$ Más Masa = <b style='color:#E74C3C;'>Menos Aceleración</b> (cuesta más moverlo).</div>"
+    },
+    {
+      "titulo": "1.4.1 El Elenco de Fuerzas",
+      "texto": "En los problemas siempre aparecen los mismos actores. ¡Identifícalos por su color!",
+      "formula": "<div class='example-card is-theory'><ul style='padding-left:15px; margin:0;'><li><b style='color:#3498DB;'>Peso ($w$):</b> La gravedad jalando hacia abajo (Centro de la Tierra).</li><li style='margin-top:5px;'><b style='color:#3498DB;'>Normal ($N$):</b> El piso empujando hacia arriba (Sostiene).</li><li style='margin-top:5px;'><b style='color:#3498DB;'>Tensión ($T$):</b> Cables o cuerdas jalando.</li></ul></div>"
+    },
+    {
+      "titulo": "1.4.2 Masa vs Peso (El error clásico)",
+      "texto": "En la vida diaria son sinónimos, pero en Física son enemigos mortales.",
+      "formula": "<div class='example-card is-theory'><div style='margin-bottom:8px;'>$\\bullet$ <b>Masa ($kg$):</b> Cantidad de materia.<br>$\\bullet$ <b style='color:#3498DB;'>Peso ($N$):</b> Fuerza de gravedad ($w=mg$).</div><div style='background:rgba(231, 76, 60, 0.1); padding:8px; border-radius:4px; border-left: 3px solid #E74C3C; margin-top:5px;'><b style='color:#E74C3C;'>🛑 ¡CUIDADO!</b><br>En la Luna tu masa es igual, ¡pero tu peso es 6 veces menor!</div></div>"
+    },
+    {
+      "titulo": "1.5.1 3ª Ley: Acción y Reacción",
+      "texto": "El Karma instantáneo. No puedes tocar sin ser tocado con la misma intensidad.",
+      "formula": "<div class='example-card is-theory'><div style='text-align:center; margin-bottom:8px;'>$$ F_{\\text{acción}} = - F_{\\text{reacción}} $$</div>Las fuerzas son iguales y opuestas.<br><br><b style='color:#E74C3C;'>¿Por qué no se cancelan?</b><br>Porque actúan sobre cuerpos <b>DIFERENTES</b>.<br><small>(Tú empujas pared $\\to$ Pared te empuja a ti).</small></div>"
+    },
+    {
+      "titulo": "2.1.1 Diagrama de Cuerpo Libre (DCL)",
+      "texto": "Es obligatoria. Dibuja al objeto 'flotando' y ponle flechas a todas sus fuerzas.",
+      "formula": "<div class='example-card is-theory'><b style='color:#3498DB;'>Receta del DCL:</b><ol style='padding-left:20px; margin-top:5px;'><li>Dibuja un punto (el objeto).</li><li><b style='color:#2ECC71;'>Peso ($w$)</b> siempre vertical hacia abajo.</li><li><b style='color:#2ECC71;'>Normal ($N$)</b> perpendicular a la superficie.</li><li>¿Hay cuerdas? Pon Tensión.</li><li>¿Roce? Fricción al revés.</li></ol></div>"
+    },
+    {
+      "titulo": "2.2.1 Fricción: La Resistencia",
+      "texto": "Es la fuerza que se opone a que las cosas resbalen. Depende de la rugosidad ($\\mu$).",
+      "formula": "<div class='example-card is-theory'><div style='text-align:center; margin-bottom:8px;'>$$ f_r = \\mu \\cdot N $$</div><b style='color:#3498DB;'>Tipos:</b><br>1. <b>Estática:</b> Cuesta arrancar (más fuerte).<br>2. <b>Cinética:</b> Ya se mueve (más débil).<br><br><div style='background:rgba(245, 166, 35, 0.1); padding:5px; border-radius:4px; border-left:3px solid #F5A623;'><b style='color:#F5A623;'>⚠ Nota:</b> Siempre va en CONTRA del movimiento.</div></div>"
+    }
+  ]
+}

@@ -1,0 +1,831 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "mate-aritmetica-sucesiones",
+  "preguntas": [
+    {
+      "id": "mate-aritmetica-sucesiones-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Patrón Aritmético",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué número sigue en la sucesión?",
+        "formula": "5, 10, 15, 20, \\dots",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "25",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "30",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "22",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "21",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "La regla es **sumar 5** al número anterior:",
+        "formula": "20 \\xrightarrow{+5} \\mathbf{25}"
+      }
+    },
+    {
+      "id": "mate-aritmetica-sucesiones-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Patrón Descendente",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Encuentra el siguiente término:",
+        "formula": "100, 90, 80, 70, \\dots",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "50",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "60",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "65",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "55",
+          "esFormula": true
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "La regla es **restar 10** cada vez:",
+        "formula": "70 \\xrightarrow{-10} \\mathbf{60}"
+      }
+    },
+    {
+      "id": "mate-aritmetica-sucesiones-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Sucesión Geométrica",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué número falta en el espacio?",
+        "formula": "2, 4, 8, \\mathbf{\\underline{\\quad}}, 32",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "12",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "16",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "10",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "24",
+          "esFormula": true
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "Cada número se **duplica** (multiplica por 2):",
+        "formula": "8 \\xrightarrow{\\times 2} \\mathbf{16} \\xrightarrow{\\times 2} 32"
+      }
+    },
+    {
+      "id": "mate-aritmetica-sucesiones-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Patrón Alterno",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Analiza esta lista:\n¿Qué tipo de números son?",
+        "formula": "1, 3, 5, 7, \\dots",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Pares",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Impares",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Primos",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Negativos",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "Son los números que no tienen mitad exacta. Matemáticamente es la sucesión de **Impares** ($2n-1$)."
+      }
+    },
+    {
+      "id": "mate-aritmetica-sucesiones-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Reconocimiento de Regla",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "En la serie $3, 9, 27, 81...$ ¿Cuál es la regla?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Sumar $6$",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Multiplicar por $3$",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Elevar al cuadrado",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Sumar $3$",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "El crecimiento es muy rápido, es una **Multiplicación**:",
+        "formula": "3 \\xrightarrow{\\times 3} 9 \\xrightarrow{\\times 3} 27 \\xrightarrow{\\times 3} 81"
+      }
+    },
+    {
+      "id": "mate-aritmetica-sucesiones-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Sucesión de Fibonacci",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "En esta famosa serie, se suman los dos anteriores:\n¿Cuál sigue?",
+        "formula": "1, 1, 2, 3, 5, 8, \\dots",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "10",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "13",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "12",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "15",
+          "esFormula": true
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "Sumamos los dos últimos números para obtener el nuevo:",
+        "formula": "\\underbrace{5 + 8}_{\\text{Sumar}} = \\mathbf{13}"
+      }
+    },
+    {
+      "id": "mate-aritmetica-sucesiones-007",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Decimales",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué sigue?",
+        "formula": "0.2, \\ 0.4, \\ 0.6, \\ 0.8, \\dots",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "0.10",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "1.0",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "0.9",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "1.2",
+          "esFormula": true
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "Se suma $0.2$ en cada paso:",
+        "formula": "0.8 \\xrightarrow{+0.2} \\mathbf{1.0}"
+      }
+    },
+    {
+      "id": "mate-aritmetica-sucesiones-008",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Doble Operación",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Descubre el patrón mixto:\n¿Qué sigue?",
+        "formula": "5, 10, 8, 16, 14, 28, \\dots",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "26",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "30",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "56",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "24",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Hay dos reglas alternadas: Multiplicar por 2, luego Restar 2.",
+        "formula": "14 \\xrightarrow{\\times 2} 28 \\xrightarrow{-2} \\mathbf{26}"
+      }
+    },
+    {
+      "id": "mate-aritmetica-sucesiones-009",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Figuras",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Observa cómo crece la secuencia de bolitas:\n¿Cuántas bolitas tendrá la **Fig 4**?",
+        "formula": "\\begin{aligned} \\textbf{Fig 1:} &\\quad \\bullet \\\\ \\textbf{Fig 2:} &\\quad \\bullet \\bullet \\bullet \\\\ \\textbf{Fig 3:} &\\quad \\bullet \\bullet \\bullet \\bullet \\bullet \\end{aligned}",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "7",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "6",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "8",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "9",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Visualmente, a cada figura se le agregan **2 bolitas más** que a la anterior.",
+        "formula": "5 \\xrightarrow{+2 \\text{ bolitas}} \\mathbf{7}"
+      }
+    },
+    {
+      "id": "mate-aritmetica-sucesiones-010",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Mitades",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué número sigue?",
+        "formula": "100, 50, 25, \\dots",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "10",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "12.5",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "15",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "5",
+          "esFormula": true
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "Se divide entre 2 (la mitad) cada vez:",
+        "formula": "25 \\xrightarrow{\\div 2} \\mathbf{12.5}"
+      }
+    },
+    {
+      "id": "mate-aritmetica-sucesiones-r-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Sucesiones Numéricas",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué número sigue en la sucesión: 5, 9, 13, 17, ...?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "19",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "20",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "21",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "23",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "La sucesión es aritmética con diferencia de 4. 17 + 4 = 21."
+      }
+    },
+    {
+      "id": "mate-aritmetica-sucesiones-r-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Sucesiones Numéricas",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Encuentra el término que falta: 2, 4, ..., 16, 32.",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "6",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "8",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "10",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "12",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "Es una sucesión geométrica que multiplica por 2. 4 x 2 = 8. (Y 8 x 2 = 16, cumple)."
+      }
+    },
+    {
+      "id": "mate-aritmetica-sucesiones-r-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Sucesiones Numéricas",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "En la sucesión aritmética 3, 8, 13, 18..., ¿cuál es el término número 10?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "48",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "53",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "43",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "50",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Fórmula: a1 + (n-1)d. 3 + (9)(5) = 3 + 45 = 48."
+      }
+    },
+    {
+      "id": "mate-aritmetica-sucesiones-r-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Sucesiones Numéricas",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué sigue en la serie: 1, 4, 9, 16, 25, ...?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "30",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "36",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "34",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "49",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "Son los cuadrados perfectos: 1², 2², 3², 4², 5². Sigue 6² que es 36."
+      }
+    },
+    {
+      "id": "mate-aritmetica-sucesiones-r-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Sucesiones Visuales",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si la sucesión es: Triángulo, Cuadrado, Pentágono... ¿Qué figura ocupa la posición 5?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Hexágono",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Octágono",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Heptágono",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Decágono",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "Pos 1: 3 lados. Pos 2: 4 lados... La Pos 5 tendrá 7 lados, que es un Heptágono."
+      }
+    },
+    {
+      "id": "mate-aritmetica-sucesiones-r-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Sucesiones Visuales",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Una flecha apunta al NORTE, luego al ESTE, luego al SUR. ¿Cuál es la siguiente posición?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Norte",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Oeste",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Noroeste",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Sur",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "La flecha gira 90 grados en sentido horario. Después del Sur, sigue el Oeste."
+      }
+    },
+    {
+      "id": "mate-aritmetica-sucesiones-r-007",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Sucesiones Visuales",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Figura 1: 1 punto. Figura 2: 3 puntos. Figura 3: 6 puntos. ¿Cuántos puntos tendrá la Figura 4?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "9",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "12",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "10",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "15",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "Son números triangulares. Se suma +2, luego +3, luego +4. 6 + 4 = 10 puntos."
+      }
+    }
+  ]
+}

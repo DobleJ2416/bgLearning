@@ -1,0 +1,184 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "mate-geometria-an-recta",
+    "materia": "Matemáticas",
+    "bloque": "Geom. Analítica",
+    "tema": "La Recta (Visual Pro)",
+    "niveles": [
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": [
+      "pendiente",
+      "ordenada",
+      "ecuacion-general",
+      "graficas",
+      "conversiones"
+    ]
+  },
+  "secciones": [
+    {
+      "id": "la-pendiente-m",
+      "titulo": "La Pendiente (m)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Es el grado de inclinación de la recta. Matemáticamente, es la división entre lo que 'Subes' (Eje Y) y lo que 'Avanzas' (Eje X):"
+        },
+        {
+          "tipo": "formula",
+          "latex": "\\mathbf{m} = \\frac{\\mathbf{y_2 - y_1}}{\\mathbf{x_2 - x_1}} = \\frac{\\mathbf{\\text{Subida}}}{\\mathbf{\\text{Avance}}}",
+          "tono": "principal",
+          "etiqueta": "Fórmula de la Pendiente"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "+\nSube 📈\n\n-\nBaja 📉\n\n0\nPlana ➖\n\n∞\nVertical ⏐"
+        }
+      ],
+      "puntosClave": [
+        "Si la pendiente te da $0$, es una línea horizontal perfecta.",
+        "Si divides entre cero (indefinida), es una línea vertical como un muro."
+      ]
+    },
+    {
+      "id": "ecuacion-ordinaria-y-mx-b",
+      "titulo": "Ecuación Ordinaria (y = mx + b)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Es la 'forma reina' para graficar. Separa claramente la inclinación (naranja) de tu punto de partida (verde):"
+        },
+        {
+          "tipo": "formula",
+          "latex": "y = \\mathbf{m}x + \\mathbf{b}",
+          "tono": "definicion"
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "La Pendiente (m)",
+              "descripcion": "Determina qué tan empinada está la línea.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Origen (b)",
+              "descripcion": "Es donde la recta **choca** con el eje Y.",
+              "tono": "exito"
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "$\\mathbf{m}$ siempre es el número que está **pegado** a la $x$.",
+        "$\\mathbf{b}$ es el número que está solo (término independiente)."
+      ]
+    },
+    {
+      "id": "ecuacion-general",
+      "titulo": "Ecuación General",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Es la forma 'formal'. Para que sea General, debe cumplir dos reglas: estar igualada a CERO y no tener fracciones."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Letra",
+            "Acompaña a..."
+          ],
+          "filas": [
+            [
+              "**A**",
+              "La $X$ (Azul)"
+            ],
+            [
+              "**B**",
+              "La $Y$ (Rojo)"
+            ],
+            [
+              "**C**",
+              "Número solo (Verde)"
+            ]
+          ],
+          "notaPie": "$\\mathbf{A}x + \\mathbf{B}y + \\mathbf{C} = 0$"
+        }
+      ],
+      "puntosClave": [
+        "Por convención matemática, la letra $\\mathbf{A}$ (la de la x) siempre debe quedar positiva.",
+        "A, B y C deben ser números enteros (sin decimales ni fracciones)."
+      ]
+    },
+    {
+      "id": "conversiones-el-arte-de-despejar",
+      "titulo": "Conversiones (El Arte de Despejar)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "El secreto está en tu objetivo: Si quieres la Ordinaria, debes dejar sola a la 'y'. Si quieres la General, pasa todo a un lado e iguala a cero."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "A Ordinaria (y = mx + b)",
+              "descripcion": "1. Tienes la General:",
+              "tono": "alerta",
+              "ejemplo": "$2x + 3y - 6 = 0$"
+            },
+            {
+              "titulo": "A General (= 0)",
+              "descripcion": "1. Tienes la Ordinaria:",
+              "tono": "principal",
+              "ejemplo": "$y = \\frac{1}{2}x - 4$"
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "Para pasar a Ordinaria: Tu único objetivo en la vida es dejar a la $y$ completamente sola y positiva.",
+        "Para pasar a General: Multiplica todo por el denominador para quitar fracciones y acomoda en orden ($x$, luego $y$, luego número)."
+      ]
+    }
+  ]
+}

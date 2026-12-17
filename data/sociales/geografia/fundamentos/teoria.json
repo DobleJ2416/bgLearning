@@ -1,0 +1,192 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "soci-geografia-fundamentos",
+    "materia": "Ciencias Sociales",
+    "bloque": "Geografía",
+    "tema": "Coordenadas, Escalas y Husos Horarios",
+    "niveles": [
+      "secundaria",
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": [
+      "geografia",
+      "coordenadas",
+      "escala",
+      "proyecciones",
+      "husos-horarios"
+    ]
+  },
+  "secciones": [
+    {
+      "id": "coordenadas-geograficas-el-gps-del-papel",
+      "titulo": "Coordenadas Geográficas: Latitud, Longitud y Altitud",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Para localizar con exactitud cualquier punto de la superficie terrestre se utiliza una red de líneas imaginarias (**paralelos** horizontales y **meridianos** verticales) complementada con la altura vertical sobre el nivel del mar."
+        },
+        {
+          "tipo": "comparacion",
+          "titulo": "Los tres ejes de localización geográfica",
+          "items": [
+            {
+              "titulo": "🌐 Latitud (Paralelos)",
+              "descripcion": "Distancia angular medida hacia el **Norte o Sur** a partir del **Ecuador (0°)**. Los paralelos son círculos horizontales que van únicamente de **0° a 90°** (Polos Norte y Sur). Influye directamente en las zonas térmicas y el clima.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "🧭 Longitud (Meridianos)",
+              "descripcion": "Distancia angular medida hacia el **Este u Oeste** a partir del **Meridiano de Greenwich (0°)**. Los meridianos son semicírculos verticales que van de polo a polo y abarcan de **0° a 180°**. Sirven de base para determinar la hora.",
+              "tono": "alerta"
+            },
+            {
+              "titulo": "⛰️ Altitud (msnm)",
+              "descripcion": "Altura vertical de un lugar medida en metros sobre el nivel medio del mar (**msnm**). A mayor altitud disminuyen la temperatura y la presión atmosférica (por ejemplo, Toluca y Veracruz comparten una latitud similar, pero Toluca es mucho más fría por superar los 2,600 msnm).",
+              "tono": "exito"
+            }
+          ]
+        },
+        {
+          "tipo": "destacado",
+          "variante": "truco",
+          "titulo": "Claves de examen: México y límites de coordenadas",
+          "texto": "• **Ubicación hemisférica de México:** respecto al Ecuador está en el **Hemisferio Norte**, y respecto al Meridiano de Greenwich está en el **Hemisferio Occidental (Oeste)**.\n• **Rangos válidos:** la latitud nunca puede superar **90°** (una coordenada de 95° Norte es imposible) y la longitud nunca puede superar **180°**."
+        }
+      ],
+      "puntosClave": [
+        "Los **paralelos** miden la **latitud** (0° a 90° Norte/Sur desde el Ecuador) y los **meridianos** miden la **longitud** (0° a 180° Este/Oeste desde Greenwich).",
+        "La **altitud** (msnm) modifica el clima local: a mayor elevación sobre el nivel del mar, menor temperatura.",
+        "México se ubica en los hemisferios **Norte** y **Occidental (Oeste)**."
+      ]
+    },
+    {
+      "id": "los-mapas-y-la-escala",
+      "titulo": "Los Mapas, la Escala y las Proyecciones Cartográficas",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Representar la superficie curva de la Tierra sobre un plano siempre genera algún tipo de distorsión. Para leer e interpretar un mapa correctamente es indispensable comprender su **escala** y su **proyección cartográfica**."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "definicion",
+          "titulo": "¿Qué es la Escala Cartográfica?",
+          "texto": "Es la proporción matemática entre una distancia medida en el mapa y su distancia real sobre el terreno. Por ejemplo, en escala **1:50,000**, 1 cm en el mapa equivale a 50,000 cm reales (500 m o 0.5 km).\n**Ejemplo de cálculo:** si dos poblados están separados por **4 cm** en un mapa 1:50,000, su distancia real es 4 × 50,000 = 200,000 cm = 2,000 m = **2 kilómetros** (recuerda que 1 km = 100,000 cm)."
+        },
+        {
+          "tipo": "tabla",
+          "titulo": "Escala Grande vs. Escala Pequeña",
+          "columnas": [
+            "Tipo de escala",
+            "Ejemplo numérico",
+            "Territorio y nivel de detalle"
+          ],
+          "filas": [
+            [
+              "**Escala Grande** (denominador pequeño)",
+              "1:1,000 o 1:10,000 (plano local)",
+              "Menor reducción: abarca **poca superficie** pero muestra **mucho detalle** (calles, manzanas y edificios de una colonia)."
+            ],
+            [
+              "**Escala Pequeña** (denominador grande)",
+              "1:10,000,000 o 1:100,000,000 (mapa continental o mundial)",
+              "Mayor reducción: abarca **grandes extensiones** (países, continentes o el mundo) con **poco detalle**."
+            ]
+          ]
+        },
+        {
+          "tipo": "destacado",
+          "variante": "advertencia",
+          "titulo": "Proyecciones cartográficas: el caso de Mercator",
+          "texto": "Las **proyecciones cartográficas** trasladan la red de paralelos y meridianos a un plano. La **proyección cilíndrica de Mercator** es conforme (conserva formas y ángulos útiles para la navegación marítima), pero al dibujar los meridianos como líneas rectas paralelas **exagera progresivamente las áreas cerca de los polos**: por eso Groenlandia parece casi del tamaño de África, aunque África es unas 14 veces más grande."
+        }
+      ],
+      "puntosClave": [
+        "La **escala** expresa cuántas veces se redujo el terreno real; para convertir centímetros a kilómetros se divide entre **100,000**.",
+        "**Escala grande** = denominador pequeño y **mucho detalle** (planos locales); **escala pequeña** = denominador grande y **poco detalle** (planisferios).",
+        "La **proyección cilíndrica de Mercator** conserva formas y ángulos, pero distorsiona y agranda las superficies en latitudes altas."
+      ]
+    },
+    {
+      "id": "husos-horarios-viajando-en-el-tiempo",
+      "titulo": "Husos Horarios y Línea Internacional de Cambio de Fecha",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Como la Tierra completa una rotación de **360° en 24 horas** sobre su eje, el planeta se divide teóricamente en 24 franjas llamadas **husos horarios**. Al dividir 360° ÷ 24 resulta que cada hora equivale a **15° de longitud**."
+        },
+        {
+          "tipo": "comparacion",
+          "titulo": "Regla de cálculo horario",
+          "items": [
+            {
+              "titulo": "➡️ Hacia el Este (Derecha): SUMAS horas",
+              "descripcion": "El día comienza antes en el hemisferio oriental, por lo que el reloj se adelanta.\n**Ejemplo:** si en Greenwich (0°) son las 15:00, a 30° Este hay 30° ÷ 15° = 2 horas más → **17:00 horas**.",
+              "tono": "exito"
+            },
+            {
+              "titulo": "⬅️ Hacia el Oeste (Izquierda): RESTAS horas",
+              "descripcion": "Es más temprano conforme avanzas hacia el occidente.\n**Ejemplo:** si en Londres (0°) son las 14:00, en el huso 90° Oeste (centro de México) hay 90° ÷ 15° = 6 horas menos → **08:00 horas**.",
+              "tono": "principal"
+            }
+          ]
+        },
+        {
+          "tipo": "pasos",
+          "titulo": "Casos especiales de examen",
+          "lista": [
+            {
+              "titulo": "Ciudades en hemisferios opuestos (Oeste y Este)",
+              "detalle": "Primero **suma sus longitudes** para obtener la separación angular total y luego divide entre 15°. Ejemplo: entre 75° Oeste y 15° Este hay 75° + 15° = 90° (6 horas). Si a 75° Oeste son las 10:00, a 15° Este serán las 10:00 + 6 = **16:00 horas**.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Línea Internacional de Cambio de Fecha (Meridiano 180°)",
+              "detalle": "Se ubica aproximadamente sobre el **antimeridiano de Greenwich (180°)**, en el Océano Pacífico, y separa dos días consecutivos del calendario. Al cruzarla de **América hacia Asia** (hacia el Oeste) se **adelanta un día** (pasa de lunes a martes); al cruzarla de **Asia hacia América** (hacia el Este) se **atrasa un día**.",
+              "tono": "alerta"
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "Cada **huso horario** abarca **15° de longitud** (360° ÷ 24 horas).",
+        "Hacia el **Este se suman horas** y hacia el **Oeste se restan horas**; si las ciudades están en hemisferios opuestos, primero se suman sus longitudes.",
+        "Al cruzar la **Línea Internacional de Cambio de Fecha (180°)** de América hacia Asia se **adelanta un día** en el calendario."
+      ]
+    }
+  ]
+}

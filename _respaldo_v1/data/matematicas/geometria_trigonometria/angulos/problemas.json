@@ -1,0 +1,170 @@
+[
+  {
+    "id": "geo-131-01",
+    "nivel": "básico",
+    "tema": "Conceptos Básicos",
+    "pregunta": "¿Qué elemento geométrico tiene un punto de inicio y un punto final, y se puede medir?",
+    "opciones": [
+      "Recta",
+      "Semirrecta",
+      "Segmento",
+      "Plano"
+    ],
+    "correcta": 2,
+    "explicacion": "Definiciones clave: <br>1. <b>Recta:</b> Infinita en ambos lados. <br>2. <b>Semirrecta:</b> Tiene inicio pero no fin. <br>3. <b>Segmento:</b> Es la porción limitada por dos puntos (se puede medir)."
+  },
+  {
+    "id": "geo-131-02",
+    "nivel": "básico",
+    "tema": "Clasificación de Ángulos",
+    "pregunta": "¿Cómo se clasifica un ángulo que mide $135^\\circ$?",
+    "opciones": [
+      "Agudo",
+      "Recto",
+      "Obtuso",
+      "Llano"
+    ],
+    "correcta": 2,
+    "explicacion": "Analizamos el rango: $$ \\mathbf{\\textcolor{#4A90E2}{90^\\circ}} < 135^\\circ < \\mathbf{\\textcolor{#E74C3C}{180^\\circ}} $$ Como es mayor que un recto pero menor que un llano, es <b>Obtuso</b>."
+  },
+  {
+    "id": "geo-131-03",
+    "nivel": "básico",
+    "tema": "Ángulos Complementarios",
+    "pregunta": "Dos ángulos son complementarios si la suma de sus medidas es:",
+    "opciones": [
+      "180°",
+      "90°",
+      "360°",
+      "45°"
+    ],
+    "correcta": 1,
+    "explicacion": "<b>Complementarios</b> suman $\\mathbf{\\textcolor{#4A90E2}{90^\\circ}}$ (forman una esquina recta). No confundir con <b>Suplementarios</b> que suman $\\mathbf{\\textcolor{#E74C3C}{180^\\circ}}$."
+  },
+  {
+    "id": "geo-131-04",
+    "nivel": "intermedio",
+    "tema": "Cálculo de Suplementarios",
+    "pregunta": "Si un ángulo mide $120^\\circ$, ¿cuánto mide su suplemento?",
+    "opciones": [
+      "60°",
+      "30°",
+      "240°",
+      "90°"
+    ],
+    "correcta": 0,
+    "explicacion": "Deben sumar $\\mathbf{\\textcolor{#E74C3C}{180^\\circ}}$. Hacemos la resta: $$ 180^\\circ - 120^\\circ = \\mathbf{\\textcolor{#2ECC71}{60^\\circ}} $$"
+  },
+  {
+    "id": "geo-131-05",
+    "nivel": "intermedio",
+    "tema": "Opuestos por el Vértice",
+    "pregunta": "Si dos rectas se cruzan (tijeras) y uno de los ángulos mide $50^\\circ$, ¿cuánto mide su opuesto?",
+    "opciones": [
+      "130°",
+      "40°",
+      "50°",
+      "100°"
+    ],
+    "correcta": 2,
+    "explicacion": "Propiedad fundamental: Los ángulos opuestos por el vértice son $\\mathbf{\\textcolor{#4A90E2}{IGUALES}}$. Si uno es $50^\\circ$, el otro también."
+  },
+  {
+    "id": "geo-131-06",
+    "nivel": "avanzado",
+    "tema": "Álgebra en Geometría",
+    "pregunta": "Dos ángulos son suplementarios. Uno mide $x$ y el otro $4x$. ¿Cuánto vale $x$?",
+    "opciones": [
+      "36°",
+      "45°",
+      "30°",
+      "18°"
+    ],
+    "correcta": 0,
+    "explicacion": "Como son suplementarios, suman $\\mathbf{\\textcolor{#E74C3C}{180^\\circ}}$. Planteamos la ecuación: $$ \\begin{aligned} x + 4x &= 180 \\\\ 5x &= 180 \\\\ x &= \\frac{180}{5} \\to \\mathbf{\\textcolor{#2ECC71}{36^\\circ}} \\end{aligned} $$"
+  },
+  {
+    "id": "geo-131-07",
+    "nivel": "intermedio",
+    "tema": "Paralelas (Alternos Internos)",
+    "pregunta": "En dos rectas paralelas cortadas por una secante, ¿cómo son los ángulos alternos internos?",
+    "opciones": [
+      "Iguales (Congruentes)",
+      "Suplementarios",
+      "Complementarios",
+      "Diferentes"
+    ],
+    "correcta": 0,
+    "explicacion": "Los alternos internos forman la figura de una <b>Z</b>. Son ángulos $\\mathbf{\\textcolor{#4A90E2}{IGUALES}}$."
+  },
+  {
+    "id": "geo-131-08",
+    "nivel": "avanzado",
+    "tema": "Paralelas (Alternos Externos)",
+    "pregunta": "Si el ángulo $a$ mide $70^\\circ$ y es alterno externo con el ángulo $b$, ¿cuánto mide $b$?",
+    "opciones": [
+      "110°",
+      "70°",
+      "20°",
+      "140°"
+    ],
+    "correcta": 1,
+    "explicacion": "Al igual que los internos, los alternos externos (los que están 'afuera' de las paralelas en lados contrarios) también son $\\mathbf{\\textcolor{#4A90E2}{IGUALES}}$."
+  },
+  {
+    "id": "geo-extra-01",
+    "nivel": "avanzado",
+    "tema": "Conjugados Internos",
+    "pregunta": "En paralelas, dos ángulos internos del <b>MISMO</b> lado de la transversal (Forma de C) suman:",
+    "opciones": [
+      "180°",
+      "90°",
+      "Son iguales",
+      "360°"
+    ],
+    "correcta": 0,
+    "explicacion": "Se llaman <b>Conjugados</b> o Colaterales (Forman una C). No son iguales, son <b>Suplementarios</b> (suman $\\mathbf{\\textcolor{#E74C3C}{180^\\circ}}$)."
+  },
+  {
+    "id": "geo-extra-02",
+    "nivel": "intermedio",
+    "tema": "Bisectriz",
+    "pregunta": "Si una bisectriz corta un ángulo de $80^\\circ$ por la mitad, ¿cuánto mide cada parte?",
+    "opciones": [
+      "40°",
+      "20°",
+      "160°",
+      "80°"
+    ],
+    "correcta": 0,
+    "explicacion": "La <b>Bisectriz</b> es una recta que divide el ángulo en dos partes idénticas: $$ \\frac{80^\\circ}{2} = \\mathbf{\\textcolor{#2ECC71}{40^\\circ}} $$"
+  },
+  {
+    "id": "geo-extra-03",
+    "nivel": "básico",
+    "tema": "Aplicación Reloj",
+    "pregunta": "¿Qué tipo de ángulo forman las manecillas del reloj a las 3:00 en punto?",
+    "opciones": [
+      "Recto",
+      "Agudo",
+      "Llano",
+      "Obtuso"
+    ],
+    "correcta": 0,
+    "explicacion": "A las 3:00, las manecillas forman una <b>L</b> perfecta, que corresponde a $\\mathbf{\\textcolor{#4A90E2}{90^\\circ}}$ (ángulo <b>Recto</b>)."
+  },
+  {
+    "id": "geo-extra-04",
+    "nivel": "intermedio",
+    "tema": "Vuelta Completa",
+    "pregunta": "La suma de los ángulos alrededor de un punto (una vuelta completa) es:",
+    "opciones": [
+      "360°",
+      "180°",
+      "90°",
+      "270°"
+    ],
+    "correcta": 0,
+    "explicacion": "Una circunferencia completa tiene siempre <b>360 grados</b>."
+  }
+]

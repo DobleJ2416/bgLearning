@@ -1,0 +1,100 @@
+[
+  {
+    "id": "calc-162-03",
+    "nivel": "intermedio",
+    "tema": "Pendiente de la Tangente",
+    "pregunta": "Halla la pendiente de la recta tangente a la curva $y = x^3$ en el punto $x = 2$.",
+    "opciones": [
+      "12",
+      "8",
+      "6",
+      "4"
+    ],
+    "correcta": 0,
+    "explicacion": "Recuerda: <b>Derivada = Pendiente</b>.<br>1. Deriva: $y' = 3x^2$<br>2. Evalúa en $\\mathbf{\\textcolor{#4A90E2}{x=2}}$:<br>$$ m = 3(\\mathbf{\\textcolor{#4A90E2}{2}})^2 = 3(4) = \\mathbf{\\textcolor{#2ECC71}{12}} $$"
+  },
+  {
+    "id": "app1-01",
+    "nivel": "avanzado",
+    "tema": "Ecuación de la Tangente",
+    "pregunta": "Encuentra la ecuación de la recta tangente a $f(x) = x^2$ en el punto $(1, 1)$.",
+    "opciones": [
+      "$y = 2x - 1$",
+      "$y = 2x + 1$",
+      "$y = x$",
+      "$y = 2x - 2$"
+    ],
+    "correcta": 0,
+    "explicacion": "Construye la receta paso a paso:<br>1. <b>Pendiente ($m$):</b> Deriva $2x$ y evalúa en 1 $\\to$ $\\mathbf{\\textcolor{#E74C3C}{m=2}}$.<br>2. <b>Fórmula:</b> $y - y_1 = \\mathbf{\\textcolor{#E74C3C}{m}}(x - x_1)$<br>$$ y - 1 = \\mathbf{\\textcolor{#E74C3C}{2}}(x - 1) \\to y = 2x - 2 + 1 \\to \\mathbf{\\textcolor{#2ECC71}{y = 2x - 1}} $$"
+  },
+  {
+    "id": "calc-164-09",
+    "nivel": "avanzado",
+    "tema": "Tangentes Horizontales",
+    "pregunta": "¿En qué puntos la función $f(x) = x^3 - 3x$ tiene una tangente horizontal?",
+    "opciones": [
+      "$x = 1$ y $x = -1$",
+      "$x = 0$",
+      "$x = 3$",
+      "$x = \\sqrt{3}$"
+    ],
+    "correcta": 0,
+    "explicacion": "Horizontal significa <b>Pendiente Cero</b> ($m=0$).<br>1. Deriva: $3x^2 - 3$<br>2. Iguala a cero y resuelve:<br>$$ 3x^2 - 3 = 0 \\to x^2 = 1 \\to \\mathbf{\\textcolor{#2ECC71}{x = \\pm 1}} $$"
+  },
+  {
+    "id": "calc-164-08",
+    "nivel": "básico",
+    "tema": "Concepto L'Hôpital",
+    "pregunta": "Si un límite da $\\frac{0}{0}$, ¿qué nos permite hacer la Regla de L'Hôpital?",
+    "opciones": [
+      "Derivar numerador y denominador por separado",
+      "Usar la regla del cociente (división)",
+      "Factorizar obligatoriamente",
+      "Concluir que el límite no existe"
+    ],
+    "correcta": 0,
+    "explicacion": "Es el 'Botón de Emergencia'.<br>No uses la regla del cociente. Simplemente derivas al de arriba y derivas al de abajo de forma <b>independiente</b>: $\\frac{f'}{g'}$."
+  },
+  {
+    "id": "calc-165-09",
+    "nivel": "avanzado",
+    "tema": "Cálculo L'Hôpital",
+    "pregunta": "Calcula el límite usando L'Hôpital: $$ \\lim_{x \\to 0} \\frac{e^x - 1}{x} $$",
+    "opciones": [
+      "1",
+      "0",
+      "e",
+      "Infinito"
+    ],
+    "correcta": 0,
+    "explicacion": "Evaluación directa da $\\frac{0}{0}$. Aplicamos L'Hôpital:<br>$$ \\lim_{x \\to 0} \\frac{\\mathbf{\\textcolor{#E74C3C}{(e^x - 1)'}}}{\\mathbf{\\textcolor{#E74C3C}{(x)'}}} = \\lim_{x \\to 0} \\frac{e^x}{1} = \\frac{e^0}{1} = \\mathbf{\\textcolor{#2ECC71}{1}} $$"
+  },
+  {
+    "id": "calc-165-04",
+    "nivel": "avanzado",
+    "tema": "Concepto de Linealización",
+    "pregunta": "¿Cuál es la utilidad principal de la Linealización $L(x)$?",
+    "opciones": [
+      "Aproximar valores de la curva usando la recta tangente (más fácil de calcular)",
+      "Encontrar las raíces exactas de la función",
+      "Calcular el área bajo la curva",
+      "Determinar asíntotas verticales"
+    ],
+    "correcta": 0,
+    "explicacion": "Es el principio del 'Zoom'. Cerca del punto de contacto, la curva curva y la recta recta son casi gemelas. Usamos la recta porque sumar y multiplicar es más fácil que sacar raíces o potencias."
+  },
+  {
+    "id": "app1-02",
+    "nivel": "intermedio",
+    "tema": "Recta Normal",
+    "pregunta": "La recta Normal es perpendicular a la Tangente. Si la pendiente tangente es $m = 2$, ¿cuál es la pendiente Normal?",
+    "opciones": [
+      "$-1/2$",
+      "$2$",
+      "$-2$",
+      "$1/2$"
+    ],
+    "correcta": 0,
+    "explicacion": "Regla de Perpendicularidad: <b>Voltear y Cambiar Signo</b>.<br>Si la tangente es $\\mathbf{\\textcolor{#E74C3C}{2}}$ ($2/1$), la normal es el recíproco negativo:<br>$$ m_{\\perp} = \\mathbf{\\textcolor{#E67E22}{-\\frac{1}{2}}} $$"
+  }
+]

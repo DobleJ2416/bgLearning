@@ -1,0 +1,72 @@
+[
+  {
+    "id": "ort-ace-01",
+    "nivel": "básico",
+    "tema": "Regla de las Agudas",
+    "pregunta": "¿Cuál de las siguientes palabras debe llevar tilde obligatoriamente?",
+    "opciones": [
+      "Reloj",
+      "Pared",
+      "Cancion",
+      "Tambor"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-theory'><b>Aguda terminada en N:</b><br>Todas son agudas (fuerza al final).<br>La regla dice: Tildar si termina en <b>N, S o Vocal</b>.<br>$\\bullet$ Reloj (J) $\\to$ No.<br>$\\bullet$ Canción (N) $\\to$ <span style='color:#E74C3C;'><b>SÍ</b></span> (Can-ción).</div>"
+  },
+  {
+    "id": "ort-ace-02",
+    "nivel": "básico",
+    "tema": "Regla de las Graves",
+    "pregunta": "La palabra 'Examen' no lleva tilde. ¿Por qué?",
+    "opciones": [
+      "Porque es una palabra esdrújula.",
+      "Porque es grave y termina en N.",
+      "Porque es aguda y no termina en vocal.",
+      "Porque las mayúsculas nunca se tildan."
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-practice'><b>La trampa clásica:</b><br>Se pronuncia <i>E-<b>xa</b>-men</i> (Grave).<br>Regla de Graves: <b>NO</b> tildar si termina en N, S o Vocal.<br>Como termina en <b>N</b>, se queda limpia. (Ojo: Su plural <i>E-<b>xá</b>-me-nes</i> sí lleva porque se vuelve esdrújula).</div>"
+  },
+  {
+    "id": "ort-ace-03",
+    "nivel": "intermedio",
+    "tema": "Esdrújulas",
+    "pregunta": "Identifica la palabra esdrújula en la siguiente lista:",
+    "opciones": [
+      "Cráter",
+      "Héroe",
+      "Jardín",
+      "Búho"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><b>Antepenúltima sílaba:</b><br>Separa en sílabas: <i><b>Hé</b>-ro-e</i>.<br>La fuerza está en la antepenúltima, por lo tanto es <span style='color:#3498DB;'>Esdrújula</span> y <b>siempre</b> se tilda.<br>(Cráter es grave, Jardín es aguda, Búho es grave con hiato).</div>"
+  },
+  {
+    "id": "ort-ace-04",
+    "nivel": "intermedio",
+    "tema": "Tilde Diacrítica (Concepto)",
+    "pregunta": "La palabra 'Té' lleva tilde cuando se refiere a la bebida, pero 'Te' no la lleva cuando es pronombre. ¿Cómo se llama este tipo de acento?",
+    "opciones": [
+      "Acento Prosódico",
+      "Acento Diacrítico",
+      "Acento Enfático",
+      "Acento Rítmico"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-practice'><b>Diferenciador:</b><br>La <b style='color:#9B59B6;'>Tilde Diacrítica</b> sirve para distinguir palabras que se escriben igual pero tienen significados o funciones gramaticales diferentes (El/Él, Tu/Tú, Si/Sí).</div>"
+  },
+  {
+    "id": "ort-ace-05",
+    "nivel": "avanzado",
+    "tema": "Hiato (Romper el diptongo)",
+    "pregunta": "¿Por qué la palabra 'María' lleva tilde si es grave y termina en vocal?",
+    "opciones": [
+      "Es una excepción a la regla por ser nombre propio.",
+      "Porque es una palabra esdrújula.",
+      "Para romper el diptongo (Hiato Acentual).",
+      "Está mal escrita, no debería llevar tilde."
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-theory'><b>La fuerza del débil:</b><br>Normalmente <i>ia</i> formaría una sola sílaba (diptongo).<br>Pero como cargamos la voz en la vocal débil (í), necesitamos ponerle tilde para <b>separarla</b> de la fuerte (a). Esto crea un <b>Hiato</b>: <i>Ma-r<b>í</b>-a</i>.</div>"
+  }
+]

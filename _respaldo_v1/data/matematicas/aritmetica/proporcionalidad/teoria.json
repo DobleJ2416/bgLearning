@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "uuid": "arit-proporcionalidad-001",
+    "bloque": "Aritmética",
+    "tema": "Proporcionalidad",
+    "video_info": {
+      "url": "https://youtu.be/NP9S4SuA1c4",
+      "id_youtube": "NP9S4SuA1c4",
+      "duracion": "8 min"
+    },
+    "tags": ["regla de tres", "directa", "inversa", "razones"]
+  },
+  "contenido": [
+    {
+      "id": "prop-01",
+      "orden": 1,
+      "tipo_visual": "html_custom",
+      "titulo": "1. ¿Qué es la Proporcionalidad?",
+      "texto": "Es la relación constante entre dos cantidades. Matemáticamente, existe un número mágico ($k$) que siempre las une.",
+      "niveles": ["secundaria", "prepa", "uni"],
+      "contenido_html": "<div class='example-card is-theory' style='padding:0;'><div class='hero-math-box' style='margin:0; border:none; border-bottom:1px solid var(--border-color); border-radius:16px 16px 0 0;'><div class='hero-formula'>$$ \\frac{y}{x} = k $$</div><div style='font-size:0.9rem; opacity:0.7;'>Constante de Proporcionalidad</div></div><div style='padding:20px;'><div style='text-align:center; font-size:0.95rem;'>Si divides una cantidad entre la otra, <br><strong>siempre</strong> te da el mismo resultado.</div><div style='margin-top:15px; display:flex; justify-content:center; gap:10px;'><span class='pill-tag pill-blue'>$$ \\frac{10}{2} = 5 $$</span><span class='pill-tag pill-blue'>$$ \\frac{20}{4} = 5 $$</span><span class='pill-tag pill-blue'>$$ \\frac{50}{10} = 5 $$</span></div></div></div>",
+      "puntos_clave": [
+        "En física, esa 'k' suele ser una constante física (como la rigidez de un resorte o la resistencia eléctrica)."
+      ]
+    },
+    {
+      "id": "prop-02",
+      "orden": 2,
+      "tipo_visual": "html_custom",
+      "titulo": "2. Los Dos Tipos de Relación",
+      "texto": "Es vital saber distinguirlas antes de calcular nada. Fíjate en el comportamiento de las flechas:",
+      "niveles": ["secundaria", "prepa", "uni"],
+      "contenido_html": "<div class='example-card is-definition' style='padding:20px;'><div class='custom-grid-row'><div class='box-result' style='background:rgba(74, 144, 226, 0.1); border-color:var(--primary);'><div style='font-weight:900; color:var(--primary); margin-bottom:5px;'>🚀 DIRECTA</div><div style='font-size:2rem; margin-bottom:5px;'>$$ \\uparrow \\uparrow $$</div><div style='font-size:0.85rem;'>Si una sube,<br>la otra <strong>sube</strong>.</div><div style='margin-top:10px; font-size:0.8rem; opacity:0.8;'>Ej: Tacos y Dinero</div></div><div class='box-result' style='background:rgba(230, 126, 34, 0.1); border-color:var(--accent);'><div style='font-weight:900; color:var(--accent); margin-bottom:5px;'>📉 INVERSA</div><div style='font-size:2rem; margin-bottom:5px;'>$$ \\uparrow \\downarrow $$</div><div style='font-size:0.85rem;'>Si una sube,<br>la otra <strong>baja</strong>.</div><div style='margin-top:10px; font-size:0.8rem; opacity:0.8;'>Ej: Velocidad y Tiempo</div></div></div></div>",
+      "puntos_clave": [
+        "Directa: Comprar más cosas cuesta más.",
+        "Inversa: Ir más rápido toma menos tiempo, o más trabajadores tardan menos días."
+      ]
+    },
+    {
+      "id": "prop-03",
+      "orden": 3,
+      "tipo_visual": "html_custom",
+      "titulo": "3. La Regla de Tres (El Método)",
+      "texto": "Para encontrar el dato faltante ($x$), la forma de multiplicar cambia según el tipo de relación.",
+      "niveles": ["secundaria", "prepa"],
+      "contenido_html": "<div class='example-card is-engineering' style='padding:20px;'><div style='margin-bottom:20px;'><div style='font-weight:bold; color:var(--primary); margin-bottom:5px; display:flex; align-items:center; gap:5px;'><span style='font-size:1.2rem;'>✖️</span> Para Directa (Cruzado)</div><div style='background:var(--background); padding:10px; border-radius:10px; border-left:4px solid var(--primary); display:flex; align-items:center; justify-content:space-around;'><div style='font-family:monospace;'>$$ \\frac{a}{c} \\swarrow \\frac{b}{x} $$</div><div style='font-size:1.2rem;'>→</div><div style='font-family:monospace; font-weight:bold;'>$$ x = \\frac{c \\cdot b}{a} $$</div></div></div><div><div style='font-weight:bold; color:var(--accent); margin-bottom:5px; display:flex; align-items:center; gap:5px;'><span style='font-size:1.2rem;'>➖</span> Para Inversa (Lineal)</div><div style='background:var(--background); padding:10px; border-radius:10px; border-left:4px solid var(--accent); display:flex; align-items:center; justify-content:space-around;'><div style='font-family:monospace;'>$$ a \\rightarrow b $$<br>$$ c \\rightarrow x $$</div><div style='font-size:1.2rem;'>→</div><div style='font-family:monospace; font-weight:bold;'>$$ x = \\frac{a \\cdot b}{c} $$</div></div></div></div>",
+      "puntos_clave": [
+        "El error #1 en exámenes es usar la regla directa (cruzada) en problemas de tiempo/velocidad (inversos)."
+      ]
+    },
+    {
+      "id": "prop-04",
+      "orden": 4,
+      "tipo_visual": "html_custom",
+      "titulo": "4. Visión Universitaria: Gráficas 📈",
+      "texto": "En cálculo y física, identificamos la proporcionalidad por la forma de su gráfica.",
+      "niveles": ["uni"],
+      "contenido_html": "<div class='example-card is-theory' style='padding:15px;'><div class='modern-table-wrapper'><table class='modern-table'><thead><tr><th>Tipo</th><th>Ecuación</th><th>Gráfica</th></tr></thead><tbody><tr><td><strong style='color:var(--primary);'>Directa</strong></td><td>$$ y = kx $$</td><td><span class='pill-tag' style='background:var(--background); border:1px solid var(--border-color);'>Línea Recta ↗</span></td></tr><tr><td><strong style='color:var(--accent);'>Inversa</strong></td><td>$$ y = \\frac{k}{x} $$</td><td><span class='pill-tag' style='background:var(--background); border:1px solid var(--border-color);'>Hipérbola ⤵</span></td></tr></tbody></table></div><div style='margin-top:15px; font-size:0.85rem; text-align:center; color:var(--text-light);'>La gráfica directa siempre debe pasar por el origen (0,0).</div></div>",
+      "puntos_clave": [
+        "Ley de Ohm ($V=IR$) es proporcionalidad directa.",
+        "Ley de Boyle ($PV=k$) es proporcionalidad inversa."
+      ]
+    }
+  ]
+}

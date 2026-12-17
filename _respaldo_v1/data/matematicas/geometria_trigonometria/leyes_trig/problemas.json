@@ -1,0 +1,142 @@
+[
+  {
+    "id": "geo-138-01",
+    "nivel": "básico",
+    "tema": "Definición Oblicuángulo",
+    "pregunta": "¿Qué característica define a un triángulo oblicuángulo?",
+    "opciones": [
+      "No tiene ningún ángulo recto (90°)",
+      "Tiene un ángulo recto",
+      "Tiene tres lados iguales",
+      "La suma de sus ángulos es 360°"
+    ],
+    "correcta": 0,
+    "explicacion": "Son aquellos que <b>NO</b> son rectángulos (no tienen esquina de $\\mathbf{\\textcolor{#4A90E2}{90^\\circ}}$). Por eso Pitágoras no aplica directamente en ellos."
+  },
+  {
+    "id": "geo-138-02",
+    "nivel": "básico",
+    "tema": "Fórmula Ley de Senos",
+    "pregunta": "¿Cuál es la expresión matemática de la Ley de Senos?",
+    "opciones": [
+      "$\\frac{a}{\\sin A} = \\frac{b}{\\sin B} = \\frac{c}{\\sin C}$",
+      "$c^2 = a^2 + b^2$",
+      "$a \\cdot \\sin A = b \\cdot \\sin B$",
+      "$a + b = c$"
+    ],
+    "correcta": 0,
+    "explicacion": "Es una proporción de parejas: $$ \\frac{\\mathbf{\\textcolor{#E74C3C}{a}}}{\\sin \\mathbf{\\textcolor{#E74C3C}{A}}} = \\frac{\\mathbf{\\textcolor{#4A90E2}{b}}}{\\sin \\mathbf{\\textcolor{#4A90E2}{B}}} $$"
+  },
+  {
+    "id": "geo-138-03",
+    "nivel": "intermedio",
+    "tema": "Uso de Ley de Senos",
+    "pregunta": "¿Qué datos necesitas obligatoriamente para usar la Ley de Senos?",
+    "opciones": [
+      "Una pareja completa (un lado y su ángulo opuesto) y otro dato más",
+      "Los tres lados (LLL)",
+      "Dos lados y el ángulo comprendido (LAL)",
+      "La altura"
+    ],
+    "correcta": 0,
+    "explicacion": "La Ley de Senos funciona con <b>'parejas'</b>. Si no tienes al menos un lado con su ángulo de enfrente (ej: $\\mathbf{\\textcolor{#E74C3C}{a}}$ y $\\mathbf{\\textcolor{#E74C3C}{A}}$), no puedes armar la fracción."
+  },
+  {
+    "id": "geo-138-04",
+    "nivel": "avanzado",
+    "tema": "Cálculo Ley de Senos",
+    "pregunta": "En un triángulo, el lado $a=10$ y el ángulo $A=30^\\circ$. Si el ángulo $B=30^\\circ$, ¿cuánto mide el lado $b$?",
+    "opciones": [
+      "10",
+      "5",
+      "20",
+      "15"
+    ],
+    "correcta": 0,
+    "explicacion": "Planteamos: $$ \\frac{\\mathbf{\\textcolor{#E74C3C}{10}}}{\\sin(\\mathbf{\\textcolor{#E74C3C}{30^\\circ}})} = \\frac{b}{\\sin(\\mathbf{\\textcolor{#4A90E2}{30^\\circ}})} $$ Como los denominadores son iguales, los numeradores también: $b=\\mathbf{\\textcolor{#4A90E2}{10}}$."
+  },
+  {
+    "id": "geo-138-05",
+    "nivel": "básico",
+    "tema": "Fórmula Ley de Cosenos",
+    "pregunta": "Identifica la Ley de Cosenos para calcular el lado 'c':",
+    "opciones": [
+      "$c^2 = a^2 + b^2 - 2ab \\cdot \\cos(C)$",
+      "$c^2 = a^2 + b^2 + 2ab \\cdot \\cos(C)$",
+      "$c^2 = a^2 - b^2$",
+      "$c = a + b - \\cos(C)$"
+    ],
+    "correcta": 0,
+    "explicacion": "Se parece a Pitágoras, pero con un ajuste de resta. Empieza y termina con la pareja verde: $$ \\mathbf{\\textcolor{#2ECC71}{c}}^2 = a^2 + b^2 - 2ab \\cdot \\cos(\\mathbf{\\textcolor{#2ECC71}{C}}) $$"
+  },
+  {
+    "id": "geo-138-06",
+    "nivel": "intermedio",
+    "tema": "Uso Ley de Cosenos (LAL)",
+    "pregunta": "Tienes dos lados y el ángulo que forman entre ellos (Sándwich: Lado-Ángulo-Lado). ¿Qué ley usas?",
+    "opciones": [
+      "Ley de Cosenos",
+      "Ley de Senos",
+      "Teorema de Pitágoras",
+      "Teorema de Tales"
+    ],
+    "correcta": 0,
+    "explicacion": "Al no tener el ángulo opuesto a ninguno de los lados conocidos, la Ley de Senos falla (no hay parejas). Debes usar <b>Cosenos</b>."
+  },
+  {
+    "id": "geo-138-07",
+    "nivel": "intermedio",
+    "tema": "Uso Ley de Cosenos (LLL)",
+    "pregunta": "Si conoces los 3 lados de un triángulo pero ningún ángulo, ¿cómo encuentras un ángulo?",
+    "opciones": [
+      "Despejando el ángulo de la Ley de Cosenos",
+      "Con la Ley de Senos",
+      "Sumando los lados",
+      "No se puede resolver"
+    ],
+    "correcta": 0,
+    "explicacion": "La Ley de Cosenos es la única que relaciona los 3 lados con un ángulo. Se despeja $\\cos(C)$ y luego se usa $arccos$."
+  },
+  {
+    "id": "geo-138-08",
+    "nivel": "avanzado",
+    "tema": "Cálculo Ley de Cosenos",
+    "pregunta": "Lados $a=3$, $b=4$ y el ángulo entre ellos $C=60^\\circ$. Calcula el lado $c$. (Nota: $\\cos 60^\\circ = 0.5$)",
+    "opciones": [
+      "$\\sqrt{13}$",
+      "5",
+      "$\\sqrt{37}$",
+      "7"
+    ],
+    "correcta": 0,
+    "explicacion": "Sustituimos: $$ c^2 = 3^2 + 4^2 - 2(3)(4)(0.5) $$ $$ c^2 = 9 + 16 - 12 = 13 \\to c = \\mathbf{\\textcolor{#2ECC71}{\\sqrt{13}}} $$"
+  },
+  {
+    "id": "geo-138-09",
+    "nivel": "avanzado",
+    "tema": "Problema de Aplicación (Barcos)",
+    "pregunta": "Dos barcos parten de un puerto formando un ángulo de $60^\\circ$. Si uno avanza 3 km y el otro 5 km, ¿qué ley usarías para saber la distancia entre ellos?",
+    "opciones": [
+      "Ley de Cosenos",
+      "Ley de Senos",
+      "Pitágoras",
+      "Tangente"
+    ],
+    "correcta": 0,
+    "explicacion": "Conoces dos lados (3 y 5) y el ángulo entre ellos ($60^\\circ$). Es el caso clásico <b>SAS (Lado-Ángulo-Lado)</b> para Ley de Cosenos."
+  },
+  {
+    "id": "geo-138-10",
+    "nivel": "avanzado",
+    "tema": "Análisis Conceptual",
+    "pregunta": "¿Por qué el Teorema de Pitágoras es un caso especial de la Ley de Cosenos?",
+    "opciones": [
+      "Porque si el ángulo es 90°, el cos(90) es 0",
+      "Porque Pitágoras inventó ambas",
+      "Porque el seno de 90 es 1",
+      "No tienen relación"
+    ],
+    "correcta": 0,
+    "explicacion": "En la fórmula $-2ab \\cdot \\cos C$, si $C=90^\\circ$, entonces $\\cos(90)=0$. Todo ese término desaparece y queda solo $$ c^2=a^2+b^2 $$"
+  }
+]

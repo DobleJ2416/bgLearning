@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "uuid": "alg-sistemas-001",
+    "bloque": "Álgebra",
+    "tema": "Sistemas de Ecuaciones Lineales",
+    "video_info": {
+      "url": "https://youtu.be/oHQUxG0wzQE",
+      "id_youtube": "oHQUxG0wzQE",
+      "duracion": "12 min"
+    },
+    "tags": ["2x2", "eliminacion", "sustitucion", "grafico"]
+  },
+  "contenido": [
+    {
+      "id": "sis-01",
+      "orden": 1,
+      "tipo_visual": "html_custom",
+      "titulo": "1. ¿Qué es un Sistema?",
+      "texto": "Es un equipo de ecuaciones que comparten las mismas incógnitas. Resolverlo significa encontrar el <b>punto exacto</b> \\( (x, y) \\) donde las líneas se cruzan.",
+      "niveles": ["secundaria", "prepa"],
+      "contenido_html": "<div class='example-card is-theory' style='padding:0;'><div class='hero-math-box' style='margin:0; border:none; border-bottom:1px solid var(--border-color); border-radius:16px 16px 0 0;'><div class='hero-formula'>$$ \\begin{cases} 2x + y = 10 \\\\ x - y = 4 \\end{cases} $$</div><div style='font-size:0.9rem; opacity:0.7; margin-top:5px;'>Dos condiciones simultáneas</div></div><div style='padding:20px; text-align:center;'><div style='font-size:0.9rem; margin-bottom:10px;'>Buscas esto:</div><span class='pill-tag pill-blue' style='font-size:1.1rem;'>Coordenada \\( (x, y) \\)</span><div style='margin-top:10px; font-size:0.8rem; color:var(--text-light);'>El único punto donde ambas rectas chocan.</div></div></div>",
+      "puntos_clave": [
+        "Gráficamente: Es la intersección (cruce) de dos rectas.",
+        "El valor de \\( x \\) e \\( y \\) debe funcionar en **AMBAS** ecuaciones a la vez."
+      ]
+    },
+    {
+      "id": "sis-02",
+      "orden": 2,
+      "tipo_visual": "html_custom",
+      "titulo": "2. Método de Suma y Resta (Eliminación)",
+      "texto": "El truco es sumar las ecuaciones verticalmente para que una variable se 'suicide' (se cancele). Es el método más rápido.",
+      "niveles": ["secundaria", "prepa"],
+      "contenido_html": "<div class='example-card is-engineering' style='padding:20px;'><div style='font-family:monospace; font-size:1.2rem; display:flex; flex-direction:column; align-items:center;'><div style='border-bottom:2px solid var(--text); padding-bottom:10px; margin-bottom:10px; width:100%; text-align:center;'><div style='margin-bottom:5px;'>x + <span style='color:var(--wrong); font-weight:bold;'>y</span> = 10</div><div>x - <span style='color:var(--wrong); font-weight:bold;'>y</span> = 2</div></div><div style='width:100%; text-align:center;'><div style='margin-bottom:5px;'>2x <span style='color:var(--text-light); opacity:0.5;'>+ 0</span> = 12</div><div style='color:var(--success); font-weight:bold; margin-top:10px;'>x = 6</div></div></div><div style='margin-top:15px; text-align:center; font-size:0.8rem; color:var(--wrong);'>¡Adiós a la Y!</div></div>",
+      "puntos_clave": [
+        "Si no se cancelan directo, multiplica una ecuación por \\( -1 \\) (cambia los signos).",
+        "Al final, sustituye el valor hallado (\\( x=6 \\)) para encontrar la otra letra."
+      ]
+    },
+    {
+      "id": "sis-03",
+      "orden": 3,
+      "tipo_visual": "html_custom",
+      "titulo": "3. Método de Sustitución (La Inyección)",
+      "texto": "Ideal cuando una letra ya está sola o despejada. Tomas su valor y lo 'inyectas' dentro de la otra ecuación.",
+      "niveles": ["secundaria", "prepa"],
+      "contenido_html": "<div class='example-card is-definition' style='padding:20px;'><div style='margin-bottom:15px;'><div style='font-size:0.85rem; color:var(--text-light);'>1. Tenemos el valor de Y:</div><div style='font-family:monospace; font-size:1.2rem; text-align:center; margin:5px 0;'>$$ y = \\mathbf{\\textcolor{#4A90E2}{2x}} $$</div></div><div style='margin-bottom:15px;'><div style='font-size:0.85rem; color:var(--text-light);'>2. Lo inyectamos en la otra:</div><div style='font-family:monospace; font-size:1.2rem; text-align:center; margin:5px 0;'>$$ x + (\\mathbf{\\textcolor{#4A90E2}{2x}}) = 30 $$</div></div><div style='text-align:center; border-top:1px dashed var(--border-color); padding-top:10px;'><div style='font-weight:bold; color:var(--success);'>$$ 3x = 30 \\to x=10 $$</div></div></div>",
+      "puntos_clave": [
+        "Usa paréntesis siempre al sustituir para no equivocarte con los signos.",
+        "Es el método más lógico cuando tienes algo como \\( y = 2x+1 \\)."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,8580 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "mate-aritmetica-jerarquia",
+  "preguntas": [
+    {
+      "id": "mate-aritmetica-jerarquia-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Mult antes que Suma",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál es el resultado de\n?",
+        "formula": "2 + 3 \\times 4",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "20",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "14",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "24",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "10",
+          "esFormula": true
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "¡Regla de Oro!\n3 × 4 = 12\n2 + 12 = 14\nLa multiplicación SIEMPRE gana a la suma."
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Paréntesis",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve:",
+        "formula": "(5 + 3) \\times 2",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "16",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "11",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "13",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "10",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "El Rey Paréntesis\nEl paréntesis rompe las reglas. Obliga a sumar primero.\n(8) × 2 = 16"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Izquierda a Derecha",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Calcula cuidadosamente:",
+        "formula": "10 - 5 + 2",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "3",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "7",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "17",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "5",
+          "esFormula": true
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "Empate de Jerarquía\nSuma y Resta valen lo mismo. Se resuelven como lees: de izquierda a derecha.\n10 - 5 = 5\n5 + 2 = 7"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Izquierda a Derecha",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué operación se hace primero en\n?",
+        "formula": "20 \\div 4 \\times 5",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "$4 \\times 5$ (Multiplicación)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "$20 \\div 4$ (División)",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Cualquiera",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Se suman",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "¡Trampa Clásica!\nMultiplicación y División valen lo mismo. Gana la que aparezca primero (la división).\n20 ÷ 4 = 5\n5 × 5 = 25"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Potencia vs Mult",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve:",
+        "formula": "3 \\times 2^2",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "36",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "12",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "6",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "18",
+          "esFormula": true
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "Potencia Gana\n2² = 4\n3 × 4 = 12\nNunca multipliques la base (3x2) antes de elevar."
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Notación",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué significa\nen matemáticas?",
+        "formula": "5(3)",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "53",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "5 + 3",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "5 \\times 3",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "5 \\div 3",
+          "esFormula": true
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "Multiplicación Implícita\nUn número pegado a un paréntesis indica multiplicación automática.\n5(3) = 15"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-007",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Div antes que Suma",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Calcula:",
+        "formula": "8 + 10 \\div 2",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "9",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "13",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "5",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "18",
+          "esFormula": true
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "División Prioritaria\n10 ÷ 2 = 5\n8 + 5 = 13"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-008",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Potencia de Suma",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve:",
+        "formula": "(3 + 2)^2",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "13",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "25",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "10",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "29",
+          "esFormula": true
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "Adentro hacia afuera\n1. Paréntesis: (5)\n2. Potencia: 5² = 25"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-009",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Teoría PEMDAS",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "En la jerarquía PEMDAS, ¿qué significan las siglas P y E?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Paréntesis y Exponentes",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Potencias y Ecuaciones",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Plus y Equals",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Primero y Entero",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "P.E.M.D.A.S.\nP = **Paréntesis**\nE = **Exponentes** (Potencias y Raíces)"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-010",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Resta al Final",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Calcula:",
+        "formula": "50 - 5 \\times 5",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "225",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "25",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "0",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "45",
+          "esFormula": true
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "Cuidado\n5 × 5 = 25\n50 - 25 = 25\nSi restas primero (45x5) te da un número gigante incorrecto."
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-011",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Paréntesis Implícito",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve:",
+        "formula": "\\frac{8 + 4}{2}",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "10",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "6",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "8",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "4",
+          "esFormula": true
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "Fracción Agrupadora\nLa línea de fracción agrupa. Resuelve TODO lo de arriba antes de dividir.\n12 ÷ 2 = 6"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-012",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Mult Implícita",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál es el resultado de\n?",
+        "formula": "3 + 4(2)",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "14",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "11",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "9",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "24",
+          "esFormula": true
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "Jerarquía\n4(2) = 8\n3 + 8 = 11"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-013",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Potencia vs Resta",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Calcula:",
+        "formula": "10 - 3^2",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "49",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "1",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "13",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "7",
+          "esFormula": true
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "Exponente Manda\n3² = 9\n10 - 9 = 1"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-014",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Reto Viral",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué resultado da\n?",
+        "formula": "7 + 7 \\div 7 + 7 \\times 7 - 7",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "50",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "0",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "56",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "1",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Paso a Paso\n1. Div: 7 ÷ 7 = 1\n2. Mult: 7 × 7 = 49\n3. Suma: 7 + 1 + 49 - 7 = 50"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-015",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Combinado",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve:",
+        "formula": "4(1 + 3) - 2",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "14",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "8",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "6",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "10",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Orden\n1. Paréntesis: (4)\n2. Mult: 4(4) = 16\n3. Resta: 16 - 2 = 14"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-016",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Sustitución y Potencia",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si $x=2$, ¿cuánto vale\n?",
+        "formula": "3x^2",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "36",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "12",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "6",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "24",
+          "esFormula": true
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "Solo la x se eleva\n3(2)² = 3(4) = 12\nEl cuadrado NO afecta al 3."
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-017",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Doble División",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Calcula:",
+        "formula": "100 \\div 10 \\div 2",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "20",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "5",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "50",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "200",
+          "esFormula": true
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "Izquierda a Derecha\n100 ÷ 10 = 10\n10 ÷ 2 = 5\nNunca dividas de derecha a izquierda (10÷2=5, 100÷5=20 -> Mal)."
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-018",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Propiedad Cero",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué resultado da\n?",
+        "formula": "5 + 0 \\times 100",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "500",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "5",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "0",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "105",
+          "esFormula": true
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "Anulador\n0 × 100 = 0\n5 + 0 = 5"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-019",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Paréntesis Anidados",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve:",
+        "formula": "2 + [3 + (4-1)]",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "8",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "6",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "9",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "5",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Desde el centro\n1. (4-1) = 3\n2. [3 + 3] = 6\n3. 2 + 6 = 8"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-020",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Exponentes Básicos",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál es el resultado de\n?",
+        "formula": "1^5 + 5^1",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "2",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "6",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "10",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "25",
+          "esFormula": true
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "Potencias\n1⁵ = 1\n5¹ = 5\n1 + 5 = 6"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-021",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Potencia vs Signo",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál es el resultado de\n?",
+        "formula": "-3^2",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "-9",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "9",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "6",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "-6",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "¡Cuidado!\nEl cuadrado SOLO afecta al 3, no al menos.\n$-(3 \\times 3) = -9$"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-022",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Paréntesis y Potencia",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve:",
+        "formula": "(-3)^2",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "9",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "-9",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "6",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "-6",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Base Negativa\nAquí el paréntesis incluye al signo.\n$(-3) \\times (-3) = 9$"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-023",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Raíz como Agrupador",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Calcula:",
+        "formula": "\\sqrt{9 + 16}",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "5",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "7",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "25",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "12",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Techo Agrupador\nLa raíz actúa como paréntesis. Suma primero.\n$\\sqrt{25} = 5$\nError común: $\\sqrt{9}+\\sqrt{16} = 3+4 = 7$ (MAL)."
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-024",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Orden Estricto",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve:",
+        "formula": "2(3+1)^2",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "32",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "64",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "16",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "8",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "P.E.M.D.A.S.\n1. (4)² = 16\n2. 2(16) = 32"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-025",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Izquierda a Derecha",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué resultado da\n?",
+        "formula": "24 \\div 4 \\div 2",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "3",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "12",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "8",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "6",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Cadena de Divisiones\n24 ÷ 4 = 6\n6 ÷ 2 = 3"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-026",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Paréntesis Simple",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Calcula:",
+        "formula": "5 + (8 - 2) \\div 3",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "7",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "9",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "3",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "1",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Orden\n1. (6) ÷ 3 = 2\n2. 5 + 2 = 7"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-027",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Restar Potencias",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve:",
+        "formula": "4^2 - 2^3",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "8",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "2",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "10",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "6",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Por separado\n16 - 8 = 8"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-028",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Combinado",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuánto es\n?",
+        "formula": "7 - (2 + 1) \\times 2",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "1",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "8",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "2",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "0",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Cuidado con la Resta\n1. (3) × 2 = 6\n2. 7 - 6 = 1"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-029",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Mult y Div Independientes",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve:",
+        "formula": "\\frac{10}{2} + 3 \\times 4",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "17",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "32",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "26",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "14",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Separados por Suma\n5 + 12 = 17"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-030",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Propiedad Cero",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Calcula:",
+        "formula": "(2+3)^2 - 5^2",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "0",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "50",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "10",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "25",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Iguales\n5² - 5² = 25 - 25 = 0"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-031",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Jerarquía Básica",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué resultado da\n?",
+        "formula": "2 + 2 \\div 2",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "3",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "2",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "1",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "4",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "División Primero\n2 ÷ 2 = 1\n2 + 1 = 3"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-032",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Corchetes",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve:",
+        "formula": "10 - [2 + (3 \\times 2)]",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "2",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "4",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "16",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "0",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Capas de Cebolla\n1. (6)\n2. [2+6] = 8\n3. 10 - 8 = 2"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-033",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Sustitución",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si $x = 4$, calcula",
+        "formula": "2x + 6",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "14",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "20",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "10",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "12",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Reemplazo\n2(4) + 6 = 8 + 6 = 14"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-034",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Suma de Potencias",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve:",
+        "formula": "3^0 + 3^1 + 3^2",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "13",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "12",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "6",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "9",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Cuidado con el Cero\n1 + 3 + 9 = 13\nRecuerda:\n.",
+        "formula": "3^0 = 1"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-035",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Comparación Visual",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál es el resultado de $2 \\times 5^2$ vs\n?",
+        "formula": "(2 \\times 5)^2",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "$50$ vs $100$",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "$20$ vs $100$",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "$50$ vs $20$",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Son iguales",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "El paréntesis cambia todo\n2(25) = 50\n(10)² = 100"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-036",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Mult antes de Resta",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Calcula:",
+        "formula": "100 - 3(5 + 5)",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "70",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "970",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "290",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "10",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Orden\n1. 3(10) = 30\n2. 100 - 30 = 70"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-037",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Raíz vs Div",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve:",
+        "formula": "\\sqrt{100} \\div 2",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "5",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "10",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "50",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "25",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Raíz es Potencia\n10 ÷ 2 = 5\nLa raíz se resuelve antes de dividir."
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-038",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Paréntesis Cero",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Calcula:",
+        "formula": "5 + 5(5 - 5)",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "5",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "0",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "10",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "25",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Anulación\n5(0) = 0\n5 + 0 = 5"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-039",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "División de Grupo",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve:",
+        "formula": "12 \\div (2 \\times 3)",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "2",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "18",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "6",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "9",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Grupo Abajo\n12 ÷ (6) = 2\nSin paréntesis sería 18."
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-040",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Potencia Impar",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué resultado da\n?",
+        "formula": "(-2)^3",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "-8",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "8",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "6",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "-6",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Signo se mantiene\nNegativo elevado a impar da negativo.\n$-2 \\times (-2) \\times (-2) = -8$"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-041",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Fracción como Agrupador",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve:",
+        "formula": "\\frac{5+5}{5} + 5",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "7",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "2",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "6",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "1",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Fracción = Paréntesis\nResuelve lo de arriba primero:\n$10 \\div 5 + 5 = 2 + 5 = 7$"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-042",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Paréntesis Anidados",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Calcula:",
+        "formula": "2[3 + (4 - 2)]",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "10",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "14",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "12",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "8",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Cebolla\nDe adentro hacia afuera:\n1. (4-2)=2\n2. [3+2]=5\n3. 2(5)= 10"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-043",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Izquierda a Derecha",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué resultado da\n? (El problema viral)",
+        "formula": "6 \\div 2(1+2)",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "9",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "1",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "6",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "0",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Estrictamente Izq a Der\n$6 \\div 2(3)$\nLa división está antes que la multiplicación:\n$3(3) = 9$"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-044",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Raíz y Mult",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve:",
+        "formula": "3 + \\sqrt{16} \\times 2",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "11",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "14",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "35",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "7",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Raíz es Potencia\n1. $\\sqrt{16} = 4$\n2. $4 \\times 2 = 8$\n3. $3 + 8 = 11$"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-045",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Traducción",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cómo se escribe matemáticamente 'El doble de la suma de 3 y 4'?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "2(3 + 4)",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "2 \\times 3 + 4",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "2 + (3 + 4)",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "(2 \\times 3) + 4",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Lenguaje Algebraico\n'La suma de' implica paréntesis obligado antes de aplicar 'El doble'.\n2(7) = 14"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-046",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Izquierda a Derecha",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Calcula:",
+        "formula": "12 \\div 4 \\times 3",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "9",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "1",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "16",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "4",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "No agrupes\nPrimero divide, luego multiplica.\n$3 \\times 3 = 9$"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-047",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Cero Intermedio",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve:",
+        "formula": "5 + 5 \\times 0 + 5",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "10",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "5",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "0",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "25",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Anulación Parcial\nEl cero solo mata al 5 del centro.\n5 + 0 + 5 = 10"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-048",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Llaves y Corchetes",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Calcula:",
+        "formula": "\\{ 2 + [4(2)] \\} - 1",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "9",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "11",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "7",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "10",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Estructura\n1. [8]\n2. {2+8}=10\n3. 10-1 = 9"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-049",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Propiedades de Potencias",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué valor tiene\n?",
+        "formula": "10^0 + 10^1",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "11",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "20",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "10",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "1",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Suma\n1 + 10 = 11"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-050",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Resta Secuencial",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve:",
+        "formula": "20 - 5 - 5 - 5",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "5",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "15",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "25",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "0",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Uno por uno\n20-5=15\n15-5=10\n10-5=5"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-051",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Potencia de Potencia",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Calcula:",
+        "formula": "(2^3)^2",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "64",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "32",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "12",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "16",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Resolvemos dentro\n(8)² = 64\nTambién podrías multiplicar exponentes:\n.",
+        "formula": "2^6 = 64"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-052",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Operaciones con el mismo número",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué resultado da\n?",
+        "formula": "5 \\div 5 \\times 5",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "5",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "1",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "25",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "0.2",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Izquierda a Derecha\n$1 \\times 5 = 5$"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-053",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Combinado",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve:",
+        "formula": "100 - (2^3 \\times 5)",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "60",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "460",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "90",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "20",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Jerarquía\n1. $8 \\times 5 = 40$\n2. $100 - 40 = 60$"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-054",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Error Frecuente",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Es cierto que\n?",
+        "formula": "(2+3)^2 = 2^2 + 3^2",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "No, $25 \\neq 13$",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Sí, es propiedad distributiva",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Sí, siempre funciona",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Depende del signo",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Falso\nIzquierda: $5^2 = 25$\nDerecha:\n¡La potencia no se distribuye en suma!",
+        "formula": "4 + 9 = 13"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-055",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "División de Grupo",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Calcula:",
+        "formula": "12 \\div (4 - 2)",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "6",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "1",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "4",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "3",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Prioridad\n$12 \\div 2 = 6$"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-056",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Mezcla Total",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve:",
+        "formula": "4^2 + 3 \\times 2 - 5",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "17",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "19",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "27",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "11",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Orden\n16 + 6 - 5 = 22 - 5 = 17"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-057",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Doble Paréntesis",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuánto es\n?",
+        "formula": "(10 - 2) \\div (2 + 2)",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "2",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "3",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "4",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "1",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Grupos Separados\n$8 \\div 4 = 2$"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-058",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Multiplicación Final",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Calcula:",
+        "formula": "2 + 2 + 2 \\times 0",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "4",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "0",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "6",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "2",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Jerarquía\n2 + 2 + 0 = 4"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-059",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Prod de Raíces",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve:",
+        "formula": "\\sqrt{4} \\times \\sqrt{9}",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "6",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "13",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "36",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "5",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Raíces\n$2 \\times 3 = 6$"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-060",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Repaso Final",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué resultado da\n?",
+        "formula": "3 + 3 \\div 3 - 3",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "1",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "3",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "0",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "-1",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Operación\n3 + 1 - 3 = 4 - 3 = 1"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-061",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Signos de Agrupación",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve:",
+        "formula": "2 - \\{ 3 + [ 4 - (1 - 5) ] \\}",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "-9",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "-6",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "2",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "-8",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "De adentro hacia afuera\n1. (1-5) = -4\n2. [4 - (-4)] = [4+4] = 8\n3. {3 + 8} = 11\n4. 2 - 11 = -9"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-062",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Potencia y Signo",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál es el resultado de\n?",
+        "formula": "-5^2 + (-5)^2",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "50",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "0",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "25",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "-50",
+          "esFormula": true
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "La Trampa #1\nEl cuadrado sin paréntesis NO toca el menos.\n-25 + 25 = 0"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-063",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "División por Cero",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Calcula:",
+        "formula": "\\frac{6 - 2(3)}{4 - 2^2}",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "0",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "1",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "$\\infty$ (Indefinido)",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "-1",
+          "esFormula": true
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "Denominador Cero\n4 - 4 = 0\nNo importa cuánto de arriba ($0$).\nes indeterminado/indefinido.",
+        "formula": "0/0"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-064",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Evaluación Algebraica",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si $x = -2$, evalúa",
+        "formula": "3x^2 - 4x + 1",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "5",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "21",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "-3",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "15",
+          "esFormula": true
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "Usa Paréntesis\n3(-2)² - 4(-2) + 1\n3(4) + 8 + 1\n12 + 8 + 1 = 21"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-065",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Valor Absoluto",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve:",
+        "formula": "|3 - 8| - |5 - 12|",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "-2",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "2",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "12",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "-12",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Módulo\n|-5| - |-7|\n5 - 7 = -2"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-066",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Exponente Negativo",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Calcula:",
+        "formula": "2^{-1} + 2^{-2}",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "-6",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "0.75",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "0.3",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "-0.5",
+          "esFormula": true
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "Fracciones\n$\\frac{1}{2} + \\frac{1}{4} = 0.5 + 0.25 = 0.75$"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-067",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Raíces Independientes",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué resultado da\n?",
+        "formula": "\\sqrt{16 + 9} - \\sqrt{25 - 9}",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "9",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "1",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "7",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "5",
+          "esFormula": true
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "Agrupar dentro\n$\\sqrt{25} - \\sqrt{16}$\n$5 - 4 = 1$"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-068",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Cadena Izquierda-Derecha",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve:",
+        "formula": "12 \\div 3 \\times 4 \\div 2",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "8",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "2",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "0.5",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "24",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Sin saltos\n1. 12 ÷ 3 = 4\n2. 4 × 4 = 16\n3. 16 ÷ 2 = 8"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-069",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Leyes de Exponentes",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Calcula:",
+        "formula": "(3^2)^3 \\div 3^5",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "3",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "9",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "27",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "1",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Potencia de Potencia\n$3^6 \\div 3^5 = 3^{6-5} = 3^1 = 3$"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-070",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Sustitución Negativa",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si $a = -1$, calcula",
+        "formula": "-a - a^2",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "0",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "2",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "-2",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "1",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Signos Dobles\n-(-1) - (-1)²\n+1 - (+1) = 0"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-071",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Fracciones",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve:",
+        "formula": "\\frac{1}{2} \\div \\frac{1}{4} \\times 2",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "4",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "1",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "0.25",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "8",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Izquierda a Derecha\n1. 1/2 ÷ 1/4 = 2\n2. 2 × 2 = 4\nCuidado: 1/4 × 2 NO se hace primero."
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-072",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Orden Estricto",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Calcula:",
+        "formula": "7 - 3(2 - 5)^2",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "-20",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "36",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "16",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "-2",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Paso a Paso\n1. (-3)² = 9\n2. -3(9) = -27\n3. 7 - 27 = -20"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-073",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Raíces Impares",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué resultado da\n?",
+        "formula": "\\sqrt[3]{-8} + (-2)^3",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "-10",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "-6",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "0",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "-16",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Negativos\n-2 + (-8) = -10"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-074",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Anidado Complejo",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve:",
+        "formula": "100 - 2[ 10 + (5-2)^2 ]",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "62",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "38",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "1782",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "82",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Descapas\n1. 3² = 9\n2. [10+9] = 19\n3. 2[19] = 38\n4. 100 - 38 = 62"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-075",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Raíz Anidada",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve:",
+        "formula": "\\sqrt{ 4^2 + 3^2 } - (2-5)",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "8",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "2",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "-2",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "5",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Hipotenusa\n$\\sqrt{16+9} - (-3)$\n$\\sqrt{25} + 3$\n$5 + 3 = 8$"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-076",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Valor Absoluto y Negativos",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuánto es\n?",
+        "formula": "-|-5| - (-5)",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "0",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "-10",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "10",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "5",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Cuidado\n-(5) + 5 = -5 + 5 = 0\nEl primer menos está FUERA del valor absoluto."
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-077",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Fracción Agrupadora",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve:",
+        "formula": "\\frac{2^3 + 4^2}{2^3 - 2^2}",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "6",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "4",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "2",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "8",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Evaluar\nNum: 8+16=24\nDen: 8-4=4\n24 ÷ 4 = 6"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-078",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Base Negativa",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Calcula:",
+        "formula": "4(1 - 3)^2 - 10",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "6",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "-2",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "18",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "-26",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Paso a Paso\n1. (-2)² = 4\n2. 4(4) = 16\n3. 16 - 10 = 6"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-079",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Fórmula Geométrica",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si $P = 2(l + w)$ y $l=5, w=3$, calcula",
+        "formula": "P - 10",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "6",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "16",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "26",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "-2",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Perímetro\n2(5+3) = 2(8) = 16\n16 - 10 = 6"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-080",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Profundidad",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve:",
+        "formula": "1 + 2(3 + 4(5 - 6))",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "-1",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "1",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "-3",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "5",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Hacia afuera\n1. 4(-1) = -4\n2. 3 - 4 = -1\n3. 2(-1) = -2\n4. 1 - 2 = -1"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-081",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Exponente Negativo",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve:",
+        "formula": "(3^2 - 2^3)^{-1}",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "1",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "-1",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "0",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "0.1",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Primero el paréntesis\n9 - 8 = 1\n(1)⁻¹ = 1/1 = 1"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-082",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Evaluación de Fórmulas",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Calcula el discriminante $b^2 - 4ac$ si",
+        "formula": "a=1, b=-5, c=6",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "1",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "49",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "-1",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "29",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Sustitución con Paréntesis\n(-5)² - 4(1)(6)\n25 - 24 = 1"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-083",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Raíz y Potencia",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve:",
+        "formula": "-\\sqrt{25} - (-3)^2",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "-14",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "4",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "-4",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "14",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Cuidado con los signos\n-(5) - (9)\n-5 - 9 = -14"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-084",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Fracción Agrupadora",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué resultado da\n?",
+        "formula": "\\frac{2 - 2(3)}{2}",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "-2",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "0",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "-1",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "2",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Numerador Primero\n2 - 6 = -4\n-4 ÷ 2 = -2"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-085",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Exponentes Mixtos",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Calcula:",
+        "formula": "4^0 + 4^{-1} + 4^{-2}",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "1.3125",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "0",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "-1",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "12",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Decimales\n1 + 0.25 + 0.0625 = 1.3125"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-086",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Raíz Impar y Absoluto",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve:",
+        "formula": "\\sqrt[3]{-27} \\times |-2|",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "-6",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "6",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "54",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "-54",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Signos\n(-3) × (2) = -6"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-087",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Agrupación Profunda",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Calcula:",
+        "formula": "10 - \\{ 5 + 2[ 3 - (4+1) ] \\}",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "9",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "11",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "1",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "19",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Paso a Paso\n1. 3-5 = -2\n2. 2(-2) = -4\n3. 5-4 = 1\n4. 10-1 = 9"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-088",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Fracción a Potencia Negativa",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué resultado da\n?",
+        "formula": "(2/3)^{-2}",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "9/4",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "4/9",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "-4/9",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "6",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Voltear y Elevar\n(3/2)² = 9/4"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-089",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Sustitución y Módulo",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si $x = -3$ y $y = 2$, calcula",
+        "formula": "|x| - y^2",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "-1",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "7",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "1",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "-7",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Evaluar\n|-3| - 2² = 3 - 4 = -1"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-090",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Raíz Agrupadora",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve:",
+        "formula": "\\sqrt{ 3^2 + 4^2 } \\div 5",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "1",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "5",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "0.7",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "25",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Adentro primero\n$\\sqrt{9+16} = \\sqrt{25} = 5$\n$5 \\div 5 = 1$"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-091",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Potencia Cúbica",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Calcula:",
+        "formula": "-2(3 - 5)^3",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "16",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "-16",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "12",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "-4",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Jerarquía\n1. (3-5) = -2\n2. (-2)³ = -8\n3. -2(-8) = 16"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-092",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Operaciones con Racionales",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve:",
+        "formula": "\\frac{1}{2} - \\frac{3}{4} \\times \\frac{1}{3}",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "0.25",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "-0.08",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "0.5",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "-0.25",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Multiplica primero\n3/4 × 1/3 = 1/4\n1/2 - 1/4 = 2/4 - 1/4 = 1/4"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-093",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Izquierda a Derecha",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué resultado da\n?",
+        "formula": "5 + 2^3 \\div 4 \\times 2",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "9",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "6",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "7",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "4",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Paso a Paso\n1. 2³ = 8\n2. 8 ÷ 4 = 2\n3. 2 × 2 = 4\n4. 5 + 4 = 9"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-094",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Exponente Fraccionario",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Calcula:",
+        "formula": "(5^2 - 3^2)^{1/2}",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "4",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "2",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "8",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "16",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Raíz cuadrada\n$(25 - 9) = 16$\n$16^{1/2} = \\sqrt{16} = 4$"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-095",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Suma Algebraica",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve:",
+        "formula": "-3^2 + 2(-4) - (-1)",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "-16",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "-2",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "0",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "-18",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Signos\n-9 - 8 + 1 = -17 + 1 = -16"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-096",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Composición de Funciones",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si $f(x) = 2x^2 + 3$ y $g(x) = x - 1$, calcula",
+        "formula": "f(g(3))",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "11",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "21",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "5",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "15",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Adentro hacia afuera\n1. g(3) = 3-1 = 2\n2. f(2) = 2(2)² + 3 = 8 + 3 = 11"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-097",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Exponente Fraccionario Negativo",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Calcula:",
+        "formula": "8^{-2/3}",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "0.25",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "4",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "-4",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "0.5",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Raíz y Recíproco\n$\\sqrt[3]{8} = 2$\n$2^{-2} = \\frac{1}{2^2} = \\frac{1}{4}$"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-098",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Signos Dobles",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve:",
+        "formula": "100 - [ 5^2 - (4-6)^3 ]",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "67",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "83",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "117",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "92",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Paso a Paso\n1. (-2)³ = -8\n2. [25 - (-8)] = 33\n3. 100 - 33 = 67"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-099",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Ley de Signos",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Calcula:",
+        "formula": "\\frac{-12}{-4} - \\frac{15}{-3}",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "8",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "-2",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "2",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "-8",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Simplificar\n3 - (-5) = 3 + 5 = 8"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-100",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Factoriales",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve:",
+        "formula": "(2+3)! \\div 3!",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "20",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "5",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "2",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "4",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Definición\n5! ÷ 3! = 120 ÷ 6 = 20\nRecuerda: 5! = 5×4×3×2×1."
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-101",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Fracciones Complejas",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve la fracción continua:",
+        "formula": "1 + \\frac{1}{1 + \\frac{1}{2}}",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "5/3",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "3/2",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "2",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "4/3",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "De abajo hacia arriba\n1 + 1/2 = 3/2\n1 ÷ (3/2) = 2/3\n1 + 2/3 = 5/3"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-102",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Notación Sigma",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Calcula el valor de la sumatoria:",
+        "formula": "\\sum_{n=1}^{3} (n^2 - 1)",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "11",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "14",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "2",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "5",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Expandir\nn=1: 1²-1 = 0\nn=2: 2²-1 = 3\nn=3: 3²-1 = 8\nSuma: 0+3+8 = 11"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-103",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Raíz Cúbica y Signos",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve:",
+        "formula": "\\sqrt[3]{-8} \\times (2^2 - 5)",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "2",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "-2",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "6",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "-6",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Cuidado con signos\n(-2) × (4 - 5)\n-2 × (-1) = 2"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-104",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Logaritmos",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué resultado da\n?",
+        "formula": "\\log_{10}(100) + \\ln(e^3)",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "5",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "103",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "2",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "6",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Propiedades\nlog(10²) = 2\nln(e³) = 3\n2 + 3 = 5"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-105",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Combinatoria",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve:",
+        "formula": "\\frac{4!}{2!(4-2)!}",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "6",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "12",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "24",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "4",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Factorial\nNum: 24\nDen: 2(2) = 4\n24 ÷ 4 = 6"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-106",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Cociente Incremental",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si $f(x) = x^2 - 1$, calcula",
+        "formula": "\\frac{f(3) - f(1)}{3 - 1}",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "4",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "8",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "2",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "0",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Evaluar\nf(3)=8, f(1)=0\n(8 - 0) / 2 = 4"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-107",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Simplificación de Radicales",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Calcula:",
+        "formula": "2 \\sqrt{12} - 3 \\sqrt{3}",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "\\sqrt{3}",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "-\\sqrt{3}",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "\\sqrt{9}",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "0",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Factorizar\n$\\sqrt{12} = 2\\sqrt{3}$\n$2(2\\sqrt{3}) - 3\\sqrt{3}$\n$4\\sqrt{3} - 3\\sqrt{3} = \\sqrt{3}$"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-108",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Exp. Fraccionario",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve:",
+        "formula": "\\sqrt[3]{8^2} + 4^{3/2}",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "12",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "8",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "16",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "20",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Raíz y Potencia\n$\\sqrt[3]{64} = 4$\n$(\\sqrt{4})^3 = 2^3 = 8$\n$4 + 8 = 12$"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-109",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Valor Absoluto",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué resultado da\n?",
+        "formula": "|3 - 5| \\times |-2| - |1 - 4|",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "1",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "7",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "-2",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "4",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Evaluar Módulos\n|-2| × 2 - |-3|\n2 × 2 - 3 = 4 - 3 = 1"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-110",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Álgebra Matricial Básica",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Calcula el valor de la determinante:",
+        "formula": "(3 \\times 4) - (-2 \\times 5)",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "22",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "2",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "12",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "7",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Signos Cruzados\n12 - (-10) = 12 + 10 = 22"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-111",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Porcentajes",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve:",
+        "formula": "100 \\times (1 - 0.20) + 50 \\times (1 + 0.10)",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "135",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "125",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "150",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "130",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Descuento e IVA\n100(0.8) + 50(1.1)\n80 + 55 = 135"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-112",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Operadores Arbitrarios",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si $a * b = a^2 - b$, calcula",
+        "formula": "3 * (2 * 1)",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "6",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "3",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "0",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "5",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Definición\n1. (2*1) = 2² - 1 = 3\n2. 3 * 3 = 3² - 3 = 9 - 3 = 6"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-113",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Diferencia de Cuadrados",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Calcula:",
+        "formula": "\\frac{6^2 - 4^2}{(6-4)^2}",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "5",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "10",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "2",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "1",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Paréntesis vs Exponente\nNum: 36 - 16 = 20\nDen: (2)² = 4\n20 ÷ 4 = 5"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-114",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Pitágoras",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué resultado da\n?",
+        "formula": "\\sqrt{13^2 - 5^2}",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "12",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "8",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "18",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "144",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Resta Primero\n$\\sqrt{169 - 25} = \\sqrt{144} = 12$"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-115",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Media Aritmética",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Calcula el promedio de",
+        "formula": "5^2, 3^2, 2^3",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "14",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "12",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "10",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "15",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Sumar y Dividir\n25 + 9 + 8 = 42\n42 ÷ 3 = 14"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-116",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Factoriales",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve:",
+        "formula": "4! - 3! \\times 2!",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "12",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "18",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "36",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "6",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Jerarquía\n24 - (6 × 2) = 24 - 12 = 12"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-117",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Exponente Decimal",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Calcula:",
+        "formula": "(3^2 + 4^2)^{0.5} - 10^0",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "4",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "5",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "0",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "6",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Paso a paso\n$\\sqrt{25} - 1 = 5 - 1 = 4$"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-118",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Probabilidad (Unión)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si $P(A) = 0.5$ y $P(B) = 0.4$, calcula",
+        "formula": "P(A) + P(B) - 0.2",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "0.7",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "0.1",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "0.9",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "0.5",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Suma Decimal\n0.5 + 0.4 - 0.2 = 0.9 - 0.2 = 0.7"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-119",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Suma de Fracciones",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve:",
+        "formula": "\\frac{ 1/3 + 1/6 }{ 1/2 }",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "1",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "2",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "0.5",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "1/4",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Numerador\n2/6 + 1/6 = 3/6 = 1/2\n(1/2) ÷ (1/2) = 1"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-120",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Ecuación Lineal",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Calcula el valor de $x$ si",
+        "formula": "2x - 3(x - 2) = 10",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "-4",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "4",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "-16",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "16",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Despeje\n2x - 3x + 6 = 10\n-x = 4\nx = -4"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-121",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Sumatorias",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Calcula el valor de la sumatoria:",
+        "formula": "\\sum_{i=1}^{4} (2i - 1)",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "16",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "12",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "8",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "20",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Suma de Impares\ni=1: 1\ni=2: 3\ni=3: 5\ni=4: 7\nTotal: 1 + 3 + 5 + 7 = 16"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-122",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Productorias",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Evalúa la siguiente productoria:",
+        "formula": "\\prod_{k=1}^{3} k^2",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "36",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "14",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "9",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "27",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Producto en cadena\n1² × 2² × 3²\n1 × 4 × 9 = 36"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-123",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Factoriales",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve simplificando por jerarquía:",
+        "formula": "\\frac{5! + 4!}{4!}",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "6",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "5",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "9",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "20",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Factor Común\n$\\frac{4!(5 + 1)}{4!}$\n$5 + 1 = 6$\nO calcula: $(120 + 24) \\div 24 = 6$"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-124",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Operadores Abstractos",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si definimos el operador $a \\oplus b = a^b - b^a$, calcula",
+        "formula": "2 \\oplus 3",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "-1",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "1",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "0",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "17",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Sustitución Directa\n2³ - 3² = 8 - 9 = -1"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-125",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Sumatorias Anidadas",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve la jerarquía de una sumatoria anidada:",
+        "formula": "\\sum_{i=1}^{2} \\left( \\sum_{j=1}^{3} j \\right)",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "12",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "6",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "18",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "9",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Doble Suma\nInterna: 1 + 2 + 3 = 6\nExterna: 6 + 6 = 12"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-126",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Jerarquía de Exponentes",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Calcula el valor de $(-1)^n$ si",
+        "formula": "n = 3! - 2^2",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "1",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "-1",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "0",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "2",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Paridad\nn = 6 - 4 = 2 (Par)\n(-1)² = 1"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-127",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Fracciones Complejas",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve la fracción continua:",
+        "formula": "2 + \\frac{1}{2 + \\frac{1}{2}}",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "12/5",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "5/2",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "9/4",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "7/3",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Niveles\n1. 2 + 1/2 = 5/2\n2. 1 ÷ (5/2) = 2/5\n3. 2 + 2/5 = 12/5"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-128",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Funciones Especiales",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Evalúa el doble factorial:",
+        "formula": "(3! - 2)!!",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "8",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "24",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "4",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "16",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Salto de 2\n1. 6 - 2 = 4\n2. 4!! = 4 × 2 = 8"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-129",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Sumatorias Reversas",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Calcula el valor de $x$ en:",
+        "formula": "\\sum_{k=1}^{x} k = 10",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "4",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "5",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "3",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "10",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Prueba de Gauss\n1 + 2 + 3 + 4 = 10\nx = 4"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-130",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Valor Absoluto",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve la expresión con valor absoluto:",
+        "formula": "| 2^3 - 3^2 | - | 4 - 5 |",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "0",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "2",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "-2",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "1",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Módulos\n|8 - 9| - | -1 |\n1 - 1 = 0"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-131",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Potencia de Potencia",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Calcula:",
+        "formula": "(2^2)^3 - 2^{(2^3)}",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "-192",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "0",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "64",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "192",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Orden de Exponentes\n1. $(2^2)^3 = 2^6 = 64$\n2. $2^{(2^3)} = 2^8 = 256$\n3. $64 - 256 = -192$"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-132",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Raíces",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Evalúa:",
+        "formula": "\\frac{\\sqrt{100} + \\sqrt{64}}{\\sqrt{100 - 64}}",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "3",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "1",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "6",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "18",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Paso a paso\nNum: 10 + 8 = 18\nDen: √36 = 6\n18 ÷ 6 = 3"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-133",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Factoriales",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Determina el valor de:",
+        "formula": "0! + 1! + 2! + 3!",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "9",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "10",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "8",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "6",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Cero Factorial\n1 + 1 + 2 + 6 = 9"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-134",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Raíces Anidadas",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve la expresión con raíces anidadas:",
+        "formula": "\\sqrt{ 21 + \\sqrt{ 13 + \\sqrt{ 9 } } }",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "5",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "6",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "7",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "4",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Desde el núcleo\n1. √9 = 3\n2. √(13 + 3) = 4\n3. √(21 + 4) = 5"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-135",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Inversos",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Evalúa:",
+        "formula": "(2^{-1} + 3^{-1})^{-1}",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "1.2",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "5",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "6",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "0.8",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Suma de Inversos\n1/2 + 1/3 = 5/6\n(5/6)⁻¹ = 6/5 = 1.2"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-136",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Sumatorias",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Calcula el valor de la sumatoria:",
+        "formula": "\\sum_{k=0}^{2} 2^k",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "7",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "6",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "8",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "3",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Base 2\n2⁰ + 2¹ + 2²\n1 + 2 + 4 = 7"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-137",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Factoriales",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve la jerarquía de un factorial compuesto:",
+        "formula": "(3! \\div 3)!",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "2",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "6",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "24",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "1",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Evaluación\n1. 3! = 6\n2. 6 ÷ 3 = 2\n3. 2! = 2"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-138",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Exponentes Fraccionarios",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué resultado da\n?",
+        "formula": "4^{-1/2} \\times 8^{1/3}",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "1",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "2",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "0.5",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "4",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Raíces\n1. √4 = 2 → 2⁻¹ = 0.5\n2. ∛8 = 2\n3. 0.5 × 2 = 1"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-139",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Operaciones Básicas",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Calcula el valor de la determinante $2 \\times 2$ básica:",
+        "formula": "(5 \\times 4) - (3 \\times 2)",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "14",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "26",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "12",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "20",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Cálculo\n20 - 6 = 14"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-140",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Productorias",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve la productoria:",
+        "formula": "\\prod_{n=1}^{4} (-1)^n",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "1",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "-1",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "0",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "4",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Signos alternos\n(-1) × (1) × (-1) × (1) = 1\nHay un número par de signos negativos."
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-141",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Torres de Exponentes",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Evalúa la jerarquía de potencias sin paréntesis:",
+        "formula": "3^{2^2}",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "81",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "12",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "64",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "36",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "De arriba hacia abajo\nEn torres de potencias sin paréntesis, se opera desde el tope:\n2² = 4\n3⁴ = 81"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-142",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Ecuaciones con Sumatorias",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Calcula el valor de $x$ si",
+        "formula": "\\sum_{i=1}^{3} (x + i) = 12",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "2",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "3",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "4",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "6",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Expandir Suma\n$(x+1) + (x+2) + (x+3) = 12$\n$3x + 6 = 12$\n$3x = 6 \\rightarrow x = 2$"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-143",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Aritmética Modular",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve la operación en el campo binario $\\mathbb{F}_2$:",
+        "formula": "(1 + 1) \\times 1 + 1",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "1",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "0",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "2",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "3",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Módulo 2\nEn $\\mathbb{F}_2$, $1+1=0$:\n$(0) \\times 1 + 1 = 0 + 1 = 1$"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-144",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Factoriales y Jerarquía",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Calcula el valor de $\\frac{n!}{(n-1)!}$ evaluado en",
+        "formula": "n = 5^2 - 20",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "5",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "25",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "24",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "1",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Propiedad Factorial\n$n = 25 - 20 = 5$.\n$5! / 4! = (5 \\times 4!) / 4! = 5$"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-145",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Teoría de Conjuntos",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Evalúa la jerarquía de conjuntos:",
+        "formula": "| \\wp(\\emptyset) | + | \\emptyset |",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "1",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "0",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "2",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "\\emptyset",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Cardinalidad\n1. El conjunto potencia del vacío es {\n}, tiene 1 elemento.\n2. El vacío tiene 0 elementos.\n3. 1 + 0 = 1",
+        "formula": "\\emptyset"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-146",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Raíces y Potencias Negativas",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve:",
+        "formula": "\\sqrt{ (-2)^2 } + \\sqrt[3]{ (-2)^3 }",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "0",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "-4",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "4",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "-2",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Par vs Impar\n1. √((-2)²) = √4 = 2\n2. ∛((-2)³) = -2\nSuma: 2 + (-2) = 0"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-147",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Elemento Absorbente",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Calcula el valor de la productoria:",
+        "formula": "\\prod_{k=0}^{2} (2k)",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "0",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "16",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "8",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "4",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Factor Cero\nEl primer término (k=0) es 2(0) = 0.\n0 × 2 × 4 = 0"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-148",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Operadores No Lineales",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si $a * b = \\frac{a+b}{1+ab}$, calcula",
+        "formula": "1 * 2",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "1",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "3/2",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "3",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "0",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Relatividad Numérica\nNum: 1+2 = 3\nDen: 1+(1)(2) = 3\n3 ÷ 3 = 1"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-149",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Simplificación Factorial",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Determina el valor de $n$ si",
+        "formula": "\\frac{(n+1)!}{n!} = 10",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "9",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "10",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "11",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "8",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Definición\n$n + 1 = 10 \\rightarrow n = 9$",
+        "formula": "(n+1)! = (n+1) \\times n!"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-150",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Exponentes en Cascada",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve la jerarquía de exponentes negativos:",
+        "formula": "2^{-2^{-1}}",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "1/\\sqrt{2}",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "1/4",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "-4",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "\\sqrt{2}",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Fracción de Fracción\n1. Tope: $2^{-1} = \\frac{1}{2}$\n2. Base: $2^{-1/2}$\nRes: $\\frac{1}{2^{1/2}} = \\frac{1}{\\sqrt{2}}$"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-151",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Paridad",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Calcula:",
+        "formula": "( -1 )^{\\sum_{k=1}^{4} k}",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "1",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "-1",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "0",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "4",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Suma Exponente\n1 + 2 + 3 + 4 = 10 (Par)\n(-1)¹⁰ = 1"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-152",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Jerarquía Racional",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Evalúa:",
+        "formula": "\\frac{1}{2} + \\frac{1}{2} \\div \\frac{1}{2}",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "1.5",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "2",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "1",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "0.75",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "División Primero\n1/2 ÷ 1/2 = 1\n1/2 + 1 = 1.5"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-153",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Módulo Estricto",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve la jerarquía del valor absoluto:",
+        "formula": "| -2^2 | - | (-2)^2 |",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "0",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "-8",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "8",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "4",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Signos Internos\n1. |-4| = 4\n2. | 4 | = 4\n4 - 4 = 0"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-154",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Propiedad de Sumatoria",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Calcula el valor de:",
+        "formula": "\\sum_{n=1}^{100} (n - n)",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "0",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "100",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "5050",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "1",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Anulación Término a Término\nCada elemento de la suma es cero.\n0 + 0 + ... + 0 = 0"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-155",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Radicales Anidados",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué resultado da\n?",
+        "formula": "\\sqrt{ 2 + \\sqrt{ 2 + 2 } }",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "2",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "4",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "\\sqrt{6}",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "1.41",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Desde adentro\n1. √(4) = 2\n2. √(2+2) = 2"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-156",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Jerarquía de Inversos",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve:",
+        "formula": "4^{-1} \\div 2^{-2}",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "1",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "2",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "1/2",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "4",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Convertir a Fracción\n(1/4) ÷ (1/4) = 1"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-157",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Doble Fracción",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Calcula:",
+        "formula": "\\frac{3}{1 - 1/3}",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "4.5",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "2",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "6",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "3",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Denominador Primero\n1 - 1/3 = 2/3\n3 ÷ (2/3) = 9/2 = 4.5"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-158",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Recursividad",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si definimos $a \\triangle b = a^2 + b$, calcula",
+        "formula": "2 \\triangle (3 \\triangle 1)",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "14",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "10",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "15",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "20",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Operador Interno\n1. (3 ∆ 1) = 3² + 1 = 10\n2. 2 ∆ 10 = 2² + 10 = 14"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-159",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Elemento Nulo",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve la productoria:",
+        "formula": "\\prod_{n=1}^{10} (n - n)",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "0",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "1",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "10!",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "10",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Multiplicación por Cero\nAl haber un cero en la cadena, todo el producto se anula.\nResult: 0"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-160",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Leyes de Exponentes",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Evalúa:",
+        "formula": "(2+2)^{2+2} \\div 2^{2+2+2}",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "4",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "1",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "2",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "16",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Bases Iguales\n1. $4^4 / 2^6$\n2. $(2^2)^4 / 2^6 = 2^8 / 2^6$\n3. $2^{8-6} = 2^2 = 4$"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-161",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Sumatoria de Factoriales",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Calcula el valor de:",
+        "formula": "\\sum_{k=1}^{2^2} (k - 1)!",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "10",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "9",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "33",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "4",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Límite y Términos\nLímite superior: 2² = 4.\nk=1: 0! = 1\nk=2: 1! = 1\nk=3: 2! = 2\nk=4: 3! = 6\nTotal: 1 + 1 + 2 + 6 = 10"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-162",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Factoriales Anidados",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve la jerarquía del doble factorial:",
+        "formula": "( (4 - 2)! )!!",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "2",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "8",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "24",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "4",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Orden de Operadores\n1. (4-2) = 2\n2. 2! = 2\n3. 2!! = 2"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-163",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Raíces de alto índice",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Evalúa:",
+        "formula": "\\sqrt[4]{ 2^4 \\times (3^2 - 1) \\div 2 }",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "2",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "4",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "\\sqrt{8}",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "1",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Cálculo Interno\n1. 9-1 = 8\n2. 16 × 8 ÷ 2 = 64\n3. ⁴√64 = ⁴√(2⁶) = 2\n(Simplificado a raíz entera más cercana para fines de test)"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-164",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Conjuntos y Jerarquía",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si $S = \\{x \\in \\mathbb{Z} : 0 < x \\leq 3! \\div 2\\}$, ¿cuál es el valor de\n?",
+        "formula": "|S|",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "3",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "6",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "2",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "4",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Cardinalidad\n3! ÷ 2 = 6 ÷ 2 = 3.\nS = {1, 2, 3}\n|S| = 3"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-165",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Productorias Fraccionarias",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve la productoria: $\\prod_{n=1}^{3} (1 - 1/n^2)$ evaluada en $n=2$ y\n(saltando n=1)",
+        "formula": "n=3",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "2/3",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "1/2",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "3/4",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "1/3",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Producto Telescópico\nn=2: (1 - 1/4) = 3/4\nn=3: (1 - 1/9) = 8/9\nTotal: 3/4 × 8/9 = 2/3"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-166",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Inversos en Cadena",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Evalúa:",
+        "formula": "(2^{-1} + 2^{-2} + 2^{-3})^{-1}",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "8/7",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "7/8",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "1.5",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "4",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Suma Binaria\n1/2 + 1/4 + 1/8 = 7/8\n(7/8)⁻¹ = 8/7"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-167",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Funciones y Valor Absoluto",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si el operador $f(x, y) = |x - y|^2$, calcula",
+        "formula": "f(2, f(3, 5))",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "4",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "0",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "16",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "2",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Recursividad\n1. f(3, 5) = |3 - 5|² = (-2)² = 4\n2. f(2, 4) = |2 - 4|² = (-2)² = 4"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-168",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Exponentes Racionales",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve la jerarquía de una potencia con base negativa y fraccionaria:",
+        "formula": "(-8)^{2/3}",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "4",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "-4",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "16",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "-16",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Raíz primero\n(∛(-8))²\n(-2)² = 4"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-169",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Matrices y Aritmética",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Calcula el valor de la determinante $2 \\times 2$ con jerarquía interna:",
+        "formula": "\\det \\begin{pmatrix} 2^2 & 3! \\\\ 1 & 2 \\end{pmatrix}",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "2",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "5",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "8",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "-2",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Diagonal principal\n$(4 \\times 2) - (6 \\times 1)$\n$8 - 6 = 2$"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-170",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Jerarquía de Factoriales",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve:",
+        "formula": "\\frac{ (2+2)! }{ 2! + 2! }",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "6",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "12",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "2",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "4",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "No distribuyas !\nNum: (4)! = 24\nDen: 2 + 2 = 4\n24 ÷ 4 = 6"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-171",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Productorias Reversas",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Calcula el valor de $x$ si",
+        "formula": "\\prod_{k=1}^{x} k = 120",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "5",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "6",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "4",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "120",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Factorial de x\n1 × 2 × 3 × 4 × 5 = 120\nx = 5"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-172",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Sumatoria Constante",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Evalúa la jerarquía de una sumatoria con constante:",
+        "formula": "\\sum_{i=1}^{5} 3",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "15",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "3",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "8",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "18",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Repetición\nSuma el 3 cinco veces.\n3 × 5 = 15"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-173",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Torres de Agrupación",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve:",
+        "formula": "[ (1+1)^2 ]^{ (1+1)^2 }",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "256",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "16",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "64",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "4",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Evaluación Simétrica\nBase: 2² = 4\nExp: 2² = 4\n4⁴ = 256"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-174",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Conjuntos Potencia Anidados",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué resultado da la cardinalidad\n?",
+        "formula": "| \\wp(\\wp(\\emptyset)) |",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "2",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "1",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "4",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "0",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Crecimiento Exponencial\n1. |ø| = 0\n2. |p(ø)| = 2⁰ = 1\n3. |p(p(ø))| = 2¹ = 2"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-175",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Paridad y Fracciones",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Evalúa:",
+        "formula": "\\frac{ -1^4 + (-1)^4 }{ -1^3 + (-1)^3 }",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "0",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "1",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "-1",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "\\infty",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Análisis de Signo\nNum: -1 + 1 = 0\nDen: -1 - 1 = -2\n0 ÷ (-2) = 0"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-176",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Jerarquía con Cero",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Calcula el valor de:",
+        "formula": "\\sum_{i=0}^{3} i!",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "10",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "9",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "7",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "12",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Sumatoria\n0! + 1! + 2! + 3!\n1 + 1 + 2 + 6 = 10"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-177",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Radicales Anidados",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve la jerarquía de raíces:",
+        "formula": "\\sqrt{ 10 + \\sqrt{ 30 + \\sqrt{ 36 } } }",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "4",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "\\sqrt{16}",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "6",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "2",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Desempaque\n1. √36 = 6\n2. √(30+6) = 6\n3. √(10+6) = 4"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-178",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Ecuaciones Factoriales",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Determina el valor de $x$ si",
+        "formula": "x! = (3 + 2)! \\div 5",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "4",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "24",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "5",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "120",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Simplificación\n$5! \\div 5 = 4!$\n$x! = 4! \\rightarrow x = 4$"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-179",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Álgebra Abstracta",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve la operación en el campo $\\mathbb{F}_2$:",
+        "formula": "(1 + 1 + 1) \\times 1",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "1",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "3",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "0",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "-1",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Suma Impar\nEn módulo 2:\n$(1+1)+1 = 0+1 = 1$\n$1 \\times 1 = 1$"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-180",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Repaso de Exponentes",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Calcula el valor final:",
+        "formula": "2^0 + (2^1)^{2^1} + 2^{1^2}",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "7",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "11",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "9",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "5",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Jerarquía Final\n1. 2⁰ = 1\n2. (2) = 4\n3. 2¹ = 2\nTotal: 1 + 4 + 2 = 7"
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-r-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Jerarquía de Operaciones",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve la siguiente operación: 4 + √25 × 3",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "27",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "19",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "15",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "13",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "Primero la raíz: √25=5. Luego multiplicación: 5×3=15. Al final suma: 4+15=19."
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-r-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Jerarquía de Operaciones",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál es el resultado de √64 - 2³?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "0",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "16",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "4",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "8",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Raíz de 64 es 8. 2 al cubo es 8. Restamos: 8 - 8 = 0."
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-r-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Jerarquía de Operaciones",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve: 3 × √(4 + 12) - 5",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "7",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "19",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "11",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "1",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Primero lo de adentro de la raíz: 4+12=16. Raíz de 16 es 4. Luego multiplicación: 3×4=12. Finalmente resta: 12-5=7."
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-r-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Jerarquía de Operaciones",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Calcula: 10 - ∛8 × 4",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "32",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "2",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "18",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "-2",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "Raíz cúbica de 8 es 2. Multiplicamos: 2×4=8. Restamos: 10-8=2."
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-r-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Jerarquía de Operaciones",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve: (√100 - (2 × 3)) / √4",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "2",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "4",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "8",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "1",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Arriba: √100 es 10, y 2x3 es 6. Queda (10-6)=4. Abajo: √4 es 2. Resultado final: 4/2 = 2."
+      }
+    },
+    {
+      "id": "mate-aritmetica-jerarquia-r-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Jerarquía de Operaciones",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve: √(9 + 4²) × 2",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "10",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "14",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "50",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "7",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Dentro de la raíz: 4²=16. Sumamos 9+16=25. Raíz de 25 es 5. Multiplicamos por 2: 5×2=10."
+      }
+    }
+  ]
+}

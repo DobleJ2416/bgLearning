@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "uuid": "geo-analitica-parabola-002",
+    "bloque": "Geometría Analítica",
+    "tema": "La Parábola (Visual Pro)",
+    "video_info": {
+      "url": "https://youtu.be/dummy",
+      "id_youtube": "dummy",
+      "duracion": "15 min"
+    },
+    "tags": ["vertice", "foco", "ecuacion-ordinaria", "ecuacion-general", "completar-cuadrado"]
+  },
+  "contenido": [
+    {
+      "id": "par-01",
+      "orden": 1,
+      "tipo_visual": "html_custom",
+      "titulo": "1. Definición y Elementos Base",
+      "texto": "Es el lugar geométrico donde todo punto en la curva está exactamente a la misma distancia de un Foco y de una Directriz.",
+      "niveles": ["prepa", "uni"],
+      "contenido_html": "<div class='example-card is-theory' style='padding:15px;'><div class='custom-grid-row'><div class='box-result' style='border-color:var(--primary); background:rgba(74, 144, 226, 0.05);'><div style='font-size:1.5rem; margin-bottom:5px;'>📌</div><div style='font-weight:900; color:var(--primary); margin-bottom:5px;'>Vértice (V)</div><div style='font-size:0.8rem;'>La curva máxima (la 'puntita').</div></div><div class='box-result' style='border-color:var(--success); background:rgba(46, 204, 113, 0.05);'><div style='font-size:1.5rem; margin-bottom:5px;'>🔥</div><div style='font-weight:900; color:var(--success); margin-bottom:5px;'>Foco (F)</div><div style='font-size:0.8rem;'>El punto que vive 'adentro'.</div></div><div class='box-result' style='border-color:var(--accent); background:rgba(230, 126, 34, 0.05);'><div style='font-size:1.5rem; margin-bottom:5px;'>🪞</div><div style='font-weight:900; color:var(--accent); margin-bottom:5px;'>Directriz (D)</div><div style='font-size:0.8rem;'>La recta espejo 'detrás' de la curva.</div></div><div class='box-result' style='border-color:var(--wrong); background:rgba(231, 76, 60, 0.05);'><div style='font-size:1.5rem; margin-bottom:5px;'>📏</div><div style='font-weight:900; color:var(--wrong); margin-bottom:5px;'>Parámetro (p)</div><div style='font-size:0.8rem;'>Distancia sagrada: \\( V \\to F = p \\) y \\( V \\to D = p \\).</div></div><div class='box-result' style='border-color:var(--text); background:rgba(100, 100, 100, 0.05);'><div style='font-size:1.5rem; margin-bottom:5px;'>↔️</div><div style='font-weight:900; color:var(--text); margin-bottom:5px;'>Lado Recto (LR)</div><div style='font-size:0.8rem;'>Anchura de la campana. Fórmula: \\( LR = |4p| \\).</div></div></div></div>",
+      "puntos_clave": [
+        "El parámetro \\( p \\) siempre es la distancia desde el vértice. ¡Es tu regla de medir principal!"
+      ]
+    },
+    {
+      "id": "par-02",
+      "orden": 2,
+      "tipo_visual": "html_custom",
+      "titulo": "2. Ecuación Ordinaria (Canónica)",
+      "texto": "Nos dice dónde está el Vértice \\( (h, k) \\) y hacia dónde abre. El truco maestro: Mira quién es la variable <b>Lineal (sin exponente)</b>, porque esa manda la dirección.",
+      "niveles": ["prepa", "uni"],
+      "contenido_html": "<div class='example-card is-definition' style='padding:15px;'><div class='modern-table-wrapper'><table class='modern-table'><thead><tr><th>Apertura</th><th>La que manda (Lineal)</th><th>Ecuación Ordinaria</th></tr></thead><tbody><tr><td><strong style='color:var(--wrong); font-size:1.1rem;'>Vertical ↕️</strong></td><td>La \\( \\mathbf{\\textcolor{#E74C3C}{y}} \\)</td><td><div style='font-family:monospace; font-size:1.1rem;'>$$(x - \\mathbf{\\textcolor{#4A90E2}{h}})^2 = \\mathbf{\\textcolor{#2ECC71}{4p}}(y - \\mathbf{\\textcolor{#E74C3C}{k}})$$</div></td></tr><tr><td><strong style='color:var(--primary); font-size:1.1rem;'>Horizontal ↔️</strong></td><td>La \\( \\mathbf{\\textcolor{#4A90E2}{x}} \\)</td><td><div style='font-family:monospace; font-size:1.1rem;'>$$(y - \\mathbf{\\textcolor{#E74C3C}{k}})^2 = \\mathbf{\\textcolor{#2ECC71}{4p}}(x - \\mathbf{\\textcolor{#4A90E2}{h}})$$</div></td></tr></tbody></table></div></div>",
+      "puntos_clave": [
+        "Si la variable lineal es positiva (\\( +4p \\)), abre hacia los positivos (Arriba o Derecha).",
+        "Si la variable lineal es negativa (\\( -4p \\)), abre hacia los negativos (Abajo o Izquierda)."
+      ]
+    },
+    {
+      "id": "par-03",
+      "orden": 3,
+      "tipo_visual": "html_custom",
+      "titulo": "3. Ecuación General",
+      "texto": "Es la ecuación desarrollada e igualada a cero. La firma visual de una parábola es que <b>SOLO UNA</b> variable está elevada al cuadrado.",
+      "niveles": ["prepa", "uni"],
+      "contenido_html": "<div class='example-card is-engineering' style='padding:20px;'><div class='hero-math-box' style='background:var(--surface); border:1px solid var(--border-color); padding:15px; margin-bottom:15px;'><div class='hero-formula' style='font-size:1.1rem; line-height:2;'>$$ \\begin{aligned} \\text{Vertical:} &\\quad \\mathbf{\\textcolor{#E67E22}{A}}x^2 + Dx + Ey + F = 0 \\\\[0.5em] \\text{Horizontal:} &\\quad \\mathbf{\\textcolor{#E67E22}{C}}y^2 + Dx + Ey + F = 0 \\end{aligned} $$</div></div><div style='text-align:center; background:rgba(230, 126, 34, 0.1); border:2px solid var(--accent); padding:15px; border-radius:10px;'><div style='font-weight:900; color:var(--accent); text-transform:uppercase; margin-bottom:5px;'>La Clave de Oro</div><div style='font-size:0.9rem; color:var(--text);'>Si ves \\( x^2 \\) pero NO hay \\( y^2 \\), es una parábola vertical.<br>Si ves \\( y^2 \\) pero NO hay \\( x^2 \\), es una parábola horizontal.</div></div></div>",
+      "puntos_clave": [
+        "A diferencia de la circunferencia (donde \\( x^2 \\) y \\( y^2 \\) siempre aparecen juntas con el mismo coeficiente), la parábola es 'coja', le falta uno de los cuadrados."
+      ]
+    },
+    {
+      "id": "par-04",
+      "orden": 4,
+      "tipo_visual": "html_custom",
+      "titulo": "4. Conversiones (Ida y Vuelta)",
+      "texto": "A diferencia de la circunferencia, aquí <b>solo completas un cuadrado</b>. Mira cómo 'empacar' y 'desempacar' una parábola vertical:",
+      "niveles": ["prepa", "uni"],
+      "contenido_html": "<div class='example-card is-theory' style='padding:15px;'><div class='modern-table-wrapper'><table class='modern-table'><thead><tr><th style='width:50%;'>A Ordinaria (Completar Cuadrado)</th><th style='width:50%;'>A General (Desarrollar)</th></tr></thead><tbody><tr><td><div style='font-size:0.8rem; color:var(--text-light); margin-bottom:5px;'>1. Tienes la General:</div><div style='font-family:monospace; font-size:1.1rem;'>$$ x^2-6x-8y+25=0 $$</div></td><td><div style='font-size:0.8rem; color:var(--text-light); margin-bottom:5px;'>1. Tienes la Ordinaria:</div><div style='font-family:monospace; font-size:1.1rem;'>$$ (x-3)^2=8(y-2) $$</div></td></tr><tr><td><div style='font-size:0.8rem; color:var(--text-light); margin-bottom:5px;'>2. Letras al cuadrado de un lado, el resto al otro:</div><div style='font-family:monospace; font-size:1.1rem;'>$$ x^2-6x = 8y-25 $$</div></td><td><div style='font-size:0.8rem; color:var(--text-light); margin-bottom:5px;'>2. Desarrolla el binomio y multiplica la derecha:</div><div style='font-family:monospace; font-size:1.1rem;'>$$ x^2-6x+9 = 8y-16 $$</div></td></tr><tr><td><div style='font-size:0.8rem; color:var(--text-light); margin-bottom:5px;'>3. Completa sumando la (mitad)<sup>2</sup> a ambos lados:</div><div style='font-family:monospace; font-size:1rem;'>$$ x^2-6x\\mathbf{\\textcolor{#E74C3C}{+9}} = 8y-25\\mathbf{\\textcolor{#E74C3C}{+9}} $$</div></td><td><div style='font-size:0.8rem; color:var(--text-light); margin-bottom:5px;'>3. Pasa todo a la izquierda igualando a cero:</div><div style='font-family:monospace; font-size:1.1rem;'>$$ x^2-6x-8y+9+16 = 0 $$</div></td></tr><tr><td><div style='font-size:0.8rem; color:var(--text-light); margin-bottom:5px;'>4. Factoriza izquierda y simplifica derecha:</div><div style='font-family:monospace; font-size:1.1rem;'>$$ (x-3)^2 = 8y-16 $$</div></td><td rowspan='2' style='vertical-align:middle;'><div style='font-size:0.8rem; color:var(--text-light); margin-bottom:5px;'>4. Simplifica:</div><div style='color:var(--wrong); font-family:monospace; font-size:1.1rem; font-weight:bold;'>$$ x^2-6x-8y+25=0 $$</div></td></tr><tr><td><div style='font-size:0.8rem; color:var(--text-light); margin-bottom:5px;'>5. Factoriza la letra lineal (saca el 8):</div><div style='color:var(--primary); font-family:monospace; font-size:1.1rem; font-weight:bold;'>$$ (x-3)^2 = 8(y-2) $$</div></td></tr></tbody></table></div></div>",
+      "puntos_clave": [
+        "Hacia Ordinaria: El paso 5 es CRÍTICO. Tienes que forzar la factorización del lado derecho para que la letra (en este caso la \\( y \\)) quede completamente sola dentro del paréntesis.",
+        "Del resultado \\( (x-3)^2 = 8(y-2) \\), deducimos que el Vértice es \\( (3, 2) \\) y \\( 4p = 8 \\), por lo tanto \\( p = 2 \\)."
+      ]
+    }
+  ]
+}

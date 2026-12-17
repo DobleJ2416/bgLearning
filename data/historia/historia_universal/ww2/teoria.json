@@ -1,0 +1,204 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "hist-historia-uni-ww2",
+    "materia": "Historia",
+    "bloque": "Historia Universal",
+    "tema": "El conflicto global y sus consecuencias (1939-1945)",
+    "niveles": [
+      "secundaria",
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": []
+  },
+  "secciones": [
+    {
+      "id": "los-equipos-eje-vs-aliados",
+      "titulo": "Los Equipos: Eje vs. Aliados",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "El mundo se dividió en dos bandos irreconciliables."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "😈 El Eje (RO-BER-TO)",
+              "descripcion": "Dictaduras totalitarias.\n**Ro**ma (Italia - Mussolini)\n**Ber**lín (Alemania - Hitler)\n**To**kio (Japón - Hirohito)",
+              "tono": "principal"
+            },
+            {
+              "titulo": "🤝 Los Aliados",
+              "descripcion": "Democracias (y la URSS).\n1. Inglaterra (Churchill)\n2. Francia (De Gaulle)\n3. URSS (Stalin - entró en 1941)\n4. EE.UU. (Roosevelt - entró en 1941)",
+              "tono": "exito"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "el-inicio-la-guerra-relampago-1939",
+      "titulo": "El Inicio: La Guerra Relámpago (1939)",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Alemania quería recuperar territorio y expandir su 'Espacio Vital'."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "advertencia",
+          "titulo": "1 de Septiembre de 1939",
+          "texto": "Hitler invade **Polonia**. Francia e Inglaterra le declaran la guerra.\n**Estrategia Alemana:** Blitzkrieg (Guerra Relámpago). Ataques rápidos con tanques y aviones para no dar tiempo de reacción. Conquistaron Francia en semanas."
+        }
+      ]
+    },
+    {
+      "id": "1941-el-ano-que-cambio-todo",
+      "titulo": "1941: El Año que cambió todo",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La guerra se volvió mundial de verdad. Hitler y Japón despertaron a dos gigantes."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "❄️ Operación Barbarroja",
+              "descripcion": "Hitler traiciona a Stalin e invade la **URSS**. El invierno ruso detiene a los alemanes en la Batalla de Stalingrado (el punto de quiebre).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "🚢 Pearl Harbor (7 Dic 1941)",
+              "descripcion": "Japón bombardea la base naval de Hawái. **Estados Unidos** entra a la guerra con toda su potencia industrial.",
+              "tono": "alerta"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "el-contraataque-y-el-fin-en-europa-1944-19",
+      "titulo": "El Contraataque y el Fin en Europa (1944-1945)",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Alemania es aplastada por dos frentes: los soviéticos por el Este y los aliados por el Oeste."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "titulo": "🌊 Día D (6 Junio 1944)",
+          "texto": "Desembarco de Normandía. Los aliados liberan Francia y avanzan hacia Alemania.\nLa Caída de Berlín (Mayo 1945)\nLos rusos llegan primero a Berlín. Hitler se suicida en su búnker. Alemania se rinde."
+        }
+      ]
+    },
+    {
+      "id": "el-fin-en-el-pacifico-la-era-atomica",
+      "titulo": "El Fin en el Pacífico: La Era Atómica",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Japón seguía peleando. EE.UU. decidió usar un arma nueva y terrible para terminar rápido."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "titulo": "🍄 Hiroshima y Nagasaki (Agosto 1945)",
+          "texto": "El presidente Harry S. Truman ordena lanzar dos bombas atómicas. Japón se rinde. La guerra termina con más de 60 millones de muertos."
+        }
+      ]
+    },
+    {
+      "id": "consecuencias-un-nuevo-orden",
+      "titulo": "Consecuencias: Un Nuevo Orden",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "El mundo ya no es dominado por Europa, sino por dos superpotencias."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "ONU (1945)",
+              "descripcion": "Se crea la Organización de las Naciones Unidas para evitar otra guerra así.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Guerra Fría",
+              "descripcion": "El mundo se divide entre EE.UU. (Capitalismo) y la URSS (Comunismo).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Israel",
+              "descripcion": "Se crea el estado judío (1948) tras el Holocausto.",
+              "tono": "principal"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+[
+  {
+    "id": "comp-tipos-01",
+    "nivel": "básico",
+    "tema": "Científico vs. Literario",
+    "pregunta": "Lee los dos fragmentos y distingue cuál es un <b>Texto Científico</b>:<br>A) \"El corazón, esa bomba incansable que sufre por amor...\"<br>B) \"El corazón es un órgano muscular hueco que bombea sangre oxigenada.\"",
+    "opciones": [
+      "El A es científico y el B es literario.",
+      "El B es científico y el A es literario.",
+      "Ambos son científicos.",
+      "Ambos son literarios."
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #3498DB; padding-left:10px; background:rgba(52, 152, 219, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#3498DB; font-weight:bold; margin-bottom:5px;'>🧪 Pista: Objetividad vs. Belleza</div><div style='font-size:0.9em;'>$\\bullet$ El texto B describe el órgano tal cual es (Hecho verificable/Anatomía) $\\to$ <b>Científico</b>.<br>$\\bullet$ El texto A usa metáforas (\"sufre por amor\") para embellecer el lenguaje $\\to$ <b>Literario</b>.</div></div></div>"
+  },
+  {
+    "id": "comp-tipos-02",
+    "nivel": "básico",
+    "tema": "Periodístico: Noticia vs. Opinión",
+    "pregunta": "¿Cuál de los siguientes titulares corresponde a un <b>Artículo de Opinión</b> (Subjetivo)?",
+    "opciones": [
+      "El dólar cierra a 20 pesos mexicanos.",
+      "Sismo de 6.5 grados sacude la costa de Guerrero.",
+      "Es vergonzosa la actuación de la Selección Nacional.",
+      "El presidente inaugura el nuevo aeropuerto."
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-practice'><div style='border-left:4px solid #E74C3C; padding-left:10px; background:rgba(231, 76, 60, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#E74C3C; font-weight:bold; margin-bottom:5px;'>🗣️ Pista: Adjetivos Valorativos</div><div style='font-size:0.9em;'>Las opciones A, B y D solo informan hechos (Datos duros).<br>La opción C incluye la palabra <b>\"vergonzosa\"</b>. Eso es un juicio de valor personal del autor, por lo tanto, es Opinión.</div></div></div>"
+  },
+  {
+    "id": "comp-tipos-03",
+    "nivel": "intermedio",
+    "tema": "Texto Funcional",
+    "pregunta": "Estás redactando un documento para solicitar una beca al director de tu escuela. ¿Qué tipo de texto estás produciendo?",
+    "opciones": [
+      "Texto Científico de Consulta.",
+      "Texto Periodístico de Opinión.",
+      "Texto Funcional.",
+      "Texto Literario Narrativo."
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #2ECC71; padding-left:10px; background:rgba(46, 204, 113, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#2ECC71; font-weight:bold; margin-bottom:5px;'>📋 Pista: Utilidad Práctica</div><div style='font-size:0.9em;'>No buscas entretener (Literario) ni informar al mundo (Periodístico).<br>Buscas <b>lograr un trámite</b> o gestión específica. Las cartas petición, oficios y currículums son <b>Textos Funcionales</b>.</div></div></div>"
+  },
+  {
+    "id": "comp-tipos-04",
+    "nivel": "intermedio",
+    "tema": "Divulgación Científica",
+    "pregunta": "¿Cuál es la característica principal de un texto de <b>Divulgación Científica</b>?",
+    "opciones": [
+      "Usa un lenguaje extremadamente técnico solo para expertos.",
+      "Explica temas complejos con lenguaje sencillo para el público general.",
+      "Narra historias de ficción sobre científicos locos.",
+      "Publica resultados sin verificar."
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #9B59B6; padding-left:10px; background:rgba(155, 89, 182, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#9B59B6; font-weight:bold; margin-bottom:5px;'>🌍 Pista: Traducir la Ciencia</div><div style='font-size:0.9em;'>La ciencia especializada es difícil de entender.<br>La <b>Divulgación</b> tiene la misión de \"traducir\" esos conocimientos para que cualquier persona (no experta) pueda entenderlos y aprender.</div></div></div>"
+  },
+  {
+    "id": "comp-tipos-05",
+    "nivel": "avanzado",
+    "tema": "Identificación por Intención",
+    "pregunta": "Relaciona la intención con el tipo de texto:<br>1. Convencer/Opinar<br>2. Informar hechos recientes<br>3. Crear belleza con el lenguaje",
+    "opciones": [
+      "1-Científico, 2-Literario, 3-Periodístico",
+      "1-Editorial, 2-Noticia, 3-Poema",
+      "1-Noticia, 2-Editorial, 3-Cuento",
+      "1-Funcional, 2-Científico, 3-Ensayo"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-practice'><div style='display:flex; flex-direction:column; gap:5px;'><div style='background:rgba(231, 76, 60, 0.1); padding:5px; border-radius:4px; font-size:0.9em;'>1. Convencer $\\to$ <b>Editorial</b> (Periodismo de Opinión).</div><div style='background:rgba(52, 152, 219, 0.1); padding:5px; border-radius:4px; font-size:0.9em;'>2. Hechos recientes $\\to$ <b>Noticia</b> (Periodismo Informativo).</div><div style='background:rgba(155, 89, 182, 0.1); padding:5px; border-radius:4px; font-size:0.9em;'>3. Belleza $\\to$ <b>Poema</b> (Texto Literario).</div></div></div>"
+  }
+]

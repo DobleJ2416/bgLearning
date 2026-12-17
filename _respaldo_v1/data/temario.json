@@ -1,0 +1,469 @@
+[
+  {
+    "area": "Matemáticas",
+    "subtitulo": "Pensamiento Lógico y Cálculo",
+    "icono": "📐",
+    "ruta_base": "data/matematicas",
+    "bloques": [
+      {
+        "titulo_corto": "Aritmética",
+        "carpeta": "aritmetica",
+        "icono": "🧮", 
+        "descripcion": "Números, Operaciones y Porcentajes",
+        "temas": [
+          { "nombre": "Clasificación de Números", "carpeta": "clasificacion", "icono": "🆔" },
+          { "nombre": "Propiedades de los Reales", "carpeta": "propiedades", "icono": "🧱" },
+          { "nombre": "Jerarquía de Operaciones", "carpeta": "jerarquia", "icono": "📶" },
+          { "nombre": "Fracciones y Decimales", "carpeta": "fracciones", "icono": "🍰" },
+          { "nombre": "Porcentajes", "carpeta": "porcentajes", "icono": "🏷️" },
+          { "nombre": "Proporcionalidad", "carpeta": "proporcionalidad", "icono": "⚖️" },
+          { "nombre": "Números Complejos", "carpeta": "complejos", "icono": "🌀" },
+          { "nombre": "Notación Científica", "carpeta": "notacion_cientifica", "icono": "🔬" },
+          { "nombre": "Radicación", "carpeta": "radicacion", "icono": "🌱" },
+          { "nombre": "Sucesiones", "carpeta": "sucesiones", "icono": "⏭️" }
+        ]
+      },
+      {
+        "titulo_corto": "Álgebra",
+        "carpeta": "algebra",
+        "icono": "📐", 
+        "descripcion": "Ecuaciones, Polinomios y Funciones",
+        "temas": [
+          { "nombre": "Lenguaje Algebraico", "carpeta": "lenguaje", "icono": "🗣️" },
+          { "nombre": "Leyes de Exponentes", "carpeta": "exponentes", "icono": "⚡" },
+          { "nombre": "Polinomios", "carpeta": "polinomios", "icono": "🧱" },
+          { "nombre": "Productos Notables", "carpeta": "productos", "icono": "🌟" },
+          { "nombre": "Factorización", "carpeta": "factorizacion", "icono": "🧩" },
+          { "nombre": "Fracciones Algebraicas", "carpeta": "fracciones", "icono": "➗" },
+          { "nombre": "Ecuaciones Lineales", "carpeta": "lineales", "icono": "⚖️" },
+          { "nombre": "Matrices y Determinantes", "carpeta": "matrices", "icono": "🧮" },
+          { "nombre": "Sistemas de Ecuaciones", "carpeta": "sistemas", "icono": "🔄" },
+          { "nombre": "Ecuaciones Cuadráticas", "carpeta": "cuadraticas", "icono": "🚀" },
+          { "nombre": "Desigualdades", "carpeta": "desigualdades", "icono": "≠" }
+        ]
+      },
+      {
+        "titulo_corto": "Geom. y Trigonometría",
+        "carpeta": "geometria_trigonometria",
+        "icono": "📏",
+        "descripcion": "Triángulos, Ángulos y Polígonos",
+        "temas": [
+          { "nombre": "Ángulos y Rectas", "carpeta": "angulos", "icono": "📐" },
+          { "nombre": "Triángulos y Pitágoras", "carpeta": "triangulos", "icono": "🔺" },
+          { "nombre": "Semejanza y Tales", "carpeta": "semejanza", "icono": "📏" },
+          { "nombre": "Polígonos", "carpeta": "poligonos", "icono": "🛑" },
+          { "nombre": "Círculo y Circunferencia", "carpeta": "circulo", "icono": "⭕" },
+          { "nombre": "Áreas y Volúmenes", "carpeta": "areas", "icono": "📦" },
+          { "nombre": "Trigonometría Básica", "carpeta": "trigonometria", "icono": "⊿" },
+          { "nombre": "Ley de Senos y Cosenos", "carpeta": "leyes_trig", "icono": "〰️" },
+          { "nombre": "Identidades Trigonométricas", "carpeta": "identidades", "icono": "🆔" }
+        ]
+      },
+      {
+        "titulo_corto": "Geom. Analítica",
+        "carpeta": "geometria_analitica",
+        "icono": "🎯",
+        "descripcion": "Recta, Cónicas y Plano Cartesiano",
+        "temas": [
+          { "nombre": "Plano Cartesiano", "carpeta": "plano_cartesiano", "icono": "📍" },
+          { "nombre": "La Recta", "carpeta": "recta", "icono": "📏" },
+          { "nombre": "La Circunferencia", "carpeta": "circunferencia", "icono": "⭕" },
+          { "nombre": "La Parábola", "carpeta": "parabola", "icono": "📡" },
+          { "nombre": "La Elipse", "carpeta": "elipse", "icono": "🥚" },
+          { "nombre": "La Hipérbola", "carpeta": "hiperbola", "icono": "⏳" }
+        ]
+      },
+      {
+        "titulo_corto": "Funciones",
+        "carpeta": "funciones",
+        "icono": "📈",
+        "descripcion": "Dominio, Rango y Gráficas",
+        "temas": [
+          { "nombre": "Conceptos Básicos", "carpeta": "basicos", "icono": "📈" },
+          { "nombre": "Dominio y Rango", "carpeta": "dominio_rango", "icono": "🎯" },
+          { "nombre": "Func. Algebraicas (Pol/Rac)", "carpeta": "algebraicas", "icono": "➰" },
+          { "nombre": "Func. Exp. y Logarítmicas", "carpeta": "trascendentes", "icono": "🚀" },
+          { "nombre": "Transformaciones", "carpeta": "transformaciones", "icono": "🔄" },
+          { "nombre": "Operaciones (Composición)", "carpeta": "operaciones", "icono": "⚙️" },
+          { "nombre": "Función Inversa", "carpeta": "inversa", "icono": "🪞" }
+        ]
+      },
+      {
+        "titulo_corto": "Cálculo Diferencial",
+        "carpeta": "calculo_diferencial",
+        "icono": "📉",
+        "descripcion": "Límites y Derivadas",
+        "temas": [
+          { "nombre": "Límites y Continuidad", "carpeta": "limites", "icono": "🚧" },
+          { "nombre": "La Derivada (Definición)", "carpeta": "derivada_def", "icono": "lim" },
+          { "nombre": "Reglas de Derivación", "carpeta": "reglas", "icono": "⚡" },
+          { "nombre": "Derivadas Trascendentes", "carpeta": "trascendentes", "icono": "sin" },
+          { "nombre": "Derivada Implícita", "carpeta": "implicita", "icono": "🌀" },
+          { "nombre": "Aplicaciones (Tangente/L'Hôpital)", "carpeta": "aplicaciones_1", "icono": "📐" },
+          { "nombre": "Aplicaciones (Máx y Mín)", "carpeta": "aplicaciones_2", "icono": "🏔️" }
+        ]
+      },
+      {
+        "titulo_corto": "Cálculo Integral",
+        "carpeta": "calculo_integral",
+        "icono": "🧩",
+        "descripcion": "Integrales y Áreas",
+        "temas": [
+          { "nombre": "Integral Indefinida", "carpeta": "indefinida", "icono": "∫" },
+          { "nombre": "Integral Definida", "carpeta": "definida", "icono": "📏" },
+          { "nombre": "Métodos de Integración", "carpeta": "metodos", "icono": "🧩" },
+          { "nombre": "Aplicaciones (Áreas/Vol)", "carpeta": "aplicaciones", "icono": "📦" }
+        ]
+      },
+      {
+        "titulo_corto": "Probabilidad",
+        "carpeta": "probabilidad_estadistica",
+        "icono": "🎲",
+        "descripcion": "Estadística y Conteo",
+        "temas": [
+          { "nombre": "Teoría de Conjuntos", "carpeta": "conjuntos", "icono": "⭕" },
+          { "nombre": "Estadística Descriptiva", "carpeta": "estadistica", "icono": "📊" },
+          { "nombre": "Técnicas de Conteo", "carpeta": "conteo", "icono": "1️⃣" },
+          { "nombre": "Probabilidad Clásica", "carpeta": "probabilidad_clasica", "icono": "🎲" },
+          { "nombre": "Distribuciones", "carpeta": "distribuciones", "icono": "🔔" }
+        ]
+      }
+    ]
+  },
+  {
+    "area": "Ciencias Experimentales",
+    "subtitulo": "El estudio de la naturaleza y la materia",
+    "icono": "🔬",
+    "ruta_base": "data/ciencias",
+    "bloques": [
+      {
+        "titulo_corto": "Física",
+        "carpeta": "fisica",
+        "icono": "⚡",
+        "descripcion": "La ciencia de la energía y el movimiento",
+        "temas": [
+          { "nombre": "1. Mediciones y Vectores", "carpeta": "1_intro_vectores", "icono": "📏" },
+          { "nombre": "2. Cinemática (Movimiento)", "carpeta": "2_cinematica", "icono": "🏎️" },
+          { "nombre": "3. Dinámica (Leyes de Newton)", "carpeta": "3_dinamica", "icono": "🍎" },
+          { "nombre": "4. Estática (Equilibrio y Torque)", "carpeta": "4_estatica", "icono": "⚖️" },
+          { "nombre": "5. Trabajo, Energía y Potencia", "carpeta": "5_energia", "icono": "🔋" },
+          { "nombre": "6. Hidráulica (Fluidos)", "carpeta": "6_hidraulica", "icono": "💧" },
+          { "nombre": "7. Termodinámica (Calor)", "carpeta": "7_termodinamica", "icono": "🔥" },
+          { "nombre": "8. Electricidad y Circuitos", "carpeta": "8_electricidad", "icono": "💡" },
+          { "nombre": "9. Magnetismo", "carpeta": "9_magnetismo", "icono": "🧲" },
+          { "nombre": "10. Electromagnetismo", "carpeta": "10_electromagnetismo", "icono": "🌀" },
+          { "nombre": "11. Ondas y Sonido", "carpeta": "11_ondas", "icono": "🔊" },
+          { "nombre": "12. Óptica (Luz)", "carpeta": "12_optica", "icono": "🌈" },
+          { "nombre": "13. Física Moderna", "carpeta": "13_fisica_moderna", "icono": "⚛️" }
+        ]
+      },
+      {
+        "titulo_corto": "Química",
+        "carpeta": "quimica",
+        "icono": "🧪",
+        "descripcion": "Composición y cambios de la materia",
+        "temas": [
+          { "nombre": "1. Materia y Átomos", "carpeta": "1_materia", "icono": "⚛️" },
+          { "nombre": "2. Tabla Periódica", "carpeta": "2_tabla_periodica", "icono": "📊" },
+          { "nombre": "3. Enlaces Químicos", "carpeta": "3_enlaces", "icono": "🔗" },
+          { "nombre": "4. Nomenclatura Química", "carpeta": "4_nomenclatura", "icono": "📝" },
+          { "nombre": "5. Estequiometría y Reacciones", "carpeta": "5_reacciones", "icono": "⚖️" },
+          { "nombre": "6. Gases y sus Leyes", "carpeta": "6_gases", "icono": "🎈" },
+          { "nombre": "7. Soluciones y pH", "carpeta": "7_soluciones", "icono": "🧪" },
+          { "nombre": "8. Cinética y Equilibrio", "carpeta": "8_equilibrio", "icono": "⏳" },
+          { "nombre": "9. Química Orgánica", "carpeta": "9_organica", "icono": "💎" }
+        ]
+      },
+      {
+        "titulo_corto": "Biología",
+        "carpeta": "biologia",
+        "icono": "🌿",
+        "descripcion": "El estudio de la vida",
+        "temas": [
+          { "nombre": "1. La Célula (Estructura)", "carpeta": "1_celula", "icono": "🦠" },
+          { "nombre": "2. Metabolismo Celular", "carpeta": "2_metabolismo", "icono": "⚡" },
+          { "nombre": "3. Genética y Herencia", "carpeta": "3_genetica", "icono": "🧬" },
+          { "nombre": "4. Reproducción y Desarrollo", "carpeta": "4_reproduccion", "icono": "🐣" },
+          { "nombre": "5. Taxonomía (Reinos)", "carpeta": "5_taxonomia", "icono": "🍄" },
+          { "nombre": "6. Evolución", "carpeta": "6_evolucion", "icono": "🦕" },
+          { "nombre": "7. Fisiología (Cuerpo Humano)", "carpeta": "7_cuerpo_humano", "icono": "🫀" }
+        ]
+      },
+      {
+        "titulo_corto": "Ecología",
+        "carpeta": "ecologia",
+        "icono": "🌍",
+        "descripcion": "Interacción de los seres vivos",
+        "temas": [
+          { "nombre": "1. Ecosistemas y Biomas", "carpeta": "1_ecosistemas", "icono": "🌲" },
+          { "nombre": "2. Ciclos Biogeoquímicos", "carpeta": "2_ciclos", "icono": "🔄" },
+          { "nombre": "3. Desarrollo Sustentable", "carpeta": "3_impacto_ambiental", "icono": "♻️" }
+        ]
+      }
+    ]
+  },
+  {
+    "area": "Lenguaje y Comunicación",
+    "subtitulo": "Dominio de la lengua, gramática, redacción y literatura",
+    "icono": "📚",
+    "ruta_base": "data/lenguaje",
+    "bloques": [
+      {
+        "titulo_corto": "Comunicación",
+        "carpeta": "comunicacion",
+        "icono": "📡",
+        "descripcion": "El proceso comunicativo y sus variaciones",
+        "es_contenedor_especial": false,
+        "temas": [
+          { "nombre": "El Circuito del Habla", "carpeta": "circuito_habla", "icono": "🗣️", "niveles": ["secundaria", "prepa", "uni"] },
+          { "nombre": "Funciones del Lenguaje", "carpeta": "funciones_lenguaje", "icono": "🎯", "niveles": ["secundaria", "prepa", "uni"] },
+          { "nombre": "Intención Comunicativa", "carpeta": "intencion", "icono": "💭", "niveles": ["prepa", "uni"] },
+          { "nombre": "Variaciones de la Lengua (Dialecto, Jerga)", "carpeta": "variaciones_lengua", "icono": "🌍", "niveles": ["prepa", "uni"] }
+        ]
+      },
+      {
+        "titulo_corto": "Gramática",
+        "carpeta": "gramatica",
+        "icono": "🧱",
+        "descripcion": "Estructura correcta de las oraciones",
+        "es_contenedor_especial": false,
+        "temas": [
+          { "nombre": "Categorías Gramaticales (Sust, Adj, Verb...)", "carpeta": "categorias_gramaticales", "icono": "🏷️", "niveles": ["secundaria", "prepa", "uni"] },
+          { "nombre": "Sintaxis: Sujeto y Predicado", "carpeta": "sintaxis_simple", "icono": "🔗", "niveles": ["secundaria", "prepa", "uni"] },
+          { "nombre": "Objetos Directo, Indirecto y Circunstancial", "carpeta": "complementos_oracion", "icono": "🎯", "niveles": ["prepa", "uni"] },
+          { "nombre": "Oraciones Compuestas y Nexos", "carpeta": "oraciones_compuestas", "icono": "🧩", "niveles": ["prepa", "uni"] },
+          { "nombre": "Vicios del Lenguaje (Barbarismos...)", "carpeta": "vicios_lenguaje", "icono": "🚫", "niveles": ["prepa", "uni"] }
+        ]
+      },
+      {
+        "titulo_corto": "Ortografía",
+        "carpeta": "ortografia",
+        "icono": "✍️",
+        "descripcion": "Reglas de escritura y acentuación",
+        "es_contenedor_especial": false,
+        "temas": [
+          { "nombre": "Reglas de Acentuación (Agudas, Graves...)", "carpeta": "acentuacion_general", "icono": "á", "niveles": ["secundaria", "prepa", "uni"] },
+          { "nombre": "Acento Diacrítico y Enfático", "carpeta": "acento_diacritico", "icono": "⁉️", "niveles": ["prepa", "uni"] },
+          { "nombre": "Signos de Puntuación", "carpeta": "puntuacion", "icono": "❗", "niveles": ["secundaria", "prepa", "uni"] },
+          { "nombre": "Uso de Mayúsculas", "carpeta": "mayusculas", "icono": "ABC", "niveles": ["secundaria", "prepa"] },
+          { "nombre": "Grafías Difíciles (B/V, C/S/Z, G/J, H)", "carpeta": "grafias_dificiles", "icono": "🔤", "niveles": ["secundaria", "prepa"] }
+        ]
+      },
+      {
+        "titulo_corto": "Semántica",
+        "carpeta": "semantica",
+        "icono": "🧠",
+        "descripcion": "Significado y relaciones entre palabras",
+        "es_contenedor_especial": false,
+        "temas": [
+          { "nombre": "Sinónimos y Antónimos", "carpeta": "sinonimos_antonimos", "icono": "↔️", "niveles": ["prepa", "uni"] },
+          { "nombre": "Homónimos, Homófonos y Parónimos", "carpeta": "homonimos_paronimos", "icono": "👯", "niveles": ["prepa", "uni"] },
+          { "nombre": "Denotación y Connotación", "carpeta": "denotacion_connotacion", "icono": "🌗", "niveles": ["prepa", "uni"] },
+          { "nombre": "Analogías Verbales", "carpeta": "analogias", "icono": "⚖️", "niveles": ["prepa", "uni"] }
+        ]
+      },
+      {
+        "titulo_corto": "Comprensión",
+        "carpeta": "comprension",
+        "icono": "🤓",
+        "descripcion": "Análisis, estructura y tipos de texto",
+        "es_contenedor_especial": false,
+        "temas": [
+          { "nombre": "Propiedades del Texto (Cohesión...)", "carpeta": "propiedades_texto", "icono": "🏗️", "niveles": ["prepa", "uni"] },
+          { "nombre": "Prototipos Textuales (Narración...)", "carpeta": "prototipos_textuales", "icono": "📝", "niveles": ["prepa", "uni"] },
+          { "nombre": "Tipos de Texto (Periodístico, Científico)", "carpeta": "tipos_texto", "icono": "📰", "niveles": ["prepa", "uni"] },
+          { "nombre": "Investigación (Fichas y Referencias)", "carpeta": "investigacion_fichas", "icono": "🗂️", "niveles": ["prepa", "uni"] },
+          { "nombre": "Ideas Principales e Inferencia", "carpeta": "analisis_lectura", "icono": "💡", "niveles": ["prepa", "uni"] }
+        ]
+      },
+      {
+        "titulo_corto": "Literatura",
+        "carpeta": "literatura",
+        "icono": "🎭",
+        "descripcion": "Arte literario, épocas y análisis",
+        "es_contenedor_especial": false,
+        "temas": [
+          { "nombre": "Géneros Literarios (Épico, Lírico...)", "carpeta": "generos_literarios", "icono": "📖", "niveles": ["prepa", "uni"] },
+          { "nombre": "Análisis Narrativo (Narrador, Personajes)", "carpeta": "analisis_narrativo", "icono": "🏰", "niveles": ["prepa", "uni"] },
+          { "nombre": "Análisis Lírico (Verso, Metro, Rima)", "carpeta": "analisis_lirico", "icono": "🎶", "niveles": ["prepa", "uni"] },
+          { "nombre": "Figuras Retóricas (Metáfora...)", "carpeta": "figuras_retoricas", "icono": "🌹", "niveles": ["prepa", "uni"] },
+          { "nombre": "Corrientes Literarias (Historia)", "carpeta": "corrientes_literarias", "icono": "⏳", "niveles": ["prepa", "uni"] }
+        ]
+      }
+    ]
+  },
+  {
+    "area": "Historia",
+    "subtitulo": "Memoria de la humanidad y de México",
+    "icono": "📜",
+    "ruta_base": "data/historia",
+    "bloques": [
+      {
+        "titulo_corto": "Historia de México",
+        "carpeta": "historia_mexico",
+        "icono": "🦅",
+        "descripcion": "Desde las culturas prehispánicas hasta el México contemporáneo",
+        "es_contenedor_especial": false,
+        "temas": [
+          { "nombre": "México Prehispánico (Culturas)", "carpeta": "prehispanico", "icono": "🗿", "niveles": ["secundaria", "prepa", "uni"] },
+          { "nombre": "La Conquista y Virreinato", "carpeta": "virreinato", "icono": "⚓", "niveles": ["secundaria", "prepa", "uni"] },
+          { "nombre": "Independencia de México", "carpeta": "independencia", "icono": "🔔", "niveles": ["secundaria", "prepa", "uni"] },
+          { "nombre": "México Independiente (S. XIX)", "carpeta": "siglo_xix", "icono": "🎩", "niveles": ["secundaria", "prepa", "uni"] },
+          { "nombre": "Revolución Mexicana", "carpeta": "revolucion", "icono": "🔫", "niveles": ["secundaria", "prepa", "uni"] },
+          { "nombre": "México Contemporáneo (S. XX-XXI)", "carpeta": "contemporaneo", "icono": "🏢", "niveles": ["secundaria", "prepa", "uni"] }
+        ]
+      },
+      {
+        "titulo_corto": "Historia Universal",
+        "carpeta": "historia_universal",
+        "icono": "🌍",
+        "descripcion": "Eventos que marcaron a la humanidad",
+        "es_contenedor_especial": false,
+        "temas": [
+          { "nombre": "Edad Media y Renacimiento", "carpeta": "renacimiento", "icono": "🏰", "niveles": ["secundaria", "prepa"] },
+          { "nombre": "Ilustración y Revoluciones Burguesas", "carpeta": "revoluciones", "icono": "💡", "niveles": ["secundaria", "prepa", "uni"] },
+          { "nombre": "Imperialismo y 1ª Guerra Mundial", "carpeta": "ww1", "icono": "🛩️", "niveles": ["secundaria", "prepa", "uni"] },
+          { "nombre": "Periodo Entreguerras (Crisis del 29)", "carpeta": "entreguerras", "icono": "📉", "niveles": ["prepa", "uni"] },
+          { "nombre": "Segunda Guerra Mundial", "carpeta": "ww2", "icono": "💣", "niveles": ["secundaria", "prepa", "uni"] },
+          { "nombre": "Guerra Fría y Bloques", "carpeta": "guerra_fria", "icono": "❄️", "niveles": ["secundaria", "prepa", "uni"] },
+          { "nombre": "Globalización y Actualidad", "carpeta": "actualidad", "icono": "🌐", "niveles": ["prepa", "uni"] }
+        ]
+      }
+    ]
+  },
+  {
+    "area": "Ciencias Sociales",
+    "subtitulo": "El entorno, el pensamiento y la sociedad",
+    "icono": "🏛️",
+    "ruta_base": "data/sociales",
+    "bloques": [
+      {
+        "titulo_corto": "Geografía",
+        "carpeta": "geografia",
+        "icono": "🗺️",
+        "descripcion": "Espacio geográfico, recursos y población",
+        "es_contenedor_especial": false,
+        "temas": [
+          { "nombre": "Fundamentos (Mapas y Coordenadas)", "carpeta": "fundamentos", "icono": "🧭", "niveles": ["secundaria", "prepa", "uni"] },
+          { "nombre": "Geografía Física (Tierra y Clima)", "carpeta": "fisica", "icono": "🌋", "niveles": ["secundaria", "prepa", "uni"] },
+          { "nombre": "Población y Demografía", "carpeta": "poblacion", "icono": "👥", "niveles": ["secundaria", "prepa", "uni"] },
+          { "nombre": "Economía y Globalización", "carpeta": "economia", "icono": "💰", "niveles": ["prepa", "uni"] },
+          { "nombre": "Geografía Política (Conflictos)", "carpeta": "politica", "icono": "🚩", "niveles": ["prepa", "uni"] }
+        ]
+      },
+      {
+        "titulo_corto": "Civismo y Ética",
+        "carpeta": "civismo",
+        "icono": "⚖️",
+        "descripcion": "Derechos, obligaciones y estado",
+        "es_contenedor_especial": false,
+        "temas": [
+          { "nombre": "Formación Cívica y Ética", "carpeta": "valores", "icono": "🤝", "niveles": ["secundaria", "prepa"] },
+          { "nombre": "Estructura del Estado Mexicano", "carpeta": "estado", "icono": "🏛️", "niveles": ["secundaria", "prepa", "uni"] },
+          { "nombre": "Derechos Humanos y Constitución", "carpeta": "derechos", "icono": "📜", "niveles": ["secundaria", "prepa", "uni"] }
+        ]
+      },
+      {
+        "titulo_corto": "Filosofía y Humanidades",
+        "carpeta": "filosofia",
+        "icono": "🤔",
+        "descripcion": "Pensamiento crítico y lógica",
+        "es_contenedor_especial": false,
+        "temas": [
+          { "nombre": "Introducción a la Filosofía", "carpeta": "intro_filosofia", "icono": "🦉", "niveles": ["prepa", "uni"] },
+          { "nombre": "Lógica y Argumentación", "carpeta": "logica", "icono": "🧠", "niveles": ["prepa", "uni"] },
+          { "nombre": "Ética y Moral (Filosófica)", "carpeta": "etica_filosofica", "icono": "🎭", "niveles": ["prepa", "uni"] }
+        ]
+      }
+    ]
+  },
+  {
+    "area": "Artes",
+    "subtitulo": "Las 7 Bellas Artes y la expresión humana",
+    "icono": "🎨",
+    "ruta_base": "data/artes",
+    "bloques": [
+      {
+        "titulo_corto": "Historia del Arte",
+        "carpeta": "historia_arte",
+        "icono": "🏛️",
+        "descripcion": "Evolución artística desde la antigüedad hasta hoy",
+        "es_contenedor_especial": false,
+        "temas": [
+          { "nombre": "Arte Antiguo y Clásico (Grecia y Roma)", "carpeta": "antiguo", "icono": "🏺", "niveles": ["prepa", "uni"] },
+          { "nombre": "Renacimiento, Barroco y Neoclásico", "carpeta": "renacimiento", "icono": "🖼️", "niveles": ["prepa", "uni"] },
+          { "nombre": "Arte Moderno y Mexicano (Muralismo)", "carpeta": "moderno", "icono": "🌵", "niveles": ["secundaria", "prepa", "uni"] }
+        ]
+      },
+      {
+        "titulo_corto": "Artes Plásticas (Espacio)",
+        "carpeta": "plasticas",
+        "icono": "🖌️",
+        "descripcion": "Arquitectura, Escultura y Pintura",
+        "es_contenedor_especial": false,
+        "temas": [
+          { "nombre": "Teoría del Color y Composición", "carpeta": "teoria_color", "icono": "🌈", "niveles": ["secundaria", "prepa"] },
+          { "nombre": "Pintura y Técnicas (La imagen plana)", "carpeta": "pintura", "icono": "🎨", "niveles": ["secundaria", "prepa"] },
+          { "nombre": "Escultura y Arquitectura (Volumen y Espacio)", "carpeta": "escultura", "icono": "🗿", "niveles": ["prepa", "uni"] }
+        ]
+      },
+      {
+        "titulo_corto": "Artes Dinámicas (Tiempo)",
+        "carpeta": "dinamicas",
+        "icono": "🎭",
+        "descripcion": "Música, Literatura, Danza y Cine",
+        "es_contenedor_especial": false,
+        "temas": [
+          { "nombre": "Literatura y Poesía (La Palabra como Arte)", "carpeta": "literatura_arte", "icono": "✒️", "niveles": ["prepa", "uni"] },
+          { "nombre": "Apreciación Musical (El Sonido)", "carpeta": "musica", "icono": "🎵", "niveles": ["secundaria", "prepa"] },
+          { "nombre": "Danza y Teatro (El Cuerpo en escena)", "carpeta": "danza_teatro", "icono": "💃", "niveles": ["secundaria", "prepa"] },
+          { "nombre": "Cine y Fotografía (La Imagen en movimiento)", "carpeta": "cine", "icono": "🎥", "niveles": ["prepa", "uni"] }
+        ]
+      }
+    ]
+  },
+  {
+    "area": "Inglés",
+    "subtitulo": "Lengua Extranjera",
+    "icono": "🇬🇧",
+    "ruta_base": "data/ingles",
+    "bloques": [
+      {
+        "titulo_corto": "Grammar Basics",
+        "carpeta": "grammar_basics",
+        "icono": "🔤",
+        "descripcion": "Estructura básica, verbos y pronombres",
+        "es_contenedor_especial": false,
+        "temas": [
+          { "nombre": "Personal Pronouns & Verb To Be", "carpeta": "to_be", "icono": "👤", "niveles": ["secundaria", "prepa"] },
+          { "nombre": "Articles (A/An/The) & Plurals", "carpeta": "articles_plurals", "icono": "🍎", "niveles": ["secundaria", "prepa"] },
+          { "nombre": "Possessives & Demonstratives", "carpeta": "possessives", "icono": "👉", "niveles": ["secundaria", "prepa"] }
+        ]
+      },
+      {
+        "titulo_corto": "Tiempos Verbales (Tenses)",
+        "carpeta": "tenses",
+        "icono": "⏳",
+        "descripcion": "Presente, Pasado y Futuro",
+        "es_contenedor_especial": false,
+        "temas": [
+          { "nombre": "Simple Present vs Continuous", "carpeta": "present", "icono": "🏃", "niveles": ["secundaria", "prepa"] },
+          { "nombre": "Past Simple & Regular Verbs", "carpeta": "past", "icono": "🔙", "niveles": ["prepa", "uni"] },
+          { "nombre": "Future (Will vs Going To)", "carpeta": "future", "icono": "🔮", "niveles": ["prepa", "uni"] }
+        ]
+      },
+      {
+        "titulo_corto": "Vocabulary & Reading",
+        "carpeta": "vocabulary",
+        "icono": "📚",
+        "descripcion": "Comprensión lectora y vocabulario clave",
+        "es_contenedor_especial": false,
+        "temas": [
+          { "nombre": "WH- Questions & Prepositions", "carpeta": "questions", "icono": "❓", "niveles": ["secundaria", "prepa"] },
+          { "nombre": "False Cognates (Falsos Amigos)", "carpeta": "cognates", "icono": "🎭", "niveles": ["prepa", "uni"] },
+          { "nombre": "Reading Comprehension", "carpeta": "reading", "icono": "🔎", "niveles": ["prepa", "uni"] }
+        ]
+      }
+    ]
+  }
+]

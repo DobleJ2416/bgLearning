@@ -1,0 +1,72 @@
+[
+  {
+    "id": "quim-esteq-01",
+    "nivel": "básico",
+    "tema": "Cálculo de Masa Molar",
+    "pregunta": "Calcula la Masa Molar del Carbonato de Calcio ($CaCO_3$). (Masas: Ca=40, C=12, O=16).",
+    "opciones": [
+      "68 g/mol",
+      "100 g/mol",
+      "58 g/mol",
+      "116 g/mol"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-practice'><b>Suma de partes:</b><br>$\\bullet$ 1 Ca = $40$.<br>$\\bullet$ 1 C = $12$.<br>$\\bullet$ 3 O = $16 \\times 3 = 48$.<br>$$ 40 + 12 + 48 = \\mathbf{100 \\, g/mol} $$</div>"
+  },
+  {
+    "id": "quim-esteq-02",
+    "nivel": "básico",
+    "tema": "Conversión Gramos $\\leftrightarrow$ Moles",
+    "pregunta": "Tienes un vaso con $90 \\text{ gramos}$ de agua ($H_2O$). Sabiendo que la masa molar del agua es $18 \\text{ g/mol}$, ¿cuántos moles de agua tienes?",
+    "opciones": [
+      "0.2 moles",
+      "5 moles",
+      "18 moles",
+      "90 moles"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-practice'><div style='text-align:center; margin-bottom:8px;'><b>Fórmula:</b> $$ n = \\frac{\\text{masa}}{\\text{Masa Molar}} $$</div>Dividimos lo que tienes entre lo que pesa un mol:<br>$$ n = \\frac{90 \\text{ g}}{18 \\text{ g/mol}} = \\mathbf{5 \\text{ moles}} $$</div>"
+  },
+  {
+    "id": "quim-esteq-03",
+    "nivel": "intermedio",
+    "tema": "Balanceo de Ecuaciones",
+    "pregunta": "¿Qué coeficientes balancean correctamente la siguiente ecuación de combustión del Propano?<br>$$ \\_ C_3H_8 + \\_ O_2 \\to \\_ CO_2 + \\_ H_2O $$",
+    "opciones": [
+      "1, 5, 3, 4",
+      "1, 1, 1, 1",
+      "2, 10, 6, 8",
+      "1, 3, 3, 4"
+    ],
+    "correcta": 0,
+    "explicacion": "<div class='example-card is-practice'><b>Paso a paso:</b><br>1. <b>Carbonos:</b> Entran 3, deben salir 3 ($3CO_2$).<br>2. <b>Hidrógenos:</b> Entran 8, deben salir 8 ($4H_2O$, porque $4 \\times 2 = 8$).<br>3. <b>Oxígenos:</b> Salen $3 \\times 2$ (del $CO_2$) + 4 (del agua) = 10 Oxígenos.<br>Necesitamos 10 a la entrada: Ponemos <b>5</b> al $O_2$.<br>Coeficientes: <b>1, 5, 3, 4</b>.</div>"
+  },
+  {
+    "id": "quim-esteq-04",
+    "nivel": "intermedio",
+    "tema": "Cálculo Estequiométrico (Receta)",
+    "pregunta": "Dada la ecuación balanceada: $N_2 + 3H_2 \\to 2NH_3$.<br>Si reaccionan <b>4 moles de $N_2$</b> (con suficiente hidrógeno), ¿cuántos moles de Amoniaco ($NH_3$) produces?",
+    "opciones": [
+      "4 moles",
+      "2 moles",
+      "8 moles",
+      "6 moles"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-practice'><b style='color:#3498DB;'>Regla de Tres (Proporción):</b><br>La receta dice: <b>1</b> mol de $N_2$ produce <b>2</b> moles de $NH_3$ (el doble).<br>Si usas <b>4</b> moles de $N_2$, producirás el doble:<br>$$ 4 \\times 2 = \\mathbf{8 \\text{ moles}} $$</div>"
+  },
+  {
+    "id": "quim-esteq-05",
+    "nivel": "avanzado",
+    "tema": "Reactivo Limitante",
+    "pregunta": "Para hacer sándwiches necesitas: 2 Panes + 1 Jamón $\\to$ 1 Sándwich.<br>Si tienes <b>10 Panes</b> y <b>10 Jamones</b>, ¿cuántos sándwiches puedes hacer y qué sobra?",
+    "opciones": [
+      "10 Sándwiches, sobra Pan",
+      "5 Sándwiches, sobra Jamón",
+      "10 Sándwiches, no sobra nada",
+      "5 Sándwiches, sobra Pan"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><b style='color:#E74C3C;'>Análisis del Limitante:</b><br>$\\bullet$ Tienes 10 Panes. Como necesitas 2 por sándwich, te alcanzan para <b>5 sándwiches</b>.<br>$\\bullet$ Tienes 10 Jamones. Te alcanzan para <b>10 sándwiches</b>.<br>El <b>Pan</b> se acaba primero (Reactivo Limitante). Solo puedes hacer 5 sándwiches y te sobran 5 jamones.</div>"
+  }
+]

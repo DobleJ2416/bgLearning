@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "materia": "Inglés",
+    "bloque": "Vocabulary",
+    "tema": "Reading Comprehension Strategies"
+  },
+  "contenido": [
+    {
+      "titulo": "1. Skimming (Lectura Rápida)",
+      "texto": "No leas palabra por palabra. Primero da un vistazo rápido al título, subtítulos y primera frase de cada párrafo para entender la <b>idea general</b>.",
+      "formula": "<div class='example-card is-theory'><div style='background:rgba(46, 204, 113, 0.1); border-left:4px solid #27AE60; padding:8px;'><div style='font-weight:bold; color:#27AE60;'>🚀 Tip de Examen</div><div style='font-size:0.9em;'>Lee las <b>preguntas</b> antes de leer el texto. Así sabrás qué información estás buscando (un año, un nombre, una razón).</div></div></div>"
+    },
+    {
+      "titulo": "2. Scanning (Búsqueda Específica)",
+      "texto": "Mueve tus ojos buscando palabras clave (números, mayúsculas).",
+      "formula": "<div class='example-card is-theory'>Si la pregunta es <i>'When was he born?'</i>, escanea el texto buscando solo <b>números (fechas)</b>. Ignora el resto del texto.</div>"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+[
+  {
+    "id": "geo-eco-01",
+    "nivel": "básico",
+    "tema": "Sectores Económicos",
+    "pregunta": "¿A qué sector económico pertenecen actividades como el turismo, el comercio, el transporte y la educación?",
+    "opciones": [
+      "Sector Primario",
+      "Sector Secundario",
+      "Sector Terciario",
+      "Sector Cuaternario"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #3498DB; padding-left:10px; background:rgba(52, 152, 219, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#2980B9; font-weight:bold; margin-bottom:5px;'>🚚 Pista: Servicios</div><div style='font-size:0.9em;'>El <b>Sector Terciario</b> no produce bienes materiales (como manzanas o coches), sino que ofrece <b>servicios</b>. Es el sector que más empleos genera en las ciudades.</div></div></div>"
+  },
+  {
+    "id": "geo-eco-02",
+    "nivel": "intermedio",
+    "tema": "Bloques Económicos",
+    "pregunta": "¿Qué países conforman el tratado comercial conocido como T-MEC (antes TLCAN), eliminando aranceles en América del Norte?",
+    "opciones": [
+      "México, Brasil y Argentina",
+      "Estados Unidos, Inglaterra y Francia",
+      "México, Estados Unidos y Canadá",
+      "China, Japón y Corea"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #F1C40F; padding-left:10px; background:rgba(241, 196, 15, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#D35400; font-weight:bold; margin-bottom:5px;'>🌎 Pista: Vecinos del Norte</div><div style='font-size:0.9em;'>El T-MEC integra las economías de <b>México, EE.UU. y Canadá</b>. Es vital para México porque la gran mayoría de nuestras exportaciones van hacia Estados Unidos.</div></div></div>"
+  },
+  {
+    "id": "geo-eco-03",
+    "nivel": "avanzado",
+    "tema": "Indicadores de Desarrollo",
+    "pregunta": "¿Cuáles son los tres componentes que utiliza el <b>IDH (Índice de Desarrollo Humano)</b> para medir la calidad de vida de un país?",
+    "opciones": [
+      "Petróleo, Oro y Dólares",
+      "Esperanza de vida (Salud), Educación e Ingreso per cápita",
+      "Número de autos, televisiones y celulares",
+      "Tamaño del territorio, población y ejército"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #27AE60; padding-left:10px; background:rgba(46, 204, 113, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#27AE60; font-weight:bold; margin-bottom:5px;'>❤️ Pista: Bienestar integral</div><div style='font-size:0.9em;'>El IDH creado por la ONU no solo mira el dinero, sino si la gente vive mucho tiempo (<b>Salud</b>) y si está preparada (<b>Educación</b>). Noruega suele ser el #1, Níger el último.</div></div></div>"
+  },
+  {
+    "id": "geo-eco-04",
+    "nivel": "intermedio",
+    "tema": "Empresas Transnacionales",
+    "pregunta": "¿Qué característica define a las empresas transnacionales (como Coca-Cola o Toyota) en el contexto de la globalización?",
+    "opciones": [
+      "Solo venden en su país de origen.",
+      "Tienen su sede en un país central, pero producen y venden en múltiples países del mundo.",
+      "Son propiedad exclusiva de los gobiernos.",
+      "Se dedican únicamente a la agricultura."
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-practice'><div style='border-left:4px solid #9B59B6; padding-left:10px; background:rgba(155, 89, 182, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#8E44AD; font-weight:bold; margin-bottom:5px;'>🌐 Pista: Sin fronteras</div><div style='font-size:0.9em;'>Las transnacionales son el motor de la globalización. Aprovechan la mano de obra barata en países periféricos (como fábricas en Asia o México) y venden sus productos en todo el planeta.</div></div></div>"
+  }
+]

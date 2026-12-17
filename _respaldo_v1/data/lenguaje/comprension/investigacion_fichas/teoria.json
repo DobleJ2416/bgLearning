@@ -1,0 +1,29 @@
+{
+  "meta": {
+    "materia": "Lenguaje",
+    "bloque": "Comprensión",
+    "tema": "Investigación Documental (Fichas y APA)"
+  },
+  "contenido": [
+    {
+      "titulo": "1. Bibliográfica vs. Hemerográfica",
+      "texto": "La distinción número uno. Todo depende de la fuente: ¿Es un libro o una publicación periódica?",
+      "formula": "<div class='example-card is-theory'><div style='display:flex; gap:10px;'><div style='flex:1; border:1px solid #3498DB; border-radius:8px; padding:10px; text-align:center;'><div style='font-size:2em;'>📚</div><div style='color:#3498DB; font-weight:bold; margin-bottom:5px;'>Ficha Bibliográfica</div><div style='font-size:0.9em;'>Para <b>Libros</b>.<br><i>Biblio = Libro</i></div><div style='background:rgba(52, 152, 219, 0.1); margin-top:8px; padding:6px; border-radius:4px; font-size:0.8em; text-align:left;'>Datos clave:<br>• Autor<br>• Título (Cursiva)<br>• Edición<br>• Editorial</div></div><div style='flex:1; border:1px solid #E67E22; border-radius:8px; padding:10px; text-align:center;'><div style='font-size:2em;'>📰</div><div style='color:#E67E22; font-weight:bold; margin-bottom:5px;'>Ficha Hemerográfica</div><div style='font-size:0.9em;'>Para <b>Periódicos y Revistas</b>.<br><i>Hemera = Día</i></div><div style='background:rgba(230, 126, 34, 0.1); margin-top:8px; padding:6px; border-radius:4px; font-size:0.8em; text-align:left;'>Datos clave:<br>• Nombre del Artículo<br>• Nombre de la Revista<br>• Número / Volumen<br>• Fecha exacta</div></div></div></div>"
+    },
+    {
+      "titulo": "2. Fichas de Trabajo (Contenido)",
+      "texto": "No guardan solo los datos del libro, sino la información que investigaste. Hay tres tipos principales.",
+      "formula": "<div class='example-card is-theory'><table style='width:100%; border-collapse:collapse; font-size:0.9em;'><tr style='border-bottom:1px solid #555;'><th style='padding:6px; width:30%;'>Tipo</th><th style='padding:6px;'>Características</th></tr><tr><td style='padding:8px; border-bottom:1px solid #444; font-weight:bold; color:#2ECC71;'>Cita Textual</td><td style='padding:8px; border-bottom:1px solid #444;'>Copias <b>exactamente</b> lo que dice el autor. Debe ir entre comillas (\"\").</td></tr><tr><td style='padding:8px; border-bottom:1px solid #444; font-weight:bold; color:#F1C40F;'>Paráfrasis</td><td style='padding:8px; border-bottom:1px solid #444;'>Explicas la idea del autor con <b>tus propias palabras</b>. No lleva comillas.</td></tr><tr><td style='padding:8px; font-weight:bold; color:#9B59B6;'>Resumen</td><td style='padding:8px;'>Sintetizas las ideas principales reduciendo el texto original.</td></tr></table></div>"
+    },
+    {
+      "titulo": "3. Citas APA en el Texto",
+      "texto": "¿Corta o Larga? El formato cambia si la cita tiene más o menos de 40 palabras.",
+      "formula": "<div class='example-card is-theory'><div style='display:flex; flex-direction:column; gap:10px;'><div style='border-left:4px solid #3498DB; padding-left:10px; background:rgba(52, 152, 219, 0.05); padding:8px;'><div style='color:#3498DB; font-weight:bold; font-size:0.9em;'>Cita Corta (< 40 palabras)</div><div style='font-size:0.9em;'>Va dentro del párrafo y <b>con comillas</b>.</div><div style='margin-top:4px; font-style:italic; font-size:0.85em; color:#aaa;'>Como afirma Freud (1915): \"El sueño es la liberación del inconsciente\" (p. 23).</div></div><div style='border-left:4px solid #E74C3C; padding-left:10px; background:rgba(231, 76, 60, 0.05); padding:8px;'><div style='color:#E74C3C; font-weight:bold; font-size:0.9em;'>Cita Larga (> 40 palabras)</div><div style='font-size:0.9em;'>Va en bloque aparte, <b>sin comillas</b> y con sangría.</div><div style='margin-top:4px; font-style:italic; font-size:0.85em; color:#aaa; margin-left:15px; border-left:2px solid #555; padding-left:5px;'>Freud (1915) afirma:<br>El sueño representa una realización de deseo... [texto largo]... por lo que es vital interpretarlo. (p. 23)</div></div></div></div>"
+    },
+    {
+      "titulo": "4. La Fórmula de Referencia APA",
+      "texto": "El orden sagrado para la lista final de referencias (Bibliografía).",
+      "formula": "<div class='example-card is-theory'><div style='text-align:center; margin-bottom:10px; font-size:0.9em; background:#2C3E50; padding:8px; border-radius:6px; color:white;'><b>Apellido, Inicial. (Año). <i>Título en cursiva</i>. Editorial.</b></div><div style='background:rgba(255,255,255,0.05); padding:10px; border-radius:8px; font-family:monospace; font-size:0.9em;'>García, G. (1967). <i style='color:#F39C12;'>Cien años de soledad</i>. Sudamericana.</div></div>"
+    }
+  ]
+}

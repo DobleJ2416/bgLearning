@@ -1,0 +1,142 @@
+[
+  {
+    "id": "alg-1211-01",
+    "nivel": "básico",
+    "tema": "Lectura de Símbolos",
+    "pregunta": "¿Qué significa la expresión $x \\le 5$?",
+    "opciones": [
+      "$x$ es menor o igual a 5",
+      "$x$ es mayor a 5",
+      "$x$ es solo menor a 5",
+      "$x$ es igual a 5"
+    ],
+    "correcta": 0,
+    "explicacion": "El símbolo $\\le$ incluye todos los números que están <b>abajo</b> del 5 y también al propio 5 (corchete). Se lee: <b>Menor o igual</b>."
+  },
+  {
+    "id": "alg-1211-02",
+    "nivel": "básico",
+    "tema": "Despeje Simple",
+    "pregunta": "Resuelve la inecuación: $$ x + 4 > 10 $$",
+    "opciones": [
+      "$x > 6$",
+      "$x < 6$",
+      "$x > 14$",
+      "$x = 6$"
+    ],
+    "correcta": 0,
+    "explicacion": "Despejamos la $x$ moviendo el 4: $$ \\begin{aligned} x &> 10 - 4 \\\\ x &> \\mathbf{6} \\end{aligned} $$"
+  },
+  {
+    "id": "alg-1211-03",
+    "nivel": "intermedio",
+    "tema": "Regla del Negativo",
+    "pregunta": "Resuelve con cuidado: $$ -3x < 12 $$",
+    "opciones": [
+      "$x > -4$",
+      "$x < -4$",
+      "$x > 4$",
+      "$x < 4$"
+    ],
+    "correcta": 0,
+    "explicacion": "¡Alerta! Al pasar el $-3$ dividiendo, el signo $<$ se <b>INVIERTE</b> a $>$: $$ \\begin{aligned} x &\\mathbf{>} \\frac{12}{-3} \\\\ x &> \\mathbf{-4} \\end{aligned} $$"
+  },
+  {
+    "id": "alg-1211-04",
+    "nivel": "intermedio",
+    "tema": "Intervalos",
+    "pregunta": "¿Cómo se escribe $x \\ge 2$ en notación de intervalos?",
+    "opciones": [
+      "$[2, \\infty)$",
+      "$(2, \\infty)$",
+      "$[2, \\infty]$",
+      "$(-\\infty, 2]$"
+    ],
+    "correcta": 0,
+    "explicacion": "El 'igual' ($\\ge$) usa <b>corchete [</b> para indicar que toca el 2. El infinito ($\\infty$) <b>SIEMPRE</b> lleva paréntesis."
+  },
+  {
+    "id": "alg-1211-05",
+    "nivel": "avanzado",
+    "tema": "Inecuación Doble",
+    "pregunta": "Resuelve: $$ 4 < x + 1 < 9 $$",
+    "opciones": [
+      "$3 < x < 8$",
+      "$5 < x < 10$",
+      "$3 > x > 8$",
+      "$4 < x < 8$"
+    ],
+    "correcta": 0,
+    "explicacion": "Restamos 1 en las <b>TRES</b> partes al mismo tiempo para dejar la $x$ sola en medio: $$ \\begin{aligned} 4-1 &< x &< 9-1 \\\\ \\mathbf{3} &\\mathbf{< x <} &\\mathbf{8} \\end{aligned} $$"
+  },
+  {
+    "id": "alg-1211-06",
+    "nivel": "avanzado",
+    "tema": "Cuadrática (Signos)",
+    "pregunta": "¿Para qué valores se cumple $x^2 > 0$?",
+    "opciones": [
+      "Todos excepto $x=0$",
+      "Todos los reales",
+      "$x > 0$",
+      "Ninguno"
+    ],
+    "correcta": 0,
+    "explicacion": "Cualquier número (positivo o negativo) elevado al cuadrado da positivo. El único que falla es el 0, porque $0$ no es mayor que $0$."
+  },
+  {
+    "id": "alg-1211-07",
+    "nivel": "intermedio",
+    "tema": "Valor Absoluto",
+    "pregunta": "Resuelve: $$ |x| < 3 $$",
+    "opciones": [
+      "$-3 < x < 3$",
+      "$x < 3$",
+      "$x > 3$",
+      "$x < -3$"
+    ],
+    "correcta": 0,
+    "explicacion": "Significa que la distancia al cero es menor que 3. Estás atrapado 'dentro' del intervalo: $$ -3 < x < 3 $$"
+  },
+  {
+    "id": "alg-1211-08",
+    "nivel": "básico",
+    "tema": "Gráfica",
+    "pregunta": "En la recta numérica, un círculo vacío ($\\circ$) significa:",
+    "opciones": [
+      "Estricto ($>$ o $<$)",
+      "Incluido ($\\ge$ o $\\le$)",
+      "Cero",
+      "Infinito"
+    ],
+    "correcta": 0,
+    "explicacion": "Círculo vacío significa que <b>NO tocas</b> ese punto (es una frontera exclusiva)."
+  },
+  {
+    "id": "alg-1211-09",
+    "nivel": "avanzado",
+    "tema": "Despeje Complejo",
+    "pregunta": "Resuelve: $$ 5 - 2x \\ge 1 $$",
+    "opciones": [
+      "$x \\le 2$",
+      "$x \\ge 2$",
+      "$x \\le -2$",
+      "$x \\ge -2$"
+    ],
+    "correcta": 0,
+    "explicacion": "Paso a paso con cambio de signo: $$ \\begin{aligned} -2x &\\ge 1 - 5 \\\\ -2x &\\ge -4 \\\\ x &\\mathbf{\\le} \\frac{-4}{-2} \\\\ x &\\le \\mathbf{2} \\end{aligned} $$"
+  },
+  {
+    "id": "alg-1211-10",
+    "nivel": "avanzado",
+    "tema": "Dominio de Raíz",
+    "pregunta": "Para que $\\sqrt{x - 5}$ exista en los reales, ¿qué debe cumplir $x$?",
+    "opciones": [
+      "$x \\ge 5$",
+      "$x > 5$",
+      "$x \\le 5$",
+      "$x = 5$"
+    ],
+    "correcta": 0,
+    "explicacion": "Lo de adentro de una raíz par no puede ser negativo. Planteamos la inecuación: $$ \\begin{aligned} x - 5 &\\ge 0 \\\\ x &\\ge \\mathbf{5} \\end{aligned} $$"
+  }
+]

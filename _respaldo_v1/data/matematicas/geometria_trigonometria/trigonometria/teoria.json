@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "uuid": "trig-basica-001",
+    "bloque": "Trigonometría",
+    "tema": "Trigonometría Básica (Visual)",
+    "video_info": {
+      "url": "https://youtu.be/dummy",
+      "id_youtube": "dummy",
+      "duracion": "11 min"
+    },
+    "tags": ["seno", "coseno", "tangente", "radianes"]
+  },
+  "contenido": [
+    {
+      "id": "trig-01",
+      "orden": 1,
+      "tipo_visual": "html_custom",
+      "titulo": "1. SOH - CAH - TOA",
+      "texto": "El mantra sagrado de los triángulos rectángulos. Define las relaciones exactas entre los lados y un ángulo específico:",
+      "niveles": ["secundaria", "prepa"],
+      "contenido_html": "<div class='example-card is-theory' style='padding:20px;'><div class='custom-grid-row'><div class='box-result' style='border-color:var(--primary); background:rgba(74, 144, 226, 0.05);'><div style='font-weight:900; color:var(--primary); font-size:1.3rem; margin-bottom:10px;'>SOH</div><div class='hero-formula' style='font-size:1.1rem; border:none; padding:0;'>$$ \\text{Sen} = \\frac{\\text{Opuesto}}{\\text{Hipotenusa}} $$</div></div><div class='box-result' style='border-color:var(--success); background:rgba(46, 204, 113, 0.05);'><div style='font-weight:900; color:var(--success); font-size:1.3rem; margin-bottom:10px;'>CAH</div><div class='hero-formula' style='font-size:1.1rem; border:none; padding:0;'>$$ \\text{Cos} = \\frac{\\text{Adyacente}}{\\text{Hipotenusa}} $$</div></div><div class='box-result' style='border-color:var(--wrong); background:rgba(231, 76, 60, 0.05);'><div style='font-weight:900; color:var(--wrong); font-size:1.3rem; margin-bottom:10px;'>TOA</div><div class='hero-formula' style='font-size:1.1rem; border:none; padding:0;'>$$ \\text{Tan} = \\frac{\\text{Opuesto}}{\\text{Adyacente}} $$</div></div></div></div>",
+      "puntos_clave": [
+        "**SOH:** Seno es Opuesto sobre Hipotenusa.",
+        "**CAH:** Coseno es Adyacente sobre Hipotenusa.",
+        "**TOA:** Tangente es Opuesto sobre Adyacente."
+      ]
+    },
+    {
+      "id": "trig-02",
+      "orden": 2,
+      "tipo_visual": "html_custom",
+      "titulo": "2. Las Recíprocas (Inversas)",
+      "texto": "Son las mismas fracciones pero 'volteadas' (patas arriba). El truco para emparejarlas en los exámenes es: <b>'La S va con la C'</b>.",
+      "niveles": ["prepa"],
+      "contenido_html": "<div class='example-card is-definition' style='padding:15px;'><div class='modern-table-wrapper'><table class='modern-table'><thead><tr><th>Original</th><th>Inversa (Volteada)</th><th>Mnemotecnia</th></tr></thead><tbody><tr><td><strong style='color:var(--primary); font-size:1.2rem;'>S</strong>eno</td><td><strong style='color:var(--accent); font-size:1.2rem;'>C</strong>osecante (Csc)</td><td>La <strong>S</strong> va con la <strong>C</strong></td></tr><tr><td><strong style='color:var(--accent); font-size:1.2rem;'>C</strong>oseno</td><td><strong style='color:var(--primary); font-size:1.2rem;'>S</strong>ecante (Sec)</td><td>La <strong>C</strong> va con la <strong>S</strong></td></tr><tr><td><strong style='font-size:1.2rem;'>T</strong>angente</td><td>Co<strong style='font-size:1.2rem;'>t</strong>angente (Cot)</td><td>Las de la T juntas</td></tr></tbody></table></div></div>",
+      "puntos_clave": [
+        "Si el Seno es 1/2, entonces su inversa (Cosecante) es 2/1 (que es igual a 2).",
+        "Observa que el Seno (S) se empareja con Cosecante (C), y Coseno (C) con Secante (S). ¡Nunca C con C!"
+      ]
+    },
+    {
+      "id": "trig-03",
+      "orden": 3,
+      "tipo_visual": "html_custom",
+      "titulo": "3. Radianes vs Grados",
+      "texto": "En física y cálculo se usan los radianes. La equivalencia base que debes tatuarte en la mente para hacer cualquier conversión es:",
+      "niveles": ["prepa", "uni"],
+      "contenido_html": "<div class='example-card is-engineering' style='padding:0;'><div class='hero-math-box' style='margin:0; border:none; border-bottom:1px solid var(--border-color); border-radius:16px 16px 0 0;'><div class='hero-formula'>$$ 180^\\circ = \\pi \\text{ rad} $$</div><div style='font-size:0.9rem; opacity:0.7;'>La Equivalencia de Oro</div></div><div style='padding:20px;'><div class='custom-grid-row'><div class='box-result' style='border-color:var(--primary); background:rgba(74, 144, 226, 0.05);'><div style='font-weight:bold; margin-bottom:5px;'>A Radianes</div><div style='font-size:0.85rem;'>Multiplica por</div><div style='font-family:monospace; font-size:1.3rem; margin-top:5px; color:var(--primary);'>$$ \\frac{\\pi}{180^\\circ} $$</div></div><div class='box-result' style='border-color:var(--accent); background:rgba(243, 156, 18, 0.05);'><div style='font-weight:bold; margin-bottom:5px;'>A Grados</div><div style='font-size:0.85rem;'>Multiplica por</div><div style='font-family:monospace; font-size:1.3rem; margin-top:5px; color:var(--accent);'>$$ \\frac{180^\\circ}{\\pi} $$</div></div></div></div></div>",
+      "puntos_clave": [
+        "Para pasar de Grados a Radianes: Multiplica por \\( \\pi / 180 \\).",
+        "Para pasar de Radianes a Grados: Multiplica por \\( 180 / \\pi \\)."
+      ]
+    }
+  ]
+}

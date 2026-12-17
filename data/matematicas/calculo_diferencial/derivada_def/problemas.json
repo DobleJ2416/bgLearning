@@ -1,0 +1,241 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "mate-calculo-dife-derivada-def",
+  "preguntas": [
+    {
+      "id": "mate-calculo-dife-derivada-def-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Interpretación Geométrica",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Geométricamente, ¿qué representa la derivada $f'(x)$ en un gráfico?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "La PENDIENTE de la recta tangente en ese punto",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "El área bajo la curva",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "El eje de simetría de la función",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Una recta secante que corta dos puntos",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "La derivada mide la inclinación exacta. Es la pendiente de la rampa (tangente) en un instante congelado."
+      }
+    },
+    {
+      "id": "mate-calculo-dife-derivada-def-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Definición Formal",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál es la definición formal de derivada?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "\\displaystyle \\lim_{h \\to 0} \\frac{f(x+h) - f(x)}{h}",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "\\lim_{x \\to 0} \\frac{f(x)}{x}",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "\\frac{f(b) - f(a)}{b - a}",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "\\frac{y_2 - y_1}{x_2 - x_1}",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Es el límite de la pendiente secante. El paso $\\mathbf{h}$ (la distancia horizontal) se hace tan pequeño que tiende a cero."
+      }
+    },
+    {
+      "id": "mate-calculo-dife-derivada-def-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Notación Leibniz",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué nos recuerda la notación $\\frac{dy}{dx}$?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Que la derivada nace de una división (Cambio en y / Cambio en x)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Que es una integral indefinida",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Que debemos multiplicar d por y",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Que es un límite al infinito",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Es la notación de Leibniz. Nos recuerda que la derivada es una razón: $\\frac{\\Delta y}{\\Delta x}$ llevada al límite."
+      }
+    },
+    {
+      "id": "mate-calculo-dife-derivada-def-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Razón de Cambio",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál es la diferencia visual entre Velocidad Promedio y Velocidad Instantánea?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Promedio es una Secante (2 puntos); Instantánea es la Tangente (1 punto)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Son exactamente lo mismo",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "La promedio usa límites y la instantánea usa álgebra",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "La instantánea siempre es cero",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "La **Promedio** mide el cambio entre un 'Antes y Después'. La **Instantánea** (Derivada) mide el cambio 'Ahora mismo'."
+      }
+    },
+    {
+      "id": "mate-calculo-dife-derivada-def-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Derivabilidad vs Continuidad",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si una función es diferenciable (suave) en un punto, ¿es obligatoriamente continua?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Sí, siempre",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "No necesariamente",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Solo si es positiva",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Nunca",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Teorema fundamental: Si puedes derivarla (es suave y sin picos), no puede estar rota. **Derivabilidad** $\\to$ **Continuidad**."
+      }
+    }
+  ]
+}

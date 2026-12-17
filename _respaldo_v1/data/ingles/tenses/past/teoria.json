@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "materia": "Inglés",
+    "bloque": "Tenses",
+    "tema": "Simple Past (Pasado Simple)"
+  },
+  "contenido": [
+    {
+      "titulo": "1. Verbos Regulares e Irregulares",
+      "texto": "El pasado en inglés se divide en dos grupos.",
+      "formula": "<div class='example-card is-theory'><div style='display:grid; grid-template-columns: 1fr 1fr; gap:10px;'><div style='background:rgba(46, 204, 113, 0.1); border-top:4px solid #27AE60; padding:8px;'><div style='color:#27AE60; font-weight:bold;'>😇 Regulares (-ed)</div><div style='font-size:0.9em;'>Son fáciles. Solo agregas <b>-ed</b> al final.<br><i>Play → Play<b>ed</b></i><br><i>Work → Work<b>ed</b></i></div></div><div style='background:rgba(231, 76, 60, 0.1); border-top:4px solid #C0392B; padding:8px;'><div style='color:#C0392B; font-weight:bold;'>😈 Irregulares</div><div style='font-size:0.9em;'>Cambian totalmente. ¡Hay que memorizarlos!<br><i>Go → <b>Went</b></i><br><i>Eat → <b>Ate</b></i><br><i>Buy → <b>Bought</b></i></div></div></div></div>"
+    },
+    {
+      "titulo": "2. El Auxiliar DID",
+      "texto": "Para negar y preguntar en pasado, usamos DID. ¡Ojo al truco!",
+      "formula": "<div class='example-card is-theory'><div style='border-left:4px solid #8E44AD; padding-left:10px;'><div style='font-weight:bold; color:#8E44AD;'>El 'DID' se come el pasado</div><div style='font-size:0.9em;'>Si usas <b>Did</b> o <b>Didn't</b>, el verbo vuelve a su forma base (Presente).<br>❌ <i>I didn't <b>went</b>.</i> (Mal, doble pasado).<br>✅ <i>I didn't <b>go</b>.</i> (Bien).</div></div></div>"
+    }
+  ]
+}

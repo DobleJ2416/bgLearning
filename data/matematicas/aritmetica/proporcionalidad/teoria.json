@@ -1,0 +1,190 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "mate-aritmetica-proporcionalidad",
+    "materia": "Matemáticas",
+    "bloque": "Aritmética",
+    "tema": "Proporcionalidad",
+    "niveles": [
+      "secundaria",
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": {
+      "youtubeId": "NP9S4SuA1c4",
+      "duracionMin": 8,
+      "titulo": "Proporcionalidad"
+    },
+    "tags": [
+      "regla de tres",
+      "directa",
+      "inversa",
+      "razones"
+    ]
+  },
+  "secciones": [
+    {
+      "id": "que-es-la-proporcionalidad",
+      "titulo": "¿Qué es la Proporcionalidad?",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Es la relación constante entre dos cantidades. Matemáticamente, existe un número mágico ($k$) que siempre las une."
+        },
+        {
+          "tipo": "formula",
+          "latex": "\\frac{y}{x} = k",
+          "tono": "principal",
+          "etiqueta": "Constante de Proporcionalidad"
+        },
+        {
+          "tipo": "formula",
+          "latex": "\\frac{10}{2} = 5",
+          "tono": "principal",
+          "etiqueta": "Si divides una cantidad entre la otra,",
+          "nota": "**siempre** te da el mismo resultado."
+        }
+      ],
+      "puntosClave": [
+        "En física, esa 'k' suele ser una constante física (como la rigidez de un resorte o la resistencia eléctrica)."
+      ]
+    },
+    {
+      "id": "los-dos-tipos-de-relacion",
+      "titulo": "Los Dos Tipos de Relación",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Es vital saber distinguirlas antes de calcular nada. Fíjate en el comportamiento de las flechas:"
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "🚀 DIRECTA",
+              "descripcion": "$\\uparrow \\uparrow$",
+              "tono": "principal",
+              "ejemplo": "Si una sube,\nla otra **sube**."
+            },
+            {
+              "titulo": "📉 INVERSA",
+              "descripcion": "$\\uparrow \\downarrow$",
+              "tono": "principal",
+              "ejemplo": "Si una sube,\nla otra **baja**."
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "Directa: Comprar más cosas cuesta más.",
+        "Inversa: Ir más rápido toma menos tiempo, o más trabajadores tardan menos días."
+      ]
+    },
+    {
+      "id": "la-regla-de-tres-el-metodo",
+      "titulo": "La Regla de Tres (El Método)",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Para encontrar el dato faltante ($x$), la forma de multiplicar cambia según el tipo de relación."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "✖️ Para Directa (Cruzado)",
+              "descripcion": "$\\frac{a}{c} \\swarrow \\frac{b}{x}$\n→\n$x = \\frac{c \\cdot b}{a}$",
+              "tono": "principal"
+            },
+            {
+              "titulo": "➖ Para Inversa (Lineal)",
+              "descripcion": "$a \\rightarrow b$\n$c \\rightarrow x$\n→\n$x = \\frac{a \\cdot b}{c}$",
+              "tono": "principal"
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "El error #1 en exámenes es usar la regla directa (cruzada) en problemas de tiempo/velocidad (inversos)."
+      ]
+    },
+    {
+      "id": "vision-universitaria-graficas",
+      "titulo": "Visión Universitaria: Gráficas 📈",
+      "niveles": [
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "En cálculo y física, identificamos la proporcionalidad por la forma de su gráfica."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Tipo",
+            "Ecuación",
+            "Gráfica"
+          ],
+          "filas": [
+            [
+              "**Directa**",
+              "$y = kx$",
+              {
+                "texto": "Línea Recta ↗",
+                "etiquetaTono": "info"
+              }
+            ],
+            [
+              "**Inversa**",
+              "$y = \\frac{k}{x}$",
+              {
+                "texto": "Hipérbola ⤵",
+                "etiquetaTono": "info"
+              }
+            ]
+          ],
+          "notaPie": "La gráfica directa siempre debe pasar por el origen (0,0)."
+        }
+      ],
+      "puntosClave": [
+        "Ley de Ohm ($V=IR$) es proporcionalidad directa.",
+        "Ley de Boyle ($PV=k$) es proporcionalidad inversa."
+      ]
+    }
+  ]
+}

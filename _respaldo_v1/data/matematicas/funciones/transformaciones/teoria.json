@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "uuid": "fun-transformaciones-001",
+    "bloque": "Funciones",
+    "tema": "Transformaciones de Gráficas",
+    "video_info": {
+      "url": "https://youtu.be/dummy",
+      "id_youtube": "dummy",
+      "duracion": "13 min"
+    },
+    "tags": ["traslaciones", "reflexiones", "estiramiento", "graficas"]
+  },
+  "contenido": [
+    {
+      "id": "trans-01",
+      "orden": 1,
+      "tipo_visual": "html_custom",
+      "titulo": "1. Desplazamientos (Traslaciones)",
+      "texto": "Consiste en mover la gráfica como si fuera una pieza de ajedrez, sin cambiar su forma. La regla de oro es fijarse <b>dónde</b> está el número sumado o restado:",
+      "niveles": ["prepa", "uni"],
+      "contenido_html": "<div class='example-card is-theory' style='padding:15px;'><div class='custom-grid-row'><div class='box-result' style='border-color:var(--success); background:rgba(46, 204, 113, 0.05); text-align:left;'><div style='font-weight:900; color:var(--success); margin-bottom:5px; text-align:center;'>Vertical (Afuera)</div><div style='font-size:0.85rem; margin-bottom:10px; text-align:center;'>Afecta al Eje Y. Es directo y lógico.</div><div style='font-family:monospace; font-size:1.2rem; text-align:center; margin-bottom:10px;'>$$ y = f(x) \\mathbf{\\textcolor{#2ECC71}{+ k}} $$</div><ul style='font-size:0.85rem; padding-left:20px; color:var(--text);'><li>Si sumas \\( +3 \\) ⬆️ Sube 3.</li><li>Si restas \\( -2 \\) ⬇️ Baja 2.</li></ul></div><div class='box-result' style='border-color:var(--wrong); background:rgba(231, 76, 60, 0.05); text-align:left;'><div style='font-weight:900; color:var(--wrong); margin-bottom:5px; text-align:center;'>Horizontal (Adentro)</div><div style='font-size:0.85rem; margin-bottom:10px; text-align:center;'>Afecta al Eje X. ¡Funciona al <strong>REVÉS</strong>!</div><div style='font-family:monospace; font-size:1.2rem; text-align:center; margin-bottom:10px;'>$$ y = f(x \\mathbf{\\textcolor{#E74C3C}{- h}}) $$</div><ul style='font-size:0.85rem; padding-left:20px; color:var(--text);'><li>Si ves \\( (x - 2) \\) ➡️ Derecha.</li><li>Si ves \\( (x + 4) \\) ⬅️ Izquierda.</li></ul></div></div></div>",
+      "puntos_clave": [
+        "Todo lo que ocurre <b>afuera</b> del paréntesis \\( f(x) \\) afecta la altura (Y) de manera normal.",
+        "Todo lo que ocurre <b>adentro</b> del paréntesis con la \\( x \\) afecta el lado horizontal y siempre tiene un efecto contrario a tu intuición."
+      ]
+    },
+    {
+      "id": "trans-02",
+      "orden": 2,
+      "tipo_visual": "html_custom",
+      "titulo": "2. Reflexiones (El Espejo)",
+      "texto": "Es voltear la gráfica como si le dieras la vuelta a una tortilla. El responsable de este efecto siempre es un <b>Signo Menos</b>:",
+      "niveles": ["prepa", "uni"],
+      "contenido_html": "<div class='example-card is-definition' style='padding:15px;'><div class='modern-table-wrapper'><table class='modern-table'><thead><tr><th>Ubicación del Menos</th><th>Fórmula</th><th>Efecto Visual</th></tr></thead><tbody><tr><td><strong style='color:var(--wrong); font-size:1.1rem;'>Afuera (Eje X)</strong></td><td><div style='font-family:monospace; font-size:1.1rem;'>$$ y = \\mathbf{\\textcolor{#E74C3C}{-}} f(x) $$</div></td><td><div style='font-weight:bold;'>De cabeza 🙃</div>(El espejo está en el piso).</td></tr><tr><td><strong style='color:var(--primary); font-size:1.1rem;'>Adentro (Eje Y)</strong></td><td><div style='font-family:monospace; font-size:1.1rem;'>$$ y = f(\\mathbf{\\textcolor{#E74C3C}{-}} x) $$</div></td><td><div style='font-weight:bold;'>Espejo Lateral 🪞</div>(Se voltea de izquierda a derecha).</td></tr></tbody></table></div></div>",
+      "puntos_clave": [
+        "Ejemplo: Si tu función es una parábola que abre hacia arriba \\( y = x^2 \\), al ponerle el menos afuera \\( y = -x^2 \\), la parábola abrirá hacia abajo."
+      ]
+    },
+    {
+      "id": "trans-03",
+      "orden": 3,
+      "tipo_visual": "html_custom",
+      "titulo": "3. Estiramiento y Compresión",
+      "texto": "Consiste en multiplicar toda la función por un número (factor \\( a \\)). Imagina que la gráfica está hecha de goma elástica:",
+      "niveles": ["prepa", "uni"],
+      "contenido_html": "<div class='example-card is-engineering' style='padding:20px;'><div class='hero-math-box' style='background:var(--surface); border:1px solid var(--border-color); padding:15px; margin-bottom:15px;'><div class='hero-formula' style='font-size:1.5rem;'>$$ y = \\mathbf{\\textcolor{#4A90E2}{a}} \\cdot f(x) $$</div></div><div class='custom-grid-row'><div class='box-result' style='border-color:var(--accent); background:rgba(230, 126, 34, 0.05);'><div style='font-size:1.5rem; margin-bottom:5px;'>🦒</div><div style='font-weight:900; color:var(--accent); margin-bottom:5px;'>a > 1 (Número Grande)</div><div style='font-size:0.85rem;'>Se <strong>ESTIRA</strong> verticalmente. Crece más rápido (se ve más delgada).</div></div><div class='box-result' style='border-color:var(--text); background:rgba(100, 100, 100, 0.05);'><div style='font-size:1.5rem; margin-bottom:5px;'>🥞</div><div style='font-weight:900; color:var(--text); margin-bottom:5px;'>0 < a < 1 (Fracción)</div><div style='font-size:0.85rem;'>Se <strong>COMPRIME</strong> verticalmente. Crece más lento (se aplasta contra el piso).</div></div></div></div>",
+      "puntos_clave": [
+        "Un número multiplicando afuera afecta qué tan rápido sube o baja la gráfica en el eje Y.",
+        "Si el factor es negativo (ej. \\( -3f(x) \\)), entonces tienes dos efectos al mismo tiempo: Se estira al triple de tamaño Y ADEMÁS se voltea de cabeza (reflexión)."
+      ]
+    }
+  ]
+}

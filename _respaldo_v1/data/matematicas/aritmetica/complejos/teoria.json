@@ -1,0 +1,146 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "mat-arit-complejos",
+    "materia": "Matemáticas",
+    "bloque": "Aritmética",
+    "tema": "Números Complejos",
+    "niveles": ["prepa", "uni"],
+    "modos": ["escolar", "admision"],
+    "video": {
+      "youtubeId": "LqHeMyQmROk",
+      "duracionMin": 10,
+      "titulo": "Números Complejos"
+    },
+    "tags": ["imaginarios", "raices", "circuitos"]
+  },
+  "secciones": [
+    {
+      "id": "unidad-imaginaria",
+      "titulo": "El problema de la raíz negativa",
+      "niveles": ["prepa", "uni"],
+      "modos": ["escolar", "admision"],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "En los números Reales, multiplicar un número por sí mismo siempre da positivo. Por eso, $\\sqrt{-1}$ era imposible hasta que se definió una unidad nueva."
+        },
+        {
+          "tipo": "formula",
+          "etiqueta": "Definición de la unidad imaginaria",
+          "latex": "i = \\sqrt{-1}",
+          "tono": "principal"
+        },
+        {
+          "tipo": "formula",
+          "etiqueta": "Al elevar ambos lados al cuadrado",
+          "latex": "i^2 = -1",
+          "nota": "Esta propiedad rompe las reglas tradicionales de los números reales.",
+          "tono": "alerta"
+        }
+      ],
+      "puntosClave": [
+        "La letra $i$ fue llamada imaginaria por Descartes, quien pensaba que estos números eran inútiles.",
+        "Hoy son la base del análisis de circuitos y la electrónica moderna."
+      ]
+    },
+    {
+      "id": "estructura-complejo",
+      "titulo": "Estructura de un complejo",
+      "niveles": ["prepa", "uni"],
+      "modos": ["escolar", "admision"],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Un número complejo ($Z$) combina una parte del mundo real con una del mundo imaginario."
+        },
+        {
+          "tipo": "formula",
+          "latex": "Z = a + bi",
+          "tono": "definicion"
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Parte Real ($a$)",
+              "descripcion": "Número real común y corriente.",
+              "ejemplo": "$3,\\ 5,\\ -8$",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Parte Imaginaria ($bi$)",
+              "descripcion": "Término que acompaña a la unidad $i$.",
+              "ejemplo": "$2i,\\ -4i$",
+              "tono": "alerta"
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "Si $b = 0$, el número es puramente **Real**.",
+        "Si $a = 0$, el número es puramente **Imaginario**."
+      ]
+    },
+    {
+      "id": "ciclo-potencias",
+      "titulo": "El ciclo de potencias",
+      "niveles": ["uni"],
+      "modos": ["escolar", "admision"],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La unidad $i$ es cíclica: cada 4 potencias los resultados se repiten. Esto permite simplificar potencias grandes como $i^{100}$."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": ["Potencia", "Resultado", "Explicación"],
+          "filas": [
+            ["$i^1$", { "texto": "$i$", "etiquetaTono": "info" }, "Es la base."],
+            ["$i^2$", { "texto": "$-1$", "etiquetaTono": "alerta" }, "Por definición."],
+            ["$i^3$", { "texto": "$-i$", "etiquetaTono": "info" }, "$i^2 \\cdot i = (-1) \\cdot i$"],
+            ["$i^4$", { "texto": "$1$", "etiquetaTono": "exito" }, "$i^2 \\cdot i^2 = (-1)(-1)$"]
+          ],
+          "notaPie": "Para $i^5$, el ciclo vuelve a empezar en $i$."
+        }
+      ],
+      "puntosClave": [
+        "**Truco:** divide el exponente entre $4$ y toma el **residuo**.",
+        "Si el residuo es $0$, el resultado siempre es $1$."
+      ]
+    },
+    {
+      "id": "suma-resta",
+      "titulo": "Suma y resta",
+      "niveles": ["prepa", "uni"],
+      "modos": ["escolar", "admision"],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Regla de oro: no mezcles componentes. Suma reales con reales e imaginarios con imaginarios."
+        },
+        {
+          "tipo": "pasos",
+          "planteamiento": "(3 + 2i) + (1 + 4i)",
+          "lista": [
+            {
+              "titulo": "Suma las partes reales",
+              "latex": "3 + 1 = 4",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Suma las partes imaginarias",
+              "latex": "2i + 4i = 6i",
+              "tono": "alerta"
+            }
+          ],
+          "resultado": "4 + 6i"
+        }
+      ],
+      "puntosClave": [
+        "Al restar, recuerda cambiar el signo de **todos** los términos del segundo paréntesis.",
+        "Funciona igual que agrupar términos semejantes en álgebra: $3x + 2x = 5x$."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "meta": {
+    "materia": "Geografía",
+    "bloque": "Población Humana",
+    "tema": "Demografía, Urbanización y Migración"
+  },
+  "contenido": [
+    {
+      "titulo": "1. Explosión Demográfica: ¡Somos demasiados!",
+      "texto": "En el último siglo, la población se disparó. Pasamos de 1,000 millones a 8,000 millones rapidísimo.",
+      "formula": "<div class='example-card is-theory'><div style='border-left:4px solid #E74C3C; padding-left:10px;'><div style='font-weight:bold; color:#C0392B;'>📈 ¿Por qué crecimos tanto?</div><div style='font-size:0.9em; margin-bottom:5px;'>Principalmente por los <b>avances en medicina</b> (vacunas, antibióticos). La gente dejó de morir joven, pero seguía teniendo muchos hijos.<br>Esto genera problemas: escasez de agua, alimentos y contaminación.</div></div></div>"
+    },
+    {
+      "titulo": "2. Migración: El movimiento humano",
+      "texto": "La gente no se queda quieta. Se mueve buscando una vida mejor.",
+      "formula": "<div class='example-card is-theory'><div style='display:grid; grid-template-columns: 1fr 1fr; gap:10px;'><div style='background:rgba(52, 152, 219, 0.1); border-top:4px solid #3498DB; padding:8px;'><div style='color:#2980B9; font-weight:bold;'>🛫 Emigración (Salir)</div><div style='font-size:0.9em;'>Es cuando <b>sales</b> de tu lugar de origen. (Ej: Un mexicano se va a EE.UU.).</div></div><div style='background:rgba(46, 204, 113, 0.1); border-top:4px solid #27AE60; padding:8px;'><div style='color:#27AE60; font-weight:bold;'>🛬 Inmigración (Llegar)</div><div style='font-size:0.9em;'>Es cuando <b>llegas</b> a un nuevo lugar. (Ej: Ese mismo mexicano llega a EE.UU.).</div></div><div style='grid-column: span 2; background:rgba(241, 196, 15, 0.1); border-left:4px solid #F1C40F; padding:8px;'><div style='font-weight:bold; color:#D35400;'>💸 Remesas</div><div style='font-size:0.9em;'>Es el dinero que los migrantes envían a sus familias en su país de origen. Son vitales para la economía de México.</div></div></div></div>"
+    },
+    {
+      "titulo": "3. Urbanización: Del Campo a la Ciudad",
+      "texto": "El mundo se volvió urbano. La gente abandona el campo (Sector Primario) para trabajar en la ciudad (Servicios e Industria).",
+      "formula": "<div class='example-card is-theory'><div style='display:flex; flex-direction:column; gap:8px;'><div style='font-weight:bold; color:#2C3E50;'>Consecuencias del Crecimiento Urbano:</div><ul style='padding-left:20px; margin:0; font-size:0.9em;'><li><b>Cinturones de Miseria:</b> Asentamientos irregulares en las orillas de la ciudad sin servicios.</li><li><b>Contaminación:</b> Más autos, más basura, efecto invernadero.</li><li><b>Falta de Servicios:</b> El agua y el transporte no alcanzan para todos.</li></ul></div></div>"
+    },
+    {
+      "titulo": "4. Indicadores Demográficos",
+      "texto": "Las matemáticas de la gente. ¿Cómo medimos a la población?",
+      "formula": "<div class='example-card is-theory'><div style='border:1px solid #8E44AD; padding:10px; border-radius:6px;'><ul style='padding-left:20px; margin:0; font-size:0.9em;'><li><b>Natalidad:</b> Número de nacimientos.</li><li><b>Mortalidad:</b> Número de defunciones.</li><li><b>Esperanza de Vida:</b> Promedio de años que vive una persona (En México es aprox. 75 años).</li><li><b>Población Económicamente Activa (PEA):</b> Gente en edad de trabajar (15 a 65 años) que tiene empleo o lo busca.</li></ul></div></div>"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "area": "Ciencias Sociales",
+  "subtitulo": "El entorno, el pensamiento y la sociedad",
+  "icono": "🏛️",
+  "ruta_base": "data/sociales",
+  "bloques": [
+    {
+      "titulo_corto": "Geografía",
+      "carpeta": "geografia",
+      "icono": "🗺️",
+      "descripcion": "Espacio geográfico, recursos y población",
+      "es_contenedor_especial": false,
+      "temas": [
+        { "nombre": "Fundamentos (Mapas y Coordenadas)", "carpeta": "fundamentos", "icono": "🧭", "niveles": ["secundaria", "prepa", "uni"] },
+        { "nombre": "Geografía Física (Tierra y Clima)", "carpeta": "fisica", "icono": "🌋", "niveles": ["secundaria", "prepa", "uni"] },
+        { "nombre": "Población y Demografía", "carpeta": "poblacion", "icono": "👥", "niveles": ["secundaria", "prepa", "uni"] },
+        { "nombre": "Economía y Globalización", "carpeta": "economia", "icono": "💰", "niveles": ["prepa", "uni"] },
+        { "nombre": "Geografía Política (Conflictos)", "carpeta": "politica", "icono": "🚩", "niveles": ["prepa", "uni"] }
+      ]
+    },
+    {
+      "titulo_corto": "Civismo y Ética",
+      "carpeta": "civismo",
+      "icono": "⚖️",
+      "descripcion": "Derechos, obligaciones y estado",
+      "es_contenedor_especial": false,
+      "temas": [
+        { "nombre": "Formación Cívica y Ética", "carpeta": "valores", "icono": "🤝", "niveles": ["secundaria", "prepa"] },
+        { "nombre": "Estructura del Estado Mexicano", "carpeta": "estado", "icono": "🏛️", "niveles": ["secundaria", "prepa", "uni"] },
+        { "nombre": "Derechos Humanos y Constitución", "carpeta": "derechos", "icono": "📜", "niveles": ["secundaria", "prepa", "uni"] }
+      ]
+    },
+    {
+      "titulo_corto": "Filosofía y Humanidades",
+      "carpeta": "filosofia",
+      "icono": "🤔",
+      "descripcion": "Pensamiento crítico y lógica",
+      "es_contenedor_especial": false,
+      "temas": [
+        { "nombre": "Introducción a la Filosofía", "carpeta": "intro_filosofia", "icono": "🦉", "niveles": ["prepa", "uni"] },
+        { "nombre": "Lógica y Argumentación", "carpeta": "logica", "icono": "🧠", "niveles": ["prepa", "uni"] },
+        { "nombre": "Ética y Moral (Filosófica)", "carpeta": "etica_filosofica", "icono": "🎭", "niveles": ["prepa", "uni"] }
+      ]
+    }
+  ]
+}

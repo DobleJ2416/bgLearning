@@ -1,0 +1,86 @@
+[
+  {
+    "id": "fis-opt-01",
+    "nivel": "básico",
+    "tema": "Velocidad de la Luz",
+    "pregunta": "En una tormenta eléctrica, primero ves el rayo y segundos después escuchas el trueno. ¿Por qué?",
+    "opciones": [
+      "Porque el sonido se produce después del rayo",
+      "Porque la luz viaja muchísimo más rápido que el sonido",
+      "Porque tus ojos reaccionan antes que tus oídos",
+      "Porque el trueno rebota en las nubes"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><b style='color:#3498DB;'>La carrera cósmica:</b><br>$\\bullet$ <b>Luz:</b> $300,000 \\text{ km/s}$ (Instantáneo para nosotros).<br>$\\bullet$ <b>Sonido:</b> $0.34 \\text{ km/s}$ (Lento).<br>Por eso vemos el 'flash' al instante, pero el sonido tarda varios segundos en llegar.</div>"
+  },
+  {
+    "id": "fis-opt-02",
+    "nivel": "básico",
+    "tema": "Ley de Reflexión",
+    "pregunta": "Un rayo de luz choca contra un espejo plano con un ángulo de $30^{\\circ}$. ¿Con qué ángulo sale reflejado?",
+    "opciones": [
+      "60 grados",
+      "30 grados",
+      "90 grados",
+      "15 grados"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><div style='text-align:center; margin-bottom:8px;'><b>Ley de Reflexión:</b> $$ \\theta_{entrada} = \\theta_{salida} $$</div>Es la ley más simple de la óptica: el ángulo de rebote es <b>idéntico</b> al de llegada.<br>Si entra a 30°, sale a 30°.</div>"
+  },
+  {
+    "id": "fis-opt-03",
+    "nivel": "intermedio",
+    "tema": "Refracción (Concepto)",
+    "pregunta": "Si metes un lápiz en un vaso con agua, parece que el lápiz está roto o doblado. Esto ocurre porque...",
+    "opciones": [
+      "El agua disuelve la madera",
+      "La luz viaja más lento en el agua que en el aire",
+      "Es una ilusión psicológica",
+      "El agua actúa como un espejo"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><b style='color:#3498DB;'>Cambio de Velocidad:</b><br>La luz es 'perezosa'. Al entrar al agua (que es más densa), se frena y cambia de dirección.<br>Este cambio de dirección se llama <b>Refracción</b> y causa la ilusión óptica.</div>"
+  },
+  {
+    "id": "fis-opt-04",
+    "nivel": "intermedio",
+    "tema": "Espejos Convexos",
+    "pregunta": "¿Por qué los espejos de vigilancia en las tiendas o los retrovisores de los autos son curvos hacia afuera (convexos)?",
+    "opciones": [
+      "Para que las cosas se vean más grandes",
+      "Para enfocar la luz en un punto",
+      "Para ampliar el campo de visión (ver más área)",
+      "Por estética"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-theory'><b style='color:#3498DB;'>Espejo Convexo:</b><br>Al curvarse hacia afuera, dispersa los rayos de luz.<br><b>Ventaja:</b> Te permite ver un ángulo muy amplio (panorámico), ideal para vigilar pasillos o ver autos en el carril de al lado.<br><b>Desventaja:</b> Todo se ve más pequeño y lejos.</div>"
+  },
+  {
+    "id": "fis-opt-05",
+    "nivel": "avanzado",
+    "tema": "Lentes Convergentes",
+    "pregunta": "Quieres encender una fogata usando el sol y una lupa. ¿Qué tipo de lente es la lupa?",
+    "opciones": [
+      "Divergente",
+      "Convergente",
+      "Plana",
+      "Cilíndrica"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><b style='color:#2ECC71;'>Converger = Juntar:</b><br>Una lente convergente (gordita en el centro) toma todos los rayos del sol y los dobla hacia un solo punto llamado <b>Foco</b>.<br>Al concentrar toda la energía en ese punto, sube la temperatura y inicia el fuego.</div>"
+  },
+  {
+    "id": "fis-opt-06",
+    "nivel": "avanzado",
+    "tema": "El Color de los Objetos",
+    "pregunta": "¿Por qué vemos una manzana de color rojo?",
+    "opciones": [
+      "Porque la manzana emite luz roja propia",
+      "Porque absorbe todos los colores MENOS el rojo, que lo refleja",
+      "Porque absorbe el rojo y refleja los demás",
+      "Porque nuestros ojos pintan la imagen"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><b style='color:#3498DB;'>Absorción y Reflexión:</b><br>La luz blanca del sol trae todos los colores (Arcoíris).<br>La cáscara de la manzana se 'come' (absorbe) el azul, verde, amarillo... y el único que <b>rechaza</b> (refleja) es el rojo. Ese rebote es lo que llega a tus ojos.</div>"
+  }
+]

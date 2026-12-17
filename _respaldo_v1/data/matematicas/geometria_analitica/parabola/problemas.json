@@ -1,0 +1,114 @@
+[
+  {
+    "id": "para-01",
+    "nivel": "básico",
+    "tema": "Identificación Visual",
+    "pregunta": "Si la ecuación empieza con $x^2$ (la $x$ está al cuadrado), la parábola es:",
+    "opciones": [
+      "Vertical (Arriba/Abajo)",
+      "Horizontal (Derecha/Izquierda)",
+      "Inclinada",
+      "Una línea recta"
+    ],
+    "correcta": 0,
+    "explicacion": "Regla de oro: Si manda $\\mathbf{\\textcolor{#E67E22}{x^2}}$ (el cuadrado) $\\to$ es **Vertical** (se abraza al eje Y). Si fuera $\\mathbf{\\textcolor{#E67E22}{y^2}}$ sería Horizontal."
+  },
+  {
+    "id": "para-02",
+    "nivel": "intermedio",
+    "tema": "Extracción de Vértice",
+    "pregunta": "Encuentra el vértice de la parábola $(x - 2)^2 = 8(y + 3)$.",
+    "opciones": [
+      "$V(2, -3)$",
+      "$V(-2, 3)$",
+      "$V(2, 3)$",
+      "$V(-3, 2)$"
+    ],
+    "correcta": 0,
+    "explicacion": "Igual que en la circunferencia, cambiamos los signos: $$ h=\\mathbf{\\textcolor{#4A90E2}{+2}}, \\quad k=\\mathbf{\\textcolor{#E74C3C}{-3}} $$ Vértice: $(\\mathbf{\\textcolor{#4A90E2}{2}}, \\mathbf{\\textcolor{#E74C3C}{-3}})$."
+  },
+  {
+    "id": "para-03",
+    "nivel": "intermedio",
+    "tema": "Cálculo de p",
+    "pregunta": "En la ecuación $y^2 = 12x$, ¿cuánto vale el parámetro $p$?",
+    "opciones": [
+      "3",
+      "12",
+      "4",
+      "6"
+    ],
+    "correcta": 0,
+    "explicacion": "La fórmula es $4p = 12$. Despejamos $p$: $$ p = \\frac{12}{4} = \\mathbf{\\textcolor{#2ECC71}{3}} $$"
+  },
+  {
+    "id": "para-04",
+    "nivel": "avanzado",
+    "tema": "Dirección de Apertura",
+    "pregunta": "Si la ecuación es $y^2 = -20x$, ¿hacia dónde abre la parábola?",
+    "opciones": [
+      "Izquierda",
+      "Derecha",
+      "Arriba",
+      "Abajo"
+    ],
+    "correcta": 0,
+    "explicacion": "Manda $\\mathbf{\\textcolor{#E67E22}{y^2}}$ (Horizontal). Como el número es negativo ($-20$), va hacia los negativos del eje X ($\\leftarrow$ **Izquierda**)."
+  },
+  {
+    "id": "para-05",
+    "nivel": "básico",
+    "tema": "Definición Geométrica",
+    "pregunta": "¿Qué nombre recibe la recta fija de la cual equidistan los puntos de la parábola?",
+    "opciones": [
+      "Directriz",
+      "Eje focal",
+      "Lado Recto",
+      "Asíntota"
+    ],
+    "correcta": 0,
+    "explicacion": "La definición de parábola es un equilibrio: distancia al **Foco** es igual a la distancia a la **Directriz**."
+  },
+  {
+    "id": "para-06",
+    "nivel": "avanzado",
+    "tema": "Longitud Lado Recto",
+    "pregunta": "¿Cuánto mide el Lado Recto (ancho focal) de la parábola $x^2 = 16y$?",
+    "opciones": [
+      "16",
+      "4",
+      "8",
+      "32"
+    ],
+    "correcta": 0,
+    "explicacion": "El Lado Recto ($LR$) es simplemente el valor absoluto del número que acompaña a la lineal ($4p$). Aquí es $\\mathbf{\\textcolor{#2ECC71}{16}}$."
+  },
+  {
+    "id": "para-07",
+    "nivel": "avanzado",
+    "tema": "Coordenada del Foco",
+    "pregunta": "Si el vértice está en el origen $(0,0)$ y es vertical hacia arriba con $p=2$, ¿dónde está el Foco?",
+    "opciones": [
+      "$(0, 2)$",
+      "$(2, 0)$",
+      "$(0, -2)$",
+      "$(-2, 0)$"
+    ],
+    "correcta": 0,
+    "explicacion": "Como es vertical, nos movemos en el eje $\\mathbf{\\textcolor{#E74C3C}{Y}}$ (segunda coordenada). Del origen subimos $p$: $$ (0, 0+2) = (0, \\mathbf{\\textcolor{#E74C3C}{2}}) $$"
+  },
+  {
+    "id": "para-08",
+    "nivel": "intermedio",
+    "tema": "Ecuación Canónica",
+    "pregunta": "¿Cuál es la ecuación de una parábola horizontal con vértice en el origen y $p=5$ (abre a la derecha)?",
+    "opciones": [
+      "$y^2 = 20x$",
+      "$x^2 = 20y$",
+      "$y^2 = 5x$",
+      "$x^2 = 5y$"
+    ],
+    "correcta": 0,
+    "explicacion": "Horizontal usa $\\mathbf{\\textcolor{#E67E22}{y^2}}$. Calculamos $4p$: $$ 4(5) = \\mathbf{\\textcolor{#2ECC71}{20}} \\to \\mathbf{\\textcolor{#E67E22}{y^2}} = 20x $$"
+  }
+]

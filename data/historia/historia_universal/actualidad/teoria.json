@@ -1,0 +1,135 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "hist-historia-uni-actualidad",
+    "materia": "Historia",
+    "bloque": "Historia Universal",
+    "tema": "Globalización, Neoliberalismo y Siglo XXI",
+    "niveles": [
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": []
+  },
+  "secciones": [
+    {
+      "id": "el-nuevo-orden-mundial-unipolaridad",
+      "titulo": "El Nuevo Orden Mundial (Unipolaridad)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Al caer la URSS (1991), Estados Unidos quedó como la única superpotencia del mundo. Se acabó el empate."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "titulo": "👮‍♂️ El Policía del Mundo",
+          "texto": "EE.UU. impuso su modelo: **Democracia Liberal** y **Capitalismo**. Intervino en conflictos internacionales (Guerra del Golfo) para asegurar recursos como el petróleo."
+        }
+      ]
+    },
+    {
+      "id": "globalizacion-y-neoliberalismo",
+      "titulo": "Globalización y Neoliberalismo",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Las fronteras económicas se borraron. Tu teléfono es diseñado en California, armado en China y vendido en México."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "💸 Neoliberalismo",
+              "descripcion": "Teoría económica: El Estado debe intervenir poco. Se privatizan empresas públicas y se fomenta el libre comercio.",
+              "tono": "exito"
+            },
+            {
+              "titulo": "🤝 Bloques Económicos",
+              "descripcion": "Los países se agrupan para comerciar:\n$\\bullet$ **Unión Europea (UE):** Moneda única (Euro).\n$\\bullet$ **TLCAN/T-MEC:** América del Norte.\n$\\bullet$ **Mercosur:** Sudamérica.",
+              "tono": "principal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "la-revolucion-digital",
+      "titulo": "La Revolución Digital",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "El invento que cambió la humanidad más que el fuego: Internet."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Punto clave",
+              "descripcion": "💻",
+              "tono": "principal"
+            },
+            {
+              "titulo": "La Era de la Información",
+              "descripcion": "El conocimiento se democratizó. Pasamos de la sociedad industrial (fábricas) a la **Sociedad del Conocimiento** (datos). El mundo se convirtió en una \"Aldea Global\".",
+              "tono": "principal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "el-terrorismo-y-el-11-de-septiembre",
+      "titulo": "El Terrorismo y el 11 de Septiembre",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "El enemigo ya no es un país con uniforme, sino grupos extremistas invisibles."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "advertencia",
+          "titulo": "✈️ 9/11 (2001)",
+          "texto": "El grupo Al-Qaeda (Osama Bin Laden) derriba las **Torres Gemelas** en Nueva York.\n**Consecuencia:** EE.UU. inicia la \"Guerra contra el Terror\", invadiendo Afganistán e Irak. Aumentan los controles de seguridad en todo el mundo."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,246 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "hist-historia-mex-virreinato",
+  "preguntas": [
+    {
+      "id": "hist-historia-mex-virreinato-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Caída de Tenochtitlan",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿En qué fecha cayó la ciudad de México-Tenochtitlan ante las tropas de Hernán Cortés, marcando el fin del imperio mexica?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "12 de Octubre de 1492",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "16 de Septiembre de 1810",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "13 de Agosto de 1521",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "5 de Mayo de 1862",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "📅 Pista: Siglo XVI\nTras meses de sitio, hambre y viruela, el último Tlatoani, **Cuauhtémoc**, se rindió el **13 de agosto de 1521**. Esta fecha marca el nacimiento de la Nueva España."
+      }
+    },
+    {
+      "id": "hist-historia-mex-virreinato-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Sistema de Castas",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "En la jerarquía social de la Nueva España, ¿cómo se les llamaba a los hijos de españoles nacidos en América?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Mestizos",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Criollos",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Peninsulares",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Mulatos",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "🎩 Pista: Ricos pero sin Poder\nLos **Criollos** eran \"españoles de segunda\". Tenían dinero y educación, pero la Corona no les dejaba ocupar los cargos más altos (Virrey, Obispo), reservados solo para los Peninsulares. Este resentimiento causó la Independencia."
+      }
+    },
+    {
+      "id": "hist-historia-mex-virreinato-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Instituciones Coloniales",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué institución, ubicada en España, se encargaba de elaborar las leyes y nombrar funcionarios para las colonias americanas?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "La Real Audiencia",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "El Virreinato",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "El Real Consejo de Indias",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "La Santa Inquisición",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "👑 Pista: El Cerebro del Rey\nEl Rey no podía hacerlo todo solo. El **Real Consejo de Indias** era su brazo derecho administrativo y legislativo para América. La Real Audiencia, en cambio, estaba EN México y era un tribunal de justicia."
+      }
+    },
+    {
+      "id": "hist-historia-mex-virreinato-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Reformas Borbónicas",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál fue el objetivo principal de las **Reformas Borbónicas** implementadas por el rey Carlos III a finales del siglo XVIII?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Darle la independencia a México.",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Centralizar el poder y aumentar la recaudación económica para la Corona.",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Permitir el libre culto religioso.",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Restituir las tierras a los indígenas.",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "💰 Pista: Exprimir la Colonia\nEspaña estaba en crisis y necesitaba dinero. Las reformas buscaron retomar el control total, quitando poder a los criollos y a la Iglesia (expulsión de Jesuitas) y aumentando impuestos. Fueron muy impopulares."
+      }
+    },
+    {
+      "id": "hist-historia-mex-virreinato-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Economía Novohispana",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué actividad económica fue el motor principal de la Nueva España y la razón del surgimiento de ciudades como Guanajuato y Zacatecas?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "La Agricultura (Maíz)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "La Ganadería",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "La Industria Textil",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "La Minería (Plata)",
+          "esFormula": false
+        }
+      ],
+      "correcta": "d",
+      "pista": null,
+      "explicacion": {
+        "texto": "⛏️ Pista: Metales Preciosos\nLa Corona Española estaba obsesionada con los metales. La **Minería** de plata fue la actividad que generó más riqueza, desarrolló caminos (Camino Real de Tierra Adentro) y fundó las ciudades más ricas del norte."
+      }
+    }
+  ]
+}

@@ -1,0 +1,207 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "mate-aritmetica-notacion-cientifica",
+    "materia": "Matemáticas",
+    "bloque": "Aritmética",
+    "tema": "Notación Científica",
+    "niveles": [
+      "secundaria",
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": {
+      "youtubeId": "qjX4wKUoK7E",
+      "duracionMin": 7,
+      "titulo": "Notación Científica"
+    },
+    "tags": [
+      "potencias",
+      "fisica",
+      "decimales"
+    ]
+  },
+  "secciones": [
+    {
+      "id": "para-que-sirve",
+      "titulo": "¿Para qué sirve?",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Los científicos odian escribir ceros innecesarios. Usamos potencias de 10 para abreviar números astronómicos o microscópicos."
+        },
+        {
+          "tipo": "formula",
+          "latex": "3 \\times 10^8",
+          "tono": "principal",
+          "etiqueta": "Velocidad de la Luz (m/s)"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Versión extendida (aburrida):\n300,000,000\n¡Nos ahorramos escribir 8 ceros!"
+        }
+      ],
+      "puntosClave": [
+        "El exponente te dice cuántos lugares se movió el punto, no necesariamente cuántos ceros hay."
+      ]
+    },
+    {
+      "id": "la-regla-de-oro-1-a-10",
+      "titulo": "La Regla de Oro (1 ≤ a < 10)",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Para que sea científicamente correcto, el número principal (coeficiente) debe ser **mayor o igual a 1 y menor que 10**."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Expresión",
+            "Estado",
+            "Por qué"
+          ],
+          "filas": [
+            [
+              "$1.5 \\times 10^6$",
+              {
+                "texto": "Correcto",
+                "etiquetaTono": "exito"
+              },
+              "1.5 está entre 1 y 10."
+            ],
+            [
+              "$15 \\times 10^5$",
+              {
+                "texto": "Mal",
+                "etiquetaTono": "alerta"
+              },
+              "15 es muy grande (>10)."
+            ],
+            [
+              "$0.15 \\times 10^7$",
+              {
+                "texto": "Mal",
+                "etiquetaTono": "alerta"
+              },
+              "0.15 es muy chico (<1)."
+            ]
+          ]
+        }
+      ],
+      "puntosClave": [
+        "Solo puede haber UN dígito diferente de cero antes del punto decimal (Ej: 3.45, no 34.5)."
+      ]
+    },
+    {
+      "id": "moviendo-el-punto-decimal",
+      "titulo": "Moviendo el Punto Decimal",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La dirección importa. Si el número original era gigante, el exponente es positivo. Si era diminuto, es negativo."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "GIGANTES",
+              "descripcion": "$\\leftarrow$",
+              "tono": "principal",
+              "ejemplo": "Punto a la izquierda"
+            },
+            {
+              "titulo": "MICROSCÓPICOS",
+              "descripcion": "$\\rightarrow$",
+              "tono": "alerta",
+              "ejemplo": "Punto a la derecha"
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "Truco: Piensa en dinero. Tener \\$5000 es POSITIVO. Tener \\$0.005 (casi nada) es 'negativo' para tu cartera."
+      ]
+    },
+    {
+      "id": "prefijos-de-ingenieria",
+      "titulo": "Prefijos de Ingeniería",
+      "niveles": [
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "En ingeniería (Mecatrónica), a veces rompemos la regla del '1 al 10' para usar exponentes múltiplos de 3 (kilo, mega, micro)."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Prefijo",
+            "Potencia",
+            "Símbolo"
+          ],
+          "filas": [
+            [
+              "**Mega**",
+              "$10^6$",
+              "$M$"
+            ],
+            [
+              "**Kilo**",
+              "$10^3$",
+              "$k$"
+            ],
+            [
+              "**Mili**",
+              "$10^{-3}$",
+              "$m$"
+            ],
+            [
+              "**Micro**",
+              "$10^{-6}$",
+              "$\\mu$"
+            ]
+          ],
+          "notaPie": "Ej: Una resistencia de $4700 \\Omega$ se escribe $4.7 \\times 10^3 \\Omega$ o $4.7 k\\Omega$."
+        }
+      ],
+      "puntosClave": [
+        "En tu calculadora, la tecla 'ENG' hace esto automáticamente."
+      ]
+    }
+  ]
+}

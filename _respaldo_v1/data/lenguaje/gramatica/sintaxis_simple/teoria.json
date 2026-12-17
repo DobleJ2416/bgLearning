@@ -1,0 +1,29 @@
+{
+  "meta": {
+    "materia": "Lenguaje",
+    "bloque": "Gramática",
+    "tema": "Sintaxis: Sujeto y Predicado"
+  },
+  "contenido": [
+    {
+      "titulo": "1. La Ecuación de la Oración",
+      "texto": "La mayoría de las oraciones son <b>Bimembres</b>, es decir, tienen dos partes fundamentales que se necesitan mutuamente.",
+      "formula": "<div class='example-card is-theory'><div style='display:flex; align-items:center; justify-content:center; gap:10px; font-size:1.1em;'><div style='border:2px solid #3498DB; padding:10px; border-radius:8px; color:#3498DB; text-align:center;'><b>Sujeto (S)</b><br><span style='font-size:0.7em; color:#aaa;'>¿Quién?</span></div><div style='font-size:1.5em;'>+</div><div style='border:2px solid #E67E22; padding:10px; border-radius:8px; color:#E67E22; text-align:center;'><b>Predicado (P)</b><br><span style='font-size:0.7em; color:#aaa;'>¿Qué hace?</span></div></div><div style='margin-top:15px; text-align:center; font-style:italic;'>\"<span style='color:#3498DB;'>El gato negro</span> <span style='color:#E67E22;'>duerme en el sofá.</span>\"</div></div>"
+    },
+    {
+      "titulo": "2. Tipos de Sujeto",
+      "texto": "El sujeto es de quien se habla. A veces está escrito y a veces se esconde.",
+      "formula": "<div class='example-card is-theory'><table style='width:100%; border-collapse:collapse; font-size:0.9em;'><tr style='border-bottom:1px solid #444;'><td style='padding:10px; width:50%; vertical-align:top;'><div style='color:#3498DB; font-weight:bold; margin-bottom:6px;'>Sujeto Expreso</div><div style='font-size:0.85em; margin-bottom:8px;'>Está escrito explícitamente en la oración.</div><div style='background:rgba(52, 152, 219, 0.1); padding:6px; border-radius:6px; border-left:3px solid #3498DB;'><b>María</b> canta bien.</div></td><td style='padding:10px; width:50%; vertical-align:top; border-left:1px solid #444;'><div style='color:#9B59B6; font-weight:bold; margin-bottom:6px;'>Sujeto Tácito (Morfológico)</div><div style='font-size:0.85em; margin-bottom:8px;'>No está escrito, pero se entiende por la terminación del verbo.</div><div style='background:rgba(142, 68, 173, 0.1); padding:6px; border-radius:6px; border-left:3px solid #9B59B6;'>Llegamos tarde.<br><span style='font-size:0.8em; color:#aaa;'>(Sujeto: Nosotros)</span></div></td></tr></table></div>"
+    },
+    {
+      "titulo": "3. El Predicado y su Núcleo",
+      "texto": "El predicado es todo lo que se dice del sujeto. Su palabra más importante (Núcleo) siempre es un <b>Verbo conjugado</b>.",
+      "formula": "<div class='example-card is-theory'><div style='text-align:center; margin-bottom:10px;'>Para encontrarlo, pregunta: <i>¿Qué hace el sujeto?</i></div><div style='background:rgba(230, 126, 34, 0.1); padding:10px; border-radius:8px; border:1px solid #E67E22;'><div style='margin-bottom:6px;'>Oración: \"Los alumnos <b>estudiaron</b> mucho para el examen.\"</div><div style='display:flex; justify-content:center; gap:15px; margin-top:10px;'><div style='text-align:center;'><span style='font-size:0.8em; color:#aaa;'>Predicado</span><br><span style='color:#E67E22;'>estudiaron mucho...</span></div><div style='text-align:center;'><span style='font-size:0.8em; color:#aaa;'>Núcleo (NP)</span><br><span style='background:rgba(230, 126, 34, 0.3); color:#E67E22; padding:2px 6px; border-radius:4px;'>estudiaron</span></div></div></div></div>"
+    },
+    {
+      "titulo": "4. Análisis de Núcleos (NS y NP)",
+      "texto": "El esqueleto de la oración se forma uniendo el Núcleo del Sujeto (NS) con el Núcleo del Predicado (NP).",
+      "formula": "<div class='example-card is-theory'><div style='display:flex; gap:15px; margin-bottom:20px;'><div style='flex:1; border-left:3px solid #3498DB; padding-left:10px;'><div style='color:#3498DB; font-weight:bold; margin-bottom:4px;'>NS (Sustantivo)</div><div style='font-size:0.85em; color:#ccc;'>Núcleo del Sujeto.<br>Quien realiza la acción.</div></div><div style='flex:1; border-left:3px solid #E67E22; padding-left:10px;'><div style='color:#E67E22; font-weight:bold; margin-bottom:4px;'>NP (Verbo)</div><div style='font-size:0.85em; color:#ccc;'>Núcleo del Predicado.<br>La acción principal.</div></div></div><div style='background:rgba(255,255,255,0.05); padding:15px; border-radius:8px; text-align:center;'><div style='margin-bottom:8px; font-size:0.9em; color:#aaa;'>Ejemplo de Análisis:</div><div style='font-size:1.3em; margin-bottom:5px;'>La <b style='color:#3498DB; border-bottom:2px solid #3498DB;'>niña</b> <b style='color:#E67E22; border-bottom:2px solid #E67E22;'>corre</b> rápido.</div><div style='display:flex; justify-content:center; gap:40px; font-size:0.8em; font-family:monospace; font-weight:bold;'><span style='color:#3498DB;'>⬆ NS</span><span style='color:#E67E22;'>⬆ NP</span></div></div></div>"
+    }
+  ]
+}

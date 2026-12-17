@@ -1,0 +1,471 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "soci-civismo-valores",
+  "preguntas": [
+    {
+      "id": "soci-civismo-valores-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Diferencia entre Ética y Moral",
+      "seccionTeoriaId": "etica-o-moral-no-son-lo-mismo",
+      "enunciado": {
+        "texto": "¿Cuál es la diferencia principal entre ética y moral?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "La ética es religiosa y la moral es laica.", "esFormula": false },
+        { "id": "b", "texto": "La ética es la reflexión interna sobre los actos (teoría) y la moral son las costumbres y normas sociales (práctica).", "esFormula": false },
+        { "id": "c", "texto": "La moral es universal y la ética cambia en cada país.", "esFormula": false },
+        { "id": "d", "texto": "No hay diferencia, son sinónimos exactos.", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "Relaciona la ética con el pensamiento racional interno y la moral con las reglas heredadas de la sociedad.",
+      "explicacion": {
+        "texto": "La **ética** es la reflexión racional y filosófica que cuestiona qué es lo bueno y por qué; la **moral** es el conjunto de normas, costumbres y valores que rigen la conducta práctica en una comunidad específica."
+      }
+    },
+    {
+      "id": "soci-civismo-valores-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Tolerancia",
+      "seccionTeoriaId": "los-valores-fundamentales",
+      "enunciado": {
+        "texto": "¿Qué valor se define como la capacidad de aceptar y respetar las ideas, creencias o prácticas de los demás cuando son diferentes o contrarias a las propias?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Justicia", "esFormula": false },
+        { "id": "b", "texto": "Libertad", "esFormula": false },
+        { "id": "c", "texto": "Tolerancia", "esFormula": false },
+        { "id": "d", "texto": "Honestidad", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "Es el valor que permite la convivencia pacífica entre personas con formas de pensar distintas.",
+      "explicacion": {
+        "texto": "La **tolerancia** consiste en respetar el derecho de otras personas a pensar, creer o vivir de manera distinta sin discriminarlas ni agredirlas, aun cuando no compartas su postura."
+      }
+    },
+    {
+      "id": "soci-civismo-valores-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Democracia como Forma de Vida",
+      "seccionTeoriaId": "la-democracia-mas-que-votar",
+      "enunciado": {
+        "texto": "Cuando decimos que la democracia no es solo votar, sino buscar el bienestar común mediante el diálogo y la participación diaria, nos referimos a la democracia como:",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Sistema electoral", "esFormula": false },
+        { "id": "b", "texto": "Régimen centralista", "esFormula": false },
+        { "id": "c", "texto": "Forma de vida", "esFormula": false },
+        { "id": "d", "texto": "Monarquía constitucional", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "Piensa en cómo se practican los valores democráticos en la familia, la escuela y el vecindario todos los días.",
+      "explicacion": {
+        "texto": "La democracia como **forma de vida** se manifiesta en el trato cotidiano: resolver desacuerdos mediante el diálogo, escuchar a los demás, respetar acuerdos y participar activamente en la comunidad."
+      }
+    },
+    {
+      "id": "soci-civismo-valores-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Libertad y Responsabilidad",
+      "seccionTeoriaId": "los-valores-fundamentales",
+      "enunciado": {
+        "texto": "¿Cuál es la condición necesaria para que exista la libertad genuina en una persona?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Hacer lo que quiera sin que nadie le diga nada.", "esFormula": false },
+        { "id": "b", "texto": "La responsabilidad sobre las consecuencias de sus actos.", "esFormula": false },
+        { "id": "c", "texto": "Tener mucho dinero para no depender de nadie.", "esFormula": false },
+        { "id": "d", "texto": "Vivir completamente aislado de la sociedad.", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "Libertad no es libertinaje: toda decisión libre implica responder por sus efectos.",
+      "explicacion": {
+        "texto": "No existe libertad genuina sin **responsabilidad**. Elegir libremente supone analizar las opciones y asumir las consecuencias de nuestros actos frente a uno mismo y ante los demás."
+      }
+    },
+    {
+      "id": "soci-civismo-valores-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Moral y Costumbres Culturales",
+      "seccionTeoriaId": "etica-o-moral-no-son-lo-mismo",
+      "enunciado": {
+        "texto": "¿Cuál de las siguientes situaciones ejemplifica mejor una **norma moral o costumbre social** en lugar de una reflexión ética filosófica?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Seguir las reglas de etiqueta en la mesa que dicta tu comunidad.", "esFormula": false },
+        { "id": "b", "texto": "Analizar filosóficamente si una ley vigente es justa o injusta.", "esFormula": false },
+        { "id": "c", "texto": "Cuestionar de forma racional los argumentos a favor o en contra de la eutanasia.", "esFormula": false },
+        { "id": "d", "texto": "Comparar la ética del deber de Kant con el utilitarismo.", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Busca una práctica cotidiana transmitida por la cultura que puede variar de un país o época a otra.",
+      "explicacion": {
+        "texto": "Seguir las **reglas de etiqueta o costumbres** de una comunidad pertenece a la **moral** (práctica social concreta), mientras que analizar, cuestionar y fundamentar por qué algo es justo o correcto corresponde a la **ética**."
+      }
+    },
+    {
+      "id": "soci-civismo-valores-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Justicia",
+      "seccionTeoriaId": "los-valores-fundamentales",
+      "enunciado": {
+        "texto": "¿Qué valor fundamental de la convivencia se define clásicamente como 'dar a cada quien lo que le corresponde' según sus derechos, mérito o necesidad?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Tolerancia", "esFormula": false },
+        { "id": "b", "texto": "Solidaridad", "esFormula": false },
+        { "id": "c", "texto": "Cortesía", "esFormula": false },
+        { "id": "d", "texto": "Justicia", "esFormula": false }
+      ],
+      "correcta": "d",
+      "pista": "Es el valor asociado con la imparcialidad y el respeto equitativo a los derechos de cada persona.",
+      "explicacion": {
+        "texto": "La **justicia** consiste en reconocer y otorgar a cada persona lo que le corresponde con imparcialidad, evitando privilegios arbitrarios y asegurando el respeto a sus derechos."
+      }
+    },
+    {
+      "id": "soci-civismo-valores-007",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Democracia como Régimen Político",
+      "seccionTeoriaId": "la-democracia-mas-que-votar",
+      "enunciado": {
+        "texto": "En una democracia como régimen político, el principio de **soberanía popular** significa que:",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "El poder político reside en el pueblo, quien elige representantes mediante voto libre y secreto.", "esFormula": false },
+        { "id": "b", "texto": "Solo los ciudadanos con propiedades pueden participar en las elecciones.", "esFormula": false },
+        { "id": "c", "texto": "El voto es público para que las autoridades supervisen por quién eligió cada persona.", "esFormula": false },
+        { "id": "d", "texto": "Un solo gobernante hereda el poder sin rendir cuentas a la ciudadanía.", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Recuerda el significado etimológico de democracia ('demos' = pueblo, 'kratos' = poder).",
+      "explicacion": {
+        "texto": "La **soberanía popular** implica que el poder pertenece al pueblo y se ejerce eligiendo representantes mediante el **voto universal, libre, secreto y directo**, sin coacción ni privilegios."
+      }
+    },
+    {
+      "id": "soci-civismo-valores-008",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Autonomía vs Heteronomía",
+      "seccionTeoriaId": "etica-o-moral-no-son-lo-mismo",
+      "enunciado": {
+        "texto": "Si un estudiante decide no copiar en un examen porque está convencido de que aprender con honestidad es valioso —y no solo por miedo a que el maestro lo castigue—, actúa bajo:",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Heteronomía moral", "esFormula": false },
+        { "id": "b", "texto": "Coacción jurídica", "esFormula": false },
+        { "id": "c", "texto": "Autoritarismo", "esFormula": false },
+        { "id": "d", "texto": "Autonomía moral", "esFormula": false }
+      ],
+      "correcta": "d",
+      "pista": "'Auto' significa propio y 'nomos' norma: guiarse por principios elegidos con conciencia propia.",
+      "explicacion": {
+        "texto": "La **autonomía moral** ocurre cuando una persona actúa por convicción propia y reflexión racional; en cambio, la **heteronomía** consiste en obedecer únicamente por presión externa o temor al castigo."
+      }
+    },
+    {
+      "id": "soci-civismo-valores-009",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Normas Morales vs Normas Jurídicas",
+      "seccionTeoriaId": "etica-o-moral-no-son-lo-mismo",
+      "enunciado": {
+        "texto": "¿Qué distingue principalmente a una **norma moral** de una **norma jurídica (ley)**?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "La norma moral la dicta el Congreso y la jurídica la decide cada familia.", "esFormula": false },
+        { "id": "b", "texto": "La norma jurídica es coercible (el Estado puede imponer sanciones legales), mientras que la norma moral es incoercible y apela a la conciencia.", "esFormula": false },
+        { "id": "c", "texto": "La norma moral siempre se castiga con cárcel y la jurídica solo con remordimiento.", "esFormula": false },
+        { "id": "d", "texto": "Las normas jurídicas nunca pueden basarse en valores éticos como la justicia.", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "Compara quién vigila su cumplimiento y si existe o no fuerza pública para sancionar su infracción.",
+      "explicacion": {
+        "texto": "Las **normas jurídicas** son heterónomas y **coercibles** (el Estado puede obligar a cumplirlas e imponer multas o prisión), mientras que las **normas morales** son internas e **incoercibles** (su sanción es el remordimiento o la desaprobación social)."
+      }
+    },
+    {
+      "id": "soci-civismo-valores-010",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Equidad vs Igualdad",
+      "seccionTeoriaId": "los-valores-fundamentales",
+      "enunciado": {
+        "texto": "Una escuela instala rampas para estudiantes en silla de ruedas y otorga becas a quienes enfrentan dificultades económicas para que todos puedan estudiar. ¿Qué valor se aplica directamente?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Equidad", "esFormula": false },
+        { "id": "b", "texto": "Indiferencia", "esFormula": false },
+        { "id": "c", "texto": "Uniformidad absoluta", "esFormula": false },
+        { "id": "d", "texto": "Individualismo", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "No es dar exactamente lo mismo a todos, sino dar a cada persona el apoyo que necesita para estar en igualdad de condiciones.",
+      "explicacion": {
+        "texto": "La **equidad** reconoce que las personas parten de circunstancias distintas y compensa esas desigualdades dando a cada quien lo que necesita para ejercer sus derechos en **igualdad de oportunidades**."
+      }
+    },
+    {
+      "id": "soci-civismo-valores-011",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Límites de la Libertad y la Tolerancia",
+      "seccionTeoriaId": "los-valores-fundamentales",
+      "enunciado": {
+        "texto": "En una sociedad democrática, ¿cuál es el límite ético y legal de la **libertad** y de la **tolerancia**?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "No tienen ningún límite, por lo que debe tolerarse cualquier conducta violenta.", "esFormula": false },
+        { "id": "b", "texto": "El respeto a los derechos humanos, la dignidad y la integridad de las demás personas.", "esFormula": false },
+        { "id": "c", "texto": "La opinión personal de quien tenga mayor poder económico.", "esFormula": false },
+        { "id": "d", "texto": "La prohibición de expresar cualquier idea diferente a la de la mayoría.", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "Recuerda la máxima clásica: tu libertad termina donde comienza el derecho del otro.",
+      "explicacion": {
+        "texto": "Tanto la libertad como la tolerancia tienen como frontera el **respeto a la dignidad y los derechos de los demás**: no se puede invocar la tolerancia para justificar la violencia, la discriminación o el daño a terceros."
+      }
+    },
+    {
+      "id": "soci-civismo-valores-012",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Participación Ciudadana",
+      "seccionTeoriaId": "la-democracia-mas-que-votar",
+      "enunciado": {
+        "texto": "Además de votar en elecciones periódicas, ¿qué acción corresponde a la **participación ciudadana** en una democracia?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Desentenderse de los problemas públicos hasta el siguiente sexenio.", "esFormula": false },
+        { "id": "b", "texto": "Imponer decisiones vecinales mediante amenazas sin consultar a la comunidad.", "esFormula": false },
+        { "id": "c", "texto": "Esperar que solo las autoridades decidan sin vigilancia ni transparencia.", "esFormula": false },
+        { "id": "d", "texto": "Organizarse en comités vecinales, participar en consultas públicas y exigir rendición de cuentas a las autoridades.", "esFormula": false }
+      ],
+      "correcta": "d",
+      "pista": "La ciudadanía activa vigila, propone y colabora de manera pacífica entre elecciones.",
+      "explicacion": {
+        "texto": "La **participación ciudadana** fortalece la democracia mediante consultas públicas, iniciativas ciudadanas, organización comunitaria y vigilancia sobre el uso de los recursos públicos (**rendición de cuentas**)."
+      }
+    },
+    {
+      "id": "soci-civismo-valores-013",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Dilema Ético y Juicio Crítico",
+      "seccionTeoriaId": "etica-o-moral-no-son-lo-mismo",
+      "enunciado": {
+        "texto": "En una comunidad existió durante décadas la costumbre de excluir a las mujeres de las asambleas locales. Cuando un grupo de jóvenes cuestiona esa tradición porque contradice la dignidad y la igualdad humana, está ejerciendo:",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Reflexión ética crítica capaz de evaluar y transformar normas morales injustas.", "esFormula": false },
+        { "id": "b", "texto": "Obediencia ciega a las costumbres tradicionales.", "esFormula": false },
+        { "id": "c", "texto": "Relativismo extremo que impide criticar cualquier práctica cultural.", "esFormula": false },
+        { "id": "d", "texto": "Heteronomía basada exclusivamente en el temor a una sanción.", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "La ética no solo describe costumbres existentes: también las examina críticamente desde principios universales como la dignidad.",
+      "explicacion": {
+        "texto": "Una función esencial de la **ética** es someter a examen racional las costumbres morales heredadas; cuando una tradición vulnera la dignidad o la igualdad, la reflexión ética impulsa su transformación."
+      }
+    },
+    {
+      "id": "soci-civismo-valores-014",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Mayorías y Derechos de las Minorías",
+      "seccionTeoriaId": "la-democracia-mas-que-votar",
+      "enunciado": {
+        "texto": "En un grupo escolar, el 80% vota para prohibir que el 20% restante exprese sus opiniones en la asamblea. ¿Por qué esa decisión NO es auténticamente democrática?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Porque en democracia solo se aceptan decisiones tomadas por el 100% de los votos.", "esFormula": false },
+        { "id": "b", "texto": "Porque las decisiones colectivas nunca deben someterse a votación.", "esFormula": false },
+        { "id": "c", "texto": "Porque la regla de la mayoría tiene como límite el respeto a los derechos fundamentales de las minorías.", "esFormula": false },
+        { "id": "d", "texto": "Porque la minoría siempre debe gobernar por encima de la mayoría.", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "Distingue la democracia plural de la 'tiranía de la mayoría'.",
+      "explicacion": {
+        "texto": "Aunque la democracia utiliza la **regla de la mayoría** para tomar decisiones, exige respetar el pluralismo y los **derechos de las minorías**. Si la mayoría silencia o suprime derechos básicos de otros, cae en una tiranía de la mayoría."
+      }
+    },
+    {
+      "id": "soci-civismo-valores-015",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Cultura de la Legalidad y Estado de Derecho",
+      "seccionTeoriaId": "la-democracia-mas-que-votar",
+      "enunciado": {
+        "texto": "¿Por qué la **cultura de la legalidad** es indispensable para sostener la convivencia democrática?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Porque permite que las autoridades estén exentas de cumplir las leyes mientras la ciudadanía las obedece.", "esFormula": false },
+        { "id": "b", "texto": "Porque sustituye por completo el diálogo y los valores éticos por castigos policiales.", "esFormula": false },
+        { "id": "c", "texto": "Porque impide que los ciudadanos propongan reformas para mejorar leyes injustas.", "esFormula": false },
+        { "id": "d", "texto": "Porque promueve que tanto gobernantes como ciudadanos conozcan, respeten y cumplan las leyes por convicción, rechazando la corrupción e impunidad.", "esFormula": false }
+      ],
+      "correcta": "d",
+      "pista": "En un Estado de derecho nadie está por encima de la ley y su cumplimiento nace del compromiso cívico.",
+      "explicacion": {
+        "texto": "La **cultura de la legalidad** implica que ciudadanía y gobernantes asumen el compromiso de conocer y respetar leyes justas, rechazar la corrupción y utilizar vías institucionales pacíficas para reformar normas que necesiten cambios."
+      }
+    }
+  ]
+}

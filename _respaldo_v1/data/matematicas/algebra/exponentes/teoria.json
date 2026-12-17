@@ -1,0 +1,66 @@
+{
+  "meta": {
+    "uuid": "alg-exponentes-001",
+    "bloque": "Álgebra",
+    "tema": "Leyes de Exponentes",
+    "video_info": {
+      "url": "https://youtu.be/6Jzb8Xg37H0",
+      "id_youtube": "6Jzb8Xg37H0",
+      "duracion": "12 min"
+    },
+    "tags": ["potencias", "reglas", "algebra"]
+  },
+  "contenido": [
+    {
+      "id": "exp-01",
+      "orden": 1,
+      "tipo_visual": "html_custom",
+      "titulo": "1. Anatomía de una Potencia",
+      "texto": "Un exponente es la 'taquigrafía' de las matemáticas. Indica cuántas veces se multiplica la base por sí misma.",
+      "niveles": ["secundaria", "prepa"],
+      "contenido_html": "<div class='example-card is-theory' style='padding:0;'><div class='hero-math-box' style='margin:0; border:none; border-bottom:1px solid var(--border-color); border-radius:16px 16px 0 0;'><div class='hero-formula'>$$ \\textcolor{#4A90E2}{x}^{\\textcolor{#F39C12}{n}} $$</div><div style='font-size:0.9rem; opacity:0.7;'>La notación compacta</div></div><div style='padding:20px;'><div class='concept-grid'><div class='concept-card-mini' style='border-color:var(--primary);'><span class='concept-title' style='color:var(--primary);'>\\( x \\) Base</span><div style='font-size:0.85rem;'>El número que se multiplica.</div><small>(El protagonista)</small></div><div class='concept-card-mini' style='border-color:var(--accent);'><span class='concept-title' style='color:var(--accent);'>\\( n \\) Exponente</span><div style='font-size:0.85rem;'>Las veces que se repite.</div><small>(La instrucción)</small></div></div></div></div>",
+      "puntos_clave": [
+        "\\( 5^3 \\) significa \\( 5 \\cdot 5 \\cdot 5 \\) (tres veces), no \\( 5 \\cdot 3 \\)."
+      ]
+    },
+    {
+      "id": "exp-02",
+      "orden": 2,
+      "tipo_visual": "html_custom",
+      "titulo": "2. Las Reglas de Oro (Misma Base)",
+      "texto": "Cuando las letras (bases) son iguales, los exponentes interactúan siguiendo una lógica estricta. Memoriza las acciones:",
+      "niveles": ["secundaria", "prepa", "uni"],
+      "contenido_html": "<div class='example-card is-engineering' style='padding:15px;'><div class='modern-table-wrapper'><table class='modern-table'><thead><tr><th>Operación</th><th>Acción con Exp.</th><th>Ejemplo</th></tr></thead><tbody><tr><td>Multiplicación<br>\\( x^a \\cdot x^b \\)</td><td><span class='pill-tag pill-green'>SUMAR (+)</span></td><td>\\( x^{2+3} = \\mathbf{x^5} \\)</td></tr><tr><td>División<br>\\( \\frac{x^a}{x^b} \\)</td><td><span class='pill-tag pill-red'>RESTAR (-)</span></td><td>\\( x^{5-2} = \\mathbf{x^3} \\)</td></tr><tr><td>Potencia<br>\\( (x^a)^b \\)</td><td><span class='pill-tag pill-blue'>MULTIPLICAR (×)</span></td><td>\\( x^{2 \\cdot 3} = \\mathbf{x^6} \\)</td></tr></tbody></table></div></div>",
+      "puntos_clave": [
+        "Estas reglas SOLO aplican si la base (\\( x \\)) es la misma.",
+        "Si multiplicas \\( x^2 \\cdot y^3 \\), no se puede hacer nada."
+      ]
+    },
+    {
+      "id": "exp-03",
+      "orden": 3,
+      "tipo_visual": "html_custom",
+      "titulo": "3. Casos Especiales (Memorízalos) ⚠️",
+      "texto": "Aquí es donde ocurren la mayoría de los errores en los exámenes. Estas dos reglas no cambian nunca.",
+      "niveles": ["secundaria", "prepa", "uni"],
+      "contenido_html": "<div class='example-card is-definition' style='padding:20px;'><div class='custom-grid-row'><div class='box-result' style='border-color:var(--success); background:rgba(46, 204, 113, 0.05);'><div style='font-weight:900; color:var(--success); margin-bottom:5px; text-transform:uppercase;'>Exp. Cero</div><div class='hero-formula' style='font-size:1.5rem; margin:10px 0;'>$$ x^0 = 1 $$</div><div style='font-size:0.8rem;'>Cualquier cosa a la cero es 1.</div></div><div class='box-result' style='border-color:var(--wrong); background:rgba(231, 76, 60, 0.05);'><div style='font-weight:900; color:var(--wrong); margin-bottom:5px; text-transform:uppercase;'>Exp. Negativo</div><div class='hero-formula' style='font-size:1.5rem; margin:10px 0;'>$$ x^{-n} = \\frac{1}{x^n} $$</div><div style='font-size:0.8rem;'>El negativo te manda al sótano.</div></div></div></div>",
+      "puntos_clave": [
+        "Excepción: \\( 0^0 \\) es indeterminado.",
+        "Si el negativo está abajo (\\( \\frac{1}{x^{-2}} \\)), sube positivo (\\( x^2 \\))."
+      ]
+    },
+    {
+      "id": "exp-04",
+      "orden": 4,
+      "tipo_visual": "html_custom",
+      "titulo": "4. Distributiva: ¡Cuidado! 🚫",
+      "texto": "El exponente es 'amable' con la multiplicación, pero 'celoso' con la suma. No confundas estas dos situaciones.",
+      "niveles": ["prepa", "uni"],
+      "contenido_html": "<div class='example-card is-theory' style='padding:20px;'><div style='margin-bottom:20px;'><div style='display:flex; justify-content:space-between; align-items:center; margin-bottom:5px;'><span style='font-weight:bold; color:var(--success);'>Multiplicación (Sí se reparte)</span><span class='pill-tag pill-green'>OK</span></div><div style='background:var(--background); padding:10px; border-radius:10px; border-left:4px solid var(--success); text-align:center;'><div style='font-family:monospace; font-size:1.2rem;'>$$ (xy)^n = x^n y^n $$</div></div></div><div><div style='display:flex; justify-content:space-between; align-items:center; margin-bottom:5px;'><span style='font-weight:bold; color:var(--wrong);'>Suma (NO se reparte)</span><span class='pill-tag pill-red'>ERROR</span></div><div style='background:var(--background); padding:10px; border-radius:10px; border-left:4px solid var(--wrong); text-align:center;'><div style='font-family:monospace; font-size:1.2rem;'>$$ (x+y)^n \\neq x^n + y^n $$</div><div style='font-size:0.8rem; margin-top:5px; color:var(--wrong);'>¡Eso es un binomio al cuadrado!</div></div></div></div>",
+      "puntos_clave": [
+        "\\( (3x)^2 = 9x^2 \\) (Correcto)",
+        "\\( (3+x)^2 = 9 + 6x + x^2 \\) (Binomio)"
+      ]
+    }
+  ]
+}

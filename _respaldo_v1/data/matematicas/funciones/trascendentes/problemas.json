@@ -1,0 +1,114 @@
+[
+  {
+    "id": "tras-01",
+    "nivel": "básico",
+    "tema": "Conversión a Logaritmo",
+    "pregunta": "¿Cómo se escribe la expresión exponencial $\\mathbf{\\textcolor{#E67E22}{5}}^{\\mathbf{\\textcolor{#E74C3C}{3}}} = \\mathbf{\\textcolor{#4A90E2}{125}}$ en forma logarítmica?",
+    "opciones": [
+      "$\\log_5(125) = 3$",
+      "$\\log_3(125) = 5$",
+      "$\\log_{125}(5) = 3$",
+      "$\\log_5(3) = 125$"
+    ],
+    "correcta": 0,
+    "explicacion": "Mantenemos los colores: La Base (Naranja) baja, el Resultado (Azul) entra, y el Exponente (Rojo) sale: $$ \\log_{\\mathbf{\\textcolor{#E67E22}{5}}}(\\mathbf{\\textcolor{#4A90E2}{125}}) = \\mathbf{\\textcolor{#E74C3C}{3}} $$"
+  },
+  {
+    "id": "tras-02",
+    "nivel": "básico",
+    "tema": "Cálculo de Logaritmo",
+    "pregunta": "Calcula el valor de $\\log_{\\mathbf{\\textcolor{#E67E22}{2}}}(\\mathbf{\\textcolor{#4A90E2}{32}})$.",
+    "opciones": [
+      "5",
+      "4",
+      "16",
+      "6"
+    ],
+    "correcta": 0,
+    "explicacion": "La pregunta oculta es: ¿$\\mathbf{\\textcolor{#E67E22}{2}}$ elevado a qué potencia me da $\\mathbf{\\textcolor{#4A90E2}{32}}$? $$ 2 \\cdot 2 \\cdot 2 \\cdot 2 \\cdot 2 = 32 \\quad (\\text{5 veces}) $$ La respuesta es $\\mathbf{\\textcolor{#E74C3C}{5}}$."
+  },
+  {
+    "id": "tras-03",
+    "nivel": "intermedio",
+    "tema": "Logaritmo Natural",
+    "pregunta": "¿Cuál es la base del Logaritmo Natural ($\\ln$)?",
+    "opciones": [
+      "El número $e$ (Euler)",
+      "10",
+      "2",
+      "1"
+    ],
+    "correcta": 0,
+    "explicacion": "El logaritmo natural $\\ln(x)$ es simplemente un apodo para el logaritmo que usa como base al famoso número irracional $\\mathbf{\\textcolor{#E67E22}{e \\approx 2.718}}$."
+  },
+  {
+    "id": "tras-04",
+    "nivel": "avanzado",
+    "tema": "Propiedad de la Potencia",
+    "pregunta": "Simplifica la expresión: $\\log(x^{\\mathbf{\\textcolor{#E74C3C}{3}}})$.",
+    "opciones": [
+      "$3 \\log(x)$",
+      "$\\log(3x)$",
+      "$\\log(x) / 3$",
+      "$ (\\log x)^3$"
+    ],
+    "correcta": 0,
+    "explicacion": "Tercera ley de logaritmos: El exponente se 'baja' del balcón y pasa a multiplicar al frente. $$ \\log(A^{\\mathbf{\\textcolor{#E74C3C}{n}}}) = \\mathbf{\\textcolor{#E74C3C}{n}} \\cdot \\log(A) $$"
+  },
+  {
+    "id": "tras-05",
+    "nivel": "avanzado",
+    "tema": "Propiedad de la Suma",
+    "pregunta": "¿A qué equivale $\\log(\\mathbf{\\textcolor{#4A90E2}{5}}) + \\log(\\mathbf{\\textcolor{#E74C3C}{2}})$?",
+    "opciones": [
+      "$\\log(10)$",
+      "$\\log(7)$",
+      "$\\log(2.5)$",
+      "$\\log(25)$"
+    ],
+    "correcta": 0,
+    "explicacion": "Primera ley: La suma de logaritmos se comprime multiplicando sus argumentos. $$ \\log(\\mathbf{\\textcolor{#4A90E2}{5}} \\cdot \\mathbf{\\textcolor{#E74C3C}{2}}) = \\log(\\mathbf{\\textcolor{#2ECC71}{10}}) $$"
+  },
+  {
+    "id": "tras-06",
+    "nivel": "intermedio",
+    "tema": "Logaritmo de 1",
+    "pregunta": "¿Cuánto vale $\\log_b(1)$ para cualquier base?",
+    "opciones": [
+      "0",
+      "1",
+      "$b$",
+      "Infinito"
+    ],
+    "correcta": 0,
+    "explicacion": "Piensa en exponentes: ¿A qué elevas cualquier base para que te dé 1? A la cero. $$ b^\\mathbf{\\textcolor{red}{0}} = 1 \\to \\log_b(1) = \\mathbf{\\textcolor{red}{0}} $$"
+  },
+  {
+    "id": "tras-07",
+    "nivel": "intermedio",
+    "tema": "Dominio Logarítmico",
+    "pregunta": "¿Cuál es el dominio de $f(x) = \\log(x)$?",
+    "opciones": [
+      "$x > 0$ (Solo positivos)",
+      "Todos los reales",
+      "$x \\geq 0$",
+      "$x \\neq 0$"
+    ],
+    "correcta": 0,
+    "explicacion": "No existen logaritmos de números negativos ni de cero (¡Inténtalo en la calculadora!). El argumento debe ser estrictamente <b>Positivo</b> ($x > 0$)."
+  },
+  {
+    "id": "tras-08",
+    "nivel": "básico",
+    "tema": "Identificación Visual",
+    "pregunta": "Una función que crece lento al principio pero luego se dispara verticalmente es:",
+    "opciones": [
+      "Exponencial",
+      "Logarítmica",
+      "Lineal",
+      "Constante"
+    ],
+    "correcta": 0,
+    "explicacion": "Es la descripción clásica del crecimiento <b>Exponencial</b> (como un virus). La Logarítmica es lo opuesto: crece rápido al inicio y luego se frena mucho."
+  }
+]

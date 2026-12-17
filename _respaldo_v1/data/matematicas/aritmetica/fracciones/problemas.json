@@ -1,0 +1,92 @@
+[
+  {
+    "id": "frac-01",
+    "nivel": "básico",
+    "tema": "Conceptos Básicos",
+    "pregunta": "En la siguiente fracción, ¿qué número representa al <b>Denominador</b>?<br><br>$$ \\frac{3}{5} $$",
+    "opciones": ["$3$", "$5$", "Ambos", "Ninguno"],
+    "correcta": 1,
+    "explicacion": "El denominador es el número de <b>abajo</b> ($5$), que indica en cuántas partes se divide el entero."
+  },
+  {
+    "id": "frac-02",
+    "nivel": "básico",
+    "tema": "Representación Gráfica",
+    "pregunta": "Si partes una pizza en $8$ rebanadas y te comes $3$, ¿qué fracción representa lo que te comiste?",
+    "opciones": ["$\\frac{8}{3}$", "$\\frac{3}{8}$", "$\\frac{5}{8}$", "$\\frac{1}{3}$"],
+    "correcta": 1,
+    "explicacion": "El total ($8$) va abajo. Lo que tomas ($3$) va arriba.<br>Resultado: $$ \\frac{3}{8} $$"
+  },
+  {
+    "id": "frac-03",
+    "nivel": "intermedio",
+    "tema": "Suma (Mismo Denominador)",
+    "pregunta": "Resuelve la suma:<br><br>$$ \\frac{2}{7} + \\frac{3}{7} $$",
+    "opciones": ["$\\frac{5}{14}$", "$\\frac{6}{7}$", "$\\frac{5}{7}$", "$\\frac{1}{7}$"],
+    "correcta": 2,
+    "explicacion": "Cuando el denominador es igual ($7$), se mantiene y solo se suman los numeradores:<br>$$ 2+3=5 \\rightarrow \\frac{5}{7} $$"
+  },
+  {
+    "id": "frac-04",
+    "nivel": "intermedio",
+    "tema": "Conversión a Decimal",
+    "pregunta": "¿A qué número decimal equivale esta fracción?<br><br>$$ \\frac{1}{2} $$",
+    "opciones": ["$0.2$", "$0.5$", "$1.2$", "$0.25$"],
+    "correcta": 1,
+    "explicacion": "Dividimos el de arriba entre el de abajo:<br>$$ 1 \\div 2 = 0.5 $$"
+  },
+  {
+    "id": "frac-05",
+    "nivel": "avanzado",
+    "tema": "Suma (Diferente Denominador)",
+    "pregunta": "Calcula el resultado:<br><br>$$ \\frac{1}{2} + \\frac{1}{4} $$",
+    "opciones": ["$\\frac{2}{6}$", "$\\frac{3}{4}$", "$\\frac{2}{4}$", "$\\frac{1}{6}$"],
+    "correcta": 1,
+    "explicacion": "Convertimos $\\frac{1}{2}$ a cuartos ($\\frac{2}{4}$) para que sean iguales. Ahora sumamos:<br>$$ \\frac{2}{4} + \\frac{1}{4} = \\frac{3}{4} $$"
+  },
+  {
+    "id": "frac-06",
+    "nivel": "intermedio",
+    "tema": "Multiplicación de Fracciones",
+    "pregunta": "Resuelve:<br><br>$$ \\frac{2}{3} \\times \\frac{1}{5} $$",
+    "opciones": ["$\\frac{2}{15}$", "$\\frac{3}{8}$", "$\\frac{10}{3}$", "$\\frac{2}{8}$"],
+    "correcta": 0,
+    "explicacion": "La multiplicación es directa (lineal):<br>Numeradores: $2 \\times 1 = 2$<br>Denominadores: $3 \\times 5 = 15$<br>$$ \\text{Resultado: } \\frac{2}{15} $$"
+  },
+  {
+    "id": "frac-07",
+    "nivel": "intermedio",
+    "tema": "División de Fracciones",
+    "pregunta": "Resuelve:<br><br>$$ \\frac{1}{2} \\div \\frac{1}{3} $$",
+    "opciones": ["$\\frac{1}{6}$", "$\\frac{3}{2}$", "$\\frac{2}{3}$", "$1$"],
+    "correcta": 1,
+    "explicacion": "Multiplicamos cruzado (método del dulce):<br>Arriba: $1 \\times 3 = 3$<br>Abajo: $2 \\times 1 = 2$<br>$$ \\text{Resultado: } \\frac{3}{2} $$"
+  },
+  {
+    "id": "frac-08",
+    "nivel": "avanzado",
+    "tema": "Simplificación",
+    "pregunta": "Simplifica la fracción a su mínima expresión:<br><br>$$ \\frac{8}{10} $$",
+    "opciones": ["$\\frac{4}{5}$", "$\\frac{2}{5}$", "$\\frac{8}{5}$", "$\\frac{1}{2}$"],
+    "correcta": 0,
+    "explicacion": "Sacamos mitad arriba y abajo:<br>Mitad de $8$ es $4$.<br>Mitad de $10$ es $5$.<br>$$ \\text{Queda: } \\frac{4}{5} $$"
+  },
+  {
+    "id": "frac-09",
+    "nivel": "básico",
+    "tema": "Tipos de Fracciones",
+    "pregunta": "¿Cómo se llama la fracción donde el numerador es <b>MAYOR</b> que el denominador?<br><br>$$ \\text{Ejemplo: } \\frac{7}{4} $$",
+    "opciones": ["Propia", "Mixta", "Impropia", "Decimal"],
+    "correcta": 2,
+    "explicacion": "Se llama <b>Impropia</b> porque representa más de un entero completo."
+  },
+  {
+    "id": "frac-10",
+    "nivel": "avanzado",
+    "tema": "Fracción Mixta",
+    "pregunta": "Convierte la fracción impropia a mixta:<br><br>$$ \\frac{5}{2} $$",
+    "opciones": ["$2 \\frac{1}{2}$", "$1 \\frac{1}{2}$", "$5.2$", "$2 \\frac{2}{5}$"],
+    "correcta": 0,
+    "explicacion": "¿Cuántas veces cabe el $2$ en el $5$? Cabe <b>2 veces</b> (enteros) y sobra $1$ (numerador).<br>$$ \\text{Resultado: } 2 \\frac{1}{2} $$"
+  }
+]

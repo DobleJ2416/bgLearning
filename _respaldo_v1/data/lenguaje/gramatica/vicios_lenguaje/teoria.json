@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "materia": "Lenguaje",
+    "bloque": "Gramática",
+    "tema": "Vicios del Lenguaje"
+  },
+  "contenido": [
+    {
+      "titulo": "1. Barbarismo (El 'Salvaje')",
+      "texto": "Consiste en escribir o pronunciar mal las palabras, o usar palabras extranjeras cuando no hacen falta.",
+      "formula": "<div class='example-card is-theory'><div style='display:grid; grid-template-columns: 1fr 1fr; gap:10px;'><div style='background:rgba(231, 76, 60, 0.1); border:1px solid #E74C3C; border-radius:8px; padding:10px; text-align:center;'><div style='color:#E74C3C; font-weight:bold; margin-bottom:4px;'>❌ Lo Incorrecto</div><div style='font-size:0.9em;'>\"Ojalá que no <b style='color:#E74C3C;'>haiga</b> tráfico.\"</div><div style='font-size:0.9em; margin-top:4px;'>\"Me gusta tu <b style='color:#E74C3C;'>look</b>.\"</div></div><div style='background:rgba(46, 204, 113, 0.1); border:1px solid #2ECC71; border-radius:8px; padding:10px; text-align:center;'><div style='color:#2ECC71; font-weight:bold; margin-bottom:4px;'>✅ Lo Correcto</div><div style='font-size:0.9em;'>\"Ojalá que no <b style='color:#2ECC71;'>haya</b> tráfico.\"</div><div style='font-size:0.9em; margin-top:4px;'>\"Me gusta tu <b style='color:#2ECC71;'>imagen</b>.\"</div></div></div></div>"
+    },
+    {
+      "titulo": "2. Pleonasmo (Redundancia)",
+      "texto": "Usar palabras innecesarias que no añaden información nueva. Es 'repetir lo obvio'.",
+      "formula": "<div class='example-card is-theory'><div style='background:#1a1a1a; padding:12px; border-radius:8px; border-left:4px solid #F39C12;'><div style='margin-bottom:8px;'>Ejemplos Clásicos:</div><div style='display:flex; flex-direction:column; gap:6px; font-size:0.95em;'><div style='display:flex; justify-content:space-between; border-bottom:1px solid #333; padding-bottom:4px;'><span>❌ Subir para arriba</span><span style='color:#F39C12;'>➡ Subir</span></div><div style='display:flex; justify-content:space-between; border-bottom:1px solid #333; padding-bottom:4px;'><span>❌ Mas sin embargo</span><span style='color:#F39C12;'>➡ Sin embargo</span></div><div style='display:flex; justify-content:space-between;'><span>❌ Cita previa</span><span style='color:#F39C12;'>➡ Cita</span></div></div></div></div>"
+    },
+    {
+      "titulo": "3. Solecismo (Error de Reglas)",
+      "texto": "Es romper las reglas de la sintaxis. El error más común es conjugar mal el verbo 'Haber' o usar mal las preposiciones.",
+      "formula": "<div class='example-card is-theory'><div style='display:grid; grid-template-columns: 1fr 1fr; gap:10px;'><div style='background:rgba(231, 76, 60, 0.1); border:1px solid #E74C3C; border-radius:8px; padding:10px; text-align:center;'><div style='color:#E74C3C; font-weight:bold; margin-bottom:4px;'>❌ Error Grave</div><div style='font-size:0.9em;'>\"<b style='color:#E74C3C;'>Hubieron</b> muchos gritos.\"</div><div style='font-size:0.8em; color:#aaa; margin-top:2px;'>(Plural incorrecto)</div><div style='font-size:0.9em; margin-top:6px;'>\"De acuerdo <b style='color:#E74C3C;'>a</b>...\"</div></div><div style='background:rgba(46, 204, 113, 0.1); border:1px solid #2ECC71; border-radius:8px; padding:10px; text-align:center;'><div style='color:#2ECC71; font-weight:bold; margin-bottom:4px;'>✅ Corrección</div><div style='font-size:0.9em;'>\"<b style='color:#2ECC71;'>Hubo</b> muchos gritos.\"</div><div style='font-size:0.8em; color:#aaa; margin-top:2px;'>('Haber' impersonal es singular)</div><div style='font-size:0.9em; margin-top:6px;'>\"De acuerdo <b style='color:#2ECC71;'>con</b>...\"</div></div></div></div>"
+    },
+    {
+      "titulo": "4. Cacofonía (Mal Sonido)",
+      "texto": "Cuando se repiten sílabas o letras cercanas, generando un sonido desagradable o trabalenguas.",
+      "formula": "<div class='example-card is-theory'><div style='text-align:center; font-style:italic; margin-bottom:8px; color:#aaa;'>Intenta leer esto rápido:</div><div style='background:#34495E; color:#ecf0f1; padding:10px; border-radius:6px; text-align:center; font-size:1.1em;'>\"Tómate tu té te digo.\"</div><div style='margin-top:8px; text-align:center; font-size:0.9em;'>Otro ejemplo: \"La <b style='color:#E74C3C;'>a</b>gua\" (Lo correcto es 'El agua' para evitar el choque de 'a-a').</div></div>"
+    },
+    {
+      "titulo": "5. Anfibología (Doble Sentido)",
+      "texto": "Falta de claridad. La frase se puede entender de dos formas distintas.",
+      "formula": "<div class='example-card is-theory'><div style='background:rgba(142, 68, 173, 0.1); border:1px solid #9B59B6; border-radius:8px; padding:10px;'><div style='font-weight:bold; color:#9B59B6; margin-bottom:6px;'>Frase Confusa:</div><div style='font-size:1.1em; margin-bottom:10px;'>\"Vendo cuna para niños <b style='color:#9B59B6;'>de madera</b>.\"</div><div style='font-size:0.9em; border-top:1px solid #9B59B6; padding-top:6px;'><b>¿Qué es de madera?</b><br>1. ¿La cuna?<br>2. ¿O los niños son de madera (Pinocho)? 🤥<br><br><i>Corrección: \"Vendo cuna de madera para niños.\"</i></div></div></div>"
+    }
+  ]
+}

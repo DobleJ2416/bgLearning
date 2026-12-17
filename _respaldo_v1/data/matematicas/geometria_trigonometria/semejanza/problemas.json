@@ -1,0 +1,100 @@
+[
+  {
+    "id": "geo-133-05",
+    "nivel": "básico",
+    "tema": "Semejanza vs Congruencia",
+    "pregunta": "Dos triángulos tienen exactamente la misma forma y los mismos ángulos, pero diferente tamaño. Son:",
+    "opciones": [
+      "Semejantes",
+      "Congruentes",
+      "Iguales",
+      "Equivalentes"
+    ],
+    "correcta": 0,
+    "explicacion": "Diferencia clave: <br>1. <b>Congruentes:</b> Copia exacta (mismo tamaño). <br>2. <b>Semejantes:</b> Misma forma, diferente escala (como hacer zoom)."
+  },
+  {
+    "id": "geo-133-06",
+    "nivel": "intermedio",
+    "tema": "Criterios de Congruencia",
+    "pregunta": "¿Cuál de las siguientes siglas <b>NO</b> es un criterio de congruencia de triángulos?",
+    "opciones": [
+      "AAA (Ángulo-Ángulo-Ángulo)",
+      "LLL (Lado-Lado-Lado)",
+      "LAL (Lado-Ángulo-Lado)",
+      "ALA (Ángulo-Lado-Ángulo)"
+    ],
+    "correcta": 0,
+    "explicacion": "<b>AAA</b> asegura que sean <b>Semejantes</b> (misma forma), pero NO Congruentes, porque uno puede ser gigante y el otro diminuto teniendo los mismos ángulos."
+  },
+  {
+    "id": "geo-133-07",
+    "nivel": "intermedio",
+    "tema": "Teorema de Tales (Concepto)",
+    "pregunta": "Si un triángulo se corta con una línea paralela a su base, se forma un triángulo pequeño que es ________ al original.",
+    "opciones": [
+      "Semejante",
+      "Congruente",
+      "Igual",
+      "Opuesto"
+    ],
+    "correcta": 0,
+    "explicacion": "Es el principio fundamental de Tales: los triángulos encajados con bases paralelas siempre son proporcionales, es decir, <b>Semejantes</b>."
+  },
+  {
+    "id": "geo-133-08",
+    "nivel": "avanzado",
+    "tema": "Aplicación Tales (Sombras)",
+    "pregunta": "Un poste de 2 m proyecta una sombra de 3 m. A la misma hora, un edificio proyecta una sombra de 30 m. ¿Cuál es la altura del edificio?",
+    "opciones": [
+      "20 m",
+      "45 m",
+      "15 m",
+      "60 m"
+    ],
+    "correcta": 0,
+    "explicacion": "Usamos proporción (Altura en <b>Azul</b> / Sombra en <b>Gris</b>): $$ \\frac{\\mathbf{\\textcolor{#4A90E2}{h}}}{30} = \\frac{\\mathbf{\\textcolor{#4A90E2}{2}}}{3} $$ Despejamos la altura: $$ h = \\frac{2 \\cdot 30}{3} = \\frac{60}{3} = \\mathbf{20 \\text{ m}} $$"
+  },
+  {
+    "id": "geo-133-10",
+    "nivel": "avanzado",
+    "tema": "Ternas Escaladas (Múltiplos)",
+    "pregunta": "Si (3, 4, 5) es una terna pitagórica, ¿cuál de las siguientes opciones TAMBIÉN es válida (por semejanza)?",
+    "opciones": [
+      "30, 40, 50",
+      "30, 40, 60",
+      "6, 8, 12",
+      "9, 12, 20"
+    ],
+    "correcta": 0,
+    "explicacion": "Si multiplicas una terna por cualquier número (escala), sigue cumpliendo Pitágoras. Aquí se multiplicó todo por <b>10</b>: $$ (3\\cdot\\mathbf{\\textcolor{#E67E22}{10}}, \\; 4\\cdot\\mathbf{\\textcolor{#E67E22}{10}}, \\; 5\\cdot\\mathbf{\\textcolor{#E67E22}{10}}) \\to \\mathbf{30, 40, 50} $$"
+  },
+  {
+    "id": "geo-133-12",
+    "nivel": "avanzado",
+    "tema": "Semejanza y Áreas (Trampa)",
+    "pregunta": "Dos triángulos son semejantes. Los lados del triángulo 'B' son el triple (3x) que los del triángulo 'A'. ¿Cuántas veces es mayor el área de 'B'?",
+    "opciones": [
+      "9 veces",
+      "3 veces",
+      "6 veces",
+      "27 veces"
+    ],
+    "correcta": 0,
+    "explicacion": "Regla de oro: Si la razón de lados es $k$, la razón de ÁREAS es $\\mathbf{k^2}$. $$ k=3 \\to \\text{Área} = 3^{\\mathbf{\\textcolor{#E74C3C}{2}}} = \\mathbf{9 \\text{ veces mayor}} $$"
+  },
+  {
+    "id": "geo-133-13",
+    "nivel": "avanzado",
+    "tema": "Tales Cruzado (Reloj de Arena)",
+    "pregunta": "Dos paralelas son cortadas por dos transversales que se cruzan en un punto O (forma de X). Si las bases paralelas miden 4 y 8, ¿cuál es la razón de semejanza?",
+    "opciones": [
+      "1:2",
+      "1:4",
+      "1:1",
+      "No son semejantes"
+    ],
+    "correcta": 0,
+    "explicacion": "Comparamos la base menor (<b>Roja</b>) entre la mayor (<b>Azul</b>): $$ \\text{Razón} = \\frac{\\text{\\textcolor{#E74C3C}{Base Menor}}}{\\text{\\textcolor{#4A90E2}{Base Mayor}}} = \\frac{\\mathbf{\\textcolor{#E74C3C}{4}}}{\\mathbf{\\textcolor{#4A90E2}{8}}} = \\mathbf{\\frac{1}{2}} $$"
+  }
+]

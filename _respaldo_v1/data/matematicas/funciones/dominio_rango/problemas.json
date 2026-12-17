@@ -1,0 +1,114 @@
+[
+  {
+    "id": "func-153-01",
+    "nivel": "intermedio",
+    "tema": "Dominio (Racional)",
+    "pregunta": "¿Cuál es el dominio de la función $f(x) = \\frac{5}{x - 4}$?",
+    "opciones": [
+      "Todos los reales excepto el 4 ($R - \\{4\\}$)",
+      "Todos los reales ($R$)",
+      "Solo los números positivos",
+      "$x > 4$"
+    ],
+    "correcta": 0,
+    "explicacion": "El mandamiento matemático: <b>NO DIVIDIRÁS POR CERO</b>. Si la entrada es $\\mathbf{\\textcolor{#E67E22}{4}}$, el denominador explota ($4-4=0$). Por tanto, el dominio es todo el mundo MENOS el 4."
+  },
+  {
+    "id": "func-153-02",
+    "nivel": "intermedio",
+    "tema": "Dominio (Raíz)",
+    "pregunta": "¿Cuál es el dominio de $f(x) = \\sqrt{x - 3}$?",
+    "opciones": [
+      "$x \\geq 3$ (De 3 a infinito)",
+      "$x > 3$",
+      "Todos los reales",
+      "$x \\leq 3$"
+    ],
+    "correcta": 0,
+    "explicacion": "En los reales no existen raíces pares de negativos. Lo de adentro debe ser <b>Mayor o Igual a Cero</b>: $$ x - 3 \\mathbf{\\textcolor{#2ECC71}{\\geq 0}} \\to x \\mathbf{\\textcolor{#2ECC71}{\\geq 3}} $$"
+  },
+  {
+    "id": "func-153-03",
+    "nivel": "avanzado",
+    "tema": "Rango (Imagen)",
+    "pregunta": "¿Cuál es el Rango de la función $f(x) = x^2$?",
+    "opciones": [
+      "$y \\geq 0$ (Solo reales no negativos)",
+      "Todos los reales",
+      "$y \\leq 0$",
+      "$y = 0$"
+    ],
+    "correcta": 0,
+    "explicacion": "Cualquier número (positivo o negativo) elevado al cuadrado da positivo. La gráfica es una parábola que va del origen hacia arriba. Nunca toca los negativos del eje $\\mathbf{\\textcolor{#E74C3C}{Y}}$."
+  },
+  {
+    "id": "func-153-04",
+    "nivel": "intermedio",
+    "tema": "Intervalos de Crecimiento",
+    "pregunta": "¿Qué significa que una función sea 'Creciente' en un intervalo?",
+    "opciones": [
+      "Que al aumentar la $x$, también aumenta la $y$ (va cuesta arriba)",
+      "Que al aumentar la $x$, la $y$ disminuye",
+      "Que es una línea horizontal",
+      "Que es positiva"
+    ],
+    "correcta": 0,
+    "explicacion": "Visualmente: si te mueves de izquierda a derecha (aumenta $\\mathbf{\\textcolor{#4A90E2}{x}}$), la gráfica sube (aumenta $\\mathbf{\\textcolor{#E74C3C}{y}}$)."
+  },
+  {
+    "id": "func-153-05",
+    "nivel": "avanzado",
+    "tema": "Asíntotas Verticales",
+    "pregunta": "Sin usar límites todavía, ¿dónde tiene una asíntota vertical la función $f(x) = \\frac{1}{x - 2}$?",
+    "opciones": [
+      "En $x = 2$",
+      "En $x = -2$",
+      "En $y = 0$",
+      "No tiene"
+    ],
+    "correcta": 0,
+    "explicacion": "Las asíntotas verticales en funciones racionales suelen estar donde el denominador se hace <b>CERO</b> (el valor prohibido). $$ x - 2 = \\mathbf{\\textcolor{#E67E22}{0}} \\to x = \\mathbf{\\textcolor{#E67E22}{2}} $$"
+  },
+  {
+    "id": "dom-01",
+    "nivel": "básico",
+    "tema": "Concepto de Dominio",
+    "pregunta": "El Dominio de una función se refiere a los valores posibles de:",
+    "opciones": [
+      "La variable independiente ($x$)",
+      "La variable dependiente ($y$)",
+      "Las constantes",
+      "El cero"
+    ],
+    "correcta": 0,
+    "explicacion": "Dominio son las Entradas ($\\mathbf{\\textcolor{#4A90E2}{x}}$). Rango son las Salidas ($\\mathbf{\\textcolor{#E74C3C}{y}}$)."
+  },
+  {
+    "id": "dom-02",
+    "nivel": "básico",
+    "tema": "Dominio Polinomial",
+    "pregunta": "¿Cuál es el dominio de una función polinomial como $f(x) = x^3 - 2x + 1$?",
+    "opciones": [
+      "Todos los números reales $(-\\infty, \\infty)$",
+      "Solo los positivos",
+      "Solo los enteros",
+      "$x \\neq 0$"
+    ],
+    "correcta": 0,
+    "explicacion": "Las funciones polinomiales (sin divisiones ni raíces raras) son 'todoterreno': aceptan $\\mathbf{\\textcolor{#2ECC71}{\\text{Cualquier Real}}}$ sin romperse."
+  },
+  {
+    "id": "dom-03",
+    "nivel": "avanzado",
+    "tema": "Dominio Combinado",
+    "pregunta": "Encuentra el dominio de $f(x) = \\frac{\\sqrt{x}}{x - 5}$",
+    "opciones": [
+      "$x \\geq 0$ y $x \\neq 5$",
+      "$x > 0$",
+      "$x \\neq 5$",
+      "Todos los reales"
+    ],
+    "correcta": 0,
+    "explicacion": "Debes cumplir DOS reglas a la vez:<br>1. Raíz: $x \\mathbf{\\textcolor{#2ECC71}{\\geq 0}}$.<br>2. División: $x \\mathbf{\\textcolor{#E67E22}{\\neq 5}}$.<br>Uniendo ambas: $[0, 5) \\cup (5, \\infty)$."
+  }
+]

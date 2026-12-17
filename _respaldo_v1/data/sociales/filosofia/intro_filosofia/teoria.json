@@ -1,0 +1,24 @@
+{
+  "meta": {
+    "materia": "Filosofía",
+    "bloque": "Introducción a la Filosofía",
+    "tema": "Origen, Ramas y Pensadores Griegos"
+  },
+  "contenido": [
+    {
+      "titulo": "1. El Origen: Del Mito al Logos",
+      "texto": "La filosofía nació en Grecia (S. VI a.C.) cuando la gente dejó de creer que todo era magia y empezó a usar la razón.",
+      "formula": "<div class='example-card is-theory'><div style='display:grid; grid-template-columns: 1fr 1fr; gap:10px;'><div style='background:rgba(142, 68, 173, 0.1); border-top:4px solid #9B59B6; padding:8px;'><div style='color:#8E44AD; font-weight:bold;'>🌩️ Mito (Fantasía)</div><div style='font-size:0.9em;'>Explicar el mundo con dioses y leyendas.<br><i>Ej:</i> \"Llueve porque Zeus está triste\".</div></div><div style='background:rgba(243, 156, 18, 0.1); border-top:4px solid #F39C12; padding:8px;'><div style='color:#D35400; font-weight:bold;'>🧠 Logos (Razón)</div><div style='font-size:0.9em;'>Explicar el mundo con lógica y observación.<br><i>Ej:</i> \"Llueve por el ciclo del agua\". Aquí nace la Filosofía (<i>Filos</i>=Amor, <i>Sofía</i>=Sabiduría).</div></div></div></div>"
+    },
+    {
+      "titulo": "2. Las Ramas de la Filosofía (El Mapa)",
+      "texto": "Como la filosofía estudia TODO, se divide en áreas especializadas:",
+      "formula": "<div class='example-card is-theory'><ul style='padding-left:20px; margin:0; font-size:0.9em;'><li><b>Ontología (Metafísica):</b> Estudia el SER. ¿Qué es real? ¿Existe Dios? ¿Existe el alma?</li><li><b>Epistemología:</b> Estudia el CONOCIMIENTO. ¿Cómo sabemos lo que sabemos? ¿Qué es la verdad?</li><li><b>Ética:</b> Estudia el BIEN y el MAL. ¿Qué es lo correcto?</li><li><b>Estética:</b> Estudia la BELLEZA y el arte.</li><li><b>Lógica:</b> Estudia el RAZONAMIENTO correcto.</li></ul></div>"
+    },
+    {
+      "titulo": "3. Los Tres Grandes (S.P.A.)",
+      "texto": "La base de todo el pensamiento occidental. Maestro enseña a alumno.",
+      "formula": "<div class='example-card is-theory'><div style='border-left:4px solid #2980B9; padding-left:10px;'><div style='font-weight:bold; color:#2980B9;'>1. Sócrates (El Tábano)</div><div style='font-size:0.9em; margin-bottom:5px;'>No escribió nada. Su método era la <b>Mayéutica</b> (hacer preguntas hasta parir la verdad).<br>Frase: <i>\"Yo solo sé que no sé nada\"</i>.</div><div style='font-weight:bold; color:#2980B9; margin-top:10px;'>2. Platón (El Idealista)</div><div style='font-size:0.9em; margin-bottom:5px;'>Alumno de Sócrates. Fundó \"La Academia\".<br><b>Teoría de las Ideas:</b> Este mundo es una copia chafa (Mundo Sensible); la verdad está en el mundo perfecto (Mundo de las Ideas).<br>Ejemplo: <b>Alegoría de la Caverna</b>.</div><div style='font-weight:bold; color:#2980B9; margin-top:10px;'>3. Aristóteles (El Realista)</div><div style='font-size:0.9em;'>Alumno de Platón. Fundó \"El Liceo\".<br>Decía que la verdad ESTÁ en este mundo, no en otro cielo. Padre de la Lógica y la Biología.</div></div></div>"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+[
+  {
+    "id": "hist-xix-01",
+    "nivel": "básico",
+    "tema": "Pérdida de Territorio",
+    "pregunta": "¿Con qué tratado firmado en 1848 finalizó la guerra con Estados Unidos, cediendo más de la mitad del territorio nacional (Alta California, Nuevo México, etc.)?",
+    "opciones": [
+      "Tratado de Velasco",
+      "Tratado de Guadalupe Hidalgo",
+      "Tratado de Córdoba",
+      "Tratado McLane-Ocampo"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #C0392B; padding-left:10px; background:rgba(192, 57, 43, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#C0392B; font-weight:bold; margin-bottom:5px;'>🗺️ Pista: El Gran Despojo</div><div style='font-size:0.9em;'>El <b>Tratado de Guadalupe Hidalgo</b> puso fin a la invasión estadounidense. México perdió el 55% de su territorio a cambio de 15 millones de pesos. (El de Velasco fue el de Texas, años antes).</div></div></div>"
+  },
+  {
+    "id": "hist-xix-02",
+    "nivel": "básico",
+    "tema": "Leyes de Reforma",
+    "pregunta": "¿Cuál fue el objetivo principal de las <b>Leyes de Reforma</b> promulgadas por Benito Juárez y los liberales?",
+    "opciones": [
+      "Establecer una monarquía constitucional.",
+      "Separar a la Iglesia del Estado y quitarle sus bienes (desamortización).",
+      "Prohibir la religión católica en todo el país.",
+      "Declarar la guerra a Francia."
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #8E44AD; padding-left:10px; background:rgba(142, 68, 173, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#8E44AD; font-weight:bold; margin-bottom:5px;'>⚖️ Pista: Estado Laico</div><div style='font-size:0.9em;'>Juárez buscaba un Estado moderno. Las leyes (Ley Juárez, Ley Lerdo) quitaron fueros y propiedades a la Iglesia para que el gobierno controlara el registro civil (nacimientos, bodas, muertes) y la economía.</div></div></div>"
+  },
+  {
+    "id": "hist-xix-03",
+    "nivel": "intermedio",
+    "tema": "Segunda Intervención Francesa",
+    "pregunta": "¿Qué general mexicano lideró la victoria contra el ejército francés en la Batalla de Puebla el 5 de mayo de 1862?",
+    "opciones": [
+      "Porfirio Díaz",
+      "Ignacio Zaragoza",
+      "Benito Juárez",
+      "Mariano Escobedo"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #27AE60; padding-left:10px; background:rgba(39, 174, 96, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#27AE60; font-weight:bold; margin-bottom:5px;'>⚔️ Pista: \"Las armas nacionales se han cubierto de gloria\"</div><div style='font-size:0.9em;'>Fue el General <b>Ignacio Zaragoza</b>. Aunque Porfirio Díaz también peleó ahí destacadamente, el estratega y líder que envió el famoso telegrama de victoria a Juárez fue Zaragoza.</div></div></div>"
+  },
+  {
+    "id": "hist-xix-04",
+    "nivel": "intermedio",
+    "tema": "Segundo Imperio",
+    "pregunta": "¿Por qué los conservadores mexicanos le retiraron su apoyo a Maximiliano de Habsburgo poco después de que llegó a gobernar?",
+    "opciones": [
+      "Porque era protestante.",
+      "Porque resultó ser de ideas liberales y ratificó las leyes de Juárez.",
+      "Porque quería regresar Texas a México.",
+      "Porque no hablaba español."
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #F1C40F; padding-left:10px; background:rgba(241, 196, 15, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#D35400; font-weight:bold; margin-bottom:5px;'>👑 Pista: La Traición Ideológica</div><div style='font-size:0.9em;'>Los conservadores querían que Maximiliano les devolviera sus privilegios y tierras. Para su sorpresa, Maximiliano tenía ideas ilustradas y decidió mantener muchas de las <b>Leyes de Reforma</b> de Juárez, quedándose sin aliados.</div></div></div>"
+  },
+  {
+    "id": "hist-xix-05",
+    "nivel": "avanzado",
+    "tema": "Ascenso de Porfirio Díaz",
+    "pregunta": "¿Con qué plan político Porfirio Díaz se levantó en armas en 1876 bajo el lema \"Sufragio Efectivo, No Reelección\", logrando derrocar a Sebastián Lerdo de Tejada?",
+    "opciones": [
+      "Plan de Ayala",
+      "Plan de San Luis",
+      "Plan de Tuxtepec",
+      "Plan de la Noria"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-practice'><div style='border-left:4px solid #34495E; padding-left:10px; background:rgba(44, 62, 80, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#34495E; font-weight:bold; margin-bottom:5px;'>📜 Pista: El Triunfo de Díaz</div><div style='font-size:0.9em;'>El Plan de la Noria (1871) fue contra Juárez y fracasó. El <b>Plan de Tuxtepec</b> (1876) fue contra Lerdo de Tejada y triunfó, llevando a Díaz a la presidencia. Irónicamente, usó la bandera de la \"No Reelección\" para luego reelegirse 30 años.</div></div></div>"
+  }
+]

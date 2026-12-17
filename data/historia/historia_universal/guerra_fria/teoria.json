@@ -1,0 +1,179 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "hist-historia-uni-guerra-fria",
+    "materia": "Historia",
+    "bloque": "Historia Universal",
+    "tema": "Mundo Bipolar: Capitalismo vs. Socialismo",
+    "niveles": [
+      "secundaria",
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": []
+  },
+  "secciones": [
+    {
+      "id": "el-mundo-bipolar-azul-o-rojo",
+      "titulo": "El Mundo Bipolar: ¿Azul o Rojo?",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "El planeta se partió a la mitad. O estabas con uno o estabas con el otro."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "🇺🇸 Bloque Capitalista",
+              "descripcion": "**Líder:** Estados Unidos.\n**Ideología:** Libertad de mercado, democracia, propiedad privada.\n**Alianza Militar:** OTAN (1949).\n**Plan Económico:** Plan Marshall (Ayuda a Europa).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "☭ Bloque Socialista",
+              "descripcion": "**Líder:** URSS (Unión Soviética).\n**Ideología:** Igualdad social, economía planificada, partido único.\n**Alianza Militar:** Pacto de Varsovia (1955).\n**Plan Económico:** COMECON.",
+              "tono": "alerta"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "conflictos-calientes-proxy-wars",
+      "titulo": "Conflictos Calientes (Proxy Wars)",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Aunque ellos no peleaban directo, usaban otros países como tablero de ajedrez."
+        },
+        {
+          "tipo": "pasos",
+          "lista": [
+            {
+              "titulo": "Guerra de Corea (1950-53)",
+              "detalle": "El Norte (Comunista) invadió al Sur (Capitalista). Terminó en empate. Siguen divididos hoy.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Guerra de Vietnam (1955-75)",
+              "detalle": "EE.UU. intentó frenar al comunismo en la selva, pero **perdió**. Vietnam se unificó bajo el comunismo.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Crisis de los Misiles en Cuba (1962)",
+              "detalle": "El momento más peligroso. La URSS puso misiles nucleares en Cuba apuntando a EE.UU. Casi estalla la 3ª Guerra Mundial.",
+              "tono": "principal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "la-carrera-espacial-la-pelea-por-el-cielo",
+      "titulo": "La Carrera Espacial: La Pelea por el Cielo",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La tecnología era poder. Quien dominara el espacio, dominaba el mundo."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "1. El Primer Golpe (URSS)",
+              "descripcion": "Lanzan el **Sputnik** (primer satélite, 1957) y a **Yuri Gagarin** (primer hombre en el espacio, 1961).",
+              "tono": "alerta"
+            },
+            {
+              "titulo": "2. La Victoria Final (EE.UU.)",
+              "descripcion": "La misión **Apolo 11** pone a Neil Armstrong en la **Luna** (1969). EE.UU. gana la carrera.",
+              "tono": "principal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "el-simbolo-el-muro-de-berlin-1961-1989",
+      "titulo": "El Símbolo: El Muro de Berlín (1961-1989)",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Alemania estaba dividida. La gente huía del lado comunista (Pobre) al capitalista (Rico)."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "titulo": "🧱 El Telón de Acero",
+          "texto": "Para evitar que la gente escapara, la URSS construyó un muro en Berlín de la noche a la mañana. Separó familias por 28 años. Fue el símbolo físico de la Guerra Fría."
+        }
+      ]
+    },
+    {
+      "id": "el-fin-la-caida-1989-1991",
+      "titulo": "El Fin: La Caída (1989-1991)",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La URSS quebró económicamente. No podía mantener el ritmo de gastos militares."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "titulo": "Mikhail Gorbachov",
+          "texto": "Intentó salvar a la URSS con reformas: **Perestroika** (apertura económica) y **Glasnost** (libertad de expresión).\n**Resultado:** Se le salió de las manos. La gente exigió libertad.\n$\\bullet$ **9 Nov 1989:** Cae el Muro de Berlín.\n$\\bullet$ **1991:** La URSS desaparece. EE.UU. gana la Guerra Fría."
+        }
+      ]
+    }
+  ]
+}

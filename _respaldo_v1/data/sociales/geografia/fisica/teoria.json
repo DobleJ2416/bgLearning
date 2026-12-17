@@ -1,0 +1,29 @@
+{
+  "meta": {
+    "materia": "Geografía",
+    "bloque": "Geografía Física",
+    "tema": "Litósfera, Tectónica y Clima"
+  },
+  "contenido": [
+    {
+      "titulo": "1. Capas de la Tierra: El Huevo Duro",
+      "texto": "La Tierra es como un huevo. Tiene cáscara, clara y yema.",
+      "formula": "<div class='example-card is-theory'><div style='display:flex; flex-direction:column; gap:8px;'><div style='border-left:4px solid #E67E22; padding-left:10px;'><div style='font-weight:bold; color:#D35400;'>🥚 Estructura Interna</div><ul style='padding-left:20px; margin:0; font-size:0.9em;'><li><b>Núcleo:</b> El centro. Hierro y Níquel súper calientes (La yema).</li><li><b>Manto:</b> Roca fundida (magma) que se mueve (La clara).</li><li><b>Corteza (Litósfera):</b> La capa sólida externa donde vivimos (La cáscara). Es muy delgada y está rota en pedazos llamados <b>Placas Tectónicas</b>.</li></ul></div></div></div>"
+    },
+    {
+      "titulo": "2. Tectónica de Placas: ¿Por qué tiembla?",
+      "texto": "Las placas flotan sobre el magma y chocan entre sí. Hay 3 movimientos:",
+      "formula": "<div class='example-card is-theory'><div style='display:grid; grid-template-columns: 1fr 1fr; gap:10px;'><div style='background:rgba(231, 76, 60, 0.1); border-top:4px solid #C0392B; padding:8px;'><div style='color:#C0392B; font-weight:bold;'>💥 Convergente</div><div style='font-size:0.9em;'>Chocan de frente. Una se mete debajo de la otra (<b>Subducción</b>).<br><i>Causa:</i> Sismos fuertes, Volcanes y Montañas (Himalaya).</div></div><div style='background:rgba(52, 152, 219, 0.1); border-top:4px solid #3498DB; padding:8px;'><div style='color:#2980B9; font-weight:bold;'>↔️ Divergente</div><div style='font-size:0.9em;'>Se separan. Sale magma y crea nueva corteza.<br><i>Causa:</i> Dorsales oceánicas (Cordilleras bajo el mar).</div></div><div style='grid-column: span 2; background:rgba(241, 196, 15, 0.1); border-top:4px solid #F1C40F; padding:8px;'><div style='color:#D35400; font-weight:bold;'>🔃 Transformante</div><div style='font-size:0.9em;'>Se rozan de lado. No crean ni destruyen, solo vibran.<br><i>Ejemplo:</i> Falla de San Andrés.</div></div></div></div>"
+    },
+    {
+      "titulo": "3. Sismicidad en México",
+      "texto": "México es zona sísmica porque estamos sobre 5 placas. La principal causante de los sismos grandes es la Placa de Cocos.",
+      "formula": "<div class='example-card is-theory'><div style='border:1px solid #C0392B; padding:10px; border-radius:6px;'><div style='font-weight:bold; color:#C0392B; text-align:center;'>🇲🇽 Cocos vs. Norteamericana</div><div style='font-size:0.9em; margin-top:5px;'>La <b>Placa de Cocos</b> (Océano Pacífico) se mete debajo de la <b>Placa Norteamericana</b> (donde está México). Este choque de subducción en la costa del sur (Guerrero, Oaxaca) genera la mayoría de los terremotos y volcanes (Cinturón de Fuego).</div></div></div>"
+    },
+    {
+      "titulo": "4. Clima vs. Estado del Tiempo",
+      "texto": "¡No es lo mismo! Uno es permanente, el otro cambia en horas.",
+      "formula": "<div class='example-card is-theory'><div style='display:flex; justify-content:space-between; align-items:center; gap:10px;'><div style='text-align:center; flex:1;'><div style='font-size:2em;'>🌦️</div><div style='font-weight:bold; color:#3498DB;'>Estado del Tiempo</div><div style='font-size:0.85em;'>Es momentáneo. \"Hoy llueve\", \"Mañana hará calor\". Cambia rápido.</div></div><div style='width:1px; height:80px; background:#ccc;'></div><div style='text-align:center; flex:1;'><div style='font-size:2em;'>🌍</div><div style='font-weight:bold; color:#27AE60;'>Clima</div><div style='font-size:0.85em;'>Es el promedio de 30 años. \"En el desierto es seco\", \"En la selva es húmedo\". No cambia fácil.</div></div></div></div>"
+    }
+  ]
+}

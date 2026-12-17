@@ -1,0 +1,51 @@
+{
+  "meta": {
+    "uuid": "calc-integral-indef-001",
+    "bloque": "Cálculo Integral",
+    "tema": "La Integral Indefinida (Visual Pro)",
+    "video_info": {
+      "url": "https://youtu.be/dummy",
+      "id_youtube": "dummy",
+      "duracion": "16 min"
+    },
+    "tags": ["integral", "antiderivada", "constante-c", "regla-potencia"]
+  },
+  "contenido": [
+    {
+      "id": "int-indef-01",
+      "orden": 1,
+      "tipo_visual": "html_custom",
+      "titulo": "1. ¿Qué es Integrar?",
+      "texto": "Es la <b>ingeniería inversa</b> del cálculo (la antiderivada). Si derivar es destruir, integrar es reconstruir. Si la derivada te da la velocidad, la integral te devuelve la posición original.",
+      "niveles": ["prepa", "uni"],
+      "contenido_html": "<div class='example-card is-theory' style='padding:20px;'><div class='hero-math-box' style='background:var(--surface); border:1px solid var(--border-color); padding:15px; margin-bottom:15px;'><div class='hero-formula' style='font-size:1.5rem;'>$$ \\int \\mathbf{\\textcolor{#4A90E2}{f(x)}} \\, dx = \\mathbf{\\textcolor{#2ECC71}{F(x)}} + \\mathbf{\\textcolor{#E67E22}{C}} $$</div></div><div style='text-align:center; font-size:0.95rem; color:var(--text);'>El símbolo $\\int$ (una 'S' alargada) significa suma. El $\\, dx$ te avisa con respecto a qué letra estás integrando. Y la $\\mathbf{\\textcolor{#2ECC71}{F(x)}}$ es la función original rescatada.</div></div>",
+      "puntos_clave": [
+        "Comprobar tus resultados es facilísimo: si derivas tu respuesta final, debes obtener exactamente lo que estaba adentro de la integral."
+      ]
+    },
+    {
+      "id": "int-indef-02",
+      "orden": 2,
+      "tipo_visual": "html_custom",
+      "titulo": "2. El Misterio de la Constante (+C)",
+      "texto": "¿Por qué siempre agregamos una $+C$ al final? Porque al derivar, los números fijos se destruyen y borran su evidencia. Sigue el rastro del crimen:",
+      "niveles": ["prepa", "uni"],
+      "contenido_html": "<div class='example-card is-definition' style='padding:15px;'><div style='display:flex; flex-direction:row; flex-wrap:nowrap; gap:10px; width:100%; align-items:stretch;'><div class='box-result' style='flex:1; border-color:var(--wrong); background:rgba(231, 76, 60, 0.05); text-align:center;'><div style='font-weight:900; color:var(--wrong); margin-bottom:5px;'>1. El Crimen</div><div style='font-family:monospace; font-size:1.1rem; margin-bottom:5px;'>$$ (x^2 + \\mathbf{\\textcolor{#E67E22}{5}})' = 2x $$<br>$$ (x^2 - \\mathbf{\\textcolor{#E67E22}{100}})' = 2x $$</div><div style='font-size:0.8rem; color:var(--text);'>Los números fijos desaparecen y ambos dan $2x$.</div></div><div class='box-result' style='flex:1; border-color:var(--primary); background:rgba(74, 144, 226, 0.05); text-align:center;'><div style='font-weight:900; color:var(--primary); margin-bottom:5px;'>2. La Confusión</div><div style='font-family:monospace; font-size:1.2rem; font-weight:bold; margin-bottom:5px;'>$$ \\int 2x \\, dx = \\text{?}$$</div><div style='font-size:0.8rem; color:var(--text);'>Al viajar al pasado, ¡es imposible saber qué número estaba ahí originalmente!</div></div><div class='box-result' style='flex:1; border-color:var(--success); background:rgba(46, 204, 113, 0.05); text-align:center;'><div style='font-weight:900; color:var(--success); margin-bottom:5px;'>3. La Solución (+C)</div><div style='font-family:monospace; font-size:1.2rem; font-weight:bold; margin-bottom:5px;'>$$ x^2 + \\mathbf{\\textcolor{#E67E22}{C}} $$</div><div style='font-size:0.8rem; color:var(--text);'>La letra C es un comodín que significa: 'Aquí había un número, pero no sé cuál'.</div></div></div></div>",
+      "puntos_clave": [
+        "En un examen, olvidar poner la $+C$ al final de una integral indefinida es un error fatal que te restará puntos."
+      ]
+    },
+    {
+      "id": "int-indef-03",
+      "orden": 3,
+      "tipo_visual": "html_custom",
+      "titulo": "3. Reglas Básicas de Integración",
+      "texto": "Hacer lo opuesto a la derivada significa invertir los pasos: en lugar de 'bajar el exponente y restar 1', aquí la regla es <b>'Sumar 1 al exponente y Dividir entre el resultado'</b>.",
+      "niveles": ["prepa", "uni"],
+      "contenido_html": "<div class='example-card is-engineering' style='padding:15px;'><div style='display:flex; flex-direction:row; flex-wrap:nowrap; gap:15px; width:100%; align-items:stretch;'><div class='box-result' style='flex:1; border-color:var(--primary); background:rgba(74, 144, 226, 0.05); text-align:left;'><div style='font-weight:900; color:var(--primary); margin-bottom:10px; text-align:center;'>Regla de la Potencia</div><div style='font-family:monospace; font-size:1.2rem; text-align:center; margin-bottom:10px;'>$$ \\int x^{\\mathbf{\\textcolor{#4A90E2}{n}}} \\, dx = \\frac{x^{\\mathbf{\\textcolor{#E74C3C}{n+1}}}}{\\mathbf{\\textcolor{#E74C3C}{n+1}}} + \\mathbf{\\textcolor{#E67E22}{C}} $$</div><div style='font-size:0.85rem; text-align:center;'>Sumas 1 a la potencia y pones ese mismo número dividiendo abajo.</div></div><div class='box-result' style='flex:1; border-color:var(--wrong); background:rgba(231, 76, 60, 0.05); text-align:left;'><div style='font-weight:900; color:var(--wrong); margin-bottom:10px; text-align:center;'>La Excepción Peligrosa</div><div style='font-family:monospace; font-size:1.2rem; text-align:center; margin-bottom:10px;'>$$ \\int \\frac{1}{x} \\, dx = \\ln|\\mathbf{\\textcolor{#2ECC71}{x}}| + \\mathbf{\\textcolor{#E67E22}{C}} $$</div><div style='font-size:0.85rem; text-align:center;'>Si $n=-1$, la regla explota (división por cero). ¡Ahí revive como Logaritmo Natural!</div></div></div></div>",
+      "puntos_clave": [
+        "<b>Regla de la Constante Sola:</b> Si integras un número solo, simplemente le 'pegas' una $x$. Ejemplo: $\\int 7 \\, dx = 7x + C$."
+      ]
+    }
+  ]
+}

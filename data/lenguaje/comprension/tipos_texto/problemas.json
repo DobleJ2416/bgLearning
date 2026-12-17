@@ -1,0 +1,245 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "leng-comprension-tipos-texto",
+  "preguntas": [
+    {
+      "id": "leng-comprension-tipos-texto-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Científico vs. Literario",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Lee los dos fragmentos y distingue cuál es un **Texto Científico**:\nA) \"El corazón, esa bomba incansable que sufre por amor...\"\nB) \"El corazón es un órgano muscular hueco que bombea sangre oxigenada.\"",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "El A es científico y el B es literario.",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "El B es científico y el A es literario.",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Ambos son científicos.",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Ambos son literarios.",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "🧪 Pista: Objetividad vs. Belleza",
+        "pasos": [
+          "El texto B describe el órgano tal cual es (Hecho verificable/Anatomía) $\\to$ **Científico**.",
+          "El texto A usa metáforas (\"sufre por amor\") para embellecer el lenguaje $\\to$ **Literario**."
+        ]
+      }
+    },
+    {
+      "id": "leng-comprension-tipos-texto-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Periodístico: Noticia vs. Opinión",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál de los siguientes titulares corresponde a un **Artículo de Opinión** (Subjetivo)?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "El dólar cierra a 20 pesos mexicanos.",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Sismo de 6.5 grados sacude la costa de Guerrero.",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Es vergonzosa la actuación de la Selección Nacional.",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "El presidente inaugura el nuevo aeropuerto.",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "🗣️ Pista: Adjetivos Valorativos\nLas opciones A, B y D solo informan hechos (Datos duros).\nLa opción C incluye la palabra **\"vergonzosa\"**. Eso es un juicio de valor personal del autor, por lo tanto, es Opinión."
+      }
+    },
+    {
+      "id": "leng-comprension-tipos-texto-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Texto Funcional",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Estás redactando un documento para solicitar una beca al director de tu escuela. ¿Qué tipo de texto estás produciendo?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Texto Científico de Consulta.",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Texto Periodístico de Opinión.",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Texto Funcional.",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Texto Literario Narrativo.",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "📋 Pista: Utilidad Práctica\nNo buscas entretener (Literario) ni informar al mundo (Periodístico).\nBuscas **lograr un trámite** o gestión específica. Las cartas petición, oficios y currículums son **Textos Funcionales**."
+      }
+    },
+    {
+      "id": "leng-comprension-tipos-texto-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Divulgación Científica",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál es la característica principal de un texto de **Divulgación Científica**?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Usa un lenguaje extremadamente técnico solo para expertos.",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Explica temas complejos con lenguaje sencillo para el público general.",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Narra historias de ficción sobre científicos locos.",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Publica resultados sin verificar.",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "🌍 Pista: Traducir la Ciencia\nLa ciencia especializada es difícil de entender.\nLa **Divulgación** tiene la misión de \"traducir\" esos conocimientos para que cualquier persona (no experta) pueda entenderlos y aprender."
+      }
+    },
+    {
+      "id": "leng-comprension-tipos-texto-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Identificación por Intención",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Relaciona la intención con el tipo de texto:\n1. Convencer/Opinar\n2. Informar hechos recientes\n3. Crear belleza con el lenguaje",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "1-Científico, 2-Literario, 3-Periodístico",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "1-Editorial, 2-Noticia, 3-Poema",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "1-Noticia, 2-Editorial, 3-Cuento",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "1-Funcional, 2-Científico, 3-Ensayo",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "1. Convencer $\\to$ **Editorial** (Periodismo de Opinión).\n2. Hechos recientes $\\to$ **Noticia** (Periodismo Informativo).\n3. Belleza $\\to$ **Poema** (Texto Literario)."
+      }
+    }
+  ]
+}

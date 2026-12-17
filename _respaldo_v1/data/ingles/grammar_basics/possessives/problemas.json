@@ -1,0 +1,20 @@
+[
+  {
+    "id": "ing-poss-01",
+    "nivel": "básico",
+    "tema": "Possessive Adjectives",
+    "pregunta": "I have a brother. ______ name is David.",
+    "opciones": ["Your", "His", "Her", "My"],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #2980B9; padding-left:10px;'><div style='color:#2980B9; font-weight:bold;'>👦 Pista: Hombre</div>Hablamos del hermano (He). El posesivo para 'él' es <b>His</b>. ('Her' es para ella).</div></div>"
+  },
+  {
+    "id": "ing-poss-02",
+    "nivel": "intermedio",
+    "tema": "Demonstratives",
+    "pregunta": "Look at ______ birds in the sky!",
+    "opciones": ["this", "that", "these", "those"],
+    "correcta": 3,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #E67E22; padding-left:10px;'><div style='color:#D35400; font-weight:bold;'>🕊️ Pista: Lejos y Plural</div>Los pájaros están en el cielo (lejos) y son varios (plural). Para 'lejos + plural' usamos <b>Those</b>.</div></div>"
+  }
+]

@@ -1,0 +1,124 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "mate-calculo-dife-trascendentes",
+    "materia": "Matemáticas",
+    "bloque": "Cálculo Diferencial",
+    "tema": "Derivadas Trascendentes (Visual Pro)",
+    "niveles": [
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": [
+      "trigonometricas",
+      "exponencial",
+      "logaritmo",
+      "regla-cadena"
+    ]
+  },
+  "secciones": [
+    {
+      "id": "trigonometricas-seno-coseno-tangente",
+      "titulo": "Trigonométricas (Seno, Coseno, Tangente)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Las 3 funciones trigonométricas principales. Para los exámenes, el truco visual más importante es la **Regla del CO**: Toda función que empieza con 'Co' (Coseno, Cotangente, Cosecante) tiene una derivada NEGATIVA."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "Seno\n$(\\sin \\mathbf{u})' = \\cos \\mathbf{u} \\cdot \\mathbf{u'}$\nDirecta y positiva.\n\nCoseno\n$(\\cos \\mathbf{u})' = \\mathbf{-}\\sin \\mathbf{u} \\cdot \\mathbf{u'}$\nAparece el signo menos.\n\nTangente\n$(\\tan \\mathbf{u})' = \\sec^2 \\mathbf{u} \\cdot \\mathbf{u'}$\nExplosiva (secante cuadrada).\n\n*Nota: La $\\mathbf{u'}$ (Rojo) multiplicando al final es la famosísima **Regla de la Cadena**. ¡Es obligatorio ponerla siempre!"
+        }
+      ],
+      "puntosClave": [
+        "El ángulo (la letra azul $\\mathbf{u}$) JAMÁS se toca ni se altera en la función principal. Solo se deriva aparte al final."
+      ]
+    },
+    {
+      "id": "exponenciales-e-u-vs-a-u",
+      "titulo": "Exponenciales ($e^u$ vs $a^u$)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La función exponencial base $e$ es la 'Reina del Cálculo' porque es la única función en el universo que al derivarla se queda exactamente igual. Cualquier otra base tiene que pagar un 'impuesto'."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "La Reina (Base e)",
+              "descripcion": "$(e^{\\mathbf{u}})' = e^{\\mathbf{u}} \\cdot \\mathbf{u'}$\nLa copias igualita y solo la multiplicas por la derivada de su \"sombrerito\".",
+              "tono": "principal"
+            },
+            {
+              "titulo": "La General (Base a)",
+              "descripcion": "$(a^{\\mathbf{u}})' = a^{\\mathbf{u}} \\cdot \\ln(a) \\cdot \\mathbf{u'}$\nCualquier otra base (ej. $2^x, 10^x$) paga el impuesto agregando un $\\ln(a)$.",
+              "tono": "principal"
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "Ejemplo práctico: La derivada de $e^{5x}$ es simplemente $e^{5x} \\cdot 5$. ¡Súper rápido!"
+      ]
+    },
+    {
+      "id": "logaritmicas-ln-vs-log-a",
+      "titulo": "Logarítmicas ($\\ln$ vs $\\log_a$)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "El proceso de derivar **destruye** por completo la palabra logaritmo y manda su contenido directo al sótano (denominador) en forma de fracción."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Logaritmo Natural (ln)",
+              "descripcion": "$(\\ln \\mathbf{u})' = \\frac{\\mathbf{u'}}{\\mathbf{u}}$\nArriba la derivada,\nabajo el original intacto.",
+              "tono": "exito"
+            },
+            {
+              "titulo": "Logaritmo General",
+              "descripcion": "$(\\log_a \\mathbf{u})' = \\frac{\\mathbf{u'}}{\\mathbf{u} \\cdot \\ln(a)}$\nIgual, pero en el sótano también se cobra el impuesto $\\ln(a)$.",
+              "tono": "principal"
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "Aprovecha las **Leyes de los Logaritmos** que vimos en el bloque de Funciones ANTES de derivar. Transformar multiplicaciones en sumas te evitará usar la terrible Regla del Producto/Cociente."
+      ]
+    }
+  ]
+}

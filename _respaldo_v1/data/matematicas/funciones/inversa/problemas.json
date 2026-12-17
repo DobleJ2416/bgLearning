@@ -1,0 +1,86 @@
+[
+  {
+    "id": "func-156-02",
+    "nivel": "intermedio",
+    "tema": "Cálculo de Inversa (Lineal)",
+    "pregunta": "¿Cuál es la función inversa de $f(x) = x + 5$?",
+    "opciones": [
+      "$x - 5$",
+      "$5 - x$",
+      "$-x - 5$",
+      "$\\frac{1}{x+5}$"
+    ],
+    "correcta": 0,
+    "explicacion": "Lógica inversa simple: Si la máquina original <b>suma 5</b>, la máquina inversa debe hacer lo contrario: <b>restar 5</b>.<br>Algebraicamente: $$ y = x + 5 \\to x = y + 5 \\to \\mathbf{\\textcolor{#E67E22}{y = x - 5}} $$"
+  },
+  {
+    "id": "inv-01",
+    "nivel": "básico",
+    "tema": "Concepto de Inversa",
+    "pregunta": "Si en la función $f(x)$, el punto $(2, 8)$ pertenece a la gráfica, ¿qué punto debe pertenecer obligatoriamente a la inversa $f^{-1}(x)$?",
+    "opciones": [
+      "$(8, 2)$",
+      "$(2, -8)$",
+      "$(-2, 8)$",
+      "$(-2, -8)$"
+    ],
+    "correcta": 0,
+    "explicacion": "La inversa intercambia los papeles. La Entrada Azul se vuelve Salida, y la Salida Roja se vuelve Entrada. $$ (\\mathbf{\\textcolor{#4A90E2}{2}}, \\mathbf{\\textcolor{#E74C3C}{8}}) \\xrightarrow{\\text{Inversa}} (\\mathbf{\\textcolor{#E74C3C}{8}}, \\mathbf{\\textcolor{#4A90E2}{2}}) $$"
+  },
+  {
+    "id": "inv-02",
+    "nivel": "intermedio",
+    "tema": "Prueba de Inyectividad",
+    "pregunta": "Para que una función tenga inversa, debe pasar la prueba de la recta...",
+    "opciones": [
+      "Horizontal (ser Uno a Uno)",
+      "Vertical",
+      "Diagonal",
+      "Paralela"
+    ],
+    "correcta": 0,
+    "explicacion": "La prueba vertical es para ver si es función. La <b>Horizontal</b> es para ver si tiene inversa. Si la recta horizontal corta dos veces, la inversa no existiría (porque fallaría su propia prueba vertical)."
+  },
+  {
+    "id": "inv-03",
+    "nivel": "avanzado",
+    "tema": "Propiedad de Cancelación",
+    "pregunta": "¿Cuánto vale $f(f^{-1}(x))$?",
+    "opciones": [
+      "$x$",
+      "1",
+      "0",
+      "$f(x)$"
+    ],
+    "correcta": 0,
+    "explicacion": "Es como atar y desatar los zapatos. Si aplicas una acción y luego su inversa, regresas exactamente al punto de partida ($\\mathbf{\\textcolor{#4A90E2}{x}}$)."
+  },
+  {
+    "id": "inv-04",
+    "nivel": "avanzado",
+    "tema": "Cálculo Inversa (Pasos)",
+    "pregunta": "Encuentra la inversa de $f(x) = 2x - 3$.",
+    "opciones": [
+      "$\\frac{x + 3}{2}$",
+      "$2x + 3$",
+      "$\\frac{x - 3}{2}$",
+      "$\\frac{1}{2x - 3}$"
+    ],
+    "correcta": 0,
+    "explicacion": "Pasos sagrados:<br>$$ \\begin{aligned} 1. \\text{ Escribe:} &\\quad y = 2x - 3 \\\\ 2. \\text{ Intercambia:} &\\quad \\mathbf{\\textcolor{#4A90E2}{x}} = 2\\mathbf{\\textcolor{#E74C3C}{y}} - 3 \\\\ 3. \\text{ Despeja } y: &\\quad x + 3 = 2y \\to \\mathbf{\\textcolor{#E67E22}{y = \\frac{x + 3}{2}}} \\end{aligned} $$"
+  },
+  {
+    "id": "inv-05",
+    "nivel": "intermedio",
+    "tema": "Simetría Gráfica",
+    "pregunta": "Gráficamente, la función inversa es un reflejo respecto a la recta:",
+    "opciones": [
+      "$y = x$ (Identidad)",
+      "El eje X",
+      "El eje Y",
+      "$y = -x$"
+    ],
+    "correcta": 0,
+    "explicacion": "La recta $y=x$ actúa como un espejo diagonal perfecto. Si doblas la hoja por esa línea, la gráfica de $f$ cae exactamente sobre la de $f^{-1}$."
+  }
+]

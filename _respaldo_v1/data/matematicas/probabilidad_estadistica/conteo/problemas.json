@@ -1,0 +1,100 @@
+[
+  {
+    "id": "prob-182-01",
+    "nivel": "básico",
+    "tema": "Principio Multiplicativo",
+    "pregunta": "Si tienes 3 camisas y 2 pantalones, ¿de cuántas formas te puedes vestir?",
+    "opciones": [
+      "6 formas",
+      "5 formas",
+      "3 formas",
+      "2 formas"
+    ],
+    "correcta": 0,
+    "explicacion": "<b>Lógica:</b><br>Por cada camisa, tienes 2 opciones de pantalón.<br>$$ 3 \\times 2 = \\mathbf{\\textcolor{#2ECC71}{6 \\text{ outfits}}} $$"
+  },
+  {
+    "id": "prob-182-03",
+    "nivel": "intermedio",
+    "tema": "Permutación vs Combinación",
+    "pregunta": "En una carrera de 10 personas, premiamos a los 3 primeros (Oro, Plata, Bronce). ¿Importa el orden?",
+    "opciones": [
+      "Sí, es una Permutación",
+      "No, es una Combinación",
+      "Da igual",
+      "Depende de los corredores"
+    ],
+    "correcta": 0,
+    "explicacion": "<b>Clave:</b><br>Ganar Oro $\\neq$ ganar Bronce.<br>Como la jerarquía (orden) define el premio, es una <b>Permutación</b>."
+  },
+  {
+    "id": "prob-182-04",
+    "nivel": "intermedio",
+    "tema": "Combinación",
+    "pregunta": "De un grupo de 5 estudiantes, elegimos 2 para limpiar. ¿Cuántos grupos posibles hay?",
+    "opciones": [
+      "10",
+      "20",
+      "5",
+      "60"
+    ],
+    "correcta": 0,
+    "explicacion": "<b>Lógica:</b><br>El orden NO importa (Juan y Ana = Ana y Juan).<br>Usamos la fórmula $C(5,2)$:<br>$$ \\frac{5!}{2!(3!)} = \\frac{120}{12} = \\mathbf{\\textcolor{#2ECC71}{10}} $$"
+  },
+  {
+    "id": "prob-182-06",
+    "nivel": "avanzado",
+    "tema": "Permutación con Repetición",
+    "pregunta": "¿Cuántas palabras distintas (anagramas) se pueden formar con las letras de 'MAMA'?",
+    "opciones": [
+      "6",
+      "24",
+      "12",
+      "4"
+    ],
+    "correcta": 0,
+    "explicacion": "<b>Análisis:</b><br>Total: 4 letras ($4!$).<br>Repetidas: M ($2!$) y A ($2!$).<br>Debemos dividir para quitar duplicados:<br>$$ \\frac{4!}{2! \\cdot 2!} = \\frac{24}{4} = \\mathbf{\\textcolor{#2ECC71}{6}} $$"
+  },
+  {
+    "id": "prob-185-13",
+    "nivel": "avanzado",
+    "tema": "Permutación con Repetición",
+    "pregunta": "¿De cuántas formas distintas se puede ordenar la palabra 'BEBE'?",
+    "opciones": [
+      "6",
+      "24",
+      "12",
+      "4"
+    ],
+    "correcta": 0,
+    "explicacion": "<b>Análisis:</b><br>Es igual que 'MAMA'. Tenemos 4 letras, donde la B y la E se repiten dos veces cada una.<br>$$ \\frac{24}{2 \\times 2} = \\mathbf{\\textcolor{#2ECC71}{6}} $$"
+  },
+  {
+    "id": "prob-182-09",
+    "nivel": "avanzado",
+    "tema": "Problema de NIP (Con Reemplazo)",
+    "pregunta": "¿Cuántos códigos de 3 dígitos (0-9) se pueden formar si se permite repetir números?",
+    "opciones": [
+      "1000",
+      "720",
+      "30",
+      "999"
+    ],
+    "correcta": 0,
+    "explicacion": "<b>Método de Casillas:</b><br>Tenemos 3 huecos y 10 opciones para cada uno.<br>$$ [10] \\times [10] \\times [10] = 10^3 = \\mathbf{\\textcolor{#2ECC71}{1000}} $$"
+  },
+  {
+    "id": "prob-182-12",
+    "nivel": "avanzado",
+    "tema": "Principio del Palomar",
+    "pregunta": "Si tienes 3 cajas y 4 palomas, ¿qué asegura el Principio del Palomar?",
+    "opciones": [
+      "Al menos una caja tendrá 2 o más palomas",
+      "Todas las cajas tienen 1",
+      "Sobra una caja",
+      "Faltan palomas"
+    ],
+    "correcta": 0,
+    "explicacion": "<b>Lógica Intuitiva:</b><br>Si metes una paloma en cada caja ($3$), te sobra una en la mano ($4^a$).<br>Esa paloma extra debe entrar a fuerza en una caja ocupada."
+  }
+]

@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "uuid": "alg-ecuaciones-cua-001",
+    "bloque": "Álgebra",
+    "tema": "Ecuaciones Cuadráticas",
+    "video_info": {
+      "url": "https://youtu.be/IGhjsc8lEky",
+      "id_youtube": "IGhjsc8lEky",
+      "duracion": "10 min"
+    },
+    "tags": ["parabola", "formula-general", "discriminante"]
+  },
+  "contenido": [
+    {
+      "id": "cua-01",
+      "orden": 1,
+      "tipo_visual": "html_custom",
+      "titulo": "1. ¿Qué es una Cuadrática?",
+      "texto": "Es una ecuación donde la incógnita está elevada al cuadrado \\( (x^2) \\). Su gráfica es una curva famosa llamada <b>Parábola</b> (como una U).",
+      "niveles": ["secundaria", "prepa"],
+      "contenido_html": "<div class='example-card is-theory' style='padding:0;'><div class='hero-math-box' style='margin:0; border:none; border-bottom:1px solid var(--border-color); border-radius:16px 16px 0 0;'><div class='hero-formula'>$$ \\mathbf{ax^2 + bx + c = 0} $$</div><div style='font-size:0.9rem; opacity:0.7;'>Forma Estándar</div></div><div style='padding:20px; text-align:center;'><div style='margin-bottom:10px; font-size:0.9rem;'>Las soluciones son los cortes en el eje X:</div><div style='display:flex; justify-content:center; gap:15px;'><span class='pill-tag pill-blue'>Raíz 1 \\( (x_1) \\)</span><span class='pill-tag pill-blue'>Raíz 2 \\( (x_2) \\)</span></div></div></div>",
+      "puntos_clave": [
+        "El término \\( x^2 \\) es obligatorio. Si no está, no es cuadrática.",
+        "Visualmente: Son los puntos donde la curva cruza la línea horizontal."
+      ]
+    },
+    {
+      "id": "cua-02",
+      "orden": 2,
+      "tipo_visual": "html_custom",
+      "titulo": "2. La Fórmula General (La Chicharronera)",
+      "texto": "Es la herramienta universal. Sirve para resolver <b>CUALQUIER</b> ecuación cuadrática, incluso las que no se pueden factorizar.",
+      "niveles": ["secundaria", "prepa"],
+      "contenido_html": "<div class='example-card is-definition' style='padding:20px;'><div class='hero-formula' style='font-size:1.5rem; margin-bottom:20px;'>$$ x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a} $$</div><div style='display:flex; align-items:center; justify-content:center; gap:10px; background:var(--surface); padding:10px; border-radius:10px; border:1px dashed var(--text);'><div style='font-size:1.2rem;'>\\( \\pm \\)</div><div style='font-size:0.85rem; text-align:left;'>Significa que harás dos cuentas:<br>1. Sumando (\\( + \\))<br>2. Restando (\\( - \\))</div></div></div>",
+      "puntos_clave": [
+        "Memorízala cantando. Es la fórmula más famosa de las matemáticas.",
+        "Cuidado con los signos de \\( b \\) y \\( c \\) al sustituir."
+      ]
+    },
+    {
+      "id": "cua-03",
+      "orden": 3,
+      "tipo_visual": "html_custom",
+      "titulo": "3. El Discriminante (El Oráculo)",
+      "texto": "Es la parte de adentro de la raíz \\( (\\Delta = b^2 - 4ac) \\). Nos predice el futuro: cuántas soluciones tendrá la ecuación.",
+      "niveles": ["prepa", "uni"],
+      "contenido_html": "<div class='example-card is-engineering' style='padding:15px;'><div class='modern-table-wrapper'><table class='modern-table'><thead><tr><th>Discriminante (\\( \\Delta \\))</th><th>Resultado</th></tr></thead><tbody><tr><td><strong style='color:var(--success);'>Positivo (+)</strong></td><td><span class='pill-tag pill-green'>2 Soluciones Reales</span><br><small>Corta en 2 puntos</small></td></tr><tr><td><strong style='color:var(--primary);'>Cero (0)</strong></td><td><span class='pill-tag pill-blue'>1 Solución Única</span><br><small>Toca en un punto</small></td></tr><tr><td><strong style='color:var(--wrong);'>Negativo (-)</strong></td><td><span class='pill-tag pill-red'>0 Soluciones Reales</span><br><small>No toca (Imaginaria)</small></td></tr></tbody></table></div></div>",
+      "puntos_clave": [
+        "Si te da negativo en la calculadora (Error), es porque la parábola está flotando y no toca el piso."
+      ]
+    }
+  ]
+}

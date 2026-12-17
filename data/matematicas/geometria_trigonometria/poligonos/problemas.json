@@ -1,0 +1,595 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "mate-geometria-tr-poligonos",
+  "preguntas": [
+    {
+      "id": "mate-geometria-tr-poligonos-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Nombres de Polígonos",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cómo se llama el polígono de 7 lados?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Heptágono",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Hexágono",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Eneágono",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Decágono",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Truco de los prefijos griegos:",
+        "pasos": [
+          "**Hexa** = 6.",
+          "**Hepta** = $\\mathbf{7}$ (La correcta).",
+          "**Octa** = 8 (como Octopus).",
+          "**Deca** = 10 (como Década)."
+        ]
+      }
+    },
+    {
+      "id": "mate-geometria-tr-poligonos-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Suma de Ángulos Internos",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál es la suma de los ángulos internos de un Pentágono?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "540°",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "360°",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "720°",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "180°",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Fórmula: $180(n - 2)$. Para $n=5$:",
+        "formula": "180(5 - 2) = 180(3) = \\mathbf{540^\\circ}"
+      }
+    },
+    {
+      "id": "mate-geometria-tr-poligonos-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Ángulo Interior Regular",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuánto mide cada ángulo interno de un Hexágono Regular?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "120°",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "60°",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "108°",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "135°",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Suma total para $n=6$: $180(4) = 720^\\circ$. Como es regular, repartimos entre 6:",
+        "formula": "\\frac{720}{6} = \\mathbf{120^\\circ}"
+      }
+    },
+    {
+      "id": "mate-geometria-tr-poligonos-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Número de Diagonales",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuántas diagonales totales tiene un cuadrado?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "2",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "4",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "1",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "0",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Fórmula: $D = \\frac{n(n-3)}{2}$. Para $n=4$:\n(Forman la X interna).",
+        "formula": "\\frac{4(4-3)}{2} = \\frac{4(1)}{2} = \\mathbf{2}"
+      }
+    },
+    {
+      "id": "mate-geometria-tr-poligonos-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Suma de Ángulos Externos",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuánto suman los ángulos exteriores de cualquier polígono convexo (sea triángulo, cuadrado o decágono)?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "360°",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "180°",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Depende de los lados",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "720°",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Es una propiedad universal: La suma externa de **CUALQUIER** polígono convexo SIEMPRE es $\\mathbf{360^\\circ}$."
+      }
+    },
+    {
+      "id": "mate-geometria-tr-poligonos-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Clasificación de Cuadriláteros",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Es un paralelogramo que tiene 4 lados iguales pero NO tiene ángulos de 90°:",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Rombo",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Cuadrado",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Rectángulo",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Trapecio",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "El **Rombo** es como un cuadrado 'aplastado': tiene lados iguales, pero sus ángulos son oblicuos (no rectos)."
+      }
+    },
+    {
+      "id": "mate-geometria-tr-poligonos-007",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Propiedades de Diagonales",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿En qué cuadrilátero las diagonales son perpendiculares (se cruzan formando 90°) pero de diferente tamaño?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Rombo",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Cuadrado",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Rectángulo",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Romboide",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "En el **Rombo** las diagonales forman una cruz perfecta ($\\mathbf{90^\\circ}$) pero una es Mayor ($D$) y otra menor ($d$)."
+      }
+    },
+    {
+      "id": "mate-geometria-tr-poligonos-008",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Trapecios",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué define a un Trapecio?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Tiene exactamente un par de lados paralelos",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Tiene dos pares de lados paralelos",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "No tiene lados paralelos",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Sus lados suman 180",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "El **Trapecio** tiene solo $\\mathbf{1}$ par de lados paralelos (las bases). Si tuviera dos pares paralelos, sería un Paralelogramo."
+      }
+    },
+    {
+      "id": "mate-geometria-tr-poligonos-009",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Cálculo Inverso (Lados)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "La suma de los ángulos internos de un polígono es $1800^\\circ$. ¿Cuántos lados tiene?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "12 lados (Dodecágono)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "10 lados (Decágono)",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "20 lados (Icoságono)",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "15 lados",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Despejamos $n$:",
+        "formula": "\\begin{aligned} 180(n - 2) &= 1800 \\\\ n - 2 &= 10 \\\\ n &= \\mathbf{12} \\end{aligned}"
+      }
+    },
+    {
+      "id": "mate-geometria-tr-poligonos-010",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Ángulo Exterior Regular",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuánto mide cada ángulo exterior de un Octágono regular?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "45°",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "135°",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "60°",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "90°",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Como la suma externa total SIEMPRE es $360^\\circ$, dividimos entre los 8 lados:",
+        "formula": "\\frac{360}{8} = \\mathbf{45^\\circ}"
+      }
+    },
+    {
+      "id": "mate-geometria-tr-poligonos-011",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Área de Polígono Regular",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál es la fórmula para calcular el área de un polígono regular (pentágono, hexágono, etc.)?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "(Perímetro × Apotema) / 2",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Lado × Lado",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Base × Altura",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Perímetro × Lado",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "La fórmula estándar es:\nDonde la 'apotema' es la distancia del centro al lado.",
+        "formula": "A = \\frac{\\text{Perímetro} \\cdot \\text{Apotema}}{2}"
+      }
+    },
+    {
+      "id": "mate-geometria-tr-poligonos-012",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Área de Trapecio",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Calcula el área de un trapecio con Base mayor $B=10$, base menor $b=6$ y altura $h=4$.",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "32",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "64",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "16",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "24",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Promedio de bases por altura:",
+        "formula": "A = \\frac{10 + 6}{2} \\cdot 4 = \\frac{16}{2} \\cdot 4 = 8 \\cdot 4 = \\mathbf{32}"
+      }
+    }
+  ]
+}

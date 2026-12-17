@@ -1,0 +1,139 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "leng-literatura-generos-literarios",
+    "materia": "Lenguaje y Comunicación",
+    "bloque": "Literatura",
+    "tema": "Clasificación (Épico, Lírico, Dramático)",
+    "niveles": [
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": []
+  },
+  "secciones": [
+    {
+      "id": "los-3-generos-mayores-aristoteles",
+      "titulo": "Los 3 Géneros Mayores (Aristoteles)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Aristóteles fue el primero en clasificar las obras literarias. Esta división sigue vigente hoy en día."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "⚔️",
+              "descripcion": "Épico (Narrativo)",
+              "tono": "principal",
+              "ejemplo": "**Objetivo**\nContar hechos o hazañas.\n(Novelas, Cuentos)"
+            },
+            {
+              "titulo": "💖",
+              "descripcion": "Lírico (Poético)",
+              "tono": "alerta",
+              "ejemplo": "**Subjetivo**\nExpresar sentimientos.\n(Poemas, Canciones)"
+            },
+            {
+              "titulo": "🎭",
+              "descripcion": "Dramático (Teatro)",
+              "tono": "definicion",
+              "ejemplo": "**Acción**\nDiálogo para ser actuado.\n(Tragedias, Comedias)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "subgeneros-narrativos-contar",
+      "titulo": "Subgéneros Narrativos (Contar)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Dependiendo de su extensión y tema, la narrativa se divide en:"
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "📘 Novela",
+              "descripcion": "Narración extensa, compleja, con muchos personajes y tramas secundarias. (Don Quijote).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "📄 Cuento",
+              "descripcion": "Narración breve, pocos personajes y un final rápido. (El Gato Negro).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "🏛️ Epopeya",
+              "descripcion": "Relato antiguo de héroes y dioses fundadores de naciones. (La Ilíada).",
+              "tono": "principal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "subgeneros-dramaticos-actuar",
+      "titulo": "Subgéneros Dramáticos (Actuar)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "El teatro se clasifica según el destino de sus protagonistas. ¿Lloras o ríes?"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Tipo",
+            "Características"
+          ],
+          "filas": [
+            [
+              "Tragedia 😭",
+              "Personajes nobles luchan contra un **destino fatal**. El final siempre es funesto (muerte/destrucción). Ej: Edipo Rey."
+            ],
+            [
+              "Comedia 😂",
+              "Tono humorístico. Critica vicios sociales mediante la risa. Final feliz. Ej: Las nubes."
+            ],
+            [
+              "Drama 😐",
+              "Mezcla lo trágico y lo cómico. Es lo más parecido a la vida real. Ej: Fuenteovejuna."
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

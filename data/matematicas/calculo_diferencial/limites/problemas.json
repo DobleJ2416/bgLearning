@@ -1,0 +1,485 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "mate-calculo-dife-limites",
+  "preguntas": [
+    {
+      "id": "mate-calculo-dife-limites-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Concepto de Límite",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué describe realmente un Límite en matemáticas?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "La TENDENCIA: A qué altura se acerca la función, sin importar si llega a tocar el punto",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "El valor exacto de la función en ese punto (f(x))",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "El valor máximo que alcanza la gráfica",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Una asíntota vertical obligatoria",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "El límite estudia la **proximidad**. Nos interesa qué pasa 'cerquita' del punto (el camino), no necesariamente lo que pasa en el destino final."
+      }
+    },
+    {
+      "id": "mate-calculo-dife-limites-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Evaluación Directa",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Calcula el límite: $\\lim_{x \\to 2} (3x^2 - 5)$",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "7",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "1",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "6",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "0",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "No hay peligros (divisiones por cero). Sustitución directa:",
+        "formula": "3(\\mathbf{2})^2 - 5 = 3(4) - 5 = \\mathbf{7}"
+      }
+    },
+    {
+      "id": "mate-calculo-dife-limites-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Límite Indeterminado (0/0)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Calcula el límite: $\\lim_{x \\to 2} \\frac{x^2 - 4}{x - 2}$",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "4",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "0",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Indefinido",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "2",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Factorizamos la diferencia de cuadrados y cancelamos el problema $\\mathbf{(x-2)}$:",
+        "formula": "\\begin{aligned} \\lim_{x \\to 2} \\frac{\\mathbf{(x-2)}(x+2)}{\\mathbf{(x-2)}} &= \\mathbf{2} + 2 \\\\[0.5em] \\lim_{x \\to 2} (x+2) &= \\mathbf{4} \\end{aligned}"
+      }
+    },
+    {
+      "id": "mate-calculo-dife-limites-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Límite al Infinito (Grados Iguales)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Calcula el límite: $\\lim_{x \\to \\infty} \\frac{3x^2 + 1}{x^2 - 5}$",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "3",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "0",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Infinito",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "1",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Guerra de Grados: El exponente arriba ($x^2$) es igual al de abajo ($x^2$). Es un **Empate**.\nEl resultado es la división de sus coeficientes:",
+        "formula": "\\frac{\\mathbf{3}}{1} = \\mathbf{3}"
+      }
+    },
+    {
+      "id": "mate-calculo-dife-limites-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Límite al Infinito (Gana Abajo)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál es el límite cuando $x \\to \\infty$ de $f(x) = \\frac{x + 1}{x^2}$?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "0",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "1",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Infinito",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Indefinido",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Guerra de Grados: El grado de abajo ($x^2$) es mayor que el de arriba ($x^1$).\n**Gana Abajo:** Dividir entre un número gigante hace que el resultado tienda a $\\mathbf{0}$."
+      }
+    },
+    {
+      "id": "mate-calculo-dife-limites-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Límites Laterales",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si $\\lim_{x \\to 3^-} f(x) = 5$ y $\\lim_{x \\to 3^+} f(x) = 8$, ¿cuánto vale el límite global en $x=3$?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "No existe",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "5",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "8",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "13",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Para que el límite exista, los dos caminos deben encontrarse.\nEl puente está roto. El límite **No Existe**.",
+        "formula": "\\text{Izq } (\\mathbf{5}) \\neq \\text{Der } (\\mathbf{8})"
+      }
+    },
+    {
+      "id": "mate-calculo-dife-limites-007",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Racionalización",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Calcula el límite: $\\lim_{x \\to 0} \\frac{\\sqrt{x+1} - 1}{x}$",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "1/2",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "0",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "1",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Indefinido",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Al multiplicar por el conjugado $\\frac{\\sqrt{x+1}+1}{\\sqrt{x+1}+1}$, el problema $x$ se cancela y queda:",
+        "formula": "\\lim_{x \\to 0} \\frac{1}{\\sqrt{x+1}+1} = \\frac{1}{\\sqrt{1}+1} = \\mathbf{\\frac{1}{2}}"
+      }
+    },
+    {
+      "id": "mate-calculo-dife-limites-008",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Continuidad",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué condiciones se requieren para que $f(x)$ sea continua en $x=c$?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "1. f(c) existe. 2. El límite existe. 3. Límite = f(c)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "f(c) existe y el límite es infinito",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "La función es derivable en todo punto",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Que no tenga números negativos",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Es la 'Trinidad de la Continuidad':\n1. El punto existe (está pintado).\n2. El camino llega ahí (límite).\n3. **Punto = Límite** (no hay salto)."
+      }
+    },
+    {
+      "id": "mate-calculo-dife-limites-009",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Límite Trigonométrico Especial",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Calcula el límite: $\\lim_{x \\to 0} \\frac{\\sin(5x)}{x}$",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "5",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "1",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "0",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Indefinido",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Usamos la propiedad reina de trigonometría: $\\lim_{x \\to 0} \\frac{\\sin(\\mathbf{k}x)}{x} = \\mathbf{k}$.\nAquí $\\mathbf{k=5}$, por lo tanto el límite es $\\mathbf{5}$."
+      }
+    },
+    {
+      "id": "mate-calculo-dife-limites-010",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Límite Valor Absoluto",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Calcula $\\lim_{x \\to 0} \\frac{|x|}{x}$",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "No existe",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "1",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "-1",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "0",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Analiza los laterales:\nSon distintos, por lo tanto **No Existe**.",
+        "pasos": [
+          "Derecha ($x>0$): $x/x = \\mathbf{1}$",
+          "Izquierda ($x<0$): $-x/x = \\mathbf{-1}$"
+        ]
+      }
+    }
+  ]
+}

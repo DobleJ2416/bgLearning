@@ -1,0 +1,211 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "cien-quimica-estequiometria",
+    "materia": "Ciencias Experimentales",
+    "bloque": "Química",
+    "tema": "Cálculos Químicos y El Mol",
+    "niveles": [
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": []
+  },
+  "secciones": [
+    {
+      "id": "que-es-un-mol",
+      "titulo": "¿Qué es un Mol?",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Es la unidad de cantidad en química. 1 Mol siempre son $6.022 \\times 10^{23}$ partículas (Número de Avogadro)."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Cantidad",
+              "descripcion": "Tienes el MISMO número de objetos ($6.022 \\times 10^{23}$).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Masa",
+              "descripcion": "El Mol de pelotas pesa muchísimo más.",
+              "tono": "principal"
+            }
+          ],
+          "titulo": "Comparación Visual"
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "Imagina que tienes 1 Mol de pelotas de tenis y 1 Mol de canicas.\nEn química es igual: 1 Mol de Oro (pesado) vs 1 Mol de Helio (ligero)."
+        }
+      ]
+    },
+    {
+      "id": "masa-molar-mm",
+      "titulo": "Masa Molar (MM)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Es lo que pesa 1 Mol de cualquier sustancia en gramos. Se calcula sumando la Tabla Periódica."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "H",
+              "descripcion": "$1 \\text{ g} \\times 2 = 2$.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "S",
+              "descripcion": "$32 \\text{ g} \\times 1 = 32$.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "O",
+              "descripcion": "$16 \\text{ g} \\times 4 = 64$.",
+              "tono": "principal"
+            }
+          ],
+          "titulo": "Ejemplo: Ácido Sulfúrico ($H_2SO_4$)"
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "$\\text{Total} = 2 + 32 + 64 = 98 \\text{ g/mol}$\nSi pesas 98g de ácido, tienes exactamente 1 Mol."
+        }
+      ]
+    },
+    {
+      "id": "la-ecuacion-quimica-coeficientes",
+      "titulo": "La Ecuación Química (Coeficientes)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Los números grandes a la izquierda (Coeficientes) nos dicen la proporción de MOLES."
+        },
+        {
+          "tipo": "formula",
+          "latex": "1N_2 + 3H_2 \\to 2NH_3",
+          "tono": "principal"
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "titulo": "Lectura correcta",
+          "texto": "\"**1 Mol** de Nitrógeno reacciona con **3 Moles** de Hidrógeno para producir **2 Moles** de Amoniaco\".\nNo se lee en gramos, se lee en moles."
+        }
+      ]
+    },
+    {
+      "id": "ley-de-lavoisier-balanceo",
+      "titulo": "Ley de Lavoisier (Balanceo)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Lo que entra debe salir. Debemos ajustar los coeficientes para tener los mismos átomos a ambos lados."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Izq",
+              "descripcion": "4H, 2O.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Der",
+              "descripcion": "4H, 2O.",
+              "tono": "principal"
+            }
+          ],
+          "titulo": "Reacción: $H_2 + O_2 \\to H_2O$ (Mal)"
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "Entran 2 'O' pero sale 1 'O'. ¡Imposible!\n**Balanceada:** $2H_2 + O_2 \\to 2H_2O$\n¡Ahora sí cumple la ley!"
+        }
+      ]
+    },
+    {
+      "id": "reactivo-limitante",
+      "titulo": "Reactivo Limitante",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "El ingrediente que se acaba primero y detiene la reacción."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Limitante",
+              "descripcion": "$O_2$ (Se acaba).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Exceso",
+              "descripcion": "$H_2$ (Sobran 8 moles).",
+              "tono": "principal"
+            }
+          ],
+          "titulo": "Ejemplo Químico"
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "Receta: $2H_2 + 1O_2 \\to 2H_2O$.\nTienes: **10 moles de** $H_2$ y **1 mol de** $O_2$.\nAunque tengas muchísimo Hidrógeno, solo tienes Oxígeno para 1 reacción."
+        }
+      ]
+    }
+  ]
+}

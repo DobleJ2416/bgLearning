@@ -1,0 +1,186 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "cien-biologia-metabolismo",
+    "materia": "Ciencias Experimentales",
+    "bloque": "Biología",
+    "tema": "Fotosíntesis y Respiración",
+    "niveles": [
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": []
+  },
+  "secciones": [
+    {
+      "id": "tipos-de-metabolismo",
+      "titulo": "Tipos de Metabolismo",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Todas las reacciones químicas de la célula se dividen en dos bandos: Construir o Destruir."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Característica",
+            "🏗️ Anabolismo",
+            "💥 Catabolismo"
+          ],
+          "filas": [
+            [
+              "Acción",
+              "Construir moléculas complejas (De simple a complejo)",
+              "Romper moléculas complejas (De complejo a simple)"
+            ],
+            [
+              "Energía",
+              "Consume Energía (Endergónica)",
+              "Libera Energía (Exergónica)"
+            ],
+            [
+              "Ejemplo",
+              "Fotosíntesis, Síntesis de proteínas",
+              "Respiración Celular, Digestión"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "atp-y-enzimas",
+      "titulo": "ATP y Enzimas",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Los protagonistas invisibles."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "ATP (Adenosín Trifosfato)",
+              "descripcion": "Es la 'moneda' de energía. Tiene 3 fosfatos. Cuando se rompe el tercer enlace, libera mucha energía y se convierte en ADP.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Enzimas",
+              "descripcion": "Son proteínas catalizadoras (aceleran reacciones). Funcionan con el modelo **Llave-Cerradura**: son específicas para un solo sustrato.",
+              "tono": "principal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fotosintesis-plantas",
+      "titulo": "Fotosíntesis (Plantas)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Convertir luz en azúcar. Ocurre en el **Cloroplasto**."
+        },
+        {
+          "tipo": "formula",
+          "latex": "6CO_2 + 6H_2O + \\text{Luz} \\to C_6H_{12}O_6 + 6O_2",
+          "tono": "principal"
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "1. Fase Luminosa (Tilacoides)\nRompe el agua ($H_2O$), libera Oxígeno ($O_2$) al ambiente y genera energía química.\n\n2. Fase Oscura / Ciclo de Calvin (Estroma)\nNo necesita luz directa. Usa la energía de la fase anterior para atrapar $CO_2$ y fabricar Glucosa."
+        }
+      ]
+    },
+    {
+      "id": "respiracion-aerobia-con-oxigeno",
+      "titulo": "Respiración Aerobia (Con Oxígeno)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Quemar azúcar para sacar MUCHA energía (ATP). Ocurre en la **Mitocondria**."
+        },
+        {
+          "tipo": "formula",
+          "latex": "C_6H_{12}O_6 + 6O_2 \\to 6CO_2 + 6H_2O + 38 ATP",
+          "tono": "principal"
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "1. Glucólisis (Citoplasma)\nRompe la glucosa a la mitad (Piruvato). Genera solo 2 ATP. No necesita oxígeno.\n\n2. Ciclo de Krebs (Matriz)\nArranca electrones y libera todo el carbono como $CO_2$. Genera 2 ATP.\n\n3. Cadena Respiratoria (Crestas)\nUsa $O_2$ para recibir los electrones y generar la gran mayoría de la energía (34 ATP)."
+        }
+      ]
+    },
+    {
+      "id": "fermentacion-anaerobia",
+      "titulo": "Fermentación (Anaerobia)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Cuando NO hay oxígeno, la célula busca rutas de emergencia. Poca energía (2 ATP)."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Fermentación Alcohólica",
+              "descripcion": "Rompe el azúcar en **Etanol +** $CO_2$. La usan las levaduras para hacer pan y cerveza.",
+              "tono": "alerta"
+            },
+            {
+              "titulo": "Fermentación Láctica",
+              "descripcion": "Rompe el azúcar en **Ácido Láctico**. La usan bacterias (yogurt) y tus músculos cuando corres mucho y te cansas.",
+              "tono": "alerta"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

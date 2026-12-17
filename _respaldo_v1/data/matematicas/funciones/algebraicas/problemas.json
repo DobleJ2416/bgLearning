@@ -1,0 +1,114 @@
+[
+  {
+    "id": "alg-01",
+    "nivel": "básico",
+    "tema": "Grado del Polinomio",
+    "pregunta": "¿Cuál es el grado de la función $f(x) = 3x^5 - 2x^2 + 7x - 1$?",
+    "opciones": [
+      "5",
+      "3",
+      "1",
+      "7"
+    ],
+    "correcta": 0,
+    "explicacion": "El grado es simplemente el <b>exponente más alto</b> que veas en la ecuación. Aquí el jefe es el 5: $$ f(x) = 3x^{\\mathbf{\\textcolor{#E67E22}{5}}} - ... $$"
+  },
+  {
+    "id": "alg-02",
+    "nivel": "intermedio",
+    "tema": "Ceros (Raíces)",
+    "pregunta": "¿Cuáles son las raíces de $f(x) = (x - 3)(x + 2)$?",
+    "opciones": [
+      "3 y -2",
+      "-3 y 2",
+      "3 y 2",
+      "-3 y -2"
+    ],
+    "correcta": 0,
+    "explicacion": "Para que la multiplicación dé cero, cambiamos el signo de los paréntesis: $$ (x \\mathbf{\\textcolor{#E74C3C}{-3}}) \\to x = \\mathbf{\\textcolor{#2ECC71}{3}} \\\\ (x \\mathbf{\\textcolor{#4A90E2}{+2}}) \\to x = \\mathbf{\\textcolor{#2ECC71}{-2}} $$"
+  },
+  {
+    "id": "alg-03",
+    "nivel": "básico",
+    "tema": "Definición Racional",
+    "pregunta": "¿Qué es una función racional?",
+    "opciones": [
+      "El cociente (división) de dos polinomios",
+      "Una función con raíces cuadradas",
+      "Una línea recta",
+      "Una función trigonométrica"
+    ],
+    "correcta": 0,
+    "explicacion": "Racional viene de 'razón' (división). Es una fracción de polinomios: $$ f(x) = \\frac{\\mathbf{\\textcolor{#4A90E2}{P(x)}}}{\\mathbf{\\textcolor{#E74C3C}{Q(x)}}} $$"
+  },
+  {
+    "id": "alg-04",
+    "nivel": "intermedio",
+    "tema": "Asíntota Vertical",
+    "pregunta": "Encuentra la asíntota vertical de $f(x) = \\frac{1}{x - 5}$.",
+    "opciones": [
+      "$x = 5$",
+      "$x = -5$",
+      "$y = 0$",
+      "$y = 5$"
+    ],
+    "correcta": 0,
+    "explicacion": "Igualamos el denominador (Rojo) a cero porque es el valor prohibido: $$ x - 5 = \\mathbf{\\textcolor{#E67E22}{0}} \\to x = \\mathbf{\\textcolor{#2ECC71}{5}} $$"
+  },
+  {
+    "id": "alg-05",
+    "nivel": "avanzado",
+    "tema": "Asíntota Horizontal (Grados Iguales)",
+    "pregunta": "¿Cuál es la asíntota horizontal de $f(x) = \\frac{4x^2 + 1}{2x^2 - 3}$?",
+    "opciones": [
+      "$y = 2$",
+      "$y = 4$",
+      "$y = 0$",
+      "No tiene"
+    ],
+    "correcta": 0,
+    "explicacion": "Guerra de Grados: Arriba $x^2$ vs Abajo $x^2$. ¡Es un <b>Empate</b>! Dividimos los coeficientes principales: $$ y = \\frac{\\mathbf{\\textcolor{#4A90E2}{4}}}{\\mathbf{\\textcolor{#E74C3C}{2}}} = \\mathbf{\\textcolor{#2ECC71}{2}} $$"
+  },
+  {
+    "id": "alg-06",
+    "nivel": "avanzado",
+    "tema": "Asíntota Horizontal (Grado Menor)",
+    "pregunta": "¿Cuál es la asíntota horizontal de $f(x) = \\frac{x + 1}{x^2 - 4}$?",
+    "opciones": [
+      "$y = 0$",
+      "$y = 1$",
+      "$x = 2$",
+      "No tiene"
+    ],
+    "correcta": 0,
+    "explicacion": "El grado de arriba ($1$) es <b>MENOR</b> que el de abajo ($2$). Cuando gana el de abajo, la asíntota colapsa al piso: $$ n < m \\to \\mathbf{\\textcolor{#2ECC71}{y = 0}} $$"
+  },
+  {
+    "id": "alg-07",
+    "nivel": "intermedio",
+    "tema": "Comportamiento Extremo",
+    "pregunta": "En un polinomio de grado par (como $x^2$ o $x^4$) con coeficiente positivo, ¿hacia dónde apuntan los extremos de la gráfica?",
+    "opciones": [
+      "Ambos hacia arriba",
+      "Ambos hacia abajo",
+      "Uno arriba y otro abajo",
+      "Hacia el centro"
+    ],
+    "correcta": 0,
+    "explicacion": "Al ser Par y Positivo, es como una cara feliz o brazos levantados: $$ \\nwarrow \\dots \\nearrow \\quad \\text{(Ambos hacia } +\\infty) $$"
+  },
+  {
+    "id": "alg-08",
+    "nivel": "avanzado",
+    "tema": "Multiplicidad de Raíces",
+    "pregunta": "Si $f(x) = (x - 2)^2$, ¿qué hace la gráfica en $x = 2$?",
+    "opciones": [
+      "Toca el eje X y rebota (como parábola)",
+      "Cruza el eje X",
+      "Tiene una asíntota",
+      "Se rompe"
+    ],
+    "correcta": 0,
+    "explicacion": "Cuando la raíz tiene multiplicidad <b>PAR</b> (potencia $\\mathbf{\\textcolor{#E67E22}{2}}, 4...$), la gráfica no atraviesa el suelo, solo lo toca y 'rebota'."
+  }
+]

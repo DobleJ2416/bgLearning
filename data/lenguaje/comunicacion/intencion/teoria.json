@@ -1,0 +1,150 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "leng-comunicacion-intencion",
+    "materia": "Lenguaje y Comunicación",
+    "bloque": "Comunicación",
+    "tema": "Intención Comunicativa",
+    "niveles": [
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": []
+  },
+  "secciones": [
+    {
+      "id": "que-es-la-intencion-comunicativa",
+      "titulo": "¿Qué es la Intención Comunicativa?",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Es el propósito, la meta o la finalidad que persigue el emisor al emitir un mensaje. Responde a la pregunta: ¿PARA QUÉ digo esto?"
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "No es lo mismo decir \"Tengo hambre\" para informar, que decirlo para que alguien te compre comida. La frase es la misma, pero la **intención** cambia según el contexto.\n🌟 La Regla de Oro\nLa intención es la causa; el lenguaje es el efecto.\nLa intención determina qué **función del lenguaje** usaremos y qué **tipo de texto** escribiremos."
+        }
+      ]
+    },
+    {
+      "id": "clasificacion-de-intenciones",
+      "titulo": "Clasificación de Intenciones",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Las 3 intenciones principales que mueven al mundo."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Intención Informativa",
+              "descripcion": "Busca transmitir datos objetivos y hechos.\nEj: 📰 Noticias 📚 Libros de texto",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Intención Persuasiva",
+              "descripcion": "Busca convencer, manipular o cambiar la conducta del otro.\nEj: 🛍️ Publicidad 🗳️ Discursos políticos",
+              "tono": "alerta"
+            },
+            {
+              "titulo": "Intención Estética",
+              "descripcion": "Busca crear belleza, emocionar o entretener.\nEj: 📖 Novelas 🎬 Películas",
+              "tono": "definicion"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "intencion-de-advertencia-prescriptiva",
+      "titulo": "Intención de Advertencia (Prescriptiva)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Una categoría especial para cuando el objetivo es guiar acciones o prevenir peligros."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Tipo",
+            "Características"
+          ],
+          "filas": [
+            [
+              "Advertencia",
+              "Avisar de un riesgo inminente. Ej: \"¡Cuidado con el perro!\" o Señales de tráfico."
+            ],
+            [
+              "Prescriptiva",
+              "Dar instrucciones paso a paso. Ej: Recetas de cocina, Manuales de usuario, Reglamentos."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "explicita-vs-implicita",
+      "titulo": "Explícita vs. Implícita",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "A veces decimos lo que pensamos, y a veces decimos lo contrario (Ironía)."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Intención Explícita",
+              "descripcion": "El mensaje es claro y directo. No hay que leer entre líneas.\n\"Cierra la ventana.\"",
+              "tono": "exito"
+            },
+            {
+              "titulo": "Intención Implícita",
+              "descripcion": "El mensaje verdadero está oculto. Requiere interpretación (contexto).\n\"Uy, qué calor hace aquí con la ventana abierta...\" (Intención real: Cierra la ventana).\nAquí entra el sarcasmo y el doble sentido.",
+              "tono": "principal"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,288 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "cien-quimica-nomenclatura",
+    "materia": "Ciencias Experimentales",
+    "bloque": "Química",
+    "tema": "Reglas para nombrar compuestos",
+    "niveles": [
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": []
+  },
+  "secciones": [
+    {
+      "id": "numeros-de-oxidacion",
+      "titulo": "Números de Oxidación",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Es la carga eléctrica que usa un átomo al formar un compuesto. La suma total de cargas siempre debe ser **CERO**."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Oxígeno",
+              "descripcion": "• Siempre vale **-2** (excepto en peróxidos).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Hidrógeno",
+              "descripcion": "• Vale **+1** (con No Metales) o **-1** (con Metales).",
+              "tono": "definicion"
+            },
+            {
+              "titulo": "Elementos Libres",
+              "descripcion": "• Valen **0** ($O_2, Fe, N_2$).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Grupos IA y IIA",
+              "descripcion": "• Valen +1 y +2 respectivamente.\n• Ejemplo $H_2SO_4$: Como O es -8 y H es +2, el Azufre (S) debe ser **+6**.",
+              "tono": "definicion"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "los-3-sistemas-de-nombres",
+      "titulo": "Los 3 Sistemas de Nombres",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Hay tres 'idiomas' para nombrar. En el examen suelen mezclarlos."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Stock (El más usado)",
+              "descripcion": "• Usa números romanos entre paréntesis para la valencia.\n• $\\to$ *Óxido de Hierro (III)*.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Tradicional (El difícil)",
+              "descripcion": "• Usa prefijos y sufijos según la valencia (Hipo-oso, -oso, -ico, Per-ico).\n• $\\to$ *Óxido Férrico*.",
+              "tono": "definicion"
+            },
+            {
+              "titulo": "IUPAC/Sistemática",
+              "descripcion": "• Cuenta átomos (Mono, Di, Tri).\n• $\\to$ *Trióxido de dihierro*.",
+              "tono": "principal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tabla-de-sufijos-tradicional",
+      "titulo": "Tabla de Sufijos (Tradicional)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Para el sistema tradicional, depende de **cuántas valencias** tiene el elemento."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Valencias",
+            "Prefijo - Sufijo",
+            "Ejemplo (Cloro)"
+          ],
+          "filas": [
+            [
+              "Mínima",
+              "Hipo ... oso",
+              "Ácido Hipocloroso (+1)"
+            ],
+            [
+              "Menor",
+              "... oso",
+              "Ácido Cloroso (+3)"
+            ],
+            [
+              "Mayor",
+              "... ico",
+              "Ácido Clórico (+5)"
+            ],
+            [
+              "Máxima",
+              "Per ... ico",
+              "Ácido Perclórico (+7)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oxidos-oxigeno-alguien",
+      "titulo": "Óxidos (Oxígeno + Alguien)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Son compuestos binarios donde el Oxígeno (-2) es el protagonista."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Óxidos Básicos (Metal + O)",
+              "descripcion": "Al mojarse forman bases.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Óxidos Ácidos o Anhídridos (No Metal + O)",
+              "descripcion": "Al mojarse forman ácidos (Lluvia ácida).",
+              "tono": "principal"
+            }
+          ]
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "Ej: $Na_2O$ (Óxido de Sodio).\nEj: $SO_3$ (Anhídrido Sulfúrico)."
+        }
+      ]
+    },
+    {
+      "id": "hidroxidos-o-bases-el-grupo-oh",
+      "titulo": "Hidróxidos o Bases (El grupo OH)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Fáciles de identificar: Siempre tienen un Metal unido a un **(OH)**."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "**Metal +** $(OH)^{-1}$\nSe nombran como 'Hidróxido de [Metal]'.\nSon jabonosos y azules en papel tornasol.\nEj: $NaOH$ (Sosa Cáustica), $Mg(OH)_2$ (Leche de Magnesia)."
+        }
+      ]
+    },
+    {
+      "id": "acidos-empiezan-con-h",
+      "titulo": "Ácidos (Empiezan con H)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "El Hidrógeno (+1) está al principio. Son agrios y rojos en papel tornasol."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Hidrácidos (H + No Metal)",
+              "descripcion": "• Sin oxígeno. Terminan en **-hídrico**.\n• Ej: $HCl$ (Ácido Clorhídrico).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Oxiácidos (H + No Metal + O)",
+              "descripcion": "• Con oxígeno.\n• Ej: $H_2SO_4$ (Ácido Sulfúrico).",
+              "tono": "definicion"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sales-metal-no-metal",
+      "titulo": "Sales (Metal + No Metal)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "El resultado de una pelea entre un Ácido y una Base (Neutralización)."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Oso $\\to$ **ito** (Pico de Pato).",
+              "descripcion": "",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Ico $\\to$ **ato** (Plato rico).",
+              "descripcion": "",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Hídrico $\\to$ **uro**.",
+              "descripcion": "",
+              "tono": "principal"
+            }
+          ],
+          "titulo": "Cambio de Sufijos"
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "Cuando el ácido se vuelve sal, cambia su apellido:\nEj: Ácido Sulfúr**ico** $\\to$ Sulf**ato** de Sodio."
+        }
+      ]
+    }
+  ]
+}

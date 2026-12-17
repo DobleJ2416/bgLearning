@@ -1,0 +1,81 @@
+{
+  "meta": {
+    "uuid": "alg-productos-001",
+    "bloque": "Álgebra",
+    "tema": "Productos Notables",
+    "video_info": {
+      "url": "https://youtu.be/G-ym95yl3Es",
+      "id_youtube": "G-ym95yl3Es",
+      "duracion": "10 min"
+    },
+    "tags": ["binomio", "cuadrado", "conjugados", "cubo"]
+  },
+  "contenido": [
+    {
+      "id": "prod-01",
+      "orden": 1,
+      "tipo_visual": "html_custom",
+      "titulo": "1. ¿Qué son?",
+      "texto": "Son multiplicaciones tan famosas que los matemáticos crearon fórmulas directas (atajos) para no hacerlas paso a paso.",
+      "niveles": ["secundaria", "prepa", "uni"],
+      "contenido_html": "<div class='example-card is-theory' style='padding:0;'><div class='hero-math-box' style='margin:0; border:none; border-bottom:1px solid var(--border-color); border-radius:16px 16px 0 0;'><div class='hero-formula'>$$ (a+b)^2 \\neq a^2 + b^2 $$</div><div style='font-size:0.9rem; opacity:0.7; color:var(--wrong); font-weight:bold;'>¡Error Clásico!</div></div><div style='padding:20px;'><div class='custom-grid-row'><div class='box-result' style='border-color:var(--text-light); background:rgba(0,0,0,0.03); opacity:0.7;'><div style='font-weight:bold; margin-bottom:5px;'>Paso a Paso</div><div style='font-size:0.85rem;'>Lento y propenso a errores de signo.</div></div><div class='box-result' style='border-color:var(--primary); background:rgba(74, 144, 226, 0.1);'><div style='font-weight:bold; color:var(--primary); margin-bottom:5px;'>Producto Notable</div><div style='font-size:0.85rem;'>Rápido, directo y seguro.</div></div></div></div></div>",
+      "puntos_clave": [
+        "Ahorras tiempo en exámenes.",
+        "Evitas errores de signo al multiplicar término a término.",
+        "Son la base para aprender a factorizar."
+      ]
+    },
+    {
+      "id": "prod-02",
+      "orden": 2,
+      "tipo_visual": "html_custom",
+      "titulo": "2. Binomio al Cuadrado (El Rey 👑)",
+      "texto": "La regla de oro: El cuadrado del primero, más el DOBLE del primero por el segundo, más el cuadrado del segundo.",
+      "niveles": ["secundaria", "prepa", "uni"],
+      "contenido_html": "<div class='example-card is-definition' style='padding:20px;'><div class='custom-grid-row'><div class='box-result' style='border-color:var(--primary); background:rgba(74, 144, 226, 0.05);'><div style='font-weight:900; color:var(--primary); margin-bottom:5px;'>SUMA (+)</div><div style='font-family:monospace; font-size:1.1rem;'>$$ (a+b)^2 = $$</div><div style='font-family:monospace; font-weight:bold; margin-top:5px;'>$$ a^2 + \\textcolor{#E74C3C}{2ab} + b^2 $$</div></div><div class='box-result' style='border-color:var(--accent); background:rgba(255, 209, 102, 0.05);'><div style='font-weight:900; color:var(--accent); margin-bottom:5px;'>RESTA (-)</div><div style='font-family:monospace; font-size:1.1rem;'>$$ (a-b)^2 = $$</div><div style='font-family:monospace; font-weight:bold; margin-top:5px;'>$$ a^2 \\textcolor{#E74C3C}{- 2ab} + b^2 $$</div></div></div><div style='margin-top:15px; text-align:center; font-size:0.9rem; color:var(--wrong); font-weight:bold;'>¡Nunca olvides el término rojo (\\( 2ab \\))!</div></div>",
+      "puntos_clave": [
+        "Ejemplo: \\( (x+3)^2 = x^2 + 6x + 9 \\) (porque \\( 2(x)(3) = 6x \\)).",
+        "El signo del medio (\\( \\pm \\)) depende del binomio original."
+      ]
+    },
+    {
+      "id": "prod-03",
+      "orden": 3,
+      "tipo_visual": "html_custom",
+      "titulo": "3. Binomios Conjugados (Gemelos)",
+      "texto": "Son idénticos pero uno suma y el otro resta. Al multiplicarse, el término de en medio se cancela. Es el más fácil.",
+      "niveles": ["secundaria", "prepa"],
+      "contenido_html": "<div class='example-card is-engineering' style='padding:20px; text-align:center;'><div style='font-size:1.2rem; margin-bottom:15px;'>$$ (\\textcolor{#4A90E2}{a} + \\textcolor{#F39C12}{b})(\\textcolor{#4A90E2}{a} - \\textcolor{#F39C12}{b}) $$</div><div style='display:flex; align-items:center; justify-content:center; gap:10px; font-size:1.5rem;'><span style='color:var(--text-light);'>=</span><span style='font-weight:bold; color:var(--primary);'>$$ a^2 $$</span><span style='font-weight:bold; color:var(--wrong);'>$$ - $$</span><span style='font-weight:bold; color:var(--accent);'>$$ b^2 $$</span></div><div style='margin-top:20px; padding-top:15px; border-top:1px dashed var(--border-color);'><span style='font-size:0.9rem;'>Ejemplo: $$ (x+5)(x-5) = \\mathbf{x^2 - 25} $$</span></div></div>",
+      "puntos_clave": [
+        "El resultado SIEMPRE es una resta (Diferencia de Cuadrados).",
+        "No hay término medio (ni \\( x \\) ni \\( ab \\))."
+      ]
+    },
+    {
+      "id": "prod-04",
+      "orden": 4,
+      "tipo_visual": "html_custom",
+      "titulo": "4. Término Común (Stevin)",
+      "texto": "Cuando tienen una letra igual (\\( x \\)) y números distintos (\\( a, b \\)). Suma los números para el medio, multiplícalos para el final.",
+      "niveles": ["secundaria", "prepa"],
+      "contenido_html": "<div class='example-card is-theory' style='padding:20px;'><div style='text-align:center; margin-bottom:15px; font-weight:bold;'>$$ (x + \\textcolor{#F39C12}{3})(x + \\textcolor{#4A90E2}{2}) $$</div><div style='display:flex; flex-direction:column; gap:10px;'><div style='display:flex; align-items:center; gap:10px; padding:10px; background:rgba(74, 144, 226, 0.05); border-radius:8px;'><div style='font-weight:bold; color:var(--primary); width:80px;'>Suma</div><div style='font-family:monospace;'>$$ 3 + 2 = \\mathbf{5} $$</div><div style='font-size:0.8rem; margin-left:auto;'>(Término Medio)</div></div><div style='display:flex; align-items:center; gap:10px; padding:10px; background:rgba(231, 76, 60, 0.05); border-radius:8px;'><div style='font-weight:bold; color:var(--wrong); width:80px;'>Multiplica</div><div style='font-family:monospace;'>$$ 3 \\cdot 2 = \\mathbf{6} $$</div><div style='font-size:0.8rem; margin-left:auto;'>(Término Final)</div></div></div><div style='margin-top:15px; text-align:center; font-weight:bold; font-size:1.2rem; color:var(--success);'>$$ x^2 + 5x + 6 $$</div></div>",
+      "puntos_clave": [
+        "OJO con los signos negativos: Suma algebraicamente (\\( -3+2 = -1 \\)).",
+        "Es el proceso inverso de factorizar trinomios \\( x^2+bx+c \\)."
+      ]
+    },
+    {
+      "id": "prod-05",
+      "orden": 5,
+      "tipo_visual": "html_custom",
+      "titulo": "5. Binomio al Cubo (El Grande)",
+      "texto": "Es elevar a la 3. Los coeficientes siempre son 1, 3, 3, 1. Si es resta, los signos se alternan.",
+      "niveles": ["prepa", "uni"],
+      "contenido_html": "<div class='example-card is-engineering' style='padding:15px;'><div class='modern-table-wrapper'><table class='modern-table'><thead><tr><th>Tipo</th><th>Fórmula Desglosada</th></tr></thead><tbody><tr><td><strong style='color:var(--primary);'>Suma (+)</strong></td><td>$$ a^3 + \\mathbf{3}a^2b + \\mathbf{3}ab^2 + b^3 $$</td></tr><tr><td><strong style='color:var(--wrong);'>Resta (-)</strong></td><td>$$ a^3 \\mathbf{- 3}a^2b \\mathbf{+ 3}ab^2 \\mathbf{-} b^3 $$</td></tr></tbody></table></div><div style='margin-top:15px; font-size:0.85rem; text-align:center;'>Nota cómo 'a' baja (\\( a^3, a^2, a^1 \\)) y 'b' sube (\\( b^1, b^2, b^3 \\)).</div></div>",
+      "puntos_clave": [
+        "Recuerda multiplicar los coeficientes: \\( 3(x^2)(2) = 6x^2 \\).",
+        "El signo negativo se alterna: +, -, +, -."
+      ]
+    }
+  ]
+}

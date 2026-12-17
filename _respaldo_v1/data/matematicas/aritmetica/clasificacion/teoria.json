@@ -1,0 +1,118 @@
+{
+  "meta": {
+    "uuid": "arit-clasificacion-001",
+    "bloque": "Aritmética",
+    "tema": "Clasificación de Números",
+    "video_info": {
+      "url": "https://youtu.be/y2VNh9_352k?si=TrOwqtFXezb_Bt53",
+      "id_youtube": "y2VNh9_352k",
+      "duracion": "6 min"
+    },
+    "tags": ["conjuntos", "naturales", "reales", "primos"]
+  },
+  "contenido": [
+    {
+      "id": "class-01",
+      "orden": 1,
+      "tipo_visual": "html_custom",
+      "titulo": "1. El Universo de los Números",
+      "texto": "Imagina los números como muñecas rusas (Matrioshkas). Unos conjuntos caben dentro de otros más grandes de forma perfecta.",
+      "niveles": ["secundaria", "prepa", "uni"],
+      "contenido_html": "<div class='example-card is-theory' style='padding:0;'><div class='hero-math-box' style='margin:0; border:none; border-bottom:1px solid var(--border-color); border-radius:16px 16px 0 0;'><div style='font-size:3rem; margin-bottom:10px;'>🏺</div><div style='font-size:1.2rem; font-weight:bold; color:var(--primary);'>Jerarquía Perfecta</div></div><div style='padding:25px;'><div style='display:flex; flex-direction:column; align-items:center; gap:8px;'><div style='width:100%; padding:12px; border:2px solid var(--primary); border-radius:12px; text-align:center; font-weight:bold; background:rgba(74, 144, 226, 0.05);'>Reales ($$ \\mathbb{R} $$)<div style='width:90%; margin:8px auto; padding:10px; border:2px solid var(--accent); border-radius:8px; background:rgba(255, 209, 102, 0.1);'>Racionales ($$ \\mathbb{Q} $$)<div style='width:90%; margin:8px auto; padding:8px; border:2px solid var(--success); border-radius:6px; background:rgba(46, 204, 113, 0.1);'>Enteros ($$ \\mathbb{Z} $$)</div></div></div></div></div></div>",
+      "puntos_clave": [
+        "Los números se agrupan en conjuntos (cajas dentro de cajas).",
+        "El conjunto de los Reales incluye casi todos los que usas a diario."
+      ]
+    },
+    {
+      "id": "class-02",
+      "orden": 2,
+      "tipo_visual": "html_custom",
+      "titulo": "2. Números Naturales (ℕ)",
+      "texto": "Son los números para contar cosas reales. Siempre positivos y sin decimales.",
+      "niveles": ["secundaria", "prepa", "uni"],
+      "contenido_html": "<div class='example-card is-definition' style='padding:20px;'><div style='text-align:center; margin-bottom:20px;'><span class='pill-tag pill-green' style='font-size:1em; padding:8px 15px;'>$$ \\mathbb{N} = \\{ 1, 2, 3, ... \\} $$</span></div><div class='concept-grid'><div class='concept-card-mini' style='border-color:var(--success);'><span class='concept-title' style='color:var(--success);'>🐑 Cardinal</span><div style='font-size:0.9rem;'>Indica Cantidad</div><small style='opacity:0.7;'>\"Tengo 5 ovejas\"</small></div><div class='concept-card-mini' style='border-color:var(--success);'><span class='concept-title' style='color:var(--success);'>🥇 Ordinal</span><div style='font-size:0.9rem;'>Indica Posición</div><small style='opacity:0.7;'>\"Llegué en 1º lugar\"</small></div></div></div>",
+      "puntos_clave": [
+        "No incluyen el cero (en la definición clásica escolar).",
+        "No incluyen negativos ni decimales."
+      ]
+    },
+    {
+      "id": "class-03",
+      "orden": 3,
+      "tipo_visual": "html_custom",
+      "titulo": "3. Números Enteros (ℤ)",
+      "texto": "Incluyen a los naturales, el cero y los negativos. Son saltos exactos en la recta, sin decimales.",
+      "niveles": ["secundaria", "prepa", "uni"],
+      "contenido_html": "<div class='example-card is-engineering' style='padding:15px;'><div style='text-align:center; margin-bottom:15px; font-family:monospace; font-size:1.1em; color:var(--primary); font-weight:bold;'>$$ \\{ ...-2, -1, 0, 1, 2... \\} $$</div><div class='modern-table-wrapper'><table class='modern-table'><thead><tr><th>Contexto</th><th>Ejemplo</th></tr></thead><tbody><tr><td><strong>❄️ Temperatura</strong></td><td><span class='pill-tag pill-blue'>-5°C (Bajo cero)</span></td></tr><tr><td><strong>📉 Finanzas</strong></td><td><span class='pill-tag pill-red'>-$500 (Deuda)</span></td></tr><tr><td><strong>⚓ Altitud</strong></td><td><span class='pill-tag pill-yellow'>0 m (Nivel mar)</span></td></tr></tbody></table></div></div>",
+      "puntos_clave": [
+        "La 'Z' viene del alemán 'Zahlen' (números).",
+        "Son como escalones: no puedes estar en el escalón 1.5."
+      ]
+    },
+    {
+      "id": "class-04",
+      "orden": 4,
+      "tipo_visual": "html_custom",
+      "titulo": "4. Números Racionales (ℚ)",
+      "texto": "Son fraccionarios. Todo número que puede escribirse como división de dos enteros (a/b).",
+      "niveles": ["secundaria", "prepa", "uni"],
+      "contenido_html": "<div class='example-card is-theory' style='padding:20px;'><div class='custom-grid-row'><div class='box-result' style='background:rgba(230, 126, 34, 0.1); border-color:var(--accent);'><div style='font-size:2rem; margin-bottom:5px;'>🍕</div><div style='font-weight:bold; color:var(--accent); margin-bottom:5px;'>Fracciones</div><div style='font-family:monospace;'>$$ \\frac{1}{2}, \\frac{-3}{4} $$</div></div><div class='box-result' style='background:rgba(52, 152, 219, 0.1); border-color:var(--primary);'><div style='font-size:2rem; margin-bottom:5px;'>🔢</div><div style='font-weight:bold; color:var(--primary); margin-bottom:5px;'>Decimales</div><div style='font-size:0.9em;'>0.5 (Exacto)<br>0.333... (Periódico)</div></div></div></div>",
+      "puntos_clave": [
+        "Incluye a los enteros (ej: 5 es igual a 5/1).",
+        "Sus decimales siempre tienen un fin o un patrón repetitivo."
+      ]
+    },
+    {
+      "id": "class-05",
+      "orden": 5,
+      "tipo_visual": "html_custom",
+      "titulo": "5. Números Irracionales (II)",
+      "texto": "Los 'Rebeldes'. Tienen decimales infinitos y caóticos que nunca se repiten. No se pueden hacer fracción.",
+      "niveles": ["secundaria", "prepa", "uni"],
+      "contenido_html": "<div class='example-card is-theory' style='padding:20px; border-color:var(--wrong); background:rgba(231, 76, 60, 0.05);'><div style='display:flex; align-items:center; gap:15px; margin-bottom:15px;'><div style='font-size:2.5rem;'>⛔</div><div><div style='font-weight:900; color:var(--wrong); text-transform:uppercase;'>Sin Patrón</div><div style='font-size:0.9rem; opacity:0.8;'>Infinitos y no periódicos</div></div></div><div class='concept-grid'><div class='concept-card-mini'><span class='concept-title' style='color:var(--wrong); font-size:1.2rem;'>$$ \\pi $$</span><div style='font-family:monospace; font-size:0.85rem;'>3.14159...</div></div><div class='concept-card-mini'><span class='concept-title' style='color:var(--wrong); font-size:1.2rem;'>$$ \\sqrt{2} $$</span><div style='font-family:monospace; font-size:0.85rem;'>1.4142...</div></div><div class='concept-card-mini'><span class='concept-title' style='color:var(--wrong); font-size:1.2rem;'>$$ e $$</span><div style='font-family:monospace; font-size:0.85rem;'>2.7182...</div></div></div></div>",
+      "puntos_clave": [
+        "Pi ($$ \\pi $$) es el más famoso.",
+        "Casi todas las raíces no exactas ($$ \\sqrt{3}, \\sqrt{5} $$) son irracionales."
+      ]
+    },
+    {
+      "id": "class-06",
+      "orden": 6,
+      "tipo_visual": "html_custom",
+      "titulo": "6. Reales (ℝ) vs Complejos (ℂ)",
+      "texto": "La diferencia entre la recta numérica que conoces y el plano expandido.",
+      "niveles": ["prepa", "uni"],
+      "contenido_html": "<div class='example-card is-engineering' style='padding:0;'><div style='display:grid; grid-template-columns: 1fr 1fr;'><div style='padding:20px; text-align:center; border-right:1px solid var(--border-color);'><h4 style='color:var(--primary); margin:0 0 10px 0;'>⭐ Reales ($$ \\mathbb{R} $$)</h4><p style='font-size:0.85rem; margin-bottom:10px;'>Toda la recta numérica.</p><span class='pill-tag pill-blue'>Racionales + Irracionales</span></div><div style='padding:20px; text-align:center; background:rgba(0,0,0,0.02);'><h4 style='color:var(--text-light); margin:0 0 10px 0;'>🌌 Complejos ($$ \\mathbb{C} $$)</h4><p style='font-size:0.85rem; margin-bottom:10px;'>Plano expandido.</p><span class='pill-tag' style='background:var(--text); color:var(--surface);'>Reales + Imaginarios (i)</span></div></div></div>",
+      "puntos_clave": [
+        "Los complejos son necesarios para raíces negativas (ej: $$ \\sqrt{-1} $$)."
+      ]
+    },
+    {
+      "id": "class-07",
+      "orden": 7,
+      "tipo_visual": "html_custom",
+      "titulo": "7. Primos vs. Compuestos",
+      "texto": "Clasificación según sus divisores. Son los 'ladrillos' fundamentales de las matemáticas.",
+      "niveles": ["secundaria", "prepa", "uni"],
+      "contenido_html": "<div class='example-card is-theory' style='padding:20px;'><div class='custom-grid-row'><div class='box-result' style='border-color:var(--accent); background:rgba(155, 89, 182, 0.1);'><div style='color:#9B59B6; font-weight:900; font-size:1.1em; margin-bottom:5px; text-transform:uppercase;'>💎 Primos</div><div style='font-size:0.9em; margin-bottom:8px;'>Solo 2 divisores:<br>1 y él mismo.</div><div style='font-family:monospace; font-weight:bold; color:#8E44AD;'>2, 3, 5, 7, 11</div></div><div class='box-result' style='border-color:var(--success); background:rgba(46, 204, 113, 0.1);'><div style='color:var(--success); font-weight:900; font-size:1.1em; margin-bottom:5px; text-transform:uppercase;'>🧱 Compuestos</div><div style='font-size:0.9em; margin-bottom:8px;'>Más de 2 divisores.<br>(Se rompen)</div><div style='font-family:monospace; font-weight:bold; color:#27AE60;'>4, 6, 8, 9, 10</div></div></div></div>",
+      "puntos_clave": [
+        "El número 1 NO es primo ni compuesto (es unitario).",
+        "El 2 es el único primo que es par."
+      ]
+    },
+    {
+      "id": "class-08",
+      "orden": 8,
+      "tipo_visual": "html_custom",
+      "titulo": "8. ¡Cuidado! Impar NO es Primo",
+      "texto": "El error más común es confundir estas dos categorías. Analicemos el número 9.",
+      "niveles": ["secundaria", "prepa", "uni"],
+      "contenido_html": "<div class='example-card is-theory' style='padding:25px; text-align:center;'><div class='hero-formula' style='color:var(--accent); margin-bottom:20px;'>El Número 9</div><div class='custom-grid-row'><div class='box-result is-correct'><div style='font-weight:bold; text-transform:uppercase; font-size:0.9em;'>¿Es Impar?</div><div style='font-size:1.5em; margin:5px 0;'>✅</div><div style='font-size:0.85em;'>No tiene mitad exacta.</div></div><div class='box-result is-wrong'><div style='font-weight:bold; text-transform:uppercase; font-size:0.9em;'>¿Es Primo?</div><div style='font-size:1.5em; margin:5px 0;'>❌</div><div style='font-size:0.85em;'>¡No! Porque $$ 3 \\times 3 = 9 $$</div></div></div><div style='margin-top:20px; padding-top:15px; border-top:1px dashed var(--border-color); font-size:0.9rem; font-weight:bold; color:var(--text-light);'>Existen muchos impares compuestos: 9, 15, 21, 27...</div></div>",
+      "puntos_clave": [
+        "Impar: No divisible entre 2.",
+        "Primo: Solo divisible entre 1 y sí mismo."
+      ]
+    }
+  ]
+}

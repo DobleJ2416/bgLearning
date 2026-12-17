@@ -1,0 +1,100 @@
+[
+  {
+    "id": "prob-183-05",
+    "nivel": "intermedio",
+    "tema": "Regla de Laplace",
+    "pregunta": "En una urna hay 3 bolas rojas y 2 azules. ¿Cuál es la probabilidad de sacar Azul?",
+    "opciones": [
+      "$\\frac{2}{5}$ (40%)",
+      "$\\frac{3}{5}$ (60%)",
+      "$\\frac{1}{2}$ (50%)",
+      "$\\frac{2}{3}$"
+    ],
+    "correcta": 0,
+    "explicacion": "<b>Análisis:</b><br>1. Casos Favorables (Azules): $\\mathbf{\\textcolor{#4A90E2}{2}}$<br>2. Casos Totales (3 rojas + 2 azules): $\\mathbf{\\textcolor{#E67E22}{5}}$<br>$$ P(Azul) = \\frac{\\mathbf{\\textcolor{#4A90E2}{2}}}{\\mathbf{\\textcolor{#E67E22}{5}}} = 0.4 $$"
+  },
+  {
+    "id": "prob-183-02",
+    "nivel": "básico",
+    "tema": "Diagrama de Venn (Unión)",
+    "pregunta": "En un diagrama de Venn, ¿qué representa $A \\cup B$ (A Unión B)?",
+    "opciones": [
+      "Todo lo que está en A, en B, o en ambos (Todo coloreado)",
+      "Solo lo que comparten A y B (el centro)",
+      "Solo A",
+      "Todo menos A y B"
+    ],
+    "correcta": 0,
+    "explicacion": "La Unión es la suma lógica (O).<br>Es como vaciar dos bolsas en una sola caja: incluyes lo de A, lo de B y lo que ambos compartían."
+  },
+  {
+    "id": "prob-183-09",
+    "nivel": "intermedio",
+    "tema": "Eventos Independientes",
+    "pregunta": "Lanzas una moneda y un dado. ¿Probabilidad de que salga Águila <b>Y</b> un 6?",
+    "opciones": [
+      "$\\frac{1}{12}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{1}{6}$",
+      "$\\frac{2}{8}$"
+    ],
+    "correcta": 0,
+    "explicacion": "Son eventos independientes (el dado no sabe qué hizo la moneda). Se multiplican:<br>$$ P(A) \\times P(6) = \\frac{1}{2} \\times \\frac{1}{6} = \\mathbf{\\textcolor{#2ECC71}{\\frac{1}{12}}} $$"
+  },
+  {
+    "id": "prob-183-11",
+    "nivel": "avanzado",
+    "tema": "Probabilidad Condicional",
+    "pregunta": "Se lanza un dado. Sabemos que <b>salió par</b> $\\{2,4,6\\}$. ¿Cuál es la probabilidad de que sea un 2?",
+    "opciones": [
+      "$\\frac{1}{3}$",
+      "$\\frac{1}{6}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{1}{4}$"
+    ],
+    "correcta": 0,
+    "explicacion": "El 'Universo' se redujo. Ya no son 6 caras, ahora solo existen 3 opciones posibles (los pares).<br>El 2 es <b>una</b> opción de esas <b>tres</b>.<br>$$ P = \\mathbf{\\textcolor{#2ECC71}{\\frac{1}{3}}} $$"
+  },
+  {
+    "id": "prob-185-01",
+    "nivel": "avanzado",
+    "tema": "Teorema de Bayes (Intuición)",
+    "pregunta": "Una prueba médica tiene 99% de precisión. Si la enfermedad es muy rara (1%), ¿es seguro que estás enfermo si das positivo?",
+    "opciones": [
+      "No, es aprox 50% (Muchos falsos positivos)",
+      "Sí, es 99% seguro",
+      "No, es 1%",
+      "Sí, es 90%"
+    ],
+    "correcta": 0,
+    "explicacion": "Paradoja de Bayes: Al haber tanta gente sana, el 1% de error de los sanos (falsos positivos) inunda a los pocos enfermos reales."
+  },
+  {
+    "id": "prob-185-19",
+    "nivel": "avanzado",
+    "tema": "Probabilidad Total",
+    "pregunta": "Si tenemos 3 urnas distintas, la probabilidad total de sacar roja es:",
+    "opciones": [
+      "La suma ponderada: $P(R|U_1)P(U_1) + ...$",
+      "La multiplicación simple de probabilidades",
+      "El promedio simple",
+      "La resta de probabilidades"
+    ],
+    "correcta": 0,
+    "explicacion": "Imagina un árbol de decisiones. Debes sumar las ramas:<br>(Prob de elegir Urna 1 $\\times$ Roja en U1) + (Urna 2 $\\times$ Roja en U2)..."
+  },
+  {
+    "id": "prob-183-19",
+    "nivel": "intermedio",
+    "tema": "Regla del Complemento",
+    "pregunta": "La probabilidad de sacar 'Al menos un sol' en 2 monedas es $1 - P(...)$",
+    "opciones": [
+      "$1 - P(\\text{Ningún sol / Dos águilas})$",
+      "$1 - P(\\text{Un sol})$",
+      "$1 - P(\\text{Dos soles})$",
+      "0"
+    ],
+    "correcta": 0,
+    "explicacion": "A veces es más fácil calcular lo contrario y restárselo al 100%.<br>Lo contrario de 'al menos uno' es 'absolutamente ninguno'."
+  }
+]

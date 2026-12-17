@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "materia": "Literatura",
+    "bloque": "Análisis Literario",
+    "tema": "Análisis Lírico (Metro, Rima y Ritmo)"
+  },
+  "contenido": [
+    {
+      "titulo": "1. Anatomía del Poema",
+      "texto": "Antes de contar, hay que saber cómo se llaman las partes.",
+      "formula": "<div class='example-card is-theory'><div style='display:flex; gap:10px; align-items:center;'><div style='flex:1; border:1px solid #3498DB; border-radius:8px; padding:10px; text-align:center;'><div style='color:#3498DB; font-weight:bold; font-size:1.2em;'>El Verso</div><div style='font-size:0.9em;'>Es cada <b>línea</b> del poema.<br><i>(El renglón).</i></div></div><div style='font-size:1.5em;'>✖️ 4 🟰</div><div style='flex:1; border:1px solid #E67E22; border-radius:8px; padding:10px; text-align:center;'><div style='color:#E67E22; font-weight:bold; font-size:1.2em;'>La Estrofa</div><div style='font-size:0.9em;'>Es el conjunto de versos.<br><i>(El párrafo).</i></div></div></div></div>"
+    },
+    {
+      "titulo": "2. La Regla de Oro: La Sinalefa",
+      "texto": "Es la unión de la vocal final de una palabra con la vocal inicial de la siguiente. ¡Cuentan como UNA sola sílaba!",
+      "formula": "<div class='example-card is-theory'><div style='text-align:center; font-size:1.1em; margin-bottom:10px;'>Sin sinalefa: <span style='color:#E74C3C;'>Es - ta - ba - en - ca - sa</span> (6) ❌</div><div style='background:rgba(46, 204, 113, 0.1); border:1px solid #2ECC71; padding:15px; border-radius:8px; text-align:center;'><div style='font-family:monospace; font-size:1.2em;'>Es - ta - <b style='border-bottom:3px solid #2ECC71;'>ba‿en</b> - ca - sa</div><div style='color:#2ECC71; font-weight:bold; margin-top:5px;'>✅ 5 Sílabas</div><div style='font-size:0.85em; margin-top:5px;'>La 'a' y la 'e' se fusionan. La 'H' muda no impide la sinalefa.</div></div></div>"
+    },
+    {
+      "titulo": "3. Ley del Acento Final (Paso a Paso)",
+      "texto": "El conteo de dedos (gramatical) no es el definitivo. El oído exige un ajuste según la última palabra.",
+      "formula": "<div class='example-card is-theory'><div style='display:flex; flex-direction:column; gap:15px;'><div style='background:rgba(231, 76, 60, 0.1); border-left:4px solid #E74C3C; padding:10px; border-radius:0 4px 4px 0;'><div style='color:#E74C3C; font-weight:bold; margin-bottom:5px;'>CASO 1: Palabra AGUDA (+1)</div><div style='font-size:0.9em; margin-bottom:8px;'><b>Diagnóstico:</b> La fuerza está en la <u>última</u> sílaba (Ej: <i>A-<b>mor</b></i>).<br><b>¿Por qué?</b> Al sonar fuerte al final, el verso se corta abruptamente. El oído necesita un tiempo extra imaginario para compensar ese corte.</div><div style='background:rgba(0,0,0,0.2); padding:8px; border-radius:4px; font-family:monospace;'>2 (dedos) <b style='color:#E74C3C;'>+ 1 (imaginaria)</b> = <b>3 Métricas</b></div></div><div style='background:rgba(241, 196, 15, 0.1); border-left:4px solid #F1C40F; padding:10px; border-radius:0 4px 4px 0;'><div style='color:#F39C12; font-weight:bold; margin-bottom:5px;'>CASO 2: Palabra GRAVE (=)</div><div style='font-size:0.9em; margin-bottom:8px;'><b>Diagnóstico:</b> La fuerza está en la <u>penúltima</u> (Ej: <i><b>Ca</b>-sa</i>).<br><b>¿Por qué?</b> Es el ritmo natural del español. El sonido cae suavemente, no necesitamos ajustar nada.</div><div style='background:rgba(0,0,0,0.2); padding:8px; border-radius:4px; font-family:monospace;'>2 (dedos) <b style='color:#F1C40F;'>+ 0 (ajuste)</b> = <b>2 Métricas</b></div></div><div style='background:rgba(52, 152, 219, 0.1); border-left:4px solid #3498DB; padding:10px; border-radius:0 4px 4px 0;'><div style='color:#3498DB; font-weight:bold; margin-bottom:5px;'>CASO 3: Palabra ESDRÚJULA (-1)</div><div style='font-size:0.9em; margin-bottom:8px;'><b>Diagnóstico:</b> La fuerza está en la <u>antepenúltima</u> (Ej: <i><b>Pá</b>-ja-ro</i>).<br><b>¿Por qué?</b> Estas palabras son largas y rápidas al final. \"Sobran\" sonidos débiles, así que restamos una sílaba para que encaje en el ritmo.</div><div style='background:rgba(0,0,0,0.2); padding:8px; border-radius:4px; font-family:monospace;'>3 (dedos) <b style='color:#3498DB;'>- 1 (sobrante)</b> = <b>2 Métricas</b></div></div></div></div>"
+    },
+    {
+      "titulo": "4. Tipos de Rima",
+      "texto": "¿Suenan igual o parecido? Esa es la diferencia entre Consonante y Asonante.",
+      "formula": "<div class='example-card is-theory'><div style='display:grid; grid-template-columns: 1fr 1fr; gap:10px;'><div style='background:rgba(155, 89, 182, 0.1); border-top:4px solid #9B59B6; padding:8px; border-radius:4px;'><div style='color:#9B59B6; font-weight:bold; margin-bottom:5px;'>Consonante (Perfecta)</div><div style='font-size:0.9em;'>Coinciden vocales Y consonantes.<br><br><i>Canci<b style='color:#9B59B6;'>ón</b><br>pasi<b style='color:#9B59B6;'>ón</b></i></div></div><div style='background:rgba(230, 126, 34, 0.1); border-top:4px solid #E67E22; padding:8px; border-radius:4px;'><div style='color:#E67E22; font-weight:bold; margin-bottom:5px;'>Asonante (Imperfecta)</div><div style='font-size:0.9em;'>Solo coinciden las vocales.<br><br><i>C<b style='color:#E67E22;'>a</b>s<b style='color:#E67E22;'>a</b><br>R<b style='color:#E67E22;'>a</b>m<b style='color:#E67E22;'>a</b></i></div></div></div></div>"
+    },
+    {
+      "titulo": "5. Clasificación Métrica",
+      "texto": "Los versos se dividen en dos familias según su longitud. El límite es el número 8.",
+      "formula": "<div class='example-card is-theory'><div style='display:flex; gap:10px;'><div style='flex:1; background:rgba(46, 204, 113, 0.1); border-left:4px solid #2ECC71; padding:10px; border-radius:4px;'><div style='font-weight:bold; color:#2ECC71; font-size:1.1em;'>Arte Menor</div><div style='font-size:0.9em; margin-top:5px;'><b>1 a 8 Sílabas</b><br>Son versos ligeros, rápidos y populares.</div><div style='font-size:0.8em; margin-top:8px; color:#555;'>Ej: Octosílabos (8)</div></div><div style='flex:1; background:rgba(142, 68, 173, 0.1); border-left:4px solid #8E44AD; padding:10px; border-radius:4px;'><div style='font-weight:bold; color:#8E44AD; font-size:1.1em;'>Arte Mayor</div><div style='font-size:0.9em; margin-top:5px;'><b>9 o más Sílabas</b><br>Son versos cultos, elegantes y serios.</div><div style='font-size:0.8em; margin-top:8px; color:#555;'>Ej: Endecasílabos (11)</div></div></div></div>"
+    }
+  ]
+}

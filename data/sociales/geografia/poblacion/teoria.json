@@ -1,0 +1,258 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "soci-geografia-poblacion",
+    "materia": "Ciencias Sociales",
+    "bloque": "Geografía",
+    "tema": "Demografía, Urbanización y Migración",
+    "niveles": [
+      "secundaria",
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": [
+      "demografia",
+      "poblacion",
+      "migracion",
+      "urbanizacion",
+      "indicadores-demograficos"
+    ]
+  },
+  "secciones": [
+    {
+      "id": "explosion-demografica-somos-demasiados",
+      "titulo": "Explosión Demográfica y Transición Demográfica",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Durante el siglo XX, la población mundial experimentó una **explosión demográfica** sin precedentes: pasó de menos de 2,000 millones a superar los **8,000 millones de habitantes**. Este fenómeno no se debió a un aumento repentino de los nacimientos, sino a un desplome histórico de la mortalidad."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "advertencia",
+          "titulo": "📈 Causas y presiones socioambientales",
+          "texto": "Los **avances en medicina, vacunas, antibióticos e higiene pública** redujeron drásticamente las muertes tempranas y elevaron la esperanza de vida, mientras la natalidad permanecía alta.\nEste crecimiento acelerado genera fuertes presiones: **sobreexplotación de acuíferos y suelos**, mayor demanda de alimentos y energía, y aumento en la contaminación y generación de residuos."
+        },
+        {
+          "tipo": "comparacion",
+          "titulo": "Modelo de Transición Demográfica: dos realidades opuestas",
+          "items": [
+            {
+              "titulo": "🚀 Países en desarrollo (Crecimiento joven)",
+              "descripcion": "Mantienen tasas de natalidad relativamente altas frente a una mortalidad ya reducida. Su reto principal es ampliar escuelas, vivienda, empleos y servicios básicos para una población mayoritariamente joven.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "⏳ Países desarrollados (Envejecimiento poblacional)",
+              "descripcion": "En la fase avanzada de la transición (como Japón o Alemania), la baja natalidad y la alta esperanza de vida producen **envejecimiento poblacional**, reduciendo la fuerza laboral joven y presionando los sistemas de **pensiones y salud**.",
+              "tono": "alerta"
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "La **explosión demográfica** del siglo XX ocurrió por los **avances médicos y sanitarios** (vacunas, antibióticos, higiene) que redujeron la mortalidad con natalidad aún alta.",
+        "El crecimiento acelerado presiona los recursos naturales mediante la **sobreexplotación de agua y suelos**, mayor demanda energética y aumento de residuos.",
+        "En la fase avanzada de la **transición demográfica**, países como Japón o Alemania enfrentan **envejecimiento poblacional** y presión financiera sobre pensiones y salud."
+      ]
+    },
+    {
+      "id": "migracion-el-movimiento-humano",
+      "titulo": "Migración: Tipos, Remesas y Fuga de Cerebros",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La **migración** es el desplazamiento de personas que **cambian su residencia habitual** de un lugar de origen a otro de destino (por motivos económicos, educativos, familiares o de seguridad). Puede ser **interna** (dentro del mismo país) o **externa** (internacional), y se distingue del **turismo**, que es solo temporal y no implica cambiar de residencia."
+        },
+        {
+          "tipo": "comparacion",
+          "titulo": "Conceptos fundamentales de la migración",
+          "items": [
+            {
+              "titulo": "🛫 Emigración (Salir)",
+              "descripcion": "Es el movimiento visto desde el lugar del que se **sale** (prefijo 'e-' = hacia fuera).\nEjemplo: una familia de Michoacán que se muda a Chicago es **emigrante** respecto a México.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "🛬 Inmigración (Llegar)",
+              "descripcion": "Es el mismo movimiento visto desde el lugar al que se **llega** (prefijo 'in-' = hacia dentro).\nEjemplo: esa misma familia es **inmigrante** respecto a Estados Unidos.",
+              "tono": "exito"
+            },
+            {
+              "titulo": "💸 Remesas",
+              "descripcion": "Son los envíos de dinero (divisas) que los trabajadores migrantes mandan periódicamente a sus familias en su país de origen; en México representan una de las principales fuentes de ingresos externos.",
+              "tono": "definicion"
+            }
+          ]
+        },
+        {
+          "tipo": "destacado",
+          "variante": "truco",
+          "titulo": "🎓 Fuga de cerebros (Migración altamente calificada)",
+          "texto": "Ocurre cuando científicos, médicos, ingenieros y profesionistas formados en países en desarrollo emigran de manera permanente hacia países con mejores salarios e infraestructura tecnológica, generando una pérdida estratégica de capital humano para el país que invirtió en su formación."
+        }
+      ],
+      "puntosClave": [
+        "La **migración** implica cambio de residencia habitual (interna o externa), a diferencia del turismo que es pasajero.",
+        "**Emigración** = salir del lugar de origen; **Inmigración** = llegar al lugar de destino.",
+        "Las **remesas** son divisas enviadas por migrantes a sus familias, mientras que la **fuga de cerebros** es la emigración permanente de profesionistas altamente calificados."
+      ]
+    },
+    {
+      "id": "urbanizacion-del-campo-a-la-ciudad",
+      "titulo": "Urbanización: Éxodo Rural, Conurbación y Macrocefalia",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La **urbanización** es el proceso de concentración creciente de la población en ciudades. Económicamente, el **éxodo campo-ciudad** implica que millones de personas abandonan actividades rurales del **sector primario** (agricultura y ganadería) para emplearse en la **industria (sector secundario)** y en el **comercio y servicios (sector terciario)**."
+        },
+        {
+          "tipo": "comparacion",
+          "titulo": "Consecuencias del crecimiento urbano desordenado",
+          "items": [
+            {
+              "titulo": "🏚️ Cinturones de miseria",
+              "descripcion": "Asentamientos irregulares en las periferias urbanas que crecen sin planeación y carecen de servicios básicos (agua potable, drenaje, pavimentación y transporte).",
+              "tono": "alerta"
+            },
+            {
+              "titulo": "🌫️ Contaminación y saturación",
+              "descripcion": "Incremento del parque vehicular, emisiones atmosféricas, acumulación de basura, islas de calor y déficit de infraestructura frente a una demanda acelerada.",
+              "tono": "principal"
+            }
+          ]
+        },
+        {
+          "tipo": "pasos",
+          "titulo": "Fenómenos territoriales de las grandes metrópolis",
+          "lista": [
+            {
+              "titulo": "Conurbación y Zonas Metropolitanas",
+              "detalle": "Ocurre cuando varias ciudades o municipios cercanos se expanden físicamente hasta unir sus manchas urbanas en un área continua que comparte infraestructura y movilidad laboral (como la Zona Metropolitana del Valle de México).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Macrocefalia urbana",
+              "detalle": "Desequilibrio territorial frecuente en América Latina en el que una sola gran metrópoli concentra un porcentaje desproporcionado de la población, la industria, las universidades y el presupuesto nacional frente a regiones rurales rezagadas.",
+              "tono": "alerta"
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "El **éxodo rural** traslada población del **sector primario** hacia la **industria (secundario)** y los **servicios y comercio (terciario)**.",
+        "La urbanización acelerada sin planeación genera **cinturones de miseria**, falta de servicios básicos y mayor contaminación.",
+        "La **conurbación** une físicamente varias ciudades vecinas, mientras que la **macrocefalia urbana** concentra de forma excesiva población y recursos en una sola metrópoli."
+      ]
+    },
+    {
+      "id": "indicadores-demograficos",
+      "titulo": "Indicadores Demográficos y Pirámides Poblacionales",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La **demografía** estudia estadísticamente el tamaño, la distribución y la estructura de las poblaciones humanas mediante indicadores clave y gráficos de edad y sexo."
+        },
+        {
+          "tipo": "pasos",
+          "titulo": "Indicadores básicos de estudio",
+          "lista": [
+            {
+              "titulo": "Natalidad y Mortalidad",
+              "detalle": "Miden respectivamente el número de nacimientos y de defunciones registrados en una población (generalmente por cada 1,000 habitantes en un año).",
+              "tono": "definicion"
+            },
+            {
+              "titulo": "Esperanza de vida al nacer",
+              "detalle": "Promedio de años que se espera que viva una persona al nacer según las condiciones sanitarias y sociales del país (en México ronda los 75 años).",
+              "tono": "exito"
+            },
+            {
+              "titulo": "Población Económicamente Activa (PEA)",
+              "detalle": "Personas en edad productiva (por ejemplo, de 15 años en adelante) que **tienen un empleo (ocupados)** o que **lo buscan activamente (desocupados)**.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Densidad de población (Población relativa)",
+              "detalle": "Mide qué tan concentrada está la población en el territorio dividiendo el total de habitantes entre la superficie (hab/km²). Ejemplo: 600,000 habitantes ÷ 2,000 km² = **300 hab/km²**.",
+              "tono": "principal"
+            }
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "titulo": "Cómo leer una Pirámide Poblacional",
+          "columnas": [
+            "Tipo de pirámide",
+            "Forma gráfica",
+            "Interpretación demográfica"
+          ],
+          "filas": [
+            [
+              "**Progresiva (Expansiva)**",
+              "Base muy ancha y cúspide estrecha",
+              "**Población joven y en crecimiento** con alta natalidad (muchos niños y menos adultos mayores), típica de países en desarrollo."
+            ],
+            [
+              "**Estacionaria (Estable)**",
+              "Base y centro de ancho parecido",
+              "Natalidad y mortalidad equilibradas; crecimiento poblacional lento o estable."
+            ],
+            [
+              "**Regresiva (Invertida)**",
+              "Base estrecha y cúspide ancha",
+              "**Población envejecida** con muy pocos nacimientos y alta esperanza de vida, típica de países desarrollados."
+            ]
+          ],
+          "notaPie": "En toda pirámide poblacional, los grupos más jóvenes (niños) se ubican en la base y los adultos mayores en la cúspide."
+        }
+      ],
+      "puntosClave": [
+        "La **esperanza de vida** mide el promedio de años de vida y la **PEA** incluye tanto a personas ocupadas como a quienes buscan empleo activamente.",
+        "La **densidad de población** se calcula dividiendo habitantes entre superficie territorial (**hab/km²**).",
+        "Una pirámide de **base ancha y cúspide estrecha** (progresiva) indica población joven y en crecimiento; una **base estrecha y cúspide ancha** (regresiva) indica envejecimiento."
+      ]
+    }
+  ]
+}

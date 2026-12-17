@@ -1,0 +1,182 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "ingl-intermediate-connectors",
+    "materia": "Inglés",
+    "bloque": "Intermediate & Discourse",
+    "tema": "Connectors & Linking Words",
+    "niveles": [
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": [
+      "connectors",
+      "linking-words",
+      "contrast",
+      "cause-effect",
+      "b1"
+    ]
+  },
+  "secciones": [
+    {
+      "id": "conectores-contraste-y-adicion",
+      "titulo": "Conectores de Contraste y Adición",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Los **conectores** (linking words) unen ideas para dar coherencia a un texto. En exámenes de inglés no solo importa su significado, sino **qué estructura gramatical exige cada uno** (oración completa vs. sustantivo/-ing)."
+        },
+        {
+          "tipo": "tabla",
+          "titulo": "Conectores de Contraste (Oposición)",
+          "columnas": [
+            "Conector",
+            "Significado",
+            "Qué va después",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              "**Although / Even though**",
+              "Aunque",
+              "Sujeto + verbo (oración)",
+              "**Although** it rained, we played."
+            ],
+            [
+              "**However**",
+              "Sin embargo",
+              "Punto o punto y coma antes + coma después",
+              "It rained; **however,** we played."
+            ],
+            [
+              "**Whereas / While**",
+              "Mientras que",
+              "Contrasta dos sujetos u oraciones",
+              "Luis likes math, **whereas** Ana prefers art."
+            ],
+            [
+              "**Despite / In spite of**",
+              "A pesar de",
+              "**Sustantivo** o **verbo-ing** (NUNCA sujeto + verbo)",
+              "**Despite** the rain, we played. · **Despite** being tired, he studied."
+            ]
+          ],
+          "notaPie": "Regla clave de admisión: **Although** va seguido de oración completa ('Although **it was** cold'); **Despite** va seguido de sustantivo o gerundio ('Despite **the cold**' / 'Despite **feeling** cold', nunca 'Despite of')."
+        },
+        {
+          "tipo": "comparacion",
+          "titulo": "Conectores de Adición (Sumar argumentos)",
+          "items": [
+            {
+              "titulo": "➕ Moreover / Furthermore",
+              "descripcion": "**Además** (registro formal/académico). Van normalmente al inicio de una nueva oración seguidos de coma.",
+              "ejemplo": "Solar energy is clean. **Moreover,** its cost has dropped sharply.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "🧩 In addition (to) / Besides",
+              "descripcion": "Agregan una razón o dato extra. **In addition to** va seguido de sustantivo o **-ing**.",
+              "ejemplo": "**In addition to** English, she speaks French. · **Besides,** the ticket is free.",
+              "tono": "exito"
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "Usa **although / even though** + oración completa (sujeto + verbo) y **despite / in spite of** + sustantivo o verbo-ing.",
+        "Nunca escribas 'despite of': la preposición 'of' solo acompaña a **in spite of**.",
+        "En textos formales usa **however** (contraste) y **moreover / furthermore** (adición) seguidos de coma."
+      ]
+    },
+    {
+      "id": "conectores-causa-consecuencia-condicion",
+      "titulo": "Causa, Consecuencia, Condición y Secuencia",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Para no invertir el sentido lógico de una oración, identifica siempre cuál parte es la **causa** (el motivo), cuál es el **efecto** (el resultado) y si existe una **condición**."
+        },
+        {
+          "tipo": "tabla",
+          "titulo": "Mapa lógico: Causa, Consecuencia, Condición y Secuencia",
+          "columnas": [
+            "Función",
+            "Conectores clave",
+            "Estructura / Uso",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              "**Causa (Motivo)**",
+              "**Because / Since / As**",
+              "+ sujeto + verbo",
+              "We stayed inside **because** it was storming."
+            ],
+            [
+              "**Causa (Nominal)**",
+              "**Because of / Due to**",
+              "+ sustantivo (NO verbo conjugado)",
+              "The flight was delayed **due to** the fog."
+            ],
+            [
+              "**Consecuencia**",
+              "**Therefore / Consequently / So**",
+              "Introduce el resultado",
+              "He practiced daily; **therefore,** he passed easily."
+            ],
+            [
+              "**Propósito**",
+              "**In order to / So that**",
+              "In order to + verbo base · So that + sujeto + verbo",
+              "She left early **in order to** avoid traffic."
+            ],
+            [
+              "**Condición**",
+              "**Unless / As long as**",
+              "**Unless** = 'a menos que' (if... not) · **As long as** = 'siempre que'",
+              "You won't pass **unless** you study."
+            ],
+            [
+              "**Secuencia**",
+              "**Firstly / Meanwhile / Finally**",
+              "Ordena pasos o eventos simultáneos",
+              "I wrote the code; **meanwhile,** Ana tested the sensors."
+            ]
+          ]
+        },
+        {
+          "tipo": "destacado",
+          "variante": "truco",
+          "titulo": "Tres contrastes que garantizan aciertos",
+          "texto": "• **Because vs. Because of / Due to:** Si después viene sujeto + verbo, usa **because** ('because **the road was** icy'); si solo viene un sustantivo, usa **because of / due to** ('due to **the icy road**').\n• **Because vs. Therefore / So:** **Because** introduce la **causa**; **therefore / so** introduce el **resultado**.\n• **Unless = If not:** 'You won't enter **unless** you have an ID' equivale exactamente a 'if you **don't** have an ID' (nunca agregues otro 'not' después de 'unless')."
+        }
+      ],
+      "puntosClave": [
+        "Distingue **because / since** (+ oración) de **because of / due to** (+ sustantivo).",
+        "**Therefore**, **consequently** y **so** introducen el **efecto o resultado**, no la causa.",
+        "**Unless** ya incluye negación ('a menos que' = 'if not'): no pongas un verbo negativo justo después."
+      ]
+    }
+  ]
+}

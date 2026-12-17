@@ -1,0 +1,58 @@
+[
+  {
+    "id": "art-mus-01",
+    "nivel": "básico",
+    "tema": "Timbre",
+    "pregunta": "¿Qué cualidad del sonido nos permite distinguir la voz de nuestra mamá de la de una extraña, o un piano de una trompeta, aunque emitan la misma nota?",
+    "opciones": [
+      "Intensidad",
+      "Altura",
+      "Timbre",
+      "Duración"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #9B59B6; padding-left:10px; background:rgba(155, 89, 182, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#8E44AD; font-weight:bold; margin-bottom:5px;'>🆔 Pista: Huella digital</div><div style='font-size:0.9em;'>El <b>Timbre</b> es el \"color\" del sonido. Depende de la forma del objeto que vibra y del material (madera, metal, cuerdas vocales). Es único en cada fuente sonora.</div></div></div>"
+  },
+  {
+    "id": "art-mus-02",
+    "nivel": "básico",
+    "tema": "Elementos: Melodía",
+    "pregunta": "De los tres elementos de la música, ¿cuál se define como la sucesión lineal de notas que tiene sentido y es lo que generalmente 'cantamos' o silbamos de una canción?",
+    "opciones": [
+      "Ritmo",
+      "Armonía",
+      "Melodía",
+      "Compás"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #2980B9; padding-left:10px; background:rgba(41, 128, 185, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#2980B9; font-weight:bold; margin-bottom:5px;'>🗣️ Pista: El protagonista</div><div style='font-size:0.9em;'>La <b>Melodía</b> es la línea principal. Imagina una fila de personas (notas) una detrás de otra. El Ritmo es cómo caminan y la Armonía es el paisaje de fondo.</div></div></div>"
+  },
+  {
+    "id": "art-mus-03",
+    "nivel": "intermedio",
+    "tema": "Familias de Instrumentos",
+    "pregunta": "¿A qué familia de instrumentos pertenece el <b>Saxofón</b>, considerando que el sonido se produce por la vibración de una caña (lengüeta) impulsada por aire?",
+    "opciones": [
+      "Viento-Metal",
+      "Viento-Madera",
+      "Percusión",
+      "Cuerda frotada"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #F1C40F; padding-left:10px; background:rgba(241, 196, 15, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#D35400; font-weight:bold; margin-bottom:5px;'>🎷 Pista: Engañoso</div><div style='font-size:0.9em;'>Aunque está hecho de metal (latón), el saxofón usa una caña de madera en la boquilla para sonar, igual que el clarinete. Por eso, acústicamente es familia de las <b>Maderas</b>.</div></div></div>"
+  },
+  {
+    "id": "art-mus-04",
+    "nivel": "avanzado",
+    "tema": "Armonía",
+    "pregunta": "¿Qué función cumple la <b>Armonía</b> en una pieza musical?",
+    "opciones": [
+      "Marcar la velocidad de la canción.",
+      "Ser la parte que canta el vocalista.",
+      "Acompañar a la melodía con acordes simultáneos para darle profundidad y contexto emocional.",
+      "Hacer ruido aleatorio."
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-practice'><div style='border-left:4px solid #27AE60; padding-left:10px; background:rgba(46, 204, 113, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#27AE60; font-weight:bold; margin-bottom:5px;'>🎹 Pista: Vertical</div><div style='font-size:0.9em;'>La Armonía son las notas sonando <b>al mismo tiempo</b> (acordes). Un acorde mayor suena feliz, uno menor suena triste. Sin armonía, la melodía se sentiría \"desnuda\".</div></div></div>"
+  }
+]

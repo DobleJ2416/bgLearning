@@ -1,0 +1,156 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "mate-geometria-tr-circulo",
+    "materia": "Matemáticas",
+    "bloque": "Geom. y Trigonometría",
+    "tema": "Círculo y Circunferencia (Visual)",
+    "niveles": [
+      "secundaria",
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": {
+      "youtubeId": "McozwPSVxio",
+      "duracionMin": 8,
+      "titulo": "Círculo y Circunferencia"
+    },
+    "tags": [
+      "perimetro",
+      "area",
+      "radio",
+      "diametro"
+    ]
+  },
+  "secciones": [
+    {
+      "id": "circulo-o-circunferencia",
+      "titulo": "¿Círculo o Circunferencia?",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Aunque en la vida diaria se usan igual, en geometría son distintos. Piensa en una pizza:"
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "⭕",
+              "descripcion": "CIRCUNFERENCIA",
+              "tono": "principal",
+              "ejemplo": "El Borde (La orilla de la pizza)"
+            },
+            {
+              "titulo": "🔴",
+              "descripcion": "CÍRCULO",
+              "tono": "exito",
+              "ejemplo": "El Relleno (El queso y pepperoni)"
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "Circunferencia = Longitud o Perímetro (se mide en distancias simples: cm, m).",
+        "Círculo = Superficie o Área (se mide en cuadritos: $cm^2, m^2$)."
+      ]
+    },
+    {
+      "id": "lineas-importantes",
+      "titulo": "Líneas Importantes",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Son las rectas que interactúan con la figura. Memoriza las diferencias clave de sus trayectorias:"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Línea",
+            "Trayectoria",
+            "Regla de Oro"
+          ],
+          "filas": [
+            [
+              "**Radio (r)**",
+              "Centro → Borde",
+              "Mide exactamente la **mitad** del diámetro."
+            ],
+            [
+              "**Diámetro (D)**",
+              "Borde → Borde",
+              "**PASA** a fuerzas por el centro. Es la línea más larga."
+            ],
+            [
+              "**Cuerda**",
+              "Borde → Borde",
+              "**NO** pasa por el centro."
+            ]
+          ]
+        }
+      ],
+      "puntosClave": [
+        "**Tangente:** Toca la circunferencia por afuera en un solo punto (es 'tímida').",
+        "**Secante:** Atraviesa cortando en dos puntos (es 'agresiva')."
+      ]
+    },
+    {
+      "id": "angulos-en-el-circulo",
+      "titulo": "Ángulos en el Círculo",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La fórmula depende de dónde esté colocado el vértice (la esquina) del ángulo:"
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Central",
+              "descripcion": "Vértice en el Centro exacto",
+              "tono": "principal",
+              "ejemplo": "$\\angle = \\text{Arco}$"
+            },
+            {
+              "titulo": "Inscrito",
+              "descripcion": "Vértice pegado en el Borde",
+              "tono": "principal",
+              "ejemplo": "$\\angle = \\frac{\\text{Arco}}{2}$"
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "**Central:** Abre exactamente igual que el arco que proyecta.",
+        "**Inscrito:** Como está más lejos (hasta la orilla), se ve más pequeño y mide exactamente la **mitad** del arco."
+      ]
+    }
+  ]
+}

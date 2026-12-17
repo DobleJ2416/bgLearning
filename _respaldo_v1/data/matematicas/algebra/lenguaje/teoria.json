@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "uuid": "alg-lenguaje-001",
+    "bloque": "Álgebra",
+    "tema": "Lenguaje Algebraico",
+    "video_info": {
+      "url": "https://youtu.be/VFBCKEWW7M4",
+      "id_youtube": "VFBCKEWW7M4",
+      "duracion": "9 min"
+    },
+    "tags": ["variables", "expresiones", "traduccion"]
+  },
+  "contenido": [
+    {
+      "id": "lang-01",
+      "orden": 1,
+      "tipo_visual": "html_custom",
+      "titulo": "1. ¿Por qué usamos letras?",
+      "texto": "En aritmética, los números son fijos ($3+2=5$). En álgebra, queremos hablar de \"cualquier número\", así que usamos letras como cajas vacías.",
+      "niveles": ["secundaria", "prepa"],
+      "contenido_html": "<div class='example-card is-theory' style='padding:0;'><div class='hero-math-box' style='margin:0; border:none; border-bottom:1px solid var(--border-color); border-radius:16px 16px 0 0;'><div class='hero-formula'>$$ x + 5 = \\text{?} $$</div><div style='font-size:0.9rem; opacity:0.7;'>La 'x' es una caja vacía</div></div><div style='padding:20px;'><div class='custom-grid-row'><div class='box-result' style='border-color:var(--text-light); background:rgba(0,0,0,0.03); opacity:0.7;'><div style='font-weight:bold; margin-bottom:5px;'>Aritmética</div><div style='font-family:monospace;'>$$ 3 + 2 = 5 $$</div><div style='font-size:0.8rem;'>Valores Fijos</div></div><div class='box-result' style='border-color:var(--primary); background:rgba(74, 144, 226, 0.1);'><div style='font-weight:bold; color:var(--primary); margin-bottom:5px;'>Álgebra</div><div style='font-family:monospace;'>$$ x + y = z $$</div><div style='font-size:0.8rem;'>Valores Variables</div></div></div></div></div>",
+      "puntos_clave": [
+        "Variable: Una letra ($x, y, a...$) que representa un valor desconocido o cambiante.",
+        "Constante: Un número que nunca cambia (5, -2, $ \\pi $)."
+      ]
+    },
+    {
+      "id": "lang-02",
+      "orden": 2,
+      "tipo_visual": "html_custom",
+      "titulo": "2. Diccionario Español - Matemático",
+      "texto": "Para resolver problemas, primero tienes que saber traducir. Aquí están las frases más comunes:",
+      "niveles": ["secundaria", "prepa", "uni"],
+      "contenido_html": "<div class='example-card is-definition' style='padding:15px;'><div class='modern-table-wrapper'><table class='modern-table'><thead><tr><th>Español</th><th>Matemáticas</th></tr></thead><tbody><tr><td>Un número cualquiera</td><td><span class='pill-tag pill-blue'>$$ x $$</span></td></tr><tr><td>La suma de dos números</td><td><span class='pill-tag pill-blue'>$$ x + y $$</span></td></tr><tr><td>El doble de un número</td><td><span class='pill-tag pill-green'>$$ 2x $$</span></td></tr><tr><td>El cuadrado de un número</td><td><span class='pill-tag pill-green'>$$ x^2 $$</span></td></tr><tr><td>El siguiente de un número</td><td><span class='pill-tag pill-yellow'>$$ x + 1 $$</span></td></tr></tbody></table></div></div>",
+      "puntos_clave": [
+        "El orden importa: \"La diferencia\" significa resta ($x - y$).",
+        "\"El cociente\" significa división ($\\frac{x}{y}$)."
+      ]
+    },
+    {
+      "id": "lang-03",
+      "orden": 3,
+      "tipo_visual": "html_custom",
+      "titulo": "3. Valor Numérico (Sustitución)",
+      "texto": "Es el momento de la verdad: cuando le damos un valor a la letra. Simplemente cambias la variable por el número y resuelves.",
+      "niveles": ["secundaria", "prepa"],
+      "contenido_html": "<div class='example-card is-engineering' style='padding:20px;'><div style='text-align:center; margin-bottom:15px; font-weight:bold;'>Evaluar $$ 2x + 5 $$ cuando <span style='color:var(--wrong);'>$$ x = 3 $$</span></div><div class='custom-grid-row' style='align-items:center;'><div class='box-result'><div style='font-size:0.8rem; text-transform:uppercase; margin-bottom:5px;'>1. Sustituye</div><div style='font-family:monospace; font-size:1.2rem;'>$$ 2(\\textcolor{#E74C3C}{3}) + 5 $$</div></div><div class='box-result'><div style='font-size:0.8rem; text-transform:uppercase; margin-bottom:5px;'>2. Opera</div><div style='font-family:monospace; font-size:1.2rem;'>$$ 6 + 5 $$</div></div><div class='box-result' style='border-color:var(--success); background:rgba(46, 204, 113, 0.1);'><div style='font-size:0.8rem; text-transform:uppercase; margin-bottom:5px; color:var(--success); font-weight:bold;'>3. Resultado</div><div style='font-family:monospace; font-size:1.5rem; font-weight:bold; color:var(--success);'>$$ 11 $$</div></div></div></div>",
+      "puntos_clave": [
+        "Consejo: Siempre que sustituyas una letra por un número, ¡usa paréntesis! Evitarás errores de signos."
+      ]
+    },
+    {
+      "id": "lang-04",
+      "orden": 4,
+      "tipo_visual": "html_custom",
+      "titulo": "4. Modelado Matemático (Nivel Uni)",
+      "texto": "En ingeniería, usamos el lenguaje algebraico para crear funciones que describen el mundo real (Costos, Física, etc.).",
+      "niveles": ["uni"],
+      "contenido_html": "<div class='example-card is-theory' style='padding:0;'><div class='hero-math-box' style='margin:0; border:none; border-bottom:1px dashed var(--border-color); background:var(--background);'><div style='font-size:0.85rem; text-transform:uppercase; letter-spacing:1px; margin-bottom:10px;'>Función de Costo Lineal</div><div class='hero-formula'>$$ C(x) = F + v \\cdot x $$</div></div><div style='padding:20px;'><div class='concept-grid'><div class='concept-card-mini'><span class='concept-title' style='color:var(--text);'>$$ F $$</span><div style='font-size:0.85rem;'>Costo Fijo</div><small>(Renta, Luz)</small></div><div class='concept-card-mini'><span class='concept-title' style='color:var(--primary);'>$$ v $$</span><div style='font-size:0.85rem;'>Costo Variable</div><small>(Por unidad)</small></div><div class='concept-card-mini'><span class='concept-title' style='color:var(--accent);'>$$ x $$</span><div style='font-size:0.85rem;'>Cantidad</div><small>(Producción)</small></div></div></div></div>",
+      "puntos_clave": [
+        "Esto es la base del Cálculo: convertir un problema físico en una función $$ f(x) $$ para poder derivarla."
+      ]
+    }
+  ]
+}

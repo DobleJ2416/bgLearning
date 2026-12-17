@@ -1,0 +1,188 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "cien-biologia-taxonomia",
+    "materia": "Ciencias Experimentales",
+    "bloque": "Biología",
+    "tema": "Clasificación de los Seres Vivos",
+    "niveles": [
+      "secundaria",
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": []
+  },
+  "secciones": [
+    {
+      "id": "la-jerarquia-taxonomica",
+      "titulo": "La Jerarquía Taxonómica",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Sistema creado por Linneo. Va de lo más grande a lo más pequeño."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "1. Dominio y Reino",
+              "descripcion": "Las categorías más amplias (Ej. Eukarya, Animalia).",
+              "tono": "alerta"
+            },
+            {
+              "titulo": "2. Filo, Clase, Orden",
+              "descripcion": "Categorías intermedias. (Ej. Cordados, Mamíferos, Primates).",
+              "tono": "alerta"
+            },
+            {
+              "titulo": "3. Familia, Género",
+              "descripcion": "Agrupaciones cercanas. (Ej. Homínidos, Homo).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "4. Especie",
+              "descripcion": "La unidad básica. Organismos que pueden reproducirse entre sí y tener descendencia fértil. (Ej. Homo sapiens).",
+              "tono": "exito"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nomenclatura-binomial",
+      "titulo": "Nomenclatura Binomial",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La regla universal para nombrar organismos y evitar confusiones entre idiomas."
+        },
+        {
+          "tipo": "formula",
+          "latex": "\\textit{Homo sapiens}",
+          "tono": "principal"
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "1. Género (Mayúscula)\nEs la primera palabra. **Siempre** debe iniciar con mayúscula (Homo).\n\n2. Especie (Minúscula)\nEs la segunda palabra. **Siempre** va en minúsculas (sapiens).\n\n3. Formato (Cursiva)\nSi es digital, va en cursiva. Si es a mano, va subrayado."
+        }
+      ]
+    },
+    {
+      "id": "los-5-reinos-de-la-vida",
+      "titulo": "Los 5 Reinos de la Vida",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Propuestos por Whittaker. Se clasifican por su tipo de célula y alimentación."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Reino",
+            "Célula",
+            "Alimentación"
+          ],
+          "filas": [
+            [
+              "🦠 Monera (Bacterias)",
+              "**Procariota** Unicelular",
+              "Autótrofa o Heterótrofa"
+            ],
+            [
+              "💧 Protista (Algas, Protozoos)",
+              "Eucariota Uni/Pluricelular",
+              "Variada"
+            ],
+            [
+              "🍄 Fungi (Hongos)",
+              "Eucariota Con Pared (Quitina)",
+              "Heterótrofa (Absorción)"
+            ],
+            [
+              "🌿 Plantae (Plantas)",
+              "Eucariota Pared (Celulosa)",
+              "**Autótrofa** (Fotosíntesis)"
+            ],
+            [
+              "🦁 Animalia (Animales)",
+              "Eucariota Sin Pared",
+              "**Heterótrofa** (Ingestión)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "los-3-dominios-carl-woese",
+      "titulo": "Los 3 Dominios (Carl Woese)",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Una clasificación más moderna basada en el ADN, superior a los Reinos."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Archaea",
+              "descripcion": "Bacterias antiguas y extremófilas (viven en volcanes o salinas).",
+              "tono": "alerta"
+            },
+            {
+              "titulo": "Bacteria",
+              "descripcion": "Bacterias verdaderas (las comunes).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Eukarya",
+              "descripcion": "Todo lo que tiene núcleo (Protistas, Hongos, Plantas y Animales).",
+              "tono": "definicion"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

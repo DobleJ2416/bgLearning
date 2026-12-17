@@ -1,0 +1,397 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "cien-fisica-intro-vectores",
+  "preguntas": [
+    {
+      "id": "cien-fisica-intro-vectores-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Magnitudes Fundamentales",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál de las siguientes **NO** es una magnitud fundamental del Sistema Internacional (SI)?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Velocidad ($m/s$)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Masa ($kg$)",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Tiempo ($s$)",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Temperatura ($K$)",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Análisis:**\nLa velocidad es una magnitud **DERIVADA** porque necesitas medir dos cosas para obtenerla: Longitud y Tiempo ($d/t$)."
+      }
+    },
+    {
+      "id": "cien-fisica-intro-vectores-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Conversión de Unidades",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Convierte la velocidad de un auto de $90 \\text{ km/h}$ a $m/s$.",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "25 \\text{ m/s}",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "30 \\text{ m/s}",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "15 \\text{ m/s}",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "900 \\text{ m/s}",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Truco Rápido:**\nPara pasar de $km/h$ a $m/s$, solo divide entre **3.6**.",
+        "formula": "\\frac{90}{3.6} = \\mathbf{25 \\text{ m/s}}"
+      }
+    },
+    {
+      "id": "cien-fisica-intro-vectores-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Análisis Dimensional",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si la ecuación es $x = at^2$ (donde $x$=distancia, $t$=tiempo), ¿cuáles son las dimensiones de $a$?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "$LT^{-2}$ (Aceleración)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "$LT^{-1}$ (Velocidad)",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "L^2T",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "M",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Despeje Dimensional:**\nQueremos dejar a la '$a$' sola.\nAl subir el tiempo, el exponente se vuelve negativo: $\\mathbf{LT^{-2}}$.",
+        "formula": "[L] = [a][T]^2 \\rightarrow [a] = \\frac{[L]}{[T]^2}"
+      }
+    },
+    {
+      "id": "cien-fisica-intro-vectores-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Escalar vs Vector",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál de las siguientes magnitudes se clasifica como **VECTOR**?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Desplazamiento",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Distancia",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Temperatura",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Tiempo",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Diferencia Clave:**\nLos vectores necesitan dirección.",
+        "pasos": [
+          "Distancia: 'Caminé 10 pasos' (Escalar).",
+          "Desplazamiento: 'Caminé 10 pasos **hacia el Norte**' (Vector)."
+        ]
+      }
+    },
+    {
+      "id": "cien-fisica-intro-vectores-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Componentes de un Vector",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si un vector tiene magnitud $10$ y ángulo $30^{\\circ}$, ¿cómo calculas su componente en $X$?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "10 \\cos(30^{\\circ})",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "10 \\sin(30^{\\circ})",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "10 \\tan(30^{\\circ})",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "10 / \\cos(30^{\\circ})",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Mnemotecnia:**\nEl eje $X$ suele ser el cateto **adyacente** (el que está pegado al ángulo).\nAdyacente va con **Coseno** ($Vx = V \\cos \\theta$)."
+      }
+    },
+    {
+      "id": "cien-fisica-intro-vectores-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Suma de Vectores (Gráfica)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "En el método del polígono, ¿cómo se deben conectar los vectores?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Punta con Cola (Uno detrás del otro)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Punta con Punta",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Cola con Cola",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Paralelos",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Imagina un camino. Donde termina el primer vector (punta), empieza el siguiente (cola).\nEl resultado es la línea directa desde el **Inicio** hasta el **Final**."
+      }
+    },
+    {
+      "id": "cien-fisica-intro-vectores-007",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Conversión Compuesta (Densidad)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "La densidad del agua es $1 \\text{ g/cm}^3$. ¿Cuánto equivale en el Sistema Internacional ($kg/m^3$)?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "1000 \\text{ kg/m}^3",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "1 \\text{ kg/m}^3",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "0.001 \\text{ kg/m}^3",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "100 \\text{ kg/m}^3",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Lógica de Escala:**\nUn metro cúbico es ENORME comparado con un centímetro cúbico (un dado).\nAunque $1g$ es poco, $1m^3$ de agua pesa una tonelada:",
+        "formula": "1 \\times 1000 = \\mathbf{1000 \\text{ kg/m}^3}"
+      }
+    },
+    {
+      "id": "cien-fisica-intro-vectores-008",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Notación Científica",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cómo se escribe $0.000052$ en notación científica correcta?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "5.2 \\times 10^{-5}",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "5.2 \\times 10^{5}",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "52 \\times 10^{-6}",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "0.5 \\times 10^{-4}",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Movemos el punto decimal 5 lugares a la derecha para dejar un solo número entero ($5.2$).\nAl mover a la derecha (número pequeño), el exponente es negativo ($-5$)."
+      }
+    }
+  ]
+}

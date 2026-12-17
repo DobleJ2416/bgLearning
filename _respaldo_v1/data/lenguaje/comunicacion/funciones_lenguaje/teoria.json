@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "materia": "Lenguaje",
+    "bloque": "Comunicación",
+    "tema": "Funciones del Lenguaje"
+  },
+  "contenido": [
+    {
+      "titulo": "1. ¿Qué son las Funciones del Lenguaje?",
+      "texto": "No hablamos solo por hablar. Cada vez que nos comunicamos, tenemos una **intención** específica. Roman Jakobson clasificó estas intenciones en 6 funciones, cada una centrada en un elemento del circuito del habla.",
+      "formula": "<div class='example-card is-theory'><table style='width:100%; border-collapse:collapse; font-size:0.85em; text-align:center;'><tr style='border-bottom:2px solid #BDC3C7;'><th style='padding:5px; border-right:1px solid #eee;'>Función</th><th style='padding:5px; border-right:1px solid #eee;'>Elemento Clave</th><th style='padding:5px;'>Intención</th></tr><tr style='border-bottom:1px solid #eee;'><td style='padding:6px; font-weight:bold; border-right:1px solid #eee; color:#3498DB;'>Referencial</td><td style='padding:6px; border-right:1px solid #eee;'>Contexto</td><td style='padding:6px;'>Informar hechos.</td></tr><tr style='border-bottom:1px solid #eee;'><td style='padding:6px; font-weight:bold; border-right:1px solid #eee; color:#E74C3C;'>Apelativa</td><td style='padding:6px; border-right:1px solid #eee;'>Receptor</td><td style='padding:6px;'>Convencer / Ordenar.</td></tr><tr style='border-bottom:1px solid #eee;'><td style='padding:6px; font-weight:bold; border-right:1px solid #eee; color:#9B59B6;'>Poética</td><td style='padding:6px; border-right:1px solid #eee;'>Mensaje</td><td style='padding:6px;'>Embellecer.</td></tr><tr style='border-bottom:1px solid #eee;'><td style='padding:6px; font-weight:bold; border-right:1px solid #eee; color:#2ECC71;'>Emotiva</td><td style='padding:6px; border-right:1px solid #eee;'>Emisor</td><td style='padding:6px;'>Expresar sentir.</td></tr><tr style='border-bottom:1px solid #eee;'><td style='padding:6px; font-weight:bold; border-right:1px solid #eee; color:#F1C40F;'>Fática</td><td style='padding:6px; border-right:1px solid #eee;'>Canal</td><td style='padding:6px;'>Abrir/Cerrar canal.</td></tr><tr><td style='padding:6px; font-weight:bold; border-right:1px solid #eee; color:#7F8C8D;'>Metalingüística</td><td style='padding:6px; border-right:1px solid #eee;'>Código</td><td style='padding:6px;'>Explicar el idioma.</td></tr></table></div>"
+    },
+    {
+      "titulo": "2. Función Referencial (Informativa)",
+      "texto": "Es objetiva. Transmite datos, hechos o conocimientos sin opiniones.",
+      "formula": "<div class='example-card is-theory'><div style='margin-bottom:8px;'>Se centra en el <b>Contexto</b> (la realidad). Es la función de la ciencia, las noticias y los informes.</div><div style='margin-top:10px;'>Ejemplos:<br><span style='background:rgba(52, 152, 219, 0.2); color:#5DADE2; border:1px solid #5DADE2; padding:2px 8px; border-radius:10px; font-size:0.9em; display:inline-block; margin-top:4px;'>📢 Son las 3:00 PM</span> <span style='background:rgba(52, 152, 219, 0.2); color:#5DADE2; border:1px solid #5DADE2; padding:2px 8px; border-radius:10px; font-size:0.9em; display:inline-block; margin-top:4px;'>🧪 El agua hierve a 100°C</span></div></div>"
+    },
+    {
+      "titulo": "3. Función Apelativa (Conativa)",
+      "texto": "Busca una reacción en el otro. Es la función del mandato y la persuasión.",
+      "formula": "<div class='example-card is-theory'><div style='margin-bottom:8px;'>Se centra en el <b>Receptor</b>. Quiere que haga algo o deje de hacerlo. Fundamental en publicidad y política.</div><div style='margin-top:10px;'>Ejemplos:<br><span style='background:rgba(231, 76, 60, 0.2); color:#F1948A; border:1px solid #F1948A; padding:2px 8px; border-radius:10px; font-size:0.9em; display:inline-block; margin-top:4px;'>🛑 ¡Detente!</span> <span style='background:rgba(231, 76, 60, 0.2); color:#F1948A; border:1px solid #F1948A; padding:2px 8px; border-radius:10px; font-size:0.9em; display:inline-block; margin-top:4px;'>🛒 Compre ya</span> <span style='background:rgba(231, 76, 60, 0.2); color:#F1948A; border:1px solid #F1948A; padding:2px 8px; border-radius:10px; font-size:0.9em; display:inline-block; margin-top:4px;'>🗳️ Vota por el cambio</span></div></div>"
+    },
+    {
+      "titulo": "4. Función Poética (Estética)",
+      "texto": "Importa más CÓMO se dice que LO QUE se dice. Busca la belleza o el impacto.",
+      "formula": "<div class='example-card is-theory'><div style='margin-bottom:8px;'>Se centra en el <b>Mensaje</b> mismo. Usa figuras retóricas (metáforas, rimas). No solo en poemas, también en refranes y canciones.</div><div style='margin-top:10px;'>Ejemplos:<br><span style='background:rgba(142, 68, 173, 0.2); color:#D2B4DE; border:1px solid #D2B4DE; padding:2px 8px; border-radius:10px; font-size:0.9em; display:inline-block; margin-top:4px;'>🌹 Tus ojos son luceros</span> <span style='background:rgba(142, 68, 173, 0.2); color:#D2B4DE; border:1px solid #D2B4DE; padding:2px 8px; border-radius:10px; font-size:0.9em; display:inline-block; margin-top:4px;'>👴 Más sabe el diablo por viejo...</span></div></div>"
+    },
+    {
+      "titulo": "5. Función Emotiva (Sintomática)",
+      "texto": "Expresa el mundo interior del hablante (sentimientos, dolor, alegría). Es subjetiva.",
+      "formula": "<div class='example-card is-theory'><div style='margin-bottom:8px;'>Se centra en el <b>Emisor</b>. A menudo usa interjecciones y signos de exclamación.</div><div style='margin-top:10px;'>Ejemplos:<br><span style='background:rgba(46, 204, 113, 0.2); color:#82E0AA; border:1px solid #82E0AA; padding:2px 8px; border-radius:10px; font-size:0.9em; display:inline-block; margin-top:4px;'>😢 ¡Qué triste estoy!</span> <span style='background:rgba(46, 204, 113, 0.2); color:#82E0AA; border:1px solid #82E0AA; padding:2px 8px; border-radius:10px; font-size:0.9em; display:inline-block; margin-top:4px;'>🤕 ¡Ay! Me duele</span> <span style='background:rgba(46, 204, 113, 0.2); color:#82E0AA; border:1px solid #82E0AA; padding:2px 8px; border-radius:10px; font-size:0.9em; display:inline-block; margin-top:4px;'>😍 Me encanta</span></div></div>"
+    },
+    {
+      "titulo": "6. Fática y Metalingüística",
+      "texto": "Las funciones técnicas: una cuida el canal y la otra el código.",
+      "formula": "<div class='example-card is-theory'><div style='margin-bottom:12px;'><div style='text-align:right; font-weight:bold; color:#F1C40F; margin-bottom:4px;'>Fática (De contacto)</div><div style='text-align:left; border-right:3px solid #F1C40F; padding-right:8px;'>Abre, cierra o mantiene el <b>Canal</b>. No dice nada importante, solo verifica la conexión.<br>Ej: <span style='background:rgba(241, 196, 15, 0.2); color:#F7DC6F; border:1px solid #F7DC6F; padding:2px 6px; border-radius:10px; font-size:0.9em;'>📞 ¿Bueno?</span> <span style='background:rgba(241, 196, 15, 0.2); color:#F7DC6F; border:1px solid #F7DC6F; padding:2px 6px; border-radius:10px; font-size:0.9em;'>👋 Adiós</span> <span style='background:rgba(241, 196, 15, 0.2); color:#F7DC6F; border:1px solid #F7DC6F; padding:2px 6px; border-radius:10px; font-size:0.9em;'>👂 ¿Me copias?</span></div></div><div><div style='text-align:right; font-weight:bold; color:#95A5A6; margin-bottom:4px;'>Metalingüística</div><div style='text-align:left; border-right:3px solid #95A5A6; padding-right:8px;'>Usa el lenguaje para explicar el <b>Código</b> (el idioma mismo). Diccionarios y clases de gramática.<br>Ej: <span style='background:rgba(149, 165, 166, 0.2); color:#CCD1D1; border:1px solid #CCD1D1; padding:2px 6px; border-radius:10px; font-size:0.9em;'>📖 'Zapato' se escribe con Z</span></div></div></div>"
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "leng-literatura-figuras-retoricas",
+    "materia": "Lenguaje y Comunicación",
+    "bloque": "Literatura",
+    "tema": "Figuras Retóricas (Metáfora, Símil, Hipérbaton, etc.)",
+    "niveles": [
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": []
+  },
+  "secciones": [
+    {
+      "id": "metafora-vs-simil-comparacion",
+      "titulo": "Metáfora vs. Símil (Comparación)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Ambas comparan dos cosas, pero una usa 'pegamento' y la otra es directa."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Símil (Comparación)",
+              "descripcion": "Usa un nexo explícito: **como, cual, parece**.\n\n\"Tus ojos son **como** el mar.\"",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Metáfora",
+              "descripcion": "Comparación directa. Sustituye la realidad.\n\n\"Las perlas de tu boca\" (Dientes).",
+              "tono": "definicion"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hiperbole-la-exageracion",
+      "titulo": "Hipérbole (La Exageración)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Es deformar la realidad aumentándola o disminuyéndola exageradamente para dar énfasis."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Punto clave",
+              "descripcion": "😱",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Drama Queen",
+              "descripcion": "\"Te lloré todo un río.\"\n\"Me muero de hambre.\"\nFísicamente imposible, pero emocionalmente real.",
+              "tono": "principal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "prosopopeya-personificacion",
+      "titulo": "Prosopopeya (Personificación)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Darle cualidades humanas a objetos, animales o ideas abstractas."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Punto clave",
+              "descripcion": "🧸",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Efecto Disney",
+              "descripcion": "\"La luna nos sonreía.\"\n\"El viento susurraba tu nombre.\"\nLos objetos inanimados cobran vida, sienten o hablan.",
+              "tono": "principal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hiperbaton-el-desorden",
+      "titulo": "Hipérbaton (El Desorden)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Alterar el orden lógico de las palabras (Sujeto + Verbo + Predicado) para que suene más elegante."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Punto clave",
+              "descripcion": "👽",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Modo Yoda",
+              "descripcion": "**Normal:** \"Las golondrinas volverán.\"\n**Hipérbaton:** \"Volverán las oscuras golondrinas.\"\nMuy usado en el Barroco y por Sor Juana.",
+              "tono": "principal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "antitesis-y-oximoron-contraste",
+      "titulo": "Antítesis y Oxímoron (Contraste)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Jugar con los opuestos para crear un conflicto o una nueva idea."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Antítesis",
+              "descripcion": "Oponer dos frases contrarias.\n\"Es tan corto el amor, y es tan largo el olvido.\"",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Oxímoron",
+              "descripcion": "Unir dos palabras contradictorias en una misma idea.\n\"Un silencio ensordecedor.\" / \"Fuego helado.\"",
+              "tono": "principal"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

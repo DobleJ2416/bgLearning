@@ -1,0 +1,246 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "cien-ecologia-impacto-ambiental",
+  "preguntas": [
+    {
+      "id": "cien-ecologia-impacto-ambiental-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Recursos Naturales",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál de los siguientes es un ejemplo de recurso NO renovable (que existe en cantidad limitada y no se regenera a escala humana)?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Energía Solar",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Viento (Eólica)",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Petróleo",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Madera (Biomasa)",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Millones de años:**\nEl sol y el viento son inagotables. Los árboles vuelven a crecer.\nEl **Petróleo** tardó millones de años en formarse bajo tierra; una vez que lo quemamos, desaparece para siempre."
+      }
+    },
+    {
+      "id": "cien-ecologia-impacto-ambiental-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Desarrollo Sustentable",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Según el Informe Brundtland, el Desarrollo Sustentable busca satisfacer las necesidades del presente...",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "...sin importar el costo económico.",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "...sin comprometer la capacidad de las futuras generaciones para satisfacer las suyas.",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "...explotando al máximo los recursos actuales.",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "...prohibiendo todo tipo de industria.",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**La Regla de Oro:**\nNo se trata de no usar nada (conservacionismo extremo) ni de gastarlo todo (explotación).\nEs el **equilibrio**: úsalo hoy, pero deja suficiente para que tus nietos también puedan vivir."
+      }
+    },
+    {
+      "id": "cien-ecologia-impacto-ambiental-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Cambio Climático",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "El Efecto Invernadero es un fenómeno natural que mantiene la Tierra caliente. ¿Cuál es el problema actual que causa el Calentamiento Global?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Que el sol está brillando más fuerte",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Que la capa de ozono se rompió",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "El exceso de gases ($CO_2$) por quema de combustibles fósiles, que retiene demasiado calor",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Que los volcanes están inactivos",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Demasiada cobija:**\nEl efecto invernadero es como una cobija necesaria.\nEl problema es que al quemar gasolina/carbón, le ponemos **tres cobijas extra** a la Tierra ($CO_2$), y empieza a sudar (derretimiento de polos)."
+      }
+    },
+    {
+      "id": "cien-ecologia-impacto-ambiental-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Pérdida de Biodiversidad (HIPPO)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Por qué las Especies Invasoras (como las ratas en una isla virgen) son tan destructivas para la biodiversidad local?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Porque traen enfermedades contagiosas",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Porque no tienen depredadores naturales y se comen a las especies nativas sin control",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Porque contaminan el agua",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Porque se comen las plantas venenosas",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Competencia Desleal:**\nLas especies locales no saben defenderse del invasor.\nAdemás, como nadie se come al invasor, este se reproduce explosivamente y acapara todo el alimento."
+      }
+    },
+    {
+      "id": "cien-ecologia-impacto-ambiental-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Impacto Ambiental",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "La Fragmentación del Hábitat (ej. construir una autopista en medio de un bosque) afecta a las especies principalmente porque:",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Aumenta el ruido y las asusta",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Divide a las poblaciones, impidiendo que busquen pareja y comida, causando endogamia",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Atrae a más turistas",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Mejora el transporte de los animales",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Islas de tierra:**\nAunque queden árboles, si el bosque está cortado en pedazos, los animales quedan aislados.\nSi no pueden cruzar para buscar pareja genética distinta, la población se debilita y extingue."
+      }
+    }
+  ]
+}

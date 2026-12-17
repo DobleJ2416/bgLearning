@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "materia": "Historia Universal",
+    "bloque": "Imperialismo y Gran Guerra",
+    "tema": "Primera Guerra Mundial (1914-1918)"
+  },
+  "contenido": [
+    {
+      "titulo": "1. El Imperialismo (Finales S. XIX)",
+      "texto": "Las potencias europeas se repartieron África y Asia como si fuera un pastel. Necesitaban materias primas para sus fábricas.",
+      "formula": "<div class='example-card is-theory'><div style='border-left:4px solid #F39C12; padding-left:10px;'><div style='font-weight:bold; color:#D35400;'>🌍 Conferencia de Berlín (1884)</div><div style='font-size:0.9em;'>Las potencias se reunieron para dividir África. Inglaterra y Francia se llevaron la mayor parte. Alemania llegó tarde al reparto y quería más (esto causó rencor).</div></div></div>"
+    },
+    {
+      "titulo": "2. La Paz Armada y las Alianzas",
+      "texto": "Europa vivía en paz, pero fabricaba armas en secreto. Se formaron dos equipos rivales:",
+      "formula": "<div class='example-card is-theory'><div style='display:grid; grid-template-columns: 1fr 1fr; gap:10px;'><div style='background:rgba(192, 57, 43, 0.1); border-top:4px solid #C0392B; padding:8px; border-radius:4px;'><div style='color:#C0392B; font-weight:bold;'>🇩🇪 Triple Alianza</div><div style='font-size:0.9em;'>\"Potencias Centrales\"<br>1. Alemania<br>2. Imperio Austrohúngaro<br>3. Italia (Se cambió de bando después).</div></div><div style='background:rgba(41, 128, 185, 0.1); border-top:4px solid #2980B9; padding:8px; border-radius:4px;'><div style='color:#2980B9; font-weight:bold;'>🇬🇧 Triple Entente</div><div style='font-size:0.9em;'>\"Los Aliados\"<br>1. Inglaterra<br>2. Francia<br>3. Rusia (Salió en 1917).<br>*(EE.UU. entró al final)*.</div></div></div></div>"
+    },
+    {
+      "titulo": "3. El Detonante (La Chispa)",
+      "texto": "Todo explotó en los Balcanes, el \"polvorín de Europa\".",
+      "formula": "<div class='example-card is-theory'><div style='display:flex; align-items:center; gap:10px; border:1px solid #7F8C8D; padding:10px; border-radius:6px;'><div style='font-size:2em;'>🔫</div><div><div style='font-weight:bold; color:#2C3E50;'>Asesinato en Sarajevo (28 Junio 1914)</div><div style='font-size:0.9em;'>El Archiduque <b>Francisco Fernando</b> (heredero de Austria) fue asesinado por un nacionalista serbio. Austria le declara la guerra a Serbia, y las alianzas se activan en cadena.</div></div></div></div>"
+    },
+    {
+      "titulo": "4. Guerra de Trincheras (1915-1917)",
+      "texto": "La guerra se estancó. Cavaron zanjas kilométricas y vivieron entre lodo, ratas y gas mostaza.",
+      "formula": "<div class='example-card is-theory'><div style='border-left:4px solid #8E44AD; padding-left:10px;'><div style='font-weight:bold; color:#8E44AD;'>Nuevas Tecnologías de Muerte</div><ul style='padding-left:20px; margin:0; font-size:0.9em;'><li><b>Gas Tóxico:</b> Obligó al uso de máscaras.</li><li><b>Tanque:</b> Invento inglés para cruzar trincheras.</li><li><b>Submarino:</b> Alemania hundía barcos (como el Lusitania), lo que provocó que EE.UU. entrara a la guerra.</li></ul></div></div>"
+    },
+    {
+      "titulo": "5. El Fin: Tratado de Versalles (1919)",
+      "texto": "Alemania pierde. Los ganadores la castigan brutalmente, sembrando la semilla de la Segunda Guerra Mundial.",
+      "formula": "<div class='example-card is-theory'><div style='background:rgba(46, 204, 113, 0.1); border:1px solid #27AE60; padding:10px; border-radius:6px;'><div style='font-weight:bold; color:#27AE60; text-align:center;'>📜 El Castigo a Alemania</div><div style='font-size:0.9em; margin-top:5px;'>1. Perdió sus colonias y territorio.<br>2. Se le prohibió tener ejército grande.<br>3. Tuvo que pagar una <b>deuda impagable</b> a los ganadores.<br><i>Esto humilló a los alemanes y facilitó el ascenso de Hitler años después.</i></div></div></div>"
+    }
+  ]
+}

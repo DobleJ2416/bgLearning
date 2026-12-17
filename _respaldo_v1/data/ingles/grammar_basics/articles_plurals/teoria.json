@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "materia": "Inglés",
+    "bloque": "Grammar Basics",
+    "tema": "Articles & Plurals"
+  },
+  "contenido": [
+    {
+      "titulo": "1. Artículos Indefinidos: A vs AN",
+      "texto": "Ambos significan 'Un' o 'Una'. La diferencia es el sonido de la siguiente palabra.",
+      "formula": "<div class='example-card is-theory'><div style='display:grid; grid-template-columns: 1fr 1fr; gap:10px;'><div style='background:rgba(52, 152, 219, 0.1); border-top:4px solid #3498DB; padding:8px;'><div style='color:#2980B9; font-weight:bold;'>🅰️ A</div><div style='font-size:0.9em;'>Se usa antes de palabras que empiezan con sonido de <b>Consonante</b>.<br><i>A car, A book, A university (sonido 'yu').</i></div></div><div style='background:rgba(231, 76, 60, 0.1); border-top:4px solid #C0392B; padding:8px;'><div style='color:#C0392B; font-weight:bold;'>🍎 AN</div><div style='font-size:0.9em;'>Se usa antes de palabras que empiezan con sonido de <b>Vocal</b>.<br><i>An apple, An egg, An hour (la h es muda).</i></div></div></div></div>"
+    },
+    {
+      "titulo": "2. Plurales Regulares e Irregulares",
+      "texto": "Para hacer plurales, generalmente agregamos 'S', pero hay reglas.",
+      "formula": "<div class='example-card is-theory'><ul style='padding-left:20px; margin:0; font-size:0.9em;'><li><b>Regla General (+S):</b> Car → Cars.</li><li><b>Terminación -SS, -SH, -CH, -X (+ES):</b> Box → Box<b>es</b> / Watch → Watch<b>es</b>.</li><li><b>Irregulares (Memorizar):</b><br>Man → <b>Men</b><br>Woman → <b>Women</b><br>Child → <b>Children</b><br>Person → <b>People</b></li></ul></div>"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+[
+  {
+    "id": "quim-gas-01",
+    "nivel": "básico",
+    "tema": "Conversión de Temperatura",
+    "pregunta": "Un gas está a 25°C. Para usar las leyes de los gases, ¿a qué valor debes convertir esta temperatura?",
+    "opciones": [
+      "25 K",
+      "298 K",
+      "-248 K",
+      "273 K"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-practice'><b style='color:#E74C3C;'>Sumar 273:</b><br>La escala Kelvin es obligatoria.<br>$$ K = 25 + 273 = 298 \\text{ K} $$</div>"
+  },
+  {
+    "id": "quim-gas-02",
+    "nivel": "básico",
+    "tema": "Ley de Boyle (Concepto)",
+    "pregunta": "Si tienes un globo y lo aprietas a la mitad de su tamaño (reduces el volumen) sin cambiar la temperatura, ¿qué le pasa a la presión interna?",
+    "opciones": [
+      "Se reduce a la mitad",
+      "Se duplica",
+      "Se mantiene igual",
+      "Desaparece"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><b style='color:#3498DB;'>Inversamente Proporcional:</b><br>Al tener menos espacio, las partículas chocan el doble de veces contra las paredes.<br>Menos Volumen = Más Presión.<br>$$ V \\div 2 \\implies P \\times 2 $$</div>"
+  },
+  {
+    "id": "quim-gas-03",
+    "nivel": "intermedio",
+    "tema": "Ley de Charles (Cálculo)",
+    "pregunta": "Un globo tiene un volumen de 2 Litros a 300 K. Si se calienta hasta 600 K (el doble) manteniendo la presión constante, ¿cuál será su nuevo volumen?",
+    "opciones": [
+      "1 Litro",
+      "2 Litros",
+      "4 Litros",
+      "3 Litros"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-practice'><b style='color:#E74C3C;'>Directamente Proporcional:</b><br>Si la temperatura se duplica ($300 \\to 600$), la energía cinética se duplica y el gas se expande al doble.<br>$$ 2 \\text{ Litros} \\times 2 = \\mathbf{4 \\text{ Litros}} $$</div>"
+  },
+  {
+    "id": "quim-gas-04",
+    "nivel": "avanzado",
+    "tema": "Ley de Gases Ideales ($PV=nRT$)",
+    "pregunta": "¿Cuántos moles de gas hay en un tanque de $8.2 \\text{ Litros}$ a una presión de $3 \\text{ atm}$ y una temperatura de $300 \\text{ K}$? ($R = 0.082$).",
+    "opciones": [
+      "1 mol",
+      "10 moles",
+      "0.1 moles",
+      "3 moles"
+    ],
+    "correcta": 0,
+    "explicacion": "<div class='example-card is-practice'><div style='text-align:center; margin-bottom:8px;'><b>Despeje:</b> $$ n = \\frac{PV}{RT} $$</div>Sustituyendo valores:<br>$$ n = \\frac{3 \\times 8.2}{0.082 \\times 300} $$<br>$$ n = \\frac{24.6}{24.6} = \\mathbf{1 \\text{ mol}} $$</div>"
+  },
+  {
+    "id": "quim-gas-05",
+    "nivel": "avanzado",
+    "tema": "Teoría Cinética",
+    "pregunta": "¿Por qué la presión de un neumático aumenta después de un viaje largo en carretera?",
+    "opciones": [
+      "Porque entra más aire al neumático",
+      "Porque la fricción calienta el aire dentro, aumentando la velocidad de las partículas y sus choques",
+      "Porque el caucho se encoge",
+      "Es una ilusión, la presión baja"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><b style='color:#E74C3C;'>Ley de Gay-Lussac:</b><br>El volumen del neumático es casi constante.<br>Al rodar, la fricción genera calor ($T \\uparrow$).<br>Más calor = Partículas más rápidas = Golpes más fuertes = Mayor Presión ($P \\uparrow$).</div>"
+  }
+]

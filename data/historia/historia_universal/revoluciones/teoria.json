@@ -1,0 +1,179 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "hist-historia-uni-revoluciones",
+    "materia": "Historia",
+    "bloque": "Historia Universal",
+    "tema": "El Siglo de las Luces y la caída del Absolutismo",
+    "niveles": [
+      "secundaria",
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": []
+  },
+  "secciones": [
+    {
+      "id": "la-ilustracion-el-siglo-de-las-luces",
+      "titulo": "La Ilustración (El Siglo de las Luces)",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Un movimiento intelectual (S. XVIII) que decía que la Razón (luz) debía acabar con la ignorancia y tiranía (oscuridad)."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "💡 La Enciclopedia",
+              "descripcion": "Diderot y D'Alembert recopilaron todo el conocimiento humano en libros para educar al pueblo. \"Saber es poder\".",
+              "tono": "principal"
+            },
+            {
+              "titulo": "🧠 Los Pensadores",
+              "descripcion": "• **Montesquieu:** División de Poderes (Ejecutivo, Legislativo, Judicial).\n• **Rousseau:** Contrato Social (El pueblo tiene la soberanía, no el rey).\n• **Voltaire:** Libertad de expresión y tolerancia.",
+              "tono": "principal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "independencia-de-las-13-colonias-1776",
+      "titulo": "Independencia de las 13 Colonias (1776)",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "El primer lugar donde pusieron en práctica las ideas de la Ilustración. Nacimiento de EE.UU."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "advertencia",
+          "titulo": "🇺🇸 4 de Julio de 1776",
+          "texto": "Los colonos ingleses se rebelaron contra el Rey Jorge III porque les cobraba impuestos (té, timbre) sin dejarles votar.\n**Líderes:** George Washington, Thomas Jefferson, Benjamin Franklin.\n**Importancia:** Fue la primera democracia moderna y ejemplo para la Revolución Francesa."
+        }
+      ]
+    },
+    {
+      "id": "revolucion-francesa-1789-el-gran-cambio",
+      "titulo": "Revolución Francesa (1789): El Gran Cambio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "El evento político más importante de la historia moderna. Acabó con el Antiguo Régimen."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "🇫🇷 Libertad, Igualdad, Fraternidad",
+              "descripcion": "El pueblo de París, hambriento, toma la prisión de **La Bastilla (14 Julio 1789)**. El Rey Luis XVI y María Antonieta terminan en la guillotina.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "📄 Declaración de los Derechos del Hombre",
+              "descripcion": "Documento base: Todos los hombres nacen libres e iguales ante la ley.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "🩸 El Terror",
+              "descripcion": "Robespierre toma el poder y guillotina a miles de \"enemigos\". Al final, él también fue guillotinado.",
+              "tono": "principal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "la-era-napoleonica-1799-1815",
+      "titulo": "La Era Napoleónica (1799-1815)",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Napoleón Bonaparte pone orden en el caos, se corona Emperador y conquista casi toda Europa."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "titulo": "🐎 La Expansión",
+          "texto": "Napoleón expandió las ideas liberales (Código Civil) a la fuerza.\nInvadió España en 1808 (lo que provocó la Independencia de México).\n**El Fin:** Fue derrotado definitivamente en la **Batalla de Waterloo (1815)**."
+        }
+      ]
+    },
+    {
+      "id": "revolucion-industrial-s-xviii-xix",
+      "titulo": "Revolución Industrial (S. XVIII - XIX)",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Mientras Francia cambiaba leyes, Inglaterra cambiaba herramientas. Dejamos de usar las manos y empezamos a usar máquinas."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "🏭 Máquina de Vapor",
+              "descripcion": "Perfeccionada por **James Watt**. Usaba carbón para mover telares y trenes.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "👥 Clases Sociales",
+              "descripcion": "Surgen dos nuevas clases rivales:\n**Burguesía:** Dueños de las fábricas (Ricos).\n**Proletariado:** Obreros que venden su trabajo (Pobres).",
+              "tono": "exito"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

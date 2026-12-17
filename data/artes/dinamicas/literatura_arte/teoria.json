@@ -1,0 +1,130 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "arte-dinamicas-literatura-arte",
+    "materia": "Artes",
+    "bloque": "Artes Dinámicas (Tiempo)",
+    "tema": "Literatura y Poesía",
+    "niveles": [
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": []
+  },
+  "secciones": [
+    {
+      "id": "el-arte-de-la-palabra-verso-y-prosa",
+      "titulo": "El Arte de la Palabra: Verso y Prosa",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Hay dos formas de escribir. Una llena la hoja (Prosa) y la otra busca el ritmo (Verso)."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "📖 Prosa",
+              "descripcion": "Es como hablamos normalmente. Ocupa todo el renglón. Se organiza en **Párrafos**.\nUso: Novelas, Cuentos, Noticias.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "🎼 Verso (Poesía)",
+              "descripcion": "Tiene ritmo y musicalidad. Corta las líneas antes del final. Se organiza en **Estrofas**.\nUso: Poemas, Canciones.",
+              "tono": "alerta"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "figuras-retoricas-pintar-con-ideas",
+      "titulo": "Figuras Retóricas: Pintar con ideas",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "El poeta no dice 'tus ojos son azules'. Usa trucos para que suene hermoso."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "🔄 Metáfora (La Reina)",
+              "descripcion": "Sustituir una palabra por otra que se le parece, sin usar nexos.\nEj: \"Las **perlas** de tu boca\" (en lugar de dientes).",
+              "tono": "definicion"
+            },
+            {
+              "titulo": "⚖️ Símil o Comparación",
+              "descripcion": "Comparar dos cosas usando la palabra **\"como\"** o \"cual\".\nEj: \"Tus ojos son **como** el mar\".",
+              "tono": "exito"
+            },
+            {
+              "titulo": "🔥 Hipérbole",
+              "descripcion": "Exagerar brutalmente para dar emoción.\nEj: \"Lloré un río de lágrimas\" o \"Te bajé la luna\".",
+              "tono": "principal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "la-rima-el-eco",
+      "titulo": "La Rima: El eco",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Es la repetición de sonidos al final de los versos."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Consonante (Perfecta)",
+              "descripcion": "Coinciden vocales Y consonantes.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Asonante (Imperfecta)",
+              "descripcion": "Solo coinciden las vocales.",
+              "tono": "principal"
+            }
+          ]
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "Canci**ón** / Coraz**ón**.\nNi**ñ**o / V**i**v**o**."
+        }
+      ]
+    }
+  ]
+}

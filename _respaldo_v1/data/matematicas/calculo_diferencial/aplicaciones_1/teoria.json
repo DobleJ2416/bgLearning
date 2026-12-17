@@ -1,0 +1,51 @@
+{
+  "meta": {
+    "uuid": "calc-aplicaciones-001",
+    "bloque": "Cálculo Diferencial",
+    "tema": "Aplicaciones: Tangente y L'Hôpital (Visual Pro)",
+    "video_info": {
+      "url": "https://youtu.be/dummy",
+      "id_youtube": "dummy",
+      "duracion": "15 min"
+    },
+    "tags": ["recta-tangente", "lhopital", "limites", "linealizacion", "aproximacion"]
+  },
+  "contenido": [
+    {
+      "id": "app-der-01",
+      "orden": 1,
+      "tipo_visual": "html_custom",
+      "titulo": "1. Ecuación de la Recta Tangente",
+      "texto": "Para construir la recta que 'roe' a la curva en un punto exacto, usamos la famosa fórmula 'Punto-Pendiente'. Imagina que es una receta que pide exactamente dos ingredientes:",
+      "niveles": ["prepa", "uni"],
+      "contenido_html": "<div class='example-card is-theory' style='padding:20px;'><div class='hero-math-box' style='background:var(--surface); border:1px solid var(--border-color); padding:15px; margin-bottom:15px;'><div class='hero-formula' style='font-size:1.5rem;'>$$y - \\mathbf{\\textcolor{#4A90E2}{y_1}} = \\mathbf{\\textcolor{#E74C3C}{m}}(x - \\mathbf{\\textcolor{#4A90E2}{x_1}})$$</div></div><div style='display:flex; flex-direction:row; flex-wrap:nowrap; gap:15px; width:100%; align-items:stretch;'><div class='box-result' style='flex:1; border-color:var(--primary); background:rgba(74, 144, 226, 0.05); text-align:center;'><div style='font-weight:900; color:var(--primary); margin-bottom:5px;'>Ingrediente 1: El Ancla</div><div style='font-family:monospace; font-size:1.2rem; font-weight:bold; margin-bottom:5px;'>$$(\\mathbf{\\textcolor{#4A90E2}{x_1}}, \\mathbf{\\textcolor{#4A90E2}{y_1}})$$</div><div style='font-size:0.8rem; color:var(--text);'>El punto exacto de la curva. Si solo te dan la $x$, evalúala en $f(x)$ para sacar la $y$.</div></div><div class='box-result' style='flex:1; border-color:var(--wrong); background:rgba(231, 76, 60, 0.05); text-align:center;'><div style='font-weight:900; color:var(--wrong); margin-bottom:5px;'>Ingrediente 2: Inclinación</div><div style='font-family:monospace; font-size:1.2rem; font-weight:bold; margin-bottom:5px;'>$$\\mathbf{\\textcolor{#E74C3C}{m}} = f'(\\mathbf{\\textcolor{#4A90E2}{x_1}})$$</div><div style='font-size:0.8rem; color:var(--text);'>Derivas la función y sustituyes la $x$ del punto para obtener un número.</div></div></div></div>",
+      "puntos_clave": [
+        "En los exámenes, casi siempre te dan la función original y el valor de $\\mathbf{\\textcolor{#4A90E2}{x_1}}$. Tu trabajo es calcular $\\mathbf{\\textcolor{#4A90E2}{y_1}}$ (evaluando) y $\\mathbf{\\textcolor{#E74C3C}{m}}$ (derivando y evaluando)."
+      ]
+    },
+    {
+      "id": "app-der-02",
+      "orden": 2,
+      "tipo_visual": "html_custom",
+      "titulo": "2. Regla de L'Hôpital (El Rescate)",
+      "texto": "Si al evaluar un límite te encuentras con un 'callejón sin salida' matemático, L'Hôpital viene al rescate. El truco es derivar el numerador y el denominador <b>por separado</b>.",
+      "niveles": ["prepa", "uni"],
+      "contenido_html": "<div class='example-card is-definition' style='padding:15px;'><div style='display:flex; flex-direction:row; flex-wrap:nowrap; gap:15px; width:100%; align-items:stretch;'><div class='box-result' style='flex:1; border-color:var(--wrong); background:rgba(231, 76, 60, 0.05); text-align:center;'><div style='font-weight:900; color:var(--wrong); margin-bottom:10px;'>El Problema (Indeterminación)</div><div style='font-family:monospace; font-size:1.3rem; margin-bottom:5px; font-weight:bold;'>$$\\frac{0}{0} \\quad \\text{o} \\quad \\frac{\\infty}{\\infty}$$</div><div style='font-size:0.85rem; color:var(--text);'>¡Solo funciona si al evaluar el límite te topas con uno de estos dos monstruos!</div></div><div class='box-result' style='flex:1; border-color:var(--success); background:rgba(46, 204, 113, 0.05); text-align:center;'><div style='font-weight:900; color:var(--success); margin-bottom:10px;'>La Ejecución (Magia)</div><div style='font-family:monospace; font-size:1.2rem; margin-bottom:5px; font-weight:bold;'>$$\\lim_{x \\to c} \\frac{f(x)}{g(x)} = \\lim_{x \\to c} \\frac{\\mathbf{\\textcolor{#E74C3C}{f'(x)}}}{\\mathbf{\\textcolor{#E74C3C}{g'(x)}}}$$</div><div style='font-size:0.85rem; color:var(--text);'>Derivas arriba $\\div$ Derivas abajo. Luego vuelves a evaluar.</div></div></div></div>",
+      "puntos_clave": [
+        "<b>¡Peligro Mortal!</b> Al aplicar L'Hôpital NO se usa la 'Regla del Cociente'. Se deriva el de arriba por su cuenta, y el de abajo por su cuenta."
+      ]
+    },
+    {
+      "id": "app-der-03",
+      "orden": 3,
+      "tipo_visual": "html_custom",
+      "titulo": "3. Linealización (La Lupa de Aproximación)",
+      "texto": "Si le haces muchísimo zoom a una curva suave, se empieza a ver como una línea recta. Usamos este truco para aproximar cálculos horribles (como $\\sqrt{4.1}$) usando sumas y multiplicaciones simples.",
+      "niveles": ["prepa", "uni"],
+      "contenido_html": "<div class='example-card is-engineering' style='padding:20px;'><div class='hero-math-box' style='background:var(--surface); border:1px solid var(--border-color); padding:15px; margin-bottom:15px;'><div class='hero-formula' style='font-size:1.3rem;'>$$L(x) \\approx f(\\mathbf{\\textcolor{#4A90E2}{a}}) + f'(\\mathbf{\\textcolor{#4A90E2}{a}})(x - \\mathbf{\\textcolor{#4A90E2}{a}})$$</div></div><div style='text-align:center; font-size:0.95rem; color:var(--text);'>¡No es una fórmula nueva! Es exactamente la misma ecuación de la <strong>Recta Tangente</strong> que vimos en el primer paso, pero con la 'y' ya despejada. La letra $\\mathbf{\\textcolor{#4A90E2}{a}}$ es un número 'fácil' cercano al que quieres calcular (ej. si quieres $\\sqrt{4.1}$, usas $a=4$).</div></div>",
+      "puntos_clave": [
+        "Mientras más cerca esté tu valor de $x$ del valor 'ancla' de $a$, más perfecta y exacta será tu aproximación."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,261 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "cien-fisica-hidraulica",
+    "materia": "Ciencias Experimentales",
+    "bloque": "Física",
+    "tema": "Hidráulica (Presión y Principios)",
+    "niveles": [
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": []
+  },
+  "secciones": [
+    {
+      "id": "densidad-rho",
+      "titulo": "Densidad ($\\rho$)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Es la 'apretadura' de la materia. Nos dice cuánta masa cabe en un volumen determinado."
+        },
+        {
+          "tipo": "formula",
+          "latex": "\\rho = \\frac{m}{V}",
+          "tono": "principal"
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "$1000 \\text{ kg/m}^3$ (Sistema Int.)",
+              "descripcion": "",
+              "tono": "principal"
+            },
+            {
+              "titulo": "$1 \\text{ g/cm}^3$ (Común)",
+              "descripcion": "",
+              "tono": "principal"
+            }
+          ],
+          "titulo": "Valores Clave (Agua)"
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "**⚠ Conversión:**\nPara pasar de $g/cm^3$ a $kg/m^3$, multiplica por **1000**."
+        }
+      ]
+    },
+    {
+      "id": "presion-p",
+      "titulo": "Presión ($P$)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "No es lo mismo que fuerza. Es la fuerza repartida sobre un área. (Por eso los tacones de aguja duelen más que los tenis)."
+        },
+        {
+          "tipo": "formula",
+          "latex": "P = \\frac{F}{A}",
+          "tono": "principal"
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "$F$",
+              "descripcion": "Fuerza perpendicular ($N$).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "$A$",
+              "descripcion": "Área de contacto ($m^2$).",
+              "tono": "principal"
+            }
+          ]
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "Unidad: **Pascal (**$Pa = N/m^2$**)**"
+        }
+      ]
+    },
+    {
+      "id": "presion-hidrostatica-p-h",
+      "titulo": "Presión Hidrostática ($P_h$)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Es el peso del agua encima de ti. Mientras más profundo nades, más presión sientes en los oídos."
+        },
+        {
+          "tipo": "formula",
+          "latex": "P_h = \\rho \\cdot g \\cdot h",
+          "tono": "principal"
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "Depende solo de la **Profundidad (**$h$**)**, no de la forma del recipiente.\n\n**🛑 Ojo:**\n$h$ se mide desde la superficie libre hacia abajo."
+        }
+      ]
+    },
+    {
+      "id": "principio-de-pascal-prensa-hidraulica",
+      "titulo": "Principio de Pascal (Prensa Hidráulica)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La magia de multiplicar fuerza. 'Si aplicas presión a un líquido encerrado, se transmite igual a todas partes'."
+        },
+        {
+          "tipo": "formula",
+          "latex": "\\frac{F_1}{A_1} = \\frac{F_2}{A_2}",
+          "tono": "principal"
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "titulo": "Traducción",
+          "texto": "Una fuerza pequeña en un émbolo chico ($A_1$) levanta un peso enorme en el émbolo grande ($A_2$).\nAsí funcionan los frenos y los gatos hidráulicos."
+        }
+      ]
+    },
+    {
+      "id": "principio-de-arquimedes-empuje",
+      "titulo": "Principio de Arquímedes (Empuje)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Todo objeto sumergido recibe un empuje hacia arriba. Por eso te sientes ligero en la alberca."
+        },
+        {
+          "tipo": "formula",
+          "latex": "E = \\rho_{\\text{liq}} \\cdot g \\cdot V_{\\text{sum}}",
+          "tono": "principal"
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Si Peso > Empuje $\\to$ Se hunde.",
+              "descripcion": "",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Si Peso < Empuje $\\to$ Flota.",
+              "descripcion": "",
+              "tono": "principal"
+            }
+          ],
+          "titulo": "El Empuje ($E$) es igual al Peso del líquido desalojado."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "**Flotación:**"
+        }
+      ]
+    },
+    {
+      "id": "hidrodinamica-ecuacion-de-continuidad",
+      "titulo": "Hidrodinámica: Ecuación de Continuidad",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "¿Qué pasa si tapas la mitad de la manguera con el dedo? El agua sale más rápido."
+        },
+        {
+          "tipo": "formula",
+          "latex": "A_1 \\cdot v_1 = A_2 \\cdot v_2",
+          "tono": "principal"
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "El caudal ($Q$) se conserva.\nSi el área se reduce ($A \\downarrow$), la velocidad aumenta ($v \\uparrow$) obligatoriamente."
+        }
+      ]
+    },
+    {
+      "id": "principio-de-bernoulli-concepto",
+      "titulo": "Principio de Bernoulli (Concepto)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Explica por qué vuelan los aviones. Relaciona presión y velocidad en un fluido."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "titulo": "Regla de Oro",
+          "texto": "Donde la velocidad del fluido es **MAYOR**, la presión es **MENOR**.\n$P + \\frac{1}{2}\\rho v^2 + \\rho gh = \\text{cte}$\n(Conservación de energía en fluidos)."
+        }
+      ]
+    }
+  ]
+}

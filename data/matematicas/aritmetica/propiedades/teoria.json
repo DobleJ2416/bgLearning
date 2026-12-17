@@ -1,0 +1,238 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "mate-aritmetica-propiedades",
+    "materia": "Matemáticas",
+    "bloque": "Aritmética",
+    "tema": "Propiedades de los Reales",
+    "niveles": [
+      "secundaria",
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": []
+  },
+  "secciones": [
+    {
+      "id": "estructura-de-campo",
+      "titulo": "Estructura de Campo",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Los Reales forman un 'Campo'. Esto significa que cumplen 11 leyes fundamentales divididas en dos operaciones: Suma y Multiplicación."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "Total de Axiomas\n11\n5 de Suma + 5 de Mult. + 1 Distributiva"
+        }
+      ],
+      "puntosClave": [
+        "Estas leyes permiten que el álgebra funcione.",
+        "Si falla una, no es un Campo."
+      ]
+    },
+    {
+      "id": "axiomas-de-cerradura-clausura",
+      "titulo": "Axiomas de Cerradura (Clausura)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Si operas reales, obtienes reales. No te sales del universo numérico."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "1. Cerradura de Suma",
+              "descripcion": "$(a+b) \\in \\mathbb{R}$",
+              "tono": "principal"
+            },
+            {
+              "titulo": "2. Cerradura de Mult.",
+              "descripcion": "$(ab) \\in \\mathbb{R}$",
+              "tono": "principal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "axiomas-de-conmutatividad",
+      "titulo": "Axiomas de Conmutatividad",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "El orden de los factores no altera el resultado."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "3. Suma\nCambio de lugar\n\n$a+b = b+a$\n\n4. Multiplicación\nCambio de lugar\n\n$ab = ba$"
+        }
+      ]
+    },
+    {
+      "id": "axiomas-de-asociatividad",
+      "titulo": "Axiomas de Asociatividad",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Los paréntesis son flexibles si la operación es la misma."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "5. Asociativa Suma",
+              "descripcion": "$(a+b)+c = a+(b+c)$",
+              "tono": "principal"
+            },
+            {
+              "titulo": "6. Asociativa Mult.",
+              "descripcion": "$(ab)c = a(bc)$",
+              "tono": "principal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "axioma-de-distributividad",
+      "titulo": "Axioma de Distributividad",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "El puente entre la suma y la multiplicación. El factor de afuera se reparte."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "7. Distributiva\n$a(b + c) = ab + ac$\nConecta las dos operaciones."
+        }
+      ]
+    },
+    {
+      "id": "axiomas-de-identidad-neutros",
+      "titulo": "Axiomas de Identidad (Neutros)",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Elementos que no alteran al número original."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "8. Neutro Aditivo\nEs el Cero\n\n$a+0 = a$\n\n9. Neutro Mult.\nEs el Uno\n\n$a \\cdot 1 = a$"
+        }
+      ]
+    },
+    {
+      "id": "axiomas-de-inversos",
+      "titulo": "Axiomas de Inversos",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Elementos que anulan al número original, regresándolo al Neutro."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "10. Inverso Aditivo\nDa Cero\n\n$a + (-a) = 0$\n\n11. Inverso Mult.\nDa Uno (si a≠0)\n\n$a \\cdot a^{-1} = 1$"
+        }
+      ]
+    },
+    {
+      "id": "axioma-de-tricotomia-orden",
+      "titulo": "Axioma de Tricotomía (Orden)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Este es el Axioma #12. Define el orden estricto de los reales."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "Para dos reales $a$ y $b$, SOLO una opción es verdadera:\n$a < b$\n$a = b$\n$a > b$"
+        }
+      ],
+      "puntosClave": [
+        "No hay ambigüedad: o es menor, o es igual, o es mayor.",
+        "Fundamental para Desigualdades."
+      ]
+    }
+  ]
+}

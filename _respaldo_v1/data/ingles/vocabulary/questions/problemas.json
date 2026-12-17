@@ -1,0 +1,20 @@
+[
+  {
+    "id": "ing-quest-01",
+    "nivel": "básico",
+    "tema": "WH Questions",
+    "pregunta": "______ is your birthday? - It's in October.",
+    "opciones": ["Where", "What", "When", "Who"],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #3498DB; padding-left:10px;'><div style='color:#2980B9; font-weight:bold;'>📅 Pista: Tiempo</div>La respuesta es una fecha/mes ('In October'). La palabra para preguntar por tiempo es <b>When</b>.</div></div>"
+  },
+  {
+    "id": "ing-quest-02",
+    "nivel": "intermedio",
+    "tema": "Prepositions",
+    "pregunta": "The class starts ______ 8:00 AM.",
+    "opciones": ["in", "on", "at", "to"],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #C0392B; padding-left:10px;'><div style='color:#C0392B; font-weight:bold;'>⌚ Pista: Hora exacta</div>Para horas específicas del reloj, siempre usamos la preposición <b>At</b>.</div></div>"
+  }
+]

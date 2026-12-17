@@ -1,0 +1,72 @@
+[
+  {
+    "id": "gra-com-01",
+    "nivel": "básico",
+    "tema": "Objeto Directo (OD)",
+    "pregunta": "En la oración: 'El carpintero reparó la mesa ayer', ¿qué parte funciona como Objeto Directo?",
+    "opciones": [
+      "Ayer",
+      "El carpintero",
+      "Reparó",
+      "La mesa"
+    ],
+    "correcta": 3,
+    "explicacion": "<div class='example-card is-theory'><b>Prueba de Fuego:</b><br>1. ¿Qué reparó? $\\to$ La mesa.<br>2. Sustitución: \"El carpintero <b style='color:#3498DB;'>LA</b> reparó\".<br>Como admite 'LA', es sin duda <b style='color:#3498DB;'>Objeto Directo</b>.</div>"
+  },
+  {
+    "id": "gra-com-02",
+    "nivel": "básico",
+    "tema": "Objeto Indirecto (OI)",
+    "pregunta": "Analiza la parte en negrita: 'El jefe entregó el premio <b>al empleado</b>'. ¿Qué función cumple?",
+    "opciones": [
+      "Objeto Directo (OD)",
+      "Objeto Indirecto (OI)",
+      "Sujeto",
+      "Circunstancial"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-practice'><b>El Destinatario:</b><br>1. ¿A quién entregó? $\\to$ Al empleado.<br>2. Sustitución: \"El jefe <b style='color:#9B59B6;'>LE</b> entregó el premio\".<br>El pronombre 'LE' confirma que es <b style='color:#9B59B6;'>Objeto Indirecto</b>.</div>"
+  },
+  {
+    "id": "gra-com-03",
+    "nivel": "intermedio",
+    "tema": "La Trampa de la 'A' (OD vs OI)",
+    "pregunta": "Cuidado con esta: En la frase 'Ayer vi <b>a María</b> en el cine', la parte en negrita es:",
+    "opciones": [
+      "Objeto Indirecto (porque empieza con 'a')",
+      "Objeto Directo",
+      "Sujeto",
+      "Circunstancial de Compañía"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><b>¡No caigas en la trampa!</b><br>Aunque tenga 'a', María recibe la acción de ver directamente.<br>Prueba: ¿LE vi? (Incorrecto/Leísmo) vs <b>LA vi</b> (Correcto).<br>Al sustituirse por <b style='color:#3498DB;'>LA</b>, confirmamos que es <b style='color:#3498DB;'>Objeto Directo</b>.</div>"
+  },
+  {
+    "id": "gra-com-04",
+    "nivel": "intermedio",
+    "tema": "Circunstanciales (CC)",
+    "pregunta": "Identifica el tipo de complemento circunstancial en: 'Cortó el papel <b>con unas tijeras</b>'.",
+    "opciones": [
+      "CC de Modo (¿Cómo?)",
+      "CC de Instrumento (¿Con qué?)",
+      "CC de Lugar (¿Dónde?)",
+      "Objeto Indirecto"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-practice'><b>El Contexto:</b><br>Responde a la pregunta <i>¿Con qué cortó?</i>.<br>Es un <b style='color:#E67E22;'>CC de Instrumento</b>. (Nota: En muchos exámenes básicos se agrupa dentro de Modo, pero Instrumento es más preciso).</div>"
+  },
+  {
+    "id": "gra-com-05",
+    "nivel": "avanzado",
+    "tema": "Sustitución Doble",
+    "pregunta": "Si sustituimos los dos objetos en: 'Pedro dio <b>el libro</b> <b>a Ana</b>', ¿cómo queda la oración?",
+    "opciones": [
+      "Pedro le lo dio",
+      "Pedro se lo dio",
+      "Pedro lo la dio",
+      "Pedro se la dio"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><b>Matemática Pura:</b><br>El libro (OD) $\\to$ <b>LO</b>.<br>A Ana (OI) $\\to$ <b>LE</b>.<br>Debería ser 'Pedro LE LO dio', pero el español prohíbe 'Le Lo'. El 'Le' se transforma automáticamente en <b>SE</b>.<br>Resultado: \"Pedro <b style='color:#9B59B6;'>SE</b> <b style='color:#3498DB;'>LO</b> dio\".</div>"
+  }
+]

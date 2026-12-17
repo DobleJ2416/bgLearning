@@ -1,0 +1,58 @@
+[
+  {
+    "id": "matematicas",
+    "titulo": "Matemáticas",
+    "subtitulo": "Pensamiento Lógico y Cálculo",
+    "icono": "📐",
+    "color_fondo": "#4A90E2",
+    "ruta_temario": "data/matematicas/temario.json"
+  },
+  {
+    "id": "ciencias",
+    "titulo": "Ciencias Experimentales",
+    "subtitulo": "El estudio de la naturaleza y la materia",
+    "icono": "🔬",
+    "color_fondo": "#50E3C2",
+    "ruta_temario": "data/ciencias/temario.json"
+  },
+  {
+    "id": "lenguaje",
+    "titulo": "Lenguaje y Comunicación",
+    "subtitulo": "Lectura, Gramática y Literatura",
+    "icono": "📖",
+    "color_fondo": "#F5A623",
+    "ruta_temario": "data/lenguaje/temario.json"
+  },
+  {
+    "id": "historia",
+    "titulo": "Historia",
+    "subtitulo": "México y el Mundo a través del tiempo",
+    "icono": "📜",
+    "color_fondo": "#E05858",
+    "ruta_temario": "data/historia/temario.json"
+  },
+  {
+    "id": "sociales",
+    "titulo": "Ciencias Sociales",
+    "subtitulo": "Geografía, Civismo y Entorno",
+    "icono": "🏛️",
+    "color_fondo": "#9B59B6",
+    "ruta_temario": "data/sociales/temario.json"
+  },
+  {
+    "id": "artes",
+    "titulo": "Artes",
+    "subtitulo": "Historia, Música y Expresión",
+    "icono": "🎨",
+    "color_fondo": "#E67E22",
+    "ruta_temario": "data/artes/temario.json"
+  },
+  {
+    "id": "ingles",
+    "titulo": "Inglés",
+    "subtitulo": "Grammar, Vocabulary & Reading",
+    "icono": "🇬🇧",
+    "color_fondo": "#2C3E50",
+    "ruta_temario": "data/ingles/temario.json"
+  }
+]

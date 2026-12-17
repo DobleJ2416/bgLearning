@@ -1,0 +1,340 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "mate-calculo-dife-aplicaciones-1",
+  "preguntas": [
+    {
+      "id": "mate-calculo-dife-aplicaciones-1-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Pendiente de la Tangente",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Halla la pendiente de la recta tangente a la curva $y = x^3$ en el punto $x = 2$.",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "12",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "8",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "6",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "4",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Recuerda: **Derivada = Pendiente**.\n1. Deriva: $y' = 3x^2$\n2. Evalúa en $\\mathbf{x=2}$:",
+        "formula": "m = 3(\\mathbf{2})^2 = 3(4) = \\mathbf{12}"
+      }
+    },
+    {
+      "id": "mate-calculo-dife-aplicaciones-1-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Ecuación de la Tangente",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Encuentra la ecuación de la recta tangente a $f(x) = x^2$ en el punto $(1, 1)$.",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "y = 2x - 1",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "y = 2x + 1",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "y = x",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "y = 2x - 2",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Construye la receta paso a paso:\n1. **Pendiente (**$m$**):** Deriva $2x$ y evalúa en 1 $\\to$ $\\mathbf{m=2}$.\n2. **Fórmula:** $y - y_1 = \\mathbf{m}(x - x_1)$",
+        "formula": "y - 1 = \\mathbf{2}(x - 1) \\to y = 2x - 2 + 1 \\to \\mathbf{y = 2x - 1}"
+      }
+    },
+    {
+      "id": "mate-calculo-dife-aplicaciones-1-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Tangentes Horizontales",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿En qué puntos la función $f(x) = x^3 - 3x$ tiene una tangente horizontal?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "$x = 1$ y $x = -1$",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "x = 0",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "x = 3",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "x = \\sqrt{3}",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Horizontal significa **Pendiente Cero** ($m=0$).\n1. Deriva: $3x^2 - 3$\n2. Iguala a cero y resuelve:",
+        "formula": "3x^2 - 3 = 0 \\to x^2 = 1 \\to \\mathbf{x = \\pm 1}"
+      }
+    },
+    {
+      "id": "mate-calculo-dife-aplicaciones-1-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Concepto L'Hôpital",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si un límite da $\\frac{0}{0}$, ¿qué nos permite hacer la Regla de L'Hôpital?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Derivar numerador y denominador por separado",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Usar la regla del cociente (división)",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Factorizar obligatoriamente",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Concluir que el límite no existe",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Es el 'Botón de Emergencia'.\nNo uses la regla del cociente. Simplemente derivas al de arriba y derivas al de abajo de forma **independiente**: $\\frac{f'}{g'}$."
+      }
+    },
+    {
+      "id": "mate-calculo-dife-aplicaciones-1-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Cálculo L'Hôpital",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Calcula el límite usando L'Hôpital:",
+        "formula": "\\lim_{x \\to 0} \\frac{e^x - 1}{x}",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "1",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "0",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "e",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Infinito",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Evaluación directa da $\\frac{0}{0}$. Aplicamos L'Hôpital:",
+        "formula": "\\lim_{x \\to 0} \\frac{\\mathbf{(e^x - 1)'}}{\\mathbf{(x)'}} = \\lim_{x \\to 0} \\frac{e^x}{1} = \\frac{e^0}{1} = \\mathbf{1}"
+      }
+    },
+    {
+      "id": "mate-calculo-dife-aplicaciones-1-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Concepto de Linealización",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál es la utilidad principal de la Linealización $L(x)$?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Aproximar valores de la curva usando la recta tangente (más fácil de calcular)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Encontrar las raíces exactas de la función",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Calcular el área bajo la curva",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Determinar asíntotas verticales",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Es el principio del 'Zoom'. Cerca del punto de contacto, la curva curva y la recta recta son casi gemelas. Usamos la recta porque sumar y multiplicar es más fácil que sacar raíces o potencias."
+      }
+    },
+    {
+      "id": "mate-calculo-dife-aplicaciones-1-007",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Recta Normal",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "La recta Normal es perpendicular a la Tangente. Si la pendiente tangente es $m = 2$, ¿cuál es la pendiente Normal?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "-1/2",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "2",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "-2",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "1/2",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Regla de Perpendicularidad: **Voltear y Cambiar Signo**.\nSi la tangente es $\\mathbf{2}$ ($2/1$), la normal es el recíproco negativo:",
+        "formula": "m_{\\perp} = \\mathbf{-\\frac{1}{2}}"
+      }
+    }
+  ]
+}

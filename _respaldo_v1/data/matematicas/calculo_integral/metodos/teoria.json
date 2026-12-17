@@ -1,0 +1,51 @@
+{
+  "meta": {
+    "uuid": "calc-metodos-001",
+    "bloque": "Cálculo Integral",
+    "tema": "Métodos de Integración (Visual Pro)",
+    "video_info": {
+      "url": "https://youtu.be/dummy",
+      "id_youtube": "dummy",
+      "duracion": "25 min"
+    },
+    "tags": ["sustitucion", "por-partes", "sustitucion-trig", "fracciones-parciales"]
+  },
+  "contenido": [
+    {
+      "id": "met-01",
+      "orden": 1,
+      "tipo_visual": "html_custom",
+      "titulo": "1. Cambio de Variable (Sustitución)",
+      "texto": "Es el método de 'limpieza'. Usamos una letra nueva (\\( u \\)) para simplificar una función compuesta. La condición mágica es que la derivada de esa \\( u \\) debe estar 'viva' dentro de la integral.",
+      "niveles": ["prepa", "uni"],
+      "contenido_html": "<div class='example-card is-theory' style='padding:15px;'><div style='display:flex; flex-direction:row; flex-wrap:nowrap; gap:10px; width:100%; align-items:stretch;'><div class='box-result' style='flex:1; border-color:var(--primary); background:rgba(74, 144, 226, 0.05); text-align:left;'><div style='font-weight:900; color:var(--primary); margin-bottom:10px; text-align:center;'>1. Identificar u y du</div><div style='font-family:monospace; font-size:1.1rem; text-align:center; margin-bottom:5px;'>$$ \\int 2x(x^2+1)^5 \\, dx $$</div><div style='font-size:0.8rem; margin-top:5px;'>$\\bullet \\ \\mathbf{\\textcolor{#4A90E2}{u}} = x^2+1$<br>$\\bullet \\ \\mathbf{\\textcolor{#E74C3C}{du}} = 2x \\, dx$</div></div><div style='font-size:1.5rem; color:var(--text-light); display:flex; align-items:center;'>➡️</div><div class='box-result' style='flex:1; border-color:var(--success); background:rgba(46, 204, 113, 0.05); text-align:left;'><div style='font-weight:900; color:var(--success); margin-bottom:10px; text-align:center;'>2. Sustituir e Integrar</div><div style='font-family:monospace; font-size:1.1rem; text-align:center; margin-bottom:5px;'>$$ \\int \\mathbf{\\textcolor{#4A90E2}{u}}^5 \\, \\mathbf{\\textcolor{#E74C3C}{du}} $$</div><div style='font-size:0.8rem; margin-top:5px; text-align:center;'>Resultado en \\( u \\):<br>$$ \\frac{\\mathbf{\\textcolor{#4A90E2}{u}}^6}{6} + C $$</div></div><div style='font-size:1.5rem; color:var(--text-light); display:flex; align-items:center;'>➡️</div><div class='box-result' style='flex:1; border-color:var(--accent); background:rgba(230, 126, 34, 0.05); text-align:left;'><div style='font-weight:900; color:var(--accent); margin-bottom:10px; text-align:center;'>3. Volver a la X</div><div style='font-family:monospace; font-size:1.1rem; text-align:center; font-weight:bold; color:var(--success);'>$$ \\frac{(x^2+1)^6}{6} + C $$</div><div style='font-size:0.75rem; margin-top:10px; text-align:center; color:var(--text-light);'>¡Misión cumplida!</div></div></div></div>"
+    },
+    {
+      "id": "met-02",
+      "orden": 2,
+      "tipo_visual": "html_custom",
+      "titulo": "2. Integración por Partes",
+      "texto": "Se usa para productos de funciones distintas (ej: algebraica por exponencial). La mnemotecnia clásica es: <b>'Un Día Vi Una Vaca Vestida De Uniforme'</b>.",
+      "niveles": ["prepa", "uni"],
+      "contenido_html": "<div class='example-card is-definition' style='padding:20px;'><div class='hero-math-box' style='background:var(--surface); border:1px solid var(--border-color); padding:15px; margin-bottom:15px;'><div class='hero-formula' style='font-size:1.3rem;'>$$ \\int u \\, dv = uv - \\int v \\, du $$</div></div><div style='display:flex; flex-direction:row; flex-wrap:nowrap; gap:10px; width:100%; align-items:stretch;'><div class='box-result' style='flex:1; border-color:var(--primary); background:rgba(74, 144, 226, 0.05); text-align:left;'><div style='font-weight:900; color:var(--primary); margin-bottom:5px; text-align:center;'>Paso 1: ILATE</div><div style='font-size:0.8rem; margin-bottom:5px;'>Usa ILATE para elegir \\( u \\):</div><div style='font-size:0.8rem;'>$\\bullet \\ \\mathbf{u} = x \\to \\mathbf{du} = dx$<br>$\\bullet \\ \\mathbf{dv} = e^x dx \\to \\mathbf{v} = e^x$</div></div><div class='box-result' style='flex:1; border-color:var(--success); background:rgba(46, 204, 113, 0.05); text-align:left;'><div style='font-weight:900; color:var(--success); margin-bottom:5px; text-align:center;'>Paso 2: La Vaca</div><div style='font-size:0.8rem; margin-bottom:5px;'>Montamos la fórmula:</div><div style='font-family:monospace; font-size:0.95rem;'>$$ xe^x - \\int e^x \\, dx $$</div></div><div class='box-result' style='flex:1; border-color:var(--accent); background:rgba(230, 126, 34, 0.05); text-align:left;'><div style='font-weight:900; color:var(--accent); margin-bottom:5px; text-align:center;'>Resultado</div><div style='font-family:monospace; font-size:1.1rem; font-weight:bold; color:var(--success);'>$$ e^x(x - 1) + C $$</div></div></div></div>"
+    },
+    {
+      "id": "met-03",
+      "orden": 3,
+      "tipo_visual": "html_custom",
+      "titulo": "3. Sustitución Trigonométrica",
+      "texto": "Es el arte de eliminar raíces cuadradas feas usando triángulos rectángulos. Convertimos un problema de álgebra en uno de trigonometría simple.",
+      "niveles": ["uni"],
+      "contenido_html": "<div class='example-card is-engineering' style='padding:15px;'><div style='display:flex; flex-direction:row; flex-wrap:nowrap; gap:10px; width:100%; align-items:stretch;'><div class='box-result' style='flex:1.2; border-color:var(--wrong); background:rgba(231, 76, 60, 0.05); text-align:left;'><div style='font-weight:900; color:var(--wrong); margin-bottom:5px; text-align:center;'>La Raíz (a² - x²)</div><div style='font-size:0.8rem; margin-bottom:5px;'>Ejemplo: \\( \\sqrt{16-x^2} \\)</div><div style='font-size:0.8rem;'>$\\bullet \\ x = 4\\sin(\\theta)$<br>$\\bullet \\ dx = 4\\cos(\\theta)d\\theta$</div></div><div class='box-result' style='flex:1; border-color:var(--primary); background:rgba(74, 144, 226, 0.05); text-align:left;'><div style='font-weight:900; color:var(--primary); margin-bottom:5px; text-align:center;'>Simplificar</div><div style='font-size:0.8rem; margin-bottom:5px;'>La integral se vuelve:</div><div style='font-family:monospace; font-size:1.1rem;'>$$ \\int 1 \\, d\\theta = \\theta + C $$</div></div><div class='box-result' style='flex:1.2; border-color:var(--success); background:rgba(46, 204, 113, 0.05); text-align:left;'><div style='font-weight:900; color:var(--success); margin-bottom:5px; text-align:center;'>Regreso a X</div><div style='font-size:0.8rem; margin-bottom:5px;'>Si \\( \\sin(\\theta) = x/4 \\):</div><div style='font-family:monospace; font-size:1rem; font-weight:bold; color:var(--success);'>$$ \\arcsin(\\frac{x}{4}) + C $$</div></div></div></div>"
+    },
+    {
+      "id": "met-04",
+      "orden": 4,
+      "tipo_visual": "html_custom",
+      "titulo": "4. Fracciones Parciales",
+      "texto": "Dividir para vencer. Descomponemos una fracción compleja en una suma de fracciones simples que siempre terminan siendo logaritmos.",
+      "niveles": ["uni"],
+      "contenido_html": "<div class='example-card is-theory' style='padding:15px;'><div style='display:flex; flex-direction:row; flex-wrap:nowrap; gap:10px; width:100%; align-items:stretch;'><div class='box-result' style='flex:1; border-color:var(--text); background:var(--surface); text-align:left;'><div style='font-weight:900; color:var(--text); margin-bottom:5px; text-align:center;'>1. Factorizar</div><div style='font-family:monospace; font-size:1rem;'>$$ \\frac{2}{x^2-1} $$</div><div style='font-size:0.75rem; margin-top:5px; text-align:center;'>Se convierte en:<br>\\( (x-1)(x+1) \\)</div></div><div class='box-result' style='flex:1; border-color:var(--text); background:var(--surface); text-align:left;'><div style='font-weight:900; color:var(--text); margin-bottom:5px; text-align:center;'>2. Separar</div><div style='font-family:monospace; font-size:0.9rem;'>$$ \\frac{A}{x-1} + \\frac{B}{x+1} $$</div><div style='font-size:0.75rem; margin-top:5px; text-align:center;'>Hallamos:<br>\\( A=1, B=-1 \\)</div></div><div class='box-result' style='flex:1; border-color:var(--text); background:var(--surface); text-align:left;'><div style='font-weight:900; color:var(--text); margin-bottom:5px; text-align:center;'>3. Logaritmos</div><div style='font-family:monospace; font-size:0.85rem; font-weight:bold; color:var(--success);'>$$ \\ln|\\frac{x-1}{x+1}| + C $$</div><div style='font-size:0.75rem; margin-top:5px; text-align:center;'>Resultado final simplificado.</div></div></div></div>"
+    }
+  ]
+}

@@ -1,0 +1,1187 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "mate-calculo-inte-metodos",
+  "preguntas": [
+    {
+      "id": "mate-calculo-inte-metodos-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Concepto Sustitución",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuándo se usa el método de sustitución (cambio de variable)?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Cuando una parte de la integral es la derivada de otra parte (Madre e Hija)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Cuando hay productos de funciones sin relación",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Cuando hay divisiones de polinomios",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Siempre funciona",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Buscas el patrón 'Cadena':\nUna función interna $\\mathbf{g(x)}$ cuya derivada $\\mathbf{g'(x)}$ esté multiplicando afuera."
+      }
+    },
+    {
+      "id": "mate-calculo-inte-metodos-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Sustitución Básica",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve:\n(Usa $u = x^2 + 1$)",
+        "formula": "\\int 2x(x^2 + 1)^5 \\, dx",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "\\frac{(x^2 + 1)^6}{6} + C",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "\\frac{(x^2 + 1)^5}{5} + C",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "2(x^2 + 1)^6 + C",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "(x^2 + 1)^6 + C",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "1. Cambio: $\\mathbf{u} = x^2+1$ y $\\mathbf{du} = 2x dx$\n2. Integra: $\\int u^5 du = u^6/6$\n3. Regresa: $\\mathbf{\\frac{(x^2+1)^6}{6} + C}$"
+      }
+    },
+    {
+      "id": "mate-calculo-inte-metodos-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Fórmula Por Partes",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál es la fórmula correcta de integración por partes?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "\\int u \\, dv = uv - \\int v \\, du",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "\\int u \\, dv = uv + \\int v \\, du",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "\\int u \\, dv = u'v - uv'",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "\\int u \\, dv = v \\, du - u \\, dv",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Mnemotecnia de la Vaca:\n'**U**n Día Vi = **U**na **V**aca Vestida De **U**niforme'",
+        "formula": "\\int u \\, dv = uv - \\int v \\, du"
+      }
+    },
+    {
+      "id": "mate-calculo-inte-metodos-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Por Partes: $x e^x$",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve la integral:",
+        "formula": "\\int x e^x \\, dx",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "xe^x - e^x + C",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "xe^x + e^x + C",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "e^x(x+1) + C",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "\\frac{x^2 e^x}{2} + C",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "1. ILATE: $\\mathbf{u} = x$, $\\mathbf{dv} = e^x dx$\n2. Deriva/Integra: $du=dx$, $\\mathbf{v}=e^x$\n3. Fórmula: $xe^x - \\int e^x dx = \\mathbf{xe^x - e^x + C}$"
+      }
+    },
+    {
+      "id": "mate-calculo-inte-metodos-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Sustitución Trigonométrica Simple",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve:",
+        "formula": "\\int \\cos(3x) \\, dx",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "\\frac{\\sin(3x)}{3} + C",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "3\\sin(3x) + C",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "-\\frac{\\sin(3x)}{3} + C",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "\\frac{\\sin(x)}{3} + C",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Si $u=3x$, entonces $du=3dx$.\nNos falta un 3 multiplicando, así que compensamos dividiendo por 3:",
+        "formula": "\\mathbf{\\frac{1}{3}} \\sin(3x) + C"
+      }
+    },
+    {
+      "id": "mate-calculo-inte-metodos-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Sustitución con Exponencial",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve:",
+        "formula": "\\int x \\cdot e^{x^2} \\, dx",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "\\frac{1}{2}e^{x^2} + C",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "e^{x^2} + C",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "2e^{x^2} + C",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "x^2 e^x + C",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "1. $u=x^2 \\to du=2x dx$.\n2. Falta el 2, así que sale un $\\mathbf{1/2}$.\n3. Resultado: $\\mathbf{\\frac{1}{2}e^{x^2} + C}$"
+      }
+    },
+    {
+      "id": "mate-calculo-inte-metodos-007",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Sustitución Logarítmica",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve:",
+        "formula": "\\int \\frac{1}{x \\ln(x)} \\, dx",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "\\ln|\\ln(x)| + C",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "\\ln(x) + C",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "\\frac{(\\ln x)^2}{2} + C",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "\\frac{1}{\\ln(x)} + C",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Truco visual: Reescribe como $\\int \\frac{1}{\\ln x} \\cdot \\frac{1}{x} dx$.\nSi $\\mathbf{u} = \\ln x$, entonces $\\mathbf{du} = \\frac{1}{x} dx$.\nQueda $\\int \\frac{du}{u} = \\ln|u| = \\mathbf{\\ln|\\ln x| + C}$."
+      }
+    },
+    {
+      "id": "mate-calculo-inte-metodos-008",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Por Partes: Logaritmo",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve la integral:",
+        "formula": "\\int \\ln(x) \\, dx",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "x \\ln(x) - x + C",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "x \\ln(x) + x + C",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "\\frac{\\ln(x)}{x} + C",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "\\frac{1}{x} + C",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "¡Es por partes! $\\mathbf{u} = \\ln x, \\mathbf{dv} = dx$.\nEntonces $du = \\frac{1}{x}dx, v = x$.\nFórmula: $x\\ln x - \\int x(\\frac{1}{x})dx = \\mathbf{x\\ln x - x + C}$."
+      }
+    },
+    {
+      "id": "mate-calculo-inte-metodos-009",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Potencias de Seno",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Para integrar $\\int \\sin^3(x) \\, dx$, ¿qué estrategia usamos?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Separar $\\sin^2(x) \\cdot \\sin(x)$ y usar $\\sin^2 = 1 - \\cos^2$",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Usar $\\sin(2x) = 2\\sin(x)\\cos(x)$",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Usar identidad de ángulo mitad",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "No se puede integrar",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Estrategia Impar: Apartas una oveja (un seno) para que sea el $du$, y conviertes el resto a cosenos."
+      }
+    },
+    {
+      "id": "mate-calculo-inte-metodos-010",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Potencias Pares (Coseno)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Para integrar $\\int \\cos^2(x) \\, dx$, ¿qué identidad es obligatoria?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Ángulo Mitad: $\\cos^2(x) = \\frac{1 + \\cos(2x)}{2}$",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Pitágoras: $\\cos^2 = 1 - \\sin^2$",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Integración por partes",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Sustitución simple",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Las potencias pares son tercas. Necesitas bajarles el grado usando la fórmula del ángulo doble/mitad."
+      }
+    },
+    {
+      "id": "mate-calculo-inte-metodos-011",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Sustitución Trigonométrica (Seno)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si ves la raíz $\\sqrt{9 - x^2}$, ¿qué sustitución geométrica conviene?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "x = 3\\sin(\\theta)",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "x = 3\\tan(\\theta)",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "x = 3\\sec(\\theta)",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "x = 9\\sin(\\theta)",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Forma $a^2 - x^2$ (Hipotenusa constante).\nUsamos **Seno** para que $1 - \\sin^2$ se convierta en $\\cos^2$."
+      }
+    },
+    {
+      "id": "mate-calculo-inte-metodos-012",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Sustitución Trigonométrica (Tangente)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si ves la raíz $\\sqrt{x^2 + 16}$, ¿qué sustitución conviene?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "x = 4\\tan(\\theta)",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "x = 4\\sin(\\theta)",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "x = 4\\sec(\\theta)",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "x = 16\\tan(\\theta)",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Forma $x^2 + a^2$ (Suma de catetos).\nUsamos **Tangente** para usar la identidad $1 + \\tan^2 = \\sec^2$."
+      }
+    },
+    {
+      "id": "mate-calculo-inte-metodos-013",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Concepto Fracciones Parciales",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál es la meta del método de Fracciones Parciales?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Romper una división compleja en una suma de fracciones simples",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Multiplicar polinomios para simplificar",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Derivar el cociente",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Eliminar raíces cuadradas",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Es la estrategia 'Divide y Vencerás'.\nTransforma $\\frac{1}{Mounstruo}$ en $\\frac{A}{Simple} + \\frac{B}{Simple}$."
+      }
+    },
+    {
+      "id": "mate-calculo-inte-metodos-014",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Descomposición Fracciones",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cómo se plantea la descomposición de $\\frac{1}{x(x+1)}$?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "\\frac{A}{x} + \\frac{B}{x+1}",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "\\frac{A}{x} + \\frac{Bx}{x+1}",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "\\frac{A}{x^2+x}",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "Ax + B",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Como son factores lineales distintos abajo, a cada uno le toca una constante simple arriba ($A$ y $B$)."
+      }
+    },
+    {
+      "id": "mate-calculo-inte-metodos-015",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Integral Arco Tangente",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Esta es de memoria. Resuelve:",
+        "formula": "\\int \\frac{dx}{1 + x^2}",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "\\arctan(x) + C",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "\\arcsin(x) + C",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "\\ln(1+x^2) + C",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "\\tan(x) + C",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Es una integral inmediata fundamental.\nLa derivada de $\\arctan(x)$ es exactamente $\\frac{1}{1+x^2}$."
+      }
+    },
+    {
+      "id": "mate-calculo-inte-metodos-016",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Integral Arco Seno",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve:",
+        "formula": "\\int \\frac{dx}{\\sqrt{1 - x^2}}",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "\\arcsin(x) + C",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "\\arccos(x) + C",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "\\arctan(x) + C",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "\\ln(x) + C",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Integral inmediata. Corresponde a la función seno inverso (arco seno)."
+      }
+    },
+    {
+      "id": "mate-calculo-inte-metodos-017",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Sustitución con Ajuste",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve: $\\int x\\sqrt{x + 1} \\, dx$ haciendo $u = x+1$.",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "\\frac{2}{5}(x+1)^{5/2} - \\frac{2}{3}(x+1)^{3/2} + C",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "(x+1)^2 + C",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "Imposible de resolver",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "0",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Truco Algebraico: Si $u=x+1$, entonces $\\mathbf{x = u-1}$.\nLa integral queda $\\int (u-1)\\sqrt{u} du$. Se separan las potencias y listo."
+      }
+    },
+    {
+      "id": "mate-calculo-inte-metodos-018",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Integral de Tangente",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve:",
+        "formula": "\\int \\tan(x) \\, dx",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "\\ln|\\sec(x)| + C",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "\\ln|\\cos(x)| + C",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "\\sec^2(x) + C",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "\\ln|\\sin(x)| + C",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Escribe $\\tan = \\frac{\\sin}{\\cos}$.\nUsa $u=\\cos x, du=-\\sin x dx$.\nResultado: $-\\ln|\\cos x| = \\mathbf{\\ln|\\sec x|}$."
+      }
+    },
+    {
+      "id": "mate-calculo-inte-metodos-019",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Integral Impropia (Infinito)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Calcula el límite:",
+        "formula": "\\int_{1}^{\\infty} \\frac{1}{x^2} \\, dx",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "1",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Infinito",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "0",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Indefinido",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "1. Integra: $-1/x$.\n2. Evalúa en $\\infty$: $-1/\\infty \\to 0$.\n3. Evalúa en 1: $-1/1 = -1$.\nResta: $0 - (-1) = \\mathbf{1}$."
+      }
+    },
+    {
+      "id": "mate-calculo-inte-metodos-020",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Integral Impropia (Discontinuidad)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Calcula:",
+        "formula": "\\int_{0}^{1} \\frac{1}{\\sqrt{x}} \\, dx",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "2",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Infinito",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "1",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "0",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Aunque en $0$ explota, el área es finita.\nAntiderivada: $2\\sqrt{x}$.\nEvalúa: $2\\sqrt{1} - 2\\sqrt{0} = \\mathbf{2}$."
+      }
+    },
+    {
+      "id": "mate-calculo-inte-metodos-021",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Por Partes Cíclica",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "La integral $\\int e^x \\sin(x) \\, dx$ es famosa por ser 'Cíclica'. ¿Qué significa?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Al integrar por partes dos veces, vuelve a aparecer la integral original y se despeja",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Nunca termina de integrarse",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "El resultado siempre es cero",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Se resuelve mejor por sustitución",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Es como un boomerang. Vuelve a salir $\\int e^x \\sin x$ con signo cambiado. La pasas sumando al otro lado y divides por 2."
+      }
+    },
+    {
+      "id": "mate-calculo-inte-metodos-022",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Fracciones Parciales (Cuadrático)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "En $\\frac{1}{x(x^2 + 1)}$, ¿qué numerador le corresponde al término cuadrático $(x^2 + 1)$?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Bx + C",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "B",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "Bx",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "C",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Regla: Si el denominador es cuadrático irreducible ($x^2+1$), arriba va un polinomio lineal ($\\mathbf{Bx+C}$)."
+      }
+    },
+    {
+      "id": "mate-calculo-inte-metodos-023",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Integral Secante Cuadrada",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve:",
+        "formula": "\\int \\sec^2(x) \\, dx",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "\\tan(x) + C",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "\\sec(x) + C",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "\\cos(x) + C",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "\\cot(x) + C",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Inmediata. Solo recuerda: ¿Quién tiene derivada $\\sec^2$? La $\\mathbf{\\tan(x)}$."
+      }
+    },
+    {
+      "id": "mate-calculo-inte-metodos-024",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Cambio de Variable Definido",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si haces $u = x^2$ en la integral definida $\\int_{0}^{2} \\dots dx$, ¿cuáles son los nuevos límites para $u$?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "De 0 a 4",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "De 0 a 2",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "De 0 a 1",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "No cambian",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Debes transformar los límites:",
+        "pasos": [
+          "Si $x=0 \\to u=0^2=0$.",
+          "Si $x=2 \\to u=2^2=\\mathbf{4}$."
+        ]
+      }
+    },
+    {
+      "id": "mate-calculo-inte-metodos-025",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Completar Cuadrado",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Para integrar $\\frac{1}{x^2 + 2x + 2}$, ¿qué técnica inicial usas?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Completar el trinomio cuadrado perfecto",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Fracciones parciales",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Por partes",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Sustitución simple",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "El denominador no factoriza bonito.\nCompletas el cuadrado para que se vea como $\\frac{1}{(x+1)^2 + 1}$ y sea una arco tangente."
+      }
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "meta": {
+    "materia": "Artes",
+    "bloque": "Artes Dinámicas",
+    "tema": "Cine y Fotografía"
+  },
+  "contenido": [
+    {
+      "titulo": "1. Fotografía: Escribir con Luz",
+      "texto": "La palabra viene del griego (Foto=Luz, Grafía=Escritura). Es capturar un instante eterno.",
+      "formula": "<div class='example-card is-theory'><div style='border-left:4px solid #F39C12; padding-left:10px;'><div style='font-weight:bold; color:#D35400;'>📸 La Cámara Oscura</div><div style='font-size:0.9em; margin-bottom:5px;'>El principio básico: La luz entra por un agujero pequeño y proyecta la imagen invertida al fondo. Hoy usamos sensores digitales, pero la regla es la misma: <b>Sin luz, no hay foto.</b></div></div></div>"
+    },
+    {
+      "titulo": "2. Cine: La Ilusión del Movimiento",
+      "texto": "El cine no es movimiento real. Son muchas fotos fijas pasando muy rápido (24 por segundo) para engañar al cerebro.",
+      "formula": "<div class='example-card is-theory'><div style='display:flex; flex-direction:column; gap:8px;'><div style='background:rgba(52, 152, 219, 0.1); border-left:4px solid #3498DB; padding:8px;'><div style='font-weight:bold; color:#2980B9;'>🎥 El Séptimo Arte</div><div style='font-size:0.9em;'>Nació en 1895 con los <b>Hermanos Lumière</b>. Combina todas las demás artes: tiene literatura (guion), pintura (fotografía), música (banda sonora) y teatro (actuación).</div></div></div></div>"
+    },
+    {
+      "titulo": "3. Lenguaje Cinematográfico: Los Planos",
+      "texto": "¿Qué tanto vemos del personaje? Eso nos dice qué sentir.",
+      "formula": "<div class='example-card is-theory'><div style='display:grid; grid-template-columns: 1fr 1fr; gap:10px;'><div style='background:rgba(46, 204, 113, 0.1); border-top:4px solid #27AE60; padding:8px;'><div style='color:#27AE60; font-weight:bold;'>🏞️ Gran Plano General</div><div style='font-size:0.9em;'>Se ve todo el paisaje. El personaje es una hormiga. Sirve para mostrar <b>dónde</b> estamos.</div></div><div style='background:rgba(231, 76, 60, 0.1); border-top:4px solid #C0392B; padding:8px;'><div style='color:#C0392B; font-weight:bold;'>😐 Primer Plano</div><div style='font-size:0.9em;'>Solo la cara (hombros arriba). Sirve para mostrar la <b>emoción</b> y lo que piensa el personaje.</div></div><div style='grid-column: span 2; background:rgba(155, 89, 182, 0.1); border-left:4px solid #9B59B6; padding:8px;'><div style='font-weight:bold; color:#8E44AD;'>📐 Ángulos de Cámara</div><div style='font-size:0.9em;'><b>Picado (Desde arriba):</b> Hace ver al personaje pequeño o débil.<br><b>Contrapicado (Desde abajo):</b> Hace ver al personaje gigante, poderoso o heroico.</div></div></div></div>"
+    }
+  ]
+}

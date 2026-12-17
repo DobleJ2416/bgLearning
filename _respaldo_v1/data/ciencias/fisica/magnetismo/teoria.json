@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "materia": "Física",
+    "bloque": "Magnetismo",
+    "tema": "Imanes, Campos y Materiales"
+  },
+  "contenido": [
+    {
+      "titulo": "1.1.1 El Origen del Magnetismo",
+      "texto": "¿De dónde viene la fuerza? Todo empieza en los átomos.",
+      "formula": "<div class='example-card is-theory'><b style='color:#3498DB;'>El Espín del Electrón:</b><br>Cada electrón gira sobre sí mismo como un trompo. Ese giro crea un campo magnético diminuto.<br>$\\bullet$ En la mayoría de materiales (madera/plástico), los giros se cancelan unos con otros.<br>$\\bullet$ En los imanes, los giros se <b style='color:#2ECC71;'>ALINEAN</b> y suman sus fuerzas.</div>"
+    },
+    {
+      "titulo": "1.1.2 Dominios Magnéticos",
+      "texto": "Es la razón por la que puedes convertir un clavo en un imán temporal si lo frotas.",
+      "formula": "<div class='example-card is-theory'>Imagínalos como 'pandillas' de átomos.<br>$\\bullet$ <b>Material Normal:</b> Cada pandilla apunta a donde quiere (Caos = Sin magnetismo).<br>$\\bullet$ <b>Material Imantado:</b> Todas las pandillas miran al mismo lado (Orden = Magnetismo).<br><br><div style='background:rgba(231, 76, 60, 0.1); padding:5px; border-radius:4px; border-left:3px solid #E74C3C;'><b style='color:#E74C3C;'>Tip de vida:</b> Si calientas o golpeas un imán, desordenas los dominios y pierde su poder.</div></div>"
+    },
+    {
+      "titulo": "1.2.1 Polos Magnéticos",
+      "texto": "Las zonas donde la fuerza es más intensa.",
+      "formula": "<div class='example-card is-theory'><div style='text-align:center;'>Polos Iguales (N-N)<br><b style='color:#E74C3C;'>SE REPELEN</b><br><br>Polos Opuestos (N-S)<br><b style='color:#2ECC71;'>SE ATRAEN</b></div><br><b>Inexistencia de Monopolos:</b><br>Si rompes un imán, obtienes dos imanes completos. No puedes tener un Norte sin su Sur.</div>"
+    },
+    {
+      "titulo": "1.3.1 Campo Magnético ($B$)",
+      "texto": "Es la intensidad de la influencia magnética en un punto del espacio.",
+      "formula": "<div class='example-card is-theory'><b style='color:#3498DB;'>Las Líneas de Campo:</b><br>Son invisibles, pero siguen una regla estricta:<br>$\\bullet$ <b style='color:#E74C3C;'>SALEN</b> del Polo Norte.<br>$\\bullet$ <b style='color:#3498DB;'>ENTRAN</b> al Polo Sur.<br><br><div style='border-top:1px solid rgba(150,150,150,0.3); padding-top:5px; margin-top:5px;'> Unidad SI: <b style='color:#2ECC71;'>Tesla ($T$)</b></div></div>"
+    },
+    {
+      "titulo": "1.4.1 Flujo Magnético ($\\Phi$)",
+      "texto": "Imagina que el campo magnético es lluvia. El Flujo es cuánta lluvia pasa a través de una ventana abierta.",
+      "formula": "<div class='example-card is-theory'><div style='text-align:center; margin-bottom:8px;'>$$ \\Phi = B \\cdot A \\cdot \\cos(\\theta) $$</div>$\\bullet$ <b style='color:#3498DB;'>$B$:</b> Campo Magnético ($Teslas$).<br>$\\bullet$ <b style='color:#3498DB;'>$A$:</b> Área de la superficie ($m^2$).<br>$\\bullet$ <b style='color:#3498DB;'>$\\theta$:</b> Ángulo de inclinación.<br><div style='border-top:1px solid rgba(150,150,150,0.3); padding-top:5px; margin-top:5px;'> Unidad: <b style='color:#2ECC71;'>Weber ($Wb$)</b></div></div> "
+    },
+    {
+      "titulo": "2.1.1 Clasificación de Materiales",
+      "texto": "No todo reacciona igual ante un imán. Depende de su Permeabilidad Magnética ($\\mu$).",
+      "formula": "<div class='example-card is-theory'><ul style='padding-left:15px; margin:0;'><li><b style='color:#2ECC71;'>Ferromagnéticos:</b> Se atraen fuertemente y pueden imantarse. (Hierro, Níquel, Cobalto).</li><li><b style='color:#3498DB;'>Paramagnéticos:</b> Se atraen muy débilmente (Aluminio, Platino).</li><li><b style='color:#E74C3C;'>Diamagnéticos:</b> ¡Son repelidos débilmente! (Agua, Oro, Cobre).</li></ul></div>"
+    },
+    {
+      "titulo": "3.1.1 Magnetismo Terrestre",
+      "texto": "La Tierra es un imán gigante debido a su núcleo de hierro fundido en movimiento.",
+      "formula": "<div class='example-card is-theory'><b style='color:#F5A623;'>Paradoja Geográfica:</b><br>El polo Norte de tu brújula apunta al Norte Geográfico (Ártico).<br>Como los polos opuestos se atraen, eso significa que en el Ártico está el <b style='color:#3498DB;'>Polo SUR Magnético</b> de la Tierra.</div>"
+    }
+  ]
+}

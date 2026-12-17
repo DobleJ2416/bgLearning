@@ -1,0 +1,72 @@
+[
+  {
+    "id": "quim-mat-01",
+    "nivel": "intermedio",
+    "tema": "Propiedades y Separación",
+    "pregunta": "Tienes una mezcla de agua y alcohol (líquidos miscibles). Sabiendo que el alcohol hierve a 78°C y el agua a 100°C, ¿qué método físico usarías para separarlos basándote en esta propiedad intensiva?",
+    "opciones": [
+      "Decantación",
+      "Filtración",
+      "Destilación Fraccionada",
+      "Centrifugación"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-practice'><b style='color:#3498DB;'>Destilación:</b><br>Este método separa líquidos aprovechando sus diferentes <b>Puntos de Ebullición</b>.<br>Al calentar la mezcla, el alcohol se evapora primero (78°C), se atrapa en un condensador y se recupera líquido al otro lado, dejando el agua atrás.</div> "
+  },
+  {
+    "id": "quim-mat-02",
+    "nivel": "avanzado",
+    "tema": "Masa Atómica Promedio (Isótopos)",
+    "pregunta": "El Cloro natural se presenta en dos isótopos: Cl-35 (75% de abundancia) y Cl-37 (25% de abundancia). ¿Cuál es la masa atómica promedio que aparece en la tabla periódica?",
+    "opciones": [
+      "36.0 uma",
+      "35.5 uma",
+      "35.0 uma",
+      "37.0 uma"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-practice'><b style='color:#3498DB;'>Promedio Ponderado:</b><br>No se suma y divide entre 2. Se multiplica la masa por su porcentaje:<br>$$ (35 \\times 0.75) + (37 \\times 0.25) $$<br>$$ 26.25 + 9.25 = \\mathbf{35.5 \\, uma} $$<br>Por eso los pesos en la tabla tienen decimales.</div>"
+  },
+  {
+    "id": "quim-mat-03",
+    "nivel": "avanzado",
+    "tema": "Especies Isoelectrónicas",
+    "pregunta": "¿Cuál de las siguientes especies tiene el MISMO número de electrones que el gas noble Argón ($Z=18$)?",
+    "opciones": [
+      "Ion Calcio ($Ca^{+2}$) con $Z=20$",
+      "Ion Sodio ($Na^+$) con $Z=11$",
+      "Ion Fluoruro ($F^-$) con $Z=9$",
+      "Oxígeno neutro ($O$) con $Z=8$"
+    ],
+    "correcta": 0,
+    "explicacion": "<div class='example-card is-practice'><b>Análisis:</b><br>El Argón tiene <b>18 electrones</b>.<br>$\\bullet$ $Ca^{+2}$: Tiene 20 protones, pero perdió 2 electrones. ($20 - 2 = 18$). <b style='color:#2ECC71;'>¡Coincide!</b><br>$\\bullet$ $Na^+$: $11 - 1 = 10$ (Como el Neón).<br>Son <b>Isoelectrónicos</b> (misma configuración electrónica).</div>"
+  },
+  {
+    "id": "quim-mat-04",
+    "nivel": "avanzado",
+    "tema": "Termodinámica de Fases",
+    "pregunta": "Durante la fusión del hielo (paso de sólido a líquido), se le sigue aplicando calor, pero el termómetro se queda 'congelado' en 0°C. ¿Por qué no sube la temperatura?",
+    "opciones": [
+      "Porque el termómetro está roto",
+      "Porque la energía se usa para romper la estructura cristalina (Calor Latente)",
+      "Porque el hielo absorbe el frío",
+      "Porque la energía cinética molecular está aumentando"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><b style='color:#F5A623;'>Calor Latente:</b><br>Durante un cambio de fase, la temperatura <b style='color:#E74C3C;'>ES CONSTANTE</b>.<br>Toda la energía que entra no se usa para vibrar más rápido (subir temperatura), sino para <b>romper los enlaces</b> que mantienen unido al sólido.</div> "
+  },
+  {
+    "id": "quim-mat-05",
+    "nivel": "universidad",
+    "tema": "Números Cuánticos",
+    "pregunta": "Cada electrón se define por 4 números $(n, l, m, s)$. ¿Cuál de las siguientes combinaciones es IMPOSIBLE?",
+    "opciones": [
+      "$(3, 2, -2, +1/2)$",
+      "$(2, 0, 0, -1/2)$",
+      "$(1, 1, 0, +1/2)$",
+      "$(4, 3, +3, -1/2)$"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-theory'><b style='color:#E74C3C;'>Reglas Cuánticas:</b><br>$\\bullet$ Nivel $n=1$.<br>$\\bullet$ Subnivel $l$: Puede valer desde $0$ hasta $n-1$.<br>Si $n=1$, entonces $l$ <b>SOLO</b> puede ser $0$.<br>La opción C dice $n=1, l=1$. ¡Eso no existe! (No existe el orbital $1p$).</div>"
+  }
+]

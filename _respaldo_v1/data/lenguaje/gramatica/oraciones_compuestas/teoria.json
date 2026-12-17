@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "materia": "Lenguaje",
+    "bloque": "Gramática",
+    "tema": "Oraciones Compuestas"
+  },
+  "contenido": [
+    {
+      "titulo": "1. ¿Simple o Compuesta?",
+      "texto": "La clave es contar los verbos conjugados.",
+      "formula": "<div class='example-card is-theory'><div style='display:flex; gap:10px;'><div style='flex:1; border:1px solid #3498DB; border-radius:8px; padding:10px; text-align:center;'><div style='color:#3498DB; font-weight:bold; margin-bottom:4px;'>Oración Simple</div><div style='font-size:0.9em; margin-bottom:6px;'>Un solo núcleo verbal.</div><div style='background:rgba(52, 152, 219, 0.1); padding:4px; border-radius:4px;'>Juan <b>corre</b> en el parque.</div></div><div style='flex:1; border:1px solid #E74C3C; border-radius:8px; padding:10px; text-align:center;'><div style='color:#E74C3C; font-weight:bold; margin-bottom:4px;'>Oración Compuesta</div><div style='font-size:0.9em; margin-bottom:6px;'>Dos o más verbos.</div><div style='background:rgba(231, 76, 60, 0.1); padding:4px; border-radius:4px;'>Juan <b>corre</b> y María <b>lee</b>.</div></div></div></div>"
+    },
+    {
+      "titulo": "2. Coordinadas (Independientes)",
+      "texto": "Son oraciones con el mismo nivel jerárquico unidas por un nexo. Si quitas el nexo, ambas tienen sentido por separado.",
+      "formula": "<div class='example-card is-theory'><div style='text-align:center; margin-bottom:10px;'><i>Relación de Igualdad (50/50)</i></div><div style='display:flex; align-items:center; justify-content:center; gap:10px;'><div style='background:#2C3E50; padding:8px 12px; border-radius:6px;'>Fui al cine</div><div style='background:#F1C40F; color:#333; font-weight:bold; padding:4px 8px; border-radius:50%;'>Y</div><div style='background:#2C3E50; padding:8px 12px; border-radius:6px;'>comí palomitas</div></div><div style='margin-top:10px; font-size:0.85em; color:#aaa; text-align:center;'>Ambas frases podrían existir solas.</div></div>"
+    },
+    {
+      "titulo": "3. Tipos de Coordinadas",
+      "texto": "Se clasifican según el nexo que las une (Suma, Opción o Choque).",
+      "formula": "<div class='example-card is-theory'><table style='width:100%; border-collapse:collapse; font-size:0.9em;'><tr style='border-bottom:1px solid #555;'><th style='padding:6px; color:#3498DB;'>Tipo</th><th style='padding:6px;'>Nexos Clave</th><th style='padding:6px;'>Ejemplo</th></tr><tr><td style='padding:8px;'><b>Copulativas</b><br><span style='font-size:0.8em; color:#aaa;'>(Suman)</span></td><td style='padding:8px; text-align:center;'><span style='background:#34495E; padding:2px 6px; border-radius:4px;'>y, e, ni</span></td><td style='padding:8px;'>Canta <b>y</b> baila.</td></tr><tr><td style='padding:8px;'><b>Disyuntivas</b><br><span style='font-size:0.8em; color:#aaa;'>(Eligen)</span></td><td style='padding:8px; text-align:center;'><span style='background:#34495E; padding:2px 6px; border-radius:4px;'>o, u</span></td><td style='padding:8px;'>¿Vienes <b>o</b> te quedas?</td></tr><tr><td style='padding:8px;'><b>Adversativas</b><br><span style='font-size:0.8em; color:#aaa;'>(Oponen)</span></td><td style='padding:8px; text-align:center;'><span style='background:#34495E; padding:2px 6px; border-radius:4px;'>pero, mas, sino</span></td><td style='padding:8px;'>Estudié, <b>pero</b> reprobé.</td></tr></table></div>"
+    },
+    {
+      "titulo": "4. Subordinadas (Dependientes)",
+      "texto": "Una oración 'pequeña' se mete dentro de la principal para cumplir una función (como si fuera un sustantivo o adjetivo).",
+      "formula": "<div class='example-card is-theory'><div style='text-align:center; margin-bottom:10px;'><i>Relación de Jerarquía (Jefe > Empleado)</i></div><div style='background:#1a1a1a; padding:10px; border-radius:8px; border:1px solid #8E44AD;'><div style='margin-bottom:8px;'>\"La chica <b style='color:#8E44AD; border-bottom:1px solid #8E44AD;'>que vive aquí</b> es amable.\"</div><div style='font-size:0.9em; color:#ccc;'>La parte en morado no tiene sentido sola (\"¿que vive aquí?\").<br>Depende de 'La chica' para existir.</div></div></div>"
+    },
+    {
+      "titulo": "5. Tipos de Subordinadas",
+      "texto": "Se llaman según a quién reemplazan.",
+      "formula": "<div class='example-card is-theory'><div style='display:flex; flex-direction:column; gap:8px;'><div style='border-left:3px solid #F39C12; padding-left:10px;'><b style='color:#F39C12;'>Sustantivas:</b> Se pueden cambiar por 'ESO'.<br><i>Quiero <u>que vengas</u> $\\to$ Quiero <b>ESO</b>.</i></div><div style='border-left:3px solid #2ECC71; padding-left:10px;'><b style='color:#2ECC71;'>Adjetivas:</b> Califican a un nombre.<br><i>El libro <u>que leí</u> $\\to$ El libro <b>rojo</b>.</i></div><div style='border-left:3px solid #E74C3C; padding-left:10px;'><b style='color:#E74C3C;'>Adverbiales:</b> Indican circunstancias.<br><i>Iré <u>cuando pueda</u> $\\to$ Iré <b>mañana</b>.</i></div></div></div>"
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+[
+  {
+    "id": "func-156-01",
+    "nivel": "avanzado",
+    "tema": "Cálculo de Composición",
+    "pregunta": "Si $f(x) = 2x$ y $g(x) = x + 1$, ¿cuánto vale $(f \\circ g)(x)$?",
+    "opciones": [
+      "2x + 2",
+      "2x + 1",
+      "3x",
+      "x + 3"
+    ],
+    "correcta": 0,
+    "explicacion": "Metemos a la Roja (g) dentro de la Azul (f).<br>$$ f(\\mathbf{\\textcolor{#E74C3C}{g(x)}}) = 2(\\mathbf{\\textcolor{#E74C3C}{x + 1}}) $$ Multiplicamos el 2 por todo el paréntesis: $\\mathbf{\\textcolor{#2ECC71}{2x + 2}}$."
+  },
+  {
+    "id": "op-01",
+    "nivel": "intermedio",
+    "tema": "Suma de Funciones",
+    "pregunta": "Dadas $f(x) = x^2 + 2$ y $g(x) = 3x - 1$, encuentra $(f + g)(x)$.",
+    "opciones": [
+      "$x^2 + 3x + 1$",
+      "$x^2 + 3x + 3$",
+      "$3x^3 - x^2 + 6x - 2$",
+      "$x^2 - 3x + 3$"
+    ],
+    "correcta": 0,
+    "explicacion": "Simplemente sumamos las dos expresiones:<br>$$ (x^2 + 2) + (3x - 1) $$ Ordenando términos: $\\mathbf{\\textcolor{#2ECC71}{x^2 + 3x + 1}}$."
+  },
+  {
+    "id": "op-02",
+    "nivel": "avanzado",
+    "tema": "Orden de Composición",
+    "pregunta": "Usando las mismas $f(x)=2x$ y $g(x)=x+1$, calcula ahora al revés: $(g \\circ f)(x)$.",
+    "opciones": [
+      "2x + 1",
+      "2x + 2",
+      "2(x+1)",
+      "x + 2x"
+    ],
+    "correcta": 0,
+    "explicacion": "Ahora metemos la Azul (f) dentro de la Roja (g).<br>$$ g(\\mathbf{\\textcolor{#4A90E2}{f(x)}}) = (\\mathbf{\\textcolor{#4A90E2}{2x}}) + 1 $$ Resultado: $\\mathbf{\\textcolor{2ECC71}{2x + 1}}$. (Nota que $f \\circ g \\neq g \\circ f$)."
+  },
+  {
+    "id": "op-03",
+    "nivel": "intermedio",
+    "tema": "Evaluación Numérica Compuesta",
+    "pregunta": "Si $f(x) = x^2$ y $g(x) = x - 3$, evalúa $(f \\circ g)(5)$.",
+    "opciones": [
+      "4",
+      "22",
+      "10",
+      "25"
+    ],
+    "correcta": 0,
+    "explicacion": "Reacción en cadena:<br>1. Primero la interna: $g(5) = 5 - 3 = \\mathbf{\\textcolor{#E74C3C}{2}}$.<br>2. Ese resultado entra a la externa: $f(\\mathbf{\\textcolor{#E74C3C}{2}}) = 2^2 = \\mathbf{\\textcolor{#2ECC71}{4}}$."
+  },
+  {
+    "id": "op-04",
+    "nivel": "básico",
+    "tema": "Notación",
+    "pregunta": "¿Qué significa la notación $(f \\circ g)(x)$?",
+    "opciones": [
+      "$f(g(x))$",
+      "$f(x) \\cdot g(x)$",
+      "$g(f(x))$",
+      "$f(x) + g(x)$"
+    ],
+    "correcta": 0,
+    "explicacion": "El circulito '$\\circ$' significa composición. La función de la derecha ($\\mathbf{\\textcolor{#E74C3C}{g}}$) va <b>ADENTRO</b> de la izquierda ($\\mathbf{\\textcolor{#4A90E2}{f}}$)."
+  },
+  {
+    "id": "op-05",
+    "nivel": "avanzado",
+    "tema": "Dominio de División",
+    "pregunta": "Si $f(x) = x + 1$ y $g(x) = x - 2$, ¿cuál es el dominio de $(f/g)(x)$?",
+    "opciones": [
+      "Todos los reales excepto $x = 2$",
+      "Todos los reales",
+      "$x > 2$",
+      "$x \\neq -1$"
+    ],
+    "correcta": 0,
+    "explicacion": "En la división $\\frac{f(x)}{\\mathbf{\\textcolor{#E74C3C}{g(x)}}}$, el denominador NO puede ser cero (Peligro).<br>$$ \\mathbf{\\textcolor{#E74C3C}{x - 2}} \\neq 0 \\to x \\neq \\mathbf{\\textcolor{#E67E22}{2}} $$"
+  }
+]

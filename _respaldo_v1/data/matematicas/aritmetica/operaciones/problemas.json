@@ -1,0 +1,569 @@
+[
+    {
+        "id": "ari-111-01",
+        "nivel": "básico",
+        "tema": "Clasificación de Números",
+        "pregunta": "Clasifica el número -15 en el conjunto más específico posible:",
+        "opciones": ["Número Natural", "Número Entero", "Número Racional", "Número Irracional"],
+        "correcta": 1,
+        "explicacion": "Los números enteros (Z) incluyen a los naturales y sus opuestos negativos (como el -15)."
+    },
+    {
+        "id": "ari-111-02",
+        "nivel": "básico",
+        "tema": "Clasificación de Números",
+        "pregunta": "¿Cuál de los siguientes números NO pertenece al conjunto de los Números Naturales (N)?",
+        "opciones": ["5", "100", "-2", "8/2"],
+        "correcta": 2,
+        "explicacion": "Los números naturales son los que usamos para contar (1, 2, 3...). El -2 es un entero negativo, no natural."
+    },
+    {
+        "id": "ari-111-03",
+        "nivel": "intermedio",
+        "tema": "Clasificación de Números",
+        "pregunta": "De la siguiente lista, selecciona el número Irracional:",
+        "opciones": ["0.3333...", "Raíz de 9", "π (Pi)", "-0.75"],
+        "correcta": 2,
+        "explicacion": "Pi tiene decimales infinitos no periódicos. 0.333... es racional periódico. Raíz de 9 es 3 (Entero)."
+    },
+    {
+        "id": "ari-111-04",
+        "nivel": "intermedio",
+        "tema": "Clasificación de Números",
+        "pregunta": "¿Por qué el número 3.1416 es un número Racional (Q) y no irracional?",
+        "opciones": ["Porque tiene infinitos decimales", "Porque se puede escribir como fracción", "Porque es igual a Pi", "Porque es positivo"],
+        "correcta": 1,
+        "explicacion": "3.1416 es una aproximación finita. Al tener un número finito de decimales, se puede escribir como 31416/10000, por lo tanto es Racional."
+    },
+    {
+        "id": "ari-111-05",
+        "nivel": "avanzado",
+        "tema": "Clasificación de Números",
+        "pregunta": "Indica la afirmación VERDADERA:",
+        "opciones": ["La suma de dos irracionales siempre es irracional", "Z es un subconjunto de N", "Todos los Enteros (Z) son también Racionales (Q)", "Raíz de 7 se puede escribir como fracción"],
+        "correcta": 2,
+        "explicacion": "Cualquier entero 'z' puede escribirse como la fracción 'z/1', por lo tanto, todos los enteros son racionales."
+    },
+    {
+        "id": "ari-112-01",
+        "nivel": "básico",
+        "tema": "Propiedades Reales",
+        "pregunta": "¿Qué propiedad justifica que 5 + 3 = 3 + 5?",
+        "opciones": ["Asociativa", "Conmutativa", "Distributiva", "Cerradura"],
+        "correcta": 1,
+        "explicacion": "La propiedad Conmutativa indica que 'el orden de los sumandos no altera la suma'."
+    },
+    {
+        "id": "ari-112-02",
+        "nivel": "básico",
+        "tema": "Propiedades Reales",
+        "pregunta": "¿Cuál es el Elemento Neutro Aditivo?",
+        "opciones": ["1", "0", "-1", "x"],
+        "correcta": 1,
+        "explicacion": "El cero es el neutro aditivo porque sumar cero no cambia el valor del número (a + 0 = a)."
+    },
+    {
+        "id": "ari-112-03",
+        "nivel": "intermedio",
+        "tema": "Propiedades Reales",
+        "pregunta": "¿Cuál es el inverso aditivo (opuesto) de 8?",
+        "opciones": ["1/8", "-8", "0", "1"],
+        "correcta": 1,
+        "explicacion": "El inverso aditivo es el número que sumado da 0.  8 + (-8) = 0."
+    },
+    {
+        "id": "ari-112-04",
+        "nivel": "intermedio",
+        "tema": "Propiedades Reales",
+        "pregunta": "¿Cuál es el inverso multiplicativo (recíproco) de -2/5?",
+        "opciones": ["2/5", "5/2", "-5/2", "1"],
+        "correcta": 2,
+        "explicacion": "El recíproco invierte numerador y denominador, pero MANTIENE el signo. (-2/5) * (-5/2) = 1."
+    },
+    {
+        "id": "ari-112-05",
+        "nivel": "avanzado",
+        "tema": "Propiedades Reales",
+        "pregunta": "Simplifica usando la Propiedad Distributiva: -2x(3 - 4y + z)",
+        "opciones": ["-6x - 4y + z", "-6x + 8xy - 2xz", "-6x - 8xy - 2xz", "6x + 8xy + 2xz"],
+        "correcta": 1,
+        "explicacion": "Multiplicamos -2x por cada término: (-2x)(3)=-6x; (-2x)(-4y)=+8xy; (-2x)(z)=-2xz."
+    },
+    {
+        "id": "ari-113-01",
+        "nivel": "básico",
+        "tema": "Jerarquía de Operaciones",
+        "pregunta": "Resuelve la siguiente operación: 4 + √25 × 3",
+        "opciones": ["27", "19", "15", "13"],
+        "correcta": 1,
+        "explicacion": "Primero la raíz: √25=5. Luego multiplicación: 5×3=15. Al final suma: 4+15=19."
+    },
+    {
+        "id": "ari-113-02",
+        "nivel": "básico",
+        "tema": "Jerarquía de Operaciones",
+        "pregunta": "¿Cuál es el resultado de √64 - 2³?",
+        "opciones": ["0", "16", "4", "8"],
+        "correcta": 0,
+        "explicacion": "Raíz de 64 es 8. 2 al cubo es 8. Restamos: 8 - 8 = 0."
+    },
+    {
+        "id": "ari-113-03",
+        "nivel": "intermedio",
+        "tema": "Jerarquía de Operaciones",
+        "pregunta": "Resuelve: 3 × √(4 + 12) - 5",
+        "opciones": ["7", "19", "11", "1"],
+        "correcta": 0,
+        "explicacion": "Primero lo de adentro de la raíz: 4+12=16. Raíz de 16 es 4. Luego multiplicación: 3×4=12. Finalmente resta: 12-5=7."
+    },
+    {
+        "id": "ari-113-04",
+        "nivel": "intermedio",
+        "tema": "Jerarquía de Operaciones",
+        "pregunta": "Calcula: 10 - ∛8 × 4",
+        "opciones": ["32", "2", "18", "-2"],
+        "correcta": 1,
+        "explicacion": "Raíz cúbica de 8 es 2. Multiplicamos: 2×4=8. Restamos: 10-8=2."
+    },
+    {
+        "id": "ari-113-05",
+        "nivel": "avanzado",
+        "tema": "Jerarquía de Operaciones",
+        "pregunta": "Resuelve: (√100 - (2 × 3)) / √4",
+        "opciones": ["2", "4", "8", "1"],
+        "correcta": 0,
+        "explicacion": "Arriba: √100 es 10, y 2x3 es 6. Queda (10-6)=4. Abajo: √4 es 2. Resultado final: 4/2 = 2."
+    },
+    {
+        "id": "ari-113-06",
+        "nivel": "avanzado",
+        "tema": "Jerarquía de Operaciones",
+        "pregunta": "Resuelve: √(9 + 4²) × 2",
+        "opciones": ["10", "14", "50", "7"],
+        "correcta": 0,
+        "explicacion": "Dentro de la raíz: 4²=16. Sumamos 9+16=25. Raíz de 25 es 5. Multiplicamos por 2: 5×2=10."
+    },
+    {
+        "id": "ari-114-01",
+        "nivel": "básico",
+        "tema": "Teoría de Números",
+        "pregunta": "Descompón el número 60 en sus factores primos:",
+        "opciones": ["2² × 3 × 5", "6 × 10", "2 × 3 × 10", "2 × 30"],
+        "correcta": 0,
+        "explicacion": "60 entre 2 = 30; entre 2 = 15; entre 3 = 5; entre 5 = 1. Factores: 2, 2, 3, 5."
+    },
+    {
+        "id": "ari-114-02",
+        "nivel": "básico",
+        "tema": "Teoría de Números",
+        "pregunta": "Calcula el Mínimo Común Múltiplo (mcm) de 4 y 6.",
+        "opciones": ["24", "12", "2", "10"],
+        "correcta": 1,
+        "explicacion": "Múltiplos de 4: 4, 8, 12... Múltiplos de 6: 6, 12... El primero que coincide es 12."
+    },
+    {
+        "id": "ari-114-03",
+        "nivel": "básico",
+        "tema": "Teoría de Números",
+        "pregunta": "Calcula el Máximo Común Divisor (MCD) de 12 y 18.",
+        "opciones": ["6", "36", "3", "2"],
+        "correcta": 0,
+        "explicacion": "Divisores de 12: 1,2,3,4,6,12. Divisores de 18: 1,2,3,6,9,18. El mayor compartido es 6."
+    },
+    {
+        "id": "ari-114-04",
+        "nivel": "intermedio",
+        "tema": "Problemas MCD/mcm",
+        "pregunta": "Tres luces parpadean cada 4, 6 y 8 segundos. Si encienden juntas ahora, ¿en cuántos segundos coincidirán de nuevo?",
+        "opciones": ["12s", "24s", "48s", "18s"],
+        "correcta": 1,
+        "explicacion": "Buscamos un tiempo futuro común (mcm). El mcm de 4, 6 y 8 es 24."
+    },
+    {
+        "id": "ari-114-05",
+        "nivel": "intermedio",
+        "tema": "Problemas MCD/mcm",
+        "pregunta": "Dos corredores tardan 10 y 15 minutos en dar una vuelta. ¿A los cuántos minutos se encontrarán en la meta?",
+        "opciones": ["25 min", "150 min", "60 min", "30 min"],
+        "correcta": 3,
+        "explicacion": "Es un problema de coincidencia futura (mcm). Múltiplos de 10: 10, 20, 30. Múltiplos de 15: 15, 30. Coinciden en 30."
+    },
+    {
+        "id": "ari-114-06",
+        "nivel": "avanzado",
+        "tema": "Problemas MCD/mcm",
+        "pregunta": "Tienes dos tablas de 120 cm y 180 cm. Quieres cortarlas en pedazos iguales del mayor tamaño posible. ¿Cuánto medirá cada pedazo?",
+        "opciones": ["30 cm", "60 cm", "20 cm", "90 cm"],
+        "correcta": 1,
+        "explicacion": "Queremos dividir (Divisor) y que sea el mayor posible (Máximo). El MCD de 120 y 180 es 60."
+    },
+    {
+        "id": "ari-114-07",
+        "nivel": "avanzado",
+        "tema": "Problemas MCD/mcm",
+        "pregunta": "Usando el problema anterior (pedazos de 60 cm), ¿cuántos pedazos obtendrás en TOTAL?",
+        "opciones": ["2", "3", "5", "6"],
+        "correcta": 2,
+        "explicacion": "Tabla 1: 120/60 = 2 pedazos. Tabla 2: 180/60 = 3 pedazos. Total: 2+3 = 5 pedazos."
+    },
+    {
+        "id": "ari-115-01",
+        "nivel": "básico",
+        "tema": "Fracciones y Decimales",
+        "pregunta": "Convierte el decimal 0.75 a fracción simplificada.",
+        "opciones": ["3/4", "4/5", "7/5", "1/2"],
+        "correcta": 0,
+        "explicacion": "0.75 es igual a 75/100. Dividiendo ambos entre 25 obtenemos 3/4."
+    },
+    {
+        "id": "ari-115-02",
+        "nivel": "básico",
+        "tema": "Fracciones y Decimales",
+        "pregunta": "¿Cuál es la fracción impropia equivalente al número mixto 2 1/3?",
+        "opciones": ["2/3", "7/3", "5/3", "6/3"],
+        "correcta": 1,
+        "explicacion": "Multiplica entero por denominador y suma numerador: (2×3)+1 = 7. Resultado 7/3."
+    },
+    {
+        "id": "ari-115-03",
+        "nivel": "básico",
+        "tema": "Fracciones y Decimales",
+        "pregunta": "Resultado de 3/7 + 2/7 (Mismo denominador):",
+        "opciones": ["5/14", "5/7", "6/49", "1"],
+        "correcta": 1,
+        "explicacion": "Al tener el mismo denominador, este se mantiene y solo se suman los numeradores: 3+2 = 5."
+    },
+    {
+        "id": "ari-115-04",
+        "nivel": "intermedio",
+        "tema": "Fracciones y Decimales",
+        "pregunta": "Resuelve la suma: 1/2 + 1/3",
+        "opciones": ["2/5", "5/6", "1/6", "1/5"],
+        "correcta": 1,
+        "explicacion": "Mínimo Común Múltiplo de 2 y 3 es 6. (3 + 2) / 6 = 5/6."
+    },
+    {
+        "id": "ari-115-05",
+        "nivel": "intermedio",
+        "tema": "Fracciones y Decimales",
+        "pregunta": "Divide: 3/4 ÷ 2/5",
+        "opciones": ["15/8", "6/20", "8/15", "3/10"],
+        "correcta": 0,
+        "explicacion": "Multiplicación cruzada (o ley del sándwich): 3×5 = 15 (arriba), 4×2 = 8 (abajo). Resultado 15/8."
+    },
+    {
+        "id": "ari-115-06",
+        "nivel": "intermedio",
+        "tema": "Fracciones y Decimales",
+        "pregunta": "Multiplica: -2/5 × 10/3",
+        "opciones": ["-20/8", "-4/3", "-12/50", "4/3"],
+        "correcta": 1,
+        "explicacion": "Numerador por numerador: -2×10 = -20. Denominador por denominador: 5×3 = 15. Simplificando -20/15 (entre 5) da -4/3."
+    },
+    {
+        "id": "ari-115-07",
+        "nivel": "avanzado",
+        "tema": "Fracciones y Decimales",
+        "pregunta": "Juan gasta 1/3 de su sueldo en renta y 2/5 en comida. ¿Qué fracción le queda libre?",
+        "opciones": ["3/8", "4/15", "11/15", "2/15"],
+        "correcta": 1,
+        "explicacion": "Gastos totales: 1/3 + 2/5 = (5+6)/15 = 11/15. Lo que sobra para llegar al entero (15/15) es 4/15."
+    },
+    {
+        "id": "ari-115-08",
+        "nivel": "avanzado",
+        "tema": "Fracciones y Decimales",
+        "pregunta": "Simplifica la fracción compleja: (1 + 1/2) ÷ (1 - 1/4)",
+        "opciones": ["2", "1/2", "9/8", "3/4"],
+        "correcta": 0,
+        "explicacion": "Arriba: 3/2. Abajo: 3/4. Extremos por extremos: (3×4) / (2×3) = 12/6 = 2."
+    },
+    {
+        "id": "ari-116-01",
+        "nivel": "básico",
+        "tema": "Porcentajes",
+        "pregunta": "¿Cuánto es el 10% de 500?",
+        "opciones": ["5", "50", "100", "25"],
+        "correcta": 1,
+        "explicacion": "El 10% es la décima parte. 500 / 10 = 50."
+    },
+    {
+        "id": "ari-116-02",
+        "nivel": "básico",
+        "tema": "Porcentajes",
+        "pregunta": "Convertir la fracción 1/5 a porcentaje:",
+        "opciones": ["20%", "50%", "15%", "5%"],
+        "correcta": 0,
+        "explicacion": "Dividimos 1 entre 5 = 0.20. Multiplicamos por 100 = 20%."
+    },
+    {
+        "id": "ari-116-03",
+        "nivel": "intermedio",
+        "tema": "Porcentajes",
+        "pregunta": "Una camisa cuesta $400 con 25% de descuento. ¿Cuánto pagarás?",
+        "opciones": ["$100", "$300", "$350", "$200"],
+        "correcta": 1,
+        "explicacion": "El 25% de 400 es 100. Restamos el descuento: 400 - 100 = 300."
+    },
+    {
+        "id": "ari-116-04",
+        "nivel": "intermedio",
+        "tema": "Porcentajes",
+        "pregunta": "Si un producto cuesta $100 más IVA (16%), ¿cuál es el precio total?",
+        "opciones": ["$116", "$160", "$101.6", "$84"],
+        "correcta": 0,
+        "explicacion": "El 16% de 100 es 16. Total: 100 + 16 = 116."
+    },
+    {
+        "id": "ari-116-05",
+        "nivel": "avanzado",
+        "tema": "Porcentajes",
+        "pregunta": "Si el 30% de un número es 60, ¿cuál es el número total (100%)?",
+        "opciones": ["180", "200", "90", "120"],
+        "correcta": 1,
+        "explicacion": "Regla de tres: (60 × 100) ÷ 30. 6000 ÷ 30 = 200."
+    },
+    {
+        "id": "ari-117-01",
+        "nivel": "intermedio",
+        "tema": "Regla de 3 Compuesta",
+        "pregunta": "5 obreros hacen una barda en 6 días trabajando 8 horas. Si contratan 5 obreros más (total 10) y trabajan 4 horas, ¿cuánto tardan?",
+        "opciones": ["3 días", "12 días", "6 días", "8 días"],
+        "correcta": 2,
+        "explicacion": "Doble de obreros reduce el tiempo a la mitad (3 días). Mitad de horas aumenta el tiempo al doble (6 días). Se compensan."
+    },
+    {
+        "id": "ari-117-02",
+        "nivel": "avanzado",
+        "tema": "Regla de 3 Compuesta",
+        "pregunta": "4 máquinas imprimen 1000 libros en 10 días. ¿Cuántos días tardarán 2 máquinas en imprimir 3000 libros?",
+        "opciones": ["20 días", "30 días", "60 días", "45 días"],
+        "correcta": 2,
+        "explicacion": "Menos máquinas (mitad) duplican el tiempo a 20 días. Más libros (triple) triplican el tiempo. 20 × 3 = 60 días."
+    },
+    {
+        "id": "ari-117-03",
+        "nivel": "avanzado",
+        "tema": "Regla de 3 Compuesta",
+        "pregunta": "400 soldados tienen comida para 18 días a 3 raciones diarias. Si ahora son 600 y comen 2 raciones, ¿cuánto dura la comida?",
+        "opciones": ["9 días", "18 días", "27 días", "12 días"],
+        "correcta": 1,
+        "explicacion": "Más soldados (x1.5) reduce los días a 12. Menos raciones (x0.66) extiende los días. (400*18*3) / (600*2) = 18."
+    },
+    {
+        "id": "ari-118-01",
+        "nivel": "básico",
+        "tema": "Números Complejos",
+        "pregunta": "¿Cuál es la representación de la raíz √-36?",
+        "opciones": ["-6", "6i", "6", "-6i"],
+        "correcta": 1,
+        "explicacion": "La raíz de un negativo es imaginaria. √36 = 6, y la raíz de -1 es i. Resultado 6i."
+    },
+    {
+        "id": "ari-118-02",
+        "nivel": "básico",
+        "tema": "Números Complejos",
+        "pregunta": "¿A cuánto equivale la potencia imaginaria i⁷?",
+        "opciones": ["i", "-1", "-i", "1"],
+        "correcta": 2,
+        "explicacion": "Dividimos exponente entre 4: 7 ÷ 4 sobra 3. Equivale a i³ que es -i."
+    },
+    {
+        "id": "ari-118-03",
+        "nivel": "intermedio",
+        "tema": "Números Complejos",
+        "pregunta": "Suma: (5 - 2i) + (-3 + 6i)",
+        "opciones": ["2 - 4i", "2 + 4i", "8 + 4i", "2 + 8i"],
+        "correcta": 1,
+        "explicacion": "Reales: 5 - 3 = 2. Imaginarios: -2i + 6i = +4i."
+    },
+    {
+        "id": "ari-118-04",
+        "nivel": "intermedio",
+        "tema": "Números Complejos",
+        "pregunta": "Multiplica binomios conjugados: (3 + 2i)(3 - 2i)",
+        "opciones": ["5", "13", "9 - 4i", "13i"],
+        "correcta": 1,
+        "explicacion": "Es suma de cuadrados de los coeficientes: 3² + 2² = 9 + 4 = 13."
+    },
+    {
+        "id": "ari-118-05",
+        "nivel": "avanzado",
+        "tema": "Números Complejos",
+        "pregunta": "Simplifica la división: 10 / (1 + 2i)",
+        "opciones": ["2 - 4i", "2 + 4i", "10 - 20i", "5 - 2i"],
+        "correcta": 0,
+        "explicacion": "Multiplica por el conjugado (1-2i). Abajo da 5. Arriba 10(1-2i). 10/5 es 2. Resultado 2(1-2i) = 2 - 4i."
+    },
+    {
+        "id": "ari-118-06",
+        "nivel": "avanzado",
+        "tema": "Números Complejos",
+        "pregunta": "Calcula el módulo de z = 3 - 4i",
+        "opciones": ["7", "1", "5", "25"],
+        "correcta": 2,
+        "explicacion": "Módulo es Pitágoras: √(3² + (-4)²) = √(9 + 16) = √25 = 5."
+    },
+    {
+        "id": "ari-119-01",
+        "nivel": "básico",
+        "tema": "Notación Científica",
+        "pregunta": "Expresa el número 0.000052 en notación científica:",
+        "opciones": ["5.2 x 10^5", "5.2 x 10^-5", "52 x 10^-6", "0.52 x 10^-4"],
+        "correcta": 1,
+        "explicacion": "Al mover el punto 5 lugares a la derecha, el exponente se vuelve -5."
+    },
+    {
+        "id": "ari-119-02",
+        "nivel": "básico",
+        "tema": "Notación Científica",
+        "pregunta": "¿Qué número decimal representa 3.8 x 10^4?",
+        "opciones": ["38,000", "0.00038", "3,800", "380,000"],
+        "correcta": 0,
+        "explicacion": "Exponente positivo 4 mueve el punto 4 lugares a la derecha: 3.8 -> 38000."
+    },
+    {
+        "id": "ari-119-03",
+        "nivel": "intermedio",
+        "tema": "Notación Científica",
+        "pregunta": "Realiza la suma: (4.2 x 10^3) + (0.5 x 10^3)",
+        "opciones": ["4.7 x 10^6", "4.7 x 10^3", "9.2 x 10^3", "2.1 x 10^3"],
+        "correcta": 1,
+        "explicacion": "Como tienen la misma base (10^3), solo se suman los coeficientes: 4.2 + 0.5 = 4.7. La base se mantiene."
+    },
+    {
+        "id": "ari-119-04",
+        "nivel": "avanzado",
+        "tema": "Notación Científica",
+        "pregunta": "Multiplica: (2 x 10^5) x (3 x 10^-2)",
+        "opciones": ["6 x 10^3", "6 x 10^-10", "5 x 10^3", "6 x 10^7"],
+        "correcta": 0,
+        "explicacion": "Multiplicamos números: 2*3=6. Sumamos exponentes: 5 + (-2) = 3. Resultado 6 x 10^3."
+    },
+    {
+        "id": "ari-120-01",
+        "nivel": "básico",
+        "tema": "Radicación",
+        "pregunta": "¿Cuál es otra forma de escribir la raíz cúbica de x cuadrada (∛x²)?",
+        "opciones": ["x^(3/2)", "x^(2/3)", "x^(-2/3)", "x^6"],
+        "correcta": 1,
+        "explicacion": "El exponente de adentro (2) va arriba, el índice de la raíz (3) va abajo. Queda 2/3."
+    },
+    {
+        "id": "ari-120-02",
+        "nivel": "intermedio",
+        "tema": "Radicación",
+        "pregunta": "Simplifica la raíz cuadrada de 50 (√50):",
+        "opciones": ["25√2", "10√5", "5√2", "2√5"],
+        "correcta": 2,
+        "explicacion": "50 es 25x2. La raíz de 25 es 5. El 2 se queda adentro. Resultado 5√2."
+    },
+    {
+        "id": "ari-120-03",
+        "nivel": "avanzado",
+        "tema": "Racionalización",
+        "pregunta": "Racionaliza la expresión (quita la raíz de abajo): 6 / √3",
+        "opciones": ["3√3", "2√3", "6√3", "√3 / 2"],
+        "correcta": 1,
+        "explicacion": "Multiplicamos por √3/√3. Arriba queda 6√3. Abajo √3*√3=3. Dividimos 6/3 = 2. Resultado final 2√3."
+    },
+    {
+        "id": "ari-121-01",
+        "nivel": "básico",
+        "tema": "Teoría de Conjuntos",
+        "pregunta": "Dados los conjuntos A = {1, 2, 3} y B = {3, 4, 5}, encuentra la Intersección (A ∩ B).",
+        "opciones": ["{1, 2, 3, 4, 5}", "{3}", "Conjunto Vacío", "{1, 2, 4, 5}"],
+        "correcta": 1,
+        "explicacion": "La intersección son los elementos comunes. El único número que está en ambos es el 3."
+    },
+    {
+        "id": "ari-121-02",
+        "nivel": "básico",
+        "tema": "Teoría de Conjuntos",
+        "pregunta": "Usando los mismos conjuntos A = {1, 2, 3} y B = {3, 4, 5}, encuentra la Unión (A ∪ B).",
+        "opciones": ["{1, 2, 3, 4, 5}", "{1, 2, 3, 3, 4, 5}", "{3}", "{1, 5}"],
+        "correcta": 0,
+        "explicacion": "La unión es juntar todos los elementos sin repetir. Resultado: {1, 2, 3, 4, 5}."
+    },
+    {
+        "id": "ari-121-03",
+        "nivel": "intermedio",
+        "tema": "Teoría de Conjuntos",
+        "pregunta": "Calcula la diferencia A - B. (Siendo A={1,2,3} y B={3,4,5})",
+        "opciones": ["{4, 5}", "{1, 2}", "{3}", "{1, 2, 3}"],
+        "correcta": 1,
+        "explicacion": "A 'A' le quitamos los elementos que comparta con 'B'. Le quitamos el 3. Nos quedan {1, 2}."
+    },
+    {
+        "id": "ari-121-04",
+        "nivel": "avanzado",
+        "tema": "Teoría de Conjuntos",
+        "pregunta": "En un grupo de 50 alumnos, 30 estudian Inglés, 20 Francés y 10 ambos. ¿Cuántos estudian SOLO Inglés?",
+        "opciones": ["30", "10", "20", "40"],
+        "correcta": 2,
+        "explicacion": "Al total de Inglés (30) le restamos los que también estudian Francés (10). 30 - 10 = 20."
+    },
+    {
+        "id": "ari-122-01",
+        "nivel": "básico",
+        "tema": "Sucesiones Numéricas",
+        "pregunta": "¿Qué número sigue en la sucesión: 5, 9, 13, 17, ...?",
+        "opciones": ["19", "20", "21", "23"],
+        "correcta": 2,
+        "explicacion": "La sucesión es aritmética con diferencia de 4. 17 + 4 = 21."
+    },
+    {
+        "id": "ari-122-02",
+        "nivel": "básico",
+        "tema": "Sucesiones Numéricas",
+        "pregunta": "Encuentra el término que falta: 2, 4, ..., 16, 32.",
+        "opciones": ["6", "8", "10", "12"],
+        "correcta": 1,
+        "explicacion": "Es una sucesión geométrica que multiplica por 2. 4 x 2 = 8. (Y 8 x 2 = 16, cumple)."
+    },
+    {
+        "id": "ari-122-03",
+        "nivel": "intermedio",
+        "tema": "Sucesiones Numéricas",
+        "pregunta": "En la sucesión aritmética 3, 8, 13, 18..., ¿cuál es el término número 10?",
+        "opciones": ["48", "53", "43", "50"],
+        "correcta": 0,
+        "explicacion": "Fórmula: a1 + (n-1)d. 3 + (9)(5) = 3 + 45 = 48."
+    },
+    {
+        "id": "ari-122-04",
+        "nivel": "avanzado",
+        "tema": "Sucesiones Numéricas",
+        "pregunta": "¿Qué sigue en la serie: 1, 4, 9, 16, 25, ...?",
+        "opciones": ["30", "36", "34", "49"],
+        "correcta": 1,
+        "explicacion": "Son los cuadrados perfectos: 1², 2², 3², 4², 5². Sigue 6² que es 36."
+    },
+    {
+        "id": "ari-122-05",
+        "nivel": "intermedio",
+        "tema": "Sucesiones Visuales",
+        "pregunta": "Si la sucesión es: Triángulo, Cuadrado, Pentágono... ¿Qué figura ocupa la posición 5?",
+        "opciones": ["Hexágono", "Octágono", "Heptágono", "Decágono"],
+        "correcta": 2,
+        "explicacion": "Pos 1: 3 lados. Pos 2: 4 lados... La Pos 5 tendrá 7 lados, que es un Heptágono."
+    },
+    {
+        "id": "ari-122-06",
+        "nivel": "intermedio",
+        "tema": "Sucesiones Visuales",
+        "pregunta": "Una flecha apunta al NORTE, luego al ESTE, luego al SUR. ¿Cuál es la siguiente posición?",
+        "opciones": ["Norte", "Oeste", "Noroeste", "Sur"],
+        "correcta": 1,
+        "explicacion": "La flecha gira 90 grados en sentido horario. Después del Sur, sigue el Oeste."
+    },
+    {
+        "id": "ari-122-07",
+        "nivel": "avanzado",
+        "tema": "Sucesiones Visuales",
+        "pregunta": "Figura 1: 1 punto. Figura 2: 3 puntos. Figura 3: 6 puntos. ¿Cuántos puntos tendrá la Figura 4?",
+        "opciones": ["9", "12", "10", "15"],
+        "correcta": 2,
+        "explicacion": "Son números triangulares. Se suma +2, luego +3, luego +4. 6 + 4 = 10 puntos."
+    }
+]

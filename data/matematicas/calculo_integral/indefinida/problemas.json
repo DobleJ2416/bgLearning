@@ -1,0 +1,478 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "mate-calculo-inte-indefinida",
+  "preguntas": [
+    {
+      "id": "mate-calculo-inte-indefinida-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Concepto de Antiderivada",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué es la antiderivada de una función $f(x)$?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Una función $F(x)$ tal que $F'(x) = f(x)$",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "La derivada inversa",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "El área exacta bajo la curva",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Una ecuación diferencial",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Es la operación inversa a derivar (la 'madre' de la función).\nBuscamos una función $\\mathbf{F(x)}$ tal que, si la derivas, recuperas la original $\\mathbf{f(x)}.$"
+      }
+    },
+    {
+      "id": "mate-calculo-inte-indefinida-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Constante de Integración",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Por qué es OBLIGATORIO añadir '$+ C$' al final de una integral indefinida?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Porque la derivada de una constante es cero, y recuperarla es imposible sin más datos",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Por convención estética",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Para que la integral no sea cero",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Para definir el área",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "El problema de la pérdida de datos:\nDerivar $x^2 + 5$ da $2x$. Derivar $x^2 + 100$ da $2x$.\nAl integrar $2x$, ponemos $\\mathbf{+C}$ para representar ese número desconocido (5, 100, etc.) que se perdió."
+      }
+    },
+    {
+      "id": "mate-calculo-inte-indefinida-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Regla de la Potencia",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve la integral:",
+        "formula": "\\int x^4 \\, dx",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "\\frac{x^5}{5} + C",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "4x^3 + C",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "x^5 + C",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "5x^5 + C",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Regla inversa (Sumar y Dividir):\nAl exponente $\\mathbf{4}$ le sumamos 1:",
+        "formula": "\\frac{x^{\\mathbf{4+1}}}{\\mathbf{5}} = \\mathbf{\\frac{x^5}{5}} + \\mathbf{C}"
+      }
+    },
+    {
+      "id": "mate-calculo-inte-indefinida-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Integral de Constante",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve:",
+        "formula": "\\int 7 \\, dx",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "7x + C",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "0",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "7 + C",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "x^7 + C",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "¿Qué función al derivarla da 7?\nLa respuesta es $\\mathbf{7x}$, porque $(7x)' = 7$.\nResultado: $7x + \\mathbf{C}$."
+      }
+    },
+    {
+      "id": "mate-calculo-inte-indefinida-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Propiedades de Linealidad",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve:",
+        "formula": "\\int (3x^2 + 2x) \\, dx",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "x^3 + x^2 + C",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "3x^3 + 2x^2 + C",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "x^3 + x + C",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "6x + 2 + C",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Integra término a término:\n$\\bullet \\ \\int 3x^2 \\to 3(\\frac{x^3}{3}) = \\mathbf{x^3}$\n$\\bullet \\ \\int 2x \\to 2(\\frac{x^2}{2}) = \\mathbf{x^2}$\nResultado: $x^3 + x^2 + \\mathbf{C}$"
+      }
+    },
+    {
+      "id": "mate-calculo-inte-indefinida-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Exponentes Negativos",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve:",
+        "formula": "\\int \\frac{1}{x^3} \\, dx",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "\\frac{-1}{2x^2} + C",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "\\ln(x^3) + C",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "\\frac{-3}{x^4} + C",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "\\frac{1}{x^2} + C",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "1. Reescribe como potencia negativa: $x^{-3}$\n2. Suma 1: $-3 + 1 = \\mathbf{-2}$\n3. Divide: $\\frac{x^{-2}}{-2} = \\mathbf{-\\frac{1}{2x^2}} + \\mathbf{C}$"
+      }
+    },
+    {
+      "id": "mate-calculo-inte-indefinida-007",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Integral Logarítmica",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve el caso especial:",
+        "formula": "\\int \\frac{1}{x} \\, dx",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "\\ln|x| + C",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "\\frac{-1}{x^2} + C",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "x^0 + C",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "e^x + C",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Es la excepción. Si intentas la regla de potencia, daría división por cero.\nLa única función cuya derivada es $1/x$ es el **Logaritmo Natural**:",
+        "formula": "\\mathbf{\\ln|x|} + \\mathbf{C}"
+      }
+    },
+    {
+      "id": "mate-calculo-inte-indefinida-008",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Integral Exponencial",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve:",
+        "formula": "\\int e^x \\, dx",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "e^x + C",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "xe^{x-1} + C",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "\\ln(x) + C",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "\\frac{e^x}{x} + C",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "La función inmortal. No cambia al derivarla, tampoco al integrarla.\nResultado: $\\mathbf{e^x} + \\mathbf{C}$"
+      }
+    },
+    {
+      "id": "mate-calculo-inte-indefinida-009",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Problema de Valor Inicial",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Encuentra la función específica $f(x)$ si $f'(x) = 2x$ y sabemos que $f(0) = 5$.",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "x^2 + 5",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "x^2",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "x^2 - 5",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "2x + 5",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "1. Integra: $\\int 2x dx = x^2 + \\mathbf{C}$\n2. Evalúa para hallar C: $0^2 + C = 5 \\to \\mathbf{C=5}$\n3. Solución Particular: $\\mathbf{x^2 + 5}$"
+      }
+    },
+    {
+      "id": "mate-calculo-inte-indefinida-010",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Integral Trigonométrica Básica",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve:",
+        "formula": "\\int \\cos(x) \\, dx",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "\\sin(x) + C",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "-\\sin(x) + C",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "-\\cos(x) + C",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "\\tan(x) + C",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Piensa en reversa: ¿Qué función al derivarla da Coseno positivo?\nLa respuesta es $\\mathbf{\\sin(x)}$ (El Seno mantiene el signo al derivarse)."
+      }
+    }
+  ]
+}

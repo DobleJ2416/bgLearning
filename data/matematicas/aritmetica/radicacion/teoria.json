@@ -1,0 +1,191 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "mate-aritmetica-radicacion",
+    "materia": "Matemáticas",
+    "bloque": "Aritmética",
+    "tema": "Radicación",
+    "niveles": [
+      "secundaria",
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": {
+      "youtubeId": "gPvMhG8EvMc",
+      "duracionMin": 8,
+      "titulo": "Radicación"
+    },
+    "tags": [
+      "raices",
+      "exponentes",
+      "algebra"
+    ]
+  },
+  "secciones": [
+    {
+      "id": "que-es-una-raiz",
+      "titulo": "¿Qué es una Raíz?",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Es la operación inversa de la potencia. Pregunta: \"¿Qué número multiplicado por sí mismo 'n' veces me da esto?\"."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "$\\sqrt[n]{x} = r \\iff r^n = x$\nEl ciclo Potencia-Raíz"
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Raíz Cuadrada",
+              "descripcion": "$\\sqrt{9} = 3$",
+              "tono": "exito",
+              "ejemplo": "Porque $3^2 = 9$"
+            },
+            {
+              "titulo": "Raíz Cúbica",
+              "descripcion": "$\\sqrt[3]{8} = 2$",
+              "tono": "principal",
+              "ejemplo": "Porque $2^3 = 8$"
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "Si no hay índice escrito, se asume que es un 2 (Raíz Cuadrada).",
+        "Las raíces de índice par (2, 4...) de números negativos no existen en los Reales."
+      ]
+    },
+    {
+      "id": "anatomia-radical",
+      "titulo": "Anatomía Radical",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Identifica las partes. El índice te dice qué tan fuerte es la raíz."
+        },
+        {
+          "tipo": "formula",
+          "latex": "\\sqrt[n]{x} = r",
+          "tono": "definicion"
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Concepto",
+              "descripcion": "$n$ Índice\nGrado de la raíz",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Concepto",
+              "descripcion": "$x$ Radicando\nNúmero de adentro",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Concepto",
+              "descripcion": "$r$ Raíz\nResultado final",
+              "tono": "exito"
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "El símbolo se llama 'Radical'."
+      ]
+    },
+    {
+      "id": "simplificacion-de-raices",
+      "titulo": "Simplificación de Raíces ✂️",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "No todas las raíces son exactas. El truco es 'desarmar' el número buscando un cuadrado perfecto (4, 9, 16, 25...)."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "Simplificar $\\sqrt{12}$\n1\nDesarmar en factores\n$\\sqrt{4 \\cdot 3}$\n\n2\nSacar raíz al perfecto\n$2 \\cdot \\sqrt{3}$\n\nResultado:$2\\sqrt{3}$"
+        }
+      ],
+      "puntosClave": [
+        "¿Por qué 4x3 y no 6x2? Porque 6 y 2 no tienen raíz exacta. El 4 sí."
+      ]
+    },
+    {
+      "id": "exponente-fraccionario",
+      "titulo": "Exponente Fraccionario",
+      "niveles": [
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "En cálculo, convertimos las raíces en potencias fraccionarias para poder derivarlas fácilmente."
+        },
+        {
+          "tipo": "formula",
+          "latex": "\\sqrt[n]{x^m} = x^{\\frac{m}{n}}",
+          "tono": "definicion"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "\"El de adentro sube, el de afuera baja\""
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Raíz Cuadrada",
+              "descripcion": "$\\sqrt{x} = x^{1/2}$",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Raíz Cúbica",
+              "descripcion": "$\\sqrt[3]{x^2} = x^{2/3}$",
+              "tono": "principal"
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "Esta propiedad es indispensable para Integrales y Derivadas."
+      ]
+    }
+  ]
+}

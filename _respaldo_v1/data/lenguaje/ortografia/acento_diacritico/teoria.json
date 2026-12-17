@@ -1,0 +1,29 @@
+{
+  "meta": {
+    "materia": "Lenguaje",
+    "bloque": "Ortografía",
+    "tema": "Acento Diacrítico y Enfático"
+  },
+  "contenido": [
+    {
+      "titulo": "1. ¿Qué es la Tilde Diacrítica?",
+      "texto": "Es la tilde 'rebelde'. Sirve para diferenciar pares de palabras que se escriben igual pero tienen funciones gramaticales distintas (generalmente monosílabos).",
+      "formula": "<div class='example-card is-theory'><div style='text-align:center; margin-bottom:12px;'><i>Misma forma, distinto significado.</i></div><div style='display:flex; justify-content:space-around; align-items:center;'><div style='text-align:center;'><span style='font-size:2em;'>🍵</span><br><b>Té</b> (Bebida)<br><span style='background:rgba(46, 204, 113, 0.2); color:#82E0AA; padding:2px 8px; border-radius:6px; font-size:0.8em;'>Sustantivo</span></div><div style='font-size:1.5em; color:#aaa;'>vs</div><div style='text-align:center;'><span style='font-size:2em;'>👉</span><br><b>Te</b> (A ti)<br><span style='background:rgba(127, 140, 141, 0.2); color:#BDC3C7; padding:2px 8px; border-radius:6px; font-size:0.8em;'>Pronombre</span></div></div></div>"
+    },
+    {
+      "titulo": "2. Los 8 Monosílabos de Oro",
+      "texto": "Apréndete esta lista y tendrás el 90% del camino recorrido. Recuerda: los monosílabos NO se tildan, salvo estos 8 casos.",
+      "formula": "<div class='example-card is-theory'><table style='width:100%; border-collapse:collapse; font-size:0.9em;'><tr style='border-bottom:1px solid #555;'><th style='padding:6px; color:#E74C3C;'>Con Tilde (Tónico)</th><th style='padding:6px; color:#7F8C8D;'>Sin Tilde (Átono)</th></tr><tr><td style='padding:8px; border-bottom:1px solid #333;'><b>Él</b> (Persona)<br><i>Él llegó tarde.</i></td><td style='padding:8px; border-bottom:1px solid #333;'><b>El</b> (Artículo)<br><i>El coche rojo.</i></td></tr><tr><td style='padding:8px; border-bottom:1px solid #333;'><b>Tú</b> (Persona)<br><i>Tú eres listo.</i></td><td style='padding:8px; border-bottom:1px solid #333;'><b>Tu</b> (Posesivo)<br><i>Tu casa es linda.</i></td></tr><tr><td style='padding:8px; border-bottom:1px solid #333;'><b>Mí</b> (Para mí)<br><i>Es para mí.</i></td><td style='padding:8px; border-bottom:1px solid #333;'><b>Mi</b> (Posesivo)<br><i>Mi gato come.</i></td></tr><tr><td style='padding:8px; border-bottom:1px solid #333;'><b>Sé</b> (Saber/Ser)<br><i>Lo sé todo.</i></td><td style='padding:8px; border-bottom:1px solid #333;'><b>Se</b> (Pronombre)<br><i>Se fue ayer.</i></td></tr><tr><td style='padding:8px; border-bottom:1px solid #333;'><b>Sí</b> (Afirmación)<br><i>Dijo que sí.</i></td><td style='padding:8px; border-bottom:1px solid #333;'><b>Si</b> (Condicional)<br><i>Si llueve, no voy.</i></td></tr><tr><td style='padding:8px; border-bottom:1px solid #333;'><b>Dé</b> (Dar)<br><i>Que me dé agua.</i></td><td style='padding:8px; border-bottom:1px solid #333;'><b>De</b> (Preposición)<br><i>Casa de madera.</i></td></tr><tr><td style='padding:8px; border-bottom:1px solid #333;'><b>Más</b> (Cantidad)<br><i>Quiero más.</i></td><td style='padding:8px; border-bottom:1px solid #333;'><b>Mas</b> (Pero)<br><i>Quise, mas no pude.</i></td></tr><tr><td style='padding:8px;'><b>Té</b> (Planta)<br><i>Té verde.</i></td><td style='padding:8px;'><b>Te</b> (Pronombre)<br><i>Te quiero.</i></td></tr></table></div>"
+    },
+    {
+      "titulo": "3. Acento Enfático (Interrogativo)",
+      "texto": "Se usa en las palabras PREGUNTONAS (Qué, Cómo, Dónde...). Llevan tilde cuando tienen fuerza de pregunta o exclamación, aunque no haya signos.",
+      "formula": "<div class='example-card is-theory'><div style='display:grid; grid-template-columns: 1fr 1fr; gap:10px;'><div style='background:rgba(231, 76, 60, 0.1); border:1px solid #E74C3C; border-radius:8px; padding:10px; text-align:center;'><div style='color:#E74C3C; font-weight:bold; margin-bottom:4px;'>¡Con Tilde! 🔥</div><div style='font-size:0.85em;'>Fuerza interrogativa/exclamativa.</div><div style='font-size:0.9em; margin-top:6px;'>\"¿<b>Qué</b> quieres?\"</div><div style='font-size:0.9em; margin-top:2px;'>\"No sé <b>dónde</b> vive.\"</div><div style='font-size:0.9em; margin-top:2px;'>\"¡<b>Cómo</b> has crecido!\"</div></div><div style='background:rgba(127, 140, 141, 0.1); border:1px solid #95A5A6; border-radius:8px; padding:10px; text-align:center;'><div style='color:#95A5A6; font-weight:bold; margin-bottom:4px;'>Sin Tilde ❄️</div><div style='font-size:0.85em;'>Relativos (conectores).</div><div style='font-size:0.9em; margin-top:6px;'>\"El libro <b>que</b> leí.\"</div><div style='font-size:0.9em; margin-top:2px;'>\"La casa <b>donde</b> vivo.\"</div><div style='font-size:0.9em; margin-top:2px;'>\"Hazlo <b>como</b> quieras.\"</div></div></div></div>"
+    },
+    {
+      "titulo": "4. La Trampa de la Pregunta Indirecta",
+      "texto": "Cuidado: A veces la pregunta está escondida (sin signos ¿?), pero la palabra sigue sonando fuerte y LLEVA tilde.",
+      "formula": "<div class='example-card is-theory'><div style='border-left:4px solid #F1C40F; background:rgba(241, 196, 15, 0.1); padding:10px; border-radius:4px;'><div style='font-weight:bold; color:#F1C40F; margin-bottom:6px;'>Ejemplo Clave:</div><div style='font-size:1.1em; margin-bottom:8px;'>\"Dime <b style='color:#E74C3C; border-bottom:2px solid #E74C3C;'>cuándo</b> vendrás.\"</div><div style='font-size:0.9em;'>Aunque no hay signos de interrogación, sigues pidiendo información. La palabra 'cuándo' es tónica (enfática) y DEBE llevar tilde.</div></div></div>"
+    }
+  ]
+}

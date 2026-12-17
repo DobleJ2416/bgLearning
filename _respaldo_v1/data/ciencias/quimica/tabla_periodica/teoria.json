@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "materia": "Química",
+    "bloque": "Tabla Periódica",
+    "tema": "Organización y Tendencias"
+  },
+  "contenido": [
+    {
+      "titulo": "1.1.1 La Ley Periódica",
+      "texto": "Mendeleiev organizó la tabla por peso, pero Moseley lo corrigió: el orden correcto es por **Número Atómico ($Z$)** (cantidad de protones).",
+      "formula": "<div class='example-card is-theory'><b>Coordenadas:</b><br>$\\bullet$ <b style='color:#3498DB;'>Periodos (Filas 1-7):</b> Indican el nivel de energía más alto ($n$).<br>$\\bullet$ <b style='color:#E74C3C;'>Grupos (Columnas 1-18):</b> Familias. Todos en la misma columna tienen la misma terminación electrónica y reaccionan igual.<br><small>Ej: Todos los del Grupo 1 explotan con agua.</small></div>"
+    },
+    {
+      "titulo": "1.2.1 Bloques Cuánticos (s, p, d, f)",
+      "texto": "La tabla está dividida en barrios según en qué subnivel termina la configuración electrónica del átomo.",
+      "formula": "<div class='example-card is-theory'>$\\bullet$ <b style='color:#E74C3C;'>Bloque s (Izq):</b> Metales ligeros (Grupos 1-2).<br>$\\bullet$ <b style='color:#3498DB;'>Bloque p (Der):</b> Mezcla (No metales, metaloides).<br>$\\bullet$ <b style='color:#F1C40F;'>Bloque d (Centro):</b> Metales de Transición (Duros, conductores).<br>$\\bullet$ <b style='color:#2ECC71;'>Bloque f (Abajo):</b> Tierras raras (Lantánidos/Actínidos).</div> "
+    },
+    {
+      "titulo": "2.1.1 Radio Atómico (Tamaño)",
+      "texto": "¿Qué tan gordo es un átomo? Define qué tan fácil es arrancarle electrones.",
+      "formula": "<div class='example-card is-theory'><b style='color:#3498DB;'>Tendencia 'Muñeco de Nieve':</b><br>$\\bullet$ <b>Hacia Abajo:</b> <b style='color:#2ECC71;'>AUMENTA</b>. Cada periodo agrega una capa nueva de ropa (nivel de energía).<br>$\\bullet$ <b>Hacia la Derecha:</b> <b style='color:#E74C3C;'>DISMINUYE</b>. Al haber más protones en el núcleo, atraen con más fuerza a la corteza y la 'compactan'.<br><i>El Francio es gigante; el Helio es diminuto.</i></div>"
+    },
+    {
+      "titulo": "2.2.1 Electronegatividad (La Ambición)",
+      "texto": "Es la capacidad de un átomo para robar electrones en un enlace. Es la propiedad más importante para predecir reacciones.",
+      "formula": "<div class='example-card is-theory'><b style='color:#E74C3C;'>El Rey Flúor:</b><br>Aumenta hacia <b>Arriba</b> y a la <b>Derecha</b>.<br>$\\bullet$ <b>Flúor ($F$):</b> El más electronegativo (4.0). Roba a todos.<br>$\\bullet$ <b>Francio ($Fr$):</b> El menos electronegativo (0.7). Siempre pierde.<br><small>Los Gases Nobles no juegan (casi) porque ya son estables.</small></div> "
+    },
+    {
+      "titulo": "2.3.1 Energía de Ionización",
+      "texto": "¿Cuánta energía cuesta arrancarle un electrón a un átomo?",
+      "formula": "<div class='example-card is-theory'>Es 'hermana' de la electronegatividad.<br>$\\bullet$ <b>Metales (Izq):</b> <b style='color:#2ECC71;'>BAJA</b>. Quieren regalar sus electrones para ser estables.<br>$\\bullet$ <b>No Metales (Der):</b> <b style='color:#E74C3C;'>ALTA</b>. Aman sus electrones, cuesta muchísimo quitárselos.</div>"
+    },
+    {
+      "titulo": "3.1.1 Familias Clave",
+      "texto": "Grupos con personalidad propia que debes conocer.",
+      "formula": "<div class='example-card is-theory'>$\\bullet$ <b>Alcalinos (Gpo 1):</b> Muy reactivos, blandos (Litio, Sodio).<br>$\\bullet$ <b>Halógenos (Gpo 17):</b> Tóxicos, muy reactivos (Cloro, Yodo).<br>$\\bullet$ <b>Gases Nobles (Gpo 18):</b> Inertes, no reaccionan, tienen su última capa llena (Octeto completo).</div>"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "meta": {
+    "materia": "Inglés",
+    "bloque": "Tenses",
+    "tema": "Simple Present vs. Present Continuous"
+  },
+  "contenido": [
+    {
+      "titulo": "1. Simple Present (Rutinas)",
+      "texto": "Se usa para hábitos, verdades universales y cosas que pasan siempre.",
+      "formula": "<div class='example-card is-theory'><div style='border-left:4px solid #3498DB; padding-left:10px;'><div style='font-weight:bold; color:#2980B9;'>La Regla de la 'S'</div><div style='font-size:0.9em;'>Para <b>He, She, It</b>, agregamos una 's' al verbo.<br><i>I work. / She work<b>s</b>.</i></div><div style='background:rgba(0,0,0,0.05); padding:5px; margin-top:5px;'><b>Auxiliares (Negativo/Pregunta):</b><br><b>DO:</b> I, You, We, They. (<i>Do you play?</i>)<br><b>DOES:</b> He, She, It. (<i>Does she play?</i>)</div></div></div>"
+    },
+    {
+      "titulo": "2. Present Continuous (Ahora mismo)",
+      "texto": "Se usa para acciones que están ocurriendo <b>en este momento</b>.",
+      "formula": "<div class='example-card is-theory'><div style='border-left:4px solid #E67E22; padding-left:10px;'><div style='font-weight:bold; color:#D35400;'>Formula: To Be + Verb-ING</div><div style='font-size:0.9em;'>Necesitas el verbo ser/estar y la terminación -ing (ando/endo).<br><i>She <b>is</b> work<b>ing</b> now.</i> (Ella está trabajando ahora).<br><i>We <b>are</b> study<b>ing</b>.</i></div></div></div>"
+    },
+    {
+      "titulo": "3. Claves para el examen (Keywords)",
+      "texto": "¿Cómo sé cuál usar? Busca estas palabras clave:",
+      "formula": "<div class='example-card is-theory'><ul style='padding-left:20px; margin:0; font-size:0.9em;'><li><b>Simple Present:</b> Usually, Always, Every day, Often.</li><li><b>Continuous:</b> Now, At the moment, Right now, Look!</li></ul></div>"
+    }
+  ]
+}

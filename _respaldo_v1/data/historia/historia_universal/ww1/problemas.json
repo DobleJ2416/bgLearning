@@ -1,0 +1,58 @@
+[
+  {
+    "id": "univ-ww1-01",
+    "nivel": "básico",
+    "tema": "Causas de la Guerra",
+    "pregunta": "¿Qué suceso ocurrido en Sarajevo el 28 de junio de 1914 fue el detonante inmediato de la Primera Guerra Mundial?",
+    "opciones": [
+      "La invasión de Polonia",
+      "El hundimiento del Lusitania",
+      "El asesinato del Archiduque Francisco Fernando",
+      "La Revolución Rusa"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #C0392B; padding-left:10px; background:rgba(192, 57, 43, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#C0392B; font-weight:bold; margin-bottom:5px;'>🔫 Pista: El Heredero Austriaco</div><div style='font-size:0.9em;'>El asesinato del archiduque <b>Francisco Fernando</b> a manos de un nacionalista serbio activó el sistema de alianzas. Austria atacó a Serbia, Rusia defendió a Serbia, Alemania a Austria, y así comenzó todo.</div></div></div>"
+  },
+  {
+    "id": "univ-ww1-02",
+    "nivel": "básico",
+    "tema": "Alianzas",
+    "pregunta": "¿Qué países conformaban la <b>Triple Entente</b> (Los Aliados) al inicio de la guerra?",
+    "opciones": [
+      "Alemania, Austria-Hungría e Italia",
+      "Francia, Inglaterra y Rusia",
+      "Estados Unidos, Japón y Alemania",
+      "España, Portugal y Suiza"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #2980B9; padding-left:10px; background:rgba(41, 128, 185, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#2980B9; font-weight:bold; margin-bottom:5px;'>🇬🇧 Pista: Los enemigos de Alemania</div><div style='font-size:0.9em;'>La Triple Entente estaba formada por <b>Francia, Gran Bretaña (Inglaterra) y Rusia</b>. Estados Unidos se unió hasta 1917, cuando Rusia tuvo que salir por su propia revolución.</div></div></div>"
+  },
+  {
+    "id": "univ-ww1-03",
+    "nivel": "intermedio",
+    "tema": "Imperialismo",
+    "pregunta": "¿Qué conferencia celebrada en 1884 reunió a las potencias europeas para repartirse el continente africano, antecedente clave de la guerra?",
+    "opciones": [
+      "Conferencia de Yalta",
+      "Conferencia de Berlín",
+      "Tratado de Versalles",
+      "Congreso de Viena"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #F39C12; padding-left:10px; background:rgba(241, 196, 15, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#D35400; font-weight:bold; margin-bottom:5px;'>🌍 Pista: El Reparto de África</div><div style='font-size:0.9em;'>En la <b>Conferencia de Berlín</b>, Europa trazó fronteras artificiales en África para explotar sus recursos. Alemania sintió que le tocó \"poco\", lo que generó tensiones con Inglaterra y Francia.</div></div></div>"
+  },
+  {
+    "id": "univ-ww1-04",
+    "nivel": "avanzado",
+    "tema": "Consecuencias",
+    "pregunta": "¿Qué tratado firmado en 1919 puso fin oficialmente a la guerra e impuso castigos severos a Alemania (pérdida de territorio y pago de indemnizaciones)?",
+    "opciones": [
+      "Tratado de Brest-Litovsk",
+      "Tratado de Versalles",
+      "Tratado de Tordesillas",
+      "Tratado de Roma"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-practice'><div style='border-left:4px solid #27AE60; padding-left:10px; background:rgba(46, 204, 113, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#27AE60; font-weight:bold; margin-bottom:5px;'>📜 Pista: Humillación Alemana</div><div style='font-size:0.9em;'>El <b>Tratado de Versalles</b> fue firmado en Francia. Declaró a Alemania como la única culpable de la guerra, obligándola a pagar deudas impagables. Esto creó el resentimiento que Hitler usaría después.</div></div></div>"
+  }
+]

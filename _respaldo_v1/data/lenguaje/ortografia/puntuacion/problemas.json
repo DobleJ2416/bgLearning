@@ -1,0 +1,70 @@
+[
+  {
+    "id": "ort-punt-01",
+    "nivel": "básico",
+    "tema": "Coma Vocativa",
+    "pregunta": "¿Cuál oración está correctamente puntuada?",
+    "opciones": [
+      "Hola Juan cómo estás.",
+      "Hola, Juan, cómo estás.",
+      "Hola Juan, cómo estás.",
+      "Hola, Juan cómo estás."
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><b>El Vocativo se encierra:</b><br>Cuando llamas a alguien por su nombre (Juan), debes aislarlo con comas del resto de la frase.<br>Lo correcto es: \"Hola<b style='color:#2ECC71;'>,</b> Juan<b style='color:#2ECC71;'>,</b> cómo estás\".<br>Si estuviera al final: \"¿Cómo estás<b style='color:#2ECC71;'>,</b> Juan?\".</div>"
+  },
+  {
+    "id": "ort-punt-02",
+    "nivel": "básico",
+    "tema": "Coma Criminal",
+    "pregunta": "Identifica el error en la frase: 'Los alumnos que estudiaron toda la noche, aprobaron el examen'.",
+    "opciones": [
+      "Falta un punto final.",
+      "Sobra la coma después de 'noche'.",
+      "Falta una coma después de 'alumnos'.",
+      "No hay ningún error."
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-practice'><b>Jamás separes al Sujeto del Verbo:</b><br>El sujeto es todo el bloque: \"Los alumnos que estudiaron toda la noche\".<br>El verbo es \"aprobaron\".<br>Poner una coma entre ellos es un <b>error grave</b> (Coma Criminal), aunque hagas una pausa al hablar.</div>"
+  },
+  {
+    "id": "ort-punt-03",
+    "nivel": "intermedio",
+    "tema": "Cambio de Significado",
+    "pregunta": "Si quieres salvar a alguien, ¿qué frase debes escribir?",
+    "opciones": [
+      "No tenga piedad.",
+      "No, tenga piedad."
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><b>El poder de la coma:</b><br>$\\bullet$ \"No tenga piedad\" = Mátelo (Niega la piedad).<br>$\\bullet$ \"No, tenga piedad\" = <b style='color:#2ECC71;'>Detente</b>, por favor ten piedad.<br>La coma después del 'No' cambia la negación al verbo anterior y convierte la frase en una súplica.</div>"
+  },
+  {
+    "id": "ort-punt-04",
+    "nivel": "intermedio",
+    "tema": "Uso del Punto y Coma",
+    "pregunta": "En la enumeración: 'Juan trajo pan, María vino y Pedro postre', ¿dónde sería ideal usar punto y coma si agregamos detalles?",
+    "opciones": [
+      "Juan trajo pan; María, vino; y Pedro, postre.",
+      "Juan, trajo pan; María, vino; y Pedro, postre.",
+      "Juan trajo pan, María vino; y Pedro postre.",
+      "No es necesario el punto y coma."
+    ],
+    "correcta": 0,
+    "explicacion": "<div class='example-card is-practice'><b>Listas con comas internas:</b><br>Como ya usamos comas para omitir el verbo (María, vino), necesitamos un separador más fuerte para distinguir a las personas.<br>El <b style='color:#E67E22;'>punto y coma (;)</b> separa los bloques grandes: \"Juan trajo pan<b style='color:#E67E22;'>;</b> María, vino...\"</div>"
+  },
+  {
+    "id": "ort-punt-05",
+    "nivel": "avanzado",
+    "tema": "Dos Puntos",
+    "pregunta": "¿En qué caso están MAL usados los dos puntos?",
+    "opciones": [
+      "Querido papá: Te escribo para...",
+      "Dijo entonces: \"Vámonos\".",
+      "Mis colores favoritos son: rojo y azul.",
+      "Compré: pan, leche y huevos."
+    ],
+    "correcta": 3,
+    "explicacion": "<div class='example-card is-theory'><b>No cortes la frase:</b><br>No se ponen dos puntos entre el verbo y sus objetos directos si no hay una palabra anticipadora.<br>Incorrecto: \"Compré: pan...\" ❌<br>Correcto: \"Compré <b>dos cosas</b>: pan y leche\" ✅ o simplemente \"Compré pan y leche\".</div>"
+  }
+]

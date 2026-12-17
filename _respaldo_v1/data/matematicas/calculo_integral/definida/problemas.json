@@ -1,0 +1,142 @@
+[
+  {
+    "id": "calc-172-01",
+    "nivel": "básico",
+    "tema": "Teorema Fundamental del Cálculo",
+    "pregunta": "¿Cómo se evalúa la integral definida $\\int_{a}^{b} f(x) \\, dx$ si $F$ es la antiderivada?",
+    "opciones": [
+      "$F(b) - F(a)$",
+      "$F(a) - F(b)$",
+      "$f(b) - f(a)$",
+      "$F(b) + F(a)$"
+    ],
+    "correcta": 0,
+    "explicacion": "Es la Regla de Barrow (El de arriba menos el de abajo):<br>Evaluamos en el límite superior $\\mathbf{\\textcolor{#E67E22}{b}}$ y restamos el límite inferior $\\mathbf{\\textcolor{#4A90E2}{a}}$.<br>$$ F(\\mathbf{\\textcolor{#E67E22}{b}}) - F(\\mathbf{\\textcolor{#4A90E2}{a}}) $$"
+  },
+  {
+    "id": "calc-172-02",
+    "nivel": "intermedio",
+    "tema": "Evaluación Simple",
+    "pregunta": "Calcula la integral: $$ \\int_{0}^{2} 3x^2 \\, dx $$",
+    "opciones": [
+      "8",
+      "6",
+      "12",
+      "0"
+    ],
+    "correcta": 0,
+    "explicacion": "1. Antiderivada: $x^3$<br>2. Evaluar ($2$ y $0$):<br>$$ (\\mathbf{\\textcolor{#E67E22}{2}})^3 - (\\mathbf{\\textcolor{#4A90E2}{0}})^3 = 8 - 0 = \\mathbf{\\textcolor{#2ECC71}{8}} $$"
+  },
+  {
+    "id": "calc-172-03",
+    "nivel": "intermedio",
+    "tema": "Significado Geométrico",
+    "pregunta": "Si $f(x) > 0$ (siempre positiva), ¿qué representa $\\int_{a}^{b} f(x) \\, dx$?",
+    "opciones": [
+      "El área exacta bajo la curva y el eje X",
+      "La pendiente de la curva",
+      "La longitud de la cuerda",
+      "El volumen del sólido"
+    ],
+    "correcta": 0,
+    "explicacion": "Es la suma de infinitos rectángulos infinitesimales (Sumas de Riemann). El resultado es la superficie pintada bajo la gráfica."
+  },
+  {
+    "id": "calc-172-04",
+    "nivel": "intermedio",
+    "tema": "Propiedad de Inversión",
+    "pregunta": "¿Qué pasa si invertimos los límites? $$ \\int_{b}^{a} f(x) \\, dx = \\text{ ?} $$",
+    "opciones": [
+      "$- \\int_{a}^{b} f(x) \\, dx$ (Cambia de signo)",
+      "Es exactamente igual",
+      "Es el inverso multiplicativo (1/x)",
+      "Es cero"
+    ],
+    "correcta": 0,
+    "explicacion": "Si caminas 'hacia atrás' (de $b$ a $a$), el diferencial $dx$ se vuelve negativo.<br>Por tanto, el resultado total cambia de signo ($\\mathbf{\\textcolor{#E74C3C}{-}}$)."
+  },
+  {
+    "id": "calc-172-05",
+    "nivel": "avanzado",
+    "tema": "Integral de Área Negativa",
+    "pregunta": "El resultado de $\\int_{0}^{2\\pi} \\sin(x) \\, dx$ es 0. ¿Cuál es la razón geométrica?",
+    "opciones": [
+      "El área positiva (monte) se cancela con el área negativa (valle)",
+      "Porque sin(x) siempre vale cero",
+      "Porque es un error de cálculo",
+      "Porque es una función par"
+    ],
+    "correcta": 0,
+    "explicacion": "La integral es 'Área Neta'.<br>En un ciclo completo, la montaña $\\mathbf{\\textcolor{#2ECC71}{(+)}}$ es idéntica al valle $\\mathbf{\\textcolor{#E74C3C}{(-)}}$.<br>$$ (+1) + (-1) = 0 $$"
+  },
+  {
+    "id": "calc-172-06",
+    "nivel": "avanzado",
+    "tema": "Evaluación con Exponencial",
+    "pregunta": "Calcula la integral: $$ \\int_{0}^{1} e^x \\, dx $$",
+    "opciones": [
+      "$e - 1$",
+      "$e$",
+      "$1$",
+      "$e + 1$"
+    ],
+    "correcta": 0,
+    "explicacion": "1. Antiderivada: $e^x$<br>2. Evaluar ($1$ y $0$):<br>$$ e^{\\mathbf{\\textcolor{#E67E22}{1}}} - e^{\\mathbf{\\textcolor{#4A90E2}{0}}} = e - 1 $$<br>(Recuerda que $e^0 = 1$)."
+  },
+  {
+    "id": "calc-172-07",
+    "nivel": "intermedio",
+    "tema": "Propiedad de Punto",
+    "pregunta": "Sin calcular nada, ¿cuánto vale esta integral? $$ \\int_{5}^{5} (x^2 + 10x) \\, dx $$",
+    "opciones": [
+      "0",
+      "5",
+      "10",
+      "Indefinido"
+    ],
+    "correcta": 0,
+    "explicacion": "Si el inicio es igual al final, el ancho del intervalo es cero.<br>El área de una línea es $\\mathbf{\\textcolor{#2ECC71}{0}}$."
+  },
+  {
+    "id": "calc-172-08",
+    "nivel": "avanzado",
+    "tema": "Derivada de una Integral",
+    "pregunta": "Si $g(x) = \\int_{0}^{x} t^2 \\, dt$, ¿cuál es la derivada $g'(x)$?",
+    "opciones": [
+      "$x^2$",
+      "$2x$",
+      "$t^2$",
+      "$x^3/3$"
+    ],
+    "correcta": 0,
+    "explicacion": "El Teorema Fundamental (Parte 1) dice que derivar anula integrar.<br>Simplemente recuperas la función original evaluada en $x$: $\\mathbf{\\textcolor{#2ECC71}{x^2}}$."
+  },
+  {
+    "id": "calc-172-09",
+    "nivel": "avanzado",
+    "tema": "Área Total vs Integral Neta",
+    "pregunta": "Para hallar el ÁREA FÍSICA total (superficie pintable) de $y=x$ entre $-1$ y $1$, ¿qué debemos hacer?",
+    "opciones": [
+      "Separar y usar valor absoluto: $\\int_{-1}^{0} |x| dx + \\int_{0}^{1} |x| dx$",
+      "Calcular directo $\\int_{-1}^{1} x dx$",
+      "Multiplicar por 2 la integral simple",
+      "No se puede calcular"
+    ],
+    "correcta": 0,
+    "explicacion": "La integral directa da 0 (se cancelan).<br>Para saber cuánta pintura necesitamos, debemos convertir la parte negativa en positiva usando <b>Valor Absoluto</b>."
+  },
+  {
+    "id": "calc-172-10",
+    "nivel": "avanzado",
+    "tema": "Evaluación Fraccionaria",
+    "pregunta": "Calcula la integral: $$ \\int_{1}^{4} \\frac{1}{\\sqrt{x}} \\, dx $$",
+    "opciones": [
+      "2",
+      "1",
+      "3",
+      "0.5"
+    ],
+    "correcta": 0,
+    "explicacion": "1. Antiderivada ($x^{-1/2} \\to 2x^{1/2}$): $2\\sqrt{x}$<br>2. Evaluar:<br>$$ 2\\sqrt{\\mathbf{\\textcolor{#E67E22}{4}}} - 2\\sqrt{\\mathbf{\\textcolor{#4A90E2}{1}}} = 2(2) - 2(1) = 4 - 2 = \\mathbf{\\textcolor{#2ECC71}{2}} $$"
+  }
+]

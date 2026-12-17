@@ -1,0 +1,376 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "mate-aritmetica-clasificacion",
+    "materia": "Matemáticas",
+    "bloque": "Aritmética",
+    "tema": "Clasificación de Números",
+    "niveles": [
+      "secundaria",
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": {
+      "youtubeId": "y2VNh9_352k",
+      "duracionMin": 6,
+      "titulo": "Clasificación de Números"
+    },
+    "tags": [
+      "conjuntos",
+      "naturales",
+      "reales",
+      "primos"
+    ]
+  },
+  "secciones": [
+    {
+      "id": "el-universo-de-los-numeros",
+      "titulo": "El Universo de los Números",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Imagina los números como muñecas rusas (Matrioshkas). Unos conjuntos caben dentro de otros más grandes de forma perfecta."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "🏺\nJerarquía Perfecta"
+        },
+        {
+          "tipo": "formula",
+          "latex": "\\mathbb{R}",
+          "tono": "principal",
+          "etiqueta": "Reales ()Racionales ()Enteros ()"
+        }
+      ],
+      "puntosClave": [
+        "Los números se agrupan en conjuntos (cajas dentro de cajas).",
+        "El conjunto de los Reales incluye casi todos los que usas a diario."
+      ]
+    },
+    {
+      "id": "numeros-naturales-n",
+      "titulo": "Números Naturales (ℕ)",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Son los números para contar cosas reales. Siempre positivos y sin decimales."
+        },
+        {
+          "tipo": "formula",
+          "latex": "\\mathbb{N} = \\{ 1, 2, 3, ... \\}",
+          "tono": "definicion"
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "🐑 Cardinal",
+              "descripcion": "Indica Cantidad",
+              "tono": "exito",
+              "ejemplo": "\"Tengo 5 ovejas\""
+            },
+            {
+              "titulo": "🥇 Ordinal",
+              "descripcion": "Indica Posición",
+              "tono": "exito",
+              "ejemplo": "\"Llegué en 1º lugar\""
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "No incluyen el cero (en la definición clásica escolar).",
+        "No incluyen negativos ni decimales."
+      ]
+    },
+    {
+      "id": "numeros-enteros-z",
+      "titulo": "Números Enteros (ℤ)",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Incluyen a los naturales, el cero y los negativos. Son saltos exactos en la recta, sin decimales."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Contexto",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              "**❄️ Temperatura**",
+              {
+                "texto": "-5°C (Bajo cero)",
+                "etiquetaTono": "info"
+              }
+            ],
+            [
+              "**📉 Finanzas**",
+              {
+                "texto": "-\\$500 (Deuda)",
+                "etiquetaTono": "alerta"
+              }
+            ],
+            [
+              "**⚓ Altitud**",
+              {
+                "texto": "0 m (Nivel mar)",
+                "etiquetaTono": "info"
+              }
+            ]
+          ],
+          "notaPie": "$\\{ ...-2, -1, 0, 1, 2... \\}$"
+        }
+      ],
+      "puntosClave": [
+        "La 'Z' viene del alemán 'Zahlen' (números).",
+        "Son como escalones: no puedes estar en el escalón 1.5."
+      ]
+    },
+    {
+      "id": "numeros-racionales-q",
+      "titulo": "Números Racionales (ℚ)",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Son fraccionarios. Todo número que puede escribirse como división de dos enteros (a/b)."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "🍕",
+              "descripcion": "Fracciones",
+              "tono": "principal",
+              "ejemplo": "$\\frac{1}{2}, \\frac{-3}{4}$"
+            },
+            {
+              "titulo": "🔢",
+              "descripcion": "Decimales",
+              "tono": "principal",
+              "ejemplo": "0.5 (Exacto)\n0.333... (Periódico)"
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "Incluye a los enteros (ej: 5 es igual a 5/1).",
+        "Sus decimales siempre tienen un fin o un patrón repetitivo."
+      ]
+    },
+    {
+      "id": "numeros-irracionales-ii",
+      "titulo": "Números Irracionales (II)",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Los 'Rebeldes'. Tienen decimales infinitos y caóticos que nunca se repiten. No se pueden hacer fracción."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "⛔\nSin Patrón\nInfinitos y no periódicos"
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Concepto",
+              "descripcion": "$\\pi$\n3.14159...",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Concepto",
+              "descripcion": "$\\sqrt{2}$\n1.4142...",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Concepto",
+              "descripcion": "$e$\n2.7182...",
+              "tono": "principal"
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "Pi ($\\pi$) es el más famoso.",
+        "Casi todas las raíces no exactas ($\\sqrt{3}, \\sqrt{5}$) son irracionales."
+      ]
+    },
+    {
+      "id": "reales-r-vs-complejos-c",
+      "titulo": "Reales (ℝ) vs Complejos (ℂ)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La diferencia entre la recta numérica que conoces y el plano expandido."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "⭐ Reales ($\\mathbb{R}$)",
+              "descripcion": "Toda la recta numérica.",
+              "tono": "principal",
+              "ejemplo": "Racionales + Irracionales"
+            },
+            {
+              "titulo": "🌌 Complejos ($\\mathbb{C}$)",
+              "descripcion": "Plano expandido.",
+              "tono": "principal",
+              "ejemplo": "Reales + Imaginarios (i)"
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "Los complejos son necesarios para raíces negativas (ej: $\\sqrt{-1}$)."
+      ]
+    },
+    {
+      "id": "primos-vs-compuestos",
+      "titulo": "Primos vs. Compuestos",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Clasificación según sus divisores. Son los 'ladrillos' fundamentales de las matemáticas."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "💎 Primos",
+              "descripcion": "Solo 2 divisores:\n1 y él mismo.",
+              "tono": "principal",
+              "ejemplo": "2, 3, 5, 7, 11"
+            },
+            {
+              "titulo": "🧱 Compuestos",
+              "descripcion": "Más de 2 divisores.\n(Se rompen)",
+              "tono": "exito",
+              "ejemplo": "4, 6, 8, 9, 10"
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "El número 1 NO es primo ni compuesto (es unitario).",
+        "El 2 es el único primo que es par."
+      ]
+    },
+    {
+      "id": "cuidado-impar-no-es-primo",
+      "titulo": "¡Cuidado! Impar NO es Primo",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "El error más común es confundir estas dos categorías. Analicemos el número 9."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El Número 9"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Existen muchos impares compuestos: 9, 15, 21, 27..."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "¿Es Impar?",
+              "descripcion": "✅",
+              "tono": "exito",
+              "ejemplo": "No tiene mitad exacta."
+            },
+            {
+              "titulo": "¿Es Primo?",
+              "descripcion": "❌",
+              "tono": "alerta",
+              "ejemplo": "¡No! Porque $3 \\times 3 = 9$"
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "Impar: No divisible entre 2.",
+        "Primo: Solo divisible entre 1 y sí mismo."
+      ]
+    }
+  ]
+}

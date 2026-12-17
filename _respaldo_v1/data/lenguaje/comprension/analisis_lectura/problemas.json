@@ -1,0 +1,72 @@
+[
+  {
+    "id": "comp-lec-01",
+    "nivel": "básico",
+    "tema": "Idea Principal vs. Secundaria",
+    "pregunta": "Lee el texto: \"Los tiburones son depredadores eficientes. El Gran Tiburón Blanco, por ejemplo, puede oler sangre a kilómetros. El Tiburón Martillo tiene una visión de 360 grados.\"<br>¿Cuál es la <b>Idea Principal</b>?",
+    "opciones": [
+      "El Tiburón Blanco huele sangre a distancia.",
+      "El Tiburón Martillo tiene visión panorámica.",
+      "Los tiburones tienen características que los hacen grandes depredadores.",
+      "Los animales marinos son peligrosos."
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-theory'><div style='display:flex; flex-direction:column; gap:8px;'><div style='background:rgba(241, 196, 15, 0.1); border-left:4px solid #F1C40F; padding:8px; border-radius:4px;'><div style='color:#F39C12; font-weight:bold;'>👑 Idea Principal (El Jefe)</div><div style='font-size:0.9em;'>Abarca todo el texto. Es la afirmación general.<br><i>\"Los tiburones son depredadores eficientes.\"</i></div></div><div style='background:rgba(52, 152, 219, 0.1); border-left:4px solid #3498DB; padding:8px; border-radius:4px;'><div style='color:#3498DB; font-weight:bold;'>🧱 Ideas Secundarias (Los Ladrillos)</div><div style='font-size:0.9em;'>Son solo ejemplos o detalles de apoyo.<br><i>(El Blanco huele sangre / El Martillo ve bien).</i></div></div></div></div>"
+  },
+  {
+    "id": "comp-lec-02",
+    "nivel": "básico",
+    "tema": "Elegir un Título",
+    "pregunta": "¿Qué título es el más adecuado para el siguiente texto?<br>\"El ciclo del agua comienza con la evaporación de los océanos. El vapor sube y forma nubes (condensación). Finalmente, el agua cae como lluvia o nieve (precipitación) y regresa al mar.\"",
+    "opciones": [
+      "La importancia de la lluvia.",
+      "Las fases del ciclo hidrológico.",
+      "¿Por qué se evaporan los océanos?",
+      "Los tipos de nubes."
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-practice'><div style='border:1px solid #9B59B6; border-radius:8px; overflow:hidden;'><div style='background:rgba(155, 89, 182, 0.1); padding:8px; font-weight:bold; color:#8E44AD; text-align:center;'>🏷️ La Regla del Título</div><div style='padding:10px; font-size:0.9em;'>Un buen título debe ser como un sombrero: ni muy grande, ni muy chico.<br><br>❌ <b>Opción A:</b> Muy específica (solo habla de lluvia).<br>❌ <b>Opción C:</b> Muy parcial (solo habla de evaporación).<br>✅ <b>Opción B:</b> Abarca todo el proceso descrito (Evaporación + Condensación + Precipitación).</div></div></div>"
+  },
+  {
+    "id": "comp-lec-03",
+    "nivel": "intermedio",
+    "tema": "Inferencia (Deducción)",
+    "pregunta": "Lee: \"Juan llegó a la oficina con el paraguas goteando y los zapatos llenos de lodo. Se sacudió el abrigo en la entrada.\"<br>¿Qué se puede <b>inferir</b>?",
+    "opciones": [
+      "Juan venía corriendo.",
+      "Está lloviendo afuera.",
+      "Juan vive cerca de la oficina.",
+      "Juan odia su trabajo."
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><div style='display:flex; gap:10px; align-items:center;'><div style='font-size:2em;'>🕵️‍♂️</div><div><div style='color:#E67E22; font-weight:bold;'>Trabajo de Detective</div><div style='font-size:0.9em;'>El texto <b>NO</b> dice \"llueve\". Pero nos da pistas:<br>1. Paraguas goteando ☔<br>2. Lodo 👞<br><b>Conclusión lógica:</b> Está lloviendo. Esto es inferir: leer lo que no está escrito explícitamente.</div></div></div></div>"
+  },
+  {
+    "id": "comp-lec-04",
+    "nivel": "intermedio",
+    "tema": "Diferenciar Hecho de Inferencia",
+    "pregunta": "Basado en la frase: \"El coche rojo tiene el parachoques abollado\", selecciona la opción que sea una <b>inferencia</b> (no un hecho explícito).",
+    "opciones": [
+      "El coche es de color rojo.",
+      "El parachoques tiene un daño.",
+      "El coche tuvo un choque recientemente.",
+      "El coche tiene cuatro ruedas."
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-practice'><table style='width:100%; border-collapse:collapse; font-size:0.9em;'><tr style='border-bottom:1px solid #ddd;'><th style='text-align:left; padding:5px; color:#2ECC71;'>Hecho (Está escrito)</th><th style='text-align:left; padding:5px; color:#E74C3C;'>Inferencia (Suposición)</th></tr><tr><td style='padding:5px; vertical-align:top;'>\"Es rojo.\"<br>\"Está abollado.\"</td><td style='padding:5px; vertical-align:top;'>\"Chocó hace poco.\"<br><span style='font-size:0.8em; color:#777;'>(Podría haberlo comprado así, o chocado hace años. Es una suposición lógica, no un dato visual).</span></td></tr></table></div>"
+  },
+  {
+    "id": "comp-lec-05",
+    "nivel": "avanzado",
+    "tema": "Síntesis (Resumen)",
+    "pregunta": "¿Cuál es la mejor síntesis del texto?<br>\"A pesar de que muchos creen que los murciélagos son ciegos, estos animales poseen una visión funcional. Sin embargo, su principal mecanismo de orientación es la ecolocalización, que les permite 'ver' con sonido en la oscuridad total.\"",
+    "opciones": [
+      "Los murciélagos usan la ecolocalización porque son ciegos.",
+      "Los murciélagos no son ciegos, pero dependen principalmente de la ecolocalización para orientarse.",
+      "La ecolocalización es un mecanismo para ver en la oscuridad.",
+      "Los murciélagos ven mejor que los humanos."
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #8E44AD; padding-left:10px; background:rgba(142, 68, 173, 0.05); padding:8px;'><div style='color:#8E44AD; font-weight:bold; margin-bottom:5px;'>🧩 Armando el Rompecabezas</div><div style='font-size:0.9em;'>Una buena síntesis debe unir las dos ideas clave sin mentir:<br>1. <b>No</b> son ciegos (corrección de mito).<br>2. Usan <b>ecolocalización</b> (mecanismo principal).<br>La opción B es la única que conecta ambas ideas con el conector correcto (\"pero\").</div></div></div>"
+  }
+]

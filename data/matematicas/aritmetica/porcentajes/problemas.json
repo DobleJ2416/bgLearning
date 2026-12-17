@@ -1,0 +1,735 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "mate-aritmetica-porcentajes",
+  "preguntas": [
+    {
+      "id": "mate-aritmetica-porcentajes-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Concepto",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué operación matemática representa fundamentalmente el símbolo **%**?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "División entre $100$",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Multiplicación por $100$",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Suma de $100$",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Resta de $100$",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "El símbolo $\\%$ significa 'por cada cien'. Matemáticamente es una **División**:",
+        "formula": "x\\% = \\frac{x}{100}"
+      }
+    },
+    {
+      "id": "mate-aritmetica-porcentajes-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Conversión a Decimal",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Convierte el siguiente porcentaje a número decimal:",
+        "formula": "35\\%",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "3.5",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "0.35",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "0.035",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "35.0",
+          "esFormula": true
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "Recorremos el punto decimal dos lugares a la izquierda (dividimos entre 100):",
+        "formula": "35.0 \\xrightarrow{\\div 100} 0.35"
+      }
+    },
+    {
+      "id": "mate-aritmetica-porcentajes-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Cálculo Directo",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Calcula mentalmente:",
+        "formula": "10\\% \\text{ de } 500",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "5",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "50",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "25",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "10",
+          "esFormula": true
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Truco:** Para obtener el $10\\%$, simplemente elimina el último cero del número.",
+        "formula": "500 \\rightarrow \\mathbf{50}"
+      }
+    },
+    {
+      "id": "mate-aritmetica-porcentajes-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Fracción a Porcentaje",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué porcentaje representa la mitad de un entero?",
+        "formula": "\\frac{1}{2}",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "50\\%",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "100\\%",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "25\\%",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "12\\%",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Primero a decimal y luego a porcentaje:",
+        "formula": "\\frac{1}{2} = 0.5 \\xrightarrow{\\times 100} 50\\%"
+      }
+    },
+    {
+      "id": "mate-aritmetica-porcentajes-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Descuentos",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Una camisa cuesta **\\$200** y tiene el **25% de descuento**. ¿Cuánto pagarás?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "$\\$150$",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "$\\$175$",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "$\\$50$",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "$\\$25$",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Calculamos paso a paso:",
+        "formula": "\\begin{aligned} \\text{Descuento:} &\\quad 200 \\times 0.25 = 50 \\\\ \\text{A pagar:} &\\quad 200 - 50 = \\mathbf{\\$150} \\end{aligned}"
+      }
+    },
+    {
+      "id": "mate-aritmetica-porcentajes-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Cálculo Mental",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Calcula rápidamente:",
+        "formula": "1\\% \\text{ de } 3000",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "300",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "30",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "3",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "0.3",
+          "esFormula": true
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Truco:** Para el $1\\%$, recorre el punto dos lugares (quita dos ceros).",
+        "formula": "3000 \\rightarrow \\mathbf{30}"
+      }
+    },
+    {
+      "id": "mate-aritmetica-porcentajes-007",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Porcentajes Mayores",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Calcula un porcentaje mayor al 100%:",
+        "formula": "150\\% \\text{ de } 40",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "60",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "40",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "80",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "20",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Es el total ($100\\%$) más la mitad ($50\\%$):",
+        "formula": "\\begin{aligned} 40 + 20 = \\mathbf{60} \\end{aligned}"
+      }
+    },
+    {
+      "id": "mate-aritmetica-porcentajes-008",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Impuestos (IVA)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Precio base: **\\$100**.\nMás **16% de IVA**.\n¿Precio Final?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "$\\$116$",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "$\\$84$",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "$\\$160$",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "$\\$100.16$",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "El impuesto se suma al precio original:",
+        "formula": "\\begin{aligned} \\text{IVA:} &\\quad 100 \\times 0.16 = 16 \\\\ \\text{Total:} &\\quad 100 + 16 = \\mathbf{\\$116} \\end{aligned}"
+      }
+    },
+    {
+      "id": "mate-aritmetica-porcentajes-009",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Equivalencias",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué fracción es equivalente al **75%**?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "\\frac{3}{4}",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "\\frac{1}{4}",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "\\frac{2}{3}",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "\\frac{7}{5}",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Escribimos como fracción sobre 100 y simplificamos (dividimos entre 25):",
+        "formula": "\\frac{75}{100} = \\frac{3}{4}"
+      }
+    },
+    {
+      "id": "mate-aritmetica-porcentajes-010",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "El Todo",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si te comes el **100%** de una pizza, ¿cuánto comiste?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Toda la pizza",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "La mitad",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Nada",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Una rebanada",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "En porcentajes, el **100%** representa siempre la unidad completa (el todo)."
+      }
+    },
+    {
+      "id": "mate-aritmetica-porcentajes-r-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Porcentajes",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuánto es el 10% de 500?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "5",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "50",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "100",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "25",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "El 10% es la décima parte. 500 / 10 = 50."
+      }
+    },
+    {
+      "id": "mate-aritmetica-porcentajes-r-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Porcentajes",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Convertir la fracción 1/5 a porcentaje:",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "20%",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "50%",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "15%",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "5%",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Dividimos 1 entre 5 = 0.20. Multiplicamos por 100 = 20%."
+      }
+    },
+    {
+      "id": "mate-aritmetica-porcentajes-r-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Porcentajes",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Una camisa cuesta \\$400 con 25% de descuento. ¿Cuánto pagarás?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "\\$100",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "\\$300",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "\\$350",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "\\$200",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "El 25% de 400 es 100. Restamos el descuento: 400 - 100 = 300."
+      }
+    },
+    {
+      "id": "mate-aritmetica-porcentajes-r-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Porcentajes",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si un producto cuesta \\$100 más IVA (16%), ¿cuál es el precio total?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "\\$116",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "\\$160",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "\\$101.6",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "\\$84",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "El 16% de 100 es 16. Total: 100 + 16 = 116."
+      }
+    },
+    {
+      "id": "mate-aritmetica-porcentajes-r-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Porcentajes",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si el 30% de un número es 60, ¿cuál es el número total (100%)?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "180",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "200",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "90",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "120",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "Regla de tres: (60 × 100) ÷ 30. 6000 ÷ 30 = 200."
+      }
+    }
+  ]
+}

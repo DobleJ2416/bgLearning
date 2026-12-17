@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "uuid": "geo-circulo-001",
+    "bloque": "Geometría",
+    "tema": "Círculo y Circunferencia (Visual)",
+    "video_info": {
+      "url": "https://youtu.be/McozwPSVxio",
+      "id_youtube": "McozwPSVxio",
+      "duracion": "8 min"
+    },
+    "tags": ["perimetro", "area", "radio", "diametro"]
+  },
+  "contenido": [
+    {
+      "id": "cir-01",
+      "orden": 1,
+      "tipo_visual": "html_custom",
+      "titulo": "1. ¿Círculo o Circunferencia?",
+      "texto": "Aunque en la vida diaria se usan igual, en geometría son distintos. Piensa en una pizza:",
+      "niveles": ["secundaria", "prepa"],
+      "contenido_html": "<div class='example-card is-theory' style='padding:20px;'><div class='custom-grid-row'><div class='box-result' style='border-color:var(--primary); background:rgba(74, 144, 226, 0.05);'><div style='font-size:2rem; margin-bottom:5px; color:var(--primary);'>⭕</div><div style='font-weight:900; color:var(--primary); margin-bottom:5px;'>CIRCUNFERENCIA</div><div style='font-size:0.85rem; margin-bottom:10px;'>El Borde (La orilla de la pizza)</div><div style='font-family:monospace; font-size:1.1rem; border-top:1px dashed var(--border-color); padding-top:10px;'>$$ P = 2\\pi r $$</div></div><div class='box-result' style='border-color:var(--success); background:rgba(46, 204, 113, 0.05);'><div style='font-size:2rem; margin-bottom:5px; color:var(--success);'>🔴</div><div style='font-weight:900; color:var(--success); margin-bottom:5px;'>CÍRCULO</div><div style='font-size:0.85rem; margin-bottom:10px;'>El Relleno (El queso y pepperoni)</div><div style='font-family:monospace; font-size:1.1rem; border-top:1px dashed var(--border-color); padding-top:10px;'>$$ A = \\pi r^2 $$</div></div></div></div>",
+      "puntos_clave": [
+        "Circunferencia = Longitud o Perímetro (se mide en distancias simples: cm, m).",
+        "Círculo = Superficie o Área (se mide en cuadritos: \\( cm^2, m^2 \\))."
+      ]
+    },
+    {
+      "id": "cir-02",
+      "orden": 2,
+      "tipo_visual": "html_custom",
+      "titulo": "2. Líneas Importantes",
+      "texto": "Son las rectas que interactúan con la figura. Memoriza las diferencias clave de sus trayectorias:",
+      "niveles": ["secundaria", "prepa"],
+      "contenido_html": "<div class='example-card is-definition' style='padding:15px;'><div class='modern-table-wrapper'><table class='modern-table'><thead><tr><th>Línea</th><th>Trayectoria</th><th>Regla de Oro</th></tr></thead><tbody><tr><td><strong style='color:var(--success);'>Radio (r)</strong></td><td>Centro → Borde</td><td>Mide exactamente la <b>mitad</b> del diámetro.</td></tr><tr><td><strong style='color:var(--primary);'>Diámetro (D)</strong></td><td>Borde → Borde</td><td><b>PASA</b> a fuerzas por el centro. Es la línea más larga.</td></tr><tr><td><strong style='color:var(--accent);'>Cuerda</strong></td><td>Borde → Borde</td><td><b>NO</b> pasa por el centro.</td></tr></tbody></table></div></div>",
+      "puntos_clave": [
+        "<b>Tangente:</b> Toca la circunferencia por afuera en un solo punto (es 'tímida').",
+        "<b>Secante:</b> Atraviesa cortando en dos puntos (es 'agresiva')."
+      ]
+    },
+    {
+      "id": "cir-03",
+      "orden": 3,
+      "tipo_visual": "html_custom",
+      "titulo": "3. Ángulos en el Círculo",
+      "texto": "La fórmula depende de dónde esté colocado el vértice (la esquina) del ángulo:",
+      "niveles": ["secundaria", "prepa"],
+      "contenido_html": "[Image comparing a central angle and an inscribed angle in a circle]<div class='example-card is-engineering' style='padding:20px;'><div class='custom-grid-row'><div class='box-result' style='border-color:var(--accent); background:rgba(241, 196, 15, 0.05);'><div style='font-weight:900; color:var(--accent); margin-bottom:5px;'>Central</div><div style='font-size:0.8rem; margin-bottom:10px;'>Vértice en el Centro exacto</div><div class='hero-formula' style='font-size:1.1rem; color:var(--text); border:none; background:transparent;'>$$ \\angle = \\text{Arco} $$</div></div><div class='box-result' style='border-color:var(--primary); background:rgba(74, 144, 226, 0.05);'><div style='font-weight:900; color:var(--primary); margin-bottom:5px;'>Inscrito</div><div style='font-size:0.8rem; margin-bottom:10px;'>Vértice pegado en el Borde</div><div class='hero-formula' style='font-size:1.1rem; color:var(--text); border:none; background:transparent;'>$$ \\angle = \\frac{\\text{Arco}}{2} $$</div></div></div></div>",
+      "puntos_clave": [
+        "<b>Central:</b> Abre exactamente igual que el arco que proyecta.",
+        "<b>Inscrito:</b> Como está más lejos (hasta la orilla), se ve más pequeño y mide exactamente la <b>mitad</b> del arco."
+      ]
+    }
+  ]
+}

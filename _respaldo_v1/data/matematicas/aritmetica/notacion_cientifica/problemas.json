@@ -1,0 +1,92 @@
+[
+  {
+    "id": "not-01",
+    "nivel": "básico",
+    "tema": "Concepto",
+    "pregunta": "¿Cuál es la notación científica correcta para este número?<br><br>$$ 5,000 $$",
+    "opciones": ["$5 \\times 10^3$", "$5 \\times 10^2$", "$50 \\times 10^2$", "$0.5 \\times 10^4$"],
+    "correcta": 0,
+    "explicacion": "El punto decimal (invisible al final) se mueve <b>3 lugares a la izquierda</b> hasta quedar después del 5:<br>$$ 5000 \\rightarrow 5 \\times 10^3 $$"
+  },
+  {
+    "id": "not-02",
+    "nivel": "básico",
+    "tema": "Números Pequeños",
+    "pregunta": "Convierte a notación científica:<br><br>$$ 0.0008 $$",
+    "opciones": ["$8 \\times 10^{-4}$", "$8 \\times 10^4$", "$8 \\times 10^{-3}$", "$0.8 \\times 10^{-3}$"],
+    "correcta": 0,
+    "explicacion": "Movemos el punto <b>4 lugares a la DERECHA</b>. Al mover a la derecha, el exponente es negativo:<br>$$ 0.0008 \\rightarrow 8 \\times 10^{-4} $$"
+  },
+  {
+    "id": "not-03",
+    "nivel": "intermedio",
+    "tema": "Regla del Coeficiente",
+    "pregunta": "¿Por qué esta expresión <b>NO</b> es correcta?<br><br>$$ 45 \\times 10^2 $$",
+    "opciones": ["Porque $45$ es mayor que $10$", "Porque el exponente es muy chico", "Sí está correcto", "Porque no tiene decimales"],
+    "correcta": 0,
+    "explicacion": "La regla de oro dice que el coeficiente ($a$) debe estar entre 1 y 10:<br>$$ 1 \\leq a < 10 $$<br>El $45$ se pasa del límite."
+  },
+  {
+    "id": "not-04",
+    "nivel": "intermedio",
+    "tema": "Multiplicación",
+    "pregunta": "Realiza la multiplicación:<br><br>$$ (2 \\times 10^3) \\times (3 \\times 10^5) $$",
+    "opciones": ["$6 \\times 10^8$", "$6 \\times 10^{15}$", "$5 \\times 10^8$", "$6 \\times 10^2$"],
+    "correcta": 0,
+    "explicacion": "Agrupamos números con números y potencias con potencias:<br>$$ \\begin{aligned} \\text{Num:} &\\quad 2 \\times 3 = 6 \\\\ \\text{Exp:} &\\quad 3 + 5 = 8 \\\\ \\text{Total:} &\\quad \\textcolor{#2ECC71}{\\mathbf{6 \\times 10^8}} \\end{aligned} $$"
+  },
+  {
+    "id": "not-05",
+    "nivel": "intermedio",
+    "tema": "División",
+    "pregunta": "Resuelve la división:<br><br>$$ \\frac{8 \\times 10^6}{2 \\times 10^2} $$",
+    "opciones": ["$4 \\times 10^4$", "$4 \\times 10^3$", "$4 \\times 10^8$", "$4 \\times 10^{12}$"],
+    "correcta": 0,
+    "explicacion": "Dividimos los coeficientes y <b>RESTAMOS</b> los exponentes:<br>$$ \\frac{8}{2} = 4 \\quad \\text{y} \\quad 10^{6-2} = 10^4 \\\\ \\text{Resultado: } \\textcolor{#2ECC71}{\\mathbf{4 \\times 10^4}} $$"
+  },
+  {
+    "id": "not-06",
+    "nivel": "avanzado",
+    "tema": "Suma (Mismo Exponente)",
+    "pregunta": "Suma:<br><br>$$ (2 \\times 10^4) + (3 \\times 10^4) $$",
+    "opciones": ["$5 \\times 10^4$", "$5 \\times 10^8$", "$6 \\times 10^4$", "$6 \\times 10^{16}$"],
+    "correcta": 0,
+    "explicacion": "Como tienen la misma 'etiqueta' ($10^4$), solo sumamos los coeficientes y dejamos la potencia igual:<br>$$ (2+3) \\times 10^4 = \\textcolor{#2ECC71}{\\mathbf{5 \\times 10^4}} $$"
+  },
+  {
+    "id": "not-07",
+    "nivel": "avanzado",
+    "tema": "Conversión Inversa",
+    "pregunta": "¿Qué número decimal representa?<br><br>$$ 1.2 \\times 10^{-2} $$",
+    "opciones": ["$0.012$", "$120$", "$0.12$", "$0.0012$"],
+    "correcta": 0,
+    "explicacion": "El exponente negativo $-2$ nos dice que movamos el punto 2 lugares a la <b>izquierda</b>:<br>$$ 1.2 \\xrightarrow{\\text{2 saltos izq.}} \\textcolor{#2ECC71}{\\mathbf{0.012}} $$"
+  },
+  {
+    "id": "not-08",
+    "nivel": "avanzado",
+    "tema": "Potencia",
+    "pregunta": "Eleva al cuadrado:<br><br>$$ (3 \\times 10^2)^2 $$",
+    "opciones": ["$9 \\times 10^4$", "$6 \\times 10^4$", "$9 \\times 10^2$", "$3 \\times 10^4$"],
+    "correcta": 0,
+    "explicacion": "El cuadrado afecta a ambos:<br>1. El número: $3^2 = 9$<br>2. El exponente se multiplica: $2 \\times 2 = 4$<br>$$ \\text{Resultado: } \\textcolor{#2ECC71}{\\mathbf{9 \\times 10^4}} $$"
+  },
+  {
+    "id": "not-09",
+    "nivel": "básico",
+    "tema": "Identificación",
+    "pregunta": "La velocidad de la luz es:<br><br>$$ 300,000,000 \\text{ m/s} $$<br>En notación científica es:",
+    "opciones": ["$3 \\times 10^8$", "$3 \\times 10^7$", "$30 \\times 10^7$", "$0.3 \\times 10^9$"],
+    "correcta": 0,
+    "explicacion": "Hay <b>8 ceros</b> después del 3. Movemos el punto 8 lugares a la izquierda:<br>$$ \\textcolor{#2ECC71}{\\mathbf{3 \\times 10^8}} $$"
+  },
+  {
+    "id": "not-10",
+    "nivel": "intermedio",
+    "tema": "Exponente Cero",
+    "pregunta": "¿A qué equivale?<br><br>$$ 4.5 \\times 10^0 $$",
+    "opciones": ["$4.5$", "$45$", "$0.45$", "$1$"],
+    "correcta": 0,
+    "explicacion": "Cualquier número elevado a la 0 es 1. Por lo tanto:<br>$$ 10^0 = 1 \\implies 4.5 \\times 1 = \\textcolor{#2ECC71}{\\mathbf{4.5}} $$"
+  }
+]

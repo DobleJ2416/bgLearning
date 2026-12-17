@@ -1,0 +1,49 @@
+{
+  "meta": {
+    "materia": "Historia de México",
+    "bloque": "México Prehispánico",
+    "tema": "Culturas Mesoamericanas: Cronología y Análisis Profundo"
+  },
+  "contenido": [
+    {
+      "titulo": "1. Horizontes Culturales: El Mapa del Tiempo",
+      "texto": "Para entender las fechas, primero debemos dividir el tiempo en tres grandes eras.",
+      "formula": "<div class='example-card is-theory'><table style='width:100%; border-collapse:collapse; font-size:0.85em;'><thead><tr style='background:rgba(0,0,0,0.1);'><th style='padding:8px;'>Horizonte</th><th style='padding:8px;'>Periodo</th><th style='padding:8px;'>Características</th></tr></thead><tbody><tr><td style='padding:8px; border-bottom:1px solid #555; font-weight:bold; color:#2ECC71;'>Preclásico</td><td style='padding:8px; border-bottom:1px solid #555;'>2500 a.C. - 200 d.C.</td><td style='padding:8px; border-bottom:1px solid #555;'>Sedentarismo, aldeas agrícolas, culto al jaguar. Inicio de la escritura.</td></tr><tr><td style='padding:8px; border-bottom:1px solid #555; font-weight:bold; color:#F1C40F;'>Clásico</td><td style='padding:8px; border-bottom:1px solid #555;'>200 d.C. - 900 d.C.</td><td style='padding:8px; border-bottom:1px solid #555;'>Esplendor urbano, Teocracia (gobiernan sacerdotes), grandes pirámides.</td></tr><tr><td style='padding:8px; font-weight:bold; color:#E74C3C;'>Posclásico</td><td style='padding:8px;'>900 d.C. - 1521 d.C.</td><td style='padding:8px;'>Militarismo, sacrificios masivos, imperios tributarios y metalurgia (oro).</td></tr></tbody></table></div>"
+    },
+    {
+      "titulo": "2. Cultura Olmeca (Cultura Madre)",
+      "texto": "Los iniciadores de la civilización en Mesoamérica.",
+      "formula": "<div class='example-card is-theory'><div style='border-left:4px solid #2C3E50; padding-left:10px;'><div style='display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;'><div style='font-weight:bold; color:#2C3E50; font-size:1.2em;'>🗿 Olmecas</div><div style='background:#2C3E50; color:white; padding:4px 8px; border-radius:4px; font-size:0.8em;'>1200 a.C. - 400 a.C.</div></div><div style='font-size:0.9em;'><ul style='padding-left:20px; margin:0;'><li><b>Ubicación:</b> Golfo de México (Sur de Veracruz y Tabasco). Selva húmeda.</li><li><b>Centros Ceremoniales:</b> San Lorenzo (el más antiguo), La Venta (el más importante), Tres Zapotes.</li><li><b>Aportaciones:</b><br>- Cabezas Colosales (retratos de gobernantes).<br>- Primer calendario y sistema de escritura.<br>- Juego de Pelota.</li><li><b>Religión:</b> Culto al Jaguar (asociado a la tierra y la lluvia).</li></ul></div></div></div>"
+    },
+    {
+      "titulo": "3. Cultura Zapoteca (Pueblo de las Nubes)",
+      "texto": "Dominaron los valles de Oaxaca durante el periodo Clásico.",
+      "formula": "<div class='example-card is-theory'><div style='border-left:4px solid #8E44AD; padding-left:10px;'><div style='display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;'><div style='font-weight:bold; color:#8E44AD; font-size:1.2em;'>⛰️ Zapotecas</div><div style='background:#8E44AD; color:white; padding:4px 8px; border-radius:4px; font-size:0.8em;'>500 a.C. - 800 d.C.</div></div><div style='font-size:0.9em;'><ul style='padding-left:20px; margin:0;'><li><b>Ubicación:</b> Valles Centrales de Oaxaca.</li><li><b>Capital:</b> <b>Monte Albán</b> (construida aplanando la cima de una montaña).</li><li><b>Gobierno:</b> Teocrático (Sacerdotes-Reyes).</li><li><b>Aportaciones:</b><br>- Sistema de escritura glífica (Estelas de los Danzantes).<br>- Urnas funerarias muy decoradas (culto a los muertos).</li><li><b>Dios Principal:</b> Pitao Cocijo (Lluvia/Trueno).</li></ul></div></div></div>"
+    },
+    {
+      "titulo": "4. Cultura Teotihuacana (Ciudad de los Dioses)",
+      "texto": "La metrópoli más grande y poderosa del periodo Clásico. Su influencia fue total.",
+      "formula": "<div class='example-card is-theory'><div style='border-left:4px solid #D35400; padding-left:10px;'><div style='display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;'><div style='font-weight:bold; color:#D35400; font-size:1.2em;'>🌞 Teotihuacán</div><div style='background:#D35400; color:white; padding:4px 8px; border-radius:4px; font-size:0.8em;'>150 a.C. - 650 d.C.</div></div><div style='font-size:0.9em;'><ul style='padding-left:20px; margin:0;'><li><b>Ubicación:</b> Altiplano Central (Estado de México).</li><li><b>Economía:</b> Monopolio de la <b>Obsidiana</b> (vidrio volcánico) y extensas redes de comercio.</li><li><b>Arquitectura:</b> Urbanismo cuadriculado y estilo <b>Talud-Tablero</b>.</li><li><b>Dioses:</b> Quetzalcóatl (Serpiente Emplumada), Tláloc (Lluvia), Huehuetéotl (Fuego).</li><li><b>Colapso:</b> Fue incendiada y saqueada hacia el 650 d.C., posiblemente por rebeliones internas o invasiones norteñas.</li></ul></div></div></div>"
+    },
+    {
+      "titulo": "5. Cultura Maya (Los Sabios)",
+      "texto": "Desarrollaron el conocimiento científico más avanzado de América.",
+      "formula": "<div class='example-card is-theory'><div style='border-left:4px solid #27AE60; padding-left:10px;'><div style='display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;'><div style='font-weight:bold; color:#27AE60; font-size:1.2em;'>🐆 Mayas</div><div style='background:#27AE60; color:white; padding:4px 8px; border-radius:4px; font-size:0.8em;'>Clásico (250-900 d.C.)</div></div><div style='font-size:0.9em;'><ul style='padding-left:20px; margin:0;'><li><b>Ubicación:</b> Selva (Chiapas, Yucatán, Guatemala, Honduras).</li><li><b>Organización:</b> <b>Ciudades-Estado</b> independientes (guerra constante entre ellas). Ej: Tikal, Palenque, Calakmul.</li><li><b>Ciencia:</b><br>- Invención del <b>Cero</b>.<br>- Calendario de Cuenta Larga (más preciso que el gregoriano).<br>- Astronomía avanzada (eclipses, ciclos de Venus).</li><li><b>Dioses:</b> Kukulkán (Viento), Chaac (Lluvia), Itzamná (Sabiduría).</li></ul></div></div></div>"
+    },
+    {
+      "titulo": "6. Cultura Tolteca (Los Guerreros)",
+      "texto": "Marcan el inicio del Posclásico y la era del militarismo.",
+      "formula": "<div class='example-card is-theory'><div style='border-left:4px solid #7F8C8D; padding-left:10px;'><div style='display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;'><div style='font-weight:bold; color:#7F8C8D; font-size:1.2em;'>🛡️ Toltecas</div><div style='background:#7F8C8D; color:white; padding:4px 8px; border-radius:4px; font-size:0.8em;'>900 d.C. - 1150 d.C.</div></div><div style='font-size:0.9em;'><ul style='padding-left:20px; margin:0;'><li><b>Ubicación:</b> Tula, Hidalgo.</li><li><b>Aportaciones:</b><br>- Los <b>Atlantes de Tula</b> (Guerreros colosales).<br>- Figura del <b>Chac Mool</b> (piedra de sacrificios).<br>- Introducen la metalurgia (aunque básica).</li><li><b>Leyenda:</b> Su rey Ce Ácatl Topiltzin Quetzalcóatl fue exiliado y prometió regresar (mito clave para la Conquista).</li></ul></div></div></div>"
+    },
+    {
+      "titulo": "7. Cultura Mixteca (Los Orfebres)",
+      "texto": "Sucedieron a los Zapotecas en Oaxaca durante el Posclásico.",
+      "formula": "<div class='example-card is-theory'><div style='border-left:4px solid #F39C12; padding-left:10px;'><div style='display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;'><div style='font-weight:bold; color:#F39C12; font-size:1.2em;'>💍 Mixtecas</div><div style='background:#F39C12; color:white; padding:4px 8px; border-radius:4px; font-size:0.8em;'>900 d.C. - 1521 d.C.</div></div><div style='font-size:0.9em;'><ul style='padding-left:20px; margin:0;'><li><b>Ubicación:</b> La Mixteca (Oaxaca, Puebla, Guerrero).</li><li><b>Centros:</b> Mitla (Ciudad de los Muertos) y Tututepec.</li><li><b>Aportaciones:</b><br>- Maestros de la <b>Orfebrería</b> (trabajo en oro y plata).<br>- Elaboración de <b>Códices</b> históricos (piel de venado) que narran dinastías (Ej: Códice Nuttall).</li></ul></div></div></div>"
+    },
+    {
+      "titulo": "8. Cultura Mexica (El Imperio Azteca)",
+      "texto": "La civilización dominante a la llegada de los españoles.",
+      "formula": "<div class='example-card is-theory'><div style='border-left:4px solid #C0392B; padding-left:10px;'><div style='display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;'><div style='font-weight:bold; color:#C0392B; font-size:1.2em;'>🦅 Mexicas</div><div style='background:#C0392B; color:white; padding:4px 8px; border-radius:4px; font-size:0.8em;'>1325 d.C. - 1521 d.C.</div></div><div style='font-size:0.9em;'><ul style='padding-left:20px; margin:0;'><li><b>Capital:</b> México-Tenochtitlan (Islote en el Lago de Texcoco).</li><li><b>Gobierno:</b> Tlatoani (Emperador) + Cihuacóatl (Consejero).</li><li><b>Economía:</b><br>- Agricultura: <b>Chinampas</b> (alta tecnología agrícola).<br>- Comercio: Mercado de Tlatelolco.<br>- Guerra: Cobro de <b>Tributos</b> a pueblos sometidos.</li><li><b>Religión:</b> \"Pueblo del Sol\". Huitzilopochtli (Guerra) exigía corazones humanos para que el sol saliera a diario.</li><li><b>Fin:</b> Caída de Tenochtitlan el <b>13 de agosto de 1521</b> ante Hernán Cortés.</li></ul></div></div></div>"
+    }
+  ]
+}

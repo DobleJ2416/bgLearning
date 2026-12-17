@@ -1,0 +1,257 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "cien-quimica-nomenclatura",
+  "preguntas": [
+    {
+      "id": "cien-quimica-nomenclatura-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Números de Oxidación",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "En el Permanganato de Potasio ($KMnO_4$), ¿cuál es el número de oxidación del Manganeso ($Mn$)?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "+2",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "+4",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "+7",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "-1",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Suma Cero:**\nPara que la suma sea 0:\n$(+1) + Mn + (-8) = 0$",
+        "pasos": [
+          "Potasio ($K$): $+1$ (Gpo 1).",
+          "Oxígeno ($O$): $-2 \\times 4 = -8$."
+        ],
+        "formula": "Mn - 7 = 0 \\to Mn = +7"
+      }
+    },
+    {
+      "id": "cien-quimica-nomenclatura-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Identificación de Funciones",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál de los siguientes compuestos es un Hidróxido (Base)?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "H_2SO_4",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "NaCl",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "Al(OH)_3",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "CO_2",
+          "esFormula": true
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "**La Huella del Hidróxido:**\nBusca siempre el grupo **(OH)** al final unido a un metal.",
+        "pasos": [
+          "$H_2SO_4$: Empieza con H $\\to$ Ácido.",
+          "$NaCl$: Metal + No Metal $\\to$ Sal.",
+          "$Al(OH)_3$: Tiene OH $\\to$ **Base**."
+        ]
+      }
+    },
+    {
+      "id": "cien-quimica-nomenclatura-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Nomenclatura Stock",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "El Hierro tiene valencias +2 y +3. ¿Cómo se llama el compuesto $Fe_2O_3$ según el sistema Stock?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Óxido de Hierro (II)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Óxido de Hierro (III)",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Trióxido de dihierro",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Óxido Férrico",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Calculamos la valencia:**\nEl Oxígeno siempre es $-2$. Hay 3 oxígenos $\\to -6$.\nPara neutralizar $-6$, los 2 hierros deben sumar $+6$.\nEl Hierro usa valencia 3 $\\to$ **Óxido de Hierro (III)**.",
+        "formula": "+6 / 2 = +3"
+      }
+    },
+    {
+      "id": "cien-quimica-nomenclatura-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Nomenclatura Tradicional (Sales)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si el Ácido Sulfúr**ico** ($H_2SO_4$) pierde sus hidrógenos y se une al Sodio, ¿cómo se llama la sal resultante?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Sulfuro de Sodio",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Sulfito de Sodio",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Sulfato de Sodio",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Persulfato de Sodio",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Regla del 'Plato Rico':**\nCuando un ácido se convierte en sal, cambiamos su terminación:\nSulfúr**ico** $\\to$ Sulf**ato** de Sodio.",
+        "pasos": [
+          "Oso $\\to$ ito.",
+          "**Ico** $\\to$ **Ato**."
+        ]
+      }
+    },
+    {
+      "id": "cien-quimica-nomenclatura-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Anhídridos",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "El Cloro tiene valencias +1, +3, +5, +7. ¿Cuál es la fórmula del Anhídrido Perclórico?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Cl_2O",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "Cl_2O_3",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "Cl_2O_5",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "Cl_2O_7",
+          "esFormula": true
+        }
+      ],
+      "correcta": "d",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Per...ico = Máxima Valencia:**\nEl Cloro usa su valencia más alta (+7).\nEl Oxígeno usa -2.\nCruzamos las valencias (el 7 del Cl pasa al O, y el 2 del O pasa al Cl):",
+        "formula": "Cl^{+7} \\, O^{-2} \\to Cl_2O_7"
+      }
+    }
+  ]
+}

@@ -1,0 +1,484 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "ingl-grammar-basi-articles-plurals",
+  "preguntas": [
+    {
+      "id": "ingl-grammar-basi-articles-plurals-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "A vs An",
+      "seccionTeoriaId": "articulos-indefinidos-a-vs-an",
+      "enunciado": {
+        "texto": "Choose the correct article: 'She wants to buy ______ orange.'",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "a", "esFormula": false },
+        { "id": "b", "texto": "an", "esFormula": false },
+        { "id": "c", "texto": "the", "esFormula": false },
+        { "id": "d", "texto": "two", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "Escucha el primer sonido de la palabra 'orange': ¿es consonante o vocal?",
+      "explicacion": {
+        "texto": "La palabra 'orange' comienza con sonido de vocal (/o/). Por lo tanto, usamos **an** para evitar el choque vocálico ('an orange')."
+      }
+    },
+    {
+      "id": "ingl-grammar-basi-articles-plurals-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Irregular Plurals",
+      "seccionTeoriaId": "plurales-regulares-e-irregulares",
+      "enunciado": {
+        "texto": "What is the plural form of 'Child'?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Childs", "esFormula": false },
+        { "id": "b", "texto": "Children", "esFormula": false },
+        { "id": "c", "texto": "Childrens", "esFormula": false },
+        { "id": "d", "texto": "Childes", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "'Child' no forma su plural agregando '-s' ni '-es'.",
+      "explicacion": {
+        "texto": "'Child' es un sustantivo irregular cuyo plural correcto es **children**. ('Childrens' es un error frecuente porque 'children' ya está en plural)."
+      }
+    },
+    {
+      "id": "ingl-grammar-basi-articles-plurals-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "A vs An",
+      "seccionTeoriaId": "articulos-indefinidos-a-vs-an",
+      "enunciado": {
+        "texto": "Complete the sentence: 'My brother reads ______ book every night.'",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "a", "esFormula": false },
+        { "id": "b", "texto": "an", "esFormula": false },
+        { "id": "c", "texto": "some", "esFormula": false },
+        { "id": "d", "texto": "these", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "'Book' es singular y comienza con sonido de consonante (/b/).",
+      "explicacion": {
+        "texto": "Antes de un sustantivo singular contable que empieza con sonido de consonante ('book') se usa **a** ('a book')."
+      }
+    },
+    {
+      "id": "ingl-grammar-basi-articles-plurals-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "A vs An",
+      "seccionTeoriaId": "articulos-indefinidos-a-vs-an",
+      "enunciado": {
+        "texto": "Select the correct option: 'Take ______ umbrella; it looks like rain.'",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "a", "esFormula": false },
+        { "id": "b", "texto": "those", "esFormula": false },
+        { "id": "c", "texto": "an", "esFormula": false },
+        { "id": "d", "texto": "many", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "En 'umbrella', la 'u' suena como vocal abierta (/ʌ/), no como 'yu'.",
+      "explicacion": {
+        "texto": "'Umbrella' empieza con sonido vocálico (/ʌm-bre-la/), a diferencia de 'university'. Por eso lleva **an** ('an umbrella')."
+      }
+    },
+    {
+      "id": "ingl-grammar-basi-articles-plurals-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Regular Plurals (+es)",
+      "seccionTeoriaId": "plurales-regulares-e-irregulares",
+      "enunciado": {
+        "texto": "What is the correct plural of 'box'?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "boxs", "esFormula": false },
+        { "id": "b", "texto": "boxies", "esFormula": false },
+        { "id": "c", "texto": "boxen", "esFormula": false },
+        { "id": "d", "texto": "boxes", "esFormula": false }
+      ],
+      "correcta": "d",
+      "pista": "Recuerda la regla para sustantivos que terminan en -ss, -sh, -ch o -x.",
+      "explicacion": {
+        "texto": "Los sustantivos terminados en **-x** (como también -ss, -sh y -ch) añaden **-es** en plural: box → **boxes**."
+      }
+    },
+    {
+      "id": "ingl-grammar-basi-articles-plurals-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Regular Plurals (+es)",
+      "seccionTeoriaId": "plurales-regulares-e-irregulares",
+      "enunciado": {
+        "texto": "Complete the sentence: 'He collects vintage ______.' (watch)",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "watches", "esFormula": false },
+        { "id": "b", "texto": "watchs", "esFormula": false },
+        { "id": "c", "texto": "watchies", "esFormula": false },
+        { "id": "d", "texto": "watch", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Fíjate en las últimas dos letras de 'watch'.",
+      "explicacion": {
+        "texto": "Como 'watch' termina en **-ch**, su plural se forma agregando **-es**: **watches**."
+      }
+    },
+    {
+      "id": "ingl-grammar-basi-articles-plurals-007",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "A vs An (Silent H)",
+      "seccionTeoriaId": "articulos-indefinidos-a-vs-an",
+      "enunciado": {
+        "texto": "Choose the correct article: 'We waited for ______ hour at the bus stop.'",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "a", "esFormula": false },
+        { "id": "b", "texto": "an", "esFormula": false },
+        { "id": "c", "texto": "these", "esFormula": false },
+        { "id": "d", "texto": "many", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "La regla de A/AN depende del sonido al pronunciar la palabra, no de la letra escrita.",
+      "explicacion": {
+        "texto": "En 'hour', la **h es muda**, por lo que la palabra suena /aʊər/ (sonido vocálico). Por eso se usa **an hour**."
+      }
+    },
+    {
+      "id": "ingl-grammar-basi-articles-plurals-008",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "A vs An (Consonant Sound U)",
+      "seccionTeoriaId": "articulos-indefinidos-a-vs-an",
+      "enunciado": {
+        "texto": "Complete the sentence: 'She studies at ______ university in Puebla.'",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "an", "esFormula": false },
+        { "id": "b", "texto": "those", "esFormula": false },
+        { "id": "c", "texto": "a", "esFormula": false },
+        { "id": "d", "texto": "few", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "Pronuncia 'university' en voz alta: ¿suena con 'u' pura o con sonido 'yu'?",
+      "explicacion": {
+        "texto": "Aunque 'university' se escribe con vocal, se pronuncia con sonido consonántico **/juː/** ('yuniversity'). Por lo tanto lleva **a university**."
+      }
+    },
+    {
+      "id": "ingl-grammar-basi-articles-plurals-009",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Regular Plurals (+es)",
+      "seccionTeoriaId": "plurales-regulares-e-irregulares",
+      "enunciado": {
+        "texto": "Which option shows the correct plural forms of 'bus' and 'dish'?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "buss / dishs", "esFormula": false },
+        { "id": "b", "texto": "buses / dishs", "esFormula": false },
+        { "id": "c", "texto": "busies / dishes", "esFormula": false },
+        { "id": "d", "texto": "buses / dishes", "esFormula": false }
+      ],
+      "correcta": "d",
+      "pista": "Ambas palabras terminan en sonidos sibilantes (-s y -sh).",
+      "explicacion": {
+        "texto": "Los sustantivos terminados en **-s** y **-sh** añaden **-es** para formar el plural: bus → **buses** y dish → **dishes**."
+      }
+    },
+    {
+      "id": "ingl-grammar-basi-articles-plurals-010",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Irregular Plurals",
+      "seccionTeoriaId": "plurales-regulares-e-irregulares",
+      "enunciado": {
+        "texto": "Complete the sentence: 'There are twenty ______ waiting outside the museum.' (person)",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "people", "esFormula": false },
+        { "id": "b", "texto": "peoples", "esFormula": false },
+        { "id": "c", "texto": "persones", "esFormula": false },
+        { "id": "d", "texto": "person", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "El plural cotidiano de 'person' cambia por completo de palabra.",
+      "explicacion": {
+        "texto": "En uso cotidiano, el plural irregular de 'person' es **people** ('twenty people'). 'Peoples' solo se emplea en contextos específicos para referirse a pueblos o naciones."
+      }
+    },
+    {
+      "id": "ingl-grammar-basi-articles-plurals-011",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Irregular Plurals",
+      "seccionTeoriaId": "plurales-regulares-e-irregulares",
+      "enunciado": {
+        "texto": "Select the correct sentence using the plural of 'woman':",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Three womans won the science contest.", "esFormula": false },
+        { "id": "b", "texto": "Three women won the science contest.", "esFormula": false },
+        { "id": "c", "texto": "Three womens won the science contest.", "esFormula": false },
+        { "id": "d", "texto": "Three womanes won the science contest.", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "Sigue el mismo cambio vocálico que 'man → men'.",
+      "explicacion": {
+        "texto": "Al igual que 'man → men', el plural irregular de 'woman' cambia la 'a' por 'e': **women** (sin agregar 's' al final)."
+      }
+    },
+    {
+      "id": "ingl-grammar-basi-articles-plurals-012",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "A vs An (Phonetic Traps)",
+      "seccionTeoriaId": "articulos-indefinidos-a-vs-an",
+      "enunciado": {
+        "texto": "Choose the pair that correctly completes the sentence: 'She is ______ honest engineer who wears ______ uniform at the plant.'",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "a / an", "esFormula": false },
+        { "id": "b", "texto": "an / an", "esFormula": false },
+        { "id": "c", "texto": "an / a", "esFormula": false },
+        { "id": "d", "texto": "a / a", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "Evalúa el sonido inicial de cada palabra: 'honest' tiene H muda y 'uniform' inicia con sonido 'yu'.",
+      "explicacion": {
+        "texto": "Ambas palabras son trampas clásicas de pronunciación:",
+        "pasos": [
+          "**honest** tiene h muda (/ˈɒnɪst/, sonido de vocal) → **an honest engineer**.",
+          "**uniform** empieza con sonido consonántico /juː/ ('yuniform') → **a uniform**."
+        ]
+      }
+    },
+    {
+      "id": "ingl-grammar-basi-articles-plurals-013",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "A vs An (Phonetic Traps)",
+      "seccionTeoriaId": "articulos-indefinidos-a-vs-an",
+      "enunciado": {
+        "texto": "Which phrase uses the indefinite article INCORRECTLY?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "a European country", "esFormula": false },
+        { "id": "b", "texto": "an hourly report", "esFormula": false },
+        { "id": "c", "texto": "an X-ray image", "esFormula": false },
+        { "id": "d", "texto": "an useful tool", "esFormula": false }
+      ],
+      "correcta": "d",
+      "pista": "Identifica cuál palabra comienza con el sonido consonántico 'yu' (/juː/) pero lleva 'an'.",
+      "explicacion": {
+        "texto": "En **useful**, la 'u' se pronuncia como consonante **/juː/** ('yuseful'), por lo que lo correcto es **a useful tool**. En cambio, 'European' suena /juː/ (lleva 'a'), 'hourly' tiene h muda (lleva 'an') y 'X-ray' suena /eks/ (sonido vocálico, lleva 'an')."
+      }
+    },
+    {
+      "id": "ingl-grammar-basi-articles-plurals-014",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Regular & Spelling Plurals (-y / -f)",
+      "seccionTeoriaId": "plurales-regulares-e-irregulares",
+      "enunciado": {
+        "texto": "Select the option where ALL three plurals are spelled correctly:",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "cities, keys, leaves", "esFormula": false },
+        { "id": "b", "texto": "citys, keies, leafs", "esFormula": false },
+        { "id": "c", "texto": "cities, keies, leaves", "esFormula": false },
+        { "id": "d", "texto": "cities, keys, leafs", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Compara consonante + 'y' (city) frente a vocal + 'y' (key), y la terminación en '-f' (leaf).",
+      "explicacion": {
+        "texto": "Cada sustantivo sigue una regla ortográfica distinta:",
+        "pasos": [
+          "**city → cities** (consonante + y cambia a **-ies**).",
+          "**key → keys** (vocal + y solo agrega **-s**).",
+          "**leaf → leaves** (varios sustantivos en -f/-fe cambian a **-ves**)."
+        ]
+      }
+    },
+    {
+      "id": "ingl-grammar-basi-articles-plurals-015",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Irregular Plurals",
+      "seccionTeoriaId": "plurales-regulares-e-irregulares",
+      "enunciado": {
+        "texto": "Complete the sentence with the correct irregular plurals: 'The dentist checked my ______ and the farmer counted five ______.' (tooth / sheep)",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "tooths / sheeps", "esFormula": false },
+        { "id": "b", "texto": "teeth / sheep", "esFormula": false },
+        { "id": "c", "texto": "teeth / sheeps", "esFormula": false },
+        { "id": "d", "texto": "tooths / sheep", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "Uno cambia sus vocales internas (-oo- → -ee-) y el otro no cambia nada en plural.",
+      "explicacion": {
+        "texto": "Ambos son plurales irregulares muy frecuentes en exámenes:",
+        "pasos": [
+          "**tooth → teeth** (igual que foot → feet).",
+          "**sheep → sheep** (invariable: se escribe igual en singular y en plural, nunca 'sheeps')."
+        ]
+      }
+    }
+  ]
+}

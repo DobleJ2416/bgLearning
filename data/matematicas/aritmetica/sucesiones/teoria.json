@@ -1,0 +1,186 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "mate-aritmetica-sucesiones",
+    "materia": "Matemáticas",
+    "bloque": "Aritmética",
+    "tema": "Sucesiones y Patrones",
+    "niveles": [
+      "secundaria",
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": {
+      "youtubeId": "FGoSqeFl5zg",
+      "duracionMin": 7,
+      "titulo": "Sucesiones"
+    },
+    "tags": [
+      "patrones",
+      "series",
+      "logica"
+    ]
+  },
+  "secciones": [
+    {
+      "id": "que-es-una-sucesion",
+      "titulo": "¿Qué es una Sucesión?",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Es una lista ordenada de números que siguen una **regla secreta**. Tu misión de detective es descubrir esa regla."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "$2, \\ 5, \\ 8, \\ 11, \\ \\textbf{?}$\n¿Cuál sigue?"
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Término",
+              "descripcion": "Posición en la lista",
+              "tono": "principal",
+              "ejemplo": "$a_1, a_2, a_3...$"
+            },
+            {
+              "titulo": "Patrón",
+              "descripcion": "La Regla",
+              "tono": "principal",
+              "ejemplo": "$+3$"
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "El subíndice indica la posición: $a_1$ es el primero, $a_{10}$ es el décimo.",
+        "La regla debe cumplirse siempre, no solo en los primeros números."
+      ]
+    },
+    {
+      "id": "sucesion-aritmetica-la-escalera",
+      "titulo": "Sucesión Aritmética (La Escalera)",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Es cuando subes o bajas escalones del mismo tamaño. La diferencia es constante (siempre sumas o restas lo mismo)."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "SUMA ($+d$)",
+              "descripcion": "$2 \\xrightarrow{+2} 4 \\xrightarrow{+2} 6$",
+              "tono": "principal",
+              "ejemplo": "Crece constante"
+            },
+            {
+              "titulo": "RESTA ($-d$)",
+              "descripcion": "$50 \\xrightarrow{-5} 45 \\xrightarrow{-5} 40$",
+              "tono": "alerta",
+              "ejemplo": "Decrece constante"
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "A esa cantidad constante se le llama Diferencia ($d$).",
+        "Ejemplo: En 2, 4, 6... la diferencia es $d = 2$."
+      ]
+    },
+    {
+      "id": "sucesion-geometrica-el-virus",
+      "titulo": "Sucesión Geométrica (El Virus)",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Es explosiva. Pasas de un número a otro **MULTIPLICANDO**. Crecen mucho más rápido que las aritméticas."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "Multiplicación ($\\times r$)\n$3 \\rightarrow 6 \\rightarrow 12 \\rightarrow 24 \\rightarrow 48$\nA este factor se le llama **Razón (**$r$**)**"
+        }
+      ],
+      "puntosClave": [
+        "Si multiplicas por un número menor a 1 (ej: $\\times 0.5$), la sucesión se hace pequeña.",
+        "Ejemplo: Células dividiéndose, interés compuesto, virus propagándose."
+      ]
+    },
+    {
+      "id": "el-truco-del-termino-general-aritmetica",
+      "titulo": "El Truco del Término General (Aritmética)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "¿Qué pasa si te piden el término número 100? No vas a sumar 100 veces. Usamos una fórmula maestra."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [],
+          "filas": [
+            [
+              "$a_n$",
+              "El número que buscas (Meta)"
+            ],
+            [
+              "$a_1$",
+              "El primer número (Inicio)"
+            ],
+            [
+              "$n$",
+              "La posición deseada (Pasos)"
+            ],
+            [
+              "$d$",
+              "La diferencia (El salto)"
+            ]
+          ],
+          "notaPie": "$a_n = a_1 + (n-1)d$"
+        }
+      ],
+      "puntosClave": [
+        "Esta fórmula es solo para sucesiones Aritméticas (suma/resta).",
+        "El (n-1) es porque para llegar al escalón 10, solo das 9 saltos desde el primero."
+      ]
+    }
+  ]
+}

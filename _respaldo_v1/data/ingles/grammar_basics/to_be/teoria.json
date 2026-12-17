@@ -1,0 +1,24 @@
+{
+  "meta": {
+    "materia": "Inglés",
+    "bloque": "Grammar Basics",
+    "tema": "Pronombres y Verbo To Be"
+  },
+  "contenido": [
+    {
+      "titulo": "1. Subject Pronouns (Los Sujetos)",
+      "texto": "En inglés, el sujeto casi siempre es obligatorio. No podemos omitirlo como en español (no decimos 'Is happy', decimos 'He is happy').",
+      "formula": "<div class='example-card is-theory'><div style='display:grid; grid-template-columns: 1fr 1fr; gap:5px;'><div style='background:rgba(52, 152, 219, 0.1); padding:5px; border-radius:4px;'><b>I</b> (Yo)</div><div style='background:rgba(52, 152, 219, 0.1); padding:5px; border-radius:4px;'><b>We</b> (Nosotros)</div><div style='background:rgba(52, 152, 219, 0.1); padding:5px; border-radius:4px;'><b>You</b> (Tú / Ustedes)</div><div style='background:rgba(52, 152, 219, 0.1); padding:5px; border-radius:4px;'><b>They</b> (Ellos)</div><div style='background:rgba(52, 152, 219, 0.1); padding:5px; border-radius:4px;'><b>He</b> (Él)</div><div style='background:rgba(52, 152, 219, 0.1); padding:5px; border-radius:4px;'><b>She</b> (Ella)</div><div style='grid-column: span 2; background:rgba(231, 76, 60, 0.1); padding:5px; border-radius:4px;'><b>It</b> (Eso/Cosa/Animal)</div></div><div style='font-size:0.8em; margin-top:5px;'>*Nota: 'It' se usa para cosas, animales o el clima.</div></div>"
+    },
+    {
+      "titulo": "2. Verb To Be (Ser o Estar)",
+      "texto": "Es el verbo más importante. Cambia según la persona.",
+      "formula": "<div class='example-card is-theory'><div style='border-left:4px solid #27AE60; padding-left:10px;'><ul style='padding-left:20px; margin:0; font-size:0.9em;'><li><b>AM:</b> Solo para 'I'. (<i>I am student</i>).</li><li><b>IS:</b> Para singulares (He, She, It). (<i>She is happy</i>).</li><li><b>ARE:</b> Para plurales y 'You' (We, You, They). (<i>They are friends</i>).</li></ul><div style='background:rgba(0,0,0,0.05); padding:5px; margin-top:5px;'><b>Contracciones:</b><br>I'm / You're / He's / She's / It's / We're / They're.</div></div></div>"
+    },
+    {
+      "titulo": "3. Estructura Negativa e Interrogativa",
+      "texto": "El inglés es muy ordenado. Para negar y preguntar, solo movemos piezas.",
+      "formula": "<div class='example-card is-theory'><div style='display:flex; flex-direction:column; gap:8px;'><div style='background:rgba(241, 196, 15, 0.1); border-left:4px solid #F1C40F; padding:8px;'><div style='font-weight:bold; color:#D35400;'>Negativo (NOT)</div><div style='font-size:0.9em;'>Sujeto + To Be + NOT + Complemento.<br><i>She <b>is not</b> (isn't) sad.</i></div></div><div style='background:rgba(142, 68, 173, 0.1); border-left:4px solid #8E44AD; padding:8px;'><div style='font-weight:bold; color:#8E44AD;'>Interrogativo (?)</div><div style='font-size:0.9em;'>El verbo salta al principio.<br>To Be + Sujeto + Complemento?<br><i><b>Is she</b> sad?</i> (Respuesta: Yes, she is / No, she isn't).</div></div></div></div>"
+    }
+  ]
+}

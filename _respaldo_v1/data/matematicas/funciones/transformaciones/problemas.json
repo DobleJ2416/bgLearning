@@ -1,0 +1,86 @@
+[
+  {
+    "id": "func-154-01",
+    "nivel": "avanzado",
+    "tema": "Desplazamiento Horizontal",
+    "pregunta": "Si conoces la gráfica de $f(x) = x^2$, ¿hacia dónde se mueve la gráfica de $g(x) = (x \\mathbf{\\textcolor{#E74C3C}{- 3}})^2$?",
+    "opciones": [
+      "3 unidades a la DERECHA",
+      "3 unidades a la IZQUIERDA",
+      "3 unidades hacia ABAJO",
+      "3 unidades hacia ARRIBA"
+    ],
+    "correcta": 0,
+    "explicacion": "¡Cuidado, es la zona roja (Adentro)! Funciona al revés de lo que piensas. Si restas ($\\mathbf{\\textcolor{#E74C3C}{-}}$), vas hacia los positivos (Derecha $\\rightarrow$)."
+  },
+  {
+    "id": "func-154-02",
+    "nivel": "básico",
+    "tema": "Desplazamiento Vertical",
+    "pregunta": "¿Cómo se transforma la gráfica de $f(x)$ si escribimos $y = f(x) \\mathbf{\\textcolor{#2ECC71}{+ 5}}$?",
+    "opciones": [
+      "Sube 5 unidades",
+      "Baja 5 unidades",
+      "Se mueve a la derecha 5 unidades",
+      "Se hace 5 veces más grande"
+    ],
+    "correcta": 0,
+    "explicacion": "Cuando sumas un número <b>FUERA</b> (Verde), la lógica es directa: Positivo es Arriba ($\\uparrow$). La gráfica sube 5 pisos."
+  },
+  {
+    "id": "trans-01",
+    "nivel": "intermedio",
+    "tema": "Reflexión Eje X",
+    "pregunta": "¿Qué le pasa a la gráfica de $f(x) = x^2$ si le ponemos un menos enfrente: $g(x) = \\mathbf{\\textcolor{#E74C3C}{-}}x^2$?",
+    "opciones": [
+      "Se voltea hacia abajo (Reflexión en eje X)",
+      "Se mueve a la izquierda",
+      "Se voltea hacia la izquierda (Reflexión en eje Y)",
+      "Desaparece"
+    ],
+    "correcta": 0,
+    "explicacion": "El signo negativo está <b>AFUERA</b>. Afecta a la altura ($y$), volviendo todo negativo. La parábola se voltea de cabeza (Abre hacia abajo)."
+  },
+  {
+    "id": "trans-02",
+    "nivel": "avanzado",
+    "tema": "Combinación de Movimientos",
+    "pregunta": "Describe la transformación de $y = (x \\mathbf{\\textcolor{#E74C3C}{+ 2}})^2 \\mathbf{\\textcolor{#2ECC71}{- 4}}$",
+    "opciones": [
+      "Izquierda 2, Abajo 4",
+      "Derecha 2, Abajo 4",
+      "Izquierda 2, Arriba 4",
+      "Derecha 2, Arriba 4"
+    ],
+    "correcta": 0,
+    "explicacion": "Analízalo por colores:<br>1. Adentro ($\\mathbf{\\textcolor{#E74C3C}{+2}}$): Al revés $\\to$ <b>Izquierda 2</b>.<br>2. Afuera ($\\mathbf{\\textcolor{#2ECC71}{-4}}$): Directo $\\to$ <b>Abajo 4</b>."
+  },
+  {
+    "id": "trans-03",
+    "nivel": "intermedio",
+    "tema": "Estiramiento",
+    "pregunta": "¿Cómo se compara la gráfica de $g(x) = \\mathbf{\\textcolor{#4A90E2}{3}}x^2$ con la original $f(x) = x^2$?",
+    "opciones": [
+      "g(x) es más estrecha (estirada verticalmente)",
+      "g(x) es más ancha (comprimida)",
+      "g(x) está movida a la derecha",
+      "Son iguales"
+    ],
+    "correcta": 0,
+    "explicacion": "Al multiplicar por $\\mathbf{\\textcolor{#4A90E2}{3}}$ (un número mayor a 1), aceleras el crecimiento. La gráfica se estira hacia arriba como una liga, viéndose más delgada."
+  },
+  {
+    "id": "trans-04",
+    "nivel": "avanzado",
+    "tema": "Reflexión Eje Y",
+    "pregunta": "Para la función raíz cuadrada, ¿cómo se ve $g(x) = \\sqrt{\\mathbf{\\textcolor{#E74C3C}{-}}x}$?",
+    "opciones": [
+      "Abre hacia la izquierda (Reflexión en eje Y)",
+      "Abre hacia abajo",
+      "No existe",
+      "Es igual a √(x)"
+    ],
+    "correcta": 0,
+    "explicacion": "El signo menos está <b>ADENTRO</b>. Afecta a la $x$ (Izquierda/Derecha). Funciona como un espejo lateral: la curva ahora mira hacia la izquierda (negativos)."
+  }
+]

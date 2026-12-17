@@ -1,0 +1,486 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "soci-civismo-estado",
+  "preguntas": [
+    {
+      "id": "soci-civismo-estado-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Poder Legislativo",
+      "seccionTeoriaId": "la-division-de-poderes-el-contrapeso",
+      "enunciado": {
+        "texto": "¿Cuál de los tres poderes de la Unión tiene la función exclusiva de elaborar, modificar y aprobar las leyes que rigen al país?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Poder Ejecutivo", "esFormula": false },
+        { "id": "b", "texto": "Poder Judicial", "esFormula": false },
+        { "id": "c", "texto": "Poder Legislativo", "esFormula": false },
+        { "id": "d", "texto": "Poder Federal", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "Relaciona la raíz 'legislar' con el órgano integrado por diputados y senadores.",
+      "explicacion": {
+        "texto": "El **Poder Legislativo** (Congreso de la Unión, integrado por la Cámara de Diputados y el Senado) es el encargado de discutir, crear, reformar y aprobar las leyes federales. El Ejecutivo las promulga y ejecuta, y el Judicial imparte justicia."
+      }
+    },
+    {
+      "id": "soci-civismo-estado-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Concepto de República",
+      "seccionTeoriaId": "forma-de-gobierno-el-nombre-completo",
+      "enunciado": {
+        "texto": "¿Qué significa que México sea una **República**?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Que el gobernante es elegido por derecho divino.", "esFormula": false },
+        { "id": "b", "texto": "Que el gobernante se mantiene en el poder de por vida (vitalicio).", "esFormula": false },
+        { "id": "c", "texto": "Que el poder público es temporal y el gobernante se renueva periódicamente.", "esFormula": false },
+        { "id": "d", "texto": "Que el cargo presidencial se hereda de padres a hijos.", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "Contrasta la República ('cosa pública') frente a una monarquía hereditaria o vitalicia.",
+      "explicacion": {
+        "texto": "En una **República** ('res publica', cosa pública), la jefatura del Estado no es hereditaria ni vitalicia: el cargo pertenece a la nación y el gobernante ejerce el poder por un periodo limitado (en México, seis años sin reelección presidencial)."
+      }
+    },
+    {
+      "id": "soci-civismo-estado-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Federalismo",
+      "seccionTeoriaId": "forma-de-gobierno-el-nombre-completo",
+      "enunciado": {
+        "texto": "¿En qué consiste el carácter **Federal** del Estado Mexicano?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "En que todo el poder político se concentra en la Ciudad de México.", "esFormula": false },
+        { "id": "b", "texto": "En la unión de Estados libres y soberanos en su régimen interior, pero unidos en una Federación bajo una Constitución General.", "esFormula": false },
+        { "id": "c", "texto": "En que no existen constituciones ni congresos locales en las entidades.", "esFormula": false },
+        { "id": "d", "texto": "En que el Presidente designa directamente a todos los gobernadores.", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "Distingue un Estado federal frente a un Estado centralista.",
+      "explicacion": {
+        "texto": "El **Pacto Federal** (Art. 40 constitucional) establece que las entidades federativas son libres y soberanas en su régimen interior (tienen constitución, congreso y gobernador propios), pero se mantienen unidas en una Federación sujeta a la Constitución General."
+      }
+    },
+    {
+      "id": "soci-civismo-estado-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Suprema Corte",
+      "seccionTeoriaId": "la-division-de-poderes-el-contrapeso",
+      "enunciado": {
+        "texto": "¿Qué órgano encabeza el Poder Judicial de la Federación y es el máximo tribunal constitucional de México?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "El Presidente de la República", "esFormula": false },
+        { "id": "b", "texto": "El Congreso de la Unión", "esFormula": false },
+        { "id": "c", "texto": "La Suprema Corte de Justicia de la Nación (SCJN)", "esFormula": false },
+        { "id": "d", "texto": "El Instituto Nacional Electoral (INE)", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "Es el tribunal superior encargado de defender el orden constitucional frente a leyes o actos contrarios a la Carta Magna.",
+      "explicacion": {
+        "texto": "La **Suprema Corte de Justicia de la Nación (SCJN)** encabeza el Poder Judicial de la Federación y actúa como el máximo tribunal constitucional del país, facultado para invalidar normas generales contrarias a la Constitución."
+      }
+    },
+    {
+      "id": "soci-civismo-estado-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Carácter Laico",
+      "seccionTeoriaId": "forma-de-gobierno-el-nombre-completo",
+      "enunciado": {
+        "texto": "De acuerdo con el Artículo 40 constitucional, ¿qué implica que México sea una República **Laica**?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Que el Estado es independiente de cualquier doctrina religiosa y no tiene religión oficial.", "esFormula": false },
+        { "id": "b", "texto": "Que están prohibidas todas las creencias religiosas en el país.", "esFormula": false },
+        { "id": "c", "texto": "Que las autoridades eclesiásticas aprueban las leyes del Congreso.", "esFormula": false },
+        { "id": "d", "texto": "Que solo se permite practicar una religión reconocida por el gobierno.", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Laicidad significa separación entre Iglesia y Estado, garantizando a la vez la libertad de culto.",
+      "explicacion": {
+        "texto": "El carácter **laico** significa que el Estado mexicano se mantiene neutral e independiente respecto de cualquier iglesia o confesión religiosa: no adopta religión oficial y garantiza tanto la libertad de creencias como la libertad de no profesar ninguna."
+      }
+    },
+    {
+      "id": "soci-civismo-estado-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Poder Ejecutivo",
+      "seccionTeoriaId": "la-division-de-poderes-el-contrapeso",
+      "enunciado": {
+        "texto": "¿En quién se deposita el Supremo Poder Ejecutivo de la Unión en México?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "En los 500 diputados federales.", "esFormula": false },
+        { "id": "b", "texto": "En el Presidente de los Estados Unidos Mexicanos.", "esFormula": false },
+        { "id": "c", "texto": "En los ministros de la Suprema Corte.", "esFormula": false },
+        { "id": "d", "texto": "En los presidentes municipales de cada estado.", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "A diferencia del Legislativo y el Judicial, este poder federal es unipersonal.",
+      "explicacion": {
+        "texto": "Conforme al Artículo 80 constitucional, el ejercicio del Supremo Poder Ejecutivo de la Unión se deposita en un solo individuo denominado **Presidente de los Estados Unidos Mexicanos**, encargado de administrar el país y ejecutar las leyes."
+      }
+    },
+    {
+      "id": "soci-civismo-estado-007",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Supremacía Constitucional",
+      "seccionTeoriaId": "la-constitucion-la-ley-suprema",
+      "enunciado": {
+        "texto": "¿Por qué se afirma que la Constitución Política de 1917 es la **Ley Suprema** de toda la Unión?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Porque solo obliga a los ciudadanos comunes y no a los gobernantes.", "esFormula": false },
+        { "id": "b", "texto": "Porque puede ser contradicha libremente por cualquier reglamento municipal.", "esFormula": false },
+        { "id": "c", "texto": "Porque únicamente aplica en la capital del país.", "esFormula": false },
+        { "id": "d", "texto": "Porque ninguna ley, tratado o acto de autoridad puede estar por encima de ella ni contradecirla.", "esFormula": false }
+      ],
+      "correcta": "d",
+      "pista": "Piensa en la jerarquía normativa: todas las demás leyes nacen de ella y deben respetarla.",
+      "explicacion": {
+        "texto": "El principio de **supremacía constitucional** (Art. 133) establece que la Constitución es la norma fundamental del orden jurídico mexicano: toda ley federal, local o acto de gobierno debe ajustarse a sus disposiciones."
+      }
+    },
+    {
+      "id": "soci-civismo-estado-008",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "República Representativa y Democrática",
+      "seccionTeoriaId": "forma-de-gobierno-el-nombre-completo",
+      "enunciado": {
+        "texto": "¿Qué diferencia existe entre el carácter **Democrático** y el carácter **Representativo** de la República mexicana?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Democrático significa que la soberanía reside en el pueblo, y representativo significa que el pueblo ejerce ese poder eligiendo gobernantes mediante el voto.", "esFormula": false },
+        { "id": "b", "texto": "Democrático significa que gobiernan los jueces, y representativo que gobierna el ejército.", "esFormula": false },
+        { "id": "c", "texto": "Representativo significa que todos los ciudadanos votan cada ley directamente sin congreso.", "esFormula": false },
+        { "id": "d", "texto": "Ambos términos significan exactamente que las entidades tienen autonomía territorial.", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Une dos ideas: de quién proviene el poder (Art. 39) y cómo se ejerce en un país de millones de habitantes.",
+      "explicacion": {
+        "texto": "Es **democrática** porque la soberanía nacional reside esencial y originariamente en el **pueblo** (Art. 39), y es **representativa** porque los ciudadanos eligen mediante voto libre y secreto a representantes (presidente, diputados, senadores) para ejercer el gobierno."
+      }
+    },
+    {
+      "id": "soci-civismo-estado-009",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Integración del Congreso de la Unión",
+      "seccionTeoriaId": "la-division-de-poderes-el-contrapeso",
+      "enunciado": {
+        "texto": "¿Cómo se integra el Poder Legislativo Federal (Congreso de la Unión) en México?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Por el Presidente de la República y su gabinete de secretarios.", "esFormula": false },
+        { "id": "b", "texto": "Por la Cámara de Diputados (500 integrantes) y la Cámara de Senadores (128 integrantes).", "esFormula": false },
+        { "id": "c", "texto": "Por la Suprema Corte de Justicia y los Tribunales Colegiados.", "esFormula": false },
+        { "id": "d", "texto": "Por los 32 gobernadores de las entidades federativas.", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "El Congreso federal mexicano es bicameral: tiene una cámara baja y una cámara alta.",
+      "explicacion": {
+        "texto": "Según el Artículo 50 constitucional, el Congreso General se divide en dos cámaras: la **Cámara de Diputados** (500 diputados, renovados cada 3 años) y la **Cámara de Senadores** (128 senadores, renovados cada 6 años)."
+      }
+    },
+    {
+      "id": "soci-civismo-estado-010",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Principio de División de Poderes",
+      "seccionTeoriaId": "la-division-de-poderes-el-contrapeso",
+      "enunciado": {
+        "texto": "¿Cuál es la finalidad principal de dividir el Supremo Poder de la Federación en Ejecutivo, Legislativo y Judicial (Art. 49)?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Aumentar el número de funcionarios públicos sin funciones definidas.", "esFormula": false },
+        { "id": "b", "texto": "Permitir que el Presidente dicte sentencias y apruebe leyes por sí solo.", "esFormula": false },
+        { "id": "c", "texto": "Evitar la concentración absoluta del poder y establecer frenos y contrapesos entre órganos.", "esFormula": false },
+        { "id": "d", "texto": "Separar al país en tres naciones independientes.", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "Piensa en el riesgo histórico del absolutismo o la dictadura cuando una sola persona concentra todas las funciones.",
+      "explicacion": {
+        "texto": "Inspirada en Montesquieu, la **división de poderes** impide que dos o más poderes se reúnan en una sola persona o corporación, creando un sistema de **equilibrio, vigilancia y contrapesos** institucionales."
+      }
+    },
+    {
+      "id": "soci-civismo-estado-011",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Estructura de la Constitución",
+      "seccionTeoriaId": "la-constitucion-la-ley-suprema",
+      "enunciado": {
+        "texto": "¿En qué se diferencian la **Parte Dogmática** y la **Parte Orgánica** de la Constitución Mexicana?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "La Dogmática regula las elecciones municipales y la Orgánica los tratados comerciales.", "esFormula": false },
+        { "id": "b", "texto": "La Dogmática solo aplica en tiempos de guerra y la Orgánica en tiempos de paz.", "esFormula": false },
+        { "id": "c", "texto": "La Dogmática organiza los tres poderes y la Orgánica enumera los derechos humanos.", "esFormula": false },
+        { "id": "d", "texto": "La Dogmática (Art. 1-29) reconoce los Derechos Humanos y garantías; la Orgánica (Art. 30-136) establece la estructura y funcionamiento del Estado.", "esFormula": false }
+      ],
+      "correcta": "d",
+      "pista": "Una parte protege a las personas frente al Estado y la otra organiza los órganos del gobierno.",
+      "explicacion": {
+        "texto": "La **Parte Dogmática** (Artículos 1 al 29) consagra los derechos fundamentales de las personas; la **Parte Orgánica** (Artículos 30 al 136) define la nacionalidad, ciudadanía, forma de gobierno, división de poderes y supremacía constitucional."
+      }
+    },
+    {
+      "id": "soci-civismo-estado-012",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Órdenes de Gobierno y Municipio Libre",
+      "seccionTeoriaId": "la-constitucion-la-ley-suprema",
+      "enunciado": {
+        "texto": "Según el Artículo 115 constitucional, ¿cuál es la base de la división territorial y de la organización política y administrativa de los Estados en México?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "El Municipio Libre, gobernado por un Ayuntamiento de elección popular directa.", "esFormula": false },
+        { "id": "b", "texto": "La delegación designada por el Senado de la República.", "esFormula": false },
+        { "id": "c", "texto": "La jefatura política nombrada por cada gobernador.", "esFormula": false },
+        { "id": "d", "texto": "El distrito judicial administrado por la Suprema Corte.", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Es el tercer orden de gobierno, más cercano a los servicios públicos cotidianos de la población.",
+      "explicacion": {
+        "texto": "El **Artículo 115** establece que los Estados adoptarán como base de su división territorial y organización política y administrativa el **Municipio Libre**, administrado por un Ayuntamiento (presidente municipal, síndicos y regidores) electo por voto directo."
+      }
+    },
+    {
+      "id": "soci-civismo-estado-013",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Elementos del Estado",
+      "seccionTeoriaId": "forma-de-gobierno-el-nombre-completo",
+      "enunciado": {
+        "texto": "Desde la teoría política y constitucional, ¿cuáles son los tres elementos indispensables que constituyen un **Estado**?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Partidos políticos, medios de comunicación y ejército.", "esFormula": false },
+        { "id": "b", "texto": "Población, territorio y gobierno (con orden jurídico y soberanía).", "esFormula": false },
+        { "id": "c", "texto": "Moneda nacional, bandera y escudo.", "esFormula": false },
+        { "id": "d", "texto": "Secretarías de Estado, empresas públicas y bancos.", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "Sin habitantes, sin espacio geográfico delimitado o sin autoridad organizada no puede existir un Estado.",
+      "explicacion": {
+        "texto": "Todo **Estado** se compone de tres elementos esenciales: **población** (elemento humano), **territorio** (espacio terrestre, marítimo y aéreo donde ejerce jurisdicción) y **gobierno** (autoridad dotada de poder público y orden jurídico soberano)."
+      }
+    },
+    {
+      "id": "soci-civismo-estado-014",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Reforma Constitucional (Art. 135)",
+      "seccionTeoriaId": "la-constitucion-la-ley-suprema",
+      "enunciado": {
+        "texto": "La Constitución Mexicana es de carácter **rígido** porque no se modifica como una ley ordinaria. Según el Artículo 135, ¿qué se requiere para reformarla o adicionarla?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Un decreto firmado únicamente por el Presidente de la República.", "esFormula": false },
+        { "id": "b", "texto": "La aprobación simple de la mitad más uno de los diputados presentes.", "esFormula": false },
+        { "id": "c", "texto": "El voto de las dos terceras partes de los individuos presentes en el Congreso de la Unión y la aprobación de la mayoría de las legislaturas de los Estados.", "esFormula": false },
+        { "id": "d", "texto": "Una resolución emitida exclusivamente por los ministros de la Suprema Corte.", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "Interviene el Constituyente Permanente: mayoría calificada en ambas cámaras federales más los congresos locales.",
+      "explicacion": {
+        "texto": "El **Artículo 135** exige un procedimiento agravado (**Constituyente Permanente**): aprobación por las **dos terceras partes** de los legisladores presentes del Congreso de la Unión y ratificación por la **mayoría de las legislaturas de los Estados** (y de la Ciudad de México)."
+      }
+    },
+    {
+      "id": "soci-civismo-estado-015",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Contrapesos entre Poderes",
+      "seccionTeoriaId": "la-division-de-poderes-el-contrapeso",
+      "enunciado": {
+        "texto": "¿Cuál de las siguientes acciones ejemplifica un mecanismo constitucional de **freno y contrapeso** entre los poderes de la Unión?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Que el Ejecutivo disuelva el Congreso cuando rechaza una iniciativa de ley.", "esFormula": false },
+        { "id": "b", "texto": "Que los jueces consulten al Presidente antes de dictar cada sentencia.", "esFormula": false },
+        { "id": "c", "texto": "Que el Senado apruebe las leyes sin necesidad de publicarlas en el Diario Oficial.", "esFormula": false },
+        { "id": "d", "texto": "Que el Ejecutivo pueda ejercer el derecho de veto sobre una ley aprobada por el Congreso, y el Congreso pueda superarlo mediante votación calificada de dos terceras partes.", "esFormula": false }
+      ],
+      "correcta": "d",
+      "pista": "Observa cómo el Ejecutivo y el Legislativo se limitan mutuamente durante el proceso de creación de leyes (Art. 72).",
+      "explicacion": {
+        "texto": "En el proceso legislativo (Art. 72), el **veto presidencial** permite al Ejecutivo devolver con observaciones un proyecto de ley al Congreso, pero el Legislativo puede superar ese veto si vuelve a aprobarlo por **mayoría calificada (dos terceras partes)** en ambas cámaras."
+      }
+    }
+  ]
+}

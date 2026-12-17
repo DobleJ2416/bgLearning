@@ -1,0 +1,58 @@
+[
+  {
+    "id": "univ-fria-01",
+    "nivel": "básico",
+    "tema": "Concepto",
+    "pregunta": "¿Por qué se le llamó \"Guerra Fría\" al conflicto entre Estados Unidos y la Unión Soviética (1945-1991)?",
+    "opciones": [
+      "Porque ocurrió en zonas polares.",
+      "Porque nunca hubo un enfrentamiento militar directo entre las dos potencias.",
+      "Porque usaron armas que congelaban al enemigo.",
+      "Porque duró muy poco tiempo."
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #3498DB; padding-left:10px; background:rgba(52, 152, 219, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#2980B9; font-weight:bold; margin-bottom:5px;'>❄️ Pista: Tensión sin disparo</div><div style='font-size:0.9em;'>Se le dice \"Fría\" porque nunca \"se calentó\" hasta llegar a una guerra total directa. Ambas potencias tenían miedo nuclear, así que pelearon mediante espionaje, propaganda y guerras en otros países.</div></div></div>"
+  },
+  {
+    "id": "univ-fria-02",
+    "nivel": "básico",
+    "tema": "Alianzas Militares",
+    "pregunta": "¿Cómo se llamaba la alianza militar liderada por Estados Unidos y el bloque capitalista para defenderse del comunismo?",
+    "opciones": [
+      "Pacto de Varsovia",
+      "La OTAN (Organización del Tratado del Atlántico Norte)",
+      "La ONU",
+      "El Eje"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #2ECC71; padding-left:10px; background:rgba(46, 204, 113, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#27AE60; font-weight:bold; margin-bottom:5px;'>🛡️ Pista: Defensa Occidental</div><div style='font-size:0.9em;'>La <b>OTAN</b> (NATO) fue creada en 1949. Su contraparte soviética (el bloque comunista) creó el <b>Pacto de Varsovia</b> años después.</div></div></div>"
+  },
+  {
+    "id": "univ-fria-03",
+    "nivel": "intermedio",
+    "tema": "Crisis de los Misiles",
+    "pregunta": "¿Qué evento de 1962 puso al mundo al borde de una guerra nuclear cuando la URSS intentó instalar bases de misiles en una isla del Caribe?",
+    "opciones": [
+      "La invasión de Bahía de Cochinos",
+      "La Crisis de los Misiles en Cuba",
+      "La Revolución Cubana",
+      "El bloqueo de Berlín"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #C0392B; padding-left:10px; background:rgba(192, 57, 43, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#C0392B; font-weight:bold; margin-bottom:5px;'>☢️ Pista: 13 Días de terror</div><div style='font-size:0.9em;'>Fue el momento más tenso. Kennedy (EE.UU.) bloqueó la isla de Cuba para que los barcos soviéticos no entraran. Al final, la URSS retiró los misiles a cambio de que EE.UU. no invadiera Cuba.</div></div></div>"
+  },
+  {
+    "id": "univ-fria-04",
+    "nivel": "avanzado",
+    "tema": "Fin de la Guerra Fría",
+    "pregunta": "¿Qué reformas implementadas por Mijaíl Gorbachov intentaron modernizar la URSS pero terminaron acelerando su caída en 1991?",
+    "opciones": [
+      "El New Deal y el Plan Marshall",
+      "La Perestroika y el Glasnost",
+      "El Gran Salto Adelante",
+      "La Doctrina Truman"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #9B59B6; padding-left:10px; background:rgba(155, 89, 182, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#8E44AD; font-weight:bold; margin-bottom:5px;'>🇷🇺 Pista: Reestructuración</div><div style='font-size:0.9em;'>La <b>Perestroika</b> (reforma económica) y el <b>Glasnost</b> (transparencia política) abrieron la puerta a la libertad. Los países controlados por la URSS aprovecharon para independizarse, y el sistema colapsó.</div></div></div>"
+  }
+]

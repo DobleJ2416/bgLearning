@@ -1,0 +1,212 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "leng-ortografia-grafias-dificiles",
+    "materia": "Lenguaje y Comunicación",
+    "bloque": "Ortografía",
+    "tema": "Grafías Confusas (B/V, G/J, H, C/S/Z)",
+    "niveles": [
+      "secundaria",
+      "prepa"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": []
+  },
+  "secciones": [
+    {
+      "id": "reglas-de-oro-b-vs-v",
+      "titulo": "Reglas de Oro: B vs V",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Las terminaciones clave. Recuerda: 'Estuve' siempre con V."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Se escribe con B",
+              "descripcion": "• Antes de L o R (**Bl**anco, **Br**azo).\n• Después de M (Bo**mb**a).\n• Pasado de verbos en -ar (Am**aba**).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Se escribe con V",
+              "descripcion": "• Después de N o D (I**nv**ierno).\n• Adjetivos en -avo, -eve (Nu**evo**).\n• Pretéritos irregulares (Estu**ve**, Tu**ve**).",
+              "tono": "alerta"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "guerra-de-sonidos-g-vs-j",
+      "titulo": "Guerra de Sonidos: G vs J",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Cuando la G suena fuerte (como en 'Gente'), usa estas reglas para distinguirla de la J."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Criterio",
+            "Uso de G (Fuerte)",
+            "Uso de J"
+          ],
+          "filas": [
+            [
+              "Verbos",
+              "Terminados en **-ger, -gir**. (Prote**g**er, Fin**g**ir) Excepción: Tejer, Crujir.",
+              "Verbos que no tienen G ni J en infinitivo. (Decir $\\to$ Di**j**e) (Traer $\\to$ Tra**j**e)"
+            ],
+            [
+              "Terminación",
+              "Sufijo **-gía** (Ciencia). (Biolo**g**ía, Geolo**g**ía)",
+              "Sufijos **-aje, -eje**. (Gara**j**e, Equipa**j**e, E**j**e)"
+            ],
+            [
+              "Inicio",
+              "Prefijos **Geo-, Gest-**. (**Geo**metría, **Gest**o)",
+              "No hay regla fija."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reglas-de-la-h-la-muda",
+      "titulo": "Reglas de la H (La Muda)",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Aunque no suena, es obligatoria en estos tres casos principales."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Diptongos",
+              "descripcion": "Hia-, Hie-, Hue-, Hui-",
+              "tono": "principal",
+              "ejemplo": "**Hie**lo\n**Hue**vo\n**Hui**r"
+            },
+            {
+              "titulo": "Prefijos",
+              "descripcion": "Hum-, Herm-, Hist-",
+              "tono": "principal",
+              "ejemplo": "**Hum**ano\n**Herm**ano\n**Hist**oria"
+            },
+            {
+              "titulo": "Verbos Madre",
+              "descripcion": "Todas sus formas",
+              "tono": "principal",
+              "ejemplo": "**Haber** (Hubo)\n**Hacer** (Hizo)\n**Hablar** (Hablé)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "el-triangulo-de-la-muerte-ha-a-ah",
+      "titulo": "El Triángulo de la Muerte: Ha / A / Ah",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Apréndete las tres esquinas para no fallar nunca."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "HA",
+              "descripcion": "Verbo Haber\nVa antes de 'participio' (-ido, -ado).\n\n\"Él **ha** comido\"\n\"Ella **ha** visto\"",
+              "tono": "exito"
+            },
+            {
+              "titulo": "A",
+              "descripcion": "Preposición\nIndica dirección, tiempo o modo.\n\n\"Voy **a** casa\"\n\"A las tres\"",
+              "tono": "alerta"
+            },
+            {
+              "titulo": "AH",
+              "descripcion": "Exclamación\nExpresa sorpresa, pena o alivio.\n\n\"¡**Ah**, mira!\"\n\"¡**Ah**, bueno!\"",
+              "tono": "principal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c-s-y-z-las-reglas-clave",
+      "titulo": "C, S y Z (Las Reglas Clave)",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Dos mecanismos fundamentales: El plural y la familia de palabras."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Familia de Origen",
+            "Resultado"
+          ],
+          "filas": [
+            [
+              "Terminan en: **-so, -sor, -sivo** (Inva**sor**, Exten**so**)",
+              "-sión (Inva**sión**)"
+            ],
+            [
+              "Terminan en: **-to, -do** (Can**to**, Invent**o**)",
+              "-ción (Can**ción**)"
+            ]
+          ],
+          "notaPie": "1. Regla del Plural: **Z** ➡ **C** Lápi**z** $\\to$ Lápi**c**es  |  Feli**z** $\\to$ Feli**c**es"
+        }
+      ]
+    }
+  ]
+}

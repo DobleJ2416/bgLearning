@@ -1,0 +1,164 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "mate-geometria-tr-angulos",
+    "materia": "Matemáticas",
+    "bloque": "Geom. y Trigonometría",
+    "tema": "Ángulos y Rectas (Visual)",
+    "niveles": [
+      "secundaria",
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": {
+      "youtubeId": "-zLWJYY42GU",
+      "duracionMin": 8,
+      "titulo": "Ángulos y Rectas"
+    },
+    "tags": [
+      "agudo",
+      "obtuso",
+      "paralelas",
+      "transversal"
+    ]
+  },
+  "secciones": [
+    {
+      "id": "clasificacion-por-apertura",
+      "titulo": "Clasificación por Apertura",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Los ángulos se definen por cuánto se abren. Imagina un abanico o las manecillas del reloj."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Nombre",
+            "Apertura",
+            "Pista Visual"
+          ],
+          "filas": [
+            [
+              "**Agudo**",
+              {
+                "texto": "$< 90^\\circ$",
+                "etiquetaTono": "info"
+              },
+              "Cerrado (Punta)"
+            ],
+            [
+              "**Recto**",
+              {
+                "texto": "$= 90^\\circ$",
+                "etiquetaTono": "info"
+              },
+              "Forma de **L** (Esquina)"
+            ],
+            [
+              "**Obtuso**",
+              {
+                "texto": "$> 90^\\circ$",
+                "etiquetaTono": "info"
+              },
+              "Abierto"
+            ],
+            [
+              "**Llano**",
+              {
+                "texto": "$= 180^\\circ$",
+                "etiquetaTono": "alerta"
+              },
+              "Plano (Suelo)"
+            ]
+          ]
+        }
+      ],
+      "puntosClave": [
+        "El ángulo de una vuelta completa es de $360^\\circ$.",
+        "El recto ($90^\\circ$) siempre se marca con un cuadradito en la esquina."
+      ]
+    },
+    {
+      "id": "parejas-de-angulos-reglas-de-oro",
+      "titulo": "Parejas de Ángulos (Reglas de Oro)",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Relaciones fundamentales para resolver ecuaciones (hallar x). Usa la mnemotecnia de la inicial:"
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "C",
+              "descripcion": "Complementarios (Corner)\nSuman $90^\\circ$ (Forman esquina).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "S",
+              "descripcion": "Suplementarios (Suelo)\nSuman $180^\\circ$ (Forman un llano).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "X",
+              "descripcion": "Opuestos por el Vértice\nSon **IGUALES** (Efecto Espejo).",
+              "tono": "principal"
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "**C**omplementarios = Forman **C**orner ($90^\\circ$).",
+        "**S**uplementarios = Forman **S**uelo ($180^\\circ$)."
+      ]
+    },
+    {
+      "id": "paralelas-y-transversal",
+      "titulo": "Paralelas y Transversal",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Cuando una recta corta a dos paralelas, se forman 8 ángulos. Busca las letras ocultas para saber si igualas o sumas:"
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "Alternos (La Z)\nZ\nSon **IGUALES**\n\nColaterales (La C)\nC\nSuman $180^\\circ$\n\n**Nota:** Los Correspondientes (misma posición) también son IGUALES."
+        }
+      ],
+      "puntosClave": [
+        "Alternos Internos: Forman las 'axilas' de la **Z**.",
+        "Colaterales: Están del mismo lado y dentro de las paralelas (la **C**)."
+      ]
+    }
+  ]
+}

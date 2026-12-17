@@ -1,0 +1,282 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "cien-fisica-optica",
+    "materia": "Ciencias Experimentales",
+    "bloque": "Física",
+    "tema": "Luz, Geométrica y Física",
+    "niveles": [
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": []
+  },
+  "secciones": [
+    {
+      "id": "naturaleza-de-la-luz",
+      "titulo": "Naturaleza de la Luz",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La luz tiene doble personalidad: a veces actúa como Onda y a veces como Partícula (Fotón)."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Infrarrojo",
+              "descripcion": "Menos energía (Control remoto, Calor).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Luz Visible",
+              "descripcion": "(Del Rojo al Violeta).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Ultravioleta (UV)",
+              "descripcion": "Más energía (Sol, Rayos X).",
+              "tono": "principal"
+            }
+          ],
+          "titulo": "El Espectro Electromagnético"
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "Tus ojos solo ven una pequeña franja ($400nm - 700nm$)."
+        }
+      ]
+    },
+    {
+      "id": "reflexion-espejos",
+      "titulo": "Reflexión (Espejos)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "El rebote de la luz. El ángulo de llegada es idéntico al de salida."
+        },
+        {
+          "tipo": "formula",
+          "latex": "\\theta_{incidente} = \\theta_{reflejado}",
+          "tono": "principal"
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Plano",
+              "descripcion": "• Imagen del mismo tamaño, derecha, pero invertida lateralmente.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Cóncavo",
+              "descripcion": "• Junta la luz. Puede crear imágenes invertidas (cuchara adentro).",
+              "tono": "definicion"
+            },
+            {
+              "titulo": "Convexo",
+              "descripcion": "• Dispersa la luz. Siempre ves 'más' pero pequeñito (retrovisor).",
+              "tono": "principal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "refraccion-y-ley-de-snell",
+      "titulo": "Refracción y Ley de Snell",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Cuando la luz cambia de medio (Aire $\\to$ Agua), cambia de velocidad y se dobla."
+        },
+        {
+          "tipo": "formula",
+          "latex": "n_1 \\cdot \\sin(\\theta_1) = n_2 \\cdot \\sin(\\theta_2)",
+          "tono": "principal"
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "$\\bullet$ $n$ **(Índice de Refracción):** Indica qué tan lento viaja la luz en ese material.\nSi pasas a un medio más denso (mayor $n$), el rayo se cierra hacia la normal."
+        }
+      ]
+    },
+    {
+      "id": "reflexion-interna-total-fibra-optica",
+      "titulo": "Reflexión Interna Total (Fibra Óptica)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "¿Qué pasa si la luz intenta salir del agua al aire muy inclinada? ¡Rebota hacia adentro!"
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "titulo": "La Trampa de Luz",
+          "texto": "Si superas el **Ángulo Crítico**, la luz ya no puede escapar del material y se refleja al 100% internamente.\nAsí viaja el internet por cables submarinos de fibra óptica sin perderse."
+        }
+      ]
+    },
+    {
+      "id": "lentes-convergentes-vs-divergentes",
+      "titulo": "Lentes: Convergentes vs Divergentes",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Usamos la refracción para manipular imágenes y corregir la visión."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Convergente (Lupa)",
+              "descripcion": "Gruesa al centro. Junta los rayos en un Foco. (Corrige Hipermetropía).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Divergente",
+              "descripcion": "Delgada al centro. Separa los rayos. (Corrige Miopía).",
+              "tono": "principal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tipos-de-imagenes-real-vs-virtual",
+      "titulo": "Tipos de Imágenes (Real vs Virtual)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Concepto clave en exámenes. ¿La imagen se puede proyectar en una pantalla?"
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Imagen Real",
+              "descripcion": "Formada por rayos de luz verdaderos que se cruzan. Se puede proyectar en un cine.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Imagen Virtual",
+              "descripcion": "Parece estar 'dentro' del espejo. No existe físicamente donde la ves (tu reflejo en el baño).",
+              "tono": "principal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "optica-fisica-interferencia-y-difraccion",
+      "titulo": "Óptica Física (Interferencia y Difracción)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Pruebas de que la luz es una ONDA. Experimento de la Doble Rendija (Thomas Young)."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Difracción",
+              "descripcion": "La luz se 'desparrama' al pasar por un hueco muy pequeño.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Interferencia",
+              "descripcion": "Dos ondas de luz pueden chocar y anularse (oscuridad) o sumarse (brillo intenso).",
+              "tono": "principal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polarizacion",
+      "titulo": "Polarización",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Las ondas de luz vibran en todas direcciones. Polarizar es 'peinarlas' para que vibren en una sola."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "Es como pasar una cuerda por una rejilla.\nLos lentes de sol polarizados bloquean los reflejos horizontales del asfalto o el agua, dejando pasar solo la luz vertical 'útil'."
+        }
+      ]
+    }
+  ]
+}

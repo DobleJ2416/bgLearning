@@ -1,0 +1,58 @@
+[
+  {
+    "id": "art-hist-01",
+    "nivel": "básico",
+    "tema": "Cánon de Belleza Griego",
+    "pregunta": "¿Qué buscaban representar principalmente los escultores griegos del periodo clásico a través del uso de proporciones matemáticas (El Canon)?",
+    "opciones": [
+      "El realismo crudo y la vejez.",
+      "La belleza ideal y la perfección física.",
+      "El miedo a los dioses.",
+      "La vida cotidiana de los campesinos."
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #3498DB; padding-left:10px; background:rgba(52, 152, 219, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#2980B9; font-weight:bold; margin-bottom:5px;'>📏 Pista: Idealismo</div><div style='font-size:0.9em;'>Los griegos no querían copiar la realidad tal cual (con defectos), sino mejorarla. Buscaban el <b>Ideal</b> de belleza: simetría, cuerpos atléticos y proporciones perfectas (Antropocentrismo).</div></div></div>"
+  },
+  {
+    "id": "art-hist-02",
+    "nivel": "intermedio",
+    "tema": "Órdenes Arquitectónicos",
+    "pregunta": "¿Cuál de los tres órdenes arquitectónicos griegos se caracteriza por tener un capitel adornado con <b>volutas</b> (formas de espiral parecidas a cuernos de carnero)?",
+    "opciones": [
+      "Dórico",
+      "Jónico",
+      "Corintio",
+      "Toscano"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #8E44AD; padding-left:10px; background:rgba(142, 68, 173, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#8E44AD; font-weight:bold; margin-bottom:5px;'>🌀 Pista: Espirales</div><div style='font-size:0.9em;'>El orden <b>Jónico</b> es inconfundible por sus volutas. Es más esbelto y decorativo que el Dórico (que es liso) pero menos cargado que el Corintio (que tiene hojas).</div></div></div>"
+  },
+  {
+    "id": "art-hist-03",
+    "nivel": "intermedio",
+    "tema": "Aportes Romanos",
+    "pregunta": "¿Qué innovación arquitectónica perfeccionaron los romanos, permitiéndoles construir estructuras monumentales como el Coliseo y los Acueductos, superando la limitación de las líneas rectas griegas?",
+    "opciones": [
+      "La columna de madera",
+      "El arco de medio punto",
+      "El techo de paja",
+      "La pirámide"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #C0392B; padding-left:10px; background:rgba(192, 57, 43, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#C0392B; font-weight:bold; margin-bottom:5px;'>🏗️ Pista: Curvas Fuertes</div><div style='font-size:0.9em;'>El <b>Arco de Medio Punto</b> distribuye mejor el peso que una viga recta. Esto permitió a los romanos construir edificios más altos, puentes y cúpulas (como el Panteón).</div></div></div>"
+  },
+  {
+    "id": "art-hist-04",
+    "nivel": "avanzado",
+    "tema": "Escultura Romana vs Griega",
+    "pregunta": "A diferencia del idealismo griego, ¿qué característica distingue al retrato escultórico romano?",
+    "opciones": [
+      "El uso exclusivo de madera.",
+      "La abstracción total (sin forma humana).",
+      "El realismo (mostraban arrugas, calvicie y defectos).",
+      "La falta de proporción."
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-practice'><div style='border-left:4px solid #27AE60; padding-left:10px; background:rgba(46, 204, 113, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#27AE60; font-weight:bold; margin-bottom:5px;'>👴 Pista: La verdad ante todo</div><div style='font-size:0.9em;'>Los romanos valoraban el linaje y la autoridad. Sus bustos eran <b>Realistas</b>: querían recordar al ancestro o al emperador tal como era, incluyendo los signos de la edad y la experiencia.</div></div></div>"
+  }
+]

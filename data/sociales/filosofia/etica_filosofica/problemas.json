@@ -1,0 +1,471 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "soci-filosofia-etica-filosofica",
+  "preguntas": [
+    {
+      "id": "soci-filosofia-etica-filosofica-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Aristóteles y el Eudemonismo",
+      "seccionTeoriaId": "aristoteles-eudemonismo-felicidad",
+      "enunciado": {
+        "texto": "Según la ética de Aristóteles (Eudemonismo), ¿cuál es el fin último de todas las acciones humanas?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "El placer físico inmediato", "esFormula": false },
+        { "id": "b", "texto": "El cumplimiento ciego de una orden", "esFormula": false },
+        { "id": "c", "texto": "La felicidad (eudaimonía)", "esFormula": false },
+        { "id": "d", "texto": "La acumulación de riqueza material", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "En griego se llama 'eudaimonía' y, a diferencia del dinero o la fama, se busca por sí misma y no como medio para otra cosa.",
+      "explicacion": {
+        "texto": "Para **Aristóteles**, bienes como el dinero o el prestigio son solo medios, mientras que la **felicidad (eudaimonía)** es el bien supremo y fin último que se desea por sí mismo y se alcanza viviendo conforme a la virtud y la razón."
+      }
+    },
+    {
+      "id": "soci-filosofia-etica-filosofica-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Kant y el Imperativo Categórico",
+      "seccionTeoriaId": "immanuel-kant-formalismo-el-deber",
+      "enunciado": {
+        "texto": "¿Qué filósofo propuso el 'Imperativo Categórico', estableciendo que debemos actuar por deber y no por conveniencia, siguiendo reglas que puedan convertirse en ley universal?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Epicuro", "esFormula": false },
+        { "id": "b", "texto": "Immanuel Kant", "esFormula": false },
+        { "id": "c", "texto": "Karl Marx", "esFormula": false },
+        { "id": "d", "texto": "John Stuart Mill", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "Es el representante de la ética formal o deontológica de la Ilustración alemana.",
+      "explicacion": {
+        "texto": "**Immanuel Kant** formuló la ética formal del deber: una acción tiene valor moral no por sus resultados o conveniencia, sino cuando se realiza por **buena voluntad** siguiendo el **Imperativo Categórico**."
+      }
+    },
+    {
+      "id": "soci-filosofia-etica-filosofica-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Principio de Utilidad",
+      "seccionTeoriaId": "utilitarismo-bentham-y-stuart-mill",
+      "enunciado": {
+        "texto": "Ante un dilema moral donde debes elegir entre salvar a una persona o salvar a cinco, ¿qué decidiría un utilitarista clásico?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "No intervendría bajo ninguna circunstancia.", "esFormula": false },
+        { "id": "b", "texto": "Salvaría a las cinco personas porque produce el mayor bien para el mayor número.", "esFormula": false },
+        { "id": "c", "texto": "Dejaría la decisión al azar lanzando una moneda.", "esFormula": false },
+        { "id": "d", "texto": "Elegiría únicamente según su preferencia personal sin evaluar consecuencias.", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "El utilitarismo evalúa la moralidad de una acción midiendo sus consecuencias globales de bienestar.",
+      "explicacion": {
+        "texto": "El **utilitarismo** busca maximizar el bienestar general (**el mayor bien para el mayor número**): al centrarse en las consecuencias, salvar cinco vidas genera mayor utilidad colectiva que salvar solo una."
+      }
+    },
+    {
+      "id": "soci-filosofia-etica-filosofica-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Hedonismo Epicúreo",
+      "seccionTeoriaId": "epicuro-hedonismo-placer",
+      "enunciado": {
+        "texto": "¿Qué corriente filosófica desarrollada por Epicuro sostiene que el bien supremo es el placer entendido como ausencia de dolor físico (aponía) y tranquilidad del alma (ataraxia)?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Estoicismo", "esFormula": false },
+        { "id": "b", "texto": "Cinismo", "esFormula": false },
+        { "id": "c", "texto": "Hedonismo", "esFormula": false },
+        { "id": "d", "texto": "Existencialismo", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "Su nombre proviene del griego 'hedoné' (placer), pero Epicuro lo planteó desde la moderación y la paz mental.",
+      "explicacion": {
+        "texto": "El **hedonismo epicúreo** identifica el bien con el placer calculado y prudente: evitar los excesos que acarrean sufrimiento posterior para alcanzar la **aponía** (ausencia de dolor corporal) y la **ataraxia** (serenidad del ánimo)."
+      }
+    },
+    {
+      "id": "soci-filosofia-etica-filosofica-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "El Justo Medio",
+      "seccionTeoriaId": "aristoteles-eudemonismo-felicidad",
+      "enunciado": {
+        "texto": "Para Aristóteles, la virtud ética consiste en encontrar el **justo medio** entre dos extremos viciosos (defecto y exceso). Según este criterio, la **valentía** es el punto medio entre:",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "La cobardía (defecto) y la temeridad (exceso)", "esFormula": false },
+        { "id": "b", "texto": "La honestidad (defecto) y la justicia (exceso)", "esFormula": false },
+        { "id": "c", "texto": "La alegría (defecto) y la tristeza (exceso)", "esFormula": false },
+        { "id": "d", "texto": "La riqueza (defecto) y el placer (exceso)", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Identifica el defecto de miedo paralizante y el exceso de lanzarse al peligro sin prudencia.",
+      "explicacion": {
+        "texto": "En la ética aristotélica, la virtud es un equilibrio racional: la **valentía** evita tanto el defecto (**cobardía**) como el exceso imprudente (**temeridad**)."
+      }
+    },
+    {
+      "id": "soci-filosofia-etica-filosofica-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Ataraxia",
+      "seccionTeoriaId": "epicuro-hedonismo-placer",
+      "enunciado": {
+        "texto": "En la filosofía de Epicuro, ¿qué significa alcanzar la **ataraxia**?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Entregarse sin límites a cualquier capricho corporal.", "esFormula": false },
+        { "id": "b", "texto": "Aceptar el sufrimiento constante como único camino moral.", "esFormula": false },
+        { "id": "c", "texto": "Buscar poder político sobre los demás ciudadanos.", "esFormula": false },
+        { "id": "d", "texto": "Lograr la tranquilidad del alma, libre de angustias, perturbaciones y miedos innecesarios.", "esFormula": false }
+      ],
+      "correcta": "d",
+      "pista": "No se refiere al desenfreno, sino a la paz interior y serenidad mental.",
+      "explicacion": {
+        "texto": "La **ataraxia** ('imperturbabilidad') es la meta suprema de Epicuro: un estado de serenidad mental sin angustias ni temores irracionales (como el miedo a los dioses o a la muerte)."
+      }
+    },
+    {
+      "id": "soci-filosofia-etica-filosofica-007",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Ética del Deber",
+      "seccionTeoriaId": "immanuel-kant-formalismo-el-deber",
+      "enunciado": {
+        "texto": "¿Qué determina el valor moral de una acción según la ética formal de **Immanuel Kant**?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "La buena voluntad y la intención de obrar por puro respeto al deber, independientemente de las consecuencias.", "esFormula": false },
+        { "id": "b", "texto": "La cantidad de placer físico que produce a quien la ejecuta.", "esFormula": false },
+        { "id": "c", "texto": "El beneficio económico o reconocimiento social obtenido al final.", "esFormula": false },
+        { "id": "d", "texto": "La aprobación emocional de la mayoría en redes sociales.", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "A Kant le importa el principio interno que motiva la acción, no el premio ni el resultado externo.",
+      "explicacion": {
+        "texto": "Para **Kant**, lo único bueno sin restricción es una **buena voluntad**: un acto es moralmente valioso únicamente cuando se realiza **por deber** y no por interés, miedo al castigo o búsqueda de conveniencia."
+      }
+    },
+    {
+      "id": "soci-filosofia-etica-filosofica-008",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Representantes del Utilitarismo",
+      "seccionTeoriaId": "utilitarismo-bentham-y-stuart-mill",
+      "enunciado": {
+        "texto": "¿Quiénes son los dos filósofos británicos más representativos del **Utilitarismo** clásico?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Sócrates y Platón", "esFormula": false },
+        { "id": "b", "texto": "Immanuel Kant y Georg Hegel", "esFormula": false },
+        { "id": "c", "texto": "Jeremy Bentham y John Stuart Mill", "esFormula": false },
+        { "id": "d", "texto": "Epicuro y Séneca", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "Uno propuso el cálculo de felicidad y su discípulo distinguió entre calidad y cantidad de placeres.",
+      "explicacion": {
+        "texto": "**Jeremy Bentham** fundó el utilitarismo clásico con su principio de utilidad y **John Stuart Mill** lo perfeccionó incorporando la diferencia cualitativa entre placeres."
+      }
+    },
+    {
+      "id": "soci-filosofia-etica-filosofica-009",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Virtud como Hábito",
+      "seccionTeoriaId": "aristoteles-eudemonismo-felicidad",
+      "enunciado": {
+        "texto": "¿Cómo sostiene Aristóteles en su 'Ética a Nicómaco' que una persona se vuelve verdaderamente **virtuosa**?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Nacemos virtuosos por pura genética y nadie puede cambiar su carácter.", "esFormula": false },
+        { "id": "b", "texto": "Basta con memorizar definiciones teóricas sobre el bien sin practicarlas.", "esFormula": false },
+        { "id": "c", "texto": "Mediante la repetición constante de actos buenos hasta formar un hábito firme del carácter.", "esFormula": false },
+        { "id": "d", "texto": "Aislándose completamente de la sociedad y evitando toda decisión.", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "Recuerda la idea aristotélica: 'una sola golondrina no hace verano'; somos lo que hacemos repetidamente.",
+      "explicacion": {
+        "texto": "Para Aristóteles, las virtudes éticas no son innatas ni puramente teóricas: se adquieren mediante la **práctica constante y el hábito** (nos hacemos justos practicando actos justos)."
+      }
+    },
+    {
+      "id": "soci-filosofia-etica-filosofica-010",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Prudencia y Placeres en Epicuro",
+      "seccionTeoriaId": "epicuro-hedonismo-placer",
+      "enunciado": {
+        "texto": "¿Por qué **Epicuro** recomendaba elegir placeres moderados, la amistad y la reflexión intelectual en lugar de los excesos constantes?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Porque consideraba que todo placer corporal es un pecado prohibido.", "esFormula": false },
+        { "id": "b", "texto": "Porque el desenfreno genera dolores, ansiedad o consecuencias negativas mayores que el goce pasajero.", "esFormula": false },
+        { "id": "c", "texto": "Porque negaba la existencia de los sentidos humanos.", "esFormula": false },
+        { "id": "d", "texto": "Porque proponía enriquecerse primero para comprar placeres lujosos.", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "Epicuro aplicaba un 'cálculo prudente del placer': un exceso hoy puede producir malestar mañana.",
+      "explicacion": {
+        "texto": "Epicuro defendía un **hedonismo racional**: renunciamos a ciertos excesos inmediatos cuando acarrean dolor posterior (resaca, enfermedad, angustia) y cultivamos placeres duraderos como la **amistad**, la sencillez y el conocimiento."
+      }
+    },
+    {
+      "id": "soci-filosofia-etica-filosofica-011",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Universalización de la Máxima",
+      "seccionTeoriaId": "immanuel-kant-formalismo-el-deber",
+      "enunciado": {
+        "texto": "Según la primera formulación del Imperativo Categórico de Kant, ¿por qué hacer una **promesa falsa** para salir de un apuro es moralmente inaceptable?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Porque si todos mintieran al prometer como ley universal, la confianza desaparecería y la propia práctica de prometer se volvería contradictoria.", "esFormula": false },
+        { "id": "b", "texto": "Porque es difícil recordar las mentiras a largo plazo.", "esFormula": false },
+        { "id": "c", "texto": "Porque solo estaría mal si te descubren y recibes un castigo.", "esFormula": false },
+        { "id": "d", "texto": "Porque el utilitarismo prohíbe hacer promesas en cualquier caso.", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Aplica la prueba de universalización: ¿qué pasaría si tu regla personal se convirtiera en ley para toda la humanidad?",
+      "explicacion": {
+        "texto": "Si 'mentir cuando conviene' se universalizara como ley para todos, nadie creería jamás en una promesa y la institución misma de prometer se autodestruiría. Por ello, para Kant esa máxima **no es universalizable** y resulta inmoral sin excepciones."
+      }
+    },
+    {
+      "id": "soci-filosofia-etica-filosofica-012",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Bentham vs John Stuart Mill",
+      "seccionTeoriaId": "utilitarismo-bentham-y-stuart-mill",
+      "enunciado": {
+        "texto": "¿Qué aporte clave introdujo **John Stuart Mill** al utilitarismo de Jeremy Bentham respecto a los placeres?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Eliminó la idea de bienestar colectivo para enfocarse únicamente en el egoísmo individual.", "esFormula": false },
+        { "id": "b", "texto": "Afirmó que todos los placeres tienen exactamente la misma calidad y solo importa su duración.", "esFormula": false },
+        { "id": "c", "texto": "Sustituyó el principio de utilidad por el Imperativo Categórico de Kant.", "esFormula": false },
+        { "id": "d", "texto": "Distinguir la calidad de los placeres, sosteniendo que los placeres intelectuales y morales son superiores a los meramente corporales.", "esFormula": false }
+      ],
+      "correcta": "d",
+      "pista": "Recuerda la frase célebre de Mill: 'Es mejor ser un Sócrates insatisfecho que un cerdo satisfecho'.",
+      "explicacion": {
+        "texto": "Mientras **Bentham** medía el placer de manera **cuantitativa** (intensidad, duración), **John Stuart Mill** introdujo un criterio **cualitativo**: los placeres superiores (intelecto, arte, solidaridad) valen más que los meramente sensoriales."
+      }
+    },
+    {
+      "id": "soci-filosofia-etica-filosofica-013",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Prudencia (Phrónesis) y Ética Teleológica",
+      "seccionTeoriaId": "aristoteles-eudemonismo-felicidad",
+      "enunciado": {
+        "texto": "Para Aristóteles, el justo medio no es una fórmula matemática rígida igual para todos, sino relativo a cada persona y situación. ¿Qué virtud intelectual permite discernir el justo medio en cada caso concreto?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "La prudencia o sabiduría práctica (phrónesis)", "esFormula": false },
+        { "id": "b", "texto": "La indiferencia estoica (apatía)", "esFormula": false },
+        { "id": "c", "texto": "El cálculo utilitarista de Bentham", "esFormula": false },
+        { "id": "d", "texto": "La obediencia heterónoma a la costumbre", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Es la virtud racional que guía la deliberación práctica para saber qué conviene hacer aquí y ahora.",
+      "explicacion": {
+        "texto": "La **prudencia (phrónesis)** es la virtud intelectual clave de Aristóteles: permite deliberar racionalmente sobre las circunstancias particulares para encontrar el justo medio adecuado en cada situación."
+      }
+    },
+    {
+      "id": "soci-filosofia-etica-filosofica-014",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Dignidad Humana e Imperativo Categórico",
+      "seccionTeoriaId": "immanuel-kant-formalismo-el-deber",
+      "enunciado": {
+        "texto": "La segunda formulación del Imperativo Categórico de Kant ordena tratar a la humanidad —en tu persona y en cualquier otra— siempre como un **fin en sí mismo** y nunca únicamente como un **medio**. ¿Qué conducta viola directamente este principio?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Contratar a un profesional pagándole un salario justo y respetando su consentimiento.", "esFormula": false },
+        { "id": "b", "texto": "Engañar y explotar a un trabajador para enriquecerse usándolo como simple herramienta desechable.", "esFormula": false },
+        { "id": "c", "texto": "Colaborar voluntariamente con compañeros en un proyecto comunitario.", "esFormula": false },
+        { "id": "d", "texto": "Cumplir una promesa aunque resulte incómoda para quien la hizo.", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "Busca el caso en el que una persona es manipulada y reducida a un objeto instrumental sin respeto a su dignidad.",
+      "explicacion": {
+        "texto": "Para **Kant**, las cosas tienen precio y pueden usarse como medios, pero las personas tienen **dignidad** y son fines en sí mismas. Engañar o explotar a alguien lo instrumentaliza y viola su autonomía racional."
+      }
+    },
+    {
+      "id": "soci-filosofia-etica-filosofica-015",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Deontología vs Consecuencialismo",
+      "seccionTeoriaId": "utilitarismo-bentham-y-stuart-mill",
+      "enunciado": {
+        "texto": "¿Cuál es la principal diferencia estructural entre la ética **deontológica** de Kant y la ética **consecuencialista** del utilitarismo?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Kant basa la moral en el placer físico y el utilitarismo en la virtud aristotélica.", "esFormula": false },
+        { "id": "b", "texto": "Ambas posturas afirman que el fin siempre justifica los medios si la mayoría queda satisfecha.", "esFormula": false },
+        { "id": "c", "texto": "El utilitarismo rechaza evaluar los resultados de una acción y solo analiza la intención.", "esFormula": false },
+        { "id": "d", "texto": "Kant juzga la moralidad por el deber y el respeto absoluto a la dignidad humana, mientras que el utilitarismo la juzga por las consecuencias de bienestar colectivo, con el riesgo de sacrificar derechos individuales.", "esFormula": false }
+      ],
+      "correcta": "d",
+      "pista": "Compara 'actuar por deber sin usar a nadie como medio' frente a 'maximizar resultados colectivos'.",
+      "explicacion": {
+        "texto": "La ética **kantiana** es **deontológica** (el deber y la dignidad de cada individuo son inviolables), mientras que el **utilitarismo** es **consecuencialista** (prioriza el resultado neto de bienestar colectivo, lo que suele criticarse porque podría justificar sacrificar a una minoría por la mayoría)."
+      }
+    }
+  ]
+}

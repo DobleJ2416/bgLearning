@@ -1,0 +1,638 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "mate-aritmetica-radicacion",
+  "preguntas": [
+    {
+      "id": "mate-aritmetica-radicacion-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Concepto",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál es el resultado de la raíz cuadrada?",
+        "formula": "\\sqrt{81}",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "9",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "8",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "18",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "9.5",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Buscamos un número que multiplicado por sí mismo de $81$:",
+        "formula": "9 \\times 9 = 81 \\implies \\sqrt{81} = \\mathbf{9}"
+      }
+    },
+    {
+      "id": "mate-aritmetica-radicacion-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Raíz Cúbica",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Calcula la raíz cúbica:",
+        "formula": "\\sqrt[3]{27}",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "3",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "9",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "27",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "6",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Buscamos un número que multiplicado **3 veces** por sí mismo de $27$:",
+        "formula": "3 \\times 3 \\times 3 = 27 \\implies \\sqrt[3]{27} = \\mathbf{3}"
+      }
+    },
+    {
+      "id": "mate-aritmetica-radicacion-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Raíces no Exactas (Estimación)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "La raíz cuadrada de **50** ($\\sqrt{50}$) está entre qué enteros:",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "7 \\text{ y } 8",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "6 \\text{ y } 7",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "5 \\text{ y } 6",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "49 \\text{ y } 51",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Buscamos las raíces exactas vecinas:\nComo $50$ está en medio, su raíz es $7.something$.",
+        "formula": "\\sqrt{49} = 7 \\quad \\text{y} \\quad \\sqrt{64} = 8"
+      }
+    },
+    {
+      "id": "mate-aritmetica-radicacion-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Simplificación (Extracción)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Simplifica extrayendo factores:",
+        "formula": "\\sqrt{12}",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "2\\sqrt{3}",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "3\\sqrt{2}",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "4\\sqrt{3}",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "6",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Descomponemos el $12$ en un número con raíz exacta ($4$) y otro que no ($3$):",
+        "formula": "\\sqrt{4 \\cdot 3} = \\sqrt{4} \\cdot \\sqrt{3} = \\mathbf{2\\sqrt{3}}"
+      }
+    },
+    {
+      "id": "mate-aritmetica-radicacion-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Suma de Radicales Semejantes",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve la suma:",
+        "formula": "\\sqrt{8} + \\sqrt{18}",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "5\\sqrt{2}",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "\\sqrt{26}",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "7\\sqrt{2}",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "2\\sqrt{13}",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Primero simplificamos cada una:",
+        "formula": "\\begin{aligned} \\sqrt{8} &= \\sqrt{4 \\cdot 2} = 2\\sqrt{2} \\\\ \\sqrt{18} &= \\sqrt{9 \\cdot 2} = 3\\sqrt{2} \\\\ \\text{Suma:} &\\quad 2\\sqrt{2} + 3\\sqrt{2} = \\mathbf{5\\sqrt{2}} \\end{aligned}"
+      }
+    },
+    {
+      "id": "mate-aritmetica-radicacion-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Propiedad de Multiplicación",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Calcula:",
+        "formula": "\\sqrt{2} \\times \\sqrt{8}",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "4",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "16",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "\\sqrt{10}",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "8",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Podemos juntarlos en una sola raíz:",
+        "formula": "\\sqrt{2 \\cdot 8} = \\sqrt{16} = \\mathbf{4}"
+      }
+    },
+    {
+      "id": "mate-aritmetica-radicacion-007",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Raíz de Fracción",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve:",
+        "formula": "\\sqrt{\\frac{100}{4}}",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "5",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "25",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "10",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "50",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Opción A: Sacar raíz arriba y abajo.",
+        "formula": "\\frac{\\sqrt{100}}{\\sqrt{4}} = \\frac{10}{2} = \\mathbf{5}"
+      }
+    },
+    {
+      "id": "mate-aritmetica-radicacion-008",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Exponente Fraccionario",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cómo se escribe $\\sqrt{x}$ como potencia?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "x^{1/2}",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "x^2",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "x^{1/3}",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "2x",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Una raíz cuadrada equivale a elevar a la un medio:",
+        "formula": "\\sqrt[n]{x} = x^{\\frac{1}{n}} \\implies \\sqrt{x} = \\mathbf{x^{1/2}}"
+      }
+    },
+    {
+      "id": "mate-aritmetica-radicacion-009",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Raíz de Raíz",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuánto es la raíz de la raíz?",
+        "formula": "\\sqrt{\\sqrt{16}}",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "2",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "4",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "8",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "1",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Vamos de adentro hacia afuera:\n1. Raíz interior: $\\sqrt{16} = 4$\n2. Raíz exterior: $\\sqrt{4} = \\mathbf{2}$"
+      }
+    },
+    {
+      "id": "mate-aritmetica-radicacion-010",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Jerarquía con Raíz",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Respeta el orden de operaciones:",
+        "formula": "2 + 3\\sqrt{9}",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "11",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "15",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "9",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "5\\sqrt{9}",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Orden PEMDAS:\n1. Raíz: $\\sqrt{9}=3$\n2. Multiplicación: $3 \\times 3 = 9$\n3. Suma: $2 + 9 = \\mathbf{11}$"
+      }
+    },
+    {
+      "id": "mate-aritmetica-radicacion-r-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Radicación",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál es otra forma de escribir la raíz cúbica de x cuadrada (∛x²)?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "x^(3/2)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "x^(2/3)",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "x^(-2/3)",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "x^6",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "El exponente de adentro (2) va arriba, el índice de la raíz (3) va abajo. Queda 2/3."
+      }
+    },
+    {
+      "id": "mate-aritmetica-radicacion-r-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Radicación",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Simplifica la raíz cuadrada de 50 (√50):",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "25√2",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "10√5",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "5√2",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "2√5",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "50 es 25x2. La raíz de 25 es 5. El 2 se queda adentro. Resultado 5√2."
+      }
+    },
+    {
+      "id": "mate-aritmetica-radicacion-r-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Racionalización",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Racionaliza la expresión (quita la raíz de abajo): 6 / √3",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "3√3",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "2√3",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "6√3",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "√3 / 2",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "Multiplicamos por √3/√3. Arriba queda 6√3. Abajo √3*√3=3. Dividimos 6/3 = 2. Resultado final 2√3."
+      }
+    }
+  ]
+}

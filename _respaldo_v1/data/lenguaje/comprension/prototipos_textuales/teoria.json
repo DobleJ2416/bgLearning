@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "materia": "Lenguaje",
+    "bloque": "Comprensión",
+    "tema": "Prototipos Textuales (Narración, Descripción, Argumentación, Diálogo)"
+  },
+  "contenido": [
+    {
+      "titulo": "1. Los 4 Grandes Prototipos",
+      "texto": "Cada texto tiene una intención principal. Identifícala buscando la 'palabra clave' de su función.",
+      "formula": "<div class='example-card is-theory'><div style='display:grid; grid-template-columns: 1fr 1fr; gap:10px;'><div style='background:rgba(46, 204, 113, 0.1); border-left:4px solid #2ECC71; padding:8px; border-radius:4px;'><div style='font-weight:bold; color:#2ECC71;'>🎬 Narración</div><div style='font-size:0.85em;'><b>Intención:</b> Contar una historia.<br><b>Clave:</b> Verbos de acción.<br><i>(Pasó, corrió, dijo).</i></div></div><div style='background:rgba(155, 89, 182, 0.1); border-left:4px solid #9B59B6; padding:8px; border-radius:4px;'><div style='font-weight:bold; color:#9B59B6;'>🎨 Descripción</div><div style='font-size:0.85em;'><b>Intención:</b> Pintar con palabras.<br><b>Clave:</b> Adjetivos.<br><i>(Alto, rojo, hermoso).</i></div></div><div style='background:rgba(52, 152, 219, 0.1); border-left:4px solid #3498DB; padding:8px; border-radius:4px;'><div style='font-weight:bold; color:#3498DB;'>📰 Exposición</div><div style='font-size:0.85em;'><b>Intención:</b> Informar hechos.<br><b>Clave:</b> Datos objetivos.<br><i>(Es, mide, pesa).</i></div></div><div style='background:rgba(231, 76, 60, 0.1); border-left:4px solid #E74C3C; padding:8px; border-radius:4px;'><div style='font-weight:bold; color:#E74C3C;'>🗣️ Argumentación</div><div style='font-size:0.85em;'><b>Intención:</b> Convencer.<br><b>Clave:</b> Opiniones/Tesis.<br><i>(Creo, pienso, deberíamos).</i></div></div></div></div>"
+    },
+    {
+      "titulo": "2. Narración vs. Descripción",
+      "texto": "A menudo aparecen juntos en las novelas, pero son opuestos en el tiempo.",
+      "formula": "<div class='example-card is-theory'><div style='display:flex; gap:10px;'><div style='flex:1; border:1px solid #2ECC71; border-radius:8px; padding:10px; text-align:center;'><div style='font-size:1.5em;'>▶️</div><div style='color:#2ECC71; font-weight:bold; margin-bottom:5px;'>Narración</div><div style='font-size:0.9em;'>El tiempo <b>AVANZA</b>. Suceden cosas.<br><br><i>\"Juan <b>se levantó</b>, <b>abrió</b> la puerta y <b>salió</b>.\"</i></div></div><div style='flex:1; border:1px solid #9B59B6; border-radius:8px; padding:10px; text-align:center;'><div style='font-size:1.5em;'>⏸️</div><div style='color:#9B59B6; font-weight:bold; margin-bottom:5px;'>Descripción</div><div style='font-size:0.9em;'>El tiempo se <b>DETIENE</b>. Es una foto.<br><br><i>\"La casa <b>era</b> grande, vieja y <b>oscura</b>.\"</i></div></div></div></div>"
+    },
+    {
+      "titulo": "3. Exposición vs. Argumentación",
+      "texto": "La confusión número uno en los exámenes. ¿Te informa o te vende una idea?",
+      "formula": "<div class='example-card is-theory'><table style='width:100%; border-collapse:collapse; font-size:0.9em;'><tr style='background:#34495E; color:white;'><th style='padding:8px; width:50%; border:1px solid #555;'>Exposición (Objetivo)</th><th style='padding:8px; border:1px solid #555;'>Argumentación (Subjetivo)</th></tr><tr><td style='padding:10px; border:1px solid #ddd; background:rgba(52, 152, 219, 0.05);'><div style='color:#3498DB; font-weight:bold; margin-bottom:4px;'>\"El cigarro contiene tabaco.\"</div>Presenta un hecho verificable. No juzga si es bueno o malo. Solo dice lo que <b>ES</b>.</td><td style='padding:10px; border:1px solid #ddd; background:rgba(231, 76, 60, 0.05);'><div style='color:#E74C3C; font-weight:bold; margin-bottom:4px;'>\"Fumar es una pésima decisión.\"</div>Presenta una <b>opinión</b> o juicio de valor. Intenta persuadirte para que no fumes.</td></tr><tr><td style='text-align:center; padding:5px; font-weight:bold; color:#3498DB;'>SABER</td><td style='text-align:center; padding:5px; font-weight:bold; color:#E74C3C;'>CONVENCER</td></tr></table></div>"
+    },
+    {
+      "titulo": "4. El Quinto Elemento: El Diálogo",
+      "texto": "Es el intercambio directo de palabras entre personajes. Es fundamental en el teatro y la narrativa.",
+      "formula": "<div class='example-card is-theory'><div style='border:1px solid #F39C12; border-radius:8px; overflow:hidden;'><div style='background:rgba(243, 156, 18, 0.1); padding:10px; display:flex; align-items:center; gap:10px;'><div style='font-size:1.5em;'>💬</div><div><div style='color:#F39C12; font-weight:bold;'>Características Visuales</div><div style='font-size:0.9em;'>El truco para identificarlo rápido es buscar los signos gráficos:</div></div></div><div style='padding:10px; font-size:0.9em;'><ul style='margin:0; padding-left:20px;'><li><b>Guiones largos (—):</b> Indican cambio de hablante.<br><i>—Hola, ¿cómo estás?</i></li><li><b>Comillas (\"\"):</b> Para citas textuales o pensamientos.<br><i>\"No puedo creerlo\", pensó ella.</i></li><li><b>Nombre del personaje:</b> (En teatro).<br><i>ROMEO: ¡Silencio! ¿Qué luz es aquella?</i></li></ul></div></div></div>"
+    },
+    {
+      "titulo": "5. Textos Híbridos (La Mezcla Real)",
+      "texto": "En la literatura, los prototipos se mezclan. Mira este ejemplo de 'disección' textual:",
+      "formula": "<div class='example-card is-theory'><div style='background:#2C3E50; padding:15px; border-radius:8px; font-family:serif; font-size:1.1em; line-height:1.6; color:#ECF0F1;'>\"El hombre <span style='border-bottom:3px solid #9B59B6; color:#D2B4DE;'>alto y siniestro</span> <span style='border-bottom:3px solid #2ECC71; color:#ABEBC6;'>entró</span> en la sala y <span style='border-bottom:3px solid #2ECC71; color:#ABEBC6;'>gritó</span>: <span style='border-bottom:3px solid #F39C12; color:#F9E79F;'>—¡Nadie se mueva!</span>\"</div><div style='display:flex; gap:10px; margin-top:10px; flex-wrap:wrap; justify-content:center; font-size:0.85em;'><span style='background:rgba(155, 89, 182, 0.2); color:#D2B4DE; padding:4px 8px; border-radius:4px; border:1px solid #9B59B6;'>🎨 Descripción</span><span style='background:rgba(46, 204, 113, 0.2); color:#ABEBC6; padding:4px 8px; border-radius:4px; border:1px solid #2ECC71;'>🎬 Narración</span><span style='background:rgba(243, 156, 18, 0.2); color:#F9E79F; padding:4px 8px; border-radius:4px; border:1px solid #F39C12;'>💬 Diálogo</span></div></div>"
+    }
+  ]
+}

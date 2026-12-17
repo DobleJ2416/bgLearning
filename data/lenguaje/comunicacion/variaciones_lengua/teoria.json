@@ -1,0 +1,188 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "leng-comunicacion-variaciones-lengua",
+    "materia": "Lenguaje y Comunicación",
+    "bloque": "Comunicación",
+    "tema": "Variaciones de la Lengua",
+    "niveles": [
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": []
+  },
+  "secciones": [
+    {
+      "id": "la-lengua-no-es-estatica",
+      "titulo": "La Lengua no es estática",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "El idioma cambia dependiendo de factores externos. Estas transformaciones se clasifican en tres grandes tipos:"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [],
+          "filas": [
+            [
+              "🌍 **Geográficas** Cambian según el lugar o región.",
+              "Dialectos 🚗 Coche vs Carro"
+            ],
+            [
+              "👥 **Sociales** Cambian según el grupo social.",
+              "Jergas 🩺 Cefalea"
+            ],
+            [
+              "👤 **Individuales** Estilo personal o situación.",
+              "Idiolecto 🗣️ Muletillas"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialecto-regionalismo",
+      "titulo": "Dialecto (Regionalismo)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Es la variación geográfica. No es un idioma distinto, es el mismo idioma con 'sabor' local."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Concepto",
+            "🇲🇽 MX",
+            "🇪🇸 ES",
+            "🇦🇷 AR"
+          ],
+          "filas": [
+            [
+              "Niño",
+              "Chamaco",
+              "Chaval",
+              "Pibe"
+            ],
+            [
+              "Transporte",
+              "Camión",
+              "Autobús",
+              "Colectivo"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jerga-argot-profesional",
+      "titulo": "Jerga (Argot Profesional)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Lenguaje técnico y exclusivo utilizado por miembros de una misma profesión u oficio."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "🩺 Médicos",
+              "descripcion": "PatologíaHemodiálisisCefalea",
+              "tono": "definicion"
+            },
+            {
+              "titulo": "⚖️ Abogados",
+              "descripcion": "LitigioDoloFallo",
+              "tono": "definicion"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "calo",
+      "titulo": "Caló",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Lenguaje popular usado por grupos sociales cerrados (barrios, pandillas, tribus urbanas). A menudo busca identidad."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "truco",
+          "titulo": "🗣️ Caló Mexicano",
+          "texto": "Chale (Mal)La tira (Policía)Chela (Cerveza)"
+        }
+      ]
+    },
+    {
+      "id": "idiolecto-y-norma",
+      "titulo": "Idiolecto y Norma",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "El nivel individual y el nivel ideal."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Idiolecto",
+              "descripcion": "Es la forma **única y personal** de hablar de un individuo. Tu vocabulario, tus muletillas y tu tono.",
+              "tono": "exito"
+            },
+            {
+              "titulo": "Norma Culta",
+              "descripcion": "Es el conjunto de reglas aceptadas socialmente como **'correctas'** (RAE). Se usa en situaciones formales.",
+              "tono": "principal"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,206 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "cien-quimica-equilibrio",
+    "materia": "Ciencias Experimentales",
+    "bloque": "Química",
+    "tema": "Velocidad de Reacción y Le Châtelier",
+    "niveles": [
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": []
+  },
+  "secciones": [
+    {
+      "id": "teoria-de-colisiones",
+      "titulo": "Teoría de Colisiones",
+      "niveles": [
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Las reacciones no son magia, son choques. Para que ocurra una reacción, las partículas deben chocar con suficiente energía."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Choque Eficaz",
+              "descripcion": "Rompe enlaces y forma nuevos.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Choque Ineficaz",
+              "descripcion": "Rebotan sin cambios.",
+              "tono": "principal"
+            }
+          ],
+          "titulo": "Energía de Activación ($E_a$)"
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "Es la energía mínima necesaria para iniciar la reacción (como el empujón para bajar una colina)."
+        }
+      ]
+    },
+    {
+      "id": "factores-que-afectan-la-velocidad",
+      "titulo": "Factores que afectan la Velocidad",
+      "niveles": [
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "¿Cómo hacemos que una reacción sea más rápida?"
+        },
+        {
+          "tipo": "pasos",
+          "lista": [
+            {
+              "titulo": "Temperatura",
+              "tono": "principal",
+              "detalle": "Más calor = Partículas más rápidas = Choques más violentos."
+            },
+            {
+              "titulo": "Concentración",
+              "tono": "principal",
+              "detalle": "Más partículas = Más probabilidad de chocar."
+            },
+            {
+              "titulo": "Superficie de Contacto",
+              "tono": "principal",
+              "detalle": "Moler un sólido (hacerlo polvo) expone más área para reaccionar."
+            },
+            {
+              "titulo": "Catalizador",
+              "tono": "principal",
+              "detalle": "Baja la Energía de Activación (el atajo)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "equilibrio-quimico-rightleftharpoons",
+      "titulo": "Equilibrio Químico ($\\rightleftharpoons$)",
+      "niveles": [
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Muchas reacciones son reversibles. Los reactivos se vuelven productos, y los productos vuelven a ser reactivos."
+        },
+        {
+          "tipo": "formula",
+          "latex": "A + B \\rightleftharpoons C + D",
+          "tono": "principal"
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "Llega un punto donde la velocidad de ida es igual a la de vuelta.\nParece que 'no pasa nada', pero en realidad las partículas siguen reaccionando en ambas direcciones a la misma velocidad. Es un **Equilibrio Dinámico**."
+        }
+      ]
+    },
+    {
+      "id": "principio-de-le-chatelier",
+      "titulo": "Principio de Le Châtelier",
+      "niveles": [
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La regla de oro: 'Si aplicas estrés a un sistema en equilibrio, el sistema se ajustará para aliviar ese estrés'."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Si agregas reactivo",
+              "descripcion": "• El sistema lo consume (se mueve a la derecha).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Si aumentas presión (gases)",
+              "descripcion": "• El sistema se va hacia donde haya MENOS moles de gas (para ocupar menos espacio).",
+              "tono": "definicion"
+            },
+            {
+              "titulo": "Si calientas",
+              "descripcion": "• El sistema intenta enfriarse absorbiendo ese calor.",
+              "tono": "principal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "constante-de-equilibrio-k-eq",
+      "titulo": "Constante de Equilibrio ($K_{eq}$)",
+      "niveles": [
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Un número que nos dice si la reacción prefiere estar como productos o como reactivos."
+        },
+        {
+          "tipo": "formula",
+          "latex": "K_{eq} = \\frac{[Productos]}{[Reactivos]}",
+          "tono": "principal"
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Si $K_{eq} > 1$",
+              "descripcion": "Ganan los **Productos** (Derecha).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Si $K_{eq} < 1$",
+              "descripcion": "Ganan los **Reactivos** (Izquierda).",
+              "tono": "principal"
+            }
+          ]
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "Nota: Solo cuentan gases ($g$) y acuosos ($ac$). Sólidos y líquidos puros se ignoran."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,249 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "cien-fisica-magnetismo",
+  "preguntas": [
+    {
+      "id": "cien-fisica-magnetismo-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Interacción de Polos",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si acercas el polo Norte de un imán al polo Norte de otro imán, ¿qué sucede?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Se atraen con fuerza",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Se repelen (se empujan)",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "No pasa nada",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Se cancelan sus campos",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Ley de los Polos:**\nAl igual que las cargas eléctricas:",
+        "pasos": [
+          "Polos Iguales ($N-N$ o $S-S$) **se Repelen**.",
+          "Polos Opuestos ($N-S$) **se Atraen**."
+        ]
+      }
+    },
+    {
+      "id": "cien-fisica-magnetismo-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Naturaleza de los Imanes",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si partes un imán de barra por la mitad, ¿qué obtienes?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Un polo Norte separado y un polo Sur separado",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Dos imanes nuevos, cada uno con su Norte y Sur",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Dos piedras sin magnetismo",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Un imán solo Norte y otro neutro",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Inexistencia de Monopolos:**\nEs imposible aislar un polo. Los imanes están hechos de 'dominios' diminutos.\nSi rompes el imán, simplemente creas dos imanes más pequeños, pero **ambos** tendrán sus polos N y S completos."
+      }
+    },
+    {
+      "id": "cien-fisica-magnetismo-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Líneas de Campo",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "En un diagrama de campo magnético, las flechas siempre...",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Salen del Sur y entran al Norte",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Salen del Norte y entran al Sur",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Giran en círculos sin entrar ni salir",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Van paralelas al imán",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Regla Visual:**\nLas líneas de campo buscan el camino 'de salida a llegada':\n(Por eso, si pones una brújula cerca, su norte apuntará hacia donde van las flechas).",
+        "pasos": [
+          "**SALEN** del Polo Norte.",
+          "**ENTRAN** al Polo Sur."
+        ]
+      }
+    },
+    {
+      "id": "cien-fisica-magnetismo-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Magnetismo Terrestre",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "La aguja Norte de una brújula apunta hacia el Norte Geográfico de la Tierra (Canadá/Ártico). Esto significa que físicamente en el Ártico hay...",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Un Polo Norte Magnético",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Un Polo Sur Magnético",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Una montaña de hierro",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "No hay campo magnético ahí",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**La Gran Paradoja:**\nEl polo Norte de la brújula busca un polo OPUESTO para atraerse.\nSi la brújula apunta al Ártico, es porque la Tierra tiene ahí su **Sur Magnético** (aunque le llamemos Norte Geográfico por convención de mapas)."
+      }
+    },
+    {
+      "id": "cien-fisica-magnetismo-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Materiales Magnéticos",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál de los siguientes materiales NO sería atraído por un imán potente?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Un clavo de Hierro",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Una moneda de Níquel",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Un trozo de Madera",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Una lámina de Cobalto",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Ferromagnetismo:**\nSolo ciertos materiales tienen la estructura atómica para responder a un imán (Hierro, Níquel, Cobalto).\nLa madera, el plástico o el vidrio son 'transparentes' al campo magnético o reaccionan tan débilmente que no se nota."
+      }
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+[
+  {
+    "id": "fis-ene-01",
+    "nivel": "básico",
+    "tema": "Concepto de Trabajo",
+    "pregunta": "Un hombre empuja una pared con una fuerza de $500 \\text{ N}$ durante 1 hora, pero la pared no se mueve. ¿Cuánto trabajo realizó?",
+    "opciones": [
+      "500 Joules",
+      "0 Joules",
+      "Depende del cansancio",
+      "180000 Joules"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><div style='text-align:center; margin-bottom:8px;'><b>Fórmula:</b> $$ W = F \\cdot d $$</div><div style='background:rgba(231, 76, 60, 0.1); padding:5px; border-radius:4px; border-left:3px solid #E74C3C;'><b style='color:#E74C3C;'>¡Trampa Física!</b><br>Aunque el hombre se canse, si el objeto <b>NO se mueve</b> ($d=0$), el trabajo físico es matemáticamente <b>CERO</b>.</div></div>"
+  },
+  {
+    "id": "fis-ene-02",
+    "nivel": "básico",
+    "tema": "Cálculo de Trabajo",
+    "pregunta": "Arrastras una caja aplicando una fuerza de $20 \\text{ N}$ a lo largo de $5 \\text{ m}$ en la misma dirección del movimiento. ¿Cuánto trabajo hiciste?",
+    "opciones": [
+      "4 Joules",
+      "100 Joules",
+      "25 Joules",
+      "0 Joules"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-practice'><b>Sustitución directa:</b><br>Como la fuerza y el movimiento van igual ($\\cos 0^{\\circ} = 1$):<br>$$ W = 20 \\text{ N} \\cdot 5 \\text{ m} $$<br><div style='border-top:1px solid rgba(150,150,150,0.3); padding-top:5px; margin-top:5px;'> Resultado: <b style='color:#2ECC71; font-size:1.1em;'>100 J</b></div></div>"
+  },
+  {
+    "id": "fis-ene-03",
+    "nivel": "intermedio",
+    "tema": "Energía Cinética",
+    "pregunta": "Un auto de $1000 \\text{ kg}$ viaja a $20 \\text{ m/s}$. ¿Cuál es su energía cinética?",
+    "opciones": [
+      "20,000 J",
+      "200,000 J",
+      "400,000 J",
+      "10,000 J"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-practice'><div style='text-align:center; margin-bottom:8px;'>$$ E_c = \\frac{1}{2} m v^2 $$</div>No olvides elevar la velocidad al cuadrado primero:<br>$$ E_c = 0.5 \\cdot 1000 \\cdot (20)^2 $$<br>$$ E_c = 500 \\cdot 400 $$<br><div style='border-top:1px solid rgba(150,150,150,0.3); padding-top:5px; margin-top:5px;'> Resultado: <b style='color:#2ECC71; font-size:1.1em;'>200,000 J</b></div></div>"
+  },
+  {
+    "id": "fis-ene-04",
+    "nivel": "intermedio",
+    "tema": "Energía Potencial",
+    "pregunta": "Levantas una pesa de $10 \\text{ kg}$ a una altura de $2 \\text{ m}$. ¿Cuánta energía potencial ganó? ($g=9.8 \\text{ m/s}^2$)",
+    "opciones": [
+      "19.6 J",
+      "196 J",
+      "20 J",
+      "98 J"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-practice'><div style='text-align:center; margin-bottom:8px;'>$$ E_p = m \\cdot g \\cdot h $$</div>Multiplicamos masa, gravedad y altura:<br>$$ E_p = 10 \\cdot 9.8 \\cdot 2 $$<br>$$ E_p = 98 \\cdot 2 $$<br><div style='border-top:1px solid rgba(150,150,150,0.3); padding-top:5px; margin-top:5px;'> Resultado: <b style='color:#2ECC71; font-size:1.1em;'>196 J</b></div></div>"
+  },
+  {
+    "id": "fis-ene-05",
+    "nivel": "avanzado",
+    "tema": "Conservación de Energía",
+    "pregunta": "Dejas caer una pelota desde un edificio. Mientras va cayendo, ¿qué pasa con sus energías?",
+    "opciones": [
+      "Gana Potencial y pierde Cinética",
+      "Pierde Potencial y gana Cinética",
+      "Ambas aumentan",
+      "La energía total disminuye"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><b style='color:#3498DB;'>Transformación:</b><br>Al caer, pierde altura (pierde <b style='color:#E74C3C;'>$E_p$</b>), pero gana velocidad (gana <b style='color:#2ECC71;'>$E_c$</b>).<br><br>La energía no desaparece, solo se cambia de 'altura' a 'velocidad'.</div>"
+  },
+  {
+    "id": "fis-ene-06",
+    "nivel": "avanzado",
+    "tema": "Cálculo de Potencia",
+    "pregunta": "Una grúa realiza un trabajo de $5000 \\text{ J}$ en $10 \\text{ segundos}$. ¿Cuál es su potencia?",
+    "opciones": [
+      "50,000 Watts",
+      "500 Watts",
+      "50 Watts",
+      "5 Watts"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-practice'><div style='text-align:center; margin-bottom:8px;'><b>Fórmula:</b> $$ P = \\frac{W}{t} $$</div>Dividimos el trabajo entre el tiempo:<br>$$ P = \\frac{5000}{10} $$<br><div style='border-top:1px solid rgba(150,150,150,0.3); padding-top:5px; margin-top:5px;'> Resultado: <b style='color:#2ECC71; font-size:1.1em;'>500 W</b></div></div>"
+  },
+  {
+    "id": "fis-ene-07",
+    "nivel": "avanzado",
+    "tema": "Potencia y Velocidad",
+    "pregunta": "Un motor aplica una fuerza constante de $300 \\text{ N}$ para mantener un auto moviéndose a $20 \\text{ m/s}$. ¿Qué potencia desarrolla?",
+    "opciones": [
+      "6000 W",
+      "15 W",
+      "60 W",
+      "1500 W"
+    ],
+    "correcta": 0,
+    "explicacion": "<div class='example-card is-practice'>Cuando tenemos fuerza y velocidad constante, usamos:<br><div style='text-align:center; margin:8px;'>$$ P = F \\cdot v $$</div>$$ P = 300 \\cdot 20 $$<br><div style='border-top:1px solid rgba(150,150,150,0.3); padding-top:5px; margin-top:5px;'> Resultado: <b style='color:#2ECC71; font-size:1.1em;'>6000 Watts</b></div></div>"
+  }
+]

@@ -1,0 +1,159 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "mate-geometria-tr-trigonometria",
+    "materia": "Matemáticas",
+    "bloque": "Geom. y Trigonometría",
+    "tema": "Trigonometría Básica (Visual)",
+    "niveles": [
+      "secundaria",
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": [
+      "seno",
+      "coseno",
+      "tangente",
+      "radianes"
+    ]
+  },
+  "secciones": [
+    {
+      "id": "soh-cah-toa",
+      "titulo": "SOH - CAH - TOA",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "El mantra sagrado de los triángulos rectángulos. Define las relaciones exactas entre los lados y un ángulo específico:"
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "SOH",
+              "descripcion": "$\\text{Sen} = \\frac{\\text{Opuesto}}{\\text{Hipotenusa}}$",
+              "tono": "principal"
+            },
+            {
+              "titulo": "CAH",
+              "descripcion": "$\\text{Cos} = \\frac{\\text{Adyacente}}{\\text{Hipotenusa}}$",
+              "tono": "exito"
+            },
+            {
+              "titulo": "TOA",
+              "descripcion": "$\\text{Tan} = \\frac{\\text{Opuesto}}{\\text{Adyacente}}$",
+              "tono": "alerta"
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "**SOH:** Seno es Opuesto sobre Hipotenusa.",
+        "**CAH:** Coseno es Adyacente sobre Hipotenusa.",
+        "**TOA:** Tangente es Opuesto sobre Adyacente."
+      ]
+    },
+    {
+      "id": "las-reciprocas-inversas",
+      "titulo": "Las Recíprocas (Inversas)",
+      "niveles": [
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Son las mismas fracciones pero 'volteadas' (patas arriba). El truco para emparejarlas en los exámenes es: **'La S va con la C'**."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Original",
+            "Inversa (Volteada)",
+            "Mnemotecnia"
+          ],
+          "filas": [
+            [
+              "**S**eno",
+              "**C**osecante (Csc)",
+              "La **S** va con la **C**"
+            ],
+            [
+              "**C**oseno",
+              "**S**ecante (Sec)",
+              "La **C** va con la **S**"
+            ],
+            [
+              "**T**angente",
+              "Co**t**angente (Cot)",
+              "Las de la T juntas"
+            ]
+          ]
+        }
+      ],
+      "puntosClave": [
+        "Si el Seno es 1/2, entonces su inversa (Cosecante) es 2/1 (que es igual a 2).",
+        "Observa que el Seno (S) se empareja con Cosecante (C), y Coseno (C) con Secante (S). ¡Nunca C con C!"
+      ]
+    },
+    {
+      "id": "radianes-vs-grados",
+      "titulo": "Radianes vs Grados",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "En física y cálculo se usan los radianes. La equivalencia base que debes tatuarte en la mente para hacer cualquier conversión es:"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "$180^\\circ = \\pi \\text{ rad}$\nLa Equivalencia de Oro"
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "A Radianes",
+              "descripcion": "Multiplica por",
+              "tono": "principal",
+              "ejemplo": "$\\frac{\\pi}{180^\\circ}$"
+            },
+            {
+              "titulo": "A Grados",
+              "descripcion": "Multiplica por",
+              "tono": "principal",
+              "ejemplo": "$\\frac{180^\\circ}{\\pi}$"
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "Para pasar de Grados a Radianes: Multiplica por $\\pi / 180$.",
+        "Para pasar de Radianes a Grados: Multiplica por $180 / \\pi$."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,232 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "mate-algebra-lenguaje",
+    "materia": "Matemáticas",
+    "bloque": "Álgebra",
+    "tema": "Lenguaje Algebraico",
+    "niveles": [
+      "secundaria",
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": {
+      "youtubeId": "VFBCKEWW7M4",
+      "duracionMin": 9,
+      "titulo": "Lenguaje Algebraico"
+    },
+    "tags": [
+      "variables",
+      "expresiones",
+      "traduccion"
+    ]
+  },
+  "secciones": [
+    {
+      "id": "por-que-usamos-letras",
+      "titulo": "¿Por qué usamos letras?",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "En aritmética, los números son fijos ($3+2=5$). En álgebra, queremos hablar de \"cualquier número\", así que usamos letras como cajas vacías."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "$x + 5 = \\text{?}$\nLa 'x' es una caja vacía"
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Aritmética",
+              "descripcion": "$3 + 2 = 5$",
+              "tono": "principal",
+              "ejemplo": "Valores Fijos"
+            },
+            {
+              "titulo": "Álgebra",
+              "descripcion": "$x + y = z$",
+              "tono": "principal",
+              "ejemplo": "Valores Variables"
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "Variable: Una letra ($x, y, a...$) que representa un valor desconocido o cambiante.",
+        "Constante: Un número que nunca cambia (5, -2, $\\pi$)."
+      ]
+    },
+    {
+      "id": "diccionario-espanol-matematico",
+      "titulo": "Diccionario Español - Matemático",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Para resolver problemas, primero tienes que saber traducir. Aquí están las frases más comunes:"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Español",
+            "Matemáticas"
+          ],
+          "filas": [
+            [
+              "Un número cualquiera",
+              {
+                "texto": "$x$",
+                "etiquetaTono": "info"
+              }
+            ],
+            [
+              "La suma de dos números",
+              {
+                "texto": "$x + y$",
+                "etiquetaTono": "info"
+              }
+            ],
+            [
+              "El doble de un número",
+              {
+                "texto": "$2x$",
+                "etiquetaTono": "exito"
+              }
+            ],
+            [
+              "El cuadrado de un número",
+              {
+                "texto": "$x^2$",
+                "etiquetaTono": "exito"
+              }
+            ],
+            [
+              "El siguiente de un número",
+              {
+                "texto": "$x + 1$",
+                "etiquetaTono": "info"
+              }
+            ]
+          ]
+        }
+      ],
+      "puntosClave": [
+        "El orden importa: \"La diferencia\" significa resta ($x - y$).",
+        "\"El cociente\" significa división ($\\frac{x}{y}$)."
+      ]
+    },
+    {
+      "id": "valor-numerico-sustitucion",
+      "titulo": "Valor Numérico (Sustitución)",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Es el momento de la verdad: cuando le damos un valor a la letra. Simplemente cambias la variable por el número y resuelves."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Evaluar $2x + 5$ cuando $x = 3$"
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Concepto",
+              "descripcion": "1. Sustituye\n$2(3) + 5$",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Concepto",
+              "descripcion": "2. Opera\n$6 + 5$",
+              "tono": "principal"
+            },
+            {
+              "titulo": "3. Resultado",
+              "descripcion": "$11$",
+              "tono": "exito"
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "Consejo: Siempre que sustituyas una letra por un número, ¡usa paréntesis! Evitarás errores de signos."
+      ]
+    },
+    {
+      "id": "modelado-matematico",
+      "titulo": "Modelado Matemático",
+      "niveles": [
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "En ingeniería, usamos el lenguaje algebraico para crear funciones que describen el mundo real (Costos, Física, etc.)."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Función de Costo Lineal\n$C(x) = F + v \\cdot x$"
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "$F$",
+              "descripcion": "Costo Fijo",
+              "tono": "principal",
+              "ejemplo": "(Renta, Luz)"
+            },
+            {
+              "titulo": "$v$",
+              "descripcion": "Costo Variable",
+              "tono": "principal",
+              "ejemplo": "(Por unidad)"
+            },
+            {
+              "titulo": "$x$",
+              "descripcion": "Cantidad",
+              "tono": "principal",
+              "ejemplo": "(Producción)"
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "Esto es la base del Cálculo: convertir un problema físico en una función $f(x)$ para poder derivarla."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+[
+  {
+    "id": "circ-01",
+    "nivel": "básico",
+    "tema": "Ecuación en el Origen",
+    "pregunta": "¿Cuál es la ecuación de una circunferencia con centro en el origen $(0,0)$ y radio $5$?",
+    "opciones": [
+      "$x^2 + y^2 = 25$",
+      "$x^2 + y^2 = 5$",
+      "$x^2 + y^2 = 10$",
+      "$x + y = 25$"
+    ],
+    "correcta": 0,
+    "explicacion": "Sustituyendo $h=0, k=0$ y $r=5$. La fórmula se simplifica a $x^2 + y^2 = r^2$. $$ 5^2 = \\mathbf{\\textcolor{#2ECC71}{25}} $$"
+  },
+  {
+    "id": "circ-02",
+    "nivel": "intermedio",
+    "tema": "Extracción de Centro",
+    "pregunta": "Dada la ecuación $(x - 3)^2 + (y + 2)^2 = 16$, ¿cuál es el centro?",
+    "opciones": [
+      "$(3, -2)$",
+      "$(-3, 2)$",
+      "$(3, 2)$",
+      "$(-3, -2)$"
+    ],
+    "correcta": 0,
+    "explicacion": "¡Ojo con el cambio de signo! $$ x \\mathbf{\\textcolor{#4A90E2}{-3}} \\to h=\\mathbf{\\textcolor{#4A90E2}{+3}} \\\\ y \\mathbf{\\textcolor{#E74C3C}{+2}} \\to k=\\mathbf{\\textcolor{#E74C3C}{-2}} $$ Centro: $(\\mathbf{\\textcolor{#4A90E2}{3}}, \\mathbf{\\textcolor{#E74C3C}{-2}})$."
+  },
+  {
+    "id": "circ-03",
+    "nivel": "intermedio",
+    "tema": "Extracción de Radio",
+    "pregunta": "En la ecuación $(x - 2)^2 + (y - 1)^2 = 49$, ¿cuánto mide el radio?",
+    "opciones": [
+      "7",
+      "49",
+      "24.5",
+      "14"
+    ],
+    "correcta": 0,
+    "explicacion": "El número de la derecha es $r^2$. Si $r^2 = 49$, sacamos raíz: $$ r = \\sqrt{49} = \\mathbf{\\textcolor{#2ECC71}{7}} $$"
+  },
+  {
+    "id": "circ-04",
+    "nivel": "avanzado",
+    "tema": "Construcción de Ecuación",
+    "pregunta": "¿Cuál es la ecuación si el Centro es $C(-1, 5)$ y el radio es $2$?",
+    "opciones": [
+      "$(x + 1)^2 + (y - 5)^2 = 4$",
+      "$(x - 1)^2 + (y + 5)^2 = 4$",
+      "$(x + 1)^2 + (y - 5)^2 = 2$",
+      "$(x - 1)^2 + (y + 5)^2 = 2$"
+    ],
+    "correcta": 0,
+    "explicacion": "Invertimos signos al meterlos al paréntesis y elevamos el radio: $$ h=\\mathbf{\\textcolor{#4A90E2}{-1}} \\to (x\\mathbf{\\textcolor{#4A90E2}{+1}})^2 \\\\ k=\\mathbf{\\textcolor{#E74C3C}{5}} \\to (y\\mathbf{\\textcolor{#E74C3C}{-5}})^2 \\\\ r=2 \\to \\mathbf{\\textcolor{#2ECC71}{4}} $$"
+  },
+  {
+    "id": "circ-05",
+    "nivel": "básico",
+    "tema": "Identificación Visual",
+    "pregunta": "¿Cómo reconoces una circunferencia en su forma general $Ax^2 + Cy^2 + ... = 0$?",
+    "opciones": [
+      "A y C son iguales y del mismo signo",
+      "A y C son diferentes",
+      "Uno es positivo y otro negativo",
+      "Solo aparece x²"
+    ],
+    "correcta": 0,
+    "explicacion": "Es la huella digital de la circunferencia: los coeficientes cuadrados son gemelos idénticos. $$ \\mathbf{\\textcolor{#E67E22}{A}} = \\mathbf{\\textcolor{#E67E22}{C}} $$ (Ej: $5x^2 + 5y^2...$)."
+  },
+  {
+    "id": "circ-06",
+    "nivel": "avanzado",
+    "tema": "Análisis General",
+    "pregunta": "Si tienes $x^2 + y^2 - 4x + 6y - 12 = 0$, ¿cómo encontrarías el centro?",
+    "opciones": [
+      "Completando trinomios cuadrados perfectos (TCP)",
+      "Factorizando por término común",
+      "Usando fórmula general cuadrática",
+      "No tiene centro"
+    ],
+    "correcta": 0,
+    "explicacion": "El método estándar es agrupar las $x$, agrupar las $y$, y <b>Completar Cuadrados</b> para volver a la forma canónica con paréntesis."
+  },
+  {
+    "id": "circ-07",
+    "nivel": "intermedio",
+    "tema": "Punto en Circunferencia",
+    "pregunta": "El punto $(3, 4)$ pertenece a la circunferencia $x^2 + y^2 = 25$. ¿Verdadero o Falso?",
+    "opciones": [
+      "Verdadero",
+      "Falso",
+      "No se puede saber",
+      "Solo si es radio 10"
+    ],
+    "correcta": 0,
+    "explicacion": "Sustituimos: $$ 3^2 + 4^2 = 9 + 16 = \\mathbf{\\textcolor{#2ECC71}{25}} $$ Como $25 = 25$, la igualdad se cumple, el punto SÍ está en la línea."
+  },
+  {
+    "id": "circ-08",
+    "nivel": "avanzado",
+    "tema": "Radio vs Diámetro",
+    "pregunta": "La ecuación es $x^2 + y^2 = 100$. ¿Cuánto mide el DIÁMETRO?",
+    "opciones": [
+      "20",
+      "10",
+      "100",
+      "50"
+    ],
+    "correcta": 0,
+    "explicacion": "¡Trampa! Primero sacamos radio: $r = \\sqrt{100} = 10$. El diámetro es el doble del radio: $$ D = 2 \\cdot 10 = \\mathbf{\\textcolor{#2ECC71}{20}} $$"
+  }
+]

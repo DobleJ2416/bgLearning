@@ -1,0 +1,483 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "mate-calculo-dife-trascendentes",
+  "preguntas": [
+    {
+      "id": "mate-calculo-dife-trascendentes-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Trigonométrica Básica (Coseno)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Deriva la función:",
+        "formula": "f(x) = \\cos(5x)",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "-5\\sin(5x)",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "5\\sin(5x)",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "-\\sin(5x)",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "\\cos(5x)",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Recuerda la regla 'CO' (Coseno $\\to$ Negativo) y la cadena:\n1. Deriva afuera: $\\mathbf{-}\\sin(5x)$\n2. Multiplica por derivada adentro ($5x$): $\\mathbf{5}$\nResultado: $\\mathbf{-5\\sin(5x)}$"
+      }
+    },
+    {
+      "id": "mate-calculo-dife-trascendentes-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Exponencial Compuesta",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Deriva la función:",
+        "formula": "f(x) = e^{3x^2}",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "6x \\cdot e^{3x^2}",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "e^{3x^2}",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "3x^2 \\cdot e^{3x^2}",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "6x",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "La exponencial es 'copiar y pegar' + cadena:",
+        "formula": "e^{\\mathbf{3x^2}} \\cdot (\\mathbf{3x^2})' = e^{3x^2} \\cdot \\mathbf{6x}"
+      }
+    },
+    {
+      "id": "mate-calculo-dife-trascendentes-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Logaritmo Natural",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Deriva la función:",
+        "formula": "f(x) = \\ln(x^2 + 1)",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "\\frac{2x}{x^2 + 1}",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "\\frac{1}{x^2 + 1}",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "2x",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "\\ln(2x)",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "La regla es $\\frac{u'}{u}$ (Derivada sobre Original):",
+        "formula": "\\frac{(\\mathbf{x^2+1})'}{\\mathbf{x^2+1}} = \\mathbf{\\frac{2x}{x^2+1}}"
+      }
+    },
+    {
+      "id": "mate-calculo-dife-trascendentes-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Tangente (Demostración)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Usando que $\\tan(x) = \\frac{\\sin(x)}{\\cos(x)}$, ¿cuál es su derivada?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "\\sec^2(x)",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "\\cos^2(x)",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "\\cot(x)",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "\\sin^2(x)",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Por regla del cociente:\nComo $\\cos^2+\\sin^2=1$, queda $\\frac{1}{\\cos^2}$, que es $\\mathbf{\\sec^2(x)}$.",
+        "formula": "\\frac{\\cos(\\cos) - \\sin(-\\sin)}{\\cos^2} = \\frac{\\cos^2 + \\sin^2}{\\cos^2}"
+      }
+    },
+    {
+      "id": "mate-calculo-dife-trascendentes-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Producto con Exponencial",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Deriva el producto:",
+        "formula": "f(x) = x^2 \\cdot e^x",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "e^x(2x + x^2)",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "2x \\cdot e^x",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "x^2 \\cdot e^x",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "2x + e^x",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Regla del Producto ($u'v + uv'$):\nFactorizando $e^x$: $\\mathbf{e^x(2x + x^2)}$.",
+        "formula": "(\\mathbf{2x})(e^x) + (x^2)(\\mathbf{e^x})"
+      }
+    },
+    {
+      "id": "mate-calculo-dife-trascendentes-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Logaritmo con Propiedad",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Deriva usando propiedades:",
+        "formula": "f(x) = \\ln(x^3)",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "\\frac{3}{x}",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "\\frac{1}{x^3}",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "3x^2",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "\\ln(x)",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "¡Truco! Baja el exponente antes de derivar:\n1. Reescribe: $f(x) = \\mathbf{3} \\ln(x)$\n2. Deriva: $3 \\cdot \\frac{1}{x} = \\mathbf{\\frac{3}{x}}$\n(Es mucho más rápido que la regla de la cadena)."
+      }
+    },
+    {
+      "id": "mate-calculo-dife-trascendentes-007",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Exponencial Base General",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Deriva la función:",
+        "formula": "f(x) = 2^x",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "2^x \\cdot \\ln(2)",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "2^x",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "x \\cdot 2^{x-1}",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "\\ln(2)",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "¡No es una potencia ($x^n$)! Es una exponencial ($a^x$).\nAl no ser base $e$, paga el impuesto:",
+        "formula": "a^x \\cdot \\ln(\\text{base}) \\to \\mathbf{2^x \\ln(2)}"
+      }
+    },
+    {
+      "id": "mate-calculo-dife-trascendentes-008",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Trigonométrica Inversa",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál es la derivada de $f(x) = \\arctan(x)$?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "\\frac{1}{1 + x^2}",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "\\frac{1}{1 - x^2}",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "\\sec^2(x)",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "\\cos(x)",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Es una de las fórmulas más importantes para cálculo integral.\nLa derivada del arco tangente no tiene raíces, es simple:",
+        "formula": "\\mathbf{\\frac{1}{1+x^2}}"
+      }
+    },
+    {
+      "id": "mate-calculo-dife-trascendentes-009",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Cociente con Exponencial",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Deriva la división:",
+        "formula": "f(x) = \\frac{e^x}{x}",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "\\frac{e^x(x - 1)}{x^2}",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "\\frac{e^x}{x^2}",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "\\frac{e^x}{1}",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "\\frac{e^x(x + 1)}{x^2}",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Regla del Cociente (El de abajo al cuadrado):\nFactorizando el numerador: $\\mathbf{\\frac{e^x(x-1)}{x^2}}$",
+        "formula": "\\frac{(e^x \\cdot x) - (e^x \\cdot 1)}{x^2}"
+      }
+    },
+    {
+      "id": "mate-calculo-dife-trascendentes-010",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Regla de la Cadena Anidada",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Deriva la función 'cebolla':",
+        "formula": "f(x) = \\sin(\\cos(x))",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "-\\cos(\\cos(x)) \\cdot \\sin(x)",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "\\cos(\\cos(x)) \\cdot \\sin(x)",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "-\\sin(\\cos(x))",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "\\cos(\\sin(x))",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Derivamos por capas (Afuera $\\to$ Adentro):\n1. Derivada de $\\sin(\\dots)$ es $\\cos(\\dots)$.\n2. Derivada de adentro $\\cos(x)$ es $\\mathbf{-\\sin(x)}$.\nMultiplicamos todo: $\\mathbf{-\\sin(x)\\cos(\\cos(x))}$"
+      }
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "meta": {
+    "materia": "Geografía",
+    "bloque": "Geografía Económica",
+    "tema": "Sectores, Globalización e Indicadores"
+  },
+  "contenido": [
+    {
+      "titulo": "1. Los Sectores Económicos: La Escalera del Valor",
+      "texto": "Las actividades económicas se dividen según lo que hacen con los recursos.",
+      "formula": "<div class='example-card is-theory'><div style='display:grid; grid-template-columns: 1fr 1fr; gap:10px;'><div style='background:rgba(46, 204, 113, 0.1); border-top:4px solid #27AE60; padding:8px;'><div style='color:#27AE60; font-weight:bold;'>🌾 Primario (Materias Primas)</div><div style='font-size:0.9em;'>Extraer cosas de la naturaleza.<br><i>Ejemplos:</i> Agricultura, Ganadería, Pesca, Minería.</div></div><div style='background:rgba(231, 76, 60, 0.1); border-top:4px solid #C0392B; padding:8px;'><div style='color:#C0392B; font-weight:bold;'>🏭 Secundario (Industria)</div><div style='font-size:0.9em;'>Transformar esas materias en productos.<br><i>Ejemplos:</i> Fábricas de autos, construcción, industria textil.</div></div><div style='background:rgba(52, 152, 219, 0.1); border-top:4px solid #3498DB; padding:8px;'><div style='color:#2980B9; font-weight:bold;'>🚚 Terciario (Servicios)</div><div style='font-size:0.9em;'>No producen cosas, ofrecen servicios.<br><i>Ejemplos:</i> Turismo, Comercio, Transporte, Bancos. (El que más dinero genera hoy).</div></div><div style='background:rgba(142, 68, 173, 0.1); border-top:4px solid #9B59B6; padding:8px;'><div style='color:#8E44AD; font-weight:bold;'>💻 Cuaternario (Conocimiento)</div><div style='font-size:0.9em;'>Alta tecnología e investigación.<br><i>Ejemplos:</i> Robótica, Biotecnología, IA.</div></div></div></div>"
+    },
+    {
+      "titulo": "2. Globalización y Bloques Económicos",
+      "texto": "Los países ya no juegan solos. Hacen equipos (Bloques) para vender más y cobrar menos impuestos (Aranceles).",
+      "formula": "<div class='example-card is-theory'><div style='display:flex; flex-direction:column; gap:8px;'><div style='background:rgba(241, 196, 15, 0.1); border-left:4px solid #F1C40F; padding:8px;'><div style='font-weight:bold; color:#D35400;'>🇲🇽🇺🇸🇨🇦 T-MEC (Antes TLCAN)</div><div style='font-size:0.9em;'>Tratado entre <b>México, Estados Unidos y Canadá</b>. Es la zona de libre comercio más grande del mundo. México aporta mano de obra y manufactura; EE.UU. y Canadá aportan capital y tecnología.</div></div><div style='background:rgba(52, 152, 219, 0.1); border-left:4px solid #2980B9; padding:8px;'><div style='font-weight:bold; color:#2980B9;'>🇪🇺 Unión Europea (UE)</div><div style='font-size:0.9em;'>El bloque más avanzado. Tienen libre tránsito (puedes vivir en cualquier país miembro) y moneda única (<b>Euro</b>).</div></div></div></div>"
+    },
+    {
+      "titulo": "3. Medir la Riqueza: PIB vs. IDH",
+      "texto": "Tener dinero no es lo mismo que vivir bien. Por eso existen dos medidores diferentes.",
+      "formula": "<div class='example-card is-theory'><div style='display:grid; grid-template-columns: 1fr 1fr; gap:10px;'><div style='border:1px solid #7F8C8D; padding:8px; border-radius:6px;'><div style='font-weight:bold; color:#2C3E50; text-align:center;'>💰 PIB (Producto Interno Bruto)</div><div style='font-size:0.9em; margin-top:5px;'>Suma de <b>todo el dinero</b> que genera un país en un año. Mide poder económico, pero no bienestar. (China tiene PIB alto pero mucha pobreza).</div></div><div style='border:1px solid #27AE60; padding:8px; border-radius:6px;'><div style='font-weight:bold; color:#27AE60; text-align:center;'>❤️ IDH (Índice de Desarrollo Humano)</div><div style='font-size:0.9em; margin-top:5px;'>Mide la <b>Calidad de Vida</b> basándose en 3 cosas:<br>1. <b>Salud</b> (Esperanza de vida).<br>2. <b>Educación</b> (Alfabetismo).<br>3. <b>Ingreso</b> (Dinero por persona).</div></div></div></div>"
+    },
+    {
+      "titulo": "4. Centro y Periferia",
+      "texto": "La teoría que explica la desigualdad mundial.",
+      "formula": "<div class='example-card is-theory'><ul style='padding-left:20px; margin:0; font-size:0.9em;'><li><b>Países Centrales (Desarrollados):</b> Tienen tecnología, capital y deciden los precios. (EE.UU., Alemania, Japón).</li><li><b>Países Periféricos (Subdesarrollados):</b> Venden materias primas baratas y mano de obra, y compran tecnología cara. (Latinoamérica, África).</li></ul></div>"
+    }
+  ]
+}

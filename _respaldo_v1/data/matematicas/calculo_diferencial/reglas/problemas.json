@@ -1,0 +1,128 @@
+[
+  {
+    "id": "calc-163-01",
+    "nivel": "básico",
+    "tema": "Regla de la Potencia",
+    "pregunta": "Deriva la función: $$ f(x) = 3x^4 - 2x^2 + 5 $$",
+    "opciones": [
+      "12x³ - 4x",
+      "12x³ - 2x",
+      "3x³ - 2x",
+      "4x³ - 2x"
+    ],
+    "correcta": 0,
+    "explicacion": "Multiplica el coeficiente por el exponente y resta uno al grado:<br>$\\bullet \\ 3(\\mathbf{\\textcolor{#E74C3C}{4}}x^3) = 12x^3$<br>$\\bullet \\ -2(\\mathbf{\\textcolor{#E74C3C}{2}}x^1) = -4x$<br>$\\bullet \\ 5 \\to \\mathbf{\\textcolor{#2ECC71}{0}}$ (Constante muere)."
+  },
+  {
+    "id": "calc-163-02",
+    "nivel": "básico",
+    "tema": "Derivada de Constante (Trampa)",
+    "pregunta": "¿Cuál es la derivada de $f(x) = \\pi^2$?",
+    "opciones": [
+      "0",
+      "2π",
+      "π",
+      "1"
+    ],
+    "correcta": 0,
+    "explicacion": "¡Cuidado! $\\pi$ es un número ($3.14...$), no una variable.<br>$\\pi^2$ sigue siendo un <b>número constante</b>, y la derivada de cualquier número es $\\mathbf{\\textcolor{#2ECC71}{0}}$."
+  },
+  {
+    "id": "calc-163-03",
+    "nivel": "intermedio",
+    "tema": "Derivada de Raíz",
+    "pregunta": "¿Cuál es la derivada de $f(x) = \\sqrt{x}$?",
+    "opciones": [
+      "$\\frac{1}{2\\sqrt{x}}$",
+      "$\\frac{1}{\\sqrt{x}}$",
+      "$\\frac{x}{2}$",
+      "$2\\sqrt{x}$"
+    ],
+    "correcta": 0,
+    "explicacion": "1. Reescribe como exponente: $x^{1/2}$<br>2. Deriva (baja y resta): $\\frac{1}{2}x^{-1/2}$<br>3. Acomoda: $\\frac{1}{2x^{1/2}} = \\mathbf{\\textcolor{#2ECC71}{\\frac{1}{2\\sqrt{x}}}}$"
+  },
+  {
+    "id": "calc-163-04",
+    "nivel": "intermedio",
+    "tema": "Exponente Negativo",
+    "pregunta": "Deriva la función $f(x) = \\frac{1}{x^3}$",
+    "opciones": [
+      "$\\frac{-3}{x^4}$",
+      "$\\frac{3}{x^2}$",
+      "$\\frac{-3}{x^2}$",
+      "$\\frac{1}{3x^2}$"
+    ],
+    "correcta": 0,
+    "explicacion": "1. Sube la x: $x^{-3}$<br>2. Deriva: $\\mathbf{\\textcolor{#E74C3C}{-3}}x^{-4}$<br>3. Baja la x (exponente positivo): $\\mathbf{\\textcolor{#2ECC71}{\\frac{-3}{x^4}}}$"
+  },
+  {
+    "id": "calc-163-05",
+    "nivel": "intermedio",
+    "tema": "Regla del Producto",
+    "pregunta": "Deriva $h(x) = x \\cdot \\sin(x)$",
+    "opciones": [
+      "$\\sin(x) + x\\cos(x)$",
+      "$\\cos(x)$",
+      "$x\\cos(x)$",
+      "$\\sin(x) - x\\cos(x)$"
+    ],
+    "correcta": 0,
+    "explicacion": "Aplica $u'v + uv'$:<br>Derivada del 1º ($1$) por el 2º ($\\sin x$) <b>MÁS</b> el 1º ($x$) por derivada del 2º ($\\cos x$).<br>Resultado: $\\mathbf{\\textcolor{#2ECC71}{\\sin(x) + x\\cos(x)}}$"
+  },
+  {
+    "id": "calc-163-07",
+    "nivel": "intermedio",
+    "tema": "Fórmula Cociente",
+    "pregunta": "Selecciona la fórmula correcta para derivar $(\\frac{f}{g})'$",
+    "opciones": [
+      "$\\frac{f'g - fg'}{g^2}$",
+      "$\\frac{f'g + fg'}{g^2}$",
+      "$\\frac{f'}{g'}$",
+      "$f'g - fg'$"
+    ],
+    "correcta": 0,
+    "explicacion": "Recuerda el signo <b>MENOS</b> y el denominador al cuadrado:<br>$$ \\frac{(\\text{Derivada Arriba} \\cdot \\text{Abajo}) - (\\text{Arriba} \\cdot \\text{Derivada Abajo})}{\\text{Abajo}^2} $$"
+  },
+  {
+    "id": "calc-163-09",
+    "nivel": "avanzado",
+    "tema": "Aplicación Cociente",
+    "pregunta": "Calcula la derivada de $f(x) = \\frac{x}{x + 1}$",
+    "opciones": [
+      "$\\frac{1}{(x + 1)^2}$",
+      "$\\frac{x}{(x + 1)^2}$",
+      "$\\frac{-1}{(x + 1)^2}$",
+      "$1$"
+    ],
+    "correcta": 0,
+    "explicacion": "Aplicando la fórmula:<br>$$ \\frac{(1)(x+1) - (x)(1)}{(x+1)^2} = \\frac{x+1-x}{(x+1)^2} = \\mathbf{\\textcolor{#2ECC71}{\\frac{1}{(x+1)^2}}} $$"
+  },
+  {
+    "id": "calc-163-11",
+    "nivel": "intermedio",
+    "tema": "Regla de la Cadena (Básica)",
+    "pregunta": "Deriva $y = (5x - 2)^3$",
+    "opciones": [
+      "$15(5x - 2)^2$",
+      "$3(5x - 2)^2$",
+      "$15(5x - 2)^3$",
+      "$5(5x - 2)^2$"
+    ],
+    "correcta": 0,
+    "explicacion": "Deriva afuera y multiplica por adentro:<br>1. Afuera (Potencia): $3(5x-2)^2$<br>2. Adentro (Chain): Multiplica por $\\mathbf{\\textcolor{#E74C3C}{5}}$<br>Total: $3 \\cdot 5 (5x-2)^2 = \\mathbf{\\textcolor{#2ECC71}{15(5x-2)^2}}$"
+  },
+  {
+    "id": "calc-163-23",
+    "nivel": "intermedio",
+    "tema": "Polinomio Simple",
+    "pregunta": "Deriva $f(x) = x^3 - 4x + 7$",
+    "opciones": [
+      "$3x^2 - 4$",
+      "$3x^2$",
+      "$3x - 4$",
+      "$x^2 - 4$"
+    ],
+    "correcta": 0,
+    "explicacion": "Directo:<br>$x^3 \\to 3x^2$<br>$-4x \\to -4$<br>$+7 \\to 0$<br>Resultado: $\\mathbf{\\textcolor{#2ECC71}{3x^2 - 4}}$"
+  }
+]

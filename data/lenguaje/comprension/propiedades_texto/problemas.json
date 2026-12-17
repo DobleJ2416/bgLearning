@@ -1,0 +1,245 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "leng-comprension-propiedades-texto",
+  "preguntas": [
+    {
+      "id": "leng-comprension-propiedades-texto-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Adecuación (Contexto)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Estás escribiendo un correo a un posible empleador para solicitar trabajo. ¿Cuál de las siguientes frases rompe la propiedad de **Adecuación**?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Quedo a la espera de su respuesta.",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Le adjunto mi currículum vitae para su revisión.",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "¿Qué onda? A ver si me dan la chamba, ¿no?",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Agradezco de antemano su atención.",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Error de Registro:**\nLa **Adecuación** exige usar el lenguaje correcto para el destinatario.\nUsar jerga coloquial (\"Qué onda\", \"chamba\") con un empleador es inadecuado, aunque se entienda el mensaje."
+      }
+    },
+    {
+      "id": "leng-comprension-propiedades-texto-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Coherencia (Lógica)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Identifica el error en el siguiente texto: \"Hacía un calor insoportable en la playa, por eso decidimos ponernos nuestros abrigos de lana.\"",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Falta de Cohesión (falta un conector).",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Falta de Adecuación (muy formal).",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Falta de Coherencia (contradicción lógica).",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Falta de Ortografía.",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Contradicción Causa-Efecto:**\nGramaticalmente la frase está bien construida (tiene conectores y verbos).\nEl error es **mental/lógico**: Si hace calor (causa), no te pones abrigo (efecto). Eso es una falla de **Coherencia**."
+      }
+    },
+    {
+      "id": "leng-comprension-propiedades-texto-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Cohesión (Conectores)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Elige el conector que completa correctamente la oración para darle cohesión: \"Estudió durante toda la noche; _______, no logró aprobar el examen.\"",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "por lo tanto",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "además",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "sin embargo",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "debido a que",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Relación de Contraste:**\nTenemos una acción positiva (estudiar) y un resultado negativo (reprobar).\nNecesitamos un conector adversativo que indique oposición.",
+        "pasos": [
+          "'Por lo tanto' indicaría consecuencia lógica (aprobar).",
+          "**'Sin embargo'** introduce el contraste necesario."
+        ]
+      }
+    },
+    {
+      "id": "leng-comprension-propiedades-texto-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Cohesión (Referencia/Sustitución)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "En la frase: \"María y Pedro fueron al cine. **Ella** compró las palomitas\", ¿qué mecanismo de cohesión se utiliza?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Elipsis (omitir)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Sustitución pronominal (referencia)",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Conector temporal",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Sinonimia léxica",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Evitar repeticiones:**\nPara no decir \"María\" dos veces, usamos el pronombre \"Ella\".\nEsto es un mecanismo de **sustitución** (referencia anafórica) que mantiene el hilo del texto sin ser repetitivo."
+      }
+    },
+    {
+      "id": "leng-comprension-propiedades-texto-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Distinción Coherencia vs Cohesión",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Lee el texto: \"El perro ladró fuertemente. El gato maulló suavemente. La mesa es de madera. Mi tía cocina bien.\"",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "El texto no tiene Cohesión (le faltan conectores).",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "El texto no tiene Coherencia (no hay un tema global/unidad).",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "El texto es adecuado pero tiene faltas de ortografía.",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "El texto es perfecto.",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**El \"Texto Ensalada\":**\nLas oraciones por separado están bien escritas.\nPero el texto falla en la **Unidad Temática** (Coherencia Global). Saltamos de animales a muebles y luego a cocina sin hilo conductor. Un texto debe tratar sobre un tema central."
+      }
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+[
+  {
+    "id": "quim-org-01",
+    "nivel": "básico",
+    "tema": "Hibridación del Carbono",
+    "pregunta": "El Etino (o Acetileno) tiene un triple enlace entre carbonos ($H-C\\equiv C-H$). ¿Qué hibridación presentan estos carbonos?",
+    "opciones": [
+      "sp³",
+      "sp²",
+      "sp",
+      "s²p²"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-theory'><b style='color:#3498DB;'>Geometría de Enlaces:</b><br>$\\bullet$ Enlace Simple: $sp^3$ (Tetraédrico).<br>$\\bullet$ Enlace Doble: $sp^2$ (Plano).<br>$\\bullet$ <b>Enlace Triple:</b> <b style='color:#E74C3C;'>sp</b> (Lineal).<br>Al ser lineal ($180^\\circ$), la hibridación es $sp$.</div>"
+  },
+  {
+    "id": "quim-org-02",
+    "nivel": "básico",
+    "tema": "Identificación de Grupos Funcionales",
+    "pregunta": "¿Qué familia de compuestos se caracteriza por tener el grupo Carbonilo ($C=O$) en un carbono **secundario** (en medio de la cadena)?",
+    "opciones": [
+      "Aldehídos",
+      "Éteres",
+      "Cetonas",
+      "Ácidos Carboxílicos"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-practice'><b style='color:#F1C40F;'>Diferencia Clave:</b><br>Ambos tienen $C=O$, pero:<br>$\\bullet$ <b>Aldehído:</b> Está en la orilla (Carbono primario). <i>Truco: 'Alde-huido' a la orilla.</i><br>$\\bullet$ <b>Cetona:</b> Está en el centro (Carbono secundario). <i>Truco: 'C-entrona'.</i></div>"
+  },
+  {
+    "id": "quim-org-03",
+    "nivel": "intermedio",
+    "tema": "Hidrocarburos Saturados",
+    "pregunta": "Los alcanos siguen la fórmula general $C_nH_{2n+2}$. ¿Cuál de las siguientes fórmulas corresponde al Pentano?",
+    "opciones": [
+      "$C_5H_{10}$",
+      "$C_5H_{12}$",
+      "$C_5H_5$",
+      "$C_{10}H_{22}$"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-practice'><b>Sustitución Matemática:</b><br>Pentano significa 5 carbonos ($n=5$).<br>Hidrógenos = $2(5) + 2 = 10 + 2 = 12$.<br>Fórmula: <b style='color:#2ECC71;'>$C_5H_{12}$</b>.<br><small>(Si fuera $C_5H_{10}$ sería un Alqueno, le faltarían 2 hidrógenos por el doble enlace).</small></div>"
+  },
+  {
+    "id": "quim-org-04",
+    "nivel": "intermedio",
+    "tema": "Nomenclatura (Alcoholes)",
+    "pregunta": "¿Cuál es el nombre IUPAC del siguiente compuesto: $CH_3-CH(OH)-CH_3$?",
+    "opciones": [
+      "Propanal",
+      "1-Propanol",
+      "2-Propanol",
+      "Etil-Metil Éter"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-practice'><b>Reglas IUPAC:</b><br>1. Cadena de 3 carbonos $\\to$ Propano.<br>2. Tiene grupo $-OH$ $\\to$ Termina en 'ol'.<br>3. Ubicación: El OH está en el carbono 2.<br>Nombre: <b style='color:#3498DB;'>2-Propanol</b> (o Isopropanol).</div>"
+  },
+  {
+    "id": "quim-org-05",
+    "nivel": "avanzado",
+    "tema": "Isomería",
+    "pregunta": "El Etanol ($CH_3CH_2OH$) y el Dimetil Éter ($CH_3OCH_3$) tienen la misma fórmula ($C_2H_6O$) pero propiedades totalmente distintas. ¿Cómo se llaman estos compuestos entre sí?",
+    "opciones": [
+      "Isótopos",
+      "Alótropos",
+      "Isómeros de Función",
+      "Polímeros"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-theory'><b style='color:#E74C3C;'>Isomería Funcional:</b><br>Tienen los mismos átomos pero organizados en <b>Grupos Funcionales diferentes</b>.<br>Uno es un Alcohol (líquido reactivo) y el otro es un Éter (gas inerte).<br><small>Nota: Isótopos es para átomos, no moléculas.</small></div>"
+  }
+]

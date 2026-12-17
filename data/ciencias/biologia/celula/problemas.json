@@ -1,0 +1,246 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "cien-biologia-celula",
+  "preguntas": [
+    {
+      "id": "cien-biologia-celula-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Teoría Celular",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué postulado de la Teoría Celular propuso Rudolf Virchow con la frase 'Omnis cellula e cellula'?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Todos los seres vivos tienen células (Anatómico)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Toda célula proviene de otra preexistente (Origen)",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Las células son la unidad genética",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Las células realizan el metabolismo (Fisiológico)",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Postulado de Origen:**\nVirchow rompió con la idea de la 'generación espontánea'.\nConfirmó que la vida no aparece de la nada, sino que una célula debe dividirse para crear otra."
+      }
+    },
+    {
+      "id": "cien-biologia-celula-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Organelos Celulares",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál es la función principal de la Mitocondria?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Realizar la fotosíntesis",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Almacenar agua y nutrientes",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Producir energía (ATP) mediante respiración celular",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Digerir desechos celulares",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "**La Planta de Energía:**\nLa mitocondria es el motor.\nQuema glucosa y oxígeno para generar **ATP**, la 'moneda energética' que la célula usa para vivir.\n(La fotosíntesis es del Cloroplasto, los desechos del Lisosoma)."
+      }
+    },
+    {
+      "id": "cien-biologia-celula-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Procariota vs Eucariota",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si observas una célula al microscopio y notas que su ADN está disperso en el citoplasma sin una membrana que lo encierre, ¿qué tipo de célula es?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Célula Animal",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Célula Vegetal",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Célula Eucariota",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Célula Procariota",
+          "esFormula": false
+        }
+      ],
+      "correcta": "d",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Procariota = 'Antes del Núcleo':**\nEs la característica definitoria.\nSi no tiene núcleo definido, es una bacteria o arquea (Procariota).\nAnimales y plantas SIEMPRE tienen núcleo."
+      }
+    },
+    {
+      "id": "cien-biologia-celula-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Transporte Celular",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "La Bomba Sodio-Potasio mueve iones en contra de su gradiente de concentración (de donde hay menos a donde hay más). ¿Qué necesita para funcionar?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Nada, ocurre sola",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Energía en forma de ATP",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Luz solar",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Solo agua",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Transporte Activo:**\nIr 'en contra de la corriente' cuesta trabajo.\nLa célula debe pagar con energía (**ATP**) para empujar los iones hacia donde ya están amontonados."
+      }
+    },
+    {
+      "id": "cien-biologia-celula-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Célula Animal vs Vegetal",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál de las siguientes estructuras es EXCLUSIVA de la célula vegetal y le da rigidez al tallo de las plantas?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Membrana Celular",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Mitocondria",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Pared Celular",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Ribosoma",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "**El Esqueleto Externo:**\nLa **Pared Celular** (hecha de celulosa) es una caja rígida que rodea a la célula vegetal.\nEs lo que hace que la madera sea dura y que las verduras crujan al morderlas."
+      }
+    }
+  ]
+}

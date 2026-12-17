@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "uuid": "fun-dominio-rango-004",
+    "bloque": "Funciones",
+    "tema": "Dominio, Rango y Mapeos (Visual Pro)",
+    "video_info": {
+      "url": "https://youtu.be/dummy",
+      "id_youtube": "dummy",
+      "duracion": "18 min"
+    },
+    "tags": ["dominio", "rango", "codominio", "inyectiva", "biyectiva", "ejemplos"]
+  },
+  "contenido": [
+    {
+      "id": "fun-dr-01",
+      "orden": 1,
+      "tipo_visual": "html_custom",
+      "titulo": "1. Definiciones Clave (La Fiesta)",
+      "texto": "Imagina la función como una fiesta exclusiva. Hay que diferenciar a quién invitaste, cuántas sillas pusiste y cuántas sillas realmente se usaron.",
+      "niveles": ["prepa", "uni"],
+      "contenido_html": "<div class='example-card is-theory' style='padding:20px;'><div class='custom-grid-row'><div class='box-result' style='border-color:var(--primary); background:rgba(74, 144, 226, 0.05);'><div style='font-size:1.5rem; margin-bottom:5px;'>🎟️</div><div style='font-weight:900; color:var(--primary); margin-bottom:5px;'>Dominio (x)</div><div style='font-size:0.8rem;'>Conjunto de Salida.<br><i>Los invitados permitidos en la lista.</i></div></div><div class='box-result' style='border-color:var(--text); background:rgba(100, 100, 100, 0.05);'><div style='font-size:1.5rem; margin-bottom:5px;'>🪑</div><div style='font-weight:900; color:var(--text); margin-bottom:5px;'>Codominio (y)</div><div style='font-size:0.8rem;'>Conjunto de Llegada.<br><i>Todas las sillas que pusiste en el salón.</i></div></div><div class='box-result' style='border-color:var(--wrong); background:rgba(231, 76, 60, 0.05);'><div style='font-size:1.5rem; margin-bottom:5px;'>🕺</div><div style='font-weight:900; color:var(--wrong); margin-bottom:5px;'>Rango o Imagen</div><div style='font-size:0.8rem;'>Salidas Reales.<br><i>Las sillas que SÍ fueron ocupadas.</i></div></div></div></div>",
+      "puntos_clave": [
+        "El <b>Rango</b> siempre es un subconjunto (está adentro) del <b>Codominio</b>.",
+        "Para leer el Dominio escanea el Eje X (Izquierda a Derecha). Para el Rango escanea el Eje Y (Abajo hacia Arriba)."
+      ]
+    },
+    {
+      "id": "fun-dr-02",
+      "orden": 2,
+      "tipo_visual": "html_custom",
+      "titulo": "2. Las Reglas de Oro (Restricciones)",
+      "texto": "Por defecto, el Dominio de casi cualquier función son todos los números reales (\\( -\\infty, \\infty \\)), <b>SALVO</b> cuando rompes una de estas dos reglas matemáticas sagradas:",
+      "niveles": ["prepa", "uni"],
+      "contenido_html": "<div class='example-card is-definition' style='padding:15px;'><div class='modern-table-wrapper'><table class='modern-table'><thead><tr><th>Trampa</th><th>¿Por qué es Error?</th><th>Regla de Salvación</th></tr></thead><tbody><tr><td><strong style='color:var(--wrong); font-size:1.1rem;'>Fracción</strong></td><td>No se puede dividir entre Cero.</td><td><div style='font-family:monospace; font-size:1.1rem; color:var(--primary); font-weight:bold;'>Denominador \\( \\neq 0 \\)</div></td></tr><tr><td><strong style='color:var(--wrong); font-size:1.1rem;'>Raíz Par (\\( \\sqrt{x} \\))</strong></td><td>No hay raíz cuadrada de negativos.</td><td><div style='font-family:monospace; font-size:1.1rem; color:var(--success); font-weight:bold;'>Lo de adentro \\( \\geq 0 \\)</div></td></tr></tbody></table></div></div>",
+      "puntos_clave": [
+        "Si ves una fracción, toma lo de abajo y ponle \\( \\neq 0 \\) para saber qué número expulsar de la fiesta (asíntota vertical).",
+        "Si ves una raíz cuadrada (o cuarta), toma lo de adentro y resuélvelo como una desigualdad \\( \\geq 0 \\)."
+      ]
+    },
+    {
+      "id": "fun-dr-03",
+      "orden": 3,
+      "tipo_visual": "html_custom",
+      "titulo": "3. Intervalos de Crecimiento",
+      "texto": "Para saber qué hace la función, analizamos la gráfica siempre viajando de <b>Izquierda a Derecha</b> (exactamente igual que como lees un libro en español):",
+      "niveles": ["prepa", "uni"],
+      "contenido_html": "<div class='example-card is-engineering' style='padding:20px;'><div class='custom-grid-row'><div class='box-result' style='border-color:var(--success); background:rgba(46, 204, 113, 0.05);'><div style='font-size:2rem; margin-bottom:5px;'>📈</div><div style='font-weight:900; color:var(--success); margin-bottom:5px;'>Creciente</div><div style='font-size:0.8rem;'>La gráfica <b>sube</b>.<br>(Escalar la montaña)</div></div><div class='box-result' style='border-color:var(--wrong); background:rgba(231, 76, 60, 0.05);'><div style='font-size:2rem; margin-bottom:5px;'>📉</div><div style='font-weight:900; color:var(--wrong); margin-bottom:5px;'>Decreciente</div><div style='font-size:0.8rem;'>La gráfica <b>baja</b>.<br>(La resbaladilla)</div></div><div class='box-result' style='border-color:var(--text); background:rgba(100, 100, 100, 0.05);'><div style='font-size:2rem; margin-bottom:5px;'>➡️</div><div style='font-weight:900; color:var(--text); margin-bottom:5px;'>Constante</div><div style='font-size:0.8rem;'>Se mantiene <b>plana</b>.<br>(Caminar en el piso)</div></div></div></div>",
+      "puntos_clave": [
+        "<b>¡Súper Importante!</b> Los intervalos de crecimiento SIEMPRE se escriben usando los números del Eje X (el Dominio), jamás uses los valores del Eje Y.",
+        "Usa siempre paréntesis (intervalos abiertos) para describir el crecimiento, porque en los picos la función ni sube ni baja."
+      ]
+    },
+    {
+      "id": "fun-dr-04",
+      "orden": 4,
+      "tipo_visual": "html_custom",
+      "titulo": "4. Clasificación de Funciones (Mapeos)",
+      "texto": "Dependiendo de cómo se conectan los elementos del Dominio (x) con los del Codominio (y), las funciones reciben nombres especiales:",
+      "niveles": ["prepa", "uni"],
+      "contenido_html": "<div class='example-card is-definition' style='padding:15px;'><div class='custom-grid-row'><div class='box-result' style='border-color:var(--primary); background:rgba(74, 144, 226, 0.05);'><div style='font-size:1.5rem; margin-bottom:5px;'>1️⃣</div><div style='font-weight:900; color:var(--primary); margin-bottom:5px;'>Inyectiva</div><div style='font-size:0.8rem;'><b>(Uno a Uno)</b><br>Nadie comparte 'y'. Pasa la prueba de la <i>Línea Horizontal</i>.</div></div><div class='box-result' style='border-color:var(--success); background:rgba(46, 204, 113, 0.05);'><div style='font-size:1.5rem; margin-bottom:5px;'>🫂</div><div style='font-weight:900; color:var(--success); margin-bottom:5px;'>Suprayectiva</div><div style='font-size:0.8rem;'><b>(Sobre)</b><br>No sobran elementos en 'y'. El Rango es exactamente igual al Codominio.</div></div><div class='box-result' style='border-color:var(--accent); background:rgba(230, 126, 34, 0.05);'><div style='font-size:1.5rem; margin-bottom:5px;'>✨</div><div style='font-weight:900; color:var(--accent); margin-bottom:5px;'>Biyectiva</div><div style='font-size:0.8rem;'><b>(Perfecta)</b><br>Es Inyectiva Y Suprayectiva al mismo tiempo. ¡Tiene función Inversa!</div></div></div></div>",
+      "puntos_clave": [
+        "<b>Prueba de la Línea Horizontal:</b> Si trazas líneas horizontales y tocan la gráfica <b>solo 1 vez</b>, la función es Inyectiva (ej. una línea recta diagonal).",
+        "Si una función no es Biyectiva, matemáticamente no se le puede calcular una 'Función Inversa' (\\( f^{-1} \\)) a menos que recortes su dominio."
+      ]
+    },
+    {
+      "id": "fun-dr-05",
+      "orden": 5,
+      "tipo_visual": "html_custom",
+      "titulo": "5. Ejemplo Práctico (Cálculo de Dominio)",
+      "texto": "Veamos cómo se aplican las 'Reglas de Oro'. Tu único objetivo es encontrar qué números en la \\( x \\) 'rompen' la máquina:",
+      "niveles": ["prepa", "uni"],
+      "contenido_html": "<div class='example-card is-theory' style='padding:15px;'><div class='custom-grid-row'><div class='box-result' style='border-color:var(--primary); background:rgba(74, 144, 226, 0.05); text-align:left;'><div style='font-weight:900; color:var(--primary); margin-bottom:10px; text-align:center;'>Ejemplo 1: Fracción</div><div style='font-family:monospace; font-size:1.2rem; text-align:center; margin-bottom:10px;'>$$ f(x) = \\frac{5}{x - 3} $$</div><div style='font-size:0.8rem; color:var(--text-light); margin-bottom:5px;'>1. Aplica regla (Denom. ≠ 0):</div><div style='font-family:monospace; font-size:1.1rem; text-align:center; margin-bottom:10px;'>$$ x - 3 \\neq 0 $$</div><div style='font-size:0.8rem; color:var(--text-light); margin-bottom:5px;'>2. Despeja la x:</div><div style='font-family:monospace; font-size:1.2rem; text-align:center; font-weight:bold; color:var(--primary);'>$$ x \\neq 3 $$</div><div style='font-size:0.85rem; margin-top:10px; text-align:center;'><b>Dominio:</b> Reales excepto el 3.<br><span style='font-family:monospace;'>\\( (-\\infty, 3) \\cup (3, \\infty) \\)</span></div></div><div class='box-result' style='border-color:var(--success); background:rgba(46, 204, 113, 0.05); text-align:left;'><div style='font-weight:900; color:var(--success); margin-bottom:10px; text-align:center;'>Ejemplo 2: Raíz Cuadrada</div><div style='font-family:monospace; font-size:1.2rem; text-align:center; margin-bottom:10px;'>$$ g(x) = \\sqrt{x - 4} $$</div><div style='font-size:0.8rem; color:var(--text-light); margin-bottom:5px;'>1. Aplica regla (Interior ≥ 0):</div><div style='font-family:monospace; font-size:1.1rem; text-align:center; margin-bottom:10px;'>$$ x - 4 \\geq 0 $$</div><div style='font-size:0.8rem; color:var(--text-light); margin-bottom:5px;'>2. Despeja la x:</div><div style='font-family:monospace; font-size:1.2rem; text-align:center; font-weight:bold; color:var(--success);'>$$ x \\geq 4 $$</div><div style='font-size:0.85rem; margin-top:10px; text-align:center;'><b>Dominio:</b> Del 4 en adelante.<br><span style='font-family:monospace;'>\\( [4, \\infty) \\)</span></div></div></div></div>",
+      "puntos_clave": [
+        "En la fracción usamos paréntesis \\( ( ) \\) en el 3 porque el número NO se puede tocar (ahí vive una asíntota).",
+        "En la raíz usamos corchete \\( [ \\) en el 4 porque SÍ se puede tocar."
+      ]
+    },
+    {
+      "id": "fun-dr-06",
+      "orden": 6,
+      "tipo_visual": "html_custom",
+      "titulo": "6. Ejemplo Práctico (Cálculo de Rango)",
+      "texto": "Para el Rango (las \\( y \\)), podemos usar la lógica del vértice en funciones cuadráticas, o despejar la \\( x \\) en funciones con fracciones:",
+      "niveles": ["prepa", "uni"],
+      "contenido_html": "<div class='example-card is-engineering' style='padding:15px;'><div class='custom-grid-row'><div class='box-result' style='border-color:var(--accent); background:rgba(230, 126, 34, 0.05); text-align:left;'><div style='font-weight:900; color:var(--accent); margin-bottom:10px; text-align:center;'>Método 1: Lógica (Cuadráticas)</div><div style='font-family:monospace; font-size:1.2rem; text-align:center; margin-bottom:10px;'>$$ y = x^2 + 2 $$</div><div style='font-size:0.8rem; color:var(--text-light); margin-bottom:5px;'>1. Sabemos que \\( x^2 \\) nunca es negativo. Lo mínimo que puede valer es Cero.</div><div style='font-family:monospace; font-size:1.1rem; text-align:center; margin-bottom:10px;'>$$ x^2 \\geq 0 $$</div><div style='font-size:0.8rem; color:var(--text-light); margin-bottom:5px;'>2. Sustituimos ese cero (el mínimo) en la función:</div><div style='font-family:monospace; font-size:1.1rem; text-align:center; font-weight:bold;'>$$ y \\geq 0 + 2 \\implies y \\geq 2 $$</div><div style='font-size:0.85rem; margin-top:10px; text-align:center;'><b>Rango:</b> Del 2 hacia arriba.<br><span style='font-family:monospace;'>\\( [2, \\infty) \\)</span></div></div><div class='box-result' style='border-color:var(--wrong); background:rgba(231, 76, 60, 0.05); text-align:left;'><div style='font-weight:900; color:var(--wrong); margin-bottom:10px; text-align:center;'>Método 2: Despejar X (Fracciones)</div><div style='font-family:monospace; font-size:1.2rem; text-align:center; margin-bottom:10px;'>$$ y = \\frac{1}{x} $$</div><div style='font-size:0.8rem; color:var(--text-light); margin-bottom:5px;'>1. Despejamos la \\( x \\) (las intercambiamos):</div><div style='font-family:monospace; font-size:1.1rem; text-align:center; margin-bottom:10px;'>$$ x = \\frac{1}{y} $$</div><div style='font-size:0.8rem; color:var(--text-light); margin-bottom:5px;'>2. Aplicamos la Regla de Oro a la nueva fracción (Denominador ≠ 0):</div><div style='font-family:monospace; font-size:1.1rem; text-align:center; font-weight:bold; color:var(--wrong);'>$$ y \\neq 0 $$</div><div style='font-size:0.85rem; margin-top:10px; text-align:center;'><b>Rango:</b> Todos excepto el 0.<br><span style='font-family:monospace;'>\\( (-\\infty, 0) \\cup (0, \\infty) \\)</span></div></div></div></div>",
+      "puntos_clave": [
+        "En polinomios de grado par (como \\( x^2 \\)), el rango casi siempre está restringido por el vértice de la curva.",
+        "Despejar la \\( x \\) es la técnica más segura para funciones racionales (fracciones). Lo que te quede prohibido para la \\( y \\), ese es el hueco en tu Rango."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,184 @@
+[
+  {
+    "id": "alg-123-01",
+    "nivel": "básico",
+    "tema": "Binomio al Cuadrado (+)",
+    "pregunta": "Desarrolla el siguiente binomio: $(x + 3)^2$",
+    "opciones": [
+      "$x^2 + 6x + 9$",
+      "$x^2 + 9$",
+      "$x^2 + 3x + 9$",
+      "$2x + 6$"
+    ],
+    "correcta": 0,
+    "explicacion": "$$ \\begin{aligned} \\text{1. Cuadrado:} &\\quad x^2 \\\\ \\text{2. Doble:} &\\quad 2(x)(3) = \\mathbf{6x} \\\\ \\text{3. Cuadrado:} &\\quad 3^2 = 9 \\\\ \\text{Total:} &\\quad \\mathbf{x^2 + 6x + 9} \\end{aligned} $$"
+  },
+  {
+    "id": "alg-123-02",
+    "nivel": "básico",
+    "tema": "Binomio al Cuadrado (-)",
+    "pregunta": "Desarrolla: $(x - 5)^2$",
+    "opciones": [
+      "$x^2 - 10x + 25$",
+      "$x^2 - 25$",
+      "$x^2 - 5x + 25$",
+      "$x^2 + 10x + 25$"
+    ],
+    "correcta": 0,
+    "explicacion": "Recuerda: El signo menos solo afecta al **término del medio**. $$ \\begin{aligned} (x)^2 - 2(x)(5) + (5)^2 \\\\ = \\mathbf{x^2 - 10x + 25} \\end{aligned} $$"
+  },
+  {
+    "id": "alg-123-03",
+    "nivel": "básico",
+    "tema": "Binomios Conjugados",
+    "pregunta": "Resuelve rápido: $(x + 7)(x - 7)$",
+    "opciones": [
+      "$x^2 - 49$",
+      "$x^2 + 49$",
+      "$x^2 - 14x + 49$",
+      "$x^2 - 7$"
+    ],
+    "correcta": 0,
+    "explicacion": "Al ser conjugados (gemelos con signo distinto), el centro se cancela. $$ \\begin{aligned} & (x)^2 - (7)^2 \\\\ = & \\mathbf{x^2 - 49} \\end{aligned} $$"
+  },
+  {
+    "id": "alg-123-04",
+    "nivel": "intermedio",
+    "tema": "Término Común",
+    "pregunta": "Multiplica: $(x + 2)(x + 3)$",
+    "opciones": [
+      "$x^2 + 5x + 6$",
+      "$x^2 + 6x + 5$",
+      "$x^2 + 6$",
+      "$x^2 + 5x + 5$"
+    ],
+    "correcta": 0,
+    "explicacion": "$$ \\begin{aligned} \\text{Medio (Suma):} &\\quad 2 + 3 = \\mathbf{5} \\\\ \\text{Final (Mult):} &\\quad 2 \\cdot 3 = \\mathbf{6} \\\\ \\text{Resultado:} &\\quad \\mathbf{x^2 + 5x + 6} \\end{aligned} $$"
+  },
+  {
+    "id": "alg-123-05",
+    "nivel": "avanzado",
+    "tema": "Coeficientes",
+    "pregunta": "Desarrolla: $(2x + 1)^2$",
+    "opciones": [
+      "$4x^2 + 4x + 1$",
+      "$2x^2 + 2x + 1$",
+      "$4x^2 + 1$",
+      "$4x^2 + 2x + 1$"
+    ],
+    "correcta": 0,
+    "explicacion": "¡Ojo! El cuadrado afecta también al número 2. $$ \\begin{aligned} (\\textcolor{#E74C3C}{2}x)^2 &= \\mathbf{4}x^2 \\\\ 2(2x)(1) &= 4x \\\\ 1^2 &= 1 \\end{aligned} $$"
+  },
+  {
+    "id": "alg-123-06",
+    "nivel": "avanzado",
+    "tema": "Diferencia de Cuadrados",
+    "pregunta": "¿A qué es igual $(3x - 4)(3x + 4)$?",
+    "opciones": [
+      "$9x^2 - 16$",
+      "$9x^2 + 16$",
+      "$3x^2 - 16$",
+      "$9x - 16$"
+    ],
+    "correcta": 0,
+    "explicacion": "Elevamos ambos términos al cuadrado y ponemos un menos en medio: $$ \\begin{aligned} (3x)^2 - (4)^2 \\\\ = \\mathbf{9x^2 - 16} \\end{aligned} $$"
+  },
+  {
+    "id": "alg-123-07",
+    "nivel": "intermedio",
+    "tema": "Término Común (Negativos)",
+    "pregunta": "Resuelve: $(x - 4)(x + 2)$",
+    "opciones": [
+      "$x^2 - 2x - 8$",
+      "$x^2 + 2x - 8$",
+      "$x^2 - 6x - 8$",
+      "$x^2 - 8$"
+    ],
+    "correcta": 0,
+    "explicacion": "Cuidado con los signos: $$ \\begin{aligned} \\text{Suma:} &\\quad -4 + 2 = \\mathbf{-2} \\\\ \\text{Mult:} &\\quad -4 \\cdot 2 = \\mathbf{-8} \\\\ \\text{Total:} &\\quad \\mathbf{x^2 - 2x - 8} \\end{aligned} $$"
+  },
+  {
+    "id": "alg-123-08",
+    "nivel": "avanzado",
+    "tema": "Cubo de un Binomio",
+    "pregunta": "La expansión correcta de $(a + b)^3$ es...",
+    "opciones": [
+      "$a^3 + 3a^2b + 3ab^2 + b^3$",
+      "$a^3 + b^3$",
+      "$a^3 + 3ab + b^3$",
+      "$3a + 3b$"
+    ],
+    "correcta": 0,
+    "explicacion": "No olvides los coeficientes **1, 3, 3, 1**. $$ a^3 + \\mathbf{3}a^2b + \\mathbf{3}ab^2 + b^3 $$"
+  },
+  {
+    "id": "alg-123-09",
+    "nivel": "básico",
+    "tema": "Geometría",
+    "pregunta": "El área de un cuadrado de lado $(x + 5)$ es:",
+    "opciones": [
+      "$x^2 + 10x + 25$",
+      "$x^2 + 25$",
+      "$4x + 20$",
+      "$2x + 10$"
+    ],
+    "correcta": 0,
+    "explicacion": "El área de un cuadrado es $\\text{lado} \\times \\text{lado}$, es decir, un **Binomio al Cuadrado**: $$ (x+5)^2 = \\mathbf{x^2 + 10x + 25} $$"
+  },
+  {
+    "id": "alg-123-10",
+    "nivel": "avanzado",
+    "tema": "Identificación",
+    "pregunta": "¿Qué producto notable genera $x^2 - 81$?",
+    "opciones": [
+      "$(x+9)(x-9)$",
+      "$(x-9)^2$",
+      "$(x+9)^2$",
+      "$(x-81)(x+1)$"
+    ],
+    "correcta": 0,
+    "explicacion": "Es una **Diferencia de Cuadrados**. Proviene de multiplicar binomios conjugados (suma por resta) con la raíz cuadrada de 81 (que es 9)."
+  },
+  {
+    "id": "alg-123-11",
+    "nivel": "avanzado",
+    "tema": "Binomio al Cubo (Aplicación)",
+    "pregunta": "Calcula el volumen de un cubo de lado $(x + 2)$. O sea: $(x + 2)^3$",
+    "opciones": [
+      "$x^3 + 6x^2 + 12x + 8$",
+      "$x^3 + 8$",
+      "$x^3 + 2x^2 + 4x + 8$",
+      "$3x + 6$"
+    ],
+    "correcta": 0,
+    "explicacion": "Usamos coeficientes 1, 3, 3, 1: $$ \\begin{aligned} 1(x)^3 &= x^3 \\\\ 3(x^2)(2) &= 6x^2 \\\\ 3(x)(2^2) &= 12x \\\\ 1(2)^3 &= 8 \\end{aligned} $$"
+  },
+  {
+    "id": "alg-123-12",
+    "nivel": "avanzado",
+    "tema": "Binomio al Cubo (Resta)",
+    "pregunta": "Desarrolla con cuidado: $(x - 3)^3$",
+    "opciones": [
+      "$x^3 - 9x^2 + 27x - 27$",
+      "$x^3 - 27$",
+      "$x^3 + 9x^2 + 27x + 27$",
+      "$x^3 - 3x^2 + 3x - 27$"
+    ],
+    "correcta": 0,
+    "explicacion": "En resta los signos se alternan $(+, -, +, -)$: $$ \\begin{aligned} & x^3 - 3(x^2)(3) + 3(x)(3^2) - 3^3 \\\\ = & \\mathbf{x^3 - 9x^2 + 27x - 27} \\end{aligned} $$"
+  },
+  {
+    "id": "alg-123-13",
+    "nivel": "intermedio",
+    "tema": "Término Común (Doble Negativo)",
+    "pregunta": "Resuelve: $(x - 5)(x - 2)$",
+    "opciones": [
+      "$x^2 - 7x + 10$",
+      "$x^2 - 3x + 10$",
+      "$x^2 - 7x - 10$",
+      "$x^2 + 10$"
+    ],
+    "correcta": 0,
+    "explicacion": "$$ \\begin{aligned} \\text{Suma de negativos:} &\\quad -5 - 2 = \\mathbf{-7} \\\\ \\text{Mult. (menos por menos):} &\\quad (-5)(-2) = \\mathbf{+10} \\\\ \\text{Resultado:} &\\quad \\mathbf{x^2 - 7x + 10} \\end{aligned} $$"
+  }
+]

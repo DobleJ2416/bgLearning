@@ -1,0 +1,72 @@
+[
+  {
+    "id": "gra-sin-01",
+    "nivel": "básico",
+    "tema": "Identificar el Sujeto",
+    "pregunta": "En la oración: 'Los pájaros cantan en el árbol por las mañanas', ¿cuál es el Sujeto?",
+    "opciones": [
+      "En el árbol",
+      "Cantan",
+      "Los pájaros",
+      "Por las mañanas"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-theory'><b>¿Quién realiza la acción?</b><br>Pregunta al verbo: <i>¿Quiénes cantan?</i><br>La respuesta es <b style='color:#3498DB;'>Los pájaros</b>. Todo lo demás (dónde y cuándo) es parte del predicado.</div>"
+  },
+  {
+    "id": "gra-sin-02",
+    "nivel": "básico",
+    "tema": "Núcleo del Predicado (NP)",
+    "pregunta": "¿Cuál es el Núcleo del Predicado en: 'Mi hermano mayor compró una bicicleta nueva'?",
+    "opciones": [
+      "Bicicleta",
+      "Compró",
+      "Hermano",
+      "Nueva"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-practice'><b>El Verbo manda:</b><br>El núcleo del predicado (NP) SIEMPRE es el <b>verbo conjugado</b>.<br>Aquí, la acción principal es <span style='background:rgba(230, 126, 34, 0.2); color:#F5CBA7; padding:2px 6px; border-radius:4px;'>Compró</span>. 'Hermano' es el núcleo del sujeto.</div>"
+  },
+  {
+    "id": "gra-sin-03",
+    "nivel": "intermedio",
+    "tema": "Sujeto Tácito",
+    "pregunta": "Lee la oración: 'Fuimos al cine ayer por la noche'. ¿Cuál es el sujeto?",
+    "opciones": [
+      "El cine",
+      "Ayer",
+      "Nosotros (Tácito)",
+      "La noche"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-theory'><b>El sujeto invisible:</b><br>No está escrito, pero la terminación del verbo 'Fuimos' nos dice que el sujeto es <b style='color:#9B59B6;'>Nosotros</b>.<br>Esto se llama Sujeto Tácito o Morfológico.</div>"
+  },
+  {
+    "id": "gra-sin-04",
+    "nivel": "intermedio",
+    "tema": "Núcleo del Sujeto (NS)",
+    "pregunta": "En la frase 'El pequeño gato negro duerme', ¿cuál es el Núcleo del Sujeto?",
+    "opciones": [
+      "El",
+      "Pequeño",
+      "Gato",
+      "Negro"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-practice'><b>Sustantivo principal:</b><br>El sujeto es 'El pequeño gato negro', pero la palabra más importante (sin la cual no hay sujeto) es el sustantivo <b style='color:#3498DB;'>Gato</b>.<br>'El', 'pequeño' y 'negro' son solo modificadores.</div>"
+  },
+  {
+    "id": "gra-sin-05",
+    "nivel": "avanzado",
+    "tema": "Sujeto Posposicionado (Invertido)",
+    "pregunta": "¿Cuál es el sujeto en la oración: 'Me gustan mucho las manzanas rojas'?",
+    "opciones": [
+      "Yo (implícito)",
+      "Me",
+      "Las manzanas rojas",
+      "Gustan"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-theory'><b>Cuidado con el orden:</b><br>Esta es una trampa clásica. El sujeto no siempre va al principio.<br>Pregunta: <i>¿Qué cosas me gustan?</i> Respuesta: <b style='color:#3498DB;'>Las manzanas rojas</b>.<br>El verbo 'gustan' está en plural porque 'manzanas' es el sujeto plural.</div>"
+  }
+]

@@ -1,0 +1,1449 @@
+{
+  "meta": {
+    "materia": "Matemáticas",
+    "tema": "Clasificación de Números",
+    "descripcion": "Banco de preguntas nivel Secundaria (Identificación y conceptos básicos)."
+  },
+  "preguntas": [
+    {
+      "id": 1001,
+      "pregunta": "¿Qué diferencia principal hay entre los Naturales (\\(\\mathbb{N}\\)) y los Enteros (\\(\\mathbb{Z}\\))?",
+      "opciones": ["Los Naturales tienen decimales", "Los Enteros incluyen a los negativos", "Los Naturales incluyen el cero por ley", "Son exactamente lo mismo"],
+      "correcta": 1,
+      "niveles": ["secundaria"],
+      "tema": "Naturales vs Enteros",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(52, 152, 219, 0.1); border:1px solid #3498DB; border-radius:8px;'><strong>Diferencia Clave:</strong><br>Los <strong>Naturales</strong> sirven para contar cosas que ves (1, 2, 3...).<br>Los <strong>Enteros</strong> agregan los <strong>negativos</strong> (...-3, -2, -1) y el cero para representar deudas o temperaturas bajas.</div>"
+    },
+    {
+      "id": 1002,
+      "pregunta": "Si debes $50 pesos, ¿qué número representa mejor esa deuda?",
+      "opciones": ["50 (Natural)", "50.5 (Racional)", "-50 (Entero Negativo)", "Un número Irracional"],
+      "correcta": 2,
+      "niveles": ["secundaria"],
+      "tema": "Aplicación de Enteros",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(46, 204, 113, 0.1); border:1px solid #2ECC71; border-radius:8px;'><strong>Contexto Real:</strong><br>En matemáticas, las deudas, pérdidas o profundidades bajo el mar se escriben con un signo menos (<strong>-</strong>). Por eso usamos un <strong>Entero Negativo</strong>.</div>"
+    },
+    {
+      "id": 1003,
+      "pregunta": "¿Cuál de los siguientes números NO pertenece a los Enteros?",
+      "opciones": ["-10", "0", "8", "3.5"],
+      "correcta": 3,
+      "niveles": ["secundaria"],
+      "tema": "Identificación de Enteros",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(231, 76, 60, 0.1); border:1px solid #E74C3C; border-radius:8px;'><strong>Análisis:</strong><br>Los enteros son 'saltos completos' en la recta (sin partirse). El <strong>3.5</strong> es un decimal (está partido a la mitad), así que es <strong>Racional</strong>, no entero.</div>"
+    },
+    {
+      "id": 1004,
+      "pregunta": "El número \\(\\frac{1}{2}\\) (un medio) es un ejemplo clásico de:",
+      "opciones": ["Número Natural", "Número Entero", "Número Racional", "Número Irracional"],
+      "correcta": 2,
+      "niveles": ["secundaria"],
+      "tema": "Racionales",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(243, 156, 18, 0.1); border:1px solid #F39C12; border-radius:8px;'><strong>Definición:</strong><br>La palabra <em>Racional</em> viene de 'Razón' o porción. Cualquier número que sea una fracción (división de dos enteros) es <strong>Racional (\\(\\mathbb{Q}\\))</strong>.</div>"
+    },
+    {
+      "id": 1005,
+      "pregunta": "¿Cuál es el primer número primo?",
+      "opciones": ["1", "2", "3", "0"],
+      "correcta": 1,
+      "niveles": ["secundaria"],
+      "tema": "Números Primos",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(155, 89, 182, 0.1); border:1px solid #9B59B6; border-radius:8px;'><strong>¡Cuidado!</strong><br>El 1 NO es primo. El primer primo es el <strong>2</strong> (solo se divide entre 1 y 2). Además, ¡es el único primo que es par!</div>"
+    },
+    {
+      "id": 1006,
+      "pregunta": "¿Qué hace que un número sea Irracional?",
+      "opciones": ["Tener pocos decimales", "Ser una fracción simple", "Tener decimales infinitos sin repetirse nunca", "Ser negativo"],
+      "correcta": 2,
+      "niveles": ["secundaria"],
+      "tema": "Irracionales",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(52, 73, 94, 0.1); border:1px solid #34495E; border-radius:8px;'><strong>Concepto:</strong><br>Son números 'caóticos'. Sus decimales nunca terminan y nunca siguen un patrón (como el número Pi). No se pueden escribir como fracción.</div>"
+    },
+    {
+      "id": 1007,
+      "pregunta": "¿El cero es positivo o negativo?",
+      "opciones": ["Positivo", "Negativo", "Ambos", "Ninguno (Neutro)"],
+      "correcta": 3,
+      "niveles": ["secundaria"],
+      "tema": "Propiedades del Cero",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(127, 140, 141, 0.1); border:1px solid #7F8C8D; border-radius:8px;'><strong>El Juez:</strong><br>El cero está justo en medio. No tiene signo. Es el elemento <strong>neutro</strong> que separa a los positivos de los negativos.</div>"
+    },
+    {
+      "id": 1008,
+      "pregunta": "¿Cuál de estos números es compuesto (NO es primo)?",
+      "opciones": ["2", "3", "5", "6"],
+      "correcta": 3,
+      "niveles": ["secundaria"],
+      "tema": "Primos vs Compuestos",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(230, 126, 34, 0.1); border:1px solid #E67E22; border-radius:8px;'><strong>Verificación:</strong><br>2, 3 y 5 son primos (pocos divisores).<br>El <strong>6</strong> se puede dividir entre 1, 2, 3 y 6. ¡Tiene muchos divisores! Por eso es <strong>Compuesto</strong>.</div>"
+    },
+    {
+      "id": 1009,
+      "pregunta": "¿Es verdad que 'todos los números impares son primos'?",
+      "opciones": ["Sí, siempre", "No, el 9 es impar y no es primo", "Solo si terminan en 1", "Sí, excepto el 1"],
+      "correcta": 1,
+      "niveles": ["secundaria"],
+      "tema": "Mitos Matemáticos",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(192, 57, 43, 0.1); border:1px solid #C0392B; border-radius:8px;'><strong>Contraejemplo:</strong><br>El número 9 es impar, pero \\(3 \\times 3 = 9\\), así que no es primo. Lo mismo pasa con el 15, 21, 25... Ser impar no garantiza ser primo.</div>"
+    },
+    {
+      "id": 1010,
+      "pregunta": "¿Qué forman los números Racionales e Irracionales juntos?",
+      "opciones": ["El conjunto de los Enteros", "El conjunto de los Primos", "El conjunto de los Reales", "Solo los positivos"],
+      "correcta": 2,
+      "niveles": ["secundaria"],
+      "tema": "Conjunto de los Reales",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(41, 128, 185, 0.1); border:1px solid #2980B9; border-radius:8px;'><strong>La Unión:</strong><br>Si juntas 'los que se pueden hacer fracción' con 'los que no', tienes la colección completa de la recta numérica: los números <strong>Reales (\\(\\mathbb{R}\\))</strong>.</div>"
+    },
+    {
+      "id": 1011,
+      "pregunta": "¿Cómo clasificamos al 0.25?",
+      "opciones": ["Entero", "Racional", "Irracional", "Natural"],
+      "correcta": 1,
+      "niveles": ["secundaria"],
+      "tema": "Decimales Finitos",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(26, 188, 156, 0.1); border:1px solid #1ABC9C; border-radius:8px;'><strong>Conversión:</strong><br>0.25 termina (no es infinito). De hecho, es lo mismo que un cuarto (\\(\\frac{1}{4}\\)). Al ser fracción, es <strong>Racional</strong>.</div>"
+    },
+    {
+      "id": 1012,
+      "pregunta": "Si sumas 0 a cualquier número, el número no cambia. ¿Cómo se le llama al 0?",
+      "opciones": ["Neutro Aditivo", "Neutro Multiplicativo", "Inverso", "Número Primo"],
+      "correcta": 0,
+      "niveles": ["secundaria"],
+      "tema": "Propiedades",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(149, 165, 166, 0.1); border:1px solid #95A5A6; border-radius:8px;'><strong>Propiedad:</strong><br>Como el cero no altera la suma (\\(5 + 0 = 5\\)), se le conoce como el elemento <strong>Neutro Aditivo</strong> (de la adición/suma).</div>"
+    },
+    {
+      "id": 1013,
+      "pregunta": "¿El número -7 es un número natural?",
+      "opciones": ["Sí", "No", "A veces", "Depende del libro"],
+      "correcta": 1,
+      "niveles": ["secundaria"],
+      "tema": "Conjuntos",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(231, 76, 60, 0.1); border:1px solid #E74C3C; border-radius:8px;'><strong>Definición:</strong><br>Los naturales son para contar objetos reales (manzanas). No puedes tener '-7 manzanas'. Los naturales son siempre positivos. El -7 es <strong>Entero</strong>.</div>"
+    },
+    {
+      "id": 1014,
+      "pregunta": "¿Cuál de estos números tiene una raíz cuadrada exacta (es un cuadrado perfecto)?",
+      "opciones": ["10", "12", "16", "20"],
+      "correcta": 2,
+      "niveles": ["secundaria"],
+      "tema": "Raíces Exactas",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(155, 89, 182, 0.1); border:1px solid #9B59B6; border-radius:8px;'><strong>Cálculo Mental:</strong><br>Busca un número que multiplicado por sí mismo de el valor.<br>\\(4 \\times 4 = 16\\).<br>¡Bingo! El <strong>16</strong> tiene raíz exacta.</div>"
+    },
+    {
+      "id": 1015,
+      "pregunta": "El número 0.333... (donde el 3 se repite infinitamente) es:",
+      "opciones": ["Entero", "Racional", "Irracional", "Natural"],
+      "correcta": 1,
+      "niveles": ["secundaria"],
+      "tema": "Decimales Periódicos",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(52, 152, 219, 0.1); border:1px solid #3498DB; border-radius:8px;'><strong>Ojo:</strong><br>Aunque es infinito, <strong>se repite</strong>. Eso significa que viene de una fracción (es \\(\\frac{1}{3}\\)). Todo lo que viene de fracción es <strong>Racional</strong>.</div>"
+    },
+    {
+      "id": 1016,
+      "pregunta": "Si restas \\(5 - 10\\), ¿el resultado sigue siendo un número natural?",
+      "opciones": ["Sí", "No, ahora es un Entero Negativo", "Sí, es 5", "No se puede restar"],
+      "correcta": 1,
+      "niveles": ["secundaria"],
+      "tema": "Operaciones en Conjuntos",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(230, 126, 34, 0.1); border:1px solid #D35400; border-radius:8px;'><strong>Resta:</strong><br>\\(5 - 10 = -5\\).<br>El resultado es negativo. Nos 'salimos' de los naturales y caemos en el territorio de los <strong>Enteros</strong>.</div>"
+    },
+    {
+      "id": 1017,
+      "pregunta": "¿Qué número multiplicado por cualquier otro lo deja igual (Elemento Neutro)?",
+      "opciones": ["0", "1", "10", "2"],
+      "correcta": 1,
+      "niveles": ["secundaria"],
+      "tema": "Propiedades",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(46, 204, 113, 0.1); border:1px solid #27AE60; border-radius:8px;'><strong>Propiedad:</strong><br>Cualquier número por <strong>1</strong> se queda igual (\\(8 \\times 1 = 8\\)). Por eso el 1 es el neutro de la multiplicación.</div>"
+    },
+    {
+      "id": 1018,
+      "pregunta": "Identifica el número par:",
+      "opciones": ["21", "33", "58", "101"],
+      "correcta": 2,
+      "niveles": ["secundaria"],
+      "tema": "Pares e Impares",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(52, 73, 94, 0.1); border:1px solid #2C3E50; border-radius:8px;'><strong>Regla:</strong><br>Fíjate solo en la última cifra. Si termina en 0, 2, 4, 6 u 8, es par.<br>El 5<strong>8</strong> cumple la regla.</div>"
+    },
+    {
+      "id": 1019,
+      "pregunta": "¿Cuántos números primos hay del 1 al 10?",
+      "opciones": ["2 números", "3 números", "4 números", "5 números"],
+      "correcta": 2,
+      "niveles": ["secundaria"],
+      "tema": "Conteo de Primos",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(142, 68, 173, 0.1); border:1px solid #8E44AD; border-radius:8px;'><strong>Lista:</strong><br>Los ganadores son: <strong>2, 3, 5 y 7</strong>.<br>(El 1 no juega, el 9 es 3x3, y los pares >2 no son primos). Total: 4 números.</div>"
+    },
+    {
+      "id": 1020,
+      "pregunta": "La raíz cuadrada de 2 (\\(\\sqrt{2} \\approx 1.414...\\)) es un ejemplo famoso de:",
+      "opciones": ["Número Racional", "Número Entero", "Número Irracional", "Número Natural"],
+      "correcta": 2,
+      "niveles": ["secundaria"],
+      "tema": "Irracionales Famosos",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(192, 57, 43, 0.1); border:1px solid #C0392B; border-radius:8px;'><strong>Clásico:</strong><br>No existe ninguna fracción que de exactamente \\(\\sqrt{2}\\). Sus decimales siguen y siguen sin orden. Es el rey de los <strong>Irracionales</strong>.</div>"
+    },
+    {
+      "id": 1021,
+      "pregunta": "¿Qué pasa si sumas dos números impares? (Ej: 3 + 5)",
+      "opciones": ["El resultado siempre es par", "El resultado siempre es impar", "El resultado es primo", "Depende de los números"],
+      "correcta": 0,
+      "niveles": ["secundaria"],
+      "tema": "Pares e Impares",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(52, 152, 219, 0.1); border:1px solid #3498DB; border-radius:8px;'><strong>Regla de Paridad:</strong><br>Impar + Impar = <strong>Par</strong>.<br>Piénsalo así: si tienes dos grupos con un 'sobrante' cada uno, al juntarlos, los dos sobrantes forman una pareja nueva.</div>"
+    },
+    {
+      "id": 1022,
+      "pregunta": "¿Cuál es el valor absoluto de -8? (Escrito como \\(|-8|\\))",
+      "opciones": ["-8", "8", "0", "16"],
+      "correcta": 1,
+      "niveles": ["secundaria"],
+      "tema": "Valor Absoluto",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(46, 204, 113, 0.1); border:1px solid #2ECC71; border-radius:8px;'><strong>Distancia:</strong><br>El valor absoluto mide la <strong>distancia</strong> al cero. No importa si estás a la izquierda (-8) o derecha (8), la distancia son <strong>8 pasos</strong>. Siempre es positivo.</div>"
+    },
+    {
+      "id": 1023,
+      "pregunta": "¿El número \\(\\frac{8}{2}\\) pertenece a los números naturales?",
+      "opciones": ["Sí, porque es igual a 4", "No, porque es una fracción", "Solo es racional", "Es irracional"],
+      "correcta": 0,
+      "niveles": ["secundaria"],
+      "tema": "Clasificación Trampa",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(241, 196, 15, 0.1); border:1px solid #F1C40F; border-radius:8px;'><strong>Simplifica primero:</strong><br>Aunque parece fracción, \\(8 \\div 2 = 4\\). El 4 es un número entero positivo, por lo tanto, <strong>sí es Natural</strong>. ¡No te dejes engañar por la forma!</div>"
+    },
+    {
+      "id": 1024,
+      "pregunta": "¿Cuál de las siguientes afirmaciones sobre el cero es FALSA?",
+      "opciones": ["Es un número entero", "Es un número racional", "Es un número natural (según definición escolar clásica)", "Es un número real"],
+      "correcta": 2,
+      "niveles": ["secundaria"],
+      "tema": "El Cero",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(231, 76, 60, 0.1); border:1px solid #E74C3C; border-radius:8px;'><strong>Definición:</strong><br>En la escuela (y la mayoría de matemáticas básicas), los Naturales empiezan en el 1 (para contar). El <strong>Cero</strong> se introduce con los Enteros.</div>"
+    },
+    {
+      "id": 1025,
+      "pregunta": "En la recta numérica, ¿dónde se ubican los números negativos?",
+      "opciones": ["A la derecha del cero", "A la izquierda del cero", "Encima del cero", "No tienen ubicación"],
+      "correcta": 1,
+      "niveles": ["secundaria"],
+      "tema": "Recta Numérica",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(52, 73, 94, 0.1); border:1px solid #34495E; border-radius:8px;'><strong>Ubicación:</strong><br>Por convención estándar, la recta crece hacia la derecha. Los números menores que cero (negativos) van a la <strong>izquierda</strong>.</div>"
+    },
+    {
+      "id": 1026,
+      "pregunta": "¿Qué resultado da dividir cualquier número (diferente de cero) entre cero? Ej: \\(\\frac{5}{0}\\)",
+      "opciones": ["0", "5", "1", "No está definido (Error)"],
+      "correcta": 3,
+      "niveles": ["secundaria"],
+      "tema": "Indefiniciones",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(192, 57, 43, 0.1); border:1px solid #C0392B; border-radius:8px;'><strong>¡Prohibido!</strong><br>No se puede dividir entre cero. No existe ningún número que multiplicado por 0 te de 5. Es una operación <strong>indefinida</strong>.</div>"
+    },
+    {
+      "id": 1027,
+      "pregunta": "¿Qué número es mayor: -5 o -2?",
+      "opciones": ["-5", "-2", "Son iguales", "Depende del contexto"],
+      "correcta": 1,
+      "niveles": ["secundaria"],
+      "tema": "Orden en Enteros",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(41, 128, 185, 0.1); border:1px solid #2980B9; border-radius:8px;'><strong>Regla de la Derecha:</strong><br>En la recta numérica, el número que está más a la derecha es mayor. El -2 está a la derecha del -5 (está 'menos lejos' del cero), así que <strong>-2 es mayor</strong>.</div>"
+    },
+    {
+      "id": 1028,
+      "pregunta": "El número decimal 0.3333... es equivalente a la fracción:",
+      "opciones": ["1/2", "1/4", "1/3", "3/10"],
+      "correcta": 2,
+      "niveles": ["secundaria"],
+      "tema": "Conversión Fracciones",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(26, 188, 156, 0.1); border:1px solid #16A085; border-radius:8px;'><strong>Equivalencia:</strong><br>Si divides 1 entre 3, el residuo nunca termina y se repite el 3 infinitamente. \\(\\frac{1}{3} = 0.\\overline{3}\\).</div>"
+    },
+    {
+      "id": 1029,
+      "pregunta": "¿Cuál de estos números es un Entero positivo?",
+      "opciones": ["-5", "0.8", "10", "-1"],
+      "correcta": 2,
+      "niveles": ["secundaria"],
+      "tema": "Identificación Básica",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(142, 68, 173, 0.1); border:1px solid #8E44AD; border-radius:8px;'><strong>Selección:</strong><br>El -5 y -1 son negativos. El 0.8 es decimal (Racional). El <strong>10</strong> es el único entero positivo de la lista.</div>"
+    },
+    {
+      "id": 1030,
+      "pregunta": "¿Cuál es el opuesto (inverso aditivo) de 7?",
+      "opciones": ["1/7", "-7", "0", "7"],
+      "correcta": 1,
+      "niveles": ["secundaria"],
+      "tema": "Inverso Aditivo",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(230, 126, 34, 0.1); border:1px solid #D35400; border-radius:8px;'><strong>Concepto:</strong><br>El opuesto es el número que, al sumarlo, te da 0. Si tienes 7 y le restas 7 (o sumas -7), llegas a cero.</div>"
+    },
+    {
+      "id": 1031,
+      "pregunta": "Si un número NO tiene parte decimal y es mayor que cero, es seguro que es:",
+      "opciones": ["Natural", "Irracional", "Negativo", "Imaginario"],
+      "correcta": 0,
+      "niveles": ["secundaria"],
+      "tema": "Definición Naturales",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(39, 174, 96, 0.1); border:1px solid #27AE60; border-radius:8px;'><strong>Lógica:</strong><br>Los números sin decimales son Enteros. Si además es positivo (mayor que cero), cae en la categoría de los <strong>Naturales</strong> (1, 2, 3...).</div>"
+    },
+    {
+      "id": 1032,
+      "pregunta": "Todos los números naturales son también:",
+      "opciones": ["Enteros, Racionales y Reales", "Solo Enteros", "Irracionales", "Negativos"],
+      "correcta": 0,
+      "niveles": ["secundaria"],
+      "tema": "Jerarquía de Conjuntos",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(52, 152, 219, 0.1); border:1px solid #2980B9; border-radius:8px;'><strong>Muñecas Rusas:</strong><br>Recuerda el diagrama: Los Naturales están dentro de los Enteros, que están dentro de los Racionales, que están dentro de los Reales. ¡Son todo eso a la vez!</div>"
+    },
+    {
+      "id": 1033,
+      "pregunta": "¿Qué propiedad cumple el número 1 en la multiplicación?",
+      "opciones": ["Absorbe el valor (todo se vuelve 1)", "Es el elemento neutro (no cambia el valor)", "Invierte el signo", "Duplica el valor"],
+      "correcta": 1,
+      "niveles": ["secundaria"],
+      "tema": "Propiedades",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(127, 140, 141, 0.1); border:1px solid #7F8C8D; border-radius:8px;'><strong>Identidad:</strong><br>Multiplicar por 1 es como mirarse en un espejo. El número no cambia. \\(5 \\times 1 = 5\\). Se llama <strong>Elemento Neutro Multiplicativo</strong>.</div>"
+    },
+    {
+      "id": 1034,
+      "pregunta": "¿Cuál de estos números está más alejado del cero?",
+      "opciones": ["-20", "15", "5", "-2"],
+      "correcta": 0,
+      "niveles": ["secundaria"],
+      "tema": "Valor Absoluto",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(155, 89, 182, 0.1); border:1px solid #8E44AD; border-radius:8px;'><strong>Comparar Distancias:</strong><br>Calcula los valores absolutos:<br>|-20| = 20<br>|15| = 15<br>El 20 es mayor que 15. El <strong>-20</strong> está más lejos.</div>"
+    },
+    {
+      "id": 1035,
+      "pregunta": "¿Existe algún número entero entre 3 y 4?",
+      "opciones": ["Sí, el 3.5", "Sí, infinitos", "No, no hay enteros intermedios", "Sí, el raíz de 3"],
+      "correcta": 2,
+      "niveles": ["secundaria"],
+      "tema": "Discreción de Enteros",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(231, 76, 60, 0.1); border:1px solid #C0392B; border-radius:8px;'><strong>Saltos:</strong><br>Los números enteros son discretos (dan saltos). Del 3 saltas directo al 4. Entre ellos hay infinitos reales (3.1, 3.2...), pero <strong>ningún entero</strong>.</div>"
+    },
+    {
+      "id": 1036,
+      "pregunta": "El conjunto de números que NO pueden escribirse como fracción se llama:",
+      "opciones": ["Racionales", "Imaginarios", "Irracionales", "Nulos"],
+      "correcta": 2,
+      "niveles": ["secundaria"],
+      "tema": "Definición Irracionales",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(22, 160, 133, 0.1); border:1px solid #16A085; border-radius:8px;'><strong>Prefijo 'Ir':</strong><br>Irracional significa 'no racional' (no ración, no fracción). Son los números con decimales infinitos sin periodo.</div>"
+    },
+    {
+      "id": 1037,
+      "pregunta": "¿Cómo se representa el conjunto de los Enteros?",
+      "opciones": ["Letra N", "Letra Z", "Letra Q", "Letra R"],
+      "correcta": 1,
+      "niveles": ["secundaria"],
+      "tema": "Simbología",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(52, 152, 219, 0.1); border:1px solid #3498DB; border-radius:8px;'><strong>Origen:</strong><br>La <strong>Z</strong> viene del alemán <em>Zahlen</em>, que significa 'Números'. <br>N = Naturales<br>Q = Racionales (Quotient)<br>R = Reales.</div>"
+    },
+    {
+      "id": 1038,
+      "pregunta": "Si multiplicas un número negativo por uno positivo, el resultado es:",
+      "opciones": ["Positivo", "Negativo", "Cero", "Imaginario"],
+      "correcta": 1,
+      "niveles": ["secundaria"],
+      "tema": "Ley de Signos",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(243, 156, 18, 0.1); border:1px solid #F39C12; border-radius:8px;'><strong>Ley de Signos:</strong><br>Signos diferentes dan negativo (el amigo de mi enemigo es mi enemigo).<br>\\((- \\times + = -\\)</div>"
+    },
+    {
+      "id": 1039,
+      "pregunta": "¿Cuál de los siguientes es un número mixto?",
+      "opciones": ["0.5", "3/4", "2 1/2", "10"],
+      "correcta": 2,
+      "niveles": ["secundaria"],
+      "tema": "Tipos de Fracciones",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(149, 165, 166, 0.1); border:1px solid #7F8C8D; border-radius:8px;'><strong>Mezcla:</strong><br>Un número mixto tiene una parte entera y una parte fraccionaria juntas. Ejemplo: 2 enteros y un medio (2 1/2).</div>"
+    },
+    {
+      "id": 1040,
+      "pregunta": "¿Qué número es a la vez par y primo?",
+      "opciones": ["El 1", "El 2", "El 4", "El 9"],
+      "correcta": 1,
+      "niveles": ["secundaria"],
+      "tema": "Primos Especiales",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(46, 204, 113, 0.1); border:1px solid #2ECC71; border-radius:8px;'><strong>El Único:</strong><br>El <strong>2</strong> es el único número que cumple ambas condiciones. Todos los demás pares se dividen entre 2, por lo que son compuestos.</div>"
+    },
+    {
+      "id": 1041,
+      "pregunta": "Un elevador baja 3 pisos desde la planta baja. ¿Qué número representa su posición?",
+      "opciones": ["3", "-3", "0.3", "1/3"],
+      "correcta": 1,
+      "niveles": ["secundaria"],
+      "tema": "Enteros en la Vida Real",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(52, 152, 219, 0.1); border:1px solid #3498DB; border-radius:8px;'><strong>Aplicación:</strong><br>Lo que está 'bajo cero' o bajo el nivel del suelo siempre se marca con <strong>enteros negativos</strong>.</div>"
+    },
+    {
+      "id": 1042,
+      "pregunta": "¿El número 3.14 es exactamente lo mismo que Pi (\\(\\pi\\))?",
+      "opciones": ["Sí, son idénticos", "No, 3.14 es solo una aproximación corta", "No, Pi es más pequeño", "Sí, para la ciencia son iguales"],
+      "correcta": 1,
+      "niveles": ["secundaria"],
+      "tema": "Diferencia Racional vs Irracional",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(231, 76, 60, 0.1); border:1px solid #E74C3C; border-radius:8px;'><strong>Error Común:</strong><br>3.14 tiene fin (es Racional).<br>\\(\\pi\\) es infinito (es Irracional).<br>Usamos 3.14 por facilidad, pero <strong>no son el mismo número</strong>.</div>"
+    },
+    {
+      "id": 1043,
+      "pregunta": "Si haces la operación \\(10 \\div 2\\), el resultado pertenece a:",
+      "opciones": ["Solo a los Racionales", "A los Naturales y Enteros", "A los Irracionales", "Solo a las fracciones"],
+      "correcta": 1,
+      "niveles": ["secundaria"],
+      "tema": "Operación y Clasificación",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(46, 204, 113, 0.1); border:1px solid #2ECC71; border-radius:8px;'><strong>Analiza:</strong><br>\\(10 \\div 2 = 5\\).<br>El 5 es un número entero y positivo, así que es <strong>Natural</strong>. (Recuerda que también es Entero, Racional y Real).</div>"
+    },
+    {
+      "id": 1044,
+      "pregunta": "¿Cuántos números enteros hay entre -2 y +2?",
+      "opciones": ["2", "3", "4", "5"],
+      "correcta": 1,
+      "niveles": ["secundaria"],
+      "tema": "Conteo en la Recta",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(155, 89, 182, 0.1); border:1px solid #9B59B6; border-radius:8px;'><strong>Cuéntalos:</strong><br>Los enteros 'atrapados' en medio son: <strong>-1, 0 y 1</strong>.<br>Son 3 números en total.</div>"
+    },
+    {
+      "id": 1045,
+      "pregunta": "Si un número (mayor que 5) termina en 5, ¿puede ser primo?",
+      "opciones": ["Sí, siempre", "No, nunca", "A veces", "Depende"],
+      "correcta": 1,
+      "niveles": ["secundaria"],
+      "tema": "Criterios de Divisibilidad",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(243, 156, 18, 0.1); border:1px solid #F39C12; border-radius:8px;'><strong>Regla del 5:</strong><br>Cualquier número que termine en 5 se puede dividir entre 5 (ej: 15, 25, 35). Por lo tanto, es <strong>Compuesto</strong>, jamás será primo.</div>"
+    },
+    {
+      "id": 1046,
+      "pregunta": "¿Cuál de estos conjuntos es el más 'pequeño' (está contenido en los otros)?",
+      "opciones": ["Reales", "Enteros", "Racionales", "Naturales"],
+      "correcta": 3,
+      "niveles": ["secundaria"],
+      "tema": "Jerarquía de Conjuntos",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(52, 73, 94, 0.1); border:1px solid #2C3E50; border-radius:8px;'><strong>Muñeca más chica:</strong><br>Los <strong>Naturales</strong> son el grupo base. Todos los naturales son enteros, pero no al revés. Es el conjunto más 'exclusivo' de esta lista.</div>"
+    },
+    {
+      "id": 1047,
+      "pregunta": "¿Qué número representa la 'nada' o un conjunto vacío?",
+      "opciones": ["1", "-1", "0", "Infinito"],
+      "correcta": 2,
+      "niveles": ["secundaria"],
+      "tema": "Concepto de Cero",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(127, 140, 141, 0.1); border:1px solid #7F8C8D; border-radius:8px;'><strong>Definición:</strong><br>El <strong>cero (0)</strong> es el símbolo matemático para la ausencia de cantidad.</div>"
+    },
+    {
+      "id": 1048,
+      "pregunta": "El número decimal 0.75 se clasifica como:",
+      "opciones": ["Entero", "Racional", "Irracional", "Imaginario"],
+      "correcta": 1,
+      "niveles": ["secundaria"],
+      "tema": "Decimales Exactos",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(39, 174, 96, 0.1); border:1px solid #27AE60; border-radius:8px;'><strong>Fracción:</strong><br>0.75 son tres cuartos (\\(\\frac{3}{4}\\)). Como viene de una fracción, pertenece a los <strong>Racionales</strong>.</div>"
+    },
+    {
+      "id": 1049,
+      "pregunta": "¿Los números negativos pueden ser pares o impares?",
+      "opciones": ["No, solo los positivos", "Sí, se aplica la misma regla", "Solo los pares existen en negativo", "No tiene sentido"],
+      "correcta": 1,
+      "niveles": ["secundaria"],
+      "tema": "Paridad en Enteros",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(52, 152, 219, 0.1); border:1px solid #2980B9; border-radius:8px;'><strong>Sí existen:</strong><br>Un número es par si se divide entre 2. <br>-4 entre 2 es -2 (exacto), así que <strong>-4 es par</strong>. La regla aplica a todos los enteros.</div>"
+    },
+    {
+      "id": 1050,
+      "pregunta": "¿Por qué número tienes que multiplicar al 2 para que se convierta en 1?",
+      "opciones": ["Por -2", "Por 0.5 (un medio)", "Por 0", "Por 1"],
+      "correcta": 1,
+      "niveles": ["secundaria"],
+      "tema": "Inversos",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(230, 126, 34, 0.1); border:1px solid #D35400; border-radius:8px;'><strong>Recíproco:</strong><br>Necesitas la 'mitad' de 2. \\(2 \\times 0.5 = 1\\). Ese 0.5 es el inverso multiplicativo.</div>"
+    },
+    {
+      "id": 1051,
+      "pregunta": "¿Los números naturales tienen fin?",
+      "opciones": ["Sí, terminan en un billón", "No, son infinitos", "Sí, cuando se acaba la tinta", "Depende"],
+      "correcta": 1,
+      "niveles": ["secundaria"],
+      "tema": "Infinitud",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(142, 68, 173, 0.1); border:1px solid #8E44AD; border-radius:8px;'><strong>Sin fin:</strong><br>Siempre puedes sumar +1 al número más grande que imagines. Nunca terminan. Son <strong>infinitos</strong>.</div>"
+    },
+    {
+      "id": 1052,
+      "pregunta": "Si sumas dos números negativos (ej: -3 + -2), el resultado es:",
+      "opciones": ["Positivo", "Negativo", "Cero", "Se cancelan"],
+      "correcta": 1,
+      "niveles": ["secundaria"],
+      "tema": "Suma de Enteros",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(192, 57, 43, 0.1); border:1px solid #C0392B; border-radius:8px;'><strong>Acumular Deuda:</strong><br>Si debes 3 y pides prestados otros 2, ¡ahora debes más! La deuda crece. El resultado sigue siendo <strong>negativo</strong> (-5).</div>"
+    },
+    {
+      "id": 1053,
+      "pregunta": "De esta lista, ¿cuál número NO es primo?",
+      "opciones": ["7", "11", "13", "15"],
+      "correcta": 3,
+      "niveles": ["secundaria"],
+      "tema": "Identificación de Primos",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(241, 196, 15, 0.1); border:1px solid #F1C40F; border-radius:8px;'><strong>Tablas:</strong><br>El 15 aparece en la tabla del 3 y del 5 (\\(3 \\times 5 = 15\\)). Como tiene divisores, es <strong>compuesto</strong>. (Los otros solo aparecen en la tabla del 1).</div>"
+    },
+    {
+      "id": 1054,
+      "pregunta": "¿Qué pasa con los signos en -(-5)?",
+      "opciones": ["Se vuelve -5", "Se vuelve +5", "Es cero", "Es error"],
+      "correcta": 1,
+      "niveles": ["secundaria"],
+      "tema": "Signos Dobles",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(46, 204, 113, 0.1); border:1px solid #27AE60; border-radius:8px;'><strong>El opuesto del opuesto:</strong><br>El signo menos significa 'opuesto'. El opuesto de 'deber 5' es 'tener 5'. Menos por menos da <strong>más (+)</strong>.</div>"
+    },
+    {
+      "id": 1055,
+      "pregunta": "1.º, 2.º y 3.º son números...",
+      "opciones": ["Cardinales (Cantidad)", "Ordinales (Orden)", "Nominales", "Racionales"],
+      "correcta": 1,
+      "niveles": ["secundaria"],
+      "tema": "Uso de Naturales",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(52, 152, 219, 0.1); border:1px solid #3498DB; border-radius:8px;'><strong>Orden:</strong><br>Sirven para ordenar, no para contar cantidad. Indican una posición. Por eso se llaman <strong>Ordinales</strong>.</div>"
+    },
+    {
+      "id": 1056,
+      "pregunta": "En la recta numérica, ¿qué número está a la derecha del -1?",
+      "opciones": ["-2", "-5", "0", "-1.5"],
+      "correcta": 2,
+      "niveles": ["secundaria"],
+      "tema": "Posición en la Recta",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(22, 160, 133, 0.1); border:1px solid #16A085; border-radius:8px;'><strong>Derecha = Mayor:</strong><br>El 0 es mayor que -1, así que va a su derecha. (Los números como -2 o -5 son más 'negativos', van a la izquierda).</div>"
+    },
+    {
+      "id": 1057,
+      "pregunta": "Si tienes un número par y le sumas 1, el resultado siempre será:",
+      "opciones": ["Par", "Impar", "Primo", "Racional"],
+      "correcta": 1,
+      "niveles": ["secundaria"],
+      "tema": "Secuencia de Paridad",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(155, 89, 182, 0.1); border:1px solid #8E44AD; border-radius:8px;'><strong>Uno sí, uno no:</strong><br>Los números van: par, impar, par, impar...<br>Si estás en un escalón PAR y subes 1, llegas a un <strong>Impar</strong>.</div>"
+    },
+    {
+      "id": 1058,
+      "pregunta": "¿Qué es una fracción 'propia'?",
+      "opciones": ["La que vale más que 1 entero (5/4)", "La que vale menos que 1 entero (1/2)", "La que tiene números negativos", "La que es exacta"],
+      "correcta": 1,
+      "niveles": ["secundaria"],
+      "tema": "Tipos de Fracciones",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(211, 84, 0, 0.1); border:1px solid #D35400; border-radius:8px;'><strong>Menos de 1:</strong><br>Es cuando la parte de arriba es más chica que la de abajo (ej: 1/2). Representa solo una parte de un entero, no el entero completo.</div>"
+    },
+    {
+      "id": 1059,
+      "pregunta": "El número 1,000,000 (un millón) pertenece a:",
+      "opciones": ["Solo a los Naturales", "A todos (Natural, Entero, Racional, Real)", "Solo a los Reales", "Solo a los Enteros"],
+      "correcta": 1,
+      "niveles": ["secundaria"],
+      "tema": "Pertenencia Global",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(44, 62, 80, 0.1); border:1px solid #34495E; border-radius:8px;'><strong>Acumulación:</strong><br>Al ser un número de contar, es Natural. Y como los Naturales están dentro de todos los demás grupos (Matrioshkas), ¡pertenece a <strong>todos</strong>!</div>"
+    },
+    {
+      "id": 1060,
+      "pregunta": "¿Cuál de los siguientes números es un ejemplo de Irracional?",
+      "opciones": ["0.5", "3/4", "3.14159... (Pi)", "2"],
+      "correcta": 2,
+      "niveles": ["secundaria"],
+      "tema": "Irracionales Comunes",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(192, 57, 43, 0.1); border:1px solid #C0392B; border-radius:8px;'><strong>Identificación:</strong><br>0.5 y 3/4 son racionales. 2 es entero.<br><strong>Pi (\\(\\pi\\))</strong> es el irracional por excelencia: infinito y sin repetición.</div>"
+    },
+    {
+      "id": 2001,
+      "pregunta": "Si un número pertenece al conjunto de los Enteros (\\(\\mathbb{Z}\\)), ¿podemos afirmar que necesariamente es Racional (\\(\\mathbb{Q}\\))?",
+      "opciones": ["Sí, porque \\(\\mathbb{Z}\\) es un subconjunto de \\(\\mathbb{Q}\\)", "No, son conjuntos separados", "Solo si es positivo", "Solo si es cero"],
+      "correcta": 0,
+      "niveles": ["prepa"],
+      "tema": "Jerarquía de Conjuntos",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(52, 152, 219, 0.1); border:1px solid #3498DB; border-radius:8px;'><strong>Inclusión:</strong><br>Todo entero \\(k\\) se puede expresar como la fracción \\(k/1\\). Por lo tanto, el conjunto \\(\\mathbb{Z}\\) está completamente contenido dentro de \\(\\mathbb{Q}\\).</div>"
+    },
+    {
+      "id": 2002,
+      "pregunta": "¿Qué distingue a los números Irracionales (\\(\\mathbb{I}\\)) de los Racionales en cuanto a su expansión decimal?",
+      "opciones": ["Los Irracionales tienen decimales finitos", "Los Irracionales tienen decimales infinitos NO periódicos", "Los Racionales no tienen decimales", "No hay diferencia visible"],
+      "correcta": 1,
+      "niveles": ["prepa"],
+      "tema": "Decimales Irracionales",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(231, 76, 60, 0.1); border:1px solid #E74C3C; border-radius:8px;'><strong>Caos vs Orden:</strong><br>Los Racionales o terminan o se repiten (periodo). Los <strong>Irracionales</strong> son infinitos y no siguen ningún patrón repetitivo (son caóticos).</div>"
+    },
+    {
+      "id": 2003,
+      "pregunta": "El conjunto de los números Reales (\\(\\mathbb{R}\\)) se forma mediante la unión de:",
+      "opciones": ["Naturales y Enteros", "Racionales e Irracionales", "Enteros y Complejos", "Positivos y Negativos"],
+      "correcta": 1,
+      "niveles": ["prepa"],
+      "tema": "Definición de Reales",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(46, 204, 113, 0.1); border:1px solid #2ECC71; border-radius:8px;'><strong>La Recta Completa:</strong><br>Los Reales abarcan toda la recta numérica. Se componen de 'los que se pueden hacer fracción' (\\(\\mathbb{Q}\\)) más 'los que no' (\\(\\mathbb{I}\\)).</div>"
+    },
+    {
+      "id": 2004,
+      "pregunta": "¿Cuál es la característica principal de los números Naturales (\\(\\mathbb{N}\\)) según la teoría?",
+      "opciones": ["Incluyen a los negativos", "Sirven para contar cardinalidad y orden", "Incluyen fracciones", "Son lo mismo que los Reales"],
+      "correcta": 1,
+      "niveles": ["prepa"],
+      "tema": "Uso de Naturales",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(243, 156, 18, 0.1); border:1px solid #F39C12; border-radius:8px;'><strong>Doble Función:</strong><br>Se usan como Cardinales (para indicar cantidad: 1, 2, 3...) y como Ordinales (para indicar posición: 1.º, 2.º, 3.º...).</div>"
+    },
+    {
+      "id": 2005,
+      "pregunta": "¿Por qué el número \\(\\pi\\) no puede escribirse como una fracción \\(a/b\\) de enteros?",
+      "opciones": ["Porque es muy grande", "Porque es negativo", "Porque es Irracional", "Porque es un número imaginario"],
+      "correcta": 2,
+      "niveles": ["prepa"],
+      "tema": "Naturaleza de Pi",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(155, 89, 182, 0.1); border:1px solid #9B59B6; border-radius:8px;'><strong>Definición:</strong><br>Por definición, un número <strong>Irracional</strong> es aquel que es imposible de representar como la razón (división) de dos números enteros.</div>"
+    },
+    {
+      "id": 2006,
+      "pregunta": "El número \\(\\sqrt{25}\\) pertenece a:",
+      "opciones": ["Solo a los Naturales", "A los Naturales, Enteros, Racionales y Reales", "Solo a los Racionales", "A los Irracionales"],
+      "correcta": 1,
+      "niveles": ["prepa"],
+      "tema": "Clasificación Completa",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(52, 73, 94, 0.1); border:1px solid #34495E; border-radius:8px;'><strong>Matrioshkas:</strong><br>\\(\\sqrt{25} = 5\\). El 5 es Natural. Al ser Natural, automáticamente pertenece a todas las 'muñecas' más grandes (Enteros, Racionales, Reales).</div>"
+    },
+    {
+      "id": 2007,
+      "pregunta": "¿Cuál es la diferencia entre los Reales (\\(\\mathbb{R}\\)) y los Complejos (\\(\\mathbb{C}\\))?",
+      "opciones": ["Los Reales son un plano", "Los Complejos incluyen raíces de negativos (plano expandido)", "No hay diferencia", "Los Reales son más grandes"],
+      "correcta": 1,
+      "niveles": ["prepa"],
+      "tema": "Reales vs Complejos",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(22, 160, 133, 0.1); border:1px solid #16A085; border-radius:8px;'><strong>Dimensión:</strong><br>Los Reales son una línea (1D). Los Complejos son un plano (2D) que permite resolver raíces pares de números negativos (como \\(\\sqrt{-1}\\)).</div>"
+    },
+    {
+      "id": 2008,
+      "pregunta": "¿Qué fórmula general representa a cualquier número impar (non)?",
+      "opciones": ["\\(2n\\)", "\\(n + 1\\)", "\\(2n + 1\\)", "\\(3n\\)"],
+      "correcta": 2,
+      "niveles": ["prepa"],
+      "tema": "Pares y Nones",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(211, 84, 0, 0.1); border:1px solid #D35400; border-radius:8px;'><strong>Algebraicamente:</strong><br>Si \\(2n\\) asegura que el número sea par (divisible por 2), al sumar 1 (\\(2n+1\\)) garantizamos que sobre 1, convirtiéndolo en impar.</div>"
+    },
+    {
+      "id": 2009,
+      "pregunta": "¿El número 0 es considerado un número primo?",
+      "opciones": ["Sí", "No", "A veces", "Depende del autor"],
+      "correcta": 1,
+      "niveles": ["prepa"],
+      "tema": "Definición de Primos",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(192, 57, 43, 0.1); border:1px solid #C0392B; border-radius:8px;'><strong>Regla de divisores:</strong><br>Un primo debe tener exactamente 2 divisores distintos. El 0 tiene infinitos divisores (0/1, 0/2, 0/3...), por lo tanto <strong>no es primo</strong> (ni compuesto convencional).</div>"
+    },
+    {
+      "id": 2010,
+      "pregunta": "¿Cuál es el único número primo que es par?",
+      "opciones": ["4", "2", "1", "6"],
+      "correcta": 1,
+      "niveles": ["prepa"],
+      "tema": "Primos Especiales",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(41, 128, 185, 0.1); border:1px solid #2980B9; border-radius:8px;'><strong>La Excepción:</strong><br>El 2 es primo (divisible entre 1 y 2). Cualquier otro número par mayor que 2 es divisible entre 2, lo que lo hace compuesto.</div>"
+    },
+    {
+      "id": 2011,
+      "pregunta": "Identifica el número compuesto en la siguiente lista:",
+      "opciones": ["13", "19", "27", "29"],
+      "correcta": 2,
+      "niveles": ["prepa"],
+      "tema": "Primos vs Compuestos",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(142, 68, 173, 0.1); border:1px solid #8E44AD; border-radius:8px;'><strong>Factores:</strong><br>13, 19 y 29 solo tienen dos divisores. El 27 es \\(3 \\times 9\\) (o \\(3^3\\)). Al tener más divisores, es <strong>Compuesto</strong>.</div>"
+    },
+    {
+      "id": 2012,
+      "pregunta": "¿Todo número decimal periódico pertenece a los Racionales?",
+      "opciones": ["Sí, siempre", "No, son Irracionales", "Solo si el periodo es 0", "No, son Trascendentes"],
+      "correcta": 0,
+      "niveles": ["prepa"],
+      "tema": "Decimales Periódicos",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(39, 174, 96, 0.1); border:1px solid #27AE60; border-radius:8px;'><strong>Regla:</strong><br>Si un decimal tiene un patrón que se repite (periodo), matemáticamente se puede transformar en una fracción. Por lo tanto, <strong>siempre es Racional</strong>.</div>"
+    },
+    {
+      "id": 2013,
+      "pregunta": "¿Qué conjunto numérico introduce el número cero?",
+      "opciones": ["Naturales (N)", "Enteros (Z)", "Racionales (Q)", "Irracionales (I)"],
+      "correcta": 1,
+      "niveles": ["prepa"],
+      "tema": "Evolución de Conjuntos",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(230, 126, 34, 0.1); border:1px solid #E67E22; border-radius:8px;'><strong>Historia:</strong><br>Los Naturales surgieron para contar (1, 2, 3...). El concepto de 'nada' (cero) y los negativos se formalizaron con el conjunto de los <strong>Enteros (\\(\\mathbb{Z}\\))</strong>.</div>"
+    },
+    {
+      "id": 2014,
+      "pregunta": "El número \\(-3/4\\) es un ejemplo de:",
+      "opciones": ["Entero Negativo", "Racional Negativo", "Irracional", "Número Imaginario"],
+      "correcta": 1,
+      "niveles": ["prepa"],
+      "tema": "Clasificación de Fracciones",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(52, 152, 219, 0.1); border:1px solid #3498DB; border-radius:8px;'><strong>Clasificación:</strong><br>Es una fracción (razón de dos enteros), por lo que es Racional. El signo no cambia su naturaleza de conjunto, solo su posición en la recta.</div>"
+    },
+    {
+      "id": 2015,
+      "pregunta": "¿Cuál es un ejemplo clásico de error al confundir 'impar' con 'primo'?",
+      "opciones": ["El número 2", "El número 9", "El número 11", "El número 7"],
+      "correcta": 1,
+      "niveles": ["prepa"],
+      "tema": "Errores Comunes",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(192, 57, 43, 0.1); border:1px solid #C0392B; border-radius:8px;'><strong>Contraejemplo:</strong><br>El 9 es impar (no divisible por 2), pero NO es primo porque \\(3 \\times 3 = 9\\). Es un número impar <strong>compuesto</strong>.</div>"
+    },
+    {
+      "id": 2016,
+      "pregunta": "Los números que tienen 'saltos exactos' sin decimales intermedios corresponden al conjunto:",
+      "opciones": ["Racionales", "Reales", "Enteros", "Complejos"],
+      "correcta": 2,
+      "niveles": ["prepa"],
+      "tema": "Naturaleza Discreta",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(127, 140, 141, 0.1); border:1px solid #7F8C8D; border-radius:8px;'><strong>Discreción:</strong><br>Los Enteros (\\(\\mathbb{Z}\\)) son discretos. Del 1 saltas al 2. No existe el 1.5 dentro de este conjunto.</div>"
+    },
+    {
+      "id": 2017,
+      "pregunta": "Si \\(x\\) es un número que no se puede escribir como fracción, entonces \\(x\\) pertenece a:",
+      "opciones": ["\\(\\mathbb{Q}\\)", "\\(\\mathbb{Z}\\)", "\\(\\mathbb{I}\\)", "\\(\\mathbb{N}\\)"],
+      "correcta": 2,
+      "niveles": ["prepa"],
+      "tema": "Definición Irracional",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(22, 160, 133, 0.1); border:1px solid #16A085; border-radius:8px;'><strong>Definición:</strong><br>Los números <strong>Irracionales (\\(\\mathbb{I}\\))</strong> son exactamente eso: aquellos que no pueden racionalizarse (ponerse en fracción).</div>"
+    },
+    {
+      "id": 2018,
+      "pregunta": "¿Qué número es el neutro aditivo en el conjunto de los Reales?",
+      "opciones": ["1", "0", "-1", "No existe"],
+      "correcta": 1,
+      "niveles": ["prepa"],
+      "tema": "Propiedades Básicas",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(44, 62, 80, 0.1); border:1px solid #34495E; border-radius:8px;'><strong>Neutro:</strong><br>El cero (0) es el número que, al sumarse a cualquier otro, no cambia su valor. Es el centro de la recta numérica real.</div>"
+    },
+    {
+      "id": 2019,
+      "pregunta": "¿Qué tipo de número es \\(0.5\\) (un decimal finito)?",
+      "opciones": ["Racional", "Irracional", "Entero", "Natural"],
+      "correcta": 0,
+      "niveles": ["prepa"],
+      "tema": "Decimales Finitos",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(230, 126, 34, 0.1); border:1px solid #D35400; border-radius:8px;'><strong>Conversión:</strong><br>Cualquier decimal que se 'detiene' (finito) puede escribirse como fracción sobre potencias de 10 (ej: 5/10). Por lo tanto, es <strong>Racional</strong>.</div>"
+    },
+    {
+      "id": 2020,
+      "pregunta": "¿El conjunto de los números Complejos (\\(\\mathbb{C}\\)) contiene al conjunto de los Reales (\\(\\mathbb{R}\\))?",
+      "opciones": ["Sí", "No, son ajenos", "No, los Reales contienen a los Complejos", "Solo a los positivos"],
+      "correcta": 0,
+      "niveles": ["prepa"],
+      "tema": "Jerarquía Mayor",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(142, 68, 173, 0.1); border:1px solid #8E44AD; border-radius:8px;'><strong>El Plano Completo:</strong><br>Los Reales son solo una línea dentro del plano Complejo (el eje horizontal). Todo número real es un complejo con parte imaginaria cero.</div>"
+    },
+    {
+      "id": 2021,
+      "pregunta": "¿Cuál es la característica principal que define a los Números Irracionales?",
+      "opciones": ["Son números negativos", "Son fracciones de enteros", "Tienen decimales infinitos no periódicos", "Son números imaginarios"],
+      "correcta": 2,
+      "niveles": ["prepa"],
+      "tema": "Definición Irracional",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(192, 57, 43, 0.1); border:1px solid #C0392B; border-radius:8px;'><strong>Sin Patrón:</strong><br>A diferencia de los racionales, los irracionales (como Pi) tienen una expansión decimal infinita que nunca se repite.</div>"
+    },
+    {
+      "id": 2022,
+      "pregunta": "El conjunto de los Racionales (\\(\\mathbb{Q}\\)) se define como:",
+      "opciones": ["Todos los números positivos", "El cociente de dos enteros (con divisor no cero)", "Todos los números con decimales", "Los números pares e impares"],
+      "correcta": 1,
+      "niveles": ["prepa"],
+      "tema": "Definición de Q",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(52, 152, 219, 0.1); border:1px solid #3498DB; border-radius:8px;'><strong>Razón:</strong><br>La definición formal es cualquier número que pueda expresarse como \\(a/b\\) donde \\(a\\) y \\(b\\) son enteros.</div>"
+    },
+    {
+      "id": 2023,
+      "pregunta": "¿Cuál de los siguientes números es Primo?",
+      "opciones": ["1", "4", "2", "9"],
+      "correcta": 2,
+      "niveles": ["prepa"],
+      "tema": "Identificación de Primos",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(39, 174, 96, 0.1); border:1px solid #27AE60; border-radius:8px;'><strong>Descarte:</strong><br>El 1 es unitario. El 4 y 9 son compuestos. El <strong>2</strong> es primo porque solo se divide entre 1 y sí mismo.</div>"
+    },
+    {
+      "id": 2024,
+      "pregunta": "Si un número tiene decimales infinitos que se repiten periódicamente (ej: 0.333...), es:",
+      "opciones": ["Racional", "Irracional", "Entero", "Indefinido"],
+      "correcta": 0,
+      "niveles": ["prepa"],
+      "tema": "Decimales Periódicos",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(241, 196, 15, 0.1); border:1px solid #F1C40F; border-radius:8px;'><strong>El Sello Racional:</strong><br>La periodicidad en los decimales es garantía de que el número proviene de una fracción. Por lo tanto, es <strong>Racional</strong>.</div>"
+    },
+    {
+      "id": 2025,
+      "pregunta": "¿Qué tipo de número es \\(10/2\\)?",
+      "opciones": ["Irracional", "Fracción pura", "Entero (y Natural)", "Complejo puro"],
+      "correcta": 2,
+      "niveles": ["prepa"],
+      "tema": "Simplificación",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(155, 89, 182, 0.1); border:1px solid #8E44AD; border-radius:8px;'><strong>Apariencias:</strong><br>Aunque se escribe como fracción, \\(10 \\div 2 = 5\\). El 5 es un número entero positivo (Natural).</div>"
+    },
+    {
+      "id": 2026,
+      "pregunta": "¿Qué letra representa al conjunto de los Números Enteros?",
+      "opciones": ["N", "Q", "Z", "R"],
+      "correcta": 2,
+      "niveles": ["prepa"],
+      "tema": "Simbología",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(52, 73, 94, 0.1); border:1px solid #34495E; border-radius:8px;'><strong>Zahlen:</strong><br>La letra <strong>Z</strong> viene del alemán 'Zahlen', que significa números. Se usa para los Enteros.</div>"
+    },
+    {
+      "id": 2027,
+      "pregunta": "¿Existe algún número que sea Racional y Entero al mismo tiempo?",
+      "opciones": ["No, son excluyentes", "Sí, todos los Enteros son Racionales", "Solo el cero", "Solo los positivos"],
+      "correcta": 1,
+      "niveles": ["prepa"],
+      "tema": "Inclusión de Conjuntos",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(230, 126, 34, 0.1); border:1px solid #D35400; border-radius:8px;'><strong>Subconjunto:</strong><br>Como cualquier entero \\(k\\) se puede escribir como \\(k/1\\), todos los enteros pertenecen también al conjunto de los Racionales.</div>"
+    },
+    {
+      "id": 2028,
+      "pregunta": "¿Cuál es la diferencia geométrica entre Reales y Complejos?",
+      "opciones": ["Recta vs Plano", "Punto vs Recta", "Son iguales", "Círculo vs Cuadrado"],
+      "correcta": 0,
+      "niveles": ["prepa"],
+      "tema": "Reales vs Complejos",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(142, 68, 173, 0.1); border:1px solid #8E44AD; border-radius:8px;'><strong>Dimensiones:</strong><br>Los <strong>Reales</strong> forman una línea recta infinita (1 dimensión). Los <strong>Complejos</strong> expanden el concepto a un plano (2 dimensiones).</div>"
+    },
+    {
+      "id": 2029,
+      "pregunta": "¿Qué conjunto numérico NO incluye al número cero de forma clásica?",
+      "opciones": ["Enteros", "Racionales", "Naturales", "Reales"],
+      "correcta": 2,
+      "niveles": ["prepa"],
+      "tema": "Conjuntos",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(46, 204, 113, 0.1); border:1px solid #27AE60; border-radius:8px;'><strong>Conteo:</strong><br>Los Naturales sirven para contar objetos existentes. Clásicamente empiezan en 1. El cero se añade formalmente con los Enteros.</div>"
+    },
+    {
+      "id": 2030,
+      "pregunta": "La suma de un número Par más un número Impar siempre resulta en:",
+      "opciones": ["Par", "Impar", "Cero", "Indefinido"],
+      "correcta": 1,
+      "niveles": ["prepa"],
+      "tema": "Paridad",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(22, 160, 133, 0.1); border:1px solid #16A085; border-radius:8px;'><strong>Lógica:</strong><br>Par (completo) + Impar (sobra 1) = Resultado con sobrante 1. Por lo tanto, el resultado siempre es <strong>Impar</strong>.</div>"
+    },
+    {
+      "id": 2031,
+      "pregunta": "¿El número 1 se clasifica como primo o compuesto?",
+      "opciones": ["Primo", "Compuesto", "Ninguno (Unitario)", "Ambos"],
+      "correcta": 2,
+      "niveles": ["prepa"],
+      "tema": "Clasificación del 1",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(127, 140, 141, 0.1); border:1px solid #7F8C8D; border-radius:8px;'><strong>Neutro:</strong><br>No cumple la regla de Primos (tener 2 divisores) ni de Compuestos (tener más de 2). Es simplemente la unidad.</div>"
+    },
+    {
+      "id": 2032,
+      "pregunta": "¿Qué uso de los números Naturales indica posición?",
+      "opciones": ["Cardinal", "Ordinal", "Nominal", "Fraccional"],
+      "correcta": 1,
+      "niveles": ["prepa"],
+      "tema": "Tipos de Naturales",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(52, 152, 219, 0.1); border:1px solid #3498DB; border-radius:8px;'><strong>Orden:</strong><br>Los números <strong>Ordinales</strong> (primero, segundo, tercero...) se usan para establecer una secuencia o jerarquía.</div>"
+    },
+    {
+      "id": 2033,
+      "pregunta": "¿Por qué decimos que los Enteros son un conjunto 'discreto'?",
+      "opciones": ["Porque son secretos", "Porque hay saltos entre un número y otro", "Porque son infinitos", "Porque incluyen decimales"],
+      "correcta": 1,
+      "niveles": ["prepa"],
+      "tema": "Naturaleza Discreta",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(192, 57, 43, 0.1); border:1px solid #C0392B; border-radius:8px;'><strong>Saltos:</strong><br>Entre el 1 y el 2 no hay ningún otro entero. Das un 'salto'. A diferencia de los Reales, que son continuos (no hay huecos).</div>"
+    },
+    {
+      "id": 2034,
+      "pregunta": "Un número cuyos decimales nunca terminan y nunca se repiten es:",
+      "opciones": ["Racional", "Entero", "Irracional", "Natural"],
+      "correcta": 2,
+      "niveles": ["prepa"],
+      "tema": "Definición Irracional",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(243, 156, 18, 0.1); border:1px solid #F39C12; border-radius:8px;'><strong>Caos:</strong><br>La falta de patrón repetitivo y la infinitud son las marcas distintivas de los números <strong>Irracionales</strong> (como Pi).</div>"
+    },
+    {
+      "id": 2035,
+      "pregunta": "Si un conjunto A está 'contenido' en B, significa que:",
+      "opciones": ["Todos los elementos de A están en B", "A es más grande que B", "A y B son iguales", "No tienen elementos en común"],
+      "correcta": 0,
+      "niveles": ["prepa"],
+      "tema": "Subconjuntos",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(46, 204, 113, 0.1); border:1px solid #27AE60; border-radius:8px;'><strong>Matrioshkas:</strong><br>Es como las muñecas rusas. Si A está dentro de B, cualquier elemento que sea de A, automáticamente es de B. (Ej: Naturales dentro de Enteros).</div>"
+    },
+    {
+      "id": 2036,
+      "pregunta": "¿Qué tiene de especial el número 2 en los números primos?",
+      "opciones": ["Es el único par primo", "Es el primo más grande", "No es primo", "Es impar"],
+      "correcta": 0,
+      "niveles": ["prepa"],
+      "tema": "Primos Únicos",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(142, 68, 173, 0.1); border:1px solid #8E44AD; border-radius:8px;'><strong>Excepción:</strong><br>Es el único número par que es primo. Todos los demás pares se dividen entre 2, por lo que son compuestos.</div>"
+    },
+    {
+      "id": 2037,
+      "pregunta": "El número -5 pertenece a:",
+      "opciones": ["Solo a los Enteros", "A los Enteros, Racionales y Reales", "Solo a los Racionales", "A los Naturales"],
+      "correcta": 1,
+      "niveles": ["prepa"],
+      "tema": "Clasificación Múltiple",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(52, 73, 94, 0.1); border:1px solid #34495E; border-radius:8px;'><strong>Pertenencia:</strong><br>Es Entero (negativo). Es Racional (-5/1). Es Real. Pertenece a toda la cadena de conjuntos superiores.</div>"
+    },
+    {
+      "id": 2038,
+      "pregunta": "Un número Compuesto se caracteriza por:",
+      "opciones": ["Ser negativo", "Tener decimales", "Tener más de dos divisores", "Ser par"],
+      "correcta": 2,
+      "niveles": ["prepa"],
+      "tema": "Definición Compuesto",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(230, 126, 34, 0.1); border:1px solid #D35400; border-radius:8px;'><strong>Estructura:</strong><br>Los compuestos son como 'edificios' hechos de ladrillos más pequeños (factores). Tienen divisores aparte del 1 y ellos mismos.</div>"
+    },
+    {
+      "id": 2039,
+      "pregunta": "A pesar de ser infinito, ¿el número Pi está en la recta de los Reales?",
+      "opciones": ["Sí", "No, es imaginario", "Solo una parte", "No, es indefinido"],
+      "correcta": 0,
+      "niveles": ["prepa"],
+      "tema": "Ubicación de Pi",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(26, 188, 156, 0.1); border:1px solid #1ABC9C; border-radius:8px;'><strong>Realidad:</strong><br>Todo número que representa una magnitud o distancia (como el perímetro de un círculo) tiene un lugar en la recta numérica. Pi es <strong>Real</strong>.</div>"
+    },
+    {
+      "id": 2040,
+      "pregunta": "¿Qué relación hay entre Naturales y Racionales?",
+      "opciones": ["Son ajenos", "Los Naturales están dentro de los Racionales", "Los Racionales están dentro de los Naturales", "Son iguales"],
+      "correcta": 1,
+      "niveles": ["prepa"],
+      "tema": "Jerarquía",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(41, 128, 185, 0.1); border:1px solid #2980B9; border-radius:8px;'><strong>Contención:</strong><br>Los Racionales (fracciones) son el conjunto mayor. Los Naturales son solo un caso particular de fracciones (las que dan entero positivo).</div>"
+    },
+    {
+      "id": 2041,
+      "pregunta": "En la analogía de las 'Matrioshkas' vista en la teoría, ¿qué conjunto contiene a todos los demás de la lista?",
+      "opciones": ["Racionales", "Enteros", "Naturales", "Reales"],
+      "correcta": 3,
+      "niveles": ["prepa"],
+      "tema": "Jerarquía de Conjuntos",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(52, 152, 219, 0.1); border:1px solid #3498DB; border-radius:8px;'><strong>El contenedor mayor:</strong><br>Según la jerarquía: Naturales \\(\\subset\\) Enteros \\(\\subset\\) Racionales \\(\\subset\\) <strong>Reales</strong>. Los Reales son la 'muñeca' más grande que abarca a todas las anteriores en la recta numérica.</div>"
+    },
+    {
+      "id": 2042,
+      "pregunta": "Según la definición formal de número par vista en teoría, ¿cómo se representa algebraicamente un número par?",
+      "opciones": ["\\(2n + 1\\)", "\\(2n\\)", "\\(n^2\\)", "\\(3n\\)"],
+      "correcta": 1,
+      "niveles": ["prepa"],
+      "tema": "Pares vs Nones",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(41, 128, 185, 0.1); border:1px solid #2980B9; border-radius:8px;'><strong>Definición:</strong><br>Un número par es aquel que tiene 'mitad exacta'. Matemáticamente, cualquier entero multiplicado por 2 (\\(2n\\)) garantiza que el resultado sea par.</div>"
+    },
+    {
+      "id": 2043,
+      "pregunta": "¿Cuál es la diferencia fundamental entre un decimal Racional y uno Irracional?",
+      "opciones": ["El Racional es negativo", "El Irracional tiene patrón periódico", "El Racional tiene patrón (finito o periódico), el Irracional es caótico", "No hay diferencia"],
+      "correcta": 2,
+      "niveles": ["prepa"],
+      "tema": "Racionales vs Irracionales",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(22, 160, 133, 0.1); border:1px solid #16A085; border-radius:8px;'><strong>Orden vs Caos:</strong><br>Los <strong>Racionales</strong> (como 1/3 = 0.333...) siempre tienen un patrón repetitivo o fin. Los <strong>Irracionales</strong> (como \\(\\pi\\)) son infinitos y sin ningún patrón predecible.</div>"
+    },
+    {
+      "id": 2044,
+      "pregunta": "El número 15 es un ejemplo de número:",
+      "opciones": ["Primo", "Compuesto", "Irracional", "Par"],
+      "correcta": 1,
+      "niveles": ["prepa"],
+      "tema": "Primos vs Compuestos",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(230, 126, 34, 0.1); border:1px solid #D35400; border-radius:8px;'><strong>Análisis:</strong><br>El 15 se puede descomponer en \\(3 \\times 5\\). Al tener divisores aparte del 1 y sí mismo, se clasifica como <strong>Compuesto</strong> ('Edificio' hecho de ladrillos más chicos).</div>"
+    },
+    {
+      "id": 2045,
+      "pregunta": "Si visualizamos los números Complejos (\\(\\mathbb{C}\\)) comparados con los Reales (\\(\\mathbb{R}\\)), la teoría dice que:",
+      "opciones": ["Los Reales son un plano y los Complejos una recta", "Los Reales son una recta y los Complejos un plano expandido", "Son dos rectas paralelas", "Los Complejos son más pequeños"],
+      "correcta": 1,
+      "niveles": ["prepa"],
+      "tema": "Reales vs Complejos",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(142, 68, 173, 0.1); border:1px solid #8E44AD; border-radius:8px;'><strong>Expansión:</strong><br>Los Reales ocupan una línea unidimensional (la recta numérica). Los Complejos expanden esto a dos dimensiones (un <strong>plano</strong>) agregando el eje imaginario.</div>"
+    },
+    {
+      "id": 2046,
+      "pregunta": "¿Qué afirmación sobre el número 9 destaca la sección '¡Cuidado!' de la teoría?",
+      "opciones": ["Que es el único primo impar", "Que es par", "Que es impar pero NO es primo", "Que es irracional"],
+      "correcta": 2,
+      "niveles": ["prepa"],
+      "tema": "Mitos Matemáticos",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(243, 156, 18, 0.1); border:1px solid #F39C12; border-radius:8px;'><strong>La Trampa:</strong><br>Muchas personas creen que 'Impar' significa 'Primo'. El 9 es el mejor contraejemplo: es Impar (no se divide entre 2) pero es <strong>Compuesto</strong> (se divide entre 3).</div>"
+    },
+    {
+      "id": 2047,
+      "pregunta": "¿Cómo se representa algebraicamente un número 'Non' (Impar)?",
+      "opciones": ["\\(2n\\)", "\\(n + 1\\)", "\\(2n + 1\\)", "\\(3n\\)"],
+      "correcta": 2,
+      "niveles": ["prepa"],
+      "tema": "Pares vs Nones",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(211, 84, 0, 0.1); border:1px solid #E67E22; border-radius:8px;'><strong>Fórmula:</strong><br>Si \\(2n\\) es par, al sumarle 1 'rompes' la paridad y te sobra uno. Por eso la fórmula de los nones es \\(2n + 1\\).</div>"
+    },
+    {
+      "id": 2048,
+      "pregunta": "Según la teoría, ¿los números negativos como -5 pertenecen a los Racionales?",
+      "opciones": ["No, solo a los Enteros", "Sí, porque se pueden escribir como -5/1", "No, los racionales son solo positivos", "Solo si tienen decimales"],
+      "correcta": 1,
+      "niveles": ["prepa"],
+      "tema": "Jerarquía de Conjuntos",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(52, 152, 219, 0.1); border:1px solid #3498DB; border-radius:8px;'><strong>Inclusión:</strong><br>Recuerda las Matrioshkas: Los Enteros están <strong>dentro</strong> de los Racionales. Todo entero \\(z\\) es racional porque \\(z = z/1\\).</div>"
+    },
+    {
+      "id": 2049,
+      "pregunta": "¿Qué tipo de número Natural se usa para describir 'llegué en 1º lugar'?",
+      "opciones": ["Cardinal", "Ordinal", "Nominal", "Racional"],
+      "correcta": 1,
+      "niveles": ["prepa"],
+      "tema": "Naturales",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(46, 204, 113, 0.1); border:1px solid #27AE60; border-radius:8px;'><strong>Posición:</strong><br>Los números naturales tienen dos apellidos: Cardinal (cantidad, ej: 5 manzanas) y <strong>Ordinal</strong> (orden/posición, ej: 5º piso).</div>"
+    },
+    {
+      "id": 2050,
+      "pregunta": "¿Cuál de estos números es Irracional?",
+      "opciones": ["\\(\\sqrt{4}\\)", "\\(\\sqrt{9}\\)", "\\(\\sqrt{2}\\)", "\\(0.333...\\)"],
+      "correcta": 2,
+      "niveles": ["prepa"],
+      "tema": "Irracionales",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(192, 57, 43, 0.1); border:1px solid #C0392B; border-radius:8px;'><strong>Identificación:</strong><br>\\(\\sqrt{4}=2\\) y \\(\\sqrt{9}=3\\) (Racionales).<br>0.333... es periódico (Racional).<br>\\(\\sqrt{2}\\) no es exacto y sus decimales no se repiten, es el único <strong>Irracional</strong> de la lista.</div>"
+    },
+    {
+      "id": 2051,
+      "pregunta": "La fracción \\(\\frac{4}{2}\\) aparenta ser racional, pero al simplificarla descubrimos que en el fondo es:",
+      "opciones": ["Solo Racional", "Natural (y Entero)", "Irracional", "Imaginaria"],
+      "correcta": 1,
+      "niveles": ["prepa"],
+      "tema": "Simplificación",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(241, 196, 15, 0.1); border:1px solid #F1C40F; border-radius:8px;'><strong>Doble identidad:</strong><br>\\(4/2 = 2\\). El 2 es un número <strong>Natural</strong>. Esto demuestra que los Naturales viven dentro de los Racionales.</div>"
+    },
+    {
+      "id": 2052,
+      "pregunta": "Según la clasificación de 'Primos vs Compuestos', ¿qué es el número 1?",
+      "opciones": ["Primo", "Compuesto", "Ninguno (Unitario)", "Par"],
+      "correcta": 2,
+      "niveles": ["prepa"],
+      "tema": "Primos vs Compuestos",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(127, 140, 141, 0.1); border:1px solid #7F8C8D; border-radius:8px;'><strong>La Excepción:</strong><br>Para ser Primo necesitas 2 divisores. Para ser Compuesto necesitas más de 2. El 1 solo tiene 1 divisor (él mismo). Por eso <strong>no es ni primo ni compuesto</strong>.</div>"
+    },
+    {
+      "id": 2053,
+      "pregunta": "¿Qué conjunto numérico se define como \\(\\{ ...-2, -1, 0, 1, 2... \\}\\)?",
+      "opciones": ["Naturales", "Racionales", "Enteros (\\(\\mathbb{Z}\\))", "Irracionales"],
+      "correcta": 2,
+      "niveles": ["prepa"],
+      "tema": "Enteros",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(41, 128, 185, 0.1); border:1px solid #2980B9; border-radius:8px;'><strong>Notación:</strong><br>Esta es la notación por extensión del conjunto de los <strong>Enteros</strong>, que incluye positivos, negativos y el cero, sin decimales.</div>"
+    },
+    {
+      "id": 2054,
+      "pregunta": "El número \\(e\\) (Euler) y \\(\\pi\\) (Pi) comparten la característica de ser:",
+      "opciones": ["Periódicos", "Enteros", "Irracionales", "Imaginarios"],
+      "correcta": 2,
+      "niveles": ["prepa"],
+      "tema": "Irracionales Famosos",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(192, 57, 43, 0.1); border:1px solid #C0392B; border-radius:8px;'><strong>Los Rebeldes:</strong><br>Como vimos en la teoría, ambos son 'rebeldes': decimales infinitos que no siguen ningún patrón. Pertenecen al conjunto \\(\\mathbb{I}\\).</div>"
+    },
+    {
+      "id": 2055,
+      "pregunta": "¿Qué números forman el conjunto de los Reales (\\(\\mathbb{R}\\))?",
+      "opciones": ["Solo los Racionales", "Racionales + Irracionales", "Solo los Enteros", "Racionales + Imaginarios"],
+      "correcta": 1,
+      "niveles": ["prepa"],
+      "tema": "Reales",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(155, 89, 182, 0.1); border:1px solid #8E44AD; border-radius:8px;'><strong>La Suma Total:</strong><br>Si tomas todos los números que se pueden hacer fracción (Racionales) y le sumas todos los que no (Irracionales), completas la recta numérica de los <strong>Reales</strong>.</div>"
+    },
+    {
+      "id": 2056,
+      "pregunta": "¿Es correcto decir que el cero es un número Racional?",
+      "opciones": ["No, es entero", "Sí, porque 0 = 0/1", "No, el cero no es nada", "Solo en álgebra superior"],
+      "correcta": 1,
+      "niveles": ["prepa"],
+      "tema": "Cero Racional",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(46, 204, 113, 0.1); border:1px solid #27AE60; border-radius:8px;'><strong>Prueba:</strong><br>Para ser racional debes poder escribirte como división de enteros. \\(0 = \\frac{0}{5}\\). Como se puede escribir así, <strong>es Racional</strong>.</div>"
+    },
+    {
+      "id": 2057,
+      "pregunta": "¿Cuál es el único número primo que también es par?",
+      "opciones": ["No existe", "El 2", "El 1", "El 4"],
+      "correcta": 1,
+      "niveles": ["prepa"],
+      "tema": "Primos",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(52, 152, 219, 0.1); border:1px solid #3498DB; border-radius:8px;'><strong>Caso Único:</strong><br>El <strong>2</strong> es par (divisible por 2) y primo (solo divisible por 1 y 2). Todos los demás pares son compuestos porque se pueden dividir entre 2.</div>"
+    },
+    {
+      "id": 2058,
+      "pregunta": "Si un número tiene decimales infinitos que se repiten (ej: 0.121212...), es:",
+      "opciones": ["Irracional", "Racional", "Entero", "Complejo"],
+      "correcta": 1,
+      "niveles": ["prepa"],
+      "tema": "Decimales Periódicos",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(26, 188, 156, 0.1); border:1px solid #1ABC9C; border-radius:8px;'><strong>El Patrón:</strong><br>La repetición (periodo) es la firma de los <strong>Racionales</strong>. Significa que ese número proviene de una división exacta de enteros.</div>"
+    },
+    {
+      "id": 2059,
+      "pregunta": "¿Qué tipo de número es -3/4?",
+      "opciones": ["Natural", "Entero", "Racional", "Irracional"],
+      "correcta": 2,
+      "niveles": ["prepa"],
+      "tema": "Racionales Negativos",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(230, 126, 34, 0.1); border:1px solid #E67E22; border-radius:8px;'><strong>Definición:</strong><br>Es una fracción de enteros. El hecho de que sea negativo no le quita lo Racional. Pertenece a \\(\\mathbb{Q}\\).</div>"
+    },
+    {
+      "id": 2060,
+      "pregunta": "Según la teoría, ¿qué números se usan para 'contar cosas reales'?",
+      "opciones": ["Reales", "Naturales", "Irracionales", "Complejos"],
+      "correcta": 1,
+      "niveles": ["prepa"],
+      "tema": "Naturales",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(39, 174, 96, 0.1); border:1px solid #27AE60; border-radius:8px;'><strong>El Origen:</strong><br>Fueron los primeros en la historia. Sirven para contar ovejas, manzanas, etc. Son los <strong>Naturales</strong> (\\(\\mathbb{N}\\)).</div>"
+    },
+    {
+      "id": 3021,
+      "pregunta": "En programación, si necesitas declarar una variable para contar el número de usuarios activos en un sistema, ¿qué conjunto numérico modela mejor esta variable?",
+      "opciones": ["Naturales (o Enteros positivos)", "Racionales (Float)", "Irracionales", "Complejos"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Aplicación: Computación",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(52, 152, 219, 0.1); border:1px solid #3498DB; border-radius:8px;'><strong>Discreción:</strong><br>No puedes tener 2.5 usuarios. Las variables de conteo (contadores, índices de arrays) son discretas y positivas, correspondiendo a los <strong>Naturales</strong>.</div>"
+    },
+    {
+      "id": 3022,
+      "pregunta": "En Ingeniería Civil, al usar \\(\\pi\\) para calcular la circunferencia de un puente, si utilizas el valor 3.1416, estás trabajando con:",
+      "opciones": ["Un número Irracional exacto", "Una aproximación Racional", "Un número Imaginario", "Un número Entero"],
+      "correcta": 1,
+      "niveles": ["uni"],
+      "tema": "Aplicación: Ingeniería",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(231, 76, 60, 0.1); border:1px solid #E74C3C; border-radius:8px;'><strong>Aproximación:</strong><br>El \\(\\pi\\) real es irracional (infinito). En ingeniería, truncamos ese valor a 3.1416, convirtiéndolo en un número <strong>Racional</strong> (decimal finito) para poder operar.</div>"
+    },
+    {
+      "id": 3023,
+      "pregunta": "En criptografía RSA (seguridad bancaria), la seguridad del algoritmo depende de la dificultad de factorizar números gigantes en:",
+      "opciones": ["Números Primos", "Números Pares", "Números Irracionales", "Números Negativos"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Aplicación: Criptografía",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(142, 68, 173, 0.1); border:1px solid #8E44AD; border-radius:8px;'><strong>Bloques fundamentales:</strong><br>Toda la seguridad web moderna se basa en que multiplicar dos <strong>Primos</strong> gigantes es fácil, pero descubrir cuáles eran (factorizar el Compuesto resultante) es casi imposible.</div>"
+    },
+    {
+      "id": 3024,
+      "pregunta": "Un ingeniero eléctrico está analizando un circuito de corriente alterna y encuentra una impedancia \\(Z = 3 + 4i\\). ¿A qué conjunto pertenece este valor?",
+      "opciones": ["Reales", "Complejos", "Irracionales", "Naturales"],
+      "correcta": 1,
+      "niveles": ["uni"],
+      "tema": "Aplicación: Electricidad",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(155, 89, 182, 0.1); border:1px solid #8E44AD; border-radius:8px;'><strong>Plano Complejo:</strong><br>En electricidad, la resistencia es la parte Real (3) y la reactancia es la parte Imaginaria (4i). Juntas forman un número <strong>Complejo</strong>.</div>"
+    },
+    {
+      "id": 3025,
+      "pregunta": "En finanzas, al calcular el interés compuesto continuo se utiliza la constante \\(e\\) (Euler). Este número es un ejemplo de:",
+      "opciones": ["Crecimiento Racional", "Constante Irracional", "Número Entero", "Número periódico"],
+      "correcta": 1,
+      "niveles": ["uni"],
+      "tema": "Aplicación: Finanzas",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(39, 174, 96, 0.1); border:1px solid #27AE60; border-radius:8px;'><strong>Naturaleza de e:</strong><br>Al igual que Pi, el número \\(e \\approx 2.718...\\) es <strong>Irracional</strong>. Modela crecimientos orgánicos y financieros continuos que no siguen saltos discretos.</div>"
+    },
+    {
+      "id": 3026,
+      "pregunta": "Un arquitecto desea diseñar una ventana con proporciones áureas (\\(\\phi \\approx 1.618...\\)). ¿Qué tipo de número está usando?",
+      "opciones": ["Racional (es una fracción exacta)", "Irracional (decimales infinitos sin patrón)", "Entero", "Imaginario"],
+      "correcta": 1,
+      "niveles": ["uni"],
+      "tema": "Aplicación: Arquitectura",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(243, 156, 18, 0.1); border:1px solid #F39C12; border-radius:8px;'><strong>Proporción Divina:</strong><br>El número de oro (\\(\\phi\\)) es <strong>Irracional</strong>. Geométricamente existe, pero numéricamente no se puede escribir como fracción exacta de enteros.</div>"
+    },
+    {
+      "id": 3027,
+      "pregunta": "Si un termómetro digital marca -5.5°C, este valor pertenece al conjunto de:",
+      "opciones": ["Enteros (Z)", "Racionales (Q)", "Naturales (N)", "Irracionales (I)"],
+      "correcta": 1,
+      "niveles": ["uni"],
+      "tema": "Aplicación: Física",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(52, 152, 219, 0.1); border:1px solid #3498DB; border-radius:8px;'><strong>Medición:</strong><br>Es negativo (no es Natural). Tiene decimal finito (no es Entero). Se puede escribir como -55/10, por lo tanto es <strong>Racional</strong>.</div>"
+    },
+    {
+      "id": 3028,
+      "pregunta": "En música, la relación de frecuencias de una octava es 2:1 (ej: 440Hz y 880Hz). Esta relación es un número:",
+      "opciones": ["Irracional", "Racional (Natural)", "Complejo", "Negativo"],
+      "correcta": 1,
+      "niveles": ["uni"],
+      "tema": "Aplicación: Acústica",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(26, 188, 156, 0.1); border:1px solid #1ABC9C; border-radius:8px;'><strong>Armonía:</strong><br>La música se basa en razones simples. \\(\\frac{2}{1} = 2\\). Es un número <strong>Natural</strong> (y por ende Racional). Las escalas musicales se construyen con fracciones.</div>"
+    },
+    {
+      "id": 3029,
+      "pregunta": "Al diseñar un algoritmo que divide tareas en dos procesos paralelos (A y B), ¿qué concepto numérico usas para asignar tareas alternadas?",
+      "opciones": ["Primos", "Paridad (Pares y Nones)", "Irracionalidad", "Números Complejos"],
+      "correcta": 1,
+      "niveles": ["uni"],
+      "tema": "Aplicación: Algoritmos",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(44, 62, 80, 0.1); border:1px solid #34495E; border-radius:8px;'><strong>Módulo 2:</strong><br>Usas la propiedad de \\(n \\pmod 2\\). Si el residuo es 0 (<strong>Par</strong>), va al proceso A. Si es 1 (<strong>Impar</strong>), va al proceso B.</div>"
+    },
+    {
+      "id": 3030,
+      "pregunta": "Un químico cuenta los protones en un átomo (Número Atómico Z). El Hidrógeno tiene 1, el Helio 2. Estos valores son estrictamente:",
+      "opciones": ["Reales continuos", "Naturales (Discretos)", "Racionales fraccionarios", "Complejos"],
+      "correcta": 1,
+      "niveles": ["uni"],
+      "tema": "Aplicación: Química",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(230, 126, 34, 0.1); border:1px solid #D35400; border-radius:8px;'><strong>Naturaleza Cuántica:</strong><br>No puedes tener medio protón. La materia a nivel atómico se cuenta con números <strong>Naturales</strong>. Es una magnitud discreta.</div>"
+    },
+    {
+      "id": 3031,
+      "pregunta": "En un balance contable, una deuda de $1500.00 se registra contablemente como un número:",
+      "opciones": ["Natural", "Entero Negativo (o Racional Negativo)", "Irracional", "Imaginario"],
+      "correcta": 1,
+      "niveles": ["uni"],
+      "tema": "Aplicación: Contabilidad",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(192, 57, 43, 0.1); border:1px solid #C0392B; border-radius:8px;'><strong>Pasivos:</strong><br>Las deudas restan valor al patrimonio. Se modelan con números <strong>negativos</strong> (que pertenecen a Z y Q).</div>"
+    },
+    {
+      "id": 3032,
+      "pregunta": "Al medir una mesa con una cinta métrica, obtienes 1.25 metros. Físicamente, este valor medido es:",
+      "opciones": ["Una aproximación Racional", "Un número Imaginario", "Un número Entero", "Un número Primo"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Aplicación: Metrología",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(127, 140, 141, 0.1); border:1px solid #7F8C8D; border-radius:8px;'><strong>Medición:</strong><br>Todos los instrumentos de medición tienen una precisión finita. El resultado 1.25 es un decimal exacto (5/4), por lo tanto es <strong>Racional</strong>.</div>"
+    },
+    {
+      "id": 3033,
+      "pregunta": "En teoría de señales, una señal digital (binaria) solo toma valores 0 y 1. Estos pertenecen al conjunto:",
+      "opciones": ["Irracionales", "Naturales (incluyendo el 0 expandido) / Enteros", "Complejos", "Fraccionarios"],
+      "correcta": 1,
+      "niveles": ["uni"],
+      "tema": "Aplicación: Telecomunicaciones",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(52, 152, 219, 0.1); border:1px solid #3498DB; border-radius:8px;'><strong>Bits:</strong><br>Los estados lógicos son discretos. 0 y 1 son números <strong>Enteros</strong> no negativos.</div>"
+    },
+    {
+      "id": 3034,
+      "pregunta": "Si un biólogo divide una población de bacterias en 3 partes iguales, y obtiene 33.333...% en cada placa. ¿Qué tipo de número modela esta proporción?",
+      "opciones": ["Racional (Periódico)", "Irracional", "Entero", "Natural"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Aplicación: Biología",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(46, 204, 113, 0.1); border:1px solid #27AE60; border-radius:8px;'><strong>División:</strong><br>Dividir 100% entre 3 genera \\(100/3\\). Al ser una fracción, el resultado decimal infinito 33.333... es <strong>Racional</strong>.</div>"
+    },
+    {
+      "id": 3035,
+      "pregunta": "En geometría vectorial, la magnitud de un vector con componentes (1, 1) es \\(\\sqrt{2}\\). ¿Qué implica esto sobre la realidad física?",
+      "opciones": ["Que existen longitudes Irracionales", "Que la longitud no existe", "Que la longitud es Racional", "Que es un vector imaginario"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Aplicación: Geometría Física",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(230, 126, 34, 0.1); border:1px solid #D35400; border-radius:8px;'><strong>La Diagonal:</strong><br>Si tienes un cuadrado de 1 metro por 1 metro, su diagonal mide \\(\\sqrt{2}\\) metros. Esto demuestra que las magnitudes <strong>Irracionales</strong> son reales y tangibles.</div>"
+    },
+    {
+      "id": 3036,
+      "pregunta": "Un analista de bolsa observa que una acción subió $2.50. ¿Es posible modelar este cambio con números Naturales?",
+      "opciones": ["Sí, siempre", "No, porque los naturales no tienen decimales", "Sí, si redondeamos", "Depende de la moneda"],
+      "correcta": 1,
+      "niveles": ["uni"],
+      "tema": "Aplicación: Economía",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(192, 57, 43, 0.1); border:1px solid #C0392B; border-radius:8px;'><strong>Limitación:</strong><br>Los Naturales son para contar cosas enteras (1, 2, 3). El dinero, al tener centavos (decimales), requiere forzosamente el conjunto de los <strong>Racionales</strong>.</div>"
+    },
+    {
+      "id": 3037,
+      "pregunta": "Si clasificamos los días de la semana del 1 al 7. ¿Qué tipo de uso del número Natural estamos aplicando?",
+      "opciones": ["Ordinal", "Cardinal", "Irracional", "Primo"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Aplicación: Logística",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(52, 73, 94, 0.1); border:1px solid #34495E; border-radius:8px;'><strong>Secuencia:</strong><br>No estamos contando '7 días', estamos asignando una etiqueta de orden: Lunes (1º), Martes (2º)... Esto es un uso <strong>Ordinal</strong>.</div>"
+    },
+    {
+      "id": 3038,
+      "pregunta": "En teoría de códigos, se utilizan 'bits de paridad' para detectar errores. Esto se basa en la propiedad de:",
+      "opciones": ["Números Primos", "Pares y Nones", "Números Irracionales", "Números Negativos"],
+      "correcta": 1,
+      "niveles": ["uni"],
+      "tema": "Aplicación: Informática",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(41, 128, 185, 0.1); border:1px solid #2980B9; border-radius:8px;'><strong>Checkeo:</strong><br>El sistema cuenta si la cantidad de unos es <strong>Par</strong> o <strong>Impar</strong>. Si el dato recibido no coincide con la paridad esperada, hubo un error.</div>"
+    },
+    {
+      "id": 3039,
+      "pregunta": "¿Qué conjunto numérico usarías para representar la temperatura en grados Kelvin (donde 0 es el mínimo absoluto y no hay negativos)?",
+      "opciones": ["Reales positivos (incluyendo el 0)", "Enteros", "Complejos", "Solo Naturales"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Aplicación: Termodinámica",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(231, 76, 60, 0.1); border:1px solid #E74C3C; border-radius:8px;'><strong>Continuo Positivo:</strong><br>La temperatura es una magnitud continua (puede ser 20.5 K). Al no admitir negativos, usamos el subconjunto de los <strong>Reales no negativos</strong> (\\(\\mathbb{R}^+ \\cup \\{0\\}\\)).</div>"
+    },
+    {
+      "id": 3040,
+      "pregunta": "La afirmación 'Existen infinitos números primos' es relevante para:",
+      "opciones": ["La generación de claves criptográficas únicas", "El cálculo de estructuras", "La contabilidad básica", "La medición de tiempo"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Aplicación: Seguridad",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(142, 68, 173, 0.1); border:1px solid #8E44AD; border-radius:8px;'><strong>Suministro Infinito:</strong><br>Si los primos se acabaran, no podríamos generar nuevas claves seguras para siempre. Su infinitud garantiza que la criptografía puede seguir funcionando.</div>"
+    },
+    {
+      "id": 3041,
+      "pregunta": "Si un estudiante afirma que 'El 1 es el primer número primo porque solo se divide entre sí mismo', ¿cuál es el error conceptual según la teoría?",
+      "opciones": ["El 1 es compuesto", "La definición de primo exige 2 divisores distintos", "El 1 es par", "No hay error"],
+      "correcta": 1,
+      "niveles": ["uni"],
+      "tema": "Definición Formal",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(127, 140, 141, 0.1); border:1px solid #7F8C8D; border-radius:8px;'><strong>Rigor:</strong><br>Para ser primo, el conjunto de divisores debe tener cardinalidad 2: \\(\\{1, p\\}\\). Para el número 1, el conjunto es \\(\\{1\\}\\) (cardinalidad 1). Por eso se excluye.</div>"
+    },
+    {
+      "id": 3042,
+      "pregunta": "En un sistema de votación, ¿es posible tener 50.5 votos?",
+      "opciones": ["Sí, si es promedio", "No, los votos son conteos (Naturales)", "Sí, en sistemas complejos", "Depende del país"],
+      "correcta": 1,
+      "niveles": ["uni"],
+      "tema": "Naturaleza Discreta",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(52, 152, 219, 0.1); border:1px solid #3498DB; border-radius:8px;'><strong>Contexto:</strong><br>Un voto es una unidad indivisible (una persona). El dominio de esta variable son los <strong>Naturales</strong>. (El promedio sí puede ser racional, pero el conteo no).</div>"
+    },
+    {
+      "id": 3043,
+      "pregunta": "¿Por qué el conjunto de los Racionales es insuficiente para medir la diagonal de un cuadrado de lado 1?",
+      "opciones": ["Porque faltan números negativos", "Porque tiene 'huecos' donde están los irracionales", "Porque es muy pequeño", "Porque no incluye el cero"],
+      "correcta": 1,
+      "niveles": ["uni"],
+      "tema": "Incompletitud de Q",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(192, 57, 43, 0.1); border:1px solid #C0392B; border-radius:8px;'><strong>Los Huecos:</strong><br>Aunque los racionales son densos, dejan espacios vacíos donde viven números como \\(\\sqrt{2}\\). Necesitamos a los Reales para llenar la línea sin huecos.</div>"
+    },
+    {
+      "id": 3044,
+      "pregunta": "Si un algoritmo requiere un número 'impar' de pasos para evitar bucles, ¿qué forma debe tener el número de pasos \\(k\\)?",
+      "opciones": ["\\(k = 2n\\)", "\\(k = 2n + 1\\)", "\\(k = n/2\\)", "\\(k = 3n\\)"],
+      "correcta": 1,
+      "niveles": ["uni"],
+      "tema": "Modelado de Paridad",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(230, 126, 34, 0.1); border:1px solid #D35400; border-radius:8px;'><strong>Formulación:</strong><br>Para garantizar matemáticamente que un número no es divisible por 2, se usa la forma \\(2n + 1\\) (o \\(2n - 1\\)).</div>"
+    },
+    {
+      "id": 3045,
+      "pregunta": "¿Qué concepto matemático permite diferenciar entre contar '1, 2, 3' (cantidad) y '1.º, 2.º, 3.º' (secuencia) en una base de datos?",
+      "opciones": ["Cardinalidad vs Ordinalidad", "Racionalidad vs Irracionalidad", "Complejidad", "Paridad"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Semántica de N",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(46, 204, 113, 0.1); border:1px solid #27AE60; border-radius:8px;'><strong>Semántica:</strong><br>El valor es el mismo (Natural), pero el significado cambia. Cardinal responde '¿Cuántos?'. Ordinal responde '¿En qué lugar?'.</div>"
+    },
+    {
+      "id": 3046,
+      "pregunta": "En el análisis de una señal, el ruido se modela a veces como una parte 'imaginaria' añadida a la señal real. Esto requiere usar el conjunto:",
+      "opciones": ["Enteros", "Complejos", "Irracionales", "Primos"],
+      "correcta": 1,
+      "niveles": ["uni"],
+      "tema": "Aplicación de C",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(142, 68, 173, 0.1); border:1px solid #8E44AD; border-radius:8px;'><strong>Ortogonalidad:</strong><br>Los números Complejos permiten manejar dos magnitudes independientes (amplitud y fase, o señal y ruido ortogonal) en una sola entidad matemática.</div>"
+    },
+    {
+      "id": 3047,
+      "pregunta": "El concepto de 'número compuesto' es análogo en química a:",
+      "opciones": ["Un elemento puro", "Una molécula formada por átomos", "Un electrón", "El vacío"],
+      "correcta": 1,
+      "niveles": ["uni"],
+      "tema": "Analogía Conceptual",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(241, 196, 15, 0.1); border:1px solid #F1C40F; border-radius:8px;'><strong>Estructura:</strong><br>Así como una molécula se forma combinando átomos (elementos), un número compuesto se forma combinando factores primos.</div>"
+    },
+    {
+      "id": 3048,
+      "pregunta": "¿Por qué \\(0.333...\\) se considera un valor 'exacto' en matemáticas teóricas, a diferencia de 0.33 (aproximación)?",
+      "opciones": ["Porque es Racional (1/3)", "Porque es Irracional", "Porque es muy pequeño", "Es un error, no es exacto"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Precisión Numérica",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(39, 174, 96, 0.1); border:1px solid #27AE60; border-radius:8px;'><strong>Infinito capturado:</strong><br>La notación periódica o fraccionaria (1/3) captura el valor con precisión infinita. Cortarlo en 0.33 introduce un error de truncamiento.</div>"
+    },
+    {
+      "id": 3049,
+      "pregunta": "Si un programador usa un tipo de dato 'Entero sin signo' (Unsigned Integer), ¿a qué conjunto matemático se está restringiendo?",
+      "opciones": ["\\(\\mathbb{Z}\\) (Enteros)", "\\(\\mathbb{N} \\cup \\{0\\}\\) (Naturales + 0)", "\\(\\mathbb{Q}\\) (Racionales)", "\\(\\mathbb{R}\\) (Reales)"],
+      "correcta": 1,
+      "niveles": ["uni"],
+      "tema": "Tipos de Datos",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(52, 73, 94, 0.1); border:1px solid #34495E; border-radius:8px;'><strong>Restricción:</strong><br>'Sin signo' significa que no acepta negativos. Matemáticamente, esto corresponde a los Naturales (y usualmente el cero).</div>"
+    },
+    {
+      "id": 3050,
+      "pregunta": "La afirmación 'Todo número impar es primo' se refuta fácilmente mediante:",
+      "opciones": ["Una demostración compleja", "Un contraejemplo (como el 9 o 15)", "Un axioma", "No se puede refutar"],
+      "correcta": 1,
+      "niveles": ["uni"],
+      "tema": "Lógica: Contraejemplo",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(192, 57, 43, 0.1); border:1px solid #C0392B; border-radius:8px;'><strong>Método Científico:</strong><br>Basta encontrar UN solo caso que falle para destruir la regla. El 9 es impar y no es primo. Con eso basta para probar que la afirmación es falsa.</div>"
+    },
+    {
+      "id": 3051,
+      "pregunta": "¿Qué propiedad de los Enteros permite su uso para identificar pisos en un rascacielos con sótanos?",
+      "opciones": ["La inclusión de negativos y el cero", "La densidad", "La propiedad irracional", "La paridad"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Modelado Espacial",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(52, 152, 219, 0.1); border:1px solid #3498DB; border-radius:8px;'><strong>Z axis:</strong><br>Planta baja = 0. Pisos superiores = Enteros positivos (+1, +2). Sótanos = Enteros negativos (-1, -2). El conjunto Z es perfecto para este modelo discreto.</div>"
+    },
+    {
+      "id": 3052,
+      "pregunta": "Si un fenómeno físico oscila repetitivamente cada 0.5 segundos, ¿su frecuencia (ciclos por segundo) es un número entero?",
+      "opciones": ["No, es racional", "Sí, es 2 Hz", "Es irracional", "Es imaginario"],
+      "correcta": 1,
+      "niveles": ["uni"],
+      "tema": "Frecuencia y Periodo",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(26, 188, 156, 0.1); border:1px solid #1ABC9C; border-radius:8px;'><strong>Cálculo:</strong><br>Frecuencia = 1 / Periodo. \\(f = 1 / 0.5 = 2\\). El resultado es un número <strong>Entero</strong> (y Natural).</div>"
+    },
+    {
+      "id": 3053,
+      "pregunta": "En teoría de grafos, el número de conexiones entre nodos debe ser siempre:",
+      "opciones": ["Un número Real", "Un número Entero no negativo", "Un número Racional", "Un número Complejo"],
+      "correcta": 1,
+      "niveles": ["uni"],
+      "tema": "Matemática Discreta",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(44, 62, 80, 0.1); border:1px solid #34495E; border-radius:8px;'><strong>Conexiones:</strong><br>No puedes tener 'media conexión'. O existe o no existe. Se cuenta con <strong>Enteros no negativos</strong> (0, 1, 2...).</div>"
+    },
+    {
+      "id": 3054,
+      "pregunta": "¿Cuál es la implicación de que \\(\\sqrt{2}\\) sea Irracional para la fabricación de piezas mecánicas perfectas?",
+      "opciones": ["Que es imposible fabricar una pieza con precisión infinita exacta", "Que se debe usar material imaginario", "Que las piezas deben ser de tamaño entero", "No afecta en nada"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Límites Físicos",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(231, 76, 60, 0.1); border:1px solid #E74C3C; border-radius:8px;'><strong>Tolerancia:</strong><br>Como \\(\\sqrt{2}\\) tiene infinitos decimales, en el mundo real siempre trabajamos con una <strong>aproximación Racional</strong> y una tolerancia de error. La perfección irracional es ideal, no física.</div>"
+    },
+    {
+      "id": 3055,
+      "pregunta": "Si un sistema financiero admite fracciones de centavo (ej: $0.005), ¿sigue operando en los Racionales?",
+      "opciones": ["Sí", "No, pasa a los Reales puros", "No, pasa a los Irracionales", "Depende del banco"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Divisibilidad Infinita",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(46, 204, 113, 0.1); border:1px solid #27AE60; border-radius:8px;'><strong>Densidad Q:</strong><br>Sí. \\(0.005 = 5/1000\\). Sigue siendo una fracción de enteros. Los Racionales permiten subdivisiones tan finas como queramos, sin volverse irracionales.</div>"
+    },
+    {
+      "id": 3056,
+      "pregunta": "¿Qué conjunto numérico contiene a las soluciones de la ecuación \\(x + 5 = 2\\)?",
+      "opciones": ["Naturales", "Enteros (pero no Naturales)", "Irracionales", "Imaginarios"],
+      "correcta": 1,
+      "niveles": ["uni"],
+      "tema": "Resolución de Ecuaciones",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(41, 128, 185, 0.1); border:1px solid #2980B9; border-radius:8px;'><strong>Necesidad de Z:</strong><br>\\(x = 2 - 5 = -3\\). El resultado es negativo. Esta ecuación no tiene solución en los Naturales, requiere a los <strong>Enteros</strong>.</div>"
+    },
+    {
+      "id": 3057,
+      "pregunta": "El concepto de 'Infinito' (\\(\\infty\\)) en Cálculo, ¿es un número Real?",
+      "opciones": ["Sí", "No, es un concepto/límite, no un número del conjunto R", "Sí, es el último número real", "Es un número Racional"],
+      "correcta": 1,
+      "niveles": ["uni"],
+      "tema": "Concepto de Infinito",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(142, 68, 173, 0.1); border:1px solid #8E44AD; border-radius:8px;'><strong>No es un número:</strong><br>El conjunto de los Reales (\\(\\mathbb{R}\\)) es un intervalo abierto \\((-\\infty, \\infty)\\). El infinito no es un elemento del conjunto, es una tendencia.</div>"
+    },
+    {
+      "id": 3058,
+      "pregunta": "Si clasificamos los números de camisetas de un equipo de fútbol, estamos usando los Naturales como:",
+      "opciones": ["Identificadores Nominales", "Valores Cardinales", "Valores Irracionales", "Valores Continuos"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Uso Nominal",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(230, 126, 34, 0.1); border:1px solid #D35400; border-radius:8px;'><strong>Etiquetas:</strong><br>El número '10' en la espalda no significa que el jugador vale 10 unidades ni que es el décimo en orden. Es una etiqueta o nombre (Uso <strong>Nominal</strong>).</div>"
+    },
+    {
+      "id": 3059,
+      "pregunta": "¿Qué tipo de número es la relación entre la diagonal y el lado de un pentágono regular (Número Áureo)?",
+      "opciones": ["Racional", "Entero", "Irracional", "Imaginario"],
+      "correcta": 2,
+      "niveles": ["uni"],
+      "tema": "Geometría e Irracionales",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(243, 156, 18, 0.1); border:1px solid #F39C12; border-radius:8px;'><strong>Naturaleza:</strong><br>Al igual que con el cuadrado y \\(\\sqrt{2}\\), el pentágono genera la proporción áurea (\\(\\phi\\)), que es un número <strong>Irracional</strong>.</div>"
+    },
+    {
+      "id": 3060,
+      "pregunta": "Para contar los ciclos de reloj de un procesador (CPU), ¿qué conjunto es el único físicamente posible?",
+      "opciones": ["Reales", "Naturales", "Complejos", "Irracionales"],
+      "correcta": 1,
+      "niveles": ["uni"],
+      "tema": "Hardware",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; background:rgba(52, 152, 219, 0.1); border:1px solid #3498DB; border-radius:8px;'><strong>Eventos Discretos:</strong><br>Un ciclo de reloj ocurre o no ocurre. Es un evento discreto secuencial. Se modela estrictamente con números <strong>Naturales</strong> (1, 2, 3...).</div>"
+    }
+  ]
+}

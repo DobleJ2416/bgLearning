@@ -1,0 +1,92 @@
+[
+  {
+    "id": "alg-121-01",
+    "nivel": "básico",
+    "tema": "Traducción (Diferencia)",
+    "pregunta": "Traduce al lenguaje algebraico:<br><br>$$ \\text{El cuadrado de la diferencia de dos números} $$",
+    "opciones": ["$x^2 - y^2$", "$(x - y)^2$", "$x - y^2$", "$2(x - y)$"],
+    "correcta": 1,
+    "explicacion": "Primero agrupamos la resta en paréntesis y luego elevamos:<br>$$ (x - y) \\xrightarrow{\\text{al cuadrado}} \\textcolor{#2ECC71}{\\mathbf{(x - y)^2}} $$"
+  },
+  {
+    "id": "alg-121-02",
+    "nivel": "básico",
+    "tema": "Traducción (Fracciones)",
+    "pregunta": "¿Cómo se escribe algebraicamente?<br><br>$$ \\text{La tercera parte de un número más su consecutivo} $$",
+    "opciones": ["$\\frac{x}{3} + (x+1)$", "$3x + x$", "$\\frac{x}{3} + x$", "$\\frac{x + x+1}{3}$"],
+    "correcta": 0,
+    "explicacion": "Dividimos entre 3 y sumamos el siguiente:<br>$$ \\frac{x}{3} \\xrightarrow{\\textcolor{#4A90E2}{+ (x+1)}} \\textcolor{#2ECC71}{\\mathbf{\\frac{x}{3} + (x+1)}} $$"
+  },
+  {
+    "id": "alg-121-03",
+    "nivel": "intermedio",
+    "tema": "Valor Numérico",
+    "pregunta": "Evalúa la expresión si $a = 3$ y $b = -2$:<br><br>$$ 2a^2 - 3b $$",
+    "opciones": ["$12$", "$24$", "$0$", "$18$"],
+    "correcta": 1,
+    "explicacion": "Sustituimos y operamos por partes:<br>$$ 2(9) - 3(-2) \\xrightarrow{\\text{Operar}} 18 - (-6) \\xrightarrow{\\textcolor{#4A90E2}{Sumar}} \\textcolor{#2ECC71}{\\mathbf{24}} $$"
+  },
+  {
+    "id": "alg-121-04",
+    "nivel": "intermedio",
+    "tema": "Traducción (Doble/Mitad)",
+    "pregunta": "Traduce el siguiente enunciado:<br><br>$$ \\text{El doble de un número menos su mitad} $$",
+    "opciones": ["$2x - \\frac{x}{2}$", "$x^2 - \\frac{x}{2}$", "$2x - 2$", "$\\frac{x}{2} - 2x$"],
+    "correcta": 0,
+    "explicacion": "El doble ($2x$) se resta con la mitad ($\\frac{x}{2}$):<br>$$ 2x \\xrightarrow{\\textcolor{#E74C3C}{- \\frac{x}{2}}} \\textcolor{#2ECC71}{\\mathbf{2x - \\frac{x}{2}}} $$"
+  },
+  {
+    "id": "alg-121-05",
+    "nivel": "básico",
+    "tema": "Número Par",
+    "pregunta": "¿Cuál expresión representa algebraicamente a un <b>número par</b> cualquiera?",
+    "opciones": ["$x + 2$", "$2x$", "$x^2$", "$2x + 1$"],
+    "correcta": 1,
+    "explicacion": "Para asegurar que sea par, multiplicamos por 2:<br>$$ x \\xrightarrow{\\times 2} \\textcolor{#2ECC71}{\\mathbf{2x}} $$"
+  },
+  {
+    "id": "alg-121-06",
+    "nivel": "intermedio",
+    "tema": "Número Impar",
+    "pregunta": "Si $2n$ es un número par, ¿cómo se representa un <b>número impar</b>?",
+    "opciones": ["$3n$", "$2n + 1$", "$n + 1$", "$\\frac{n}{2}$"],
+    "correcta": 1,
+    "explicacion": "A un par le sumamos 1 para hacerlo impar:<br>$$ 2n \\xrightarrow{\\textcolor{#4A90E2}{+1}} \\textcolor{#2ECC71}{\\mathbf{2n + 1}} $$"
+  },
+  {
+    "id": "alg-121-07",
+    "nivel": "avanzado",
+    "tema": "Traducción Compleja",
+    "pregunta": "Selecciona la traducción correcta:<br><br>$$ \\text{La raíz cuadrada de la suma de los cuadrados} $$",
+    "opciones": ["$\\sqrt{x^2 + y^2}$", "$\\sqrt{(x + y)^2}$", "$x + y$", "$\\sqrt{x} + \\sqrt{y}$"],
+    "correcta": 0,
+    "explicacion": "Construimos paso a paso:<br>$$ (x^2 + y^2) \\xrightarrow{\\text{Raíz Global}} \\textcolor{#2ECC71}{\\mathbf{\\sqrt{x^2 + y^2}}} $$"
+  },
+  {
+    "id": "alg-121-08",
+    "nivel": "avanzado",
+    "tema": "Valor Numérico (Negativos)",
+    "pregunta": "⚠️ Cuidado con el signo. Encuentra el valor si $x = 4$:<br><br>$$ -x^2 $$",
+    "opciones": ["$16$", "$-16$", "$8$", "$-8$"],
+    "correcta": 1,
+    "explicacion": "El signo está *fuera* de la potencia:<br>$$ 4^2 = 16 \\xrightarrow{\\textcolor{E74C3C}{\\text{Agregar } -}} \\textcolor{#2ECC71}{\\mathbf{-16}} $$"
+  },
+  {
+    "id": "alg-121-09",
+    "nivel": "básico",
+    "tema": "Producto",
+    "pregunta": "¿Cómo se escribe algebraicamente?<br><br>$$ \\text{El producto de dos números} $$",
+    "opciones": ["$x + y$", "$\\frac{x}{y}$", "$xy$", "$x - y$"],
+    "correcta": 2,
+    "explicacion": "La unión de variables indica multiplicación:<br>$$ x \\times y \\xrightarrow{\\text{Simplificar}} \\textcolor{#2ECC71}{\\mathbf{xy}} $$"
+  },
+  {
+    "id": "alg-121-10",
+    "nivel": "básico",
+    "tema": "Edades",
+    "pregunta": "Si Juan tiene $x$ años, ¿qué edad tendrá <b>dentro de 10 años</b>?",
+    "opciones": ["$x - 10$", "$10x$", "$x + 10$", "$\\frac{x}{10}$"],
+    "correcta": 2,
+    "explicacion": "El tiempo futuro suma edad:<br>$$ x \\xrightarrow{\\textcolor{#4A90E2}{+10 \\text{ años}}} \\textcolor{#2ECC71}{\\mathbf{x + 10}} $$"
+  }
+]

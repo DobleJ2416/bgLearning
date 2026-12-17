@@ -1,0 +1,734 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "mate-geometria-tr-trigonometria",
+  "preguntas": [
+    {
+      "id": "mate-geometria-tr-trigonometria-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Conversión a Radianes",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿A cuántos radianes equivalen $180^\\circ$?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "$\\pi$ radianes",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "$2\\pi$ radianes",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "$\\frac{\\pi}{2}$ radianes",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "$3\\pi$ radianes",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Es la equivalencia base: Una vuelta completa ($360^\\circ$) son $2\\pi$. Media vuelta ($180^\\circ$) es $\\mathbf{\\pi}$."
+      }
+    },
+    {
+      "id": "mate-geometria-tr-trigonometria-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Cálculo de Conversión",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Convierte $90^\\circ$ a radianes.",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "\\frac{\\pi}{2}",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "\\frac{\\pi}{4}",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "\\pi",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "\\frac{2\\pi}{3}",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Si $180^\\circ$ es $\\pi$, entonces $90^\\circ$ (que es la mitad) es $\\mathbf{\\frac{\\pi}{2}}$."
+      }
+    },
+    {
+      "id": "mate-geometria-tr-trigonometria-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Definición de Seno (SOH)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "En un triángulo rectángulo, la función Seno se define como:",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Opuesto / Hipotenusa",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Adyacente / Hipotenusa",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Opuesto / Adyacente",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Hipotenusa / Adyacente",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Acuérdate de **SOH**:",
+        "formula": "\\text{Seno} = \\frac{\\mathbf{\\text{Opuesto}}}{\\mathbf{\\text{Hipotenusa}}}"
+      }
+    },
+    {
+      "id": "mate-geometria-tr-trigonometria-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Definición de Coseno (CAH)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué razón trigonométrica relaciona el Cateto Adyacente con la Hipotenusa?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Coseno",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Seno",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Tangente",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Secante",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Acuérdate de **CAH**:",
+        "formula": "\\text{Coseno} = \\frac{\\mathbf{\\text{Adyacente}}}{\\mathbf{\\text{Hipotenusa}}}"
+      }
+    },
+    {
+      "id": "mate-geometria-tr-trigonometria-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Cálculo en Triángulo",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "En un triángulo rectángulo de lados 3, 4 y 5 (hipotenusa), calcula el $sen(A)$ si el cateto opuesto al ángulo A es 3.",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "\\frac{3}{5}",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "\\frac{4}{5}",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "\\frac{3}{4}",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "\\frac{5}{3}",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Seno = Opuesto / Hipotenusa.",
+        "formula": "\\text{Opuesto}=\\mathbf{3}, \\; \\text{Hipotenusa}=\\mathbf{5} \\to \\mathbf{\\frac{3}{5}}"
+      }
+    },
+    {
+      "id": "mate-geometria-tr-trigonometria-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Cálculo de Tangente",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Usando el mismo triángulo (Opuesto=3, Adyacente=4), calcula la tangente de A.",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "\\frac{3}{4}",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "\\frac{4}{3}",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "\\frac{3}{5}",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "\\frac{4}{5}",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "TOA: Tangente = Opuesto / Adyacente.",
+        "formula": "\\frac{\\mathbf{3}}{\\mathbf{4}} = \\mathbf{\\frac{3}{4}}"
+      }
+    },
+    {
+      "id": "mate-geometria-tr-trigonometria-007",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Funciones Recíprocas",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál es la función recíproca (inversa multiplicativa) del Seno?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Cosecante ($csc$)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Secante ($sec$)",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Cotangente ($cot$)",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Coseno ($cos$)",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Ojo: Seno va con **Cosecante** (S con C). Coseno va con Secante (C con S). Tangente con Cotangente."
+      }
+    },
+    {
+      "id": "mate-geometria-tr-trigonometria-008",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Valores Notables (Seno 30)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Sin usar calculadora, ¿cuánto vale el $sen(30^\\circ)$?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "$0.5$ ($\\frac{1}{2}$)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "1",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "0",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "$0.866$ ($\\frac{\\sqrt{3}}{2}$)",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Es un valor que debes memorizar. El seno de $30^\\circ$ siempre es exactamente la mitad: $\\mathbf{0.5}$."
+      }
+    },
+    {
+      "id": "mate-geometria-tr-trigonometria-009",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Valores Notables (Tangente 45)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuánto vale la $tan(45^\\circ)$?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "1",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "0",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "Infinito",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "0.5",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Un triángulo de $45^\\circ$ es isósceles (catetos iguales). Como tangente es Opuesto/Adyacente y son iguales, la división da $\\mathbf{1}$."
+      }
+    },
+    {
+      "id": "mate-geometria-tr-trigonometria-010",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Concepto de Ángulo",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si sabes que $sen(x) = 0.5$, ¿qué operación usas en la calculadora para encontrar el valor de 'x'?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Arcoseno ($sen^{-1}$)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Seno",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Uno entre Seno",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Cosecante",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Para despejar el ángulo se usa la función inversa, llamada **Arcoseno** ($sen^{-1}$)."
+      }
+    },
+    {
+      "id": "mate-geometria-tr-trigonometria-011",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Definición Secante",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cómo se define la función Secante ($sec$) en un triángulo rectángulo?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Hipotenusa / Adyacente",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Hipotenusa / Opuesto",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Adyacente / Hipotenusa",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "$1$ / Tangente",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "La Secante es la recíproca del Coseno (CAH). Si $cos = Ady/Hip$, entonces",
+        "formula": "sec = \\frac{\\mathbf{\\text{Hip}}}{\\mathbf{\\text{Ady}}}"
+      }
+    },
+    {
+      "id": "mate-geometria-tr-trigonometria-012",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Cálculo de Recíproca (Cotangente)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si la Tangente de un ángulo es $\\frac{3}{4}$, ¿cuánto vale su Cotangente?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "\\frac{4}{3}",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "\\frac{3}{4}",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "-\\frac{3}{4}",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "\\frac{5}{4}",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Son recíprocas. Si $tan = \\frac{3}{4}$, simplemente 'volteamos' la fracción para la cotangente: $\\mathbf{\\frac{4}{3}}$."
+      }
+    },
+    {
+      "id": "mate-geometria-tr-trigonometria-013",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Identificación de Cosecante",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si $sen(A) = 0.8$, ¿cómo calculas la $csc(A)$?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "\\frac{1}{0.8}",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "\\frac{0.8}{1}",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "-0.8",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "1 - 0.8",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Cosecante es la inversa multiplicativa ($1/Seno$).",
+        "formula": "\\text{csc} = \\frac{1}{0.8}"
+      }
+    },
+    {
+      "id": "mate-geometria-tr-trigonometria-014",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Conversión Radianes a Grados",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿A cuántos grados equivale un ángulo de $\\frac{\\pi}{6}$ radianes?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "30^\\circ",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "60^\\circ",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "90^\\circ",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "45^\\circ",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Sustituimos $\\pi$ por $180^\\circ$:",
+        "formula": "\\frac{180^\\circ}{6} = \\mathbf{30^\\circ}"
+      }
+    },
+    {
+      "id": "mate-geometria-tr-trigonometria-015",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Despeje de Lado",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "En un triángulo, si $sen(30^\\circ) = \\frac{x}{10}$ (Opuesto/Hipotenusa), ¿cuánto vale el lado $x$?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "5",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "20",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "0.5",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "10",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Despejamos $x = 10 \\cdot sen(30^\\circ)$. Como $sen(30^\\circ) = 0.5$:",
+        "formula": "x = 10 \\cdot 0.5 = \\mathbf{5}"
+      }
+    }
+  ]
+}

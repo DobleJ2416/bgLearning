@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "materia": "Química",
+    "bloque": "Enlaces Químicos",
+    "tema": "Uniones Atómicas y Moleculares"
+  },
+  "contenido": [
+    {
+      "titulo": "1.1.1 La Regla del Octeto (Lewis)",
+      "texto": "Todos los átomos quieren ser como los Gases Nobles: tener 8 electrones en su última capa.",
+      "formula": "<div class='example-card is-theory'><b style='color:#3498DB;'>La Estrategia:</b><br>Para lograr el octeto, los átomos tienen 3 opciones:<br>1. <b>Perder</b> electrones (Metales).<br>2. <b>Ganar</b> electrones (No Metales).<br>3. <b>Compartir</b> electrones (Entre No Metales).<br><br><small>Excepciones: El Hidrógeno es feliz con 2 (Duero). El Azufre puede tener más de 8 (Octeto expandido).</small></div>"
+    },
+    {
+      "titulo": "1.2.1 Tipos de Enlace Intramolecular",
+      "texto": "Las fuerzas que mantienen unidos a los átomos DENTRO de la molécula.",
+      "formula": "<div class='example-card is-theory'>$\\bullet$ <b style='color:#E74C3C;'>Iónico:</b> Transferencia total ($Na^+ Cl^-$). Forma cristales sólidos, puntos de fusión altísimos.<br>$\\bullet$ <b style='color:#2ECC71;'>Covalente:</b> Compartición ($H_2O$). Pueden ser gases, líquidos o sólidos.<br>$\\bullet$ <b style='color:#F1C40F;'>Metálico:</b> 'Mar de electrones'. Los electrones fluyen libres (por eso conducen electricidad).</div>"
+    },
+    {
+      "titulo": "2.1.1 Geometría Molecular (TRPECV)",
+      "texto": "Los electrones se odian. La forma de la molécula depende de qué tan lejos pueden ponerse unos pares de otros.",
+      "formula": "<div class='example-card is-theory'><b style='color:#3498DB;'>Formas Comunes:</b><br>$\\bullet$ <b>Lineal (180°):</b> $CO_2$.<br>$\\bullet$ <b>Trigonal Plana (120°):</b> $BF_3$.<br>$\\bullet$ <b>Tetraédrica (109.5°):</b> $CH_4$ (Metano).<br>$\\bullet$ <b>Angular:</b> $H_2O$. (Los pares libres empujan a los enlaces hacia abajo).</div>"
+    },
+    {
+      "titulo": "2.2.1 Polaridad de la Molécula",
+      "texto": "No basta con tener enlaces polares. Si la molécula es simétrica, las fuerzas se cancelan.",
+      "formula": "<div class='example-card is-theory'><b style='color:#E74C3C;'>El Caso del $CO_2$:</b><br>El Oxígeno jala a la derecha, el otro Oxígeno jala a la izquierda con la misma fuerza.<br>Resultado: <b>Se anulan</b>. La molécula es <b style='color:#2ECC71;'>No Polar</b> (aunque sus enlaces sí lo sean).</div>"
+    },
+    {
+      "titulo": "3.1.1 Fuerzas Intermoleculares",
+      "texto": "¿Qué mantiene unidas a unas moléculas con otras? Define si algo es sólido, líquido o gas.",
+      "formula": "<div class='example-card is-theory'><div style='text-align:center; font-weight:bold; color:#7F8C8D; margin-bottom:10px;'>Ranking de Intensidad 🌡️</div><div style='border-left:4px solid #BDC3C7; padding-left:10px; margin-bottom:8px;'><b style='color:#7F8C8D;'>1. Dispersión (London):</b><br>La más débil. Ocurre en <b>TODAS</b>, pero es la única en gases no polares.<br><small>Ej: Nitrógeno líquido.</small></div><div style='border-left:4px solid #3498DB; padding-left:10px; margin-bottom:8px;'><b style='color:#3498DB;'>2. Dipolo-Dipolo:</b><br>Fuerza media. Imanes permanentes entre moléculas polares.<br><small>Ej: $HCl$.</small></div><div style='border-left:4px solid #E74C3C; padding-left:10px; margin-bottom:8px; background:rgba(231, 76, 60, 0.05);'><b style='color:#E74C3C;'>3. Puente de Hidrógeno (El Rey):</b><br>SUPER FUERTE. Ocurre cuando H se une a <b style='color:#E74C3C;'>F, O, N</b>.<br><div style='margin-top:4px; font-size:0.9em;'><i>Truco: Acuérdate de 'FON' (Teléfono).</i></div></div></div>"
+    }
+  ]
+}

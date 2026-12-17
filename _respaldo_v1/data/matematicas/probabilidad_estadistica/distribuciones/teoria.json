@@ -1,0 +1,33 @@
+{
+  "meta": {
+    "bloque": "Probabilidad y Estadística",
+    "tema": "Distribuciones de Probabilidad (Modular)"
+  },
+  "contenido": [
+    {
+      "titulo": "1.1.1 Variables Aleatorias: Teoría",
+      "texto": "Es una función que asigna un valor numérico a un resultado aleatorio. Se dividen en dos tipos según qué miden.",
+      "formula": "<div class='example-card is-theory'><b>Discreta (Saltos):</b><br>Cuenta cosas enteras (0, 1, 2...).<br>Ej: Hijos, goles, defectuosos.<br><br><b>Continua (Flujo):</b><br>Mide magnitudes con decimales.<br>Ej: Peso, tiempo, estatura.</div>"
+    },
+    {
+      "titulo": "1.1.2 Binomial (Discreta): Concepto",
+      "texto": "Se usa cuando solo hay dos resultados posibles: <b>Éxito ($p$)</b> o <b>Fracaso ($q$)</b> en $n$ intentos repetidos.",
+      "formula": "<div class='example-card is-theory'><b>Parámetros:</b><br>$\\bullet$ $n$: Número de ensayos.<br>$\\bullet$ $p$: Probabilidad de éxito.<br>$\\bullet$ $q$: Probabilidad de fracaso ($1-p$).</div>"
+    },
+    {
+      "titulo": "2.1.1 Dist. Normal (Gauss): Teoría",
+      "texto": "La famosa 'Campana'. Es simétrica respecto al promedio ($\\mu$). La mayoría de los datos están en el centro.",
+      "formula": "<div class='example-card is-theory'><b>Regla Empírica 68-95-99:</b><br>$\\bullet$ 68% de datos: $\\mu \\pm 1\\sigma$<br>$\\bullet$ 95% de datos: $\\mu \\pm 2\\sigma$<br>$\\bullet$ 99.7% de datos: $\\mu \\pm 3\\sigma$</div>"
+    },
+    {
+      "titulo": "2.2.1 Estandarización ($Z$): Teoría",
+      "texto": "Para calcular probabilidades en cualquier campana, convertimos los datos reales ($x$) a una medida estándar ($Z$).",
+      "formula": "<div class='example-card is-theory'><b>Fórmula Z:</b><br>$$ Z = \\frac{x - \\mu}{\\sigma} $$<br>Mide cuántas desviaciones estándar nos alejamos del centro.</div>"
+    },
+    {
+      "titulo": "2.2.2 Estandarización ($Z$): Práctica",
+      "texto": "Un examen tiene media $\\mu=70$ y desviación $\\sigma=5$. ¿Cuál es el valor $Z$ para un alumno que sacó $80$?",
+      "formula": "<div class='example-card is-practice'><b>Solución:</b><br>1. Distancia al centro: $80 - 70 = 10$<br>2. Dividir por la desviación ($5$):<br>$$ Z = \\frac{10}{5} = \\mathbf{\\textcolor{#2ECC71}{2}} $$<br>(El alumno está 2 desviaciones por encima del promedio).</div>"
+    }
+  ]
+}

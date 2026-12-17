@@ -1,0 +1,24 @@
+{
+  "meta": {
+    "materia": "Artes",
+    "bloque": "Historia del Arte",
+    "tema": "Arte Clásico: Grecia y Roma"
+  },
+  "contenido": [
+    {
+      "titulo": "1. Grecia: La Obsesión por la Perfección",
+      "texto": "Para los griegos, la belleza no era cuestión de gustos, sino de matemáticas. Buscaban la Armonía y la Proporción.",
+      "formula": "<div class='example-card is-theory'><div style='border-left:4px solid #3498DB; padding-left:10px;'><div style='font-weight:bold; color:#2980B9;'>📏 El Canon (La Regla)</div><div style='font-size:0.9em;'>El escultor Policleto definió que un cuerpo humano perfecto debe medir exactamente <b>7 cabezas</b> de altura. Sus estatuas (como el Doríforo) no representaban personas reales, sino <b>ideales</b> (atletas musculosos y jóvenes, sin defectos).</div></div></div>"
+    },
+    {
+      "titulo": "2. Arquitectura Griega: Los 3 Órdenes",
+      "texto": "Las columnas griegas definen el estilo de sus templos (como el Partenón). Hay tres tipos fáciles de distinguir:",
+      "formula": "<div class='example-card is-theory'><div style='display:grid; grid-template-columns: 1fr 1fr 1fr; gap:5px;'><div style='background:rgba(44, 62, 80, 0.1); border-top:4px solid #2C3E50; padding:5px;'><div style='color:#2C3E50; font-weight:bold; font-size:0.9em;'>1. Dórico</div><div style='font-size:0.8em;'>Liso, fuerte y sin base. Es el más antiguo y masculino.<br><i>Ej: El Partenón.</i></div></div><div style='background:rgba(142, 68, 173, 0.1); border-top:4px solid #8E44AD; padding:5px;'><div style='color:#8E44AD; font-weight:bold; font-size:0.9em;'>2. Jónico</div><div style='font-size:0.8em;'>Tiene <b>volutas</b> (cuernos de carnero) en la punta. Es más elegante y femenino.</div></div><div style='background:rgba(230, 126, 34, 0.1); border-top:4px solid #E67E22; padding:5px;'><div style='color:#D35400; font-weight:bold; font-size:0.9em;'>3. Corintio</div><div style='font-size:0.8em;'>El más adornado. Tiene hojas de acanto. Es el favorito de los romanos.</div></div></div></div>"
+    },
+    {
+      "titulo": "3. Roma: Los Ingenieros del Mundo",
+      "texto": "Los romanos conquistaron Grecia y copiaron su arte, pero le agregaron utilidad e ingeniería.",
+      "formula": "<div class='example-card is-theory'><div style='display:flex; flex-direction:column; gap:8px;'><div style='background:rgba(192, 57, 43, 0.1); border-left:4px solid #C0392B; padding:8px;'><div style='font-weight:bold; color:#C0392B;'>El Arco y la Bóveda</div><div style='font-size:0.9em;'>Los griegos solo usaban líneas rectas (dinteles). Los romanos perfeccionaron el <b>Arco de Medio Punto</b> (curvo), lo que les permitió construir acueductos, puentes y el enorme <b>Coliseo</b>.</div></div><div style='background:rgba(46, 204, 113, 0.1); border-left:4px solid #27AE60; padding:8px;'><div style='font-weight:bold; color:#27AE60;'>Retrato Realista</div><div style='font-size:0.9em;'>A diferencia de los griegos (que hacían a todos guapos), los romanos hacían retratos <b>realistas</b>. Si el emperador tenía verrugas o era calvo, así lo esculpían.</div></div></div></div>"
+    }
+  ]
+}

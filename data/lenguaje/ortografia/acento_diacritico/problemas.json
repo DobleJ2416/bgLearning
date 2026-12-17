@@ -1,0 +1,253 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "leng-ortografia-acento-diacritico",
+  "preguntas": [
+    {
+      "id": "leng-ortografia-acento-diacritico-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Tú vs Tu",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Selecciona la oración correctamente escrita:",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Tú casa es muy bonita.",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Tu eres mi mejor amigo.",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Tú debes estudiar más.",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Tu no sabes nada.",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Pronombre vs Posesivo:**\nLa opción C es la única correcta porque se refiere a la persona.",
+        "pasos": [
+          "**Tú** (con tilde) reemplaza a la persona: \"**Tú** debes...\".",
+          "**Tu** (sin tilde) indica posesión: \"**Tu** casa...\"."
+        ]
+      }
+    },
+    {
+      "id": "leng-ortografia-acento-diacritico-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Él vs El",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿En qué caso 'El' debe llevar tilde ('Él')?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Cuando acompaña a un sustantivo (El coche).",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Cuando se refiere a una persona (Pronombre).",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Nunca lleva tilde, es un monosílabo.",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Cuando empieza la oración.",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**La Persona lleva la tilde:**\nEscribimos **Él** cuando hablamos de 'He' (él hizo, para él).\nEscribimos **El** cuando es artículo (el perro, el sol)."
+      }
+    },
+    {
+      "id": "leng-ortografia-acento-diacritico-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Acento Enfático (Pregunta Indirecta)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Analiza la frase: 'No sé **cuándo** volverá'. ¿Por qué 'cuándo' lleva tilde?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Está mal escrita, no debería llevarla.",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Porque es una palabra esdrújula.",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Porque tiene valor interrogativo (Pregunta Indirecta).",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Porque termina en vocal.",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "**La Pregunta Escondida:**\nAunque no veas los signos (¿?), la intención es preguntar por el tiempo.\nLas palabras Qué, Cómo, Cuándo, Dónde siempre llevan tilde si hay **fuerza interrogativa** o exclamativa."
+      }
+    },
+    {
+      "id": "leng-ortografia-acento-diacritico-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Más vs Mas",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Completa la frase: 'Quise comprarlo, ___ no tenía dinero'.",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "más",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "mas",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "máz",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "ma's",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**El falso amigo:**\nEn este caso, puedes sustituirlo por 'pero': \"Quise... **pero** no tenía dinero\". Por tanto, es 'mas' sin tilde.",
+        "pasos": [
+          "**Más** (con tilde) = Cantidad (+).",
+          "**Mas** (sin tilde) = Pero."
+        ]
+      }
+    },
+    {
+      "id": "leng-ortografia-acento-diacritico-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Sí vs Si",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿En cuál de las siguientes opciones 'Si/Sí' está usado INCORRECTAMENTE?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Él volvió en sí después del desmayo.",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Si estudias, aprobarás.",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Dijo que si quería ir.",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Si, acepto casarme contigo.",
+          "esFormula": false
+        }
+      ],
+      "correcta": "d",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Afirmación vs Condición:**\nLa opción D es una afirmación, por lo que debería ser: \"**Sí**, acepto\".",
+        "pasos": [
+          "**Sí** (tilde): Afirmación (\"Sí quiero\") o Pronombre reflexivo (\"Volvió en sí\").",
+          "**Si** (sin tilde): Condición (\"Si llueve\") o Nota musical."
+        ]
+      }
+    }
+  ]
+}

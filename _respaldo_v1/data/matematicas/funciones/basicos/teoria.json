@@ -1,0 +1,52 @@
+{
+  "meta": {
+    "uuid": "fun-conceptos-001",
+    "bloque": "Funciones",
+    "tema": "Conceptos Básicos (Visual Pro)",
+    "video_info": {
+      "url": "https://youtu.be/dummy",
+      "id_youtube": "dummy",
+      "duracion": "10 min"
+    },
+    "tags": ["funcion", "variable", "prueba-vertical", "evaluacion", "maquina"]
+  },
+  "contenido": [
+    {
+      "id": "fun-01",
+      "orden": 1,
+      "tipo_visual": "html_custom",
+      "titulo": "1. ¿Qué es una Función?",
+      "texto": "Imagínalo como una <b>Máquina Perfecta</b>: Le metes materia prima (una entrada) y siempre te entrega un producto terminado predecible (una salida).",
+      "niveles": ["prepa", "uni"],
+      "contenido_html": "<div class='example-card is-theory' style='padding:20px;'><div class='custom-grid-row'><div class='box-result' style='border-color:var(--primary); background:rgba(74, 144, 226, 0.05);'><div style='font-size:2rem; margin-bottom:5px;'>📥</div><div style='font-weight:900; color:var(--primary); margin-bottom:5px;'>Entrada (x)</div><div style='font-size:0.8rem;'>Var. Independiente</div></div><div class='box-result' style='border-color:var(--accent); background:rgba(230, 126, 34, 0.05);'><div style='font-size:2rem; margin-bottom:5px;'>⚙️</div><div style='font-weight:900; color:var(--accent); margin-bottom:5px;'>La Máquina</div><div style='font-size:0.8rem;'>La Función \\( f(x) \\)</div></div><div class='box-result' style='border-color:var(--wrong); background:rgba(231, 76, 60, 0.05);'><div style='font-size:2rem; margin-bottom:5px;'>📤</div><div style='font-weight:900; color:var(--wrong); margin-bottom:5px;'>Salida (y)</div><div style='font-size:0.8rem;'>Var. Dependiente</div></div></div><div style='margin-top:15px; padding-top:10px; border-top:1px dashed var(--border-color); text-align:center;'><div style='font-family:monospace; font-size:1.5rem; font-weight:bold;'>$$ \\mathbf{\\textcolor{#E74C3C}{y}} = \\mathbf{\\textcolor{#E67E22}{f}}(\\mathbf{\\textcolor{#4A90E2}{x}}) $$</div><div style='font-size:0.85rem; color:var(--text-light); margin-top:5px;'>Se lee: \"La Salida (y) es igual a la Función evaluada en la Entrada (x)\"</div></div></div>",
+      "puntos_clave": [
+        "La variable \\( \\mathbf{x} \\) es <b>independiente</b> porque tú eres libre de elegir qué número meterle a la máquina.",
+        "La variable \\( \\mathbf{y} \\) es <b>dependiente</b> porque su resultado depende 100% de lo que la máquina le haga a la \\( x \\)."
+      ]
+    },
+    {
+      "id": "fun-02",
+      "orden": 2,
+      "tipo_visual": "html_custom",
+      "titulo": "2. Prueba de la Recta Vertical",
+      "texto": "Es la regla de oro visual para saber si un dibujo es una función válida o no. Solo tienes que trazar líneas verticales imaginarias sobre la gráfica:",
+      "niveles": ["prepa", "uni"],
+      "contenido_html": "<div class='example-card is-definition' style='padding:20px;'><div class='custom-grid-row'><div class='box-result' style='border-color:var(--success); background:rgba(46, 204, 113, 0.05);'><div style='font-size:1.5rem; margin-bottom:5px;'>✅</div><div style='font-weight:900; color:var(--success); margin-bottom:5px;'>Sí es Función</div><div style='font-size:0.85rem;'>La línea vertical toca la curva <strong>solo 1 vez</strong> en cualquier punto.<br><br><i>(Una entrada da exactamente una salida).</i></div></div><div class='box-result' style='border-color:var(--wrong); background:rgba(231, 76, 60, 0.05);'><div style='font-size:1.5rem; margin-bottom:5px;'>❌</div><div style='font-weight:900; color:var(--wrong); margin-bottom:5px;'>No es Función</div><div style='font-size:0.85rem;'>La línea vertical toca <strong>2 o más veces</strong>.<br><br><i>(Ej: Círculos, óvalos o curvas en forma de 'S' o 'C').</i></div></div></div></div>",
+      "puntos_clave": [
+        "Si una máquina te escupe dos resultados diferentes (ejemplo: metes un 3 y te sale un 5 y un -5 al mismo tiempo), entonces está rota. ¡No es una función!"
+      ]
+    },
+    {
+      "id": "fun-03",
+      "orden": 3,
+      "tipo_visual": "html_custom",
+      "titulo": "3. Evaluación de Funciones",
+      "texto": "Evaluar es simplemente <b>Sustituir</b>. Consiste en meterle un número a la máquina. Donde sea que veas una letra \\( x \\), la quitas y pones tu número en su lugar:",
+      "niveles": ["prepa", "uni"],
+      "contenido_html": "<div class='example-card is-engineering' style='padding:0;'><div class='hero-math-box' style='margin:0; border:none; border-bottom:1px solid var(--border-color); border-radius:16px 16px 0 0;'><div class='hero-formula'>$$ f(\\mathbf{\\textcolor{#4A90E2}{x}}) = \\mathbf{\\textcolor{#4A90E2}{x}}^2 + 1 $$</div><div style='font-size:0.9rem; opacity:0.7;'>La Máquina Original</div></div><div style='padding:20px;'><div style='text-align:center; font-weight:bold; margin-bottom:10px; color:var(--text); text-transform:uppercase;'>Ejemplo: Evaluar con Entrada \\( \\mathbf{\\textcolor{#4A90E2}{x = 3}} \\)</div><div style='background:var(--surface); border:1px dashed var(--text-light); padding:15px; border-radius:10px; font-family:monospace; font-size:1.2rem; text-align:center;'>$$ f(\\mathbf{\\textcolor{#4A90E2}{3}}) = (\\mathbf{\\textcolor{#4A90E2}{3}})^2 + 1 $$<div style='margin:10px 0;'>$$ f(\\mathbf{\\textcolor{#4A90E2}{3}}) = 9 + 1 $$</div><div style='font-weight:bold;'>$$ f(\\mathbf{\\textcolor{#4A90E2}{3}}) = \\mathbf{\\textcolor{#2ECC71}{10}} $$</div></div></div></div>",
+      "puntos_clave": [
+        "<b>¡El error #1 en exámenes!</b> Siempre que sustituyas una \\( x \\), usa paréntesis, especialmente si el número es negativo (ej: \\( (-3)^2 = 9 \\), pero \\( -3^2 = -9 \\))."
+      ]
+    }
+  ]
+}

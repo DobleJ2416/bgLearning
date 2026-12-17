@@ -1,0 +1,49 @@
+{
+  "meta": {
+    "materia": "Física",
+    "bloque": "Mecánica",
+    "tema": "Cinemática Completa (MRU, MRUA, Caída Libre)"
+  },
+  "contenido": [
+    {
+      "titulo": "1.1.1 Conceptos Básicos: Teoría",
+      "texto": "La cinemática estudia el movimiento sin preguntar 'por qué'. Distinguimos dos bases:",
+      "formula": "<div class='example-card is-theory'><b>Distancia ($d$):</b> Escalar. Total recorrido.<br><b>Desplazamiento ($\\Delta x$):</b> Vector. Linea recta Inicio $\\to$ Fin.</div>"
+    },
+    {
+      "titulo": "1.2.1 MRU (Velocidad Constante): Teoría",
+      "texto": "El objeto avanza en línea recta y su velocidad NUNCA cambia. Aceleración = 0.",
+      "formula": "<div class='example-card is-theory'><b>Fórmula Única:</b><br>$$ v = \\frac{d}{t} $$<br>Recorre distancias iguales en tiempos iguales.</div>"
+    },
+    {
+      "titulo": "1.2.2 MRU: Práctica",
+      "texto": "Un tren viaja a $20 m/s$. ¿Cuánto recorre en 1 minuto?",
+      "formula": "<div class='example-card is-practice'><b>Ojo con las unidades:</b><br>$t = 1 \\text{ min} = 60 \\text{ s}$<br>$$ d = v \\cdot t = 20 \\cdot 60 = \\mathbf{\\textcolor{#2ECC71}{1200 \\text{ metros}}} $$</div>"
+    },
+    {
+      "titulo": "2.1.1 MRUA (Aceleración): Teoría",
+      "texto": "Aquí la velocidad SÍ cambia. Aparece la <b>Aceleración ($a$)</b>, que nos dice qué tan rápido aumenta o disminuye la velocidad.",
+      "formula": "<div class='example-card is-theory'><b>Definición:</b><br>$$ a = \\frac{v_f - v_i}{t} $$<br>($v_f$: Vel. Final, $v_i$: Vel. Inicial).</div>"
+    },
+    {
+      "titulo": "2.1.2 Las 3 Fórmulas Sagradas del MRUA",
+      "texto": "Dependiendo de qué dato te falte, usas una u otra:",
+      "formula": "<div class='example-card is-theory'>1. Sin Distancia: $v_f = v_i + a t$<br>2. Sin Aceleración: $d = (\\frac{v_i + v_f}{2})t$<br>3. Sin Tiempo: $v_f^2 = v_i^2 + 2ad$<br>4. La Clásica: $d = v_i t + \\frac{1}{2} a t^2$</div>"
+    },
+    {
+      "titulo": "2.1.3 MRUA: Práctica",
+      "texto": "Un auto parte del reposo ($v_i=0$) y acelera a $3 m/s^2$ durante $5 s$. ¿Qué distancia recorrió?",
+      "formula": "<div class='example-card is-practice'><b>Usamos la Clásica:</b><br>$$ d = (0)(5) + \\frac{1}{2}(3)(5)^2 $$<br>$$ d = 0 + 0.5(3)(25) = \\mathbf{\\textcolor{#2ECC71}{37.5 \\text{ m}}} $$</div>"
+    },
+    {
+      "titulo": "3.1.1 Caída Libre: Teoría",
+      "texto": "Es un MRUA vertical donde la aceleración siempre es la gravedad ($g$).",
+      "formula": "<div class='example-card is-theory'><b>Gravedad ($g$):</b><br>$\\approx 9.81 m/s^2$ (Hacia abajo).<br><br><b>Truco:</b> Si 'se deja caer', $v_i = 0$.</div>"
+    },
+    {
+      "titulo": "3.1.2 Caída Libre: Práctica",
+      "texto": "Dejas caer una piedra desde un puente y tarda $3s$ en tocar el agua. ¿Altura del puente?",
+      "formula": "<div class='example-card is-practice'><b>Fórmula de Altura ($h$):</b><br>$$ h = \\frac{1}{2} g t^2 $$<br>$$ h = 0.5(9.8)(3^2) = 0.5(9.8)(9) $$<br>$$ h = \\mathbf{\\textcolor{#2ECC71}{44.1 \\text{ metros}}} $$</div>"
+    }
+  ]
+}

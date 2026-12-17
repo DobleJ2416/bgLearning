@@ -1,0 +1,29 @@
+{
+  "meta": {
+    "materia": "Ecología",
+    "bloque": "Ciclos Biogeoquímicos",
+    "tema": "Reciclaje de la Materia"
+  },
+  "contenido": [
+    {
+      "titulo": "2.1.1 ¿Qué es un Ciclo Biogeoquímico?",
+      "texto": "Es el movimiento circular de elementos químicos entre los seres vivos (Bio) y el ambiente geológico (Geo).",
+      "formula": "<div class='example-card is-theory'><div style='text-align:center; font-weight:bold; margin-bottom:10px;'>Tipos de Ciclos</div><table style='width:100%; border-collapse:collapse; font-size:0.9em; text-align:center;'><tr style='border-bottom:1px solid #eee;'><td style='padding:8px; font-weight:bold; border-right:1px solid #eee; color:#3498DB;'>Gaseosos</td><td style='padding:8px;'>El depósito principal es la <b>Atmósfera</b>.<br>(Nitrógeno, Carbono, Oxígeno).<br>Son rápidos.</td></tr><tr><td style='padding:8px; font-weight:bold; border-right:1px solid #eee; color:#E67E22;'>Sedimentarios</td><td style='padding:8px;'>El depósito principal son las <b>Rocas/Suelo</b>.<br>(Fósforo, Azufre).<br>Son lentos.</td></tr></table></div>"
+    },
+    {
+      "titulo": "2.2.1 El Ciclo del Agua (Hidrológico)",
+      "texto": "El motor es el Sol. El agua cambia de estado físico constantemente.",
+      "formula": "<div class='example-card is-theory'><div style='margin-bottom:8px;'><div style='text-align:right; font-weight:bold; color:#F39C12; margin-bottom:2px;'>1. Evaporación</div><div style='text-align:left; border-right:3px solid #F39C12; padding-right:8px;'>El sol calienta el mar y el agua sube como vapor. (Incluye la Transpiración de plantas).</div></div><div style='margin-bottom:8px;'><div style='text-align:right; font-weight:bold; color:#BDC3C7; margin-bottom:2px;'>2. Condensación</div><div style='text-align:left; border-right:3px solid #BDC3C7; padding-right:8px;'>El vapor se enfría y forma <b>nubes</b> (líquido).</div></div><div style='margin-bottom:8px;'><div style='text-align:right; font-weight:bold; color:#3498DB; margin-bottom:2px;'>3. Precipitación</div><div style='text-align:left; border-right:3px solid #3498DB; padding-right:8px;'>El agua cae por gravedad (Lluvia, Nieve, Granizo).</div></div><div><div style='text-align:right; font-weight:bold; color:#27AE60; margin-bottom:2px;'>4. Infiltración / Escorrentía</div><div style='text-align:left; border-right:3px solid #27AE60; padding-right:8px;'>El agua penetra el suelo (acuíferos) o rueda por ríos de vuelta al mar.</div></div></div>"
+    },
+    {
+      "titulo": "2.3.1 El Ciclo del Carbono",
+      "texto": "Esencial para la vida orgánica. Depende de dos procesos opuestos.",
+      "formula": "<div class='example-card is-theory'><div style='text-align:center; font-weight:bold; margin-bottom:10px;'>La Balanza del Carbono</div><div style='display:flex; align-items:center; justify-content:space-between;'><div style='width:45%; text-align:center; color:#27AE60;'><b>Fotosíntesis</b><br>🌿<br>Toma $CO_2$ del aire y lo convierte en Azúcar (Biomasa).</div><div style='font-size:1.5em;'>⇄</div><div style='width:45%; text-align:center; color:#E74C3C;'><b>Respiración</b><br>😮💨<br>Quema azúcar y devuelve $CO_2$ al aire.</div></div><div style='margin-top:10px; border-top:1px solid #eee; padding-top:8px; font-size:0.9em;'>⚠ <b>Combustión:</b> Quemar petróleo/leña libera exceso de $CO_2$ atrapado hace millones de años (Efecto Invernadero).</div></div>"
+    },
+    {
+      "titulo": "2.4.1 El Ciclo del Nitrógeno",
+      "texto": "El aire es 78% Nitrógeno ($N_2$), pero no podemos usarlo. Las bacterias hacen el trabajo sucio.",
+      "formula": "<div class='example-card is-theory'><div style='margin-bottom:10px;'><div style='text-align:right; font-weight:bold; color:#8E44AD; margin-bottom:4px;'>1. Fijación</div><div style='text-align:left; border-right:3px solid #8E44AD; padding-right:8px;'>Bacterias en raíces de leguminosas atrapan el $N_2$ del aire y lo vuelven Amonio ($NH_4$).</div></div><div style='margin-bottom:10px;'><div style='text-align:right; font-weight:bold; color:#2980B9; margin-bottom:4px;'>2. Nitrificación</div><div style='text-align:left; border-right:3px solid #2980B9; padding-right:8px;'>Otras bacterias convierten el Amonio en <b>Nitratos</b> ($NO_3$). ¡Esto sí lo comen las plantas!</div></div><div style='margin-bottom:10px;'><div style='text-align:right; font-weight:bold; color:#27AE60; margin-bottom:4px;'>3. Asimilación</div><div style='text-align:left; border-right:3px solid #27AE60; padding-right:8px;'>Las plantas absorben Nitratos para hacer proteínas. Los animales comen plantas.</div></div><div><div style='text-align:right; font-weight:bold; color:#E74C3C; margin-bottom:4px;'>4. Desnitrificación</div><div style='text-align:left; border-right:3px solid #E74C3C; padding-right:8px;'>Bacterias devuelven el Nitrógeno sobrante a la atmósfera como gas.</div></div></div>"
+    }
+  ]
+}

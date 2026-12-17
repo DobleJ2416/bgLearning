@@ -1,0 +1,194 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "arte-plasticas-pintura",
+  "preguntas": [
+    {
+      "id": "arte-plasticas-pintura-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Técnica del Fresco",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿En qué consiste la técnica del **Fresco**, utilizada por Miguel Ángel en la Capilla Sixtina y por los muralistas mexicanos?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Pintar con cera caliente sobre madera.",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Aplicar pigmentos sobre un muro con cal todavía húmeda para que el color se integre a la pared al secar.",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Mezclar pintura con huevo (Temple).",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Pintar con aerosol sobre ladrillo seco.",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "🧱 Pista: Química pura\nSe llama \"Fresco\" porque la pared debe estar fresca (húmeda). Al secarse la cal (carbonatación), atrapa el pigmento y lo hace durar siglos. Es muy difícil porque no admite correcciones."
+      }
+    },
+    {
+      "id": "arte-plasticas-pintura-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Ventajas del Óleo",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál es la principal ventaja de la pintura al **Óleo** (aceite) frente a otras técnicas de secado rápido?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Es la más barata.",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Se limpia solo con agua.",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Su secado lento permite hacer correcciones, mezclas suaves y degradados realistas.",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Se puede borrar con goma.",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "⏳ Pista: Paciencia\nComo el aceite tarda días en secar, el pintor puede trabajar los detalles con calma, difuminar sombras (sfumato) y corregir errores sin prisa."
+      }
+    },
+    {
+      "id": "arte-plasticas-pintura-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Acuarela",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué característica define a la técnica de la **Acuarela**?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Es opaca y cubre totalmente el papel.",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Se basa en la transparencia y utiliza el blanco del papel para dar luz.",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Utiliza aceite como aglutinante.",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Se debe pintar sobre tela gruesa.",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "💧 Pista: Luz del papel\nEn la acuarela no usas pintura blanca. Para hacer luz, simplemente **no pintas** esa zona y dejas que se vea el papel. Funciona por capas transparentes (veladuras)."
+      }
+    },
+    {
+      "id": "arte-plasticas-pintura-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Acrílico",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué aglutinante sintético utiliza la pintura **Acrílica**, lo que le permite secar rápidamente y ser resistente al agua una vez seca?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Clara de huevo",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Aceite de linaza",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Resina de polímero plástico",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Cera de abeja",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "🧪 Pista: Plástico líquido\nEl acrílico es moderno (siglo XX). Al ser plástico, seca en minutos por evaporación del agua, creando una película impermeable y elástica."
+      }
+    }
+  ]
+}

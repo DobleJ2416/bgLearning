@@ -1,0 +1,72 @@
+[
+  {
+    "id": "gra-cat-01",
+    "nivel": "básico",
+    "tema": "Identificar el Sustantivo",
+    "pregunta": "En la oración: 'La libertad es un derecho fundamental', ¿cuál es el sustantivo abstracto?",
+    "opciones": [
+      "Fundamental",
+      "Es",
+      "Libertad",
+      "Un"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-theory'><b>Nombres de ideas:</b><br>Los sustantivos no solo son cosas que puedes tocar (mesa). También son ideas o conceptos.<br>Aquí, <span style='background:rgba(243, 156, 18, 0.2); color:#F8C471; padding:2px 6px; border-radius:4px; font-size:0.9em;'>Libertad</span> nombra el concepto, mientras que 'fundamental' es el adjetivo que lo califica.</div>"
+  },
+  {
+    "id": "gra-cat-02",
+    "nivel": "básico",
+    "tema": "Identificar el Verbo",
+    "pregunta": "¿Cuál es la palabra que indica la acción principal en: 'Los estudiantes resolvieron el examen rápidamente'?",
+    "opciones": [
+      "Estudiantes",
+      "Rápidamente",
+      "Examen",
+      "Resolvieron"
+    ],
+    "correcta": 3,
+    "explicacion": "<div class='example-card is-practice'><b>El motor de la frase:</b><br>Busca la palabra que cambia si cambias el tiempo (ayer/hoy).<br><span style='background:rgba(46, 204, 113, 0.2); color:#82E0AA; padding:2px 6px; border-radius:4px; font-size:0.9em;'>Resolvieron</span> es la acción que ejecutaron los sujetos.</div>"
+  },
+  {
+    "id": "gra-cat-03",
+    "nivel": "intermedio",
+    "tema": "Adjetivo vs Adverbio",
+    "pregunta": "Analiza la palabra subrayada: 'Ella corre <b>rápido</b>'. ¿Qué categoría gramatical es?",
+    "opciones": [
+      "Adjetivo (Califica a Ella)",
+      "Adverbio (Modifica a Corre)",
+      "Verbo (Es una acción)",
+      "Sustantivo (Es una cosa)"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><b>¿A quién modifica?</b><br>Esta es una trampa clásica. Aunque 'rápido' puede ser adjetivo ('Coche rápido'), aquí dice <b>cómo corre</b>.<br>Como modifica al verbo, es un <span style='background:rgba(230, 126, 34, 0.2); color:#F5CBA7; padding:2px 6px; border-radius:4px; font-size:0.9em;'>Adverbio</span>. (Nota: Si fuera adjetivo, tendría que concordar: 'Ella es rápid<b>a</b>', pero aquí no cambia).</div>"
+  },
+  {
+    "id": "gra-cat-04",
+    "nivel": "intermedio",
+    "tema": "Preposiciones",
+    "pregunta": "¿Qué palabra funciona como nexo o 'pegamento' en la frase: 'Café con leche'?",
+    "opciones": [
+      "Café",
+      "Con",
+      "Leche",
+      "Ninguna"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-practice'><b>El puente:</b><br>Las palabras que unen dos elementos sustantivos suelen ser preposiciones.<br><span style='background:rgba(26, 188, 156, 0.2); color:#A3E4D7; padding:2px 6px; border-radius:4px; font-size:0.9em;'>Con</span> indica unión o compañía. Sin ella, diríamos 'Café leche', que no tiene sentido gramatical.</div>"
+  },
+  {
+    "id": "gra-cat-05",
+    "nivel": "avanzado",
+    "tema": "Contexto (Polisemia Gramatical)",
+    "pregunta": "La palabra 'bajo' puede ser varias cosas. En la frase: 'El gato está <b>bajo</b> la mesa', ¿qué categoría es?",
+    "opciones": [
+      "Adjetivo (Califica a la mesa)",
+      "Sustantivo (Un instrumento musical)",
+      "Verbo (Acción de bajar)",
+      "Preposición (Indica ubicación)"
+    ],
+    "correcta": 3,
+    "explicacion": "<div class='example-card is-theory'><b>Todo depende del contexto:</b><br>Aunque 'bajo' suele ser adjetivo ('hombre bajo'), aquí indica <b>posición</b> inferior respecto a algo.<br>Funciona igual que la preposición clásica 'debajo de' o <span style='background:rgba(26, 188, 156, 0.2); color:#A3E4D7; padding:2px 6px; border-radius:4px; font-size:0.9em;'>Bajo</span>.</div>"
+  }
+]

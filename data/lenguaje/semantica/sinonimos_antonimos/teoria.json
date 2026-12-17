@@ -1,0 +1,140 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "leng-semantica-sinonimos-antonimos",
+    "materia": "Lenguaje y Comunicación",
+    "bloque": "Semántica",
+    "tema": "Sinónimos y Antónimos",
+    "niveles": [
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": []
+  },
+  "secciones": [
+    {
+      "id": "sinonimos-gemelos-o-primos",
+      "titulo": "Sinónimos: ¿Gemelos o Primos?",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "No todos los sinónimos son intercambiables. Hay dos tipos principales."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Sinónimos Totales",
+              "descripcion": "Significan EXACTAMENTE lo mismo en cualquier contexto.\nMarido = Esposo\nAbecedario = Alfabeto",
+              "tono": "exito"
+            },
+            {
+              "titulo": "Sinónimos Parciales",
+              "descripcion": "Dependen del contexto. No siempre se pueden cambiar.\nPesado / Indigesto\n✅ La comida cayó **pesada**.\n❌ Juan es muy **indigesto** (Mal).",
+              "tono": "principal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "antonimos-la-guerra-de-los-opuestos",
+      "titulo": "Antónimos: La Guerra de los Opuestos",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Hay tres formas de oponerse. Identificarlas es clave para las analogías."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Tipo",
+            "Definición",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              "**Complementarios** (A muerte)",
+              "Si eres uno, NO puedes ser el otro. Se excluyen.",
+              "Vivo / Muerto Legal / Ilegal"
+            ],
+            [
+              "**Graduales** (Escala)",
+              "Hay puntos intermedios (gris).",
+              "Frío / Caliente (Existe 'Tibio')"
+            ],
+            [
+              "**Recíprocos** (Tango)",
+              "Uno necesita al otro para existir.",
+              "Comprar / Vender Padre / Hijo"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "el-contexto-manda-polisemia",
+      "titulo": "El Contexto Manda (Polisemia)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Una misma palabra cambia de sinónimo según la frase. Mira cómo muta el verbo 'COBRAR':"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Si la frase dice...",
+            "El sinónimo es..."
+          ],
+          "filas": [
+            [
+              "Cobrar un **salario**",
+              "Percibir"
+            ],
+            [
+              "Cobrar una **deuda**",
+              "Recaudar"
+            ],
+            [
+              "Cobrar **ánimo / fuerza**",
+              "Adquirir"
+            ],
+            [
+              "Cobrar una **falta** (fútbol)",
+              "Ejecutar"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

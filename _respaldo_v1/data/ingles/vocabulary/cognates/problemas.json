@@ -1,0 +1,44 @@
+[
+  {
+    "id": "ing-cog-01",
+    "nivel": "intermedio",
+    "tema": "Actually vs Currently",
+    "pregunta": "How do you say 'Actualmente estoy trabajando' in English?",
+    "opciones": [
+      "Actually I am working.",
+      "Currently I am working.",
+      "Really I am working.",
+      "Actual I am working."
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #E67E22; padding-left:10px; background:rgba(230, 126, 34, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#D35400; font-weight:bold; margin-bottom:5px;'>📅 Pista: Falso Amigo</div><div style='font-size:0.9em;'>Recuerda: 'Actually' significa 'De hecho' o 'En realidad'. Para decir 'Actualmente' (en el tiempo presente), se usa <b>Currently</b> o 'Nowadays'.</div></div></div>"
+  },
+  {
+    "id": "ing-cog-02",
+    "nivel": "intermedio",
+    "tema": "Library vs Bookstore",
+    "pregunta": "I need to buy a book. I am going to the ______.",
+    "opciones": [
+      "library",
+      "bibliotheque",
+      "bookstore",
+      "office"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #3498DB; padding-left:10px; background:rgba(52, 152, 219, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#2980B9; font-weight:bold; margin-bottom:5px;'>📚 Pista: Comprar vs Prestar</div><div style='font-size:0.9em;'>Si vas a <b>comprar</b> (buy), vas a una <b>Bookstore</b>. La 'Library' es donde te prestan libros para leer (Biblioteca).</div></div></div>"
+  },
+  {
+    "id": "ing-cog-03",
+    "nivel": "avanzado",
+    "tema": "Embarrassed vs Pregnant",
+    "pregunta": "She felt very ______ when she fell in front of everyone.",
+    "opciones": [
+      "pregnant",
+      "embarrassed",
+      "excited",
+      "actually"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #C0392B; padding-left:10px; background:rgba(192, 57, 43, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#C0392B; font-weight:bold; margin-bottom:5px;'>😳 Pista: Vergüenza</div><div style='font-size:0.9em;'>Si te caes frente a todos, sientes vergüenza. La palabra es <b>Embarrassed</b>. ('Pregnant' significa embarazada, ¡cuidado con la confusión!).</div></div></div>"
+  }
+]

@@ -1,0 +1,246 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "leng-gramatica-categorias-gramaticales",
+  "preguntas": [
+    {
+      "id": "leng-gramatica-categorias-gramaticales-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Identificar el Sustantivo",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "En la oración: 'La libertad es un derecho fundamental', ¿cuál es el sustantivo abstracto?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Fundamental",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Es",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Libertad",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Un",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Nombres de ideas:**\nLos sustantivos no solo son cosas que puedes tocar (mesa). También son ideas o conceptos.\nAquí, Libertad nombra el concepto, mientras que 'fundamental' es el adjetivo que lo califica."
+      }
+    },
+    {
+      "id": "leng-gramatica-categorias-gramaticales-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Identificar el Verbo",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál es la palabra que indica la acción principal en: 'Los estudiantes resolvieron el examen rápidamente'?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Estudiantes",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Rápidamente",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Examen",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Resolvieron",
+          "esFormula": false
+        }
+      ],
+      "correcta": "d",
+      "pista": null,
+      "explicacion": {
+        "texto": "**El motor de la frase:**\nBusca la palabra que cambia si cambias el tiempo (ayer/hoy).\nResolvieron es la acción que ejecutaron los sujetos."
+      }
+    },
+    {
+      "id": "leng-gramatica-categorias-gramaticales-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Adjetivo vs Adverbio",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Analiza la palabra subrayada: 'Ella corre **rápido**'. ¿Qué categoría gramatical es?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Adjetivo (Califica a Ella)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Adverbio (Modifica a Corre)",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Verbo (Es una acción)",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Sustantivo (Es una cosa)",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**¿A quién modifica?**\nEsta es una trampa clásica. Aunque 'rápido' puede ser adjetivo ('Coche rápido'), aquí dice **cómo corre**.\nComo modifica al verbo, es un Adverbio. (Nota: Si fuera adjetivo, tendría que concordar: 'Ella es rápid**a**', pero aquí no cambia)."
+      }
+    },
+    {
+      "id": "leng-gramatica-categorias-gramaticales-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Preposiciones",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué palabra funciona como nexo o 'pegamento' en la frase: 'Café con leche'?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Café",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Con",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Leche",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Ninguna",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**El puente:**\nLas palabras que unen dos elementos sustantivos suelen ser preposiciones.\nCon indica unión o compañía. Sin ella, diríamos 'Café leche', que no tiene sentido gramatical."
+      }
+    },
+    {
+      "id": "leng-gramatica-categorias-gramaticales-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Contexto (Polisemia Gramatical)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "La palabra 'bajo' puede ser varias cosas. En la frase: 'El gato está **bajo** la mesa', ¿qué categoría es?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Adjetivo (Califica a la mesa)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Sustantivo (Un instrumento musical)",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Verbo (Acción de bajar)",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Preposición (Indica ubicación)",
+          "esFormula": false
+        }
+      ],
+      "correcta": "d",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Todo depende del contexto:**\nAunque 'bajo' suele ser adjetivo ('hombre bajo'), aquí indica **posición** inferior respecto a algo.\nFunciona igual que la preposición clásica 'debajo de' o Bajo."
+      }
+    }
+  ]
+}

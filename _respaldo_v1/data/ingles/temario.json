@@ -1,0 +1,44 @@
+{
+  "area": "Inglés",
+  "subtitulo": "Lengua Extranjera",
+  "icono": "🇬🇧",
+  "ruta_base": "data/ingles",
+  "bloques": [
+    {
+      "titulo_corto": "Grammar Basics",
+      "carpeta": "grammar_basics",
+      "icono": "🔤",
+      "descripcion": "Estructura básica, verbos y pronombres",
+      "es_contenedor_especial": false,
+      "temas": [
+        { "nombre": "Personal Pronouns & Verb To Be", "carpeta": "to_be", "icono": "👤", "niveles": ["secundaria", "prepa"] },
+        { "nombre": "Articles (A/An/The) & Plurals", "carpeta": "articles_plurals", "icono": "🍎", "niveles": ["secundaria", "prepa"] },
+        { "nombre": "Possessives & Demonstratives", "carpeta": "possessives", "icono": "👉", "niveles": ["secundaria", "prepa"] }
+      ]
+    },
+    {
+      "titulo_corto": "Tiempos Verbales (Tenses)",
+      "carpeta": "tenses",
+      "icono": "⏳",
+      "descripcion": "Presente, Pasado y Futuro",
+      "es_contenedor_especial": false,
+      "temas": [
+        { "nombre": "Simple Present vs Continuous", "carpeta": "present", "icono": "🏃", "niveles": ["secundaria", "prepa"] },
+        { "nombre": "Past Simple & Regular Verbs", "carpeta": "past", "icono": "🔙", "niveles": ["prepa", "uni"] },
+        { "nombre": "Future (Will vs Going To)", "carpeta": "future", "icono": "🔮", "niveles": ["prepa", "uni"] }
+      ]
+    },
+    {
+      "titulo_corto": "Vocabulary & Reading",
+      "carpeta": "vocabulary",
+      "icono": "📚",
+      "descripcion": "Comprensión lectora y vocabulario clave",
+      "es_contenedor_especial": false,
+      "temas": [
+        { "nombre": "WH- Questions & Prepositions", "carpeta": "questions", "icono": "❓", "niveles": ["secundaria", "prepa"] },
+        { "nombre": "False Cognates (Falsos Amigos)", "carpeta": "cognates", "icono": "🎭", "niveles": ["prepa", "uni"] },
+        { "nombre": "Reading Comprehension", "carpeta": "reading", "icono": "🔎", "niveles": ["prepa", "uni"] }
+      ]
+    }
+  ]
+}

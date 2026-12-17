@@ -1,0 +1,194 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "hist-historia-uni-entreguerras",
+  "preguntas": [
+    {
+      "id": "hist-historia-uni-entreguerras-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Crack del 29",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué evento económico ocurrido en octubre de 1929 en Nueva York provocó una crisis mundial conocida como la Gran Depresión?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "La caída del Muro de Berlín",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "La caída de la Bolsa de Valores (Jueves Negro)",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "La devaluación del euro",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "El embargo petrolero",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "📉 Pista: Wall Street\nEl colapso financiero en EE.UU. (Jueves Negro) arrastró a la economía mundial, causando desempleo masivo y pobreza, lo que facilitó el ascenso de dictadores en Europa."
+      }
+    },
+    {
+      "id": "hist-historia-uni-entreguerras-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Revolución Rusa",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Quién fue el líder de los Bolcheviques que encabezó la Revolución Rusa en 1917 y fundó la Unión Soviética (URSS)?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Iósif Stalin",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Vladimir Lenin",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Karl Marx",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Zar Nicolás II",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "☭ Pista: El Padre de la Revolución\n**Vladimir Lenin** lideró el levantamiento que derrocó al Zar y estableció el primer gobierno socialista del mundo, basado en las ideas de Karl Marx."
+      }
+    },
+    {
+      "id": "hist-historia-uni-entreguerras-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Nazismo",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué factor fue determinante para que Adolf Hitler y el partido Nazi llegaran al poder en Alemania en 1933?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "La invasión de Polonia",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "El apoyo de Estados Unidos",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "El resentimiento por el Tratado de Versalles y la crisis económica",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "La alianza con la URSS",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "🇩🇪 Pista: Orgullo Herido\nAlemania estaba humillada por perder la guerra (Versalles) y arruinada por la crisis. Hitler prometió restaurar la grandeza alemana y dar trabajo, ganándose el apoyo desesperado de la gente."
+      }
+    },
+    {
+      "id": "hist-historia-uni-entreguerras-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Recuperación Económica",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cómo se llamó el programa económico implementado por el presidente Franklin D. Roosevelt para sacar a Estados Unidos de la Gran Depresión?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Plan Marshall",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "New Deal (Nuevo Trato)",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Perestroika",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Doctrina Monroe",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "🏗️ Pista: Estado Constructor\nEl **New Deal** consistió en que el Estado interviniera en la economía creando obras públicas y dando subsidios para generar empleo y reactivar el consumo."
+      }
+    }
+  ]
+}

@@ -1,0 +1,247 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "soci-geografia-economia",
+    "materia": "Ciencias Sociales",
+    "bloque": "Geografía",
+    "tema": "Sectores, Globalización e Indicadores",
+    "niveles": [
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": [
+      "geografia-economica",
+      "sectores-economicos",
+      "globalizacion",
+      "pib-idh",
+      "centro-periferia"
+    ]
+  },
+  "secciones": [
+    {
+      "id": "los-sectores-economicos-la-escalera-del-va",
+      "titulo": "Los Sectores Económicos y el Valor Agregado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Las actividades económicas se agrupan en **cuatro sectores** según cómo obtienen, transforman o comercializan los recursos y el conocimiento. Conforme se asciende por esta cadena productiva, aumenta el **valor agregado** de los bienes y servicios."
+        },
+        {
+          "tipo": "comparacion",
+          "titulo": "Los 4 sectores económicos",
+          "items": [
+            {
+              "titulo": "🌾 Sector Primario (Materias primas)",
+              "descripcion": "Extrae u obtiene directamente recursos de la naturaleza.\nEjemplos: agricultura, ganadería, pesca, silvicultura y minería.",
+              "tono": "exito"
+            },
+            {
+              "titulo": "🏭 Sector Secundario (Industria)",
+              "descripcion": "Transforma físicamente las materias primas en bienes elaborados y energía.\nEjemplos: industria manufacturera (automotriz, textil), energética y construcción.",
+              "tono": "alerta"
+            },
+            {
+              "titulo": "🚚 Sector Terciario (Servicios y comercio)",
+              "descripcion": "No fabrica bienes materiales, sino que presta servicios y distribuye productos.\nEjemplos: comercio, turismo, transporte, banca, salud y educación. Es el sector que concentra más empleos y PIB en las economías urbanas.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "💻 Sector Cuaternario (Conocimiento e I+D)",
+              "descripcion": "Se basa en la investigación científica, el diseño y la alta tecnología.\nEjemplos: robótica, biotecnología, desarrollo de software, microprocesadores e inteligencia artificial.",
+              "tono": "definicion"
+            }
+          ]
+        },
+        {
+          "tipo": "destacado",
+          "variante": "truco",
+          "titulo": "📈 ¿Qué es el Valor Agregado?",
+          "texto": "Es el incremento de valor económico que adquiere una materia prima al pasar por procesos de transformación industrial, ingeniería, diseño y software. Por ejemplo, un país que exporta **mineral de litio** sin procesar a bajo precio y luego importa **baterías inteligentes o teléfonos** paga decenas de veces más porque la mayor ganancia se captura en los sectores **secundario, terciario y cuaternario**."
+        }
+      ],
+      "puntosClave": [
+        "El **sector primario** extrae materias primas; el **secundario** las transforma industrialmente; el **terciario** ofrece comercio y servicios; y el **cuaternario** produce conocimiento e innovación tecnológica.",
+        "El **sector terciario** (turismo, transporte, comercio, educación y banca) es el principal generador de empleo en las ciudades.",
+        "El **valor agregado** explica por qué los productos transformados con alta tecnología valen mucho más que las materias primas sin procesar."
+      ]
+    },
+    {
+      "id": "globalizacion-y-bloques-economicos",
+      "titulo": "Globalización, Aranceles y Bloques Económicos",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "En la economía globalizada, los países conforman **bloques económicos** regionales para agilizar el intercambio comercial. Su herramienta básica consiste en reducir o eliminar los **aranceles** (impuestos aduanales que gravan las importaciones o exportaciones al cruzar fronteras) entre los países socios."
+        },
+        {
+          "tipo": "comparacion",
+          "titulo": "Dos bloques clave en exámenes",
+          "items": [
+            {
+              "titulo": "🇲🇽🇺🇸🇨🇦 T-MEC (Antes TLCAN)",
+              "descripcion": "Tratado comercial entre **México, Estados Unidos y Canadá**. Es una de las zonas de libre comercio más grandes del mundo y absorbe la gran mayoría de las exportaciones mexicanas.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "🇪🇺 Unión Europea (UE)",
+              "descripcion": "Bloque con el mayor nivel de integración económica y política: permite el libre tránsito de bienes, capitales y personas entre la mayoría de sus miembros y comparte una moneda única (**el euro**) en la Eurozona.",
+              "tono": "exito"
+            }
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "titulo": "Diferencia estructural de integración: T-MEC vs. Unión Europea",
+          "columnas": [
+            "Rasgo de integración",
+            "T-MEC",
+            "Unión Europea (UE)"
+          ],
+          "filas": [
+            [
+              "**Nivel de integración**",
+              "**Zona de libre comercio**",
+              "**Mercado común y unión económica/monetaria**"
+            ],
+            [
+              "**Aranceles entre socios**",
+              "Eliminados o reducidos para la mayoría de mercancías",
+              "Eliminados internamente y con arancel externo común"
+            ],
+            [
+              "**Libre tránsito laboral**",
+              "No (cada país mantiene su control migratorio y visas)",
+              "Sí (ciudadanos pueden vivir y trabajar en otros países miembros)"
+            ],
+            [
+              "**Moneda común**",
+              "No (peso mexicano, dólar estadounidense y dólar canadiense)",
+              "Sí (**euro**, adoptado por los países de la Eurozona)"
+            ]
+          ]
+        }
+      ],
+      "puntosClave": [
+        "Un **arancel** es un impuesto aduanal a las mercancías que cruzan fronteras; los tratados comerciales buscan reducirlo o eliminarlo entre socios.",
+        "El **T-MEC** integra a **México, Estados Unidos y Canadá** como una **zona de libre comercio** (sin libre tránsito laboral ni moneda única).",
+        "La **Unión Europea (UE)** alcanza el nivel más avanzado de integración con **mercado común** (libre circulación de personas) y moneda única (**el euro**)."
+      ]
+    },
+    {
+      "id": "medir-la-riqueza-pib-vs-idh",
+      "titulo": "Indicadores Económicos y de Bienestar: PIB, PIB per Cápita e IDH",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Que un país genere una enorme cantidad de dinero no garantiza que toda su población viva bien. Por ello la geografía económica distingue entre indicadores de **producción** y de **desarrollo humano**."
+        },
+        {
+          "tipo": "comparacion",
+          "titulo": "PIB vs. IDH",
+          "items": [
+            {
+              "titulo": "💰 PIB (Producto Interno Bruto)",
+              "descripcion": "Es el **valor monetario total** de todos los bienes y servicios finales producidos dentro de un país en un año. Mide el tamaño y dinamismo de la economía, pero **no considera la población total ni la desigualdad**; por eso una economía con PIB muy alto puede tener pobreza extendida y un IDH moderado.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "❤️ IDH (Índice de Desarrollo Humano)",
+              "descripcion": "Elaborado por la ONU (PNUD), mide la **calidad de vida** combinando tres pilares:\n1. **Salud:** esperanza de vida al nacer.\n2. **Educación:** años promedio y esperados de escolaridad.\n3. **Nivel de vida digno:** ingreso nacional bruto per cápita.",
+              "tono": "exito"
+            }
+          ]
+        },
+        {
+          "tipo": "destacado",
+          "variante": "advertencia",
+          "titulo": "Límite del PIB per cápita y el Coeficiente de Gini",
+          "texto": "El **PIB per cápita** resulta de dividir el PIB total entre el número de habitantes. Aunque aproxima el ingreso promedio por persona, sigue siendo un **promedio aritmético** que oculta la concentración de la riqueza (un país con pocos multimillonarios y millones de personas en pobreza puede mostrar un promedio engañoso). Por ello se complementa con el **coeficiente de Gini**, que mide específicamente la **desigualdad en la distribución del ingreso**."
+        }
+      ],
+      "puntosClave": [
+        "El **PIB** mide el valor monetario total de bienes y servicios finales producidos en un país durante un año, pero no refleja por sí solo el bienestar social.",
+        "El **PIB per cápita** (PIB ÷ habitantes) oculta la desigualdad en el reparto del ingreso, la cual se evalúa con el **coeficiente de Gini**.",
+        "El **IDH** de la ONU mide la calidad de vida mediante tres componentes: **esperanza de vida (salud)**, **educación** e **ingreso per cápita**."
+      ]
+    },
+    {
+      "id": "centro-y-periferia",
+      "titulo": "Centro, Periferia, Transnacionales e Intercambio Desigual",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La teoría del **sistema-mundo** explica por qué la riqueza global se distribuye de manera desigual clasificando a los países según su posición en la **división internacional del trabajo**."
+        },
+        {
+          "tipo": "pasos",
+          "titulo": "Estructura geoeconómica del sistema-mundo",
+          "lista": [
+            {
+              "titulo": "Países Centrales (Desarrollados)",
+              "detalle": "Concentran capital financiero, patentes científicas, alta tecnología e industrias de mayor valor agregado (ej. Estados Unidos, Alemania, Japón).",
+              "tono": "exito"
+            },
+            {
+              "titulo": "Países Semiperiféricos (Intermedios)",
+              "detalle": "Combinan rasgos de ambos grupos: poseen industria manufacturera o maquiladora integrada a cadenas globales, pero aún dependen tecnológicamente del centro (ej. México, Brasil, India).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Países Periféricos (Subdesarrollados)",
+              "detalle": "Exportan principalmente **materias primas baratas** y mano de obra económica, mientras importan tecnología y productos manufacturados costosos (buena parte de África y regiones de América Latina y Asia).",
+              "tono": "alerta"
+            }
+          ]
+        },
+        {
+          "tipo": "destacado",
+          "variante": "definicion",
+          "titulo": "🌐 Empresas Transnacionales e Intercambio Desigual",
+          "texto": "Las **empresas transnacionales** (como Toyota, Apple o Coca-Cola) tienen su **casa matriz** e investigación en países centrales, pero fragmentan su producción instalando plantas en distintos países periféricos y semiperiféricos para reducir costos laborales y vender en todo el mundo.\nEsta **división internacional del trabajo** perpetúa el **intercambio desigual**: el centro retiene el diseño, las patentes y las finanzas de alto margen, mientras la periferia compite con insumos primarios y salarios bajos."
+        }
+      ],
+      "puntosClave": [
+        "Los **países centrales** concentran capital, finanzas y tecnología; los **periféricos** exportan materias primas y mano de obra barata e importan bienes tecnológicos costosos.",
+        "Las **empresas transnacionales** mantienen su casa matriz en un país central, pero producen y venden en múltiples países del mundo.",
+        "La brecha global persiste debido al **intercambio desigual** dentro de la **división internacional del trabajo**."
+      ]
+    }
+  ]
+}

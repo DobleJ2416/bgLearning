@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "materia": "Física",
+    "bloque": "Mecánica",
+    "tema": "Trabajo, Energía y Potencia"
+  },
+  "contenido": [
+    {
+      "titulo": "1.1.1 Trabajo Mecánico ($W$)",
+      "texto": "En física, 'trabajar' no es ir a la oficina. Es aplicar una fuerza para <b>mover</b> algo.",
+      "formula": "<div class='example-card is-theory'><div style='text-align:center; margin-bottom:8px;'><b style='color:#3498DB;'>$$ W = F \\cdot d \\cdot \\cos(\\theta) $$</b></div>Para que haya trabajo, deben cumplirse 2 reglas:<br>1. Debe haber fuerza ($F$).<br>2. El objeto debe moverse ($d$).<br><br><div style='background:rgba(231, 76, 60, 0.1); padding:5px; border-radius:4px; border-left:3px solid #E74C3C;'><b style='color:#E74C3C;'>🛑 Mito Físico:</b><br>Si empujas una pared por 3 horas y no se mueve, te cansas, pero hiciste <b style='color:#E74C3C;'>CERO Trabajo</b> ($d=0$).</div></div>"
+    },
+    {
+      "titulo": "1.1.2 Signos del Trabajo",
+      "texto": "¿La fuerza ayuda o estorba? El ángulo ($\\theta$) lo decide todo.",
+      "formula": "<div class='example-card is-theory'><ul style='padding-left:15px; margin:0;'><li><b style='color:#2ECC71;'>Positivo (+):</b> Empujas a favor del movimiento ($0^{\\circ}$).</li><li><b style='color:#E74C3C;'>Negativo (-):</b> Fuerza de Fricción (frena, $180^{\\circ}$).</li><li><b style='color:#3498DB;'>Nulo (0):</b> Fuerzas perpendiculares ($90^{\\circ}$). <br><small>Ej: Cargar una mochila y caminar horizontalmente.</small></li></ul></div>"
+    },
+    {
+      "titulo": "2.1.1 Energía Cinética ($E_c$)",
+      "texto": "Es la energía del <b style='color:#3498DB;'>Movimiento</b>. Si algo tiene velocidad, tiene capacidad de golpear o deformar cosas.",
+      "formula": "<div class='example-card is-theory'><div style='text-align:center; margin-bottom:8px;'>$$ E_c = \\frac{1}{2} m \\cdot v^2 $$</div><b style='color:#3498DB;'>Análisis:</b><br>La velocidad está al cuadrado. Si duplicas tu velocidad, tu energía (y peligro) se cuadruplica.<br><br><div style='border-top:1px solid rgba(150,150,150,0.3); padding-top:5px; margin-top:5px;'> Unidad: <b style='color:#2ECC71;'>Joules ($J$)</b></div></div>"
+    },
+    {
+      "titulo": "2.2.1 Energía Potencial ($E_p$)",
+      "texto": "Es energía <b style='color:#3498DB;'>Almacenada</b>. Depende de la posición (altura) del objeto.",
+      "formula": "<div class='example-card is-theory'><div style='text-align:center; margin-bottom:8px;'>$$ E_p = m \\cdot g \\cdot h $$</div>Mientras más alto subas algo, más fuerte será el golpe cuando caiga.<br><small>($h$: Altura en metros).</small></div>"
+    },
+    {
+      "titulo": "2.3.1 Conservación de la Energía",
+      "texto": "La ley suprema del universo: La energía no se crea ni se destruye, solo se transforma.",
+      "formula": "<div class='example-card is-theory'><b style='color:#3498DB;'>La Montaña Rusa:</b><br>En la cima, tienes pura Potencial ($h$ máxima). Al bajar, esa altura se convierte en Velocidad ($E_c$).<br><br>$$ E_{\\text{mecánica}} = E_c + E_p = \\text{Constante} $$</div> "
+    },
+    {
+      "titulo": "3.1.1 Potencia Mecánica ($P$)",
+      "texto": "No es lo mismo subir una montaña caminando que corriendo. El trabajo es el mismo, pero el <b>Tiempo</b> cambia.",
+      "formula": "<div class='example-card is-theory'><div style='text-align:center; margin-bottom:8px;'>$$ P = \\frac{W}{t} $$</div>La Potencia mide qué tan <b>rápido</b> haces el trabajo.<br><br><div style='border-top:1px solid rgba(150,150,150,0.3); padding-top:5px; margin-top:5px;'> Unidad: <b style='color:#2ECC71;'>Watt ($W$)</b><br><small>($1 W = 1 Joule/segundo$)</small></div></div>"
+    },
+    {
+      "titulo": "3.1.2 Potencia y Velocidad",
+      "texto": "Para motores (autos), hay una fórmula alternativa muy útil.",
+      "formula": "<div class='example-card is-theory'>Si sabes la fuerza del motor y la velocidad del auto:<br><br><div style='text-align:center;'><b style='color:#3498DB;'>$$ P = F \\cdot v $$</b></div><br><div style='background:rgba(245, 166, 35, 0.1); padding:5px; border-radius:4px; border-left:3px solid #F5A623;'><b style='color:#F5A623;'>⚠ Nota:</b><br>A veces te dan la potencia en <b>Caballos de Fuerza (hp)</b>.<br>$1 \\text{ hp} = 746 \\text{ Watts}$.</div></div>"
+    }
+  ]
+}

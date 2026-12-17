@@ -1,0 +1,86 @@
+[
+  {
+    "id": "fis-mod-01",
+    "nivel": "básico",
+    "tema": "Dilatación del Tiempo",
+    "pregunta": "Un astronauta viaja al espacio a una velocidad muy cercana a la de la luz ($0.99c$) durante lo que él siente que es 1 año. Al regresar a la Tierra, ¿qué encontrará?",
+    "opciones": [
+      "Que en la Tierra ha pasado menos de 1 año",
+      "Que en la Tierra han pasado muchos años (quizás décadas)",
+      "Que el tiempo pasó exactamente igual para todos",
+      "Que él ha envejecido más rápido que su hermano gemelo"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><b style='color:#3498DB;'>Relatividad Especial:</b><br>Cuanto más rápido viajas a través del espacio, más lento viajas a través del tiempo.<br>Para el astronauta el reloj avanzó normal (1 año), pero para la Tierra 'estática', ese viaje tomó muchísimo más tiempo. El astronauta es ahora el 'joven'.</div>"
+  },
+  {
+    "id": "fis-mod-02",
+    "nivel": "básico",
+    "tema": "Equivalencia Masa-Energía",
+    "pregunta": "Según la ecuación $E=mc^2$, ¿qué significa si una pequeña cantidad de masa desaparece en una reacción nuclear?",
+    "opciones": [
+      "Que la materia se destruyó y se perdió para siempre",
+      "Que se convirtió en una cantidad gigantesca de energía",
+      "Que se convirtió en calor pero muy poco",
+      "Que la masa se evaporó en forma de agua"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><div style='text-align:center; margin-bottom:8px;'>$$ E = m \\cdot c^2 $$</div>Como $c^2$ es un número enorme ($9 \\times 10^{16}$), multiplicar una masa pequeña ($m$) por ese número resulta en una energía ($E$) brutal.<br>Es el principio de las estrellas y las bombas atómicas.</div>"
+  },
+  {
+    "id": "fis-mod-03",
+    "nivel": "intermedio",
+    "tema": "Efecto Fotoeléctrico",
+    "pregunta": "Estás iluminando un metal con luz roja muy intensa (brillante) y NO salen electrones. Cambias a una luz azul tenue y ¡SÍ salen electrones! ¿Por qué?",
+    "opciones": [
+      "Porque la luz azul es más caliente",
+      "Porque la luz azul tiene mayor frecuencia y sus fotones tienen más energía individual",
+      "Porque el metal prefiere el color azul",
+      "Porque la luz roja viaja más lento"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><b style='color:#3498DB;'>Energía del Fotón:</b><br>$$ E = h \\cdot f $$<br>La energía depende de la <b>Frecuencia ($f$)</b>, no de la intensidad (brillo).<br>El fotón rojo es débil (baja $f$) y rebota. El fotón azul es fuerte (alta $f$) y logra arrancar el electrón de un golpe.</div>"
+  },
+  {
+    "id": "fis-mod-04",
+    "nivel": "intermedio",
+    "tema": "Vida Media",
+    "pregunta": "El Yodo-131 tiene una vida media de 8 días. Si tienes una muestra de $100 \\text{ gramos}$, ¿cuánto quedará después de 16 días?",
+    "opciones": [
+      "0 gramos",
+      "50 gramos",
+      "25 gramos",
+      "75 gramos"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-practice'><b>Paso a paso:</b><br>1. Inicio: $100 \\text{ g}$.<br>2. Pasan 8 días (1 vida media): Queda la mitad $\\to 50 \\text{ g}$.<br>3. Pasan otros 8 días (Total 16): Queda la mitad de lo anterior $\\to 25 \\text{ g}$.<br><div style='border-top:1px solid rgba(150,150,150,0.3); padding-top:5px; margin-top:5px;'> Resultado: <b style='color:#2ECC71;'>25 g</b></div></div>"
+  },
+  {
+    "id": "fis-mod-05",
+    "nivel": "avanzado",
+    "tema": "Incertidumbre de Heisenberg",
+    "pregunta": "Intentas medir con precisión absoluta dónde está un electrón. Según Heisenberg, ¿cuál es el costo de lograr esa precisión en la posición?",
+    "opciones": [
+      "Pierdes toda la información sobre su velocidad (momento)",
+      "El electrón se detiene",
+      "El electrón desaparece",
+      "Ganas precisión también en su velocidad"
+    ],
+    "correcta": 0,
+    "explicacion": "<div class='example-card is-theory'><b style='color:#3498DB;'>Principio de Incertidumbre:</b><br>$$ \\Delta x \\cdot \\Delta p \\geq \\text{constante} $$<br>Son variables conjugadas: si reduces la incertidumbre de posición ($\\Delta x$ baja), la incertidumbre de velocidad ($\\Delta p$) se dispara obligatoriamente. No puedes tener ambas.</div>"
+  },
+  {
+    "id": "fis-mod-06",
+    "nivel": "avanzado",
+    "tema": "Dualidad Onda-Partícula",
+    "pregunta": "¿Qué ecuación demuestra que una partícula material (como una pelota o un electrón) tiene una longitud de onda asociada?",
+    "opciones": [
+      "$$ E = mc^2 $$",
+      "$$ F = ma $$",
+      "$$ \\lambda = h / mv $$ (De Broglie)",
+      "$$ P = VI $$"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-theory'><b style='color:#2ECC71;'>Hipótesis de De Broglie:</b><br>Relaciona la masa y velocidad ($mv$) con una propiedad ondulatoria ($\\lambda$).<br>Para objetos grandes (pelotas) la onda es imperceptible. Para objetos diminutos (electrones), la onda es fundamental para entender cómo se mueven.</div>"
+  }
+]

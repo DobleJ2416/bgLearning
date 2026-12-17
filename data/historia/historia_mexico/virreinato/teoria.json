@@ -1,0 +1,330 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "hist-historia-mex-virreinato",
+    "materia": "Historia",
+    "bloque": "Historia de México",
+    "tema": "Virreinato de la Nueva España (1521-1810)",
+    "niveles": [
+      "secundaria",
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": []
+  },
+  "secciones": [
+    {
+      "id": "la-ruta-de-cortes-1519-el-camino-a-la-guer",
+      "titulo": "La Ruta de Cortés (1519): El Camino a la Guerra",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Hernán Cortés desobedeció al gobernador de Cuba (Diego Velázquez) e inició una expedición no autorizada. Estos fueron sus pasos clave:"
+        },
+        {
+          "tipo": "pasos",
+          "lista": [
+            {
+              "titulo": "**Cozumel:** Encuentra a Jerónimo de Aguilar (náufrago que hablaba maya). Primer traductor.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "**Centla (Tabasco):** Le regalan a **La Malinche** (Malintzin). Ella hablaba maya y náhuatl. Pieza clave de inteligencia.",
+              "tono": "definicion"
+            },
+            {
+              "titulo": "**Villa Rica de la Veracruz:** Funda el primer Ayuntamiento para independizarse legalmente de Cuba.",
+              "tono": "alerta"
+            },
+            {
+              "titulo": "**Tlaxcala:** Logra la alianza militar más importante. Los Tlaxcaltecas eran enemigos mortales de los Aztecas.",
+              "tono": "alerta"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "la-caida-de-tenochtitlan-13-agosto-1521",
+      "titulo": "La Caída de Tenochtitlan (13 Agosto 1521)",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "No fue solo una guerra de armas, fue una guerra biológica y política. El fin de una era."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "🔥 EL SITIO FINAL (90 días)",
+              "descripcion": "Cortés bloqueó los acueductos y suministros. La ciudad murió de sed y hambre.",
+              "tono": "alerta"
+            },
+            {
+              "titulo": "🦠 El Arma Secreta",
+              "descripcion": "La **Viruela**. Traída por un esclavo negro, mató al Tlatoani Cuitláhuac y a la mitad de la población indígena antes del ataque final.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "🤝 Los Aliados",
+              "descripcion": "Por cada español había 100 indígenas aliados (Tlaxcaltecas, Totonacas) que querían vengarse de los tributos aztecas.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Cuauhtémoc",
+              "descripcion": "",
+              "tono": "principal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "estructura-politica-obedezco-pero-no-cumpl",
+      "titulo": "Estructura Política: \"Obedezco pero no cumplo\"",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Una burocracia compleja dividida por el Océano Atlántico. El Rey mandaba, pero el Virrey gobernaba."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [],
+          "filas": [
+            [
+              "ESPAÑA",
+              "**👑 El Rey:** Poder absoluto y divino (Dinastías: Habsburgo y luego Borbones)."
+            ],
+            [
+              "**📜 Real Consejo de Indias:** El \"cerebro\". Hacía leyes y nombraba virreyes. **⚓ Casa de Contratación de Sevilla:** Controlaba TODO el comercio (Aduana)."
+            ],
+            [
+              "NUEVA ESPAÑA",
+              "**🤴 El Virrey:** \"El otro yo del Rey\". Jefe civil y militar. (El primero fue Antonio de Mendoza)."
+            ],
+            [
+              "**⚖️ Real Audiencia:** Tribunal Supremo de Justicia. Frenaba los abusos del Virrey."
+            ],
+            [
+              "**🏛️ Ayuntamientos (Cabildos):** Gobiernos locales de las ciudades. Único puesto donde los Criollos tenían voz."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economia-plata-y-monopolio",
+      "titulo": "Economía: Plata y Monopolio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La colonia existía para enriquecer a la metrópoli. Se basaba en el extraccionismo y el comercio restringido."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "⛏️ La Minería",
+              "descripcion": "El motor económico. La plata de **Zacatecas, Guanajuato y Taxco** financió guerras en Europa.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "🚢 El Galeón de Manila",
+              "descripcion": "La \"Nao de China\". Conectaba Acapulco con Filipinas. Traía seda, porcelana y especias. (Comercio Asia-América-Europa).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "🌾 La Propiedad de la Tierra",
+              "descripcion": "**Encomienda:** Indígenas \"regalados\" a un español para trabajar.\n**Mercedes Reales:** Tierras regaladas por el Rey.\n**Hacienda:** Grandes latifundios agrícolas/ganaderos autosuficientes.",
+              "tono": "principal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sociedad-de-castas-limpieza-de-sangre",
+      "titulo": "Sociedad de Castas: \"Limpieza de Sangre\"",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "No eras juzgado por tu talento, sino por tu color de piel. Un sistema racista piramidal."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Punto clave",
+              "descripcion": "🇪🇸 Peninsulares (Españoles)",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Punto clave",
+              "descripcion": "🇲🇽 Criollos (Hijos de españoles nacidos aquí)",
+              "tono": "exito"
+            },
+            {
+              "titulo": "Punto clave",
+              "descripcion": "🤝 Mestizos (Español + Indígena)",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Punto clave",
+              "descripcion": "🪶 Indígenas (Protegidos pero explotados)",
+              "tono": "alerta"
+            },
+            {
+              "titulo": "Punto clave",
+              "descripcion": "⛓️ Esclavos Africanos",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Punto clave",
+              "descripcion": "*Nota: Los Criollos tenían el dinero (Haciendas/Minas) pero NO el poder político. Eso causó la guerra.",
+              "tono": "principal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "conquista-espiritual-la-iglesia",
+      "titulo": "Conquista Espiritual: La Iglesia",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La 'otra' conquista. La Iglesia tenía el control de la educación, los hospitales y los bancos."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Clero Regular (Frailes)",
+              "descripcion": "Vivían en comunidad bajo reglas estrictas. Llegaron primero a evangelizar.\nOrden: **Franciscanos** (1524), Dominicos, Agustinos, Jesuitas.",
+              "tono": "definicion"
+            },
+            {
+              "titulo": "Clero Secular (Sacerdotes)",
+              "descripcion": "Vivían con la gente. Obispos y párrocos. Cobraban diezmos y acumulaban riquezas.",
+              "tono": "definicion"
+            },
+            {
+              "titulo": "🔥 La Santa Inquisición (1571)",
+              "descripcion": "Tribunal para castigar herejía, brujería y judaísmo. **OJO:** No tenía jurisdicción sobre los indígenas.",
+              "tono": "principal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reformas-borbonicas-finales-s-xviii",
+      "titulo": "Reformas Borbónicas (Finales S. XVIII)",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "El cambio de reglas que rompió todo. La familia Borbón (Reyes) quiso modernizar y centralizar el poder."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "advertencia",
+          "texto": "Carlos III implementó estas medidas para sacar más dinero de la colonia, lo que enfureció a la élite local:",
+          "titulo": "El Golpe a los Criollos"
+        },
+        {
+          "tipo": "pasos",
+          "lista": [
+            {
+              "titulo": "Intendencias",
+              "detalle": "Dividieron el territorio para restar poder al Virrey.",
+              "tono": "alerta"
+            },
+            {
+              "titulo": "Expulsión de los Jesuitas (1767)",
+              "detalle": "Golpe durísimo a la educación criolla.",
+              "tono": "alerta"
+            },
+            {
+              "titulo": "Vales Reales",
+              "detalle": "La Corona confiscó dinero de la Iglesia (bancos).",
+              "tono": "alerta"
+            },
+            {
+              "titulo": "Ejército",
+              "detalle": "Se creó el primer ejército profesional (donde se enlistaría Allende).",
+              "tono": "alerta"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

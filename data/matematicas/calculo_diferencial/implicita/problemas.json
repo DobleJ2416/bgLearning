@@ -1,0 +1,294 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "mate-calculo-dife-implicita",
+  "preguntas": [
+    {
+      "id": "mate-calculo-dife-implicita-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Círculo (Básico)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "En la ecuación del círculo $x^2 + y^2 = 10$, halla $y'$.",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "-\\frac{x}{y}",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "\\frac{x}{y}",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "-\\frac{y}{x}",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "2x",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Paso a paso:\n1. Deriva ($x$ normal, $y$ con marca):\n$2x + 2\\mathbf{y}\\mathbf{y'} = 0$\n2. Despeja $\\mathbf{y'}$:",
+        "formula": "2\\mathbf{y}\\mathbf{y'} = -2x \\quad \\to \\quad \\mathbf{y'} = \\frac{-2x}{2\\mathbf{y}} = \\mathbf{-\\frac{x}{y}}"
+      }
+    },
+    {
+      "id": "mate-calculo-dife-implicita-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Regla Fundamental",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Al derivar implícitamente el término $y^4$ con respecto a $x$, obtenemos:",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "4y^3 \\cdot y'",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "4y^3",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "4x^3",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "y'",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Aplica la Regla de la Cadena:\n1. Baja el exponente y resta uno: $4\\mathbf{y}^3$\n2. **¡Marca el territorio!** Multiplica por la derivada interna: $\\mathbf{y'}$\nResultado: $\\mathbf{4y^3 y'}$"
+      }
+    },
+    {
+      "id": "mate-calculo-dife-implicita-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Producto xy (Trampa)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Encuentra la derivada de la ecuación $xy = 1$.",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "y' = -\\frac{y}{x}",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "y' = \\frac{1}{x}",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "y' = \\frac{y}{x}",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "y' = -\\frac{x}{y}",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "¡Cuidado! Es un **Producto** ($u \\cdot v$).\nDerivada del 1º ($1$) por el 2º ($y$) **MÁS** el 1º ($x$) por derivada del 2º ($y'$):\nDespejando: $x\\mathbf{y'} = -\\mathbf{y} \\to \\mathbf{y' = -\\frac{y}{x}}$",
+        "formula": "1\\cdot \\mathbf{y} + x \\cdot \\mathbf{y'} = 0"
+      }
+    },
+    {
+      "id": "mate-calculo-dife-implicita-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Trigonométrica Implícita",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si $\\sin(y) = x$, ¿cuánto vale $y'$?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "\\frac{1}{\\cos(y)}",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "\\cos(y)",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "-\\cos(y)",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "\\frac{1}{\\sin(y)}",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Deriva ambos lados:\nEcuación: $\\cos(y)\\mathbf{y'} = 1 \\to \\mathbf{y'} = \\mathbf{\\frac{1}{\\cos(y)}}$",
+        "pasos": [
+          "Izq: $\\cos(\\mathbf{y}) \\cdot \\mathbf{y'}$ (Regla Cadena)",
+          "Der: $1$"
+        ]
+      }
+    },
+    {
+      "id": "mate-calculo-dife-implicita-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Raíz Implícita",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Dada la curva $\\sqrt{y} + x = 5$, halla $y'$.",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "-2\\sqrt{y}",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "2\\sqrt{y}",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "\\frac{-1}{2\\sqrt{y}}",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "1",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Recuerda que $\\sqrt{y} = y^{1/2}$.\n1. Deriva: $\\frac{1}{2\\sqrt{y}} \\cdot \\mathbf{y'} + 1 = 0$\n2. Mueve el 1: $\\frac{\\mathbf{y'}}{2\\sqrt{y}} = -1$\n3. Pasa multiplicando: $\\mathbf{y'} = \\mathbf{-2\\sqrt{y}}$"
+      }
+    },
+    {
+      "id": "mate-calculo-dife-implicita-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Concepto Teórico",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Para qué sirve principalmente la derivada implícita?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Para hallar pendientes en curvas cerradas o complejas donde no se puede despejar la 'y'",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Para integrar funciones trigonométricas más rápido",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Para resolver límites al infinito",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Para graficar líneas rectas simples",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Es vital para geometría. Figuras como círculos o elipses no son funciones simples (fallan la prueba de la recta vertical), por lo que necesitamos este método para hallar sus tangentes."
+      }
+    }
+  ]
+}

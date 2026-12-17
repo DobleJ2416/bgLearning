@@ -1,0 +1,211 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "leng-comunicacion-funciones-lenguaje",
+    "materia": "Lenguaje y Comunicación",
+    "bloque": "Comunicación",
+    "tema": "Funciones del Lenguaje",
+    "niveles": [
+      "secundaria",
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": []
+  },
+  "secciones": [
+    {
+      "id": "que-son-las-funciones-del-lenguaje",
+      "titulo": "¿Qué son las Funciones del Lenguaje?",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "No hablamos solo por hablar. Cada vez que nos comunicamos, tenemos una **intención** específica. Roman Jakobson clasificó estas intenciones en 6 funciones, cada una centrada en un elemento del circuito del habla."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Función",
+            "Elemento Clave",
+            "Intención"
+          ],
+          "filas": [
+            [
+              "Referencial",
+              "Contexto",
+              "Informar hechos."
+            ],
+            [
+              "Apelativa",
+              "Receptor",
+              "Convencer / Ordenar."
+            ],
+            [
+              "Poética",
+              "Mensaje",
+              "Embellecer."
+            ],
+            [
+              "Emotiva",
+              "Emisor",
+              "Expresar sentir."
+            ],
+            [
+              "Fática",
+              "Canal",
+              "Abrir/Cerrar canal."
+            ],
+            [
+              "Metalingüística",
+              "Código",
+              "Explicar el idioma."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "funcion-referencial-informativa",
+      "titulo": "Función Referencial (Informativa)",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Es objetiva. Transmite datos, hechos o conocimientos sin opiniones."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "Se centra en el **Contexto** (la realidad). Es la función de la ciencia, las noticias y los informes.\nEjemplos:\n📢 Son las 3:00 PM 🧪 El agua hierve a 100°C"
+        }
+      ]
+    },
+    {
+      "id": "funcion-apelativa-conativa",
+      "titulo": "Función Apelativa (Conativa)",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Busca una reacción en el otro. Es la función del mandato y la persuasión."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "Se centra en el **Receptor**. Quiere que haga algo o deje de hacerlo. Fundamental en publicidad y política.\nEjemplos:\n🛑 ¡Detente! 🛒 Compre ya 🗳️ Vota por el cambio"
+        }
+      ]
+    },
+    {
+      "id": "funcion-poetica-estetica",
+      "titulo": "Función Poética (Estética)",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Importa más CÓMO se dice que LO QUE se dice. Busca la belleza o el impacto."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "Se centra en el **Mensaje** mismo. Usa figuras retóricas (metáforas, rimas). No solo en poemas, también en refranes y canciones.\nEjemplos:\n🌹 Tus ojos son luceros 👴 Más sabe el diablo por viejo..."
+        }
+      ]
+    },
+    {
+      "id": "funcion-emotiva-sintomatica",
+      "titulo": "Función Emotiva (Sintomática)",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Expresa el mundo interior del hablante (sentimientos, dolor, alegría). Es subjetiva."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "Se centra en el **Emisor**. A menudo usa interjecciones y signos de exclamación.\nEjemplos:\n😢 ¡Qué triste estoy! 🤕 ¡Ay! Me duele 😍 Me encanta"
+        }
+      ]
+    },
+    {
+      "id": "fatica-y-metalinguistica",
+      "titulo": "Fática y Metalingüística",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Las funciones técnicas: una cuida el canal y la otra el código."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Fática (De contacto)",
+              "descripcion": "Abre, cierra o mantiene el **Canal**. No dice nada importante, solo verifica la conexión.\nEj: 📞 ¿Bueno? 👋 Adiós 👂 ¿Me copias?",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Metalingüística",
+              "descripcion": "Usa el lenguaje para explicar el **Código** (el idioma mismo). Diccionarios y clases de gramática.\nEj: 📖 'Zapato' se escribe con Z",
+              "tono": "principal"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

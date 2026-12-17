@@ -1,0 +1,39 @@
+{
+  "area": "Historia",
+  "subtitulo": "Memoria de la humanidad y de México",
+  "icono": "📜",
+  "ruta_base": "data/historia",
+  "bloques": [
+    {
+      "titulo_corto": "Historia de México",
+      "carpeta": "historia_mexico",
+      "icono": "🦅",
+      "descripcion": "Desde las culturas prehispánicas hasta el México contemporáneo",
+      "es_contenedor_especial": false,
+      "temas": [
+        { "nombre": "México Prehispánico (Culturas)", "carpeta": "prehispanico", "icono": "🗿", "niveles": ["secundaria", "prepa", "uni"] },
+        { "nombre": "La Conquista y Virreinato", "carpeta": "virreinato", "icono": "⚓", "niveles": ["secundaria", "prepa", "uni"] },
+        { "nombre": "Independencia de México", "carpeta": "independencia", "icono": "🔔", "niveles": ["secundaria", "prepa", "uni"] },
+        { "nombre": "México Independiente (S. XIX)", "carpeta": "siglo_xix", "icono": "🎩", "niveles": ["secundaria", "prepa", "uni"] },
+        { "nombre": "Revolución Mexicana", "carpeta": "revolucion", "icono": "🔫", "niveles": ["secundaria", "prepa", "uni"] },
+        { "nombre": "México Contemporáneo (S. XX-XXI)", "carpeta": "contemporaneo", "icono": "🏢", "niveles": ["secundaria", "prepa", "uni"] }
+      ]
+    },
+    {
+      "titulo_corto": "Historia Universal",
+      "carpeta": "historia_universal",
+      "icono": "🌍",
+      "descripcion": "Eventos que marcaron a la humanidad",
+      "es_contenedor_especial": false,
+      "temas": [
+        { "nombre": "Edad Media y Renacimiento", "carpeta": "renacimiento", "icono": "🏰", "niveles": ["secundaria", "prepa"] },
+        { "nombre": "Ilustración y Revoluciones Burguesas", "carpeta": "revoluciones", "icono": "💡", "niveles": ["secundaria", "prepa", "uni"] },
+        { "nombre": "Imperialismo y 1ª Guerra Mundial", "carpeta": "ww1", "icono": "🛩️", "niveles": ["secundaria", "prepa", "uni"] },
+        { "nombre": "Periodo Entreguerras (Crisis del 29)", "carpeta": "entreguerras", "icono": "📉", "niveles": ["prepa", "uni"] },
+        { "nombre": "Segunda Guerra Mundial", "carpeta": "ww2", "icono": "💣", "niveles": ["secundaria", "prepa", "uni"] },
+        { "nombre": "Guerra Fría y Bloques", "carpeta": "guerra_fria", "icono": "❄️", "niveles": ["secundaria", "prepa", "uni"] },
+        { "nombre": "Globalización y Actualidad", "carpeta": "actualidad", "icono": "🌐", "niveles": ["prepa", "uni"] }
+      ]
+    }
+  ]
+}

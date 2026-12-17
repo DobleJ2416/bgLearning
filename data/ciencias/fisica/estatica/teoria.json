@@ -1,0 +1,271 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "cien-fisica-estatica",
+    "materia": "Ciencias Experimentales",
+    "bloque": "Física",
+    "tema": "Estática (Equilibrio y Torque)",
+    "niveles": [
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": []
+  },
+  "secciones": [
+    {
+      "id": "que-es-la-estatica",
+      "titulo": "¿Qué es la Estática?",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Es la parte de la mecánica que estudia los cuerpos en **Equilibrio**. O sea, cuerpos que NO aceleran."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "titulo": "Condición de Equilibrio",
+          "texto": "Para que algo esté en equilibrio, la suma de todas las fuerzas debe ser CERO.\n$\\sum F = 0$\n**⚠ OJO:**\nEquilibrio no siempre significa 'quieto'. También aplica si se mueve a **Velocidad Constante** (MRU)."
+        }
+      ]
+    },
+    {
+      "id": "1a-condicion-de-equilibrio-traslacion",
+      "titulo": "1ª Condición de Equilibrio (Traslación)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Para que el objeto no se mueva de su lugar (no se traslade), las fuerzas deben cancelarse en todos los ejes."
+        },
+        {
+          "tipo": "formula",
+          "latex": "\\sum F_x = 0 \\quad \\text{y} \\quad \\sum F_y = 0",
+          "tono": "principal"
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Lo que jala a la derecha = Lo que jala a la izquierda.",
+              "descripcion": "",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Lo que jala arriba = Lo que jala abajo.",
+              "descripcion": "",
+              "tono": "principal"
+            }
+          ],
+          "titulo": "Traducción"
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "(Si esto se cumple, el objeto no va a ningún lado)."
+        }
+      ]
+    },
+    {
+      "id": "torque-o-momento-el-giro",
+      "titulo": "Torque o Momento (El 'Giro')",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "A veces las fuerzas suman cero, pero el objeto **gira**. El Torque ($\\tau$) mide la capacidad de una fuerza para producir rotación."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "titulo": "Analogía de la Puerta",
+          "texto": "¿Por qué la manija está lejos de las bisagras?\nPorque mientras más lejos empujes (más brazo de palanca), más fácil es girarla.\n$\\tau = F \\cdot d$"
+        }
+      ]
+    },
+    {
+      "id": "formula-del-torque",
+      "titulo": "Fórmula del Torque",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Depende de dos cosas: Qué tan fuerte empujas y DÓNDE empujas."
+        },
+        {
+          "tipo": "formula",
+          "latex": "\\tau = F \\cdot d \\cdot \\sin(\\theta)",
+          "tono": "principal"
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "$F$",
+              "descripcion": "Fuerza aplicada ($N$).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "$d$",
+              "descripcion": "Brazo de palanca (distancia al giro).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "$\\theta$",
+              "descripcion": "Ángulo de aplicación.",
+              "tono": "principal"
+            }
+          ]
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "Unidad: **Newton-metro (**$N \\cdot m$**)**"
+        }
+      ]
+    },
+    {
+      "id": "signos-del-torque-convencion",
+      "titulo": "Signos del Torque (Convención)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Como el torque es un vector, necesita signo. ¡Cuidado con esto en el examen!"
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Giro Anti-horario (↺)",
+              "descripcion": "Positivo (+).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Giro Horario (↻)",
+              "descripcion": "Negativo (-).",
+              "tono": "principal"
+            }
+          ]
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "Contrario a las manecillas.\nComo las manecillas del reloj."
+        }
+      ]
+    },
+    {
+      "id": "2a-condicion-de-equilibrio-rotacion",
+      "titulo": "2ª Condición de Equilibrio (Rotación)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Para que un objeto no gire (como un puente o una viga), los torques también deben anularse."
+        },
+        {
+          "tipo": "formula",
+          "latex": "\\sum \\tau = 0",
+          "tono": "principal"
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "titulo": "Ley de la Palanca",
+          "texto": "Los giros a la izquierda deben ser iguales a los giros a la derecha.\n$F_1 \\cdot d_1 = F_2 \\cdot d_2$"
+        }
+      ]
+    },
+    {
+      "id": "estrategia-para-resolver-problemas",
+      "titulo": "Estrategia para Resolver Problemas",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "¿Te ponen una viga o un subibaja? Sigue estos pasos sagrados."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "DCL",
+              "descripcion": "Dibuja todas las fuerzas.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Elige un Pivote",
+              "descripcion": "Pon el punto de giro donde haya una fuerza desconocida (así su distancia es 0 y la eliminas).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Suma Torques",
+              "descripcion": "Iguala a cero ($\\sum \\tau = 0$).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Despeja",
+              "descripcion": "Encuentra la incógnita.",
+              "tono": "principal"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

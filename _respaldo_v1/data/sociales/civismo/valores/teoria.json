@@ -1,0 +1,24 @@
+{
+  "meta": {
+    "materia": "Formación Cívica y Ética",
+    "bloque": "Identidad y Valores",
+    "tema": "Ética, Moral y Convivencia"
+  },
+  "contenido": [
+    {
+      "titulo": "1. ¿Ética o Moral? No son lo mismo",
+      "texto": "Aunque las usamos igual, tienen orígenes distintos. Una es interna y la otra es social.",
+      "formula": "<div class='example-card is-theory'><div style='display:grid; grid-template-columns: 1fr 1fr; gap:10px;'><div style='background:rgba(52, 152, 219, 0.1); border-top:4px solid #3498DB; padding:8px;'><div style='color:#2980B9; font-weight:bold;'>🧠 Ética (Pensar)</div><div style='font-size:0.9em;'>Es la <b>reflexión</b> interna sobre lo bueno y lo malo. Es universal y teórica.<br><i>Ejemplo:</i> Preguntarte \"¿Es correcto robar aunque tenga hambre?\".</div></div><div style='background:rgba(231, 76, 60, 0.1); border-top:4px solid #C0392B; padding:8px;'><div style='color:#C0392B; font-weight:bold;'>👥 Moral (Actuar)</div><div style='font-size:0.9em;'>Son las <b>reglas y costumbres</b> que impone la sociedad. Es práctica y cambia según la cultura.<br><i>Ejemplo:</i> No eructar en la mesa (es una regla social).</div></div></div></div>"
+    },
+    {
+      "titulo": "2. Los Valores Fundamentales",
+      "texto": "Son los pilares de la convivencia. Sin ellos, es la ley de la selva.",
+      "formula": "<div class='example-card is-theory'><div style='border-left:4px solid #F1C40F; padding-left:10px;'><ul style='padding-left:20px; margin:0; font-size:0.9em;'><li><b>Libertad:</b> La capacidad de decidir tus actos haciéndote responsable de las consecuencias. (Tu libertad termina donde empieza la del otro).</li><li><b>Justicia:</b> Dar a cada quien lo que le corresponde (según mérito o necesidad).</li><li><b>Tolerancia:</b> Respetar las ideas o prácticas de los demás aunque sean diferentes a las tuyas.</li><li><b>Equidad:</b> No es dar a todos lo mismo, sino dar a cada uno lo que necesita para estar en igualdad de condiciones.</li></ul></div></div>"
+    },
+    {
+      "titulo": "3. La Democracia: Más que votar",
+      "texto": "La democracia no es solo ir a las urnas cada 6 años. Es una <b>Forma de Vida</b>.",
+      "formula": "<div class='example-card is-theory'><div style='display:flex; flex-direction:column; gap:8px;'><div style='background:rgba(46, 204, 113, 0.1); border-left:4px solid #27AE60; padding:8px;'><div style='font-weight:bold; color:#27AE60;'>🗳️ Como Régimen Político</div><div style='font-size:0.9em;'>El poder reside en el pueblo (Soberanía Popular). Elegimos representantes mediante el voto libre y secreto.</div></div><div style='background:rgba(142, 68, 173, 0.1); border-left:4px solid #9B59B6; padding:8px;'><div style='font-weight:bold; color:#8E44AD;'>🤝 Como Forma de Vida</div><div style='font-size:0.9em;'>Significa resolver conflictos mediante el <b>diálogo</b>, respetar a las minorías y participar en la comunidad todos los días, no solo en elecciones.</div></div></div></div>"
+    }
+  ]
+}

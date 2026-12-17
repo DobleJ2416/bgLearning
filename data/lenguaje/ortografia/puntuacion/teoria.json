@@ -1,0 +1,161 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "leng-ortografia-puntuacion",
+    "materia": "Lenguaje y Comunicación",
+    "bloque": "Ortografía",
+    "tema": "Signos de Puntuación",
+    "niveles": [
+      "secundaria",
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": []
+  },
+  "secciones": [
+    {
+      "id": "la-coma-usos-clave",
+      "titulo": "La Coma (,) - Usos Clave",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Indica una pausa breve. No se pone 'cuando te ahogas', se pone por reglas lógicas."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Vocativo (Llamada):",
+              "descripcion": "\"Hola, **Juan**.\" / \"Siéntate, **hijo**.\"",
+              "tono": "exito"
+            },
+            {
+              "titulo": "Enumeración:",
+              "descripcion": "\"Compré pan, leche, huevos y café.\"",
+              "tono": "exito"
+            },
+            {
+              "titulo": "Aclaración (Inciso):",
+              "descripcion": "\"Madrid, **capital de España**, es bonita.\"",
+              "tono": "exito"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "la-coma-criminal-prohibida",
+      "titulo": "La Coma Criminal (Prohibida)",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "NUNCA se pone coma entre el Sujeto y el Verbo, aunque la frase sea larga."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "advertencia",
+          "titulo": "❌ Error Grave",
+          "texto": "\"El niño de la camisa azul, **come** helado.\"\nEl sujeto es 'El niño de la camisa azul'. No puedes separarlo de su acción 'come'.\n**Correcto:** \"El niño de la camisa azul come helado.\""
+        }
+      ]
+    },
+    {
+      "id": "el-punto-y-coma-el-incomprendido",
+      "titulo": "El Punto y Coma (;) - El Incomprendido",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Es una pausa mayor que la coma pero menor que el punto. Se usa en dos casos principales."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "1. Listas Complejas",
+              "descripcion": "Cuando los elementos de la lista ya tienen comas dentro.",
+              "tono": "alerta",
+              "ejemplo": "\"Juan trajo pan; Ana, vino; y Luis, postre.\""
+            },
+            {
+              "titulo": "2. Conectores Largos",
+              "descripcion": "Antes de 'sin embargo', 'no obstante', etc.",
+              "tono": "alerta",
+              "ejemplo": "\"Estudió mucho; sin embargo, reprobó.\""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dos-puntos",
+      "titulo": "Dos Puntos (:)",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Sirven para detener el discurso y anunciar algo importante que sigue."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Antes de una Cita",
+              "descripcion": "Y Jesús dijo**:** \"Amaos los unos a los otros\".",
+              "tono": "definicion"
+            },
+            {
+              "titulo": "Saludo de Carta",
+              "descripcion": "Querido amigo**:** (se escribe abajo)\nTe escribo para...",
+              "tono": "definicion"
+            },
+            {
+              "titulo": "Anunciar Enumeración",
+              "descripcion": "Necesito dos ingredientes**:** harina y agua.",
+              "tono": "definicion"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

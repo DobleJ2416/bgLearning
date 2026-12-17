@@ -1,0 +1,379 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "cien-biologia-cuerpo-humano",
+    "materia": "Ciencias Experimentales",
+    "bloque": "Biología",
+    "tema": "Sistemas del Cuerpo Humano",
+    "niveles": [
+      "secundaria",
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": []
+  },
+  "secciones": [
+    {
+      "id": "nutricion-vision-general",
+      "titulo": "Nutrición: Visión General",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Cuatro sistemas trabajan juntos para alimentar a las células y limpiar la basura."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Sistema",
+            "Función Principal",
+            "Unidad Clave"
+          ],
+          "filas": [
+            [
+              "🍔 Digestivo",
+              "Transformar alimentos en nutrientes absorbibles.",
+              "**Vellosidades** (Intestino)"
+            ],
+            [
+              "🫁 Respiratorio",
+              "Intercambio de gases: Entra $O_2$, sale $CO_2$.",
+              "**Alvéolos** (Pulmones)"
+            ],
+            [
+              "❤️ Circulatorio",
+              "Transporte. Lleva nutrientes y $O_2$ a todo el cuerpo.",
+              "**Capilares** (Vasos)"
+            ],
+            [
+              "🚽 Excretor",
+              "Filtrar la sangre y eliminar desechos tóxicos (orina).",
+              "**Nefrona** (Riñón)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sistema-digestivo-detalle",
+      "titulo": "Sistema Digestivo (Detalle)",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Transforma alimentos complejos en moléculas simples que puedan entrar a la sangre."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Boca y Estómago",
+              "descripcion": "Inicia la digestión mecánica (dientes) y química (saliva y jugos gástricos). Se forma el 'quimo'.",
+              "tono": "alerta"
+            },
+            {
+              "titulo": "Intestino Delgado",
+              "descripcion": "Aquí ocurre la magia. Las **Vellosidades** absorben los nutrientes y los pasan a la sangre.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Intestino Grueso",
+              "descripcion": "Absorbe el agua sobrante y forma las heces con lo que no sirve.",
+              "tono": "alerta"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sistema-respiratorio-detalle",
+      "titulo": "Sistema Respiratorio (Detalle)",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "El intercambio de gases esencial. Sin oxígeno, no hay energía (ATP)."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "titulo": "Unidad Funcional: El Alvéolo",
+          "texto": "Vías Aéreas\nNariz $\\to$ Tráquea $\\to$ Bronquios. Son tuberías que calientan y limpian el aire.\nIntercambio (Hematosis)\nOcurre en los **Alvéolos** (saquitos al final). El $O_2$ pasa a la sangre y el $CO_2$ sale para ser exhalado."
+        }
+      ]
+    },
+    {
+      "id": "sistema-circulatorio-detalle",
+      "titulo": "Sistema Circulatorio (Detalle)",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "El sistema de transporte. Mueve nutrientes, gases, hormonas y desechos."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Componente",
+            "Función"
+          ],
+          "filas": [
+            [
+              "❤️ Corazón",
+              "La bomba muscular. Tiene 4 cavidades (Aurículas y Ventrículos)."
+            ],
+            [
+              "🔴 Arterias",
+              "Sacan sangre del corazón (Ricas en $O_2$, excepto la pulmonar)."
+            ],
+            [
+              "🔵 Venas",
+              "Regresan sangre al corazón (Pobres en $O_2$)."
+            ],
+            [
+              "Capilares",
+              "Vasos microscópicos donde ocurre el intercambio con las células."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sistema-excretor-detalle",
+      "titulo": "Sistema Excretor (Detalle)",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "El filtro de la sangre. Elimina lo que la célula desechó (Urea)."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Riñones",
+              "descripcion": "Filtran toda la sangre. Su unidad funcional es la **Nefrona**, una red de tubos microscópicos.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Vías Urinarias",
+              "descripcion": "Uréteres $\\to$ Vejiga (Almacén) $\\to$ Uretra (Salida).",
+              "tono": "principal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "el-sistema-nervioso",
+      "titulo": "El Sistema Nervioso",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La red eléctrica. Controla todo mediante impulsos eléctricos."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Sistema Nervioso Central (SNC)",
+              "descripcion": "Es el 'Jefe'. Procesa información. Formado por el **Encéfalo** y la **Médula Espinal**.",
+              "tono": "definicion"
+            },
+            {
+              "titulo": "Sistema Nervioso Periférico (SNP)",
+              "descripcion": "Son los 'Cables'. Conecta al jefe con el cuerpo. Formado por los **Nervios**.",
+              "tono": "exito"
+            },
+            {
+              "titulo": "Sinapsis",
+              "descripcion": "Es la comunicación química entre neuronas usando **Neurotransmisores**.",
+              "tono": "principal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sistema-endocrino-hormonas",
+      "titulo": "Sistema Endócrino (Hormonas)",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "El control químico. Las glándulas liberan mensajeros a la sangre."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Hipófisis (Pituitaria)",
+              "descripcion": "La 'Glándula Maestra' en el cerebro. Controla a todas las demás glándulas.",
+              "tono": "definicion"
+            },
+            {
+              "titulo": "Tiroides",
+              "descripcion": "En el cuello. Regula el **Metabolismo** (qué tan rápido quemamos energía).",
+              "tono": "alerta"
+            },
+            {
+              "titulo": "Páncreas",
+              "descripcion": "Controla el azúcar. Libera **Insulina** (baja glucosa) y Glucagón (sube glucosa).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Gónadas",
+              "descripcion": "Sexualidad. Testículos (Testosterona) y Ovarios (Estrógenos y Progesterona).",
+              "tono": "principal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aparato-reproductor-masculino-detalle",
+      "titulo": "Aparato Reproductor Masculino (Detalle)",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Produce y entrega espermatozoides."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Testículos",
+              "descripcion": "Producen espermatozoides y Testosterona. Están en el escroto (fuera del cuerpo) por temperatura.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Epidídimo y Conductos",
+              "descripcion": "Almacenan y transportan los espermas hacia la uretra.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Glándulas Anejas",
+              "descripcion": "Próstata y Vesículas Seminales. Producen el líquido seminal para nutrir y proteger a los espermas.",
+              "tono": "definicion"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aparato-reproductor-femenino-detalle",
+      "titulo": "Aparato Reproductor Femenino (Detalle)",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Produce óvulos y sustenta el embarazo."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Ovarios",
+              "descripcion": "Gónadas. Producen Óvulos, Estrógenos y Progesterona.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Trompas de Falopio",
+              "descripcion": "Conectan ovario y útero. **¡Aquí ocurre la Fecundación!**",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Útero (Matriz)",
+              "descripcion": "Donde crece el bebé. Su capa interna (Endometrio) se desprende en la menstruación.",
+              "tono": "alerta"
+            },
+            {
+              "titulo": "Vagina",
+              "descripcion": "Canal elástico para el parto y la cópula.",
+              "tono": "alerta"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

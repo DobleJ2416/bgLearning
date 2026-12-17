@@ -1,0 +1,481 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "mate-geometria-tr-leyes-trig",
+  "preguntas": [
+    {
+      "id": "mate-geometria-tr-leyes-trig-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Definición Oblicuángulo",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué característica define a un triángulo oblicuángulo?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "No tiene ningún ángulo recto (90°)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Tiene un ángulo recto",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Tiene tres lados iguales",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "La suma de sus ángulos es 360°",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Son aquellos que **NO** son rectángulos (no tienen esquina de $\\mathbf{90^\\circ}$). Por eso Pitágoras no aplica directamente en ellos."
+      }
+    },
+    {
+      "id": "mate-geometria-tr-leyes-trig-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Fórmula Ley de Senos",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál es la expresión matemática de la Ley de Senos?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "\\frac{a}{\\sin A} = \\frac{b}{\\sin B} = \\frac{c}{\\sin C}",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "c^2 = a^2 + b^2",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "a \\cdot \\sin A = b \\cdot \\sin B",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "a + b = c",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Es una proporción de parejas:",
+        "formula": "\\frac{\\mathbf{a}}{\\sin \\mathbf{A}} = \\frac{\\mathbf{b}}{\\sin \\mathbf{B}}"
+      }
+    },
+    {
+      "id": "mate-geometria-tr-leyes-trig-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Uso de Ley de Senos",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué datos necesitas obligatoriamente para usar la Ley de Senos?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Una pareja completa (un lado y su ángulo opuesto) y otro dato más",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Los tres lados (LLL)",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Dos lados y el ángulo comprendido (LAL)",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "La altura",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "La Ley de Senos funciona con **'parejas'**. Si no tienes al menos un lado con su ángulo de enfrente (ej: $\\mathbf{a}$ y $\\mathbf{A}$), no puedes armar la fracción."
+      }
+    },
+    {
+      "id": "mate-geometria-tr-leyes-trig-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Cálculo Ley de Senos",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "En un triángulo, el lado $a=10$ y el ángulo $A=30^\\circ$. Si el ángulo $B=30^\\circ$, ¿cuánto mide el lado $b$?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "10",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "5",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "20",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "15",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Planteamos:\nComo los denominadores son iguales, los numeradores también: $b=\\mathbf{10}$.",
+        "formula": "\\frac{\\mathbf{10}}{\\sin(\\mathbf{30^\\circ})} = \\frac{b}{\\sin(\\mathbf{30^\\circ})}"
+      }
+    },
+    {
+      "id": "mate-geometria-tr-leyes-trig-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Fórmula Ley de Cosenos",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Identifica la Ley de Cosenos para calcular el lado 'c':",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "c^2 = a^2 + b^2 - 2ab \\cdot \\cos(C)",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "c^2 = a^2 + b^2 + 2ab \\cdot \\cos(C)",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "c^2 = a^2 - b^2",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "c = a + b - \\cos(C)",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Se parece a Pitágoras, pero con un ajuste de resta. Empieza y termina con la pareja verde:",
+        "formula": "\\mathbf{c}^2 = a^2 + b^2 - 2ab \\cdot \\cos(\\mathbf{C})"
+      }
+    },
+    {
+      "id": "mate-geometria-tr-leyes-trig-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Uso Ley de Cosenos (LAL)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Tienes dos lados y el ángulo que forman entre ellos (Sándwich: Lado-Ángulo-Lado). ¿Qué ley usas?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Ley de Cosenos",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Ley de Senos",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Teorema de Pitágoras",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Teorema de Tales",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Al no tener el ángulo opuesto a ninguno de los lados conocidos, la Ley de Senos falla (no hay parejas). Debes usar **Cosenos**."
+      }
+    },
+    {
+      "id": "mate-geometria-tr-leyes-trig-007",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Uso Ley de Cosenos (LLL)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si conoces los 3 lados de un triángulo pero ningún ángulo, ¿cómo encuentras un ángulo?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Despejando el ángulo de la Ley de Cosenos",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Con la Ley de Senos",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Sumando los lados",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "No se puede resolver",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "La Ley de Cosenos es la única que relaciona los 3 lados con un ángulo. Se despeja $\\cos(C)$ y luego se usa $arccos$."
+      }
+    },
+    {
+      "id": "mate-geometria-tr-leyes-trig-008",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Cálculo Ley de Cosenos",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Lados $a=3$, $b=4$ y el ángulo entre ellos $C=60^\\circ$. Calcula el lado $c$. (Nota: $\\cos 60^\\circ = 0.5$)",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "\\sqrt{13}",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "5",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "\\sqrt{37}",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "7",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Sustituimos: $c^2 = 3^2 + 4^2 - 2(3)(4)(0.5)$",
+        "formula": "c^2 = 9 + 16 - 12 = 13 \\to c = \\mathbf{\\sqrt{13}}"
+      }
+    },
+    {
+      "id": "mate-geometria-tr-leyes-trig-009",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Problema de Aplicación (Barcos)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Dos barcos parten de un puerto formando un ángulo de $60^\\circ$. Si uno avanza 3 km y el otro 5 km, ¿qué ley usarías para saber la distancia entre ellos?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Ley de Cosenos",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Ley de Senos",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Pitágoras",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Tangente",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Conoces dos lados (3 y 5) y el ángulo entre ellos ($60^\\circ$). Es el caso clásico **SAS (Lado-Ángulo-Lado)** para Ley de Cosenos."
+      }
+    },
+    {
+      "id": "mate-geometria-tr-leyes-trig-010",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Análisis Conceptual",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Por qué el Teorema de Pitágoras es un caso especial de la Ley de Cosenos?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Porque si el ángulo es 90°, el cos(90) es 0",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Porque Pitágoras inventó ambas",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Porque el seno de 90 es 1",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "No tienen relación",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "En la fórmula $-2ab \\cdot \\cos C$, si $C=90^\\circ$, entonces $\\cos(90)=0$. Todo ese término desaparece y queda solo",
+        "formula": "c^2=a^2+b^2"
+      }
+    }
+  ]
+}

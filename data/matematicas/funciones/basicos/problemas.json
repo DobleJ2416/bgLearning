@@ -1,0 +1,442 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "mate-funciones-basicos",
+  "preguntas": [
+    {
+      "id": "mate-funciones-basicos-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Definición de Función",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál es la regla de oro para que una relación sea considerada una FUNCIÓN?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "A cada valor de $x$ le corresponde UNO y solo un valor de $y$",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "A cada valor de $x$ le tocan dos valores de $y$",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "La gráfica debe pasar por el origen",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Debe ser una línea recta",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Una función es como una máquina fiel: si metes un ingrediente ($\\mathbf{x}$), siempre debe salir el mismo resultado ($\\mathbf{y}$). Si metes 1 y a veces sale 2 y a veces 5, **NO** es función."
+      }
+    },
+    {
+      "id": "mate-funciones-basicos-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Prueba de la Línea Vertical",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Visualmente en una gráfica, ¿cómo sabes si NO es una función?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Si trazas una línea vertical y corta a la gráfica en más de un punto",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Si trazas una línea horizontal y corta dos veces",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Si la gráfica es continua",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Si la gráfica toca el eje X",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Si una línea vertical toca dos veces, significa que para una misma entrada $\\mathbf{x}$ hay dos alturas $\\mathbf{y}$ distintas. Eso rompe la regla."
+      }
+    },
+    {
+      "id": "mate-funciones-basicos-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Variables Dependiente/Independiente",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "En la expresión $y = f(x)$, ¿cuál es la variable dependiente?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "y",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "x",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "f",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "Ninguna",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "La $\\mathbf{y}$ **DEPENDE** de lo que valga la $\\mathbf{x}$. Por eso $\\mathbf{y}$ es la dependiente (Resultado) y $\\mathbf{x}$ la independiente (Tú la eliges)."
+      }
+    },
+    {
+      "id": "mate-funciones-basicos-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Evaluación Numérica",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si $f(x) = x^2 - 3x + 1$, ¿cuánto vale $f(-2)$?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "11",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "3",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "-1",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "5",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Sustituimos la entrada azul:\nOperando: $4 + 6 + 1 = \\mathbf{11}$.",
+        "formula": "(\\mathbf{-2})^2 - 3(\\mathbf{-2}) + 1"
+      }
+    },
+    {
+      "id": "mate-funciones-basicos-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Funciones a Trozos",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Dada la función $f(x) = \\{ 2x \\text{ si } x < 0; \\; x^2 \\text{ si } x \\geq 0 \\}$. ¿Cuánto vale $f(3)$?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "9",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "6",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "3",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "0",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Miramos la condición: ¿La entrada $\\mathbf{3}$ es menor que 0 o mayor/igual? Es mayor. Usamos la regla de abajo ($x^2$):",
+        "formula": "(\\mathbf{3})^2 = \\mathbf{9}"
+      }
+    },
+    {
+      "id": "mate-funciones-basicos-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Ejemplo Cotidiano",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál de las siguientes situaciones describe una Función?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "A cada persona le corresponde una fecha de nacimiento",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "A cada fecha de nacimiento le corresponde una persona",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "A cada número le corresponden dos cuadrados",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "A un control remoto le corresponden todas las TV",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Una persona solo puede nacer un día (1 entrada $\\to$ 1 salida). Al revés no funciona: en una fecha (1 entrada) nacen muchas personas (muchas salidas)."
+      }
+    },
+    {
+      "id": "mate-funciones-basicos-007",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Evaluación Algebraica",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Dada $f(x) = 3x + 1$, encuentra $f(x+h)$.",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "3x + 3h + 1",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "3x + h + 1",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "3x + 1 + h",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "3(x+h)",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Sustituimos la $\\mathbf{x}$ original por todo el paquete $\\mathbf{(x+h)}$:\nDistribuimos: $3x + 3h + 1$.",
+        "formula": "3(\\mathbf{x+h}) + 1"
+      }
+    },
+    {
+      "id": "mate-funciones-basicos-008",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Variable Dependiente (Contexto)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "En la ecuación de costo $C(k) = 50k + 100$, donde $k$ son kilos vendidos, ¿cuál es la variable dependiente?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "El costo $C$",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Los kilos $k$",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "El 50",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "El 100",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "El Costo $\\mathbf{C}$ **depende** de cuántos kilos vendas ($\\mathbf{k}$). Por lo tanto $\\mathbf{C}$ es la dependiente."
+      }
+    },
+    {
+      "id": "mate-funciones-basicos-009",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Evaluación Anidada",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si $g(x) = x - 5$, calcula $g(g(10))$.",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "0",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "5",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "-5",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "10",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "De adentro hacia afuera. Primero $g(10) = 10 - 5 = \\mathbf{5}$. Ahora ese resultado es la nueva entrada:",
+        "formula": "g(\\mathbf{5}) = 5 - 5 = \\mathbf{0}"
+      }
+    }
+  ]
+}

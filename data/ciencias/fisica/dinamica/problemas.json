@@ -1,0 +1,351 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "cien-fisica-dinamica",
+  "preguntas": [
+    {
+      "id": "cien-fisica-dinamica-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "1ª Ley (Inercia)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Vas en un autobús y este frena bruscamente. Tú sales impulsado hacia adelante. ¿Por qué ocurre esto?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Porque una fuerza fantasma te empujó",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Por tu Inercia: tu cuerpo quiere seguir moviéndose",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Por la fuerza de gravedad",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Por la fricción del asiento",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Ley de la Inercia:**\nTu cuerpo llevaba velocidad. Aunque el autobús se detenga, tu masa 'se resiste' a cambiar de estado.\n**Física vs Intuición:**\nNo hay ninguna fuerza empujándote adelante. Es tu propio cuerpo que **se niega a frenar**."
+      }
+    },
+    {
+      "id": "cien-fisica-dinamica-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "2ª Ley: Cálculo Básico",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué fuerza se necesita para acelerar un bloque de $10 \\text{ kg}$ a una tasa de $5 \\text{ m/s}^2$?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "50 N",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "2 N",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "15 N",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "500 N",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Fórmula:** $F = m \\cdot a$\nSustituimos los datos:\nResultado: **50 N**",
+        "formula": "F = 10 \\text{ kg} \\cdot 5 \\text{ m/s}^2"
+      }
+    },
+    {
+      "id": "cien-fisica-dinamica-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Masa vs Peso",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Un astronauta viaja a la Luna. ¿Qué le pasa a su masa y a su peso?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Su masa cambia, su peso es igual",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Ambos cambian (son menores)",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Su masa es la misma, su peso disminuye",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Ambos aumentan",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Análisis:**\n**⚠ OJO:**\nComo la Luna es pequeña, tiene menos gravedad ($g$). Pesas menos, pero **eres la misma persona** (misma masa).",
+        "pasos": [
+          "**Masa:** Cantidad de átomos. (Invariable).",
+          "**Peso:** Fuerza de gravedad ($w=mg$)."
+        ]
+      }
+    },
+    {
+      "id": "cien-fisica-dinamica-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "3ª Ley (Acción-Reacción)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Un camión choca contra un mosquito. ¿Quién recibe una fuerza de mayor magnitud?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "El mosquito (se destroza)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "El camión (es más fuerte)",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Ambos reciben EXACTAMENTE la misma fuerza",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Depende de la velocidad",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "**La 3ª Ley no perdona:**\nLas fuerzas son idénticas.\n**¿Por qué se destroza el mosquito?**\nPorque al tener poquita masa, esa fuerza le provoca una **aceleración brutal** ($a=F/m$). El camión ni la siente.",
+        "formula": "F_{\\text{camión}} = -F_{\\text{mosquito}}"
+      }
+    },
+    {
+      "id": "cien-fisica-dinamica-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Cálculo de Peso",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si tu masa es de $60 \\text{ kg}$, ¿cuál es tu peso aproximado en la Tierra? ($g=9.8 \\text{ m/s}^2$)",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "60 N",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "600 kg",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "588 N",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "6 N",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Fórmula del Peso:**\n$w = m \\cdot g$\nResultado: **588 N**",
+        "formula": "w = 60 \\cdot 9.8"
+      }
+    },
+    {
+      "id": "cien-fisica-dinamica-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Despeje de 2ª Ley",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Aplicamos una fuerza de $100 \\text{ N}$ a un objeto y este acelera a $4 \\text{ m/s}^2$. ¿Cuál es la masa del objeto?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "400 kg",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "25 kg",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "96 kg",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "0.04 kg",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Despeje Algebraico:**\nSabemos que $F = m \\cdot a$.\nQueremos la masa, así que pasamos la $a$ dividiendo:\nResultado: **25 kg**",
+        "formula": "m = \\frac{F}{a} = \\frac{100}{4}"
+      }
+    },
+    {
+      "id": "cien-fisica-dinamica-007",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Fuerza de Fricción",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Arrastras una caja. La fuerza Normal es de $200 \\text{ N}$ y el coeficiente de fricción ($\\mu$) es $0.4$. ¿Cuánto vale la fricción?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "80 N",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "500 N",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "200.4 N",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "0.002 N",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Fórmula:** $f_r = \\mu \\cdot N$\nSimplemente multiplicamos la rugosidad por la fuerza normal:\nFricción: **80 N**",
+        "formula": "f_r = 0.4 \\cdot 200"
+      }
+    }
+  ]
+}

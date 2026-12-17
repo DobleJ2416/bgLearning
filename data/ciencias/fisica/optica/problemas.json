@@ -1,0 +1,293 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "cien-fisica-optica",
+  "preguntas": [
+    {
+      "id": "cien-fisica-optica-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Velocidad de la Luz",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "En una tormenta eléctrica, primero ves el rayo y segundos después escuchas el trueno. ¿Por qué?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Porque el sonido se produce después del rayo",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Porque la luz viaja muchísimo más rápido que el sonido",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Porque tus ojos reaccionan antes que tus oídos",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Porque el trueno rebota en las nubes",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**La carrera cósmica:**\nPor eso vemos el 'flash' al instante, pero el sonido tarda varios segundos en llegar.",
+        "pasos": [
+          "**Luz:** $300,000 \\text{ km/s}$ (Instantáneo para nosotros).",
+          "**Sonido:** $0.34 \\text{ km/s}$ (Lento)."
+        ]
+      }
+    },
+    {
+      "id": "cien-fisica-optica-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Ley de Reflexión",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Un rayo de luz choca contra un espejo plano con un ángulo de $30^{\\circ}$. ¿Con qué ángulo sale reflejado?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "60 grados",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "30 grados",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "90 grados",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "15 grados",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Ley de Reflexión:**\nEs la ley más simple de la óptica: el ángulo de rebote es **idéntico** al de llegada.\nSi entra a 30°, sale a 30°.",
+        "formula": "\\theta_{entrada} = \\theta_{salida}"
+      }
+    },
+    {
+      "id": "cien-fisica-optica-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Refracción (Concepto)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si metes un lápiz en un vaso con agua, parece que el lápiz está roto o doblado. Esto ocurre porque...",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "El agua disuelve la madera",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "La luz viaja más lento en el agua que en el aire",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Es una ilusión psicológica",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "El agua actúa como un espejo",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Cambio de Velocidad:**\nLa luz es 'perezosa'. Al entrar al agua (que es más densa), se frena y cambia de dirección.\nEste cambio de dirección se llama **Refracción** y causa la ilusión óptica."
+      }
+    },
+    {
+      "id": "cien-fisica-optica-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Espejos Convexos",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Por qué los espejos de vigilancia en las tiendas o los retrovisores de los autos son curvos hacia afuera (convexos)?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Para que las cosas se vean más grandes",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Para enfocar la luz en un punto",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Para ampliar el campo de visión (ver más área)",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Por estética",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Espejo Convexo:**\nAl curvarse hacia afuera, dispersa los rayos de luz.\n**Ventaja:** Te permite ver un ángulo muy amplio (panorámico), ideal para vigilar pasillos o ver autos en el carril de al lado.\n**Desventaja:** Todo se ve más pequeño y lejos."
+      }
+    },
+    {
+      "id": "cien-fisica-optica-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Lentes Convergentes",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Quieres encender una fogata usando el sol y una lupa. ¿Qué tipo de lente es la lupa?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Divergente",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Convergente",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Plana",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Cilíndrica",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Converger = Juntar:**\nUna lente convergente (gordita en el centro) toma todos los rayos del sol y los dobla hacia un solo punto llamado **Foco**.\nAl concentrar toda la energía en ese punto, sube la temperatura y inicia el fuego."
+      }
+    },
+    {
+      "id": "cien-fisica-optica-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "El Color de los Objetos",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Por qué vemos una manzana de color rojo?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Porque la manzana emite luz roja propia",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Porque absorbe todos los colores MENOS el rojo, que lo refleja",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Porque absorbe el rojo y refleja los demás",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Porque nuestros ojos pintan la imagen",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Absorción y Reflexión:**\nLa luz blanca del sol trae todos los colores (Arcoíris).\nLa cáscara de la manzana se 'come' (absorbe) el azul, verde, amarillo... y el único que **rechaza** (refleja) es el rojo. Ese rebote es lo que llega a tus ojos."
+      }
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "meta": {
+    "uuid": "calc-derivada-def-001",
+    "bloque": "Cálculo Diferencial",
+    "tema": "La Derivada (Definición)",
+    "video_info": {
+      "url": "https://youtu.be/dummy",
+      "id_youtube": "dummy",
+      "duracion": "14 min"
+    },
+    "tags": ["derivada", "tangente", "limite", "pendiente", "lagrange", "leibniz"]
+  },
+  "contenido": [
+    {
+      "id": "der-def-01",
+      "orden": 1,
+      "tipo_visual": "html_custom",
+      "titulo": "1. Interpretación Geométrica",
+      "texto": "La derivada es, simple y sencillamente, la <b>PENDIENTE</b> de la recta tangente (la rampa) en un punto exacto de la curva. Nos dice qué tan rápido está cambiando la función en ese microsegundo.",
+      "niveles": ["prepa", "uni"],
+      "contenido_html": "<div class='example-card is-theory' style='padding:15px;'><div style='display:flex; flex-direction:row; flex-wrap:nowrap; gap:10px; width:100%; align-items:stretch;'><div class='box-result' style='flex:1; border-color:var(--success); background:rgba(46, 204, 113, 0.05);'><div style='font-size:1.5rem; margin-bottom:5px;'>📈</div><div style='font-weight:900; color:var(--success); margin-bottom:5px;'>\\( f' > 0 \\)</div><div style='font-size:0.8rem;'>Pendiente Positiva.<br>Sube la montaña.</div></div><div class='box-result' style='flex:1; border-color:var(--wrong); background:rgba(231, 76, 60, 0.05);'><div style='font-size:1.5rem; margin-bottom:5px;'>📉</div><div style='font-weight:900; color:var(--wrong); margin-bottom:5px;'>\\( f' < 0 \\)</div><div style='font-size:0.8rem;'>Pendiente Negativa.<br>Baja la montaña.</div></div><div class='box-result' style='flex:1; border-color:var(--text); background:rgba(100, 100, 100, 0.05);'><div style='font-size:1.5rem; margin-bottom:5px;'>➖</div><div style='font-weight:900; color:var(--text); margin-bottom:5px;'>\\( f' = 0 \\)</div><div style='font-size:0.8rem;'>Pendiente Cero.<br>Pico o valle plano.</div></div></div></div>",
+      "puntos_clave": [
+        "Si vas en un auto, la función normal sería el odómetro (distancia recorrida), y la derivada sería el velocímetro (tu velocidad en <i>ese instante</i> exacto)."
+      ]
+    },
+    {
+      "id": "der-def-02",
+      "orden": 2,
+      "tipo_visual": "html_custom",
+      "titulo": "2. De Promedio a Instantáneo (La Definición)",
+      "texto": "Para calcularla, tomamos la fórmula clásica de la pendiente entre dos puntos separados por una distancia \\( h \\), y usamos la magia de los límites para obligar a que esa distancia desaparezca (\\( h \\to 0 \\)).",
+      "niveles": ["prepa", "uni"],
+      "contenido_html": "<div class='example-card is-definition' style='padding:15px;'><div style='display:flex; flex-direction:row; align-items:stretch; justify-content:center; flex-wrap:nowrap; gap:15px; width:100%;'><div class='box-result' style='flex:1; border-color:var(--text); background:var(--surface);'><div style='font-weight:900; color:var(--text); margin-bottom:5px; text-align:center;'>1. Secante (Promedio)</div><div style='font-size:0.8rem; margin-bottom:10px; text-align:center;'>La distancia \\( h \\) es visible.</div><div style='font-family:monospace; font-size:1.1rem; margin-top:5px; text-align:center;'>$$ m = \\frac{f(x+h) - f(x)}{h} $$</div></div><div style='font-size:2rem; color:var(--text-light); display:flex; align-items:center; justify-content:center;'>➡️</div><div class='box-result' style='flex:1; border-color:var(--primary); background:rgba(74, 144, 226, 0.05);'><div style='font-weight:900; color:var(--primary); margin-bottom:5px; text-align:center;'>2. Tangente (Derivada)</div><div style='font-size:0.8rem; margin-bottom:10px; text-align:center;'>Aplicamos el límite \\( h \\to 0 \\).</div><div style='font-family:monospace; font-size:1.1rem; margin-top:5px; text-align:center;'>$$ f'(x) = \\lim_{h \\to 0} \\frac{f(x+h) - f(x)}{h} $$</div></div></div></div>",
+      "puntos_clave": [
+        "Esta es la <b>Definición Formal de la Derivada</b>. Antes de aprender las reglas rápidas, los matemáticos tenían que resolver este límite gigante para cada función."
+      ]
+    },
+    {
+      "id": "der-def-03",
+      "orden": 3,
+      "tipo_visual": "html_custom",
+      "titulo": "3. Ejemplo Real: Derivar $f(x) = x^2$",
+      "texto": "Veamos cómo funciona la máquina de límites paso a paso para encontrar la derivada de la parábola más famosa:",
+      "niveles": ["prepa", "uni"],
+      "contenido_html": "<div class='example-card is-engineering' style='padding:15px;'><div style='text-align:center; font-weight:bold; margin-bottom:15px; font-family:monospace; font-size:1.2rem; background:var(--surface); padding:10px; border-radius:8px;'>Objetivo: $$ f(x) = x^2 $$</div><div style='font-family:monospace; font-size:1.1rem; text-align:center; margin-bottom:10px; color:var(--text-light);'>1. Sustituimos en la definición:</div><div style='font-family:monospace; font-size:1.1rem; text-align:center; margin-bottom:15px;'>$$ f'(x) = \\lim_{h \\to 0} \\frac{\\mathbf{\\textcolor{#4A90E2}{(x+h)^2}} - x^2}{h} $$</div><div style='font-family:monospace; font-size:1.1rem; text-align:center; margin-bottom:10px; color:var(--text-light);'>2. Desarrollamos el binomio al cuadrado:</div><div style='font-family:monospace; font-size:1.1rem; text-align:center; margin-bottom:15px;'>$$ = \\lim_{h \\to 0} \\frac{x^2 + 2xh + h^2 - x^2}{h} $$</div><div style='font-family:monospace; font-size:1.1rem; text-align:center; margin-bottom:10px; color:var(--text-light);'>3. Cancelamos $x^2$ y factorizamos la $h$:</div><div style='font-family:monospace; font-size:1.1rem; text-align:center; margin-bottom:15px;'>$$ = \\lim_{h \\to 0} \\frac{h(2x + h)}{h} $$</div><div style='font-family:monospace; font-size:1.1rem; text-align:center; margin-bottom:10px; color:var(--text-light);'>4. Eliminamos la fracción y evaluamos $h=0$:</div><div style='font-family:monospace; font-size:1.5rem; text-align:center; font-weight:bold; color:var(--success); background:rgba(46, 204, 113, 0.1); padding:10px; border-radius:8px;'>$$ f'(x) = \\mathbf{\\textcolor{#2ECC71}{2x}} $$</div></div>",
+      "puntos_clave": [
+        "¡Magia! Ese \\( 2x \\) es una nueva función que sirve para calcular la pendiente de \\( x^2 \\) en <i>cualquier</i> lugar que se te antoje."
+      ]
+    },
+    {
+      "id": "der-def-04",
+      "orden": 4,
+      "tipo_visual": "html_custom",
+      "titulo": "4. Notación (Los 'Apodos')",
+      "texto": "Dependiendo del libro, profesor o universidad, verás a la derivada disfrazada de diferentes formas. ¡Todas significan exactamente lo mismo!",
+      "niveles": ["prepa", "uni"],
+      "contenido_html": "<div class='example-card is-theory' style='padding:15px;'><div style='display:flex; flex-direction:row; align-items:stretch; justify-content:center; flex-wrap:nowrap; gap:10px; width:100%;'><div class='box-result' style='flex:1; border-color:var(--accent); background:rgba(230, 126, 34, 0.05); text-align:center;'><div style='font-weight:900; color:var(--accent); margin-bottom:10px;'>Joseph-Louis Lagrange</div><div style='font-family:monospace; font-size:1.4rem; font-weight:bold; margin-bottom:10px;'>$$ y' \\quad \\text{o} \\quad f'(x) $$</div><div style='font-size:0.8rem;'>Usa una <b>comilla</b> (prima). Es la más rápida y común para escribir a mano.</div></div><div class='box-result' style='flex:1; border-color:var(--primary); background:rgba(74, 144, 226, 0.05); text-align:center;'><div style='font-weight:900; color:var(--primary); margin-bottom:10px;'>Gottfried Leibniz</div><div style='font-family:monospace; font-size:1.4rem; font-weight:bold; margin-bottom:10px;'>$$ \\frac{dy}{dx} \\quad \\text{o} \\quad \\frac{d}{dx}f(x) $$</div><div style='font-size:0.8rem;'>Usa <b>fracciones</b> (diferenciales). Te recuerda que es una división. Muy útil en física.</div></div></div></div>"
+    }
+  ]
+}

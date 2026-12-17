@@ -1,0 +1,86 @@
+[
+  {
+    "id": "fis-hid-01",
+    "nivel": "básico",
+    "tema": "Concepto de Presión",
+    "pregunta": "¿Quién ejerce más presión sobre el suelo: un elefante de $5000 \\text{ kg}$ o una mujer de $60 \\text{ kg}$ con tacones de aguja?",
+    "opciones": [
+      "El elefante (pesa muchísimo más)",
+      "La mujer (por el área pequeña del tacón)",
+      "Ejercen la misma presión",
+      "Depende de la gravedad"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><div style='text-align:center; margin-bottom:8px;'><b>Fórmula:</b> $$ P = \\frac{F}{A} $$</div>Aunque el elefante tiene mucha Fuerza ($F$), sus patas son grandes ($A$ grande).<br>La mujer concentra todo su peso en un punto minúsculo ($A$ muy pequeña), disparando la presión.<br><br><div style='border-top:1px solid rgba(150,150,150,0.3); padding-top:5px;'> <b style='color:#3498DB;'>Conclusión:</b> Área pequeña = Presión Gigante.</div></div>"
+  },
+  {
+    "id": "fis-hid-02",
+    "nivel": "básico",
+    "tema": "Presión Hidrostática",
+    "pregunta": "Tres buzos nadan a $10 \\text{ m}$ de profundidad: uno en una alberca olímpica, otro en un lago pequeño y otro en medio del mar. ¿Quién siente mayor presión?",
+    "opciones": [
+      "El del mar (es inmenso)",
+      "El de la alberca (es cerrada)",
+      "El del lago",
+      "Todos sienten (casi) la misma presión"
+    ],
+    "correcta": 3,
+    "explicacion": "<div class='example-card is-theory'><div style='text-align:center; margin-bottom:8px;'>$$ P_h = \\rho \\cdot g \\cdot h $$</div>La presión <b>SOLO</b> depende de la profundidad ($h$) y la densidad del agua.<br>No importa si estás en un vaso gigante o en el océano; si la profundidad es la misma, la presión es la misma.<br><small>(Asumiendo que la densidad del agua salada y dulce fuera similar para fines prácticos).</small></div>"
+  },
+  {
+    "id": "fis-hid-03",
+    "nivel": "intermedio",
+    "tema": "Principio de Pascal",
+    "pregunta": "En una prensa hidráulica, el émbolo pequeño tiene área $2 \\text{ m}^2$ y el grande $10 \\text{ m}^2$. Si aplicas $20 \\text{ N}$ en el pequeño, ¿cuánto levanta el grande?",
+    "opciones": [
+      "20 N",
+      "4 N",
+      "100 N",
+      "200 N"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-practice'><b style='color:#3498DB;'>Regla de Proporción:</b><br>El área creció 5 veces ($2 \\to 10$).<br>Por lo tanto, la fuerza se multiplica por 5.<br>$$ 20 \\text{ N} \\times 5 = \\mathbf{\\textcolor{#2ECC71}{100 \\text{ N}}} $$<br><div style='background:rgba(245, 166, 35, 0.1); padding:5px; border-radius:4px; border-left:3px solid #F5A623; margin-top:5px;'><b style='color:#F5A623;'>Formalmente:</b> $F_2 = (F_1 \\cdot A_2) / A_1$</div></div>"
+  },
+  {
+    "id": "fis-hid-04",
+    "nivel": "intermedio",
+    "tema": "Principio de Arquímedes",
+    "pregunta": "Un barco de acero flota en el mar. ¿Por qué ocurre esto si el acero es más denso que el agua?",
+    "opciones": [
+      "Porque tiene motores potentes",
+      "Porque el acero flota naturalmente",
+      "Porque su forma desplaza mucha agua (Empuje > Peso)",
+      "Porque la tensión superficial lo sostiene"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-theory'><b style='color:#3498DB;'>Densidad Promedio:</b><br>El barco no es un bloque sólido; está lleno de aire. Al tener mucho volumen, desplaza muchísima agua.<br><br>$$ \\text{Empuje} = \\text{Peso del agua desalojada} $$<br>Como desaloja toneladas de agua, el empuje hacia arriba es suficiente para vencer su peso.</div>"
+  },
+  {
+    "id": "fis-hid-05",
+    "nivel": "avanzado",
+    "tema": "Cálculo de Densidad",
+    "pregunta": "Un cubo de metal tiene una masa de $4000 \\text{ kg}$ y un volumen de $2 \\text{ m}^3$. ¿Cuál es su densidad?",
+    "opciones": [
+      "8000 kg/m³",
+      "2000 kg/m³",
+      "0.5 kg/m³",
+      "2 kg/m³"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-practice'><div style='text-align:center; margin-bottom:8px;'><b>Fórmula:</b> $$ \\rho = \\frac{m}{V} $$</div>Sustituimos directo:<br>$$ \\rho = \\frac{4000}{2} $$<br><div style='border-top:1px solid rgba(150,150,150,0.3); padding-top:5px; margin-top:5px;'> Resultado: <b style='color:#2ECC71; font-size:1.1em;'>2000 kg/m³</b></div></div>"
+  },
+  {
+    "id": "fis-hid-06",
+    "nivel": "avanzado",
+    "tema": "Bernoulli y Aviación",
+    "pregunta": "Según el principio de Bernoulli, ¿qué sucede en el ala de un avión para que este pueda volar?",
+    "opciones": [
+      "El aire pasa más lento arriba, creando mayor presión",
+      "El aire pasa más rápido arriba, creando MENOR presión",
+      "El aire empuja el ala desde abajo solamente",
+      "La densidad del aire cambia drásticamente"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><b style='color:#3498DB;'>Relación Velocidad-Presión:</b><br>A <b>mayor velocidad</b> del fluido, <b>menor presión</b>.<br><br>Como el aire viaja rápido por encima del ala (baja presión) y lento por abajo (alta presión), la diferencia empuja el avión hacia arriba ($F_{sustentación}$).</div>"
+  }
+]

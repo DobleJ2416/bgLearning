@@ -1,0 +1,638 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "mate-geometria-tr-identidades",
+  "preguntas": [
+    {
+      "id": "mate-geometria-tr-identidades-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Identidad de Cociente (Tangente)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿A qué es igual la tangente de un ángulo ($\\tan x$) en términos de seno y coseno?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "\\frac{\\text{sen}(x)}{\\text{cos}(x)}",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "\\frac{\\text{cos}(x)}{\\text{sen}(x)}",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "\\frac{1}{\\text{sen}(x)}",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "\\text{sen}(x) \\cdot \\text{cos}(x)",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Identidad fundamental: Tangente tiene al Seno arriba.",
+        "formula": "\\tan(x) = \\frac{\\mathbf{\\text{sen}(x)}}{\\mathbf{\\text{cos}(x)}}"
+      }
+    },
+    {
+      "id": "mate-geometria-tr-identidades-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Identidad Pitagórica",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál es la Identidad Pitagórica fundamental?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "\\text{sen}^2(x) + \\text{cos}^2(x) = 1",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "\\text{sen}(x) + \\text{cos}(x) = 1",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "\\tan^2(x) + 1 = \\text{sen}^2(x)",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "\\text{sen}^2(x) - \\text{cos}^2(x) = 1",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Viene de Pitágoras ($a^2+b^2=c^2$) en un círculo de radio 1. La suma de los cuadrados SIEMPRE es 1."
+      }
+    },
+    {
+      "id": "mate-geometria-tr-identidades-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Despeje Pitagórico",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Según la identidad pitagórica, ¿a qué es igual $1 - \\text{cos}^2(x)$?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "\\text{sen}^2(x)",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "\\text{cos}^2(x)",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "-\\text{sen}^2(x)",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "\\tan^2(x)",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Si despejamos $\\text{sen}^2$ de la original ($S^2 + C^2 = 1$), pasamos el coseno restando:",
+        "formula": "\\mathbf{\\text{sen}^2(x)} = 1 - \\mathbf{\\text{cos}^2(x)}"
+      }
+    },
+    {
+      "id": "mate-geometria-tr-identidades-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Simplificación Básica",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Simplifica la expresión: $\\tan(x) \\cdot \\text{cos}(x)$",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "\\text{sen}(x)",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "\\text{cos}(x)",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "1",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "\\sec(x)",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Sustituimos $\\tan$ por $\\frac{\\text{sen}}{\\text{cos}}$.\n(Los cosenos se cancelan).",
+        "formula": "\\frac{\\mathbf{\\text{sen}}}{\\mathbf{\\text{cos}}} \\cdot \\mathbf{\\text{cos}} = \\mathbf{\\text{sen}(x)}"
+      }
+    },
+    {
+      "id": "mate-geometria-tr-identidades-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Identidad Recíproca",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿A qué es igual $\\frac{1}{\\sec(x)}$?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "\\text{cos}(x)",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "\\text{sen}(x)",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "\\csc(x)",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "\\tan(x)",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "La secante y el coseno son recíprocos (parejas inversas).",
+        "formula": "\\text{cos}(x) = \\frac{1}{\\sec(x)}"
+      }
+    },
+    {
+      "id": "mate-geometria-tr-identidades-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Simplificación Fraccionaria",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Simplifica: $\\frac{\\text{sen}(x)}{\\tan(x)}$",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "\\text{cos}(x)",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "\\text{sen}^2(x)",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "\\cot(x)",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "\\sec(x)",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Sustituimos $\\tan$ y aplicamos 'Ley del Sándwich':",
+        "formula": "\\frac{\\text{sen}}{\\frac{\\text{sen}}{\\text{cos}}} = \\frac{\\text{sen} \\cdot \\text{cos}}{\\text{sen}} = \\mathbf{\\text{cos}(x)}"
+      }
+    },
+    {
+      "id": "mate-geometria-tr-identidades-007",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Identidad Pitagórica Secundaria",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál es la identidad correcta que involucra a la tangente cuadrada?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "1 + \\tan^2(x) = \\sec^2(x)",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "1 - \\tan^2(x) = \\sec^2(x)",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "\\tan^2(x) - 1 = \\csc^2(x)",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "\\tan^2(x) + \\text{sen}^2(x) = 1",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Esta identidad nace al dividir toda la pitagórica original entre $\\text{cos}^2$. Es muy usada en cálculo integral."
+      }
+    },
+    {
+      "id": "mate-geometria-tr-identidades-008",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Identidad Cotangente",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "La cotangente ($\\cot x$) es recíproca de la tangente, por lo tanto equivale a:",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "\\frac{\\text{cos}(x)}{\\text{sen}(x)}",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "\\frac{\\text{sen}(x)}{\\text{cos}(x)}",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "\\frac{1}{\\text{cos}(x)}",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "\\text{sen}(x) \\cdot \\tan(x)",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Si tangente es $\\frac{\\text{sen}}{\\text{cos}}$, la cotangente es al revés:",
+        "formula": "\\cot(x) = \\frac{\\mathbf{\\text{cos}(x)}}{\\mathbf{\\text{sen}(x)}}"
+      }
+    },
+    {
+      "id": "mate-geometria-tr-identidades-009",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Simplificación Producto Inverso",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Quanto es $\\text{sen}(x) \\cdot \\csc(x)$?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "1",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "0",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "\\tan(x)",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "\\text{sen}^2(x)",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Son funciones inversas. Al multiplicarlas se cancelan:",
+        "formula": "\\text{sen}(x) \\cdot \\frac{1}{\\text{sen}(x)} = \\mathbf{1}"
+      }
+    },
+    {
+      "id": "mate-geometria-tr-identidades-010",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Error Común",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Es cierto que $\\text{sen}(x) + \\text{cos}(x) = 1$ para cualquier ángulo?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "No, solo es cierto si están al cuadrado",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Sí, es la ley fundamental",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Sí, pero solo para ángulos negativos",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Depende del triángulo",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "¡Trampa! La igualdad solo cumple si están elevados al **CUADRADO**: $\\text{sen}^2 + \\text{cos}^2 = 1$."
+      }
+    },
+    {
+      "id": "mate-geometria-tr-identidades-011",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Ángulo Doble (Seno)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿A qué es igual el seno del ángulo doble: $\\text{sen}(2x)$?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "2 \\cdot \\text{sen}(x) \\cdot \\text{cos}(x)",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "\\text{sen}^2(x) - \\text{cos}^2(x)",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "2 \\cdot \\text{sen}(x)",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "\\text{sen}(x) + \\text{cos}(x)",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Es una identidad famosa. El 2 sale del argumento y multiplica a la pareja:",
+        "formula": "\\text{sen}(2x) = 2 \\cdot \\text{sen}(x) \\cdot \\text{cos}(x)"
+      }
+    },
+    {
+      "id": "mate-geometria-tr-identidades-012",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Binomio al Cuadrado Trigonométrico",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Desarrolla y simplifica la expresión: $(\\text{sen}(x) + \\text{cos}(x))^2$",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "1 + 2\\text{sen}(x)\\text{cos}(x)",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "1",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "\\text{sen}^2(x) + \\text{cos}^2(x)",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "2\\text{sen}(x)\\text{cos}(x)",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Al desarrollar queda: $\\mathbf{(\\text{sen}^2 + \\text{cos}^2)} + 2\\text{sen}\\text{cos}$. Como el paréntesis vale 1, el resultado es: $1 + 2\\text{sen}(x)\\text{cos}(x)$."
+      }
+    },
+    {
+      "id": "mate-geometria-tr-identidades-013",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Cálculo Numérico (Identidad)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si $\\text{sen}(x) = 0.6$, ¿cuánto vale $\\text{cos}(x)$? (Primer cuadrante).",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "0.8",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "0.4",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "0.5",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "1.6",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Usamos Pitágoras: $0.6^2 + \\text{cos}^2 = 1 \\to 0.36 + \\text{cos}^2 = 1$. Restamos: $\\text{cos}^2 = 0.64$. La raíz es $\\mathbf{0.8}$."
+      }
+    }
+  ]
+}

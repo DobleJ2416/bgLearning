@@ -1,0 +1,67 @@
+{
+  "meta": {
+    "uuid": "geo-analitica-recta-001",
+    "bloque": "Geometría Analítica",
+    "tema": "La Recta (Visual Pro)",
+    "video_info": {
+      "url": "https://youtu.be/dummy",
+      "id_youtube": "dummy",
+      "duracion": "14 min"
+    },
+    "tags": ["pendiente", "ordenada", "ecuacion-general", "graficas", "conversiones"]
+  },
+  "contenido": [
+    {
+      "id": "recta-01",
+      "orden": 1,
+      "tipo_visual": "html_custom",
+      "titulo": "1. La Pendiente (m)",
+      "texto": "Es el grado de inclinación de la recta. Matemáticamente, es la división entre lo que 'Subes' (Eje Y) y lo que 'Avanzas' (Eje X):",
+      "niveles": ["prepa", "uni"],
+      "contenido_html": "<div class='example-card is-theory' style='padding:0;'><div class='hero-math-box' style='margin:0; border:none; border-bottom:1px solid var(--border-color); border-radius:16px 16px 0 0;'><div class='hero-formula'>$$ \\mathbf{\\textcolor{#E67E22}{m}} = \\frac{\\mathbf{\\textcolor{#E74C3C}{y_2 - y_1}}}{\\mathbf{\\textcolor{#4A90E2}{x_2 - x_1}}} = \\frac{\\mathbf{\\textcolor{#E74C3C}{\\text{Subida}}}}{\\mathbf{\\textcolor{#4A90E2}{\\text{Avance}}}} $$</div><div style='font-size:0.9rem; opacity:0.7;'>Fórmula de la Pendiente</div></div><div style='padding:15px;'><div style='display:flex; justify-content:space-between; gap:10px; text-align:center;'><div style='flex:1; border:1px solid var(--border-color); border-radius:8px; padding:10px;'><div style='font-size:1.2rem; color:var(--success); font-weight:bold;'>+</div><div style='font-size:0.8rem; margin-top:5px;'>Sube 📈</div></div><div style='flex:1; border:1px solid var(--border-color); border-radius:8px; padding:10px;'><div style='font-size:1.2rem; color:var(--wrong); font-weight:bold;'>-</div><div style='font-size:0.8rem; margin-top:5px;'>Baja 📉</div></div><div style='flex:1; border:1px solid var(--border-color); border-radius:8px; padding:10px;'><div style='font-size:1.2rem; color:var(--text); font-weight:bold;'>0</div><div style='font-size:0.8rem; margin-top:5px;'>Plana ➖</div></div><div style='flex:1; border:1px solid var(--border-color); border-radius:8px; padding:10px;'><div style='font-size:1.2rem; color:var(--text-light); font-weight:bold;'>∞</div><div style='font-size:0.8rem; margin-top:5px;'>Vertical ⏐</div></div></div></div></div>",
+      "puntos_clave": [
+        "Si la pendiente te da \\( 0 \\), es una línea horizontal perfecta.",
+        "Si divides entre cero (indefinida), es una línea vertical como un muro."
+      ]
+    },
+    {
+      "id": "recta-02",
+      "orden": 2,
+      "tipo_visual": "html_custom",
+      "titulo": "2. Ecuación Ordinaria (y = mx + b)",
+      "texto": "Es la 'forma reina' para graficar. Separa claramente la inclinación (naranja) de tu punto de partida (verde):",
+      "niveles": ["prepa", "uni"],
+      "contenido_html": "<div class='example-card is-definition' style='padding:20px;'><div class='hero-math-box' style='background:var(--surface); border:1px solid var(--border-color); padding:15px; margin-bottom:15px;'><div class='hero-formula' style='font-size:1.5rem;'>$$ y = \\mathbf{\\textcolor{#E67E22}{m}}x + \\mathbf{\\textcolor{#2ECC71}{b}} $$</div></div><div class='custom-grid-row'><div class='box-result' style='border-color:var(--accent); background:rgba(230, 126, 34, 0.05);'><div style='font-weight:900; color:var(--accent); margin-bottom:5px;'>La Pendiente (m)</div><div style='font-size:0.85rem;'>Determina qué tan empinada está la línea.</div></div><div class='box-result' style='border-color:var(--success); background:rgba(46, 204, 113, 0.05);'><div style='font-weight:900; color:var(--success); margin-bottom:5px;'>Origen (b)</div><div style='font-size:0.85rem;'>Es donde la recta <strong>choca</strong> con el eje Y.</div></div></div></div>",
+      "puntos_clave": [
+        "\\( \\mathbf{\\textcolor{#E67E22}{m}} \\) siempre es el número que está <b>pegado</b> a la \\( x \\).",
+        "\\( \\mathbf{\\textcolor{#2ECC71}{b}} \\) es el número que está solo (término independiente)."
+      ]
+    },
+    {
+      "id": "recta-03",
+      "orden": 3,
+      "tipo_visual": "html_custom",
+      "titulo": "3. Ecuación General",
+      "texto": "Es la forma 'formal'. Para que sea General, debe cumplir dos reglas: estar igualada a CERO y no tener fracciones.",
+      "niveles": ["prepa", "uni"],
+      "contenido_html": "<div class='example-card is-engineering' style='padding:20px;'><div class='hero-math-box' style='background:var(--surface); border:1px solid var(--border-color); padding:15px; margin-bottom:15px;'><div class='hero-formula' style='font-size:1.5rem;'>$$ \\mathbf{\\textcolor{#4A90E2}{A}}x + \\mathbf{\\textcolor{#E74C3C}{B}}y + \\mathbf{\\textcolor{#2ECC71}{C}} = 0 $$</div></div><div class='modern-table-wrapper'><table class='modern-table'><thead><tr><th>Letra</th><th>Acompaña a...</th></tr></thead><tbody><tr><td><strong style='color:var(--primary); font-size:1.2rem;'>A</strong></td><td>La \\( X \\) (Azul)</td></tr><tr><td><strong style='color:var(--wrong); font-size:1.2rem;'>B</strong></td><td>La \\( Y \\) (Rojo)</td></tr><tr><td><strong style='color:var(--success); font-size:1.2rem;'>C</strong></td><td>Número solo (Verde)</td></tr></tbody></table></div></div>",
+      "puntos_clave": [
+        "Por convención matemática, la letra \\( \\mathbf{A} \\) (la de la x) siempre debe quedar positiva.",
+        "A, B y C deben ser números enteros (sin decimales ni fracciones)."
+      ]
+    },
+    {
+      "id": "recta-04",
+      "orden": 4,
+      "tipo_visual": "html_custom",
+      "titulo": "4. Conversiones (El Arte de Despejar)",
+      "texto": "El secreto está en tu objetivo: Si quieres la Ordinaria, debes dejar sola a la 'y'. Si quieres la General, pasa todo a un lado e iguala a cero.",
+      "niveles": ["prepa", "uni"],
+      "contenido_html": "<div class='example-card is-theory' style='padding:15px;'><div class='custom-grid-row'><div class='box-result' style='border-color:var(--wrong); background:rgba(231, 76, 60, 0.05); text-align:left;'><div style='font-weight:900; color:var(--wrong); margin-bottom:10px; text-align:center;'>A Ordinaria (y = mx + b)</div><div style='font-size:0.8rem; color:var(--text-light); margin-bottom:5px;'>1. Tienes la General:</div><div style='font-family:monospace; font-size:1rem; text-align:center; margin-bottom:10px;'>$$ 2x + 3y - 6 = 0 $$</div><div style='font-size:0.8rem; color:var(--text-light); margin-bottom:5px;'>2. Despeja la Y (pasa restando):</div><div style='font-family:monospace; font-size:1rem; text-align:center; margin-bottom:10px;'>$$ 3y = -2x + 6 $$</div><div style='font-size:0.8rem; color:var(--text-light); margin-bottom:5px;'>3. Divide entre 3:</div><div style='font-family:monospace; font-size:1.1rem; text-align:center; font-weight:bold; color:var(--text);'>$$ y = -\\frac{2}{3}x + 2 $$</div></div><div class='box-result' style='border-color:var(--primary); background:rgba(74, 144, 226, 0.05); text-align:left;'><div style='font-weight:900; color:var(--primary); margin-bottom:10px; text-align:center;'>A General (= 0)</div><div style='font-size:0.8rem; color:var(--text-light); margin-bottom:5px;'>1. Tienes la Ordinaria:</div><div style='font-family:monospace; font-size:1rem; text-align:center; margin-bottom:10px;'>$$ y = \\frac{1}{2}x - 4 $$</div><div style='font-size:0.8rem; color:var(--text-light); margin-bottom:5px;'>2. Quita fracciones (multiplica x2):</div><div style='font-family:monospace; font-size:1rem; text-align:center; margin-bottom:10px;'>$$ 2y = x - 8 $$</div><div style='font-size:0.8rem; color:var(--text-light); margin-bottom:5px;'>3. Pasa la Y (para que X quede +):</div><div style='font-family:monospace; font-size:1.1rem; text-align:center; font-weight:bold; color:var(--text);'>$$ x - 2y - 8 = 0 $$</div></div></div></div>",
+      "puntos_clave": [
+        "Para pasar a Ordinaria: Tu único objetivo en la vida es dejar a la \\( y \\) completamente sola y positiva.",
+        "Para pasar a General: Multiplica todo por el denominador para quitar fracciones y acomoda en orden (\\( x \\), luego \\( y \\), luego número)."
+      ]
+    }
+  ]
+}

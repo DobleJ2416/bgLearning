@@ -1,0 +1,142 @@
+[
+  {
+    "id": "alg-129-01",
+    "nivel": "básico",
+    "tema": "Identificación",
+    "pregunta": "En la ecuación $3x^2 - 5x + 2 = 0$, ¿cuánto valen $a$, $b$ y $c$?",
+    "opciones": [
+      "a=3, b=-5, c=2",
+      "a=3, b=5, c=2",
+      "a=3x², b=-5x, c=2",
+      "a=2, b=-5, c=3"
+    ],
+    "correcta": 0,
+    "explicacion": "Comparamos con la forma estándar $ax^2 + bx + c$: $$ \\begin{aligned} a &= 3 \\\\ b &= \\mathbf{-5} \\quad \\text{(¡Incluye el signo!)} \\\\ c &= 2 \\end{aligned} $$"
+  },
+  {
+    "id": "alg-129-02",
+    "nivel": "básico",
+    "tema": "Despeje Puro",
+    "pregunta": "Resuelve: $x^2 - 36 = 0$",
+    "opciones": [
+      "6 y -6",
+      "Solo 6",
+      "36",
+      "18"
+    ],
+    "correcta": 0,
+    "explicacion": "Despejamos la $x$: $$ \\begin{aligned} x^2 &= 36 \\\\ x &= \\pm\\sqrt{36} \\\\ x &= \\mathbf{6 \\text{ y } -6} \\end{aligned} $$"
+  },
+  {
+    "id": "alg-129-03",
+    "nivel": "intermedio",
+    "tema": "Factorización",
+    "pregunta": "Resuelve factorizando: $x^2 - 7x + 12 = 0$",
+    "opciones": [
+      "3 y 4",
+      "-3 y -4",
+      "2 y 6",
+      "12 y 1"
+    ],
+    "correcta": 0,
+    "explicacion": "Buscamos dos números que sumados den $-7$ y multiplicados $12$: $$ (-3) + (-4) = -7 \\\\ (-3)(-4) = 12 $$ Factores: $(x-3)(x-4)=0$. Las soluciones son los opuestos: <b>3 y 4</b>."
+  },
+  {
+    "id": "alg-129-04",
+    "nivel": "avanzado",
+    "tema": "Discriminante",
+    "pregunta": "¿Cuántas soluciones reales tiene $x^2 + x + 5 = 0$?",
+    "opciones": [
+      "Ninguna",
+      "Dos",
+      "Una",
+      "Infinitas"
+    ],
+    "correcta": 0,
+    "explicacion": "Calculamos el discriminante ($b^2 - 4ac$): $$ (1)^2 - 4(1)(5) = 1 - 20 = \\mathbf{-19} $$ Como es <b>negativo</b>, no existen raíces reales."
+  },
+  {
+    "id": "alg-129-05",
+    "nivel": "básico",
+    "tema": "Incompleta Mixta",
+    "pregunta": "Resuelve: $x^2 - 5x = 0$",
+    "opciones": [
+      "0 y 5",
+      "5",
+      "0 y -5",
+      "1 y 5"
+    ],
+    "correcta": 0,
+    "explicacion": "Sacamos Factor Común $x$: $$ x(x - 5) = 0 $$ Para que esto sea verdad, hay dos opciones: $$ x_1 = \\mathbf{0} \\quad \\text{o} \\quad x_2 = \\mathbf{5} $$"
+  },
+  {
+    "id": "alg-129-06",
+    "nivel": "avanzado",
+    "tema": "Aplicación Fórmula General",
+    "pregunta": "Usando la fórmula general para $x^2 + 2x - 8 = 0$, ¿cómo queda la sustitución?",
+    "opciones": [
+      "$\\frac{-2 \\pm \\sqrt{4 - 4(1)(-8)}}{2}$",
+      "$\\frac{2 \\pm \\sqrt{4 - 32}}{2}$",
+      "$\\frac{-2 \\pm \\sqrt{2 - 4(1)(8)}}{2}$",
+      "Directo 2 y 4"
+    ],
+    "correcta": 0,
+    "explicacion": "Fórmula: $\\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$. Sustituyendo $a=1, b=2, c=-8$: $$ x = \\frac{-(2) \\pm \\sqrt{(2)^2 - 4(1)(-8)}}{2(1)} $$"
+  },
+  {
+    "id": "alg-129-07",
+    "nivel": "intermedio",
+    "tema": "Trinomio Cuadrado Perfecto",
+    "pregunta": "Resuelve: $x^2 + 10x + 25 = 0$",
+    "opciones": [
+      "-5 (única)",
+      "5 y -5",
+      "5 (única)",
+      "10 y 25"
+    ],
+    "correcta": 0,
+    "explicacion": "Es un TCP, se factoriza como binomio al cuadrado: $$ (x + 5)^2 = 0 $$ La única solución posible es $x = \\mathbf{-5}$ (raíz repetida)."
+  },
+  {
+    "id": "alg-129-08",
+    "nivel": "básico",
+    "tema": "Raíz",
+    "pregunta": "Si $x^2 = 100$, $x$ puede ser...",
+    "opciones": [
+      "10 o -10",
+      "Solo 10",
+      "50",
+      "100"
+    ],
+    "correcta": 0,
+    "explicacion": "¡No olvides el doble signo! $$ \\sqrt{100} = \\pm 10 $$ Tanto $(10)^2$ como $(-10)^2$ dan 100."
+  },
+  {
+    "id": "alg-129-09",
+    "nivel": "avanzado",
+    "tema": "Problema Geométrico",
+    "pregunta": "El área de un cuadrado es $81 m^2$. ¿Cuánto mide su lado?",
+    "opciones": [
+      "9 m",
+      "-9 m",
+      "40.5 m",
+      "20 m"
+    ],
+    "correcta": 0,
+    "explicacion": "Matemáticamente $x^2=81$ da $\\pm 9$. Pero en geometría, <b>una distancia no puede ser negativa</b>, así que la única respuesta válida es $\\mathbf{9}$."
+  },
+  {
+    "id": "alg-129-10",
+    "nivel": "avanzado",
+    "tema": "Despeje complejo",
+    "pregunta": "Resuelve: $2x^2 = 50$",
+    "opciones": [
+      "5 y -5",
+      "25",
+      "50",
+      "10 y -10"
+    ],
+    "correcta": 0,
+    "explicacion": "Primero pasamos el 2 dividiendo (¡muy importante!): $$ \\begin{aligned} x^2 &= \\frac{50}{2} \\\\ x^2 &= 25 \\\\ x &= \\pm 5 \\end{aligned} $$"
+  }
+]

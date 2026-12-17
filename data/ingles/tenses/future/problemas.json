@@ -1,0 +1,483 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "ingl-tenses-future",
+  "preguntas": [
+    {
+      "id": "ingl-tenses-future-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Will vs Going To",
+      "seccionTeoriaId": "will-futuro-incierto-espontaneo",
+      "enunciado": {
+        "texto": "Oh no! I forgot my wallet. Don't worry, I ______ pay for you.",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "am going to", "esFormula": false },
+        { "id": "b", "texto": "will", "esFormula": false },
+        { "id": "c", "texto": "go to", "esFormula": false },
+        { "id": "d", "texto": "am willing", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "Observa si la acción estaba planeada desde antes o se decide en ese mismo instante.",
+      "explicacion": {
+        "texto": "Es una **decisión espontánea** y un ofrecimiento inmediato para ayudar a alguien en el momento. Para decisiones tomadas al instante se usa **will**."
+      }
+    },
+    {
+      "id": "ingl-tenses-future-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Predictions with Evidence",
+      "seccionTeoriaId": "going-to-futuro-planeado",
+      "enunciado": {
+        "texto": "Look at the baby! He ______ fall.",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "is going to", "esFormula": false },
+        { "id": "b", "texto": "will", "esFormula": false },
+        { "id": "c", "texto": "goes to", "esFormula": false },
+        { "id": "d", "texto": "is will", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "La expresión 'Look!' señala evidencia visual inmediata de lo que está por ocurrir.",
+      "explicacion": {
+        "texto": "Cuando haces una predicción basada en **evidencia visible** en el presente ('Look at the baby!'), se usa **be going to** (**is going to** fall)."
+      }
+    },
+    {
+      "id": "ingl-tenses-future-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Promises with Will",
+      "seccionTeoriaId": "will-futuro-incierto-espontaneo",
+      "enunciado": {
+        "texto": "Complete the promise: 'Don't worry about those heavy boxes. I ______ help you carry them.'",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "am go to", "esFormula": false },
+        { "id": "b", "texto": "going to", "esFormula": false },
+        { "id": "c", "texto": "will", "esFormula": false },
+        { "id": "d", "texto": "will to", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "Para promesas y ofrecimientos se usa el auxiliar de futuro seguido directamente del verbo base.",
+      "explicacion": {
+        "texto": "Las promesas y ofrecimientos usan **will + verbo base** ('I **will** help you'). Nunca se agrega 'to' después de 'will'."
+      }
+    },
+    {
+      "id": "ingl-tenses-future-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Future Plans (Going To)",
+      "seccionTeoriaId": "going-to-futuro-planeado",
+      "enunciado": {
+        "texto": "Choose the correct option: 'I already bought the bus tickets. I ______ visit my grandparents this Saturday.'",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "am going to", "esFormula": false },
+        { "id": "b", "texto": "is going to", "esFormula": false },
+        { "id": "c", "texto": "going to", "esFormula": false },
+        { "id": "d", "texto": "will going to", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Ya compró los boletos (plan definido) y el sujeto es 'I'.",
+      "explicacion": {
+        "texto": "Para un **plan decidido con anticipación** se usa **be + going to + verbo base**. Con el sujeto 'I', el verbo 'to be' es **am**: 'I **am going to** visit'."
+      }
+    },
+    {
+      "id": "ingl-tenses-future-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Negative Form (Won't)",
+      "seccionTeoriaId": "will-futuro-incierto-espontaneo",
+      "enunciado": {
+        "texto": "Choose the grammatically CORRECT negative sentence in the future:",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "She doesn't will arrive on time.", "esFormula": false },
+        { "id": "b", "texto": "She willn't arrive on time.", "esFormula": false },
+        { "id": "c", "texto": "She won't to arrive on time.", "esFormula": false },
+        { "id": "d", "texto": "She won't arrive on time.", "esFormula": false }
+      ],
+      "correcta": "d",
+      "pista": "La contracción negativa de 'will not' es irregular y va seguida del verbo base sin 'to'.",
+      "explicacion": {
+        "texto": "La forma negativa contraída de **will not** es **won't**, seguida del verbo en forma base: 'She **won't arrive** on time'. No se usa 'doesn't' ni 'to' con 'will'."
+      }
+    },
+    {
+      "id": "ingl-tenses-future-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Going To Structure",
+      "seccionTeoriaId": "going-to-futuro-planeado",
+      "enunciado": {
+        "texto": "Complete the sentence: 'My friends and I ______ study together for the physics exam tonight.'",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "is going to", "esFormula": false },
+        { "id": "b", "texto": "are going to", "esFormula": false },
+        { "id": "c", "texto": "am going to", "esFormula": false },
+        { "id": "d", "texto": "going to", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "'My friends and I' equivale al pronombre plural 'we'.",
+      "explicacion": {
+        "texto": "El sujeto 'My friends and I' equivale a **we**, que se conjuga con **are**: 'My friends and I **are going to** study'."
+      }
+    },
+    {
+      "id": "ingl-tenses-future-007",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Predictions (Opinion)",
+      "seccionTeoriaId": "will-futuro-incierto-espontaneo",
+      "enunciado": {
+        "texto": "Complete the prediction: 'I think our team ______ win the tournament next year.'",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "is go to", "esFormula": false },
+        { "id": "b", "texto": "winning", "esFormula": false },
+        { "id": "c", "texto": "will", "esFormula": false },
+        { "id": "d", "texto": "will to", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "Expresiones de opinión personal como 'I think', 'I believe' o 'probably' suelen acompañarse de futuro simple.",
+      "explicacion": {
+        "texto": "Las predicciones basadas en una opinión o creencia personal ('I think...') sin evidencia física inmediata se expresan con **will**: 'I think our team **will** win'."
+      }
+    },
+    {
+      "id": "ingl-tenses-future-008",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Predictions with Evidence",
+      "seccionTeoriaId": "going-to-futuro-planeado",
+      "enunciado": {
+        "texto": "Complete the sentence: 'Look at those huge dark clouds! It ______ rain any minute now.'",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "will", "esFormula": false },
+        { "id": "b", "texto": "is going to", "esFormula": false },
+        { "id": "c", "texto": "are going to", "esFormula": false },
+        { "id": "d", "texto": "rains", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "Las nubes oscuras son una señal física clara en el presente.",
+      "explicacion": {
+        "texto": "Como hay evidencia directa en el cielo ('huge dark clouds'), la predicción inminente usa **be going to**: 'It **is going to** rain'."
+      }
+    },
+    {
+      "id": "ingl-tenses-future-009",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Spontaneous Decisions",
+      "seccionTeoriaId": "will-futuro-incierto-espontaneo",
+      "enunciado": {
+        "texto": "Complete the dialogue: 'Someone is knocking at the front door.' — 'Stay seated, I ______ open it.'",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "am going to", "esFormula": false },
+        { "id": "b", "texto": "am open", "esFormula": false },
+        { "id": "c", "texto": "go to", "esFormula": false },
+        { "id": "d", "texto": "will", "esFormula": false }
+      ],
+      "correcta": "d",
+      "pista": "El hablante reacciona a un sonido inesperado justo en ese momento.",
+      "explicacion": {
+        "texto": "Al reaccionar al instante a un evento inesperado (alguien toca la puerta), la decisión espontánea se expresa con **will**: 'I **will** open it'."
+      }
+    },
+    {
+      "id": "ingl-tenses-future-010",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Questions with Going To",
+      "seccionTeoriaId": "going-to-futuro-planeado",
+      "enunciado": {
+        "texto": "Which question about future plans is grammatically CORRECT?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Are you going to attend the robotics workshop tomorrow?", "esFormula": false },
+        { "id": "b", "texto": "Do you going to attend the robotics workshop tomorrow?", "esFormula": false },
+        { "id": "c", "texto": "Are you going attend the robotics workshop tomorrow?", "esFormula": false },
+        { "id": "d", "texto": "You are going to attend the robotics workshop tomorrow?", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Para preguntar con 'going to', invierte el orden del verbo 'to be' y el sujeto, y conserva el 'to'.",
+      "explicacion": {
+        "texto": "La estructura interrogativa correcta es **Am/Is/Are + sujeto + going to + verbo base**: '**Are you going to attend**...?'. No se usa 'Do' ni se omite 'to'."
+      }
+    },
+    {
+      "id": "ingl-tenses-future-011",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Will + Base Verb",
+      "seccionTeoriaId": "will-futuro-incierto-espontaneo",
+      "enunciado": {
+        "texto": "Complete the sentence: 'Next week, Elena will ______ her final prototype to the jury.'",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "presents", "esFormula": false },
+        { "id": "b", "texto": "presenting", "esFormula": false },
+        { "id": "c", "texto": "present", "esFormula": false },
+        { "id": "d", "texto": "to present", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "Aunque el sujeto es tercera persona singular ('Elena'), 'will' es un verbo modal invariable.",
+      "explicacion": {
+        "texto": "Después de **will** el verbo siempre va en su **forma base** sin '-s', sin '-ing' y sin 'to', sin importar el sujeto: 'Elena will **present**'."
+      }
+    },
+    {
+      "id": "ingl-tenses-future-012",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Plan vs Spontaneous Offer",
+      "seccionTeoriaId": "going-to-futuro-planeado",
+      "enunciado": {
+        "texto": "Choose the pair that completes the dialogue naturally:\n'Why did you buy all that blue paint?'\n'Because I ______ paint my bedroom this afternoon.'\n'Really? I'm free today, so I ______ help you!'",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "will / am going to", "esFormula": false },
+        { "id": "b", "texto": "will / will", "esFormula": false },
+        { "id": "c", "texto": "am going to / am going to", "esFormula": false },
+        { "id": "d", "texto": "am going to / will", "esFormula": false }
+      ],
+      "correcta": "d",
+      "pista": "Distingue quién ya tenía el plan preparado (compró la pintura) y quién decide ayudar al escucharlo.",
+      "explicacion": {
+        "texto": "El diálogo contrasta los dos usos fundamentales del futuro:",
+        "pasos": [
+          "Pintar el cuarto ya estaba planeado (ya compró la pintura) → **am going to**.",
+          "Ofrecer ayuda al enterarse en ese instante es una decisión espontánea → **will**."
+        ]
+      }
+    },
+    {
+      "id": "ingl-tenses-future-013",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Future Time Clauses",
+      "seccionTeoriaId": "will-futuro-incierto-espontaneo",
+      "enunciado": {
+        "texto": "Choose the correct option: 'I ______ call you as soon as I ______ at the airport.'",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "will / arrive", "esFormula": false },
+        { "id": "b", "texto": "will / will arrive", "esFormula": false },
+        { "id": "c", "texto": "am going to / will arrive", "esFormula": false },
+        { "id": "d", "texto": "arrive / will", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Después de conectores de tiempo como 'when', 'as soon as' o 'before' no se vuelve a usar 'will'.",
+      "explicacion": {
+        "texto": "En cláusulas temporales de futuro ('when', 'as soon as', 'until', 'before'), la regla en inglés exige:",
+        "pasos": [
+          "Oración principal con futuro: 'I **will** call you'.",
+          "Cláusula tras 'as soon as' en **Presente Simple**: 'as soon as I **arrive**' (nunca 'as soon as I will arrive')."
+        ]
+      }
+    },
+    {
+      "id": "ingl-tenses-future-014",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Error Detection",
+      "seccionTeoriaId": "will-futuro-incierto-espontaneo",
+      "enunciado": {
+        "texto": "Identify the sentence that contains a grammatical ERROR:",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Will they travel to Merida next month?", "esFormula": false },
+        { "id": "b", "texto": "He will buys a new notebook tomorrow.", "esFormula": false },
+        { "id": "c", "texto": "She isn't going to take the bus today.", "esFormula": false },
+        { "id": "d", "texto": "I promise I won't tell anyone your secret.", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "Revisa si algún verbo principal cambió innecesariamente después de 'will' o 'going to'.",
+      "explicacion": {
+        "texto": "'He will **buys**' es incorrecto porque después del auxiliar modal **will** el verbo nunca lleva '-s' en tercera persona; debe decir 'He will **buy** a new notebook tomorrow'."
+      }
+    },
+    {
+      "id": "ingl-tenses-future-015",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Evidence vs Uncertain Prediction",
+      "seccionTeoriaId": "going-to-futuro-planeado",
+      "enunciado": {
+        "texto": "Choose the most accurate pair: 'Watch out! That glass is right on the edge — it ______ fall! If it breaks, Mom ______ probably be upset.'",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "will / is going to", "esFormula": false },
+        { "id": "b", "texto": "will / will", "esFormula": false },
+        { "id": "c", "texto": "is going to / will", "esFormula": false },
+        { "id": "d", "texto": "is going to / is going to", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "El primer evento tiene evidencia visual inmediata; el segundo es una suposición con 'probably'.",
+      "explicacion": {
+        "texto": "Cada cláusula refleja un tipo distinto de predicción:",
+        "pasos": [
+          "El vaso al borde de la mesa es **evidencia física directa** → **is going to** fall.",
+          "La reacción de mamá con 'probably' es una **predicción probable/condicional** → **will** probably be upset."
+        ]
+      }
+    }
+  ]
+}

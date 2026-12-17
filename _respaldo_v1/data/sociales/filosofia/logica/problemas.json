@@ -1,0 +1,58 @@
+[
+  {
+    "id": "fil-log-01",
+    "nivel": "básico",
+    "tema": "Estructura del Argumento",
+    "pregunta": "¿Cómo se le llama a las proposiciones o afirmaciones iniciales de las cuales se parte para llegar a una conclusión en un argumento lógico?",
+    "opciones": [
+      "Falacias",
+      "Hipótesis",
+      "Premisas",
+      "Silogismos"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #3498DB; padding-left:10px; background:rgba(52, 152, 219, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#2980B9; font-weight:bold; margin-bottom:5px;'>🧱 Pista: Los ladrillos</div><div style='font-size:0.9em;'>Las <b>Premisas</b> son la base. Sin ellas no hay conclusión. Un argumento es básicamente: Premisa + Premisa = Conclusión.</div></div></div>"
+  },
+  {
+    "id": "fil-log-02",
+    "nivel": "intermedio",
+    "tema": "Tipos de Argumento",
+    "pregunta": "Si digo: 'El oro se funde con calor, la plata se funde con calor, el cobre se funde con calor... por lo tanto, TODOS los metales se funden con calor'. ¿Qué tipo de razonamiento estoy usando?",
+    "opciones": [
+      "Deductivo (De lo general a lo particular)",
+      "Inductivo (De lo particular a lo general)",
+      "Falacia Ad Hominem",
+      "Analógico"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #E67E22; padding-left:10px; background:rgba(230, 126, 34, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#D35400; font-weight:bold; margin-bottom:5px;'>⬆️ Pista: Sumar casos</div><div style='font-size:0.9em;'>Es <b>Inductivo</b>. Estás observando casos individuales (oro, plata, cobre) para intentar crear una regla general (\"todos los metales\"). La ciencia usa mucho este método.</div></div></div>"
+  },
+  {
+    "id": "fil-log-03",
+    "nivel": "intermedio",
+    "tema": "Falacias",
+    "pregunta": "¿Qué falacia se comete al decir: 'No debes creer en la opinión política de Juan porque él ni siquiera terminó la secundaria'?",
+    "opciones": [
+      "Ad Populum (Apelación a la mayoría)",
+      "Ad Misericordiam (Apelación a la piedad)",
+      "Ad Hominem (Contra el hombre)",
+      "Ad Verecundiam (Apelación a la autoridad)"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #C0392B; padding-left:10px; background:rgba(192, 57, 43, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#C0392B; font-weight:bold; margin-bottom:5px;'>🥊 Pista: Golpe bajo</div><div style='font-size:0.9em;'>Es un ataque <b>Ad Hominem</b>. En lugar de debatir si la opinión de Juan es correcta o incorrecta, atacas a la persona (su nivel de estudios), lo cual es irrelevante para la verdad del argumento.</div></div></div>"
+  },
+  {
+    "id": "fil-log-04",
+    "nivel": "avanzado",
+    "tema": "Falacias",
+    "pregunta": "Cuando alguien afirma: 'Los extraterrestres existen porque nadie ha podido demostrar que NO existen', está cayendo en la falacia:",
+    "opciones": [
+      "Ad Ignorantiam (Por la ignorancia)",
+      "Ad Baculum (Por la fuerza)",
+      "Petición de principio",
+      "Hombre de paja"
+    ],
+    "correcta": 0,
+    "explicacion": "<div class='example-card is-practice'><div style='border-left:4px solid #8E44AD; padding-left:10px; background:rgba(142, 68, 173, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#8E44AD; font-weight:bold; margin-bottom:5px;'>🤷 Pista: Ausencia de prueba</div><div style='font-size:0.9em;'>Es <b>Ad Ignorantiam</b>. La falta de pruebas en contra no es una prueba a favor. El que afirma algo tiene la obligación de probarlo.</div></div></div>"
+  }
+]

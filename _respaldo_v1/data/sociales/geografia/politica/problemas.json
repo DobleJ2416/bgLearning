@@ -1,0 +1,58 @@
+[
+  {
+    "id": "geo-pol-01",
+    "nivel": "básico",
+    "tema": "Desintegración de la URSS",
+    "pregunta": "¿Qué países surgieron tras la desintegración de la Unión Soviética (URSS) en 1991, cambiando el mapa de Europa y Asia?",
+    "opciones": [
+      "España, Portugal y Francia",
+      "Croacia, Serbia y Bosnia",
+      "Rusia, Ucrania, Kazajistán y los Países Bálticos",
+      "Corea del Norte y Corea del Sur"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #C0392B; padding-left:10px; background:rgba(192, 57, 43, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#C0392B; font-weight:bold; margin-bottom:5px;'>🗺️ Pista: El Gigante Roto</div><div style='font-size:0.9em;'>La URSS se fragmentó en 15 repúblicas independientes. Rusia es la más grande, pero nacieron otras importantes como Ucrania, Bielorrusia y los \"-tanes\" de Asia Central (Kazajistán, etc.).</div></div></div>"
+  },
+  {
+    "id": "geo-pol-02",
+    "nivel": "intermedio",
+    "tema": "Fronteras de México",
+    "pregunta": "¿Cuál es el límite natural principal que separa a México de Estados Unidos a lo largo de gran parte de la frontera norte?",
+    "opciones": [
+      "Río Usumacinta",
+      "Río Bravo",
+      "Río Suchiate",
+      "Río Colorado"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #3498DB; padding-left:10px; background:rgba(52, 152, 219, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#2980B9; font-weight:bold; margin-bottom:5px;'>🌊 Pista: Frontera Norte</div><div style='font-size:0.9em;'>El <b>Río Bravo</b> (conocido en EE.UU. como Rio Grande) marca la frontera natural desde Ciudad Juárez hasta el Golfo de México. El Usumacinta y Suchiate están en el sur (frontera con Guatemala).</div></div></div>"
+  },
+  {
+    "id": "geo-pol-03",
+    "nivel": "intermedio",
+    "tema": "Conflictos en Medio Oriente",
+    "pregunta": "¿Cuál es la causa principal de la mayoría de los conflictos geopolíticos en la región del Medio Oriente (como en Irak o Kuwait)?",
+    "opciones": [
+      "El control de las reservas de agua dulce.",
+      "La producción de tecnología.",
+      "El control de los yacimientos de petróleo (Hidrocarburos).",
+      "La pesca en el mar Mediterráneo."
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #2C3E50; padding-left:10px; background:rgba(44, 62, 80, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#2C3E50; font-weight:bold; margin-bottom:5px;'>🛢️ Pista: Oro Negro</div><div style='font-size:0.9em;'>Medio Oriente posee las mayores reservas de <b>petróleo</b> del mundo. Esto atrae intereses internacionales y provoca guerras por el control de la energía.</div></div></div>"
+  },
+  {
+    "id": "geo-pol-04",
+    "nivel": "avanzado",
+    "tema": "Concepto de Estado",
+    "pregunta": "¿Cuál de los siguientes elementos es indispensable para que exista un Estado, refiriéndose a la capacidad de tomar decisiones propias sin intervención extranjera?",
+    "opciones": [
+      "Ejército poderoso",
+      "Soberanía",
+      "Recursos naturales abundantes",
+      "Idioma único"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-practice'><div style='border-left:4px solid #8E44AD; padding-left:10px; background:rgba(142, 68, 173, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#8E44AD; font-weight:bold; margin-bottom:5px;'>⚖️ Pista: Poder Supremo</div><div style='font-size:0.9em;'>La <b>Soberanía</b> es el poder supremo del Estado para gobernarse a sí mismo. Si un país no tiene soberanía (como una colonia), no es un Estado independiente.</div></div></div>"
+  }
+]

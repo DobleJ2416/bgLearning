@@ -1,0 +1,72 @@
+[
+  {
+    "id": "fis-mag-01",
+    "nivel": "básico",
+    "tema": "Interacción de Polos",
+    "pregunta": "Si acercas el polo Norte de un imán al polo Norte de otro imán, ¿qué sucede?",
+    "opciones": [
+      "Se atraen con fuerza",
+      "Se repelen (se empujan)",
+      "No pasa nada",
+      "Se cancelan sus campos"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><b style='color:#3498DB;'>Ley de los Polos:</b><br>Al igual que las cargas eléctricas:<br>$\\bullet$ Polos Iguales ($N-N$ o $S-S$) <b style='color:#E74C3C;'>se Repelen</b>.<br>$\\bullet$ Polos Opuestos ($N-S$) <b style='color:#2ECC71;'>se Atraen</b>.</div>"
+  },
+  {
+    "id": "fis-mag-02",
+    "nivel": "básico",
+    "tema": "Naturaleza de los Imanes",
+    "pregunta": "Si partes un imán de barra por la mitad, ¿qué obtienes?",
+    "opciones": [
+      "Un polo Norte separado y un polo Sur separado",
+      "Dos imanes nuevos, cada uno con su Norte y Sur",
+      "Dos piedras sin magnetismo",
+      "Un imán solo Norte y otro neutro"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><div style='background:rgba(231, 76, 60, 0.1); padding:5px; border-radius:4px; border-left:3px solid #E74C3C;'><b style='color:#E74C3C;'>Inexistencia de Monopolos:</b><br>Es imposible aislar un polo. Los imanes están hechos de 'dominios' diminutos.<br>Si rompes el imán, simplemente creas dos imanes más pequeños, pero <b>ambos</b> tendrán sus polos N y S completos.</div>"
+  },
+  {
+    "id": "fis-mag-03",
+    "nivel": "intermedio",
+    "tema": "Líneas de Campo",
+    "pregunta": "En un diagrama de campo magnético, las flechas siempre...",
+    "opciones": [
+      "Salen del Sur y entran al Norte",
+      "Salen del Norte y entran al Sur",
+      "Giran en círculos sin entrar ni salir",
+      "Van paralelas al imán"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><b style='color:#3498DB;'>Regla Visual:</b><br>Las líneas de campo buscan el camino 'de salida a llegada':<br>$\\bullet$ <b style='color:#E74C3C;'>SALEN</b> del Polo Norte.<br>$\\bullet$ <b style='color:#3498DB;'>ENTRAN</b> al Polo Sur.<br><small>(Por eso, si pones una brújula cerca, su norte apuntará hacia donde van las flechas).</small></div>"
+  },
+  {
+    "id": "fis-mag-04",
+    "nivel": "intermedio",
+    "tema": "Magnetismo Terrestre",
+    "pregunta": "La aguja Norte de una brújula apunta hacia el Norte Geográfico de la Tierra (Canadá/Ártico). Esto significa que físicamente en el Ártico hay...",
+    "opciones": [
+      "Un Polo Norte Magnético",
+      "Un Polo Sur Magnético",
+      "Una montaña de hierro",
+      "No hay campo magnético ahí"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><b style='color:#F5A623;'>La Gran Paradoja:</b><br>El polo Norte de la brújula busca un polo OPUESTO para atraerse.<br>Si la brújula apunta al Ártico, es porque la Tierra tiene ahí su <b style='color:#3498DB;'>Sur Magnético</b> (aunque le llamemos Norte Geográfico por convención de mapas).</div>"
+  },
+  {
+    "id": "fis-mag-05",
+    "nivel": "avanzado",
+    "tema": "Materiales Magnéticos",
+    "pregunta": "¿Cuál de los siguientes materiales NO sería atraído por un imán potente?",
+    "opciones": [
+      "Un clavo de Hierro",
+      "Una moneda de Níquel",
+      "Un trozo de Madera",
+      "Una lámina de Cobalto"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-theory'><b style='color:#3498DB;'>Ferromagnetismo:</b><br>Solo ciertos materiales tienen la estructura atómica para responder a un imán (Hierro, Níquel, Cobalto).<br>La madera, el plástico o el vidrio son 'transparentes' al campo magnético o reaccionan tan débilmente que no se nota.</div>"
+  }
+]

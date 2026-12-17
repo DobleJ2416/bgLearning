@@ -1,0 +1,389 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "mate-geometria-an-circunferencia",
+  "preguntas": [
+    {
+      "id": "mate-geometria-an-circunferencia-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Ecuación en el Origen",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál es la ecuación de una circunferencia con centro en el origen $(0,0)$ y radio $5$?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "x^2 + y^2 = 25",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "x^2 + y^2 = 5",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "x^2 + y^2 = 10",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "x + y = 25",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Sustituyendo $h=0, k=0$ y $r=5$. La fórmula se simplifica a $x^2 + y^2 = r^2$.",
+        "formula": "5^2 = \\mathbf{25}"
+      }
+    },
+    {
+      "id": "mate-geometria-an-circunferencia-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Extracción de Centro",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Dada la ecuación $(x - 3)^2 + (y + 2)^2 = 16$, ¿cuál es el centro?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "(3, -2)",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "(-3, 2)",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "(3, 2)",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "(-3, -2)",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "¡Ojo con el cambio de signo!\nCentro: $(\\mathbf{3}, \\mathbf{-2})$.",
+        "formula": "x \\mathbf{-3} \\to h=\\mathbf{+3} \\\\ y \\mathbf{+2} \\to k=\\mathbf{-2}"
+      }
+    },
+    {
+      "id": "mate-geometria-an-circunferencia-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Extracción de Radio",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "En la ecuación $(x - 2)^2 + (y - 1)^2 = 49$, ¿cuánto mide el radio?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "7",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "49",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "24.5",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "14",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "El número de la derecha es $r^2$. Si $r^2 = 49$, sacamos raíz:",
+        "formula": "r = \\sqrt{49} = \\mathbf{7}"
+      }
+    },
+    {
+      "id": "mate-geometria-an-circunferencia-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Construcción de Ecuación",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál es la ecuación si el Centro es $C(-1, 5)$ y el radio es $2$?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "(x + 1)^2 + (y - 5)^2 = 4",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "(x - 1)^2 + (y + 5)^2 = 4",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "(x + 1)^2 + (y - 5)^2 = 2",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "(x - 1)^2 + (y + 5)^2 = 2",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Invertimos signos al meterlos al paréntesis y elevamos el radio:",
+        "formula": "h=\\mathbf{-1} \\to (x\\mathbf{+1})^2 \\\\ k=\\mathbf{5} \\to (y\\mathbf{-5})^2 \\\\ r=2 \\to \\mathbf{4}"
+      }
+    },
+    {
+      "id": "mate-geometria-an-circunferencia-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Identificación Visual",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cómo reconoces una circunferencia en su forma general $Ax^2 + Cy^2 + ... = 0$?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "A y C son iguales y del mismo signo",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "A y C son diferentes",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Uno es positivo y otro negativo",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Solo aparece x²",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Es la huella digital de la circunferencia: los coeficientes cuadrados son gemelos idénticos.\n(Ej: $5x^2 + 5y^2...$).",
+        "formula": "\\mathbf{A} = \\mathbf{C}"
+      }
+    },
+    {
+      "id": "mate-geometria-an-circunferencia-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Análisis General",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si tienes $x^2 + y^2 - 4x + 6y - 12 = 0$, ¿cómo encontrarías el centro?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Completando trinomios cuadrados perfectos (TCP)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Factorizando por término común",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Usando fórmula general cuadrática",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "No tiene centro",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "El método estándar es agrupar las $x$, agrupar las $y$, y **Completar Cuadrados** para volver a la forma canónica con paréntesis."
+      }
+    },
+    {
+      "id": "mate-geometria-an-circunferencia-007",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Punto en Circunferencia",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "El punto $(3, 4)$ pertenece a la circunferencia $x^2 + y^2 = 25$. ¿Verdadero o Falso?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Verdadero",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Falso",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "No se puede saber",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Solo si es radio 10",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Sustituimos:\nComo $25 = 25$, la igualdad se cumple, el punto SÍ está en la línea.",
+        "formula": "3^2 + 4^2 = 9 + 16 = \\mathbf{25}"
+      }
+    },
+    {
+      "id": "mate-geometria-an-circunferencia-008",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Radio vs Diámetro",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "La ecuación es $x^2 + y^2 = 100$. ¿Cuánto mide el DIÁMETRO?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "20",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "10",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "100",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "50",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "¡Trampa! Primero sacamos radio: $r = \\sqrt{100} = 10$. El diámetro es el doble del radio:",
+        "formula": "D = 2 \\cdot 10 = \\mathbf{20}"
+      }
+    }
+  ]
+}

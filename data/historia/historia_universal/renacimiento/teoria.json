@@ -1,0 +1,256 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "hist-historia-uni-renacimiento",
+    "materia": "Historia",
+    "bloque": "Historia Universal",
+    "tema": "El paso del Teocentrismo al Humanismo",
+    "niveles": [
+      "secundaria",
+      "prepa"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": [
+      "edad-media",
+      "feudalismo",
+      "renacimiento",
+      "humanismo",
+      "imprenta",
+      "reforma-protestante"
+    ]
+  },
+  "secciones": [
+    {
+      "id": "la-edad-media-s-v-xv-el-sistema-feudal",
+      "titulo": "La Edad Media (S. V - XV): Feudalismo y Teocentrismo",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Durante la Edad Media europea la riqueza no se medía en dinero industrial sino en **tierra**. El poder político se fragmentó entre numerosos reinos y señoríos locales, mientras la Iglesia Católica ejerció una profunda influencia cultural y espiritual."
+        },
+        {
+          "tipo": "comparacion",
+          "titulo": "Los dos pilares del mundo medieval",
+          "items": [
+            {
+              "titulo": "🏰 Feudalismo y Sociedad Estamental",
+              "descripcion": "Sistema económico, político y social basado en la propiedad de la tierra (**feudo**) y en relaciones de **vasallaje**. El poder estaba descentralizado en manos de los **señores feudales** (el rey tenía autoridad limitada) y la sociedad se dividía en **estamentos rígidos** con escasa movilidad: **nobleza**, **clero** y **campesinos o siervos**, quienes trabajaban la tierra y pagaban tributo a cambio de protección.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "✝️ Teocentrismo",
+              "descripcion": "Visión del mundo en la que **Dios es el centro** de toda explicación, moral, política y conocimiento. La Iglesia Católica concentraba el saber en los monasterios y universidades, y los fenómenos naturales o históricos se interpretaban como voluntad divina.",
+              "tono": "definicion"
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "El **feudalismo** se basó en la propiedad de la tierra (**feudo**), la descentralización del poder en señores locales y el vínculo de vasallaje y protección hacia los siervos.",
+        "La sociedad medieval era **estamental** y rígida: nobleza, clero y siervos/campesinos.",
+        "El **teocentrismo** situaba a **Dios** como centro de toda explicación intelectual, moral y política."
+      ]
+    },
+    {
+      "id": "el-fin-de-la-edad-media-1453-y-1492",
+      "titulo": "El Fin de la Edad Media (1453 y 1492) y el Giro al Atlántico",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "En el siglo XV, dos acontecimientos decisivos cerraron la Edad Media, inauguraron la Edad Moderna y transformaron por completo el mapa económico y político del mundo."
+        },
+        {
+          "tipo": "comparacion",
+          "titulo": "Dos fechas clave de transición",
+          "items": [
+            {
+              "titulo": "⚔️ 1453: Caída de Constantinopla",
+              "descripcion": "Los turcos otomanos conquistan la capital del Imperio Romano de Oriente y **cierran la ruta comercial terrestre tradicional** hacia las especias y sedas de Asia, obligando a las potencias europeas a buscar nuevas rutas marítimas.",
+              "tono": "alerta"
+            },
+            {
+              "titulo": "⛵ 1492: Llegada europea a América",
+              "descripcion": "Financiado por los Reyes Católicos, **Cristóbal Colón** zarpó con el objetivo económico original de abrir una **nueva ruta marítima hacia Asia (las Indias) navegando hacia el Oeste**; en su trayecto llegó a América, conectando ambos hemisferios.",
+              "tono": "exito"
+            }
+          ]
+        },
+        {
+          "tipo": "destacado",
+          "variante": "truco",
+          "titulo": "🌍 Transformación geoeconómica de la Edad Moderna",
+          "texto": "El bloqueo del Mediterráneo oriental y la apertura de las rutas oceánicas desplazaron el **eje del comercio mundial del Mar Mediterráneo al Océano Atlántico** (encabezado primero por España y Portugal, y luego por Inglaterra y Francia). Este giro impulsó el **mercantilismo**, el auge de la **burguesía comercial** y el fortalecimiento de las **monarquías nacionales** frente al viejo poder feudal."
+        }
+      ],
+      "puntosClave": [
+        "La **caída de Constantinopla (1453)** ante el Imperio Otomano cerró el paso comercial terrestre hacia Asia.",
+        "El viaje de **Cristóbal Colón (1492)** buscaba originalmente una ruta marítima hacia las Indias navegando al Oeste y desembocó en la llegada europea a América.",
+        "Ambos hechos desplazaron el eje comercial del **Mediterráneo al Atlántico**, impulsando el **mercantilismo** y las **monarquías nacionales**."
+      ]
+    },
+    {
+      "id": "el-renacimiento-el-despertar",
+      "titulo": "El Renacimiento y el Humanismo",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "El **Renacimiento** nació en el siglo XV en las prósperas ciudades-Estado de **Italia** (especialmente **Florencia**, Roma y Venecia), apoyado por familias mecenas como los Médici. Significó un renacer cultural inspirado en la Antigüedad clásica de **Grecia y Roma**."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "definicion",
+          "titulo": "🧠 Humanismo y Antropocentrismo",
+          "texto": "En contraposición al teocentrismo medieval, el **Humanismo** promovió el **antropocentrismo**: colocó al **ser humano, su dignidad y su razón** en el centro de la reflexión, impulsando el estudio de la anatomía, la perspectiva artística, la filosofía clásica y la observación científica."
+        },
+        {
+          "tipo": "pasos",
+          "titulo": "Figuras emblemáticas del Renacimiento",
+          "lista": [
+            {
+              "titulo": "Leonardo da Vinci",
+              "detalle": "Símbolo del 'hombre universal' renacentista: destacó como pintor (La Mona Lisa), ingeniero, inventor y estudioso de la anatomía humana.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Miguel Ángel Buonarroti",
+              "detalle": "Maestro de la escultura, arquitectura y pintura; autor de **El David** y los frescos de la **Capilla Sixtina**.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Nicolás Copérnico",
+              "detalle": "Propuso la **teoría heliocéntrica** ('helios' = Sol), demostrando que el **Sol** ocupa el centro del sistema y los planetas —incluida la Tierra— giran a su alrededor. Desafió el geocentrismo medieval e inauguró la Revolución Científica.",
+              "tono": "exito"
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "El **Renacimiento** surgió en las ciudades-Estado de **Italia** (como Florencia) rescatando el legado clásico de Grecia y Roma.",
+        "El **Humanismo** sustituyó el teocentrismo medieval por el **antropocentrismo** (el ser humano y su razón al centro).",
+        "Destacaron **Leonardo da Vinci**, **Miguel Ángel** y **Nicolás Copérnico**, autor de la **teoría heliocéntrica**."
+      ]
+    },
+    {
+      "id": "la-revolucion-tecnologica-la-imprenta",
+      "titulo": "La Revolución Tecnológica: La Imprenta de Gutenberg",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Antes de mediados del siglo XV, los libros se copiaban a mano en los monasterios: eran escasos, lentos de producir y sumamente caros. Hacia **1440**, el inventor alemán **Johannes Gutenberg** perfeccionó la **imprenta de tipos móviles** metálicos (siendo su primera gran obra la Biblia de 42 líneas)."
+        },
+        {
+          "tipo": "comparacion",
+          "titulo": "Consecuencias culturales e históricas de la imprenta",
+          "items": [
+            {
+              "titulo": "📚 Democratización del saber",
+              "descripcion": "Abarató drásticamente los libros, multiplicó su producción y rompió el monopolio intelectual del clero medieval, acelerando la difusión del **Humanismo** y de los tratados científicos por toda Europa.",
+              "tono": "exito"
+            },
+            {
+              "titulo": "🔥 Motor de la Reforma Protestante",
+              "descripcion": "A diferencia de movimientos críticos medievales anteriores, la imprenta permitió reproducir y distribuir masivamente en pocos días las **95 Tesis**, panfletos reformistas y **Biblias en lenguas vernáculas** (alemán, inglés, francés), haciendo imposible su censura total por Roma.",
+              "tono": "alerta"
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "**Johannes Gutenberg** desarrolló la **imprenta de tipos móviles** hacia **1440**.",
+        "La imprenta abarató los libros, democratizó el acceso al conocimiento fuera del clero y difundió el Humanismo y la ciencia.",
+        "Fue decisiva para el éxito de la **Reforma Protestante** al masificar las 95 Tesis y las Biblias en **lenguas vernáculas**."
+      ]
+    },
+    {
+      "id": "la-reforma-protestante-1517",
+      "titulo": "La Reforma Protestante (1517) y la Contrarreforma Católica",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "En **1517**, el monje agustino alemán **Martín Lutero** difundió sus **95 Tesis** en Wittenberg, denunciando la **venta de indulgencias** (pago de dinero por el perdón de penas temporales) y la corrupción de sectores del clero. Afirmó que la salvación se alcanza por la **fe**, cuestionó la autoridad absoluta del Papa y tradujo la Biblia al alemán."
+        },
+        {
+          "tipo": "tabla",
+          "titulo": "Principales ramas surgidas de la Reforma del siglo XVI",
+          "columnas": [
+            "Corriente protestante",
+            "Líder principal",
+            "Región y rasgo distintivo"
+          ],
+          "filas": [
+            [
+              "**Luteranismo**",
+              "**Martín Lutero**",
+              "Alemania y norte de Europa; salvación por la fe y libre lectura de la Biblia."
+            ],
+            [
+              "**Calvinismo**",
+              "**Juan Calvino**",
+              "Suiza (Ginebra), Francia y Países Bajos; doctrina de la predestinación y austeridad."
+            ],
+            [
+              "**Anglicanismo**",
+              "**Enrique VIII**",
+              "Inglaterra; el rey rompe con Roma y se proclama jefe supremo de la Iglesia de Inglaterra."
+            ]
+          ]
+        },
+        {
+          "tipo": "destacado",
+          "variante": "advertencia",
+          "titulo": "🛡️ La respuesta católica: Contrarreforma",
+          "texto": "Para frenar el avance protestante y renovar su disciplina interna, la Iglesia Católica impulsó la **Contrarreforma**, sostenida sobre dos pilares institucionales:\n• **Concilio de Trento (1545-1563):** reafirmó los dogmas católicos, la autoridad del Papa y estableció reglas estrictas para la formación y conducta del clero.\n• **Compañía de Jesús (jesuitas):** orden fundada por **Ignacio de Loyola**, dedicada a la defensa de la fe mediante una extensa red educativa y labor misionera en Europa, América y Asia."
+        }
+      ],
+      "puntosClave": [
+        "**Martín Lutero** inició la **Reforma Protestante** en **1517** con sus **95 Tesis** contra la venta de indulgencias y la corrupción eclesiástica.",
+        "La fractura religiosa dio origen al **luteranismo**, el **calvinismo** (Juan Calvino) y el **anglicanismo** (Enrique VIII).",
+        "La **Contrarreforma Católica** se articuló en el **Concilio de Trento** y la **Compañía de Jesús** fundada por **Ignacio de Loyola**."
+      ]
+    }
+  ]
+}

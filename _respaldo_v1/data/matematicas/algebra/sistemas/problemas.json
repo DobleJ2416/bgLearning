@@ -1,0 +1,142 @@
+[
+  {
+    "id": "alg-128-01",
+    "nivel": "básico",
+    "tema": "Comprobación",
+    "pregunta": "¿Es $(3, 1)$ la solución del sistema: $$ \\begin{cases} x + y = 4 \\\\ 2x - y = 5 \\end{cases} $$",
+    "opciones": [
+      "Sí",
+      "No",
+      "Solo de la primera",
+      "Solo de la segunda"
+    ],
+    "correcta": 0,
+    "explicacion": "Sustituimos $x=3, y=1$ en ambas ecuaciones: $$ \\begin{aligned} 3 + 1 &= 4 \\quad \\text{(Cumple)} \\\\ 2(3) - 1 &= 5 \\quad \\text{(Cumple)} \\end{aligned} $$ ¡Es la <b>solución</b>!"
+  },
+  {
+    "id": "alg-128-02",
+    "nivel": "básico",
+    "tema": "Suma y Resta (Fácil)",
+    "pregunta": "Resuelve sumando las ecuaciones: $$ \\begin{cases} x + y = 10 \\\\ x - y = 4 \\end{cases} $$",
+    "opciones": [
+      "$x=7, y=3$",
+      "$x=5, y=5$",
+      "$x=6, y=4$",
+      "$x=14, y=4$"
+    ],
+    "correcta": 0,
+    "explicacion": "Sumamos verticalmente para cancelar la $y$: $$ \\begin{array}{r l} x + y &= 10 \\\\ x - y &= 4 \\\\ \\hline 2x \\phantom{+0} &= 14 \\to \\mathbf{x=7} \\end{array} $$ Sustituyendo: $7 + y = 10 \\to \\mathbf{y=3}$."
+  },
+  {
+    "id": "alg-128-03",
+    "nivel": "intermedio",
+    "tema": "Sustitución",
+    "pregunta": "Resuelve por sustitución: $$ \\begin{cases} y = 2x \\\\ x + y = 15 \\end{cases} $$",
+    "opciones": [
+      "$x=5, y=10$",
+      "$x=3, y=6$",
+      "$x=10, y=5$",
+      "$x=5, y=5$"
+    ],
+    "correcta": 0,
+    "explicacion": "Reemplazamos $y$ por $2x$ en la segunda ecuación: $$ \\begin{aligned} x + (2x) &= 15 \\\\ 3x &= 15 \\to \\mathbf{x=5} \\end{aligned} $$ Luego hallamos $y$: $y = 2(5) = \\mathbf{10}$."
+  },
+  {
+    "id": "alg-128-04",
+    "nivel": "avanzado",
+    "tema": "Eliminación con Multiplicación",
+    "pregunta": "Para eliminar $x$ en este sistema, ¿por cuánto multiplicas la primera ecuación? $$ \\begin{cases} x + 2y = 7 \\\\ -3x + 5y = 1 \\end{cases} $$",
+    "opciones": [
+      "Por 3",
+      "Por -3",
+      "Por 2",
+      "Por 5"
+    ],
+    "correcta": 0,
+    "explicacion": "Abajo tenemos $-3x$. Para cancelarlo, necesitamos un $+3x$ arriba. Por eso multiplicamos la primera ecuación por <b>3</b>."
+  },
+  {
+    "id": "alg-128-05",
+    "nivel": "intermedio",
+    "tema": "Problema Verbal (Números)",
+    "pregunta": "La suma de dos números es 20 y su resta es 6. ¿Cuáles son?",
+    "opciones": [
+      "13 y 7",
+      "10 y 10",
+      "15 y 5",
+      "14 y 6"
+    ],
+    "correcta": 0,
+    "explicacion": "Planteamos el sistema: $$ \\begin{cases} x + y = 20 \\\\ x - y = 6 \\end{cases} $$ Sumamos: $2x = 26 \\to \\mathbf{x=13}$. El otro es $20 - 13 = \\mathbf{7}$."
+  },
+  {
+    "id": "alg-128-06",
+    "nivel": "avanzado",
+    "tema": "Problema Verbal (Costos)",
+    "pregunta": "2 refrescos y 1 hamburguesa cuestan 8. 1 refresco y 1 hamburguesa cuestan 5. ¿Cuánto cuesta el refresco?",
+    "opciones": [
+      "3",
+      "2",
+      "5",
+      "1"
+    ],
+    "correcta": 0,
+    "explicacion": "Restamos las ecuaciones mentalmente: $$ (2R + 1H) - (1R + 1H) = 8 - 5 $$ Se van las Hamburguesas y queda: $\\mathbf{1R = 3}$."
+  },
+  {
+    "id": "alg-128-07",
+    "nivel": "avanzado",
+    "tema": "Soluciones Infinitas",
+    "pregunta": "¿Qué pasa si al resolver obtienes $0 = 0$?",
+    "opciones": [
+      "Tiene infinitas soluciones",
+      "No tiene solución",
+      "Es x=0",
+      "Es un error"
+    ],
+    "correcta": 0,
+    "explicacion": "Si llegas a una verdad absoluta ($0=0$), significa que ambas ecuaciones son <b>la misma línea</b> (coincidentes). Se tocan en todos los puntos."
+  },
+  {
+    "id": "alg-128-08",
+    "nivel": "avanzado",
+    "tema": "Sin Solución",
+    "pregunta": "¿Qué significa obtener $0 = 5$ al resolver?",
+    "opciones": [
+      "No tiene solución (líneas paralelas)",
+      "Infinitas soluciones",
+      "Error de cálculo",
+      "x=5"
+    ],
+    "correcta": 0,
+    "explicacion": "Es una contradicción imposible. Significa que las líneas son <b>paralelas</b> (nunca se tocan), por lo tanto no hay solución."
+  },
+  {
+    "id": "alg-128-09",
+    "nivel": "intermedio",
+    "tema": "Interpretación Gráfica",
+    "pregunta": "Si dos líneas se cruzan en el Cuadrante I, la solución $(x, y)$ será:",
+    "opciones": [
+      "Positiva, Positiva (+, +)",
+      "Negativa, Positiva (-, +)",
+      "Positiva, Negativa (+, -)",
+      "Negativa, Negativa (-, -)"
+    ],
+    "correcta": 0,
+    "explicacion": "El Cuadrante I (arriba a la derecha) es donde tanto la $x$ como la $y$ son <b>positivas</b>."
+  },
+  {
+    "id": "alg-128-10",
+    "nivel": "avanzado",
+    "tema": "Método de Igualación",
+    "pregunta": "Si $x = 2y + 1$ y $x = 3y - 2$, ¿cuál es el primer paso en igualación?",
+    "opciones": [
+      "$2y + 1 = 3y - 2$",
+      "$x + x = 5y$",
+      "Restar las ecuaciones",
+      "Multiplicar por -1"
+    ],
+    "correcta": 0,
+    "explicacion": "Como ambas expresiones equivalen a $x$, deben ser iguales entre sí. <b>Igualamos</b> los lados derechos: $$ 2y + 1 = 3y - 2 $$"
+  }
+]

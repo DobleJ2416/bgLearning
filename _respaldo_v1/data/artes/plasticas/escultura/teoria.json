@@ -1,0 +1,24 @@
+{
+  "meta": {
+    "materia": "Artes",
+    "bloque": "Artes Plásticas",
+    "tema": "Escultura y Arquitectura"
+  },
+  "contenido": [
+    {
+      "titulo": "1. Escultura: Quitar o Poner",
+      "texto": "Hay dos formas básicas de hacer una escultura. O le quitas lo que sobra, o le agregas lo que falta.",
+      "formula": "<div class='example-card is-theory'><div style='display:grid; grid-template-columns: 1fr 1fr; gap:10px;'><div style='background:rgba(231, 76, 60, 0.1); border-top:4px solid #C0392B; padding:8px;'><div style='color:#C0392B; font-weight:bold;'>🔨 Tallado (Sustractivo)</div><div style='font-size:0.9em;'>Empiezas con un bloque duro (piedra o madera) y <b>quitas</b> material a golpes hasta que sale la figura. Si te equivocas, no hay vuelta atrás.<br><i>Ej: El David (Mármol).</i></div></div><div style='background:rgba(46, 204, 113, 0.1); border-top:4px solid #27AE60; padding:8px;'><div style='color:#27AE60; font-weight:bold;'>👐 Modelado (Aditivo)</div><div style='font-size:0.9em;'>Usas material blando (arcilla, cera). <b>Agregas</b> pedazos con las manos. Si te equivocas, lo aplastas y vuelves a empezar. Luego se puede pasar a bronce (fundición).</div></div></div></div>"
+    },
+    {
+      "titulo": "2. Tipos de Volumen",
+      "texto": "¿Puedo caminar alrededor de la escultura o está pegada a la pared?",
+      "formula": "<div class='example-card is-theory'><div style='display:flex; flex-direction:column; gap:8px;'><div style='background:rgba(52, 152, 219, 0.1); border-left:4px solid #3498DB; padding:8px;'><div style='font-weight:bold; color:#2980B9;'>🗿 Bulto Redondo (Exenta)</div><div style='font-size:0.9em;'>Es la estatua clásica. Puedes rodearla 360 grados y verla por atrás. Es independiente de cualquier muro.</div></div><div style='background:rgba(241, 196, 15, 0.1); border-left:4px solid #F1C40F; padding:8px;'><div style='font-weight:bold; color:#D35400;'>🖼️ Relieve</div><div style='font-size:0.9em;'>Está pegada a un fondo (como una moneda).<br><b>Bajo Relieve:</b> Sobresale poco (monedas).<br><b>Alto Relieve:</b> Sobresale casi toda la figura, parece que se sale de la pared.</div></div></div></div>"
+    },
+    {
+      "titulo": "3. Arquitectura: Belleza y Utilidad",
+      "texto": "Es la única arte donde vivimos. Debe ser firme, útil y bella (Vitruvio).",
+      "formula": "<div class='example-card is-theory'><div style='border:1px solid #7F8C8D; padding:10px; border-radius:6px;'><div style='font-weight:bold; color:#2C3E50; text-align:center;'>Elementos de Soporte</div><div style='font-size:0.9em; margin-top:5px;'>La arquitectura es una lucha contra la gravedad.<br><b>Muro de carga:</b> Paredes que sostienen el techo.<br><b>Columna:</b> Poste vertical que sostiene peso.<br><b>Arco y Bóveda:</b> Curvas que distribuyen el peso para abrir espacios grandes (como iglesias).</div></div></div>"
+    }
+  ]
+}

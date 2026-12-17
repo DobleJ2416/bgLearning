@@ -1,0 +1,293 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "hist-historia-mex-siglo-xix",
+    "materia": "Historia",
+    "bloque": "Historia de México",
+    "tema": "El Siglo XIX: Imperios, Intervenciones y Reforma",
+    "niveles": [
+      "secundaria",
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": []
+  },
+  "secciones": [
+    {
+      "id": "el-primer-imperio-iturbide-un-sueno-breve",
+      "titulo": "El Primer Imperio (Iturbide): Un Sueño Breve",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "México nació como un Imperio, no como República. Duró menos de un año."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "truco",
+          "texto": "Se coronó emperador en 1822. Disolvió el Congreso porque lo criticaban.",
+          "titulo": "👑 Agustín de Iturbide (Agustín I)"
+        },
+        {
+          "tipo": "pasos",
+          "lista": [
+            {
+              "titulo": "Plan de Casa Mata (1823)",
+              "detalle": "Santa Anna y antiguos insurgentes se rebelan para derrocarlo.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Desenlace",
+              "detalle": "Iturbide abdica y se va a Europa. Al regresar es fusilado.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Constitución de 1824",
+              "detalle": "México se convierte en una **República Federal**. Primer Presidente: **Guadalupe Victoria**.",
+              "tono": "principal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "el-gran-debate-liberales-vs-conservadores",
+      "titulo": "El Gran Debate: Liberales vs. Conservadores",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "México se partió en dos. No se ponían de acuerdo en nada. Aquí tienes la guía para distinguirlos:"
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "🟢 LIBERALES (Izquierda)",
+              "descripcion": "**Modelo:** República Federal (Copia de EE.UU.).\n**Iglesia:** Estado Laico (Separación total).\n**Clase:** Mestizos y clase media profesionista.\n**Logia Masónica:** Yorkina.\n**Héroes:** Benito Juárez, Vicente Guerrero, Melchor Ocampo.",
+              "tono": "exito"
+            },
+            {
+              "titulo": "🔵 CONSERVADORES (Derecha)",
+              "descripcion": "**Modelo:** República Centralista o Monarquía.\n**Iglesia:** Religión única con privilegios (Fueros).\n**Clase:** Terratenientes, Militares y Clero.\n**Logia Masónica:** Escocesa.\n**Líderes:** Lucas Alamán, Miramón, Santa Anna.",
+              "tono": "principal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "el-trauma-nacional-la-perdida-de-territori",
+      "titulo": "El Trauma Nacional: La Pérdida de Territorio (1836-1848)",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Bajo la sombra de Antonio López de Santa Anna (presidente 11 veces), México se desmoronó."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "1. Independencia de Texas (1836)",
+              "descripcion": "Texas quería esclavitud y federalismo. Santa Anna centralizó el poder y Texas se rebeló. Santa Anna pierde en **San Jacinto** y firma el **Tratado de Velasco** reconociendo la independencia texana.",
+              "tono": "alerta"
+            },
+            {
+              "titulo": "2. Guerra contra EE.UU. (1846-1848)",
+              "descripcion": "EE.UU. anexa Texas y busca expandirse. Invaden por el norte y por Veracruz.\n**Hecho clave:** Batalla de Chapultepec (Niños Héroes, Sept 1847). La bandera de EE.UU. ondeó en el Zócalo.\n**Fin: Tratado de Guadalupe Hidalgo (1848).** México pierde más de la mitad de su territorio (California, Arizona, Nuevo México, etc.) a cambio de 15 millones de pesos.",
+              "tono": "principal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "la-revolucion-de-ayutla-y-las-leyes-de-ref",
+      "titulo": "La Revolución de Ayutla y las Leyes de Reforma",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "El regreso de los Liberales. Hartos de Santa Anna, lo derrocan y cambian el país para siempre."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "Documento liberal que daba derechos individuales pero atacaba a la Iglesia. Causó la Guerra de Reforma.\nLas Leyes de Reforma (Juárez):",
+          "titulo": "📜 Constitución de 1857"
+        },
+        {
+          "tipo": "pasos",
+          "lista": [
+            {
+              "titulo": "Ley Juárez",
+              "detalle": "Quita fueros (privilegios) a militares y sacerdotes.",
+              "tono": "definicion"
+            },
+            {
+              "titulo": "Ley Lerdo",
+              "detalle": "Obliga a la Iglesia a vender sus tierras (desamortización).",
+              "tono": "definicion"
+            },
+            {
+              "titulo": "Ley Iglesias",
+              "detalle": "Prohíbe cobros parroquiales obligatorios.",
+              "tono": "definicion"
+            },
+            {
+              "titulo": "Registro Civil",
+              "detalle": "Nacimientos y matrimonios pasan al Estado, no a la Iglesia.",
+              "tono": "definicion"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "la-guerra-de-reforma-1858-1861",
+      "titulo": "La Guerra de Reforma (1858-1861)",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Guerra de los Tres Años. Mexicanos contra Mexicanos."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "titulo": "Dos Presidentes al mismo tiempo",
+          "texto": "**Benito Juárez** (Liberal, itinerante en Veracruz) vs. **Félix Zuloaga/Miramón** (Conservador, en CDMX).\n\nGanan los Liberales. Pero México queda en bancarrota total. Juárez decide suspender el pago de la deuda externa. Esto provoca la ira de España, Inglaterra y Francia."
+        }
+      ]
+    },
+    {
+      "id": "segunda-intervencion-francesa-y-segundo-im",
+      "titulo": "Segunda Intervención Francesa y Segundo Imperio (1862-1867)",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Los conservadores traen a un príncipe europeo para que nos gobierne."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "⚔️ Batalla de Puebla (5 de Mayo 1862)",
+              "descripcion": "El Gral. **Ignacio Zaragoza** derrota al \"mejor ejército del mundo\" (Francia). Retrasó la invasión un año, pero Francia eventualmente tomó la capital.",
+              "tono": "exito"
+            },
+            {
+              "titulo": "👑 Maximiliano de Habsburgo",
+              "descripcion": "Llega con su esposa Carlota (Tratados de Miramar).\n**La sorpresa:** Maximiliano resultó ser **Liberal**. Ratificó las leyes de Juárez, lo que enfureció a los Conservadores que lo trajeron.\n**El Fin:** Francia retira sus tropas (por guerra con Prusia). Maximiliano queda solo y es fusilado en el **Cerro de las Campanas** (Querétaro, 1867).",
+              "tono": "definicion"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "el-ascenso-de-porfirio-diaz-1867-1876",
+      "titulo": "El Ascenso de Porfirio Díaz (1867-1876)",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Tras derrotar a los franceses, Juárez se queda en el poder. Pero un joven general no estaba de acuerdo. Así nació la dictadura."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Punto clave",
+              "descripcion": "👴🏻\n**Juárez se reestrena (1867-1872):** Gobierna la \"República Restaurada\".\nPorfirio Díaz se levanta con el **PLAN DE LA NORIA** (\"No Reelección\"). Fracasa. Juárez muere en el poder.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Punto clave",
+              "descripcion": "",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Punto clave",
+              "descripcion": "👔\n**Sebastián Lerdo de Tejada (1872-1876):** Sube al poder tras la muerte de Juárez. Quiere reelegirse.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Punto clave",
+              "descripcion": "",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Punto clave",
+              "descripcion": "👮🏻‍♂️\n**Porfirio Díaz Gana (1876):** Se levanta con el **PLAN DE TUXTEPEC** (\"Sufragio Efectivo, No Reelección\"). Derroca a Lerdo y toma el poder. Irónicamente, se quedaría 30 años.",
+              "tono": "principal"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

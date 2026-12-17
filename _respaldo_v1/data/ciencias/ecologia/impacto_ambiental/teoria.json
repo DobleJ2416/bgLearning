@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "materia": "Ecología",
+    "bloque": "Desarrollo Sustentable",
+    "tema": "Impacto Ambiental y Soluciones"
+  },
+  "contenido": [
+    {
+      "titulo": "3.1.1 Recursos Naturales",
+      "texto": "Todo lo que la naturaleza nos da. Se clasifican según su regeneración.",
+      "formula": "<div class='example-card is-theory'><table style='width:100%; border-collapse:collapse; font-size:0.9em; text-align:center;'><tr style='border-bottom:2px solid #BDC3C7;'><th style='padding:8px; border-right:1px solid #eee;'>Tipo</th><th style='padding:8px; color:#27AE60; border-right:1px solid #eee;'>☀️ Renovables</th><th style='padding:8px; color:#E74C3C;'>🛢️ No Renovables</th></tr><tr style='border-bottom:1px solid #eee;'><td style='padding:8px; font-weight:bold; border-right:1px solid #eee;'>Definición</td><td style='padding:8px; border-right:1px solid #eee;'>Se regeneran rápido o son inagotables.</td><td style='padding:8px;'>Limitados. Tardan millones de años en formarse.</td></tr><tr style='border-bottom:1px solid #eee;'><td style='padding:8px; font-weight:bold; border-right:1px solid #eee;'>Ejemplos</td><td style='padding:8px; border-right:1px solid #eee;'>Sol, Viento, Agua, Biomasa.</td><td style='padding:8px;'>Petróleo, Carbón, Gas, Minerales.</td></tr></table></div>"
+    },
+    {
+      "titulo": "3.2.1 Contaminación Ambiental",
+      "texto": "Alteración negativa del medio ambiente por sustancias dañinas.",
+      "formula": "<div class='example-card is-theory'><div style='margin-bottom:10px;'><div style='text-align:right; font-weight:bold; color:#95A5A6; margin-bottom:4px;'>Atmosférica</div><div style='text-align:left; border-right:3px solid #95A5A6; padding-right:8px;'>Gases tóxicos ($CO_2$, Azufre) de fábricas y autos. Causa Lluvia Ácida.</div></div><div style='margin-bottom:10px;'><div style='text-align:right; font-weight:bold; color:#3498DB; margin-bottom:4px;'>Hídrica</div><div style='text-align:left; border-right:3px solid #3498DB; padding-right:8px;'>Desechos, plásticos y petróleo. Mata la vida acuática.</div></div><div><div style='text-align:right; font-weight:bold; color:#E67E22; margin-bottom:4px;'>Suelo</div><div style='text-align:left; border-right:3px solid #E67E22; padding-right:8px;'>Basura, pesticidas y metales pesados.</div></div></div>"
+    },
+    {
+      "titulo": "3.3.1 Cambio Climático Global",
+      "texto": "La consecuencia de romper el ciclo del carbono.",
+      "formula": "<div class='example-card is-theory'><div style='margin-bottom:12px;'><div style='text-align:right; font-weight:bold; color:#F39C12; margin-bottom:4px;'>Efecto Invernadero (Natural)</div><div style='text-align:left; border-right:3px solid #F39C12; padding-right:8px;'>Gases como el $CO_2$ retienen el calor. Es <b>BUENO</b>, mantiene la Tierra habitable.</div></div><div style='margin-bottom:12px;'><div style='text-align:right; font-weight:bold; color:#C0392B; margin-bottom:4px;'>Calentamiento Global (Problema)</div><div style='text-align:left; border-right:3px solid #C0392B; padding-right:8px;'>Exceso de $CO_2$ por quema de combustibles. Retiene <b>demasiado</b> calor y derrite los polos.</div></div></div> "
+    },
+    {
+      "titulo": "3.4.1 Desarrollo Sustentable",
+      "texto": "Satisfacer el presente sin sacrificar el futuro.",
+      "formula": "<div class='example-card is-theory'><div style='display:flex; justify-content:space-around;'><div style='text-align:center; color:#27AE60;'><b>Ecológico</b><br>Cuidar</div><div style='text-align:center; color:#E67E22;'><b>Económico</b><br>Producir</div><div style='text-align:center; color:#3498DB;'><b>Social</b><br>Repartir</div></div><div style='text-align:center; margin-top:10px;'>La intersección es la <b>Sustentabilidad</b>.</div></div>"
+    },
+    {
+      "titulo": "3.5.1 Pérdida de Biodiversidad (HIPPO)",
+      "texto": "La extinción es natural, pero el humano la ha acelerado 1,000 veces. Las causas se resumen en HIPPO.",
+      "formula": "<div class='example-card is-theory'><div style='font-weight:bold; text-align:center; margin-bottom:10px;'>Los 5 Jinetes del Apocalipsis Ecológico</div><div style='text-align:left;'><b>H</b> - Hábitat (Destrucción)<br><b>I</b> - Invasoras (Especies exóticas)<br><b>P</b> - Población (Sobrepoblación humana)<br><b>P</b> - Polución (Contaminación)<br><b>O</b> - Overharvesting (Sobreexplotación)</div></div>"
+    },
+    {
+      "titulo": "3.5.2 H - Destrucción del Hábitat",
+      "texto": "La causa #1 de extinción. Si no tienes casa, no puedes vivir.",
+      "formula": "<div class='example-card is-theory'><div style='margin-bottom:10px;'><div style='text-align:right; font-weight:bold; color:#8E44AD; margin-bottom:4px;'>Deforestación</div><div style='text-align:left; border-right:3px solid #8E44AD; padding-right:8px;'>Talar bosques para agricultura o ganadería. Se pierde el refugio y la comida de miles de especies.</div></div><div><div style='text-align:right; font-weight:bold; color:#E67E22; margin-bottom:4px;'>Fragmentación</div><div style='text-align:left; border-right:3px solid #E67E22; padding-right:8px;'>Construir carreteras que dividen un bosque. Los animales no pueden cruzar para reproducirse o migrar.</div></div></div>"
+    },
+    {
+      "titulo": "3.5.3 I - Especies Invasoras",
+      "texto": "Introducir animales donde no pertenecen. El 'crimen ecológico' silencioso.",
+      "formula": "<div class='example-card is-theory'><div style='text-align:center; margin-bottom:10px;'><b>¿Por qué es malo?</b></div><div style='text-align:justify;'>Al llegar a un nuevo lugar, la especie invasora <b>NO tiene depredadores naturales</b>. Se reproduce sin control y extermina a las especies nativas (competencia desleal).<br><br><i>Ejemplo: Ratas en islas Galápagos (comen huevos de tortuga) o el Pez León en el Caribe.</i></div></div>"
+    },
+    {
+      "titulo": "3.5.4 P - Contaminación y Población",
+      "texto": "Somos muchos y muy sucios.",
+      "formula": "<div class='example-card is-theory'><div style='margin-bottom:10px;'><div style='text-align:right; font-weight:bold; color:#95A5A6; margin-bottom:4px;'>Población Humana</div><div style='text-align:left; border-right:3px solid #95A5A6; padding-right:8px;'>El crecimiento exponencial demanda más espacio y recursos, desplazando a la naturaleza.</div></div><div><div style='text-align:right; font-weight:bold; color:#7F8C8D; margin-bottom:4px;'>Polución (Contaminación)</div><div style='text-align:left; border-right:3px solid #7F8C8D; padding-right:8px;'>El cambio climático altera los ciclos de reproducción. Los plásticos asfixian la vida marina.</div></div></div>"
+    },
+    {
+      "titulo": "3.5.5 O - Sobreexplotación (Overharvesting)",
+      "texto": "Consumir más rápido de lo que la naturaleza repone.",
+      "formula": "<div class='example-card is-theory'><div style='margin-bottom:10px;'><div style='text-align:right; font-weight:bold; color:#C0392B; margin-bottom:4px;'>Caza Furtiva</div><div style='text-align:left; border-right:3px solid #C0392B; padding-right:8px;'>Matar animales por 'trofeos' o medicina falsa (ej. cuerno de rinoceronte, marfil de elefante).</div></div><div><div style='text-align:right; font-weight:bold; color:#2980B9; margin-bottom:4px;'>Sobrepesca</div><div style='text-align:left; border-right:3px solid #2980B9; padding-right:8px;'>Pescar toneladas de peces antes de que puedan poner huevos. Vacía los océanos.</div></div></div>"
+    }
+  ]
+}

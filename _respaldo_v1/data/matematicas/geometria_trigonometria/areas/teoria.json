@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "uuid": "geo-volumenes-001",
+    "bloque": "Geometría",
+    "tema": "Áreas y Volúmenes 3D (Visual)",
+    "video_info": {
+      "url": "https://youtu.be/dummy",
+      "id_youtube": "dummy",
+      "duracion": "10 min"
+    },
+    "tags": ["prismas", "conos", "esferas", "3d"]
+  },
+  "contenido": [
+    {
+      "id": "vol-01",
+      "orden": 1,
+      "tipo_visual": "html_custom",
+      "titulo": "1. La Regla de los Prismas",
+      "texto": "Para cualquier figura que tenga 'tapa y fondo' idénticos (Cajas, Cilindros, Prismas), el volumen es muy simple: solo levanta el piso.",
+      "niveles": ["secundaria", "prepa"],
+      "contenido_html": "<div class='example-card is-theory' style='padding:0;'><div class='hero-math-box' style='margin:0; border:none; border-bottom:1px solid var(--border-color); border-radius:16px 16px 0 0;'><div class='hero-formula'>$$ V = \\mathbf{\\textcolor{#E67E22}{A_{base}}} \\times \\mathbf{\\textcolor{#4A90E2}{h}} $$</div><div style='font-size:0.9rem; opacity:0.7;'>Fórmula General (Figuras Rectas)</div></div><div style='padding:20px;'><div class='custom-grid-row'><div class='box-result' style='border-color:var(--primary); background:rgba(74, 144, 226, 0.05);'><div style='font-weight:900; color:var(--primary); margin-bottom:5px;'>Cilindro</div><div style='font-size:0.85rem; margin-bottom:5px;'>Base = Círculo</div><div style='font-family:monospace;'>$$ (\\pi r^2) \\cdot h $$</div></div><div class='box-result' style='border-color:var(--accent); background:rgba(230, 126, 34, 0.05);'><div style='font-weight:900; color:var(--accent); margin-bottom:5px;'>Caja Rectangular</div><div style='font-size:0.85rem; margin-bottom:5px;'>Base = Rectángulo</div><div style='font-family:monospace;'>$$ (b \\cdot a) \\cdot h $$</div></div></div></div></div>",
+      "puntos_clave": [
+        "Calculas el área del piso ($\\mathbf{\\textcolor{#E67E22}{A_{base}}}$) y la multiplicas por la altura ($\\mathbf{\\textcolor{#4A90E2}{h}}$).",
+        "Aplica para absolutamente cualquier figura que no termine en punta."
+      ]
+    },
+    {
+      "id": "vol-02",
+      "orden": 2,
+      "tipo_visual": "html_custom",
+      "titulo": "2. La Regla de las Puntas",
+      "texto": "Si la figura termina en punta (Conos, Pirámides), caben exactamente <b>3 veces menos</b> volumen que en su versión recta.",
+      "niveles": ["secundaria", "prepa"],
+      "contenido_html": "<div class='example-card is-engineering' style='padding:20px;'><div style='text-align:center; font-size:1.1rem; margin-bottom:15px;'>Misma base y altura = <span style='color:var(--wrong);'>\\( \\frac{1}{3} \\) del volumen</span>.</div><div class='hero-math-box' style='background:var(--surface); border:2px dashed var(--wrong); padding:15px; border-radius:10px;'><div class='hero-formula'>$$ V = \\frac{\\mathbf{\\textcolor{#E67E22}{A_{base}}} \\times \\mathbf{\\textcolor{#4A90E2}{h}}}{\\mathbf{\\textcolor{#E74C3C}{3}}} $$</div></div><div style='margin-top:15px; text-align:center; font-size:0.9rem; color:var(--text-light);'>Aplica para Pirámides de cualquier base y Conos.</div></div>",
+      "puntos_clave": [
+        "¡No olvides dividir entre $\\mathbf{\\textcolor{#E74C3C}{3}}$! Es el error más común en todos los exámenes."
+      ]
+    },
+    {
+      "id": "vol-03",
+      "orden": 3,
+      "tipo_visual": "html_custom",
+      "titulo": "3. La Esfera",
+      "texto": "La reina de las figuras. Al ser perfectamente redonda, no tiene base ni altura, solo necesitas el radio ($r$). Fíjate bien en los exponentes:",
+      "niveles": ["secundaria", "prepa"],
+      "contenido_html": "<div class='example-card is-definition' style='padding:20px;'><div class='custom-grid-row'><div class='box-result' style='border-color:var(--wrong); background:rgba(231, 76, 60, 0.05);'><div style='font-weight:900; color:var(--wrong); margin-bottom:5px;'>Volumen (Relleno)</div><div style='font-size:0.8rem; margin-bottom:10px;'>Espacio 3D (Adentro)</div><div style='font-family:monospace; font-size:1.1rem; color:var(--text);'>$$ V = \\frac{4}{3}\\pi \\mathbf{\\textcolor{#E74C3C}{r^3}} $$</div></div><div class='box-result' style='border-color:var(--success); background:rgba(46, 204, 113, 0.05);'><div style='font-weight:900; color:var(--success); margin-bottom:5px;'>Superficie (Cáscara)</div><div style='font-size:0.8rem; margin-bottom:10px;'>Área 2D (Afuera)</div><div style='font-family:monospace; font-size:1.1rem; color:var(--text);'>$$ A = 4\\pi \\mathbf{\\textcolor{#2ECC71}{r^2}} $$</div></div></div></div>",
+      "puntos_clave": [
+        "El Volumen va al <b>Cubo</b> ($r^3$) porque representa 3 dimensiones.",
+        "El Área va al <b>Cuadrado</b> ($r^2$) porque representa solo una superficie de 2 dimensiones."
+      ]
+    }
+  ]
+}

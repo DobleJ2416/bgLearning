@@ -1,0 +1,111 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "arte-plasticas-pintura",
+    "materia": "Artes",
+    "bloque": "Artes Plásticas (Espacio)",
+    "tema": "Técnicas de Pintura",
+    "niveles": [
+      "secundaria",
+      "prepa"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": []
+  },
+  "secciones": [
+    {
+      "id": "el-fresco-pintura-en-el-muro",
+      "titulo": "El Fresco: Pintura en el Muro",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Es la técnica más antigua y difícil. Se usa para murales grandes."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "truco",
+          "titulo": "🧱 Sobre Cal Húmeda",
+          "texto": "El artista aplica el color sobre una capa de yeso o cal todavía **húmeda** (fresca). Al secarse, la cal absorbe el color y se vuelve piedra.\nDesafío: No se puede borrar. Si te equivocas, tienes que picar la pared y volver a empezar.\nEjemplos: La Capilla Sixtina (Miguel Ángel) y los Murales de Diego Rivera."
+        }
+      ]
+    },
+    {
+      "id": "el-oleo-el-rey-del-realismo",
+      "titulo": "El Óleo: El Rey del Realismo",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Inventado en el Renacimiento. Mezcla el pigmento con **Aceite** (linaza o nuez)."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "⏳ Secado Lento",
+              "descripcion": "Tarda días o semanas en secar. Esto permite mezclar colores en el lienzo suavemente (degradados perfectos) y corregir errores.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "🌟 Brillo y Textura",
+              "descripcion": "Los colores quedan brillantes y vivos. Es la técnica de la Mona Lisa y Van Gogh.",
+              "tono": "exito"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "acuarela-y-acrilico-agua-y-plastico",
+      "titulo": "Acuarela y Acrílico: Agua y Plástico",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Técnicas más modernas o rápidas."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "💧 Acuarela (Agua)",
+              "descripcion": "Transparente y delicada. No existe el color blanco (se deja el papel sin pintar). Si te equivocas, no se puede tapar.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "🧪 Acrílico (Plástico)",
+              "descripcion": "Pigmento mezclado con polímero sintético. Seca rapidísimo y es resistente al agua una vez seco. Es el favorito de los principiantes y el Pop Art.",
+              "tono": "definicion"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

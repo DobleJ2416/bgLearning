@@ -1,0 +1,182 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "mate-algebra-fracciones",
+    "materia": "Matemáticas",
+    "bloque": "Álgebra",
+    "tema": "Fracciones Algebraicas",
+    "niveles": [
+      "secundaria",
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": {
+      "youtubeId": "51-w0dJt2eQ",
+      "duracionMin": 11,
+      "titulo": "Fracciones Algebraicas"
+    },
+    "tags": [
+      "simplificacion",
+      "mcm",
+      "racionales"
+    ]
+  },
+  "secciones": [
+    {
+      "id": "regla-de-oro-vida-o-muerte",
+      "titulo": "Regla de Oro (Vida o Muerte 💀)",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Solo puedes tachar (cancelar) factores que se estén MULTIPLICANDO. Si hay una suma (+) o resta (-) fuera de paréntesis, ¡prohibido tocar!"
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "✅ SÍ SE VALE",
+              "descripcion": "Paréntesis idénticos multiplicando.",
+              "tono": "exito",
+              "ejemplo": "$\\frac{\\mathbf{(x+1)}(x-1)}{\\mathbf{(x+1)}} = x - 1$"
+            },
+            {
+              "titulo": "🚫 NO SE VALE",
+              "descripcion": "Sumas sueltas (El + es candado).",
+              "tono": "alerta",
+              "ejemplo": "$\\frac{x^2 + 5}{x} \\neq x + 5$"
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "Piensa en los paréntesis como cajas cerradas.",
+        "Solo cancelas si la caja de arriba es IDÉNTICA a la de abajo."
+      ]
+    },
+    {
+      "id": "simplificacion-paso-a-paso",
+      "titulo": "Simplificación (Paso a Paso)",
+      "niveles": [
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "No puedes simplificar directo. La regla es: Primero FACTORIZA todo lo que puedas, luego elimina los gemelos."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "Simplificar $\\frac{x^2 - 9}{x + 3}$\n1. Factorizar Arriba:$x^2-9 \\to (x+3)(x-3)$\n2. Reescribir:$\\frac{\\mathbf{(x+3)}(x-3)}{\\mathbf{x+3}}$\n3. Cancelar:Resultado: $x - 3$\n\nAdiós al término azul repetido."
+        }
+      ],
+      "puntosClave": [
+        "Identificamos una Diferencia de Cuadrados arriba ($x^2-9$).",
+        "El término $(x+3)$ se va completo, como un bloque."
+      ]
+    },
+    {
+      "id": "multiplicacion-y-division",
+      "titulo": "Multiplicación y División",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Siguen la misma lógica que las fracciones numéricas. En división, aplicamos el truco de 'voltear'."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Operación",
+            "Método",
+            "Fórmula"
+          ],
+          "filas": [
+            [
+              "**Multiplicación**",
+              {
+                "texto": "Directo (→)",
+                "etiquetaTono": "info"
+              },
+              "$\\frac{A \\cdot C}{B \\cdot D}$"
+            ],
+            [
+              "**División**",
+              {
+                "texto": "Cruzado (⤨)",
+                "etiquetaTono": "info"
+              },
+              "$\\frac{A \\cdot D}{B \\cdot C}$"
+            ]
+          ],
+          "notaPie": "**Tip Pro:** En división, voltea la segunda fracción y multiplica normal."
+        }
+      ],
+      "puntosClave": [
+        "Factoriza ANTES de multiplicar. Si multiplicas todo primero, te quedarán polinomios gigantes imposibles de simplificar."
+      ]
+    },
+    {
+      "id": "suma-y-resta-el-jefe-final",
+      "titulo": "Suma y Resta (El Jefe Final)",
+      "niveles": [
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Aquí NO es directo. Necesitas un denominador común. Es como sumar manzanas con peras: necesitas convertirlas a frutas primero."
+        },
+        {
+          "tipo": "formula",
+          "latex": "\\frac{3}{x} + \\frac{2}{y} \\neq \\frac{5}{x+y}",
+          "tono": "principal",
+          "etiqueta": "(¡ERROR!)"
+        },
+        {
+          "tipo": "formula",
+          "latex": "\\frac{3y + 2x}{xy}",
+          "tono": "principal",
+          "etiqueta": "Método Carita Feliz"
+        },
+        {
+          "tipo": "formula",
+          "latex": "xy",
+          "tono": "principal",
+          "etiqueta": "1",
+          "nota": "Multiplica denominadores: 2 Multiplica cruzado: y"
+        }
+      ],
+      "puntosClave": [
+        "Si los denominadores son polinomios (ej: $x+1$ y $x-1$), el MCM es su multiplicación: $(x+1)(x-1)$."
+      ]
+    }
+  ]
+}

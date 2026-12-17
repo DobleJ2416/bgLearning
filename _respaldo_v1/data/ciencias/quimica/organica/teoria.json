@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "materia": "Química",
+    "bloque": "Química Orgánica",
+    "tema": "El Carbono y Grupos Funcionales"
+  },
+  "contenido": [
+    {
+      "titulo": "1.1.1 El Carbono y la Hibridación",
+      "texto": "El Carbono tiene 4 electrones de valencia y los mezcla para formar 4 brazos iguales (Tetravalencia).",
+      "formula": "<div class='example-card is-theory'>Dependiendo de con quién se una, cambia su geometría:<br>$\\bullet$ <b style='color:#3498DB;'>sp³ (Enlace Simple):</b> Tetraédrico ($109.5^\\circ$). Típico de Alcanos.<br>$\\bullet$ <b style='color:#2ECC71;'>sp² (Enlace Doble):</b> Plano Trigonal ($120^\\circ$). Típico de Alquenos.<br>$\\bullet$ <b style='color:#E74C3C;'>sp (Enlace Triple):</b> Lineal ($180^\\circ$). Típico de Alquinos.</div>"
+    },
+    {
+      "titulo": "1.2.1 Hidrocarburos (Cadenas C-H)",
+      "texto": "Son el esqueleto. Solo tienen Carbono e Hidrógeno.",
+      "formula": "<div class='example-card is-theory'>$\\bullet$ <b>Alcanos (-ano):</b> Saturados. Solo enlaces simples ($C-C$). Fórmula $C_nH_{2n+2}$. (Ej: Metano, Propano).<br>$\\bullet$ <b>Alquenos (-eno):</b> Insaturados. Tienen dobles enlaces ($C=C$). (Ej: Etileno).<br>$\\bullet$ <b>Alquinos (-ino):</b> Insaturados. Tienen triples enlaces ($C\\equiv C$). (Ej: Acetileno).<br>$\\bullet$ <b>Aromáticos:</b> Anillos estables con dobles enlaces alternados (Ej: Benceno).</div>"
+    },
+    {
+      "titulo": "2.1.1 Grupos Funcionales Oxigenados",
+      "texto": "¿Qué pasa si metemos Oxígeno en la cadena? Cambia todo.",
+      "formula": "<div class='example-card is-theory'><table style='width:100%; font-size:0.9em;'><tr><th>Grupo</th><th>Estructura</th><th>Terminación</th></tr><tr><td><b>Alcohol</b></td><td>$R-OH$</td><td>-ol (Etanol)</td></tr><tr><td><b>Aldehído</b></td><td>$R-CHO$ (Borde)</td><td>-al (Metanal)</td></tr><tr><td><b>Cetona</b></td><td>$R-CO-R$ (Centro)</td><td>-ona (Acetona)</td></tr><tr><td><b>Ácido</b></td><td>$R-COOH$</td><td>Ácido ...oico</td></tr><tr><td><b>Éter</b></td><td>$R-O-R$</td><td>...il éter</td></tr><tr><td><b>Éster</b></td><td>$R-COO-R$</td><td>...ato de ...ilo</td></tr></table></div>"
+    },
+    {
+      "titulo": "2.1.2 Grupos Nitrogenados",
+      "texto": "Cuando entra el Nitrógeno (N). Son básicos y huelen fuerte.",
+      "formula": "<div class='example-card is-theory'>$\\bullet$ <b style='color:#3498DB;'>Amina ($R-NH_2$):</b> Derivados del amoniaco. (Pescado podrido).<br>$\\bullet$ <b style='color:#E74C3C;'>Amida ($R-CONH_2$):</b> Unión de ácido + amina. Es el enlace de las proteínas (peptídico).</div>"
+    },
+    {
+      "titulo": "3.1.1 Isomería",
+      "texto": "Dos compuestos con la MISMA fórmula ($C_2H_6O$) pero estructura diferente.",
+      "formula": "<div class='example-card is-theory'><b>Ejemplo Clásico:</b><br>Fórmula $C_2H_6O$ puede ser:<br>1. <b>Etanol ($CH_3-CH_2-OH$):</b> Líquido, te emborracha.<br>2. <b>Dimetil Éter ($CH_3-O-CH_3$):</b> Gas, te anestesia.<br>¡La estructura define la función!</div>"
+    }
+  ]
+}

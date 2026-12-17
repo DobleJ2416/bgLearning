@@ -1,0 +1,72 @@
+[
+  {
+    "id": "comp-tipos-01",
+    "nivel": "básico",
+    "tema": "Texto Periodístico (Noticia)",
+    "pregunta": "¿Cuál es el objetivo principal de una <b>Noticia</b>?",
+    "opciones": [
+      "Convencer al lector de una idea política.",
+      "Informar de manera objetiva y oportuna un hecho reciente.",
+      "Entretener con una historia de ficción.",
+      "Explicar un descubrimiento científico complejo."
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><b>Objetividad y Actualidad:</b><br>La noticia pertenece al género periodístico informativo.<br>Su función no es opinar ni educar, sino <b>informar</b> lo que pasó, cuándo y dónde, sin que el autor meta su opinión personal.</div>"
+  },
+  {
+    "id": "comp-tipos-02",
+    "nivel": "básico",
+    "tema": "Texto Científico",
+    "pregunta": "Identifica la característica que <b>NO</b> pertenece a un texto científico:",
+    "opciones": [
+      "Uso de lenguaje técnico y preciso.",
+      "Objetividad y verificabilidad de datos.",
+      "Uso de metáforas y lenguaje poético emotivo.",
+      "Referencia a investigaciones o fuentes."
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-theory'><b>Claridad vs. Belleza:</b><br>El texto científico busca la <b>precisión</b> (univocidad).<br>El lenguaje poético o emotivo (subjetivo) es propio de los textos literarios, ya que puede confundir el significado exacto de los datos científicos.</div>"
+  },
+  {
+    "id": "comp-tipos-03",
+    "nivel": "intermedio",
+    "tema": "Diferencia: Noticia vs. Artículo de Opinión",
+    "pregunta": "Lee los siguientes fragmentos y distingue cuál es un <b>Artículo de Opinión</b>:",
+    "opciones": [
+      "\"El sismo de ayer tuvo una magnitud de 7.5 grados...\"",
+      "\"El presidente inauguró el nuevo puente a las 10:00 AM...\"",
+      "\"Es vergonzoso que las autoridades no hayan actuado a tiempo...\"",
+      "\"El partido terminó con un marcador de 2-0 a favor...\""
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-practice'><b>Busca el Juicio de Valor:</b><br>$\\bullet$ Las opciones A, B y D solo narran hechos (Noticia).<br>$\\bullet$ La opción C usa adjetivos valorativos (\"vergonzoso\") y expresa una postura personal. Eso lo convierte en un <b>Artículo de Opinión</b>.</div>"
+  },
+  {
+    "id": "comp-tipos-04",
+    "nivel": "intermedio",
+    "tema": "Texto de Divulgación Científica",
+    "pregunta": "¿A quién va dirigido principalmente un texto de <b>Divulgación Científica</b>?",
+    "opciones": [
+      "A expertos y especialistas del mismo campo.",
+      "Al público general no especializado.",
+      "A estudiantes de doctorado exclusivamente.",
+      "A los directores de laboratorios."
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><b>Traducir la Ciencia:</b><br>Existen textos \"Especializados\" (para científicos) y de \"Divulgación\".<br>La <b>Divulgación</b> busca explicar temas complejos con lenguaje sencillo para que <b>cualquier persona</b> (público general) pueda entenderlos.</div>"
+  },
+  {
+    "id": "comp-tipos-05",
+    "nivel": "avanzado",
+    "tema": "La Crónica (Híbrido)",
+    "pregunta": "¿Qué diferencia a una <b>Crónica</b> de una simple Noticia?",
+    "opciones": [
+      "La Crónica es totalmente ficticia.",
+      "La Crónica narra los hechos cronológicamente e incluye interpretaciones del autor.",
+      "La Crónica es más corta que la noticia.",
+      "La Crónica no se publica en periódicos."
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-practice'><b>El Factor Tiempo + Autor:</b><br>La Noticia es una \"foto\" instantánea del hecho.<br>La <b>Crónica</b> es una \"película\": relata el hecho paso a paso (cronológicamente) y permite que el periodista añada descripciones ambientales y sensaciones personales.</div>"
+  }
+]

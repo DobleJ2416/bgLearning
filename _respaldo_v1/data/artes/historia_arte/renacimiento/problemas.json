@@ -1,0 +1,58 @@
+[
+  {
+    "id": "art-ren-01",
+    "nivel": "básico",
+    "tema": "Innovación Renacentista",
+    "pregunta": "¿Qué técnica artística perfeccionada durante el Renacimiento permite crear la ilusión de profundidad y tercera dimensión en una superficie plana utilizando un punto de fuga?",
+    "opciones": [
+      "El Tenebrismo",
+      "La Perspectiva Lineal",
+      "El Impresionismo",
+      "El Collage"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #F1C40F; padding-left:10px; background:rgba(241, 196, 15, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#D35400; font-weight:bold; margin-bottom:5px;'>📐 Pista: Matemáticas en el arte</div><div style='font-size:0.9em;'>La <b>Perspectiva Lineal</b> fue la gran revolución del Renacimiento. Brunelleschi y otros artistas usaron geometría para que los objetos se vieran más pequeños a medida que se 'alejan', imitando la visión humana.</div></div></div>"
+  },
+  {
+    "id": "art-ren-02",
+    "nivel": "intermedio",
+    "tema": "Estilo Barroco",
+    "pregunta": "¿Cuál es una característica distintiva del arte <b>Barroco</b>, visible en obras de Caravaggio o Rembrandt?",
+    "opciones": [
+      "La serenidad y el equilibrio total.",
+      "El uso exclusivo de figuras geométricas.",
+      "El uso dramático del claroscuro (fuerte contraste entre luz y sombra) y el movimiento exagerado.",
+      "La ausencia total de color."
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #8E44AD; padding-left:10px; background:rgba(142, 68, 173, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#8E44AD; font-weight:bold; margin-bottom:5px;'>🎭 Pista: Drama Teatral</div><div style='font-size:0.9em;'>El Barroco quería emocionar e impactar. El <b>Claroscuro</b> (o Tenebrismo) ponía el foco de luz en los protagonistas y dejaba el fondo en oscuridad total para crear misterio y drama.</div></div></div>"
+  },
+  {
+    "id": "art-ren-03",
+    "nivel": "intermedio",
+    "tema": "Artistas del Renacimiento",
+    "pregunta": "¿Quién es el autor de los frescos de la Capilla Sixtina y de la escultura del David, considerado uno de los máximos genios del Renacimiento?",
+    "opciones": [
+      "Leonardo da Vinci",
+      "Miguel Ángel Buonarroti",
+      "Rafael Sanzio",
+      "Donatello"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #3498DB; padding-left:10px; background:rgba(52, 152, 219, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#2980B9; font-weight:bold; margin-bottom:5px;'>💪 Pista: El Escultor de Dios</div><div style='font-size:0.9em;'><b>Miguel Ángel</b> se consideraba ante todo escultor (por eso sus pinturas tienen cuerpos muy musculosos y voluminosos). Pintó el techo de la Capilla Sixtina él solo durante 4 años.</div></div></div>"
+  },
+  {
+    "id": "art-ren-04",
+    "nivel": "avanzado",
+    "tema": "Neoclásico",
+    "pregunta": "¿Por qué el estilo Neoclásico rechazó al Barroco y volvió a las formas simples de Grecia y Roma a finales del siglo XVIII?",
+    "opciones": [
+      "Porque se les acabó la pintura negra.",
+      "Porque buscaban representar la Razón, el orden y el patriotismo de la Ilustración frente a los excesos decorativos del pasado.",
+      "Porque querían hacer arte más religioso.",
+      "Porque no sabían dibujar movimiento."
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-practice'><div style='border-left:4px solid #7F8C8D; padding-left:10px; background:rgba(127, 140, 141, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#2C3E50; font-weight:bold; margin-bottom:5px;'>🏛️ Pista: Orden y Progreso</div><div style='font-size:0.9em;'>El <b>Neoclásico</b> es el arte de la Razón. Coincidió con la Revolución Francesa. Consideraban que el Barroco era exagerado y frívolo, así que volvieron a la sobriedad y la moral cívica de los antiguos romanos.</div></div></div>"
+  }
+]

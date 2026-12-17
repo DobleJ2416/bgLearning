@@ -1,0 +1,58 @@
+[
+  {
+    "id": "fil-eti-01",
+    "nivel": "básico",
+    "tema": "Aristóteles",
+    "pregunta": "Según la ética de Aristóteles (Eudemonismo), ¿cuál es el fin último de todas las acciones humanas?",
+    "opciones": [
+      "El placer físico",
+      "El cumplimiento del deber",
+      "La Felicidad",
+      "La riqueza material"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #F1C40F; padding-left:10px; background:rgba(241, 196, 15, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#D35400; font-weight:bold; margin-bottom:5px;'>🏆 Pista: Eudaimonia</div><div style='font-size:0.9em;'>Aristóteles decía que buscamos salud o dinero como medios para algo más, pero buscamos la <b>Felicidad</b> por sí misma. Se logra a través de la virtud y la razón.</div></div></div>"
+  },
+  {
+    "id": "fil-eti-02",
+    "nivel": "intermedio",
+    "tema": "Kant",
+    "pregunta": "¿Qué filósofo propuso el 'Imperativo Categórico', estableciendo que debemos actuar por deber y no por conveniencia, siguiendo reglas que puedan ser universales?",
+    "opciones": [
+      "Epicuro",
+      "Immanuel Kant",
+      "Karl Marx",
+      "John Stuart Mill"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #3498DB; padding-left:10px; background:rgba(52, 152, 219, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#2980B9; font-weight:bold; margin-bottom:5px;'>🧠 Pista: Ética del Deber</div><div style='font-size:0.9em;'><b>Kant</b> es el padre de la ética formal. Para él, una acción no es buena por sus resultados (como ganar dinero o sentirte bien), sino por la <b>buena voluntad</b> de cumplir con el deber moral.</div></div></div>"
+  },
+  {
+    "id": "fil-eti-03",
+    "nivel": "intermedio",
+    "tema": "Utilitarismo",
+    "pregunta": "Ante un dilema moral donde debes elegir entre salvar a una persona o salvar a cinco, ¿qué haría un utilitarista?",
+    "opciones": [
+      "No haría nada porque matar está mal.",
+      "Salvaría a las cinco personas porque representa el mayor bien para el mayor número.",
+      "Tiraría una moneda al aire.",
+      "Salvaría a la persona que conoce."
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #27AE60; padding-left:10px; background:rgba(46, 204, 113, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#27AE60; font-weight:bold; margin-bottom:5px;'>📊 Pista: Matemáticas Morales</div><div style='font-size:0.9em;'>El <b>Utilitarismo</b> busca maximizar la utilidad (felicidad). 5 vidas salvadas pesan más que 1. Se enfoca en las consecuencias del acto.</div></div></div>"
+  },
+  {
+    "id": "fil-eti-04",
+    "nivel": "avanzado",
+    "tema": "Hedonismo",
+    "pregunta": "¿Qué escuela filosófica fundada por Epicuro sostiene que el bien supremo es el placer (entendido como ausencia de dolor) y la tranquilidad del alma (ataraxia)?",
+    "opciones": [
+      "Estoicismo",
+      "Cinismo",
+      "Hedonismo",
+      "Existencialismo"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-practice'><div style='border-left:4px solid #E74C3C; padding-left:10px; background:rgba(231, 76, 60, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#C0392B; font-weight:bold; margin-bottom:5px;'>🍷 Pista: Placer inteligente</div><div style='font-size:0.9em;'>El <b>Hedonismo</b> busca el placer, pero Epicuro advertía que los excesos traen dolor después (la resaca). Por eso recomendaba placeres moderados y la paz mental.</div></div></div>"
+  }
+]

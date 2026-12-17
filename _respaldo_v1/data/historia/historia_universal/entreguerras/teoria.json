@@ -1,0 +1,24 @@
+{
+  "meta": {
+    "materia": "Historia Universal",
+    "bloque": "Periodo Entreguerras",
+    "tema": "Crisis del 29 y Totalitarismos"
+  },
+  "contenido": [
+    {
+      "titulo": "1. La Revolución Rusa y la URSS (1917-1922)",
+      "texto": "Mientras el mundo peleaba la 1ª Guerra Mundial, Rusia se rompió por dentro. Fue la primera revolución socialista de la historia.",
+      "formula": "<div class='example-card is-theory'><div style='border-left:4px solid #C0392B; padding-left:10px;'><div style='font-weight:bold; color:#C0392B;'>☭ De Zares a Camaradas</div><div style='font-size:0.9em;'>El pueblo moría de hambre y frío. <b>Vladimir Lenin</b> y los <b>Bolcheviques</b> derrocaron al Zar Nicolás II.<br><b>Resultado:</b> Nace la <b>URSS</b> (Unión de Repúblicas Socialistas Soviéticas).<br><b>Modelo:</b> Socialismo (No hay propiedad privada, todo es del Estado). Esto aterrorizó a los países capitalistas.</div></div></div>"
+    },
+    {
+      "titulo": "2. Los \"Felices Años 20\" y el Crack del 29",
+      "texto": "Estados Unidos salió rico de la guerra. Todo era fiesta, jazz y gastos... hasta que la burbuja explotó.",
+      "formula": "<div class='example-card is-theory'><div style='display:flex; flex-direction:column; gap:10px;'><div style='background:rgba(52, 152, 219, 0.1); border:1px solid #3498DB; padding:10px; border-radius:6px;'><div style='font-weight:bold; color:#2980B9; text-align:center;'>📉 Jueves Negro (Octubre 1929)</div><div style='font-size:0.9em; margin-top:5px;'>La Bolsa de Valores de Nueva York (Wall Street) se desplomó. Millones perdieron sus ahorros en horas.</div></div><div style='background:rgba(0,0,0,0.05); padding:8px; border-radius:4px;'><div style='font-weight:bold; color:#2C3E50;'>La Gran Depresión</div><div style='font-size:0.85em;'>Desempleo mundial. La gente no tenía para comer. Esta crisis hizo que la gente dejara de creer en la democracia y buscara líderes \"fuertes\" (dictadores) que prometieran salvarlos.</div></div><div style='background:rgba(46, 204, 113, 0.1); border-left:4px solid #27AE60; padding:8px;'><div style='font-weight:bold; color:#27AE60;'>La Solución: New Deal</div><div style='font-size:0.85em;'>El presidente <b>F.D. Roosevelt</b> creó empleos públicos (construir presas, carreteras) para reactivar la economía.</div></div></div></div>"
+    },
+    {
+      "titulo": "3. El Ascenso de los Totalitarismos",
+      "texto": "Ante el miedo al comunismo y la pobreza de la crisis, surgieron regímenes de ultra-derecha.",
+      "formula": "<div class='example-card is-theory'><div style='display:grid; grid-template-columns: 1fr 1fr; gap:10px;'><div style='background:rgba(44, 62, 80, 0.1); border-top:4px solid #2C3E50; padding:8px;'><div style='color:#2C3E50; font-weight:bold;'>🇮🇹 Fascismo (Italia)</div><div style='font-size:0.9em;'><b>Benito Mussolini</b> (\"Il Duce\").<br>Nacionalismo extremo, violencia militar y control total del Estado.</div></div><div style='background:rgba(192, 57, 43, 0.1); border-top:4px solid #C0392B; padding:8px;'><div style='color:#C0392B; font-weight:bold;'>🇩🇪 Nazismo (Alemania)</div><div style='font-size:0.9em;'><b>Adolf Hitler</b> (\"Führer\").<br>Culpó a los judíos de la crisis. Prometió recuperar el orgullo alemán perdido en el Tratado de Versalles.</div></div><div style='grid-column: span 2; background:rgba(241, 196, 15, 0.1); border:1px solid #F1C40F; padding:8px; border-radius:4px; font-size:0.9em;'><b>Guerra Civil Española (1936-1939):</b> El general <b>Francisco Franco</b> impone una dictadura. Fue el \"entrenamiento\" para la 2ª Guerra Mundial.</div></div></div>"
+    }
+  ]
+}

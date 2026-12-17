@@ -1,0 +1,86 @@
+[
+  {
+    "id": "prob-184-01",
+    "nivel": "básico",
+    "tema": "Variable Aleatoria",
+    "pregunta": "Si $X$ es 'el número de caras al lanzar 3 monedas', $X$ se clasifica como variable...",
+    "opciones": [
+      "Discreta",
+      "Continua",
+      "Nominal",
+      "Imposible"
+    ],
+    "correcta": 0,
+    "explicacion": "<b>Criterio de 'Saltos':</b><br>Solo puedes obtener valores enteros $\\{0, 1, 2, 3\\}$.<br>No puedes obtener $1.5$ caras. Al ser contable y finito, es <b>Discreta</b>."
+  },
+  {
+    "id": "prob-184-02",
+    "nivel": "básico",
+    "tema": "Distribución Normal",
+    "pregunta": "¿Qué característica define la forma de la Distribución Normal Estándar?",
+    "opciones": [
+      "Campana de Gauss (Simétrica)",
+      "Línea recta descendente",
+      "Parábola invertida",
+      "Crecimiento Exponencial"
+    ],
+    "correcta": 0,
+    "explicacion": "<b>Visualmente:</b><br>Tiene forma de campana perfecta.<br>Es simétrica respecto a su media ($\\mu$), lo que significa que el lado izquierdo es un espejo exacto del derecho."
+  },
+  {
+    "id": "prob-184-04",
+    "nivel": "avanzado",
+    "tema": "Distribución Binomial",
+    "pregunta": "¿Cuáles son las condiciones obligatorias para usar la Binomial?",
+    "opciones": [
+      "Experimentos repetidos con solo 2 resultados (Éxito/Fracaso) independientes",
+      "Cuando los datos son continuos (tiempo, peso)",
+      "Para promedios de poblaciones grandes",
+      "Cuando no conocemos el número total de intentos"
+    ],
+    "correcta": 0,
+    "explicacion": "<b>Clave Binaria (Bi = 2):</b><br>1. $n$ intentos fijos.<br>2. Solo dos opciones: Éxito ($p$) o Fracaso ($q$).<br>Ej: Tirar a canasta (Entra / No entra)."
+  },
+  {
+    "id": "prob-184-07",
+    "nivel": "avanzado",
+    "tema": "Regla Empírica 68-95-99",
+    "pregunta": "En una distribución normal, ¿qué porcentaje de datos cae dentro de $\\mu \\pm 1\\sigma$?",
+    "opciones": [
+      "Aprox. 68%",
+      "Exactamente 50%",
+      "Aprox. 95%",
+      "Casi el 100% (99.7%)"
+    ],
+    "correcta": 0,
+    "explicacion": "<b>La Regla de Oro:</b><br>$\\bullet$ $\\pm 1\\sigma$: <b>68%</b> (Mayoría central)<br>$\\bullet$ $\\pm 2\\sigma$: <b>95%</b> (Casi todos)<br>$\\bullet$ $\\pm 3\\sigma$: <b>99.7%</b> (Excepciones raras)"
+  },
+  {
+    "id": "prob-184-10",
+    "nivel": "avanzado",
+    "tema": "Valor Z (Estandarización)",
+    "pregunta": "¿Cuál es el objetivo principal de la fórmula $Z = \\frac{x - \\mu}{\\sigma}$?",
+    "opciones": [
+      "Convertir cualquier curva normal en la Estándar (Media 0, Desviación 1)",
+      "Calcular el promedio de los datos",
+      "Eliminar el error de medición",
+      "Graficar los datos en Excel"
+    ],
+    "correcta": 0,
+    "explicacion": "<b>Traducir al 'Idioma Universal':</b><br>Nos permite usar una única tabla de probabilidades para todos los problemas del mundo, transformándolos a una escala donde el centro es $0$."
+  },
+  {
+    "id": "prob-185-04",
+    "nivel": "avanzado",
+    "tema": "Distribución de Poisson",
+    "pregunta": "¿Cuál es el uso específico de la distribución de Poisson?",
+    "opciones": [
+      "Modelar eventos raros en un intervalo de tiempo/espacio fijo",
+      "Calcular probabilidad de ganar un volado",
+      "Medir estaturas y pesos",
+      "Encuestas de satisfacción"
+    ],
+    "correcta": 0,
+    "explicacion": "<b>Clave: El Intervalo</b><br>Se usa para contar ocurrencias dentro de un límite continuo.<br>Ej: Llamadas <b>por hora</b>, baches <b>por kilómetro</b>."
+  }
+]

@@ -1,0 +1,86 @@
+[
+  {
+    "id": "calc-163-17",
+    "nivel": "intermedio",
+    "tema": "Círculo (Básico)",
+    "pregunta": "En la ecuación del círculo $x^2 + y^2 = 10$, halla $y'$.",
+    "opciones": [
+      "$-\\frac{x}{y}$",
+      "$\\frac{x}{y}$",
+      "$-\\frac{y}{x}$",
+      "$2x$"
+    ],
+    "correcta": 0,
+    "explicacion": "Paso a paso:<br>1. Deriva ($x$ normal, $y$ con marca):<br>$$ 2x + 2\\mathbf{\\textcolor{#E67E22}{y}}\\mathbf{\\textcolor{#E74C3C}{y'}} = 0 $$<br>2. Despeja $\\mathbf{\\textcolor{#E74C3C}{y'}}$:<br>$$ 2\\mathbf{\\textcolor{#E67E22}{y}}\\mathbf{\\textcolor{#E74C3C}{y'}} = -2x \\quad \\to \\quad \\mathbf{\\textcolor{#E74C3C}{y'}} = \\frac{-2x}{2\\mathbf{\\textcolor{#E67E22}{y}}} = \\mathbf{\\textcolor{#2ECC71}{-\\frac{x}{y}}} $$"
+  },
+  {
+    "id": "imp-01",
+    "nivel": "básico",
+    "tema": "Regla Fundamental",
+    "pregunta": "Al derivar implícitamente el término $y^4$ con respecto a $x$, obtenemos:",
+    "opciones": [
+      "$4y^3 \\cdot y'$",
+      "$4y^3$",
+      "$4x^3$",
+      "$y'$"
+    ],
+    "correcta": 0,
+    "explicacion": "Aplica la Regla de la Cadena:<br>1. Baja el exponente y resta uno: $4\\mathbf{\\textcolor{#E67E22}{y}}^3$<br>2. <b>¡Marca el territorio!</b> Multiplica por la derivada interna: $\\mathbf{\\textcolor{#E74C3C}{y'}}$<br>Resultado: $\\mathbf{\\textcolor{#2ECC71}{4y^3 y'}}$"
+  },
+  {
+    "id": "imp-02",
+    "nivel": "avanzado",
+    "tema": "Producto xy (Trampa)",
+    "pregunta": "Encuentra la derivada de la ecuación $xy = 1$.",
+    "opciones": [
+      "$y' = -\\frac{y}{x}$",
+      "$y' = \\frac{1}{x}$",
+      "$y' = \\frac{y}{x}$",
+      "$y' = -\\frac{x}{y}$"
+    ],
+    "correcta": 0,
+    "explicacion": "¡Cuidado! Es un <b>Producto</b> ($u \\cdot v$).<br>Derivada del 1º ($1$) por el 2º ($y$) <b>MÁS</b> el 1º ($x$) por derivada del 2º ($y'$):<br>$$ 1\\cdot \\mathbf{\\textcolor{#E67E22}{y}} + x \\cdot \\mathbf{\\textcolor{#E74C3C}{y'}} = 0 $$<br>Despejando: $x\\mathbf{\\textcolor{#E74C3C}{y'}} = -\\mathbf{\\textcolor{#E67E22}{y}} \\to \\mathbf{\\textcolor{#2ECC71}{y' = -\\frac{y}{x}}}$"
+  },
+  {
+    "id": "imp-03",
+    "nivel": "avanzado",
+    "tema": "Trigonométrica Implícita",
+    "pregunta": "Si $\\sin(y) = x$, ¿cuánto vale $y'$?",
+    "opciones": [
+      "$\\frac{1}{\\cos(y)}$",
+      "$\\cos(y)$",
+      "$-\\cos(y)$",
+      "$\\frac{1}{\\sin(y)}$"
+    ],
+    "correcta": 0,
+    "explicacion": "Deriva ambos lados:<br>$\\bullet$ Izq: $\\cos(\\mathbf{\\textcolor{#E67E22}{y}}) \\cdot \\mathbf{\\textcolor{#E74C3C}{y'}}$ (Regla Cadena)<br>$\\bullet$ Der: $1$<br>Ecuación: $\\cos(y)\\mathbf{\\textcolor{#E74C3C}{y'}} = 1 \\to \\mathbf{\\textcolor{#E74C3C}{y'}} = \\mathbf{\\textcolor{#2ECC71}{\\frac{1}{\\cos(y)}}}$"
+  },
+  {
+    "id": "imp-04",
+    "nivel": "intermedio",
+    "tema": "Raíz Implícita",
+    "pregunta": "Dada la curva $\\sqrt{y} + x = 5$, halla $y'$.",
+    "opciones": [
+      "$-2\\sqrt{y}$",
+      "$2\\sqrt{y}$",
+      "$\\frac{-1}{2\\sqrt{y}}$",
+      "$1$"
+    ],
+    "correcta": 0,
+    "explicacion": "Recuerda que $\\sqrt{y} = y^{1/2}$.<br>1. Deriva: $\\frac{1}{2\\sqrt{y}} \\cdot \\mathbf{\\textcolor{#E74C3C}{y'}} + 1 = 0$<br>2. Mueve el 1: $\\frac{\\mathbf{\\textcolor{#E74C3C}{y'}}}{2\\sqrt{y}} = -1$<br>3. Pasa multiplicando: $\\mathbf{\\textcolor{#E74C3C}{y'}} = \\mathbf{\\textcolor{#2ECC71}{-2\\sqrt{y}}}$"
+  },
+  {
+    "id": "imp-05",
+    "nivel": "avanzado",
+    "tema": "Concepto Teórico",
+    "pregunta": "¿Para qué sirve principalmente la derivada implícita?",
+    "opciones": [
+      "Para hallar pendientes en curvas cerradas o complejas donde no se puede despejar la 'y'",
+      "Para integrar funciones trigonométricas más rápido",
+      "Para resolver límites al infinito",
+      "Para graficar líneas rectas simples"
+    ],
+    "correcta": 0,
+    "explicacion": "Es vital para geometría. Figuras como círculos o elipses no son funciones simples (fallan la prueba de la recta vertical), por lo que necesitamos este método para hallar sus tangentes."
+  }
+]

@@ -1,0 +1,58 @@
+[
+  {
+    "id": "art-cine-01",
+    "nivel": "básico",
+    "tema": "Origen del Cine",
+    "pregunta": "¿Cómo se logra la ilusión de movimiento en el cine, conocida como persistencia retiniana?",
+    "opciones": [
+      "Moviendo la pantalla físicamente.",
+      "Proyectando una secuencia rápida de imágenes fijas (fotogramas), generalmente a 24 cuadros por segundo.",
+      "Usando actores que se mueven muy rápido.",
+      "Gracias al sonido envolvente."
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #3498DB; padding-left:10px; background:rgba(52, 152, 219, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#2980B9; font-weight:bold; margin-bottom:5px;'>🎞️ Pista: Engaño al cerebro</div><div style='font-size:0.9em;'>El ojo humano retiene una imagen por una fracción de segundo. Si pasas otra imagen antes de que la anterior se borre, el cerebro las une y crea el movimiento. ¡El cine es magia visual!</div></div></div>"
+  },
+  {
+    "id": "art-cine-02",
+    "nivel": "intermedio",
+    "tema": "Tipos de Planos",
+    "pregunta": "¿Qué tipo de plano cinematográfico encuadra únicamente el rostro del personaje (desde los hombros hacia arriba) para resaltar sus gestos y emociones?",
+    "opciones": [
+      "Plano General",
+      "Plano Americano (3/4)",
+      "Primer Plano",
+      "Plano Detalle"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #E74C3C; padding-left:10px; background:rgba(231, 76, 60, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#C0392B; font-weight:bold; margin-bottom:5px;'>😐 Pista: Intimidad</div><div style='font-size:0.9em;'>El <b>Primer Plano</b> (Close-up) es el plano psicológico por excelencia. Elimina el fondo para obligar al espectador a mirar los ojos y sentir lo que siente el actor.</div></div></div>"
+  },
+  {
+    "id": "art-cine-03",
+    "nivel": "intermedio",
+    "tema": "Ángulos de Cámara",
+    "pregunta": "Si un director quiere que el villano se vea poderoso, gigante y amenazador, ¿desde qué ángulo debe colocar la cámara?",
+    "opciones": [
+      "Picado (Desde arriba)",
+      "Contrapicado (Desde abajo)",
+      "Cenital (Totalmente vertical)",
+      "Normal (A la altura de los ojos)"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #8E44AD; padding-left:10px; background:rgba(142, 68, 173, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#8E44AD; font-weight:bold; margin-bottom:5px;'>🦒 Pista: Vista de hormiga</div><div style='font-size:0.9em;'>El ángulo <b>Contrapicado</b> (mirando hacia arriba) engrandece la figura. Es el ángulo favorito para mostrar héroes épicos o monstruos aterradores.</div></div></div>"
+  },
+  {
+    "id": "art-cine-04",
+    "nivel": "avanzado",
+    "tema": "Definición de Fotografía",
+    "pregunta": "Etimológicamente, ¿qué significa la palabra <b>Fotografía</b>?",
+    "opciones": [
+      "Imagen en movimiento",
+      "Dibujo con luz",
+      "Espejo de la realidad",
+      "Copia del natural"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-practice'><div style='border-left:4px solid #F1C40F; padding-left:10px; background:rgba(241, 196, 15, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#D35400; font-weight:bold; margin-bottom:5px;'>☀️ Pista: Griego</div><div style='font-size:0.9em;'>Proviene de <i>Photos</i> (Luz) y <i>Graphos</i> (Escritura/Dibujo). Literalmente es \"escribir o dibujar con luz\". El fotógrafo usa la luz como tinta.</div></div></div>"
+  }
+]

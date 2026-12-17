@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "materia": "Lenguaje",
+    "bloque": "Gramática",
+    "tema": "Objetos Directo, Indirecto y Circunstancial"
+  },
+  "contenido": [
+    {
+      "titulo": "1. Objeto Directo (OD)",
+      "texto": "Recibe la acción directamente. Sin él, el verbo está incompleto.",
+      "formula": "<div class='example-card is-theory'><div style='display:flex; gap:10px; margin-bottom:12px;'><div style='flex:1; background:rgba(52, 152, 219, 0.1); border:1px solid #3498DB; border-radius:8px; padding:10px; text-align:center;'><div style='color:#3498DB; font-weight:bold; font-size:0.9em; margin-bottom:4px;'>Paso 1: Pregunta</div><div style='font-size:0.85em;'>¿Qué + Verbo?</div></div><div style='flex:1; background:rgba(52, 152, 219, 0.1); border:1px solid #3498DB; border-radius:8px; padding:10px; text-align:center;'><div style='color:#3498DB; font-weight:bold; font-size:0.9em; margin-bottom:4px;'>Paso 2: Sustitución</div><div style='font-size:0.85em;'>Cambiar por <b>LO, LA, LOS, LAS</b></div></div></div><div style='background:#1a1a1a; border-left:4px solid #3498DB; padding:10px; border-radius:4px;'><div style='margin-bottom:8px;'>Ejemplo: \"Juan compró <b style='color:#3498DB;'>unas flores</b>.\"</div><div style='display:flex; align-items:center; gap:10px; font-size:0.9em;'><span style='color:#aaa;'>Prueba:</span><span>Juan <span style='background:#3498DB; color:white; padding:1px 6px; border-radius:4px;'>LAS</span> compró.</span> <span style='color:#2ECC71;'>✔ (Suena bien)</span></div></div></div>"
+    },
+    {
+      "titulo": "2. Objeto Indirecto (OI)",
+      "texto": "Es el destinatario final. Quien se beneficia o perjudica con la acción.",
+      "formula": "<div class='example-card is-theory'><div style='display:flex; gap:10px; margin-bottom:12px;'><div style='flex:1; background:rgba(142, 68, 173, 0.1); border:1px solid #9B59B6; border-radius:8px; padding:10px; text-align:center;'><div style='color:#9B59B6; font-weight:bold; font-size:0.9em; margin-bottom:4px;'>Paso 1: Pregunta</div><div style='font-size:0.85em;'>¿A quién? / ¿Para quién?</div></div><div style='flex:1; background:rgba(142, 68, 173, 0.1); border:1px solid #9B59B6; border-radius:8px; padding:10px; text-align:center;'><div style='color:#9B59B6; font-weight:bold; font-size:0.9em; margin-bottom:4px;'>Paso 2: Sustitución</div><div style='font-size:0.85em;'>Cambiar por <b>LE, LES</b></div></div></div><div style='background:#1a1a1a; border-left:4px solid #9B59B6; padding:10px; border-radius:4px;'><div style='margin-bottom:8px;'>Ejemplo: \"Di un regalo <b style='color:#9B59B6;'>a mi madre</b>.\"</div><div style='display:flex; align-items:center; gap:10px; font-size:0.9em;'><span style='color:#aaa;'>Prueba:</span><span><span style='background:#9B59B6; color:white; padding:1px 6px; border-radius:4px;'>LE</span> di un regalo.</span> <span style='color:#2ECC71;'>✔ (Suena bien)</span></div></div></div>"
+    },
+    {
+      "titulo": "3. Diferencia Clave (OD vs OI)",
+      "texto": "Muchos verbos usan la preposición 'A' para personas. No te confundas: usa siempre la sustitución.",
+      "formula": "<div class='example-card is-theory'><div style='display:flex; flex-direction:column; gap:8px;'><div style='display:flex; align-items:center; border:1px solid #444; border-radius:8px; padding:8px;'><div style='width:40%; font-weight:bold; padding-right:10px; border-right:1px solid #444;'>\"Vi <span style='color:#3498DB;'>a Juan</span>\"</div><div style='width:60%; padding-left:10px;'>¿Le vi? ❌ No. <br><b>LO</b> vi. $\\to$ Es <b style='color:#3498DB;'>OD</b></div></div><div style='display:flex; align-items:center; border:1px solid #444; border-radius:8px; padding:8px;'><div style='width:40%; font-weight:bold; padding-right:10px; border-right:1px solid #444;'>\"Hablé <span style='color:#9B59B6;'>a Juan</span>\"</div><div style='width:60%; padding-left:10px;'>¿Lo hablé? ❌ No.<br><b>LE</b> hablé. $\\to$ Es <b style='color:#9B59B6;'>OI</b></div></div></div></div>"
+    },
+    {
+      "titulo": "4. Complementos Circunstanciales (CC)",
+      "texto": "Añaden contexto a la acción (tiempo, lugar, modo, cantidad). Responden a preguntas específicas.",
+      "formula": "<div class='example-card is-theory'><div style='display:grid; grid-template-columns: 1fr 1fr; gap:8px;'><div style='background:rgba(230, 126, 34, 0.15); border:1px solid #E67E22; padding:8px; border-radius:8px; text-align:center;'><div style='color:#E67E22; font-weight:bold; font-size:0.9em;'>Tiempo (¿Cuándo?)</div><div style='color:#F5CBA7; font-size:0.85em; margin-top:4px;'>\"Llegué <b>ayer</b>.\"</div></div><div style='background:rgba(230, 126, 34, 0.15); border:1px solid #E67E22; padding:8px; border-radius:8px; text-align:center;'><div style='color:#E67E22; font-weight:bold; font-size:0.9em;'>Lugar (¿Dónde?)</div><div style='color:#F5CBA7; font-size:0.85em; margin-top:4px;'>\"Vivo <b>aquí</b>.\"</div></div><div style='background:rgba(230, 126, 34, 0.15); border:1px solid #E67E22; padding:8px; border-radius:8px; text-align:center;'><div style='color:#E67E22; font-weight:bold; font-size:0.9em;'>Modo (¿Cómo?)</div><div style='color:#F5CBA7; font-size:0.85em; margin-top:4px;'>\"Camina <b>lento</b>.\"</div></div><div style='background:rgba(230, 126, 34, 0.15); border:1px solid #E67E22; padding:8px; border-radius:8px; text-align:center;'><div style='color:#E67E22; font-weight:bold; font-size:0.9em;'>Cantidad (¿Cuánto?)</div><div style='color:#F5CBA7; font-size:0.85em; margin-top:4px;'>\"Comí <b>mucho</b>.\"</div></div></div></div>"
+    },
+    {
+      "titulo": "5. Análisis Sintáctico Visual",
+      "texto": "Desglosamos una oración completa identificando cada pieza.",
+      "formula": "<div class='example-card is-theory'><div style='text-align:center; font-size:1.2em; letter-spacing:1px; margin-bottom:20px; padding-bottom:10px; border-bottom:1px solid #444;'>Ana compró rosas para Luis ayer</div><div style='display:flex; flex-wrap:wrap; gap:10px; justify-content:center;'><div style='text-align:center;'><div style='background:#555; color:white; font-size:0.8em; padding:2px 8px; border-radius:4px; margin-bottom:4px;'>Sujeto</div><b>Ana</b></div><div style='text-align:center;'><div style='background:#E74C3C; color:white; font-size:0.8em; padding:2px 8px; border-radius:4px; margin-bottom:4px;'>Verbo</div><b>compró</b></div><div style='text-align:center;'><div style='background:#3498DB; color:white; font-size:0.8em; padding:2px 8px; border-radius:4px; margin-bottom:4px;'>OD</div><b>rosas</b></div><div style='text-align:center;'><div style='background:#9B59B6; color:white; font-size:0.8em; padding:2px 8px; border-radius:4px; margin-bottom:4px;'>OI</div><b>para Luis</b></div><div style='text-align:center;'><div style='background:#E67E22; color:white; font-size:0.8em; padding:2px 8px; border-radius:4px; margin-bottom:4px;'>CC Tiempo</div><b>ayer</b></div></div></div>"
+    }
+  ]
+}

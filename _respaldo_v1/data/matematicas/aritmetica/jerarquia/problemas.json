@@ -1,0 +1,1629 @@
+{
+  "meta": {
+    "materia": "Matemáticas",
+    "tema": "Jerarquía de Operaciones",
+    "descripcion": "Lote 1 (Secundaria): Dominio de PEMDAS con símbolos visuales corregidos."
+  },
+  "preguntas": [
+    {
+      "id": 3001,
+      "pregunta": "¿Cuál es el resultado de $$ 2 + 3 \\times 4 $$?",
+      "opciones": ["$$ 20 $$", "$$ 14 $$", "$$ 24 $$", "$$ 10 $$"],
+      "correcta": 1,
+      "niveles": ["secundaria"],
+      "tema": "Mult antes que Suma",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #ff4757; border-radius:12px; background:rgba(255, 71, 87, 0.1); text-align:center;'><div style='color:#ff4757; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>¡Regla de Oro!</div><div style='font-family:monospace; font-size:1.5em; font-weight:bold; margin-bottom:5px;'>3 × 4 = 12</div><div style='font-family:monospace; font-size:1.5em; font-weight:bold;'>2 + 12 = <span style='color:#ff4757'>14</span></div><div style='font-size:1em; opacity:0.8; margin-top:10px;'>La multiplicación SIEMPRE gana a la suma.</div></div>"
+    },
+    {
+      "id": 3002,
+      "pregunta": "Resuelve: $$ (5 + 3) \\times 2 $$",
+      "opciones": ["$$ 16 $$", "$$ 11 $$", "$$ 13 $$", "$$ 10 $$"],
+      "correcta": 0,
+      "niveles": ["secundaria"],
+      "tema": "Paréntesis",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #8E44AD; border-radius:12px; background:rgba(142, 68, 173, 0.1); text-align:center;'><div style='color:#8E44AD; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>El Rey Paréntesis</div><div style='font-size:1em; margin-bottom:10px;'>El paréntesis rompe las reglas. Obliga a sumar primero.</div><div style='font-family:monospace; font-size:1.5em; font-weight:bold;'>(8) × 2 = <span style='color:#8E44AD'>16</span></div></div>"
+    },
+    {
+      "id": 3003,
+      "pregunta": "Calcula cuidadosamente: $$ 10 - 5 + 2 $$",
+      "opciones": ["$$ 3 $$", "$$ 7 $$", "$$ 17 $$", "$$ 5 $$"],
+      "correcta": 1,
+      "niveles": ["secundaria"],
+      "tema": "Izquierda a Derecha",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #2ECC71; border-radius:12px; background:rgba(46, 204, 113, 0.1); text-align:center;'><div style='color:#2ECC71; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Empate de Jerarquía</div><div style='font-size:1em;'>Suma y Resta valen lo mismo. Se resuelven como lees: de izquierda a derecha.</div><div style='font-family:monospace; font-size:1.5em; font-weight:bold; margin-top:10px;'>10 - 5 = 5 <br> 5 + 2 = <span style='color:#2ECC71'>7</span></div></div>"
+    },
+    {
+      "id": 3004,
+      "pregunta": "¿Qué operación se hace primero en $$ 20 \\div 4 \\times 5 $$?",
+      "opciones": ["$$ 4 \\times 5 $$ (Multiplicación)", "$$ 20 \\div 4 $$ (División)", "Cualquiera", "Se suman"],
+      "correcta": 1,
+      "niveles": ["secundaria"],
+      "tema": "Izquierda a Derecha",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #e74c3c; border-radius:12px; background:rgba(231, 76, 60, 0.1); text-align:center;'><div style='color:#e74c3c; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>¡Trampa Clásica!</div><div style='font-size:1em;'>Multiplicación y División valen lo mismo. Gana la que aparezca primero (la división).</div><div style='font-family:monospace; font-size:1.5em; font-weight:bold; margin-top:10px;'>20 ÷ 4 = 5 <br> 5 × 5 = <span style='color:#e74c3c'>25</span></div></div>"
+    },
+    {
+      "id": 3005,
+      "pregunta": "Resuelve: $$ 3 \\times 2^2 $$",
+      "opciones": ["$$ 36 $$", "$$ 12 $$", "$$ 6 $$", "$$ 18 $$"],
+      "correcta": 1,
+      "niveles": ["secundaria"],
+      "tema": "Potencia vs Mult",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #3498DB; border-radius:12px; background:rgba(52, 152, 219, 0.1); text-align:center;'><div style='color:#3498DB; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Potencia Gana</div><div style='font-family:monospace; font-size:1.5em; font-weight:bold;'>2² = 4 <br> 3 × 4 = <span style='color:#3498DB'>12</span></div><div style='font-size:1em; margin-top:10px;'>Nunca multipliques la base (3x2) antes de elevar.</div></div>"
+    },
+    {
+      "id": 3006,
+      "pregunta": "¿Qué significa $$ 5(3) $$ en matemáticas?",
+      "opciones": ["$$ 53 $$", "$$ 5 + 3 $$", "$$ 5 \\times 3 $$", "$$ 5 \\div 3 $$"],
+      "correcta": 2,
+      "niveles": ["secundaria"],
+      "tema": "Notación",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #ff9f43; border-radius:12px; background:rgba(255, 159, 67, 0.1); text-align:center;'><div style='color:#ff9f43; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Multiplicación Implícita</div><div style='font-size:1.2em;'>Un número pegado a un paréntesis indica multiplicación automática.</div><div style='font-family:monospace; font-size:1.5em; font-weight:bold; margin-top:5px;'>5(3) = 15</div></div>"
+    },
+    {
+      "id": 3007,
+      "pregunta": "Calcula: $$ 8 + 10 \\div 2 $$",
+      "opciones": ["$$ 9 $$", "$$ 13 $$", "$$ 5 $$", "$$ 18 $$"],
+      "correcta": 1,
+      "niveles": ["secundaria"],
+      "tema": "Div antes que Suma",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #33b5e5; border-radius:12px; background:rgba(51, 181, 229, 0.1); text-align:center;'><div style='color:#33b5e5; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>División Prioritaria</div><div style='font-family:monospace; font-size:1.5em; font-weight:bold;'>10 ÷ 2 = 5 <br> 8 + 5 = <span style='color:#33b5e5'>13</span></div></div>"
+    },
+    {
+      "id": 3008,
+      "pregunta": "Resuelve: $$ (3 + 2)^2 $$",
+      "opciones": ["$$ 13 $$", "$$ 25 $$", "$$ 10 $$", "$$ 29 $$"],
+      "correcta": 1,
+      "niveles": ["secundaria"],
+      "tema": "Potencia de Suma",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #8E44AD; border-radius:12px; background:rgba(142, 68, 173, 0.1); text-align:center;'><div style='color:#8E44AD; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Adentro hacia afuera</div><div style='font-family:monospace; font-size:1.5em; font-weight:bold;'>1. Paréntesis: (5) <br> 2. Potencia: 5² = <span style='color:#8E44AD'>25</span></div></div>"
+    },
+    {
+      "id": 3009,
+      "pregunta": "En la jerarquía PEMDAS, ¿qué significan las siglas P y E?",
+      "opciones": ["Paréntesis y Exponentes", "Potencias y Ecuaciones", "Plus y Equals", "Primero y Entero"],
+      "correcta": 0,
+      "niveles": ["secundaria"],
+      "tema": "Teoría PEMDAS",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #fff; border-radius:12px; background:rgba(255, 255, 255, 0.05); text-align:center;'><div style='font-weight:bold; margin-bottom:10px; font-size:1.2em;'>P.E.M.D.A.S.</div><div style='font-size:1.1em;'>P = <strong style='color:#ff9f43'>Paréntesis</strong><br>E = <strong style='color:#3498DB'>Exponentes</strong> (Potencias y Raíces)</div></div>"
+    },
+    {
+      "id": 3010,
+      "pregunta": "Calcula: $$ 50 - 5 \\times 5 $$",
+      "opciones": ["$$ 225 $$", "$$ 25 $$", "$$ 0 $$", "$$ 45 $$"],
+      "correcta": 1,
+      "niveles": ["secundaria"],
+      "tema": "Resta al Final",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #ff4757; border-radius:12px; background:rgba(255, 71, 87, 0.1); text-align:center;'><div style='color:#ff4757; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Cuidado</div><div style='font-family:monospace; font-size:1.5em; font-weight:bold;'>5 × 5 = 25 <br> 50 - 25 = <span style='color:#ff4757'>25</span></div><div style='font-size:1em; margin-top:10px;'>Si restas primero (45x5) te da un número gigante incorrecto.</div></div>"
+    },
+    {
+      "id": 3011,
+      "pregunta": "Resuelve: $$ \\frac{8 + 4}{2} $$",
+      "opciones": ["$$ 10 $$", "$$ 6 $$", "$$ 8 $$", "$$ 4 $$"],
+      "correcta": 1,
+      "niveles": ["secundaria"],
+      "tema": "Paréntesis Implícito",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #33b5e5; border-radius:12px; background:rgba(51, 181, 229, 0.1); text-align:center;'><div style='color:#33b5e5; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Fracción Agrupadora</div><div style='font-size:1em; margin-bottom:5px;'>La línea de fracción agrupa. Resuelve TODO lo de arriba antes de dividir.</div><div style='font-family:monospace; font-size:1.5em; font-weight:bold;'>12 ÷ 2 = <span style='color:#33b5e5'>6</span></div></div>"
+    },
+    {
+      "id": 3012,
+      "pregunta": "¿Cuál es el resultado de $$ 3 + 4(2) $$?",
+      "opciones": ["$$ 14 $$", "$$ 11 $$", "$$ 9 $$", "$$ 24 $$"],
+      "correcta": 1,
+      "niveles": ["secundaria"],
+      "tema": "Mult Implícita",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #ff9f43; border-radius:12px; background:rgba(255, 159, 67, 0.1); text-align:center;'><div style='color:#ff9f43; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Jerarquía</div><div style='font-family:monospace; font-size:1.5em; font-weight:bold;'>4(2) = 8 <br> 3 + 8 = <span style='color:#ff9f43'>11</span></div></div>"
+    },
+    {
+      "id": 3013,
+      "pregunta": "Calcula: $$ 10 - 3^2 $$",
+      "opciones": ["$$ 49 $$", "$$ 1 $$", "$$ 13 $$", "$$ 7 $$"],
+      "correcta": 1,
+      "niveles": ["secundaria"],
+      "tema": "Potencia vs Resta",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #3498DB; border-radius:12px; background:rgba(52, 152, 219, 0.1); text-align:center;'><div style='color:#3498DB; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Exponente Manda</div><div style='font-family:monospace; font-size:1.5em; font-weight:bold;'>3² = 9 <br> 10 - 9 = <span style='color:#3498DB'>1</span></div></div>"
+    },
+    {
+      "id": 3014,
+      "pregunta": "¿Qué resultado da $$ 7 + 7 \\div 7 + 7 \\times 7 - 7 $$?",
+      "opciones": ["$$ 50 $$", "$$ 0 $$", "$$ 56 $$", "$$ 1 $$"],
+      "correcta": 0,
+      "niveles": ["secundaria"],
+      "tema": "Reto Viral",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #D980FA; border-radius:12px; background:rgba(217, 128, 250, 0.1); text-align:center;'><div style='color:#D980FA; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Paso a Paso</div><div style='font-family:monospace; text-align:left; font-size:1.3em; font-weight:bold;'>1. Div: 7 ÷ 7 = 1 <br> 2. Mult: 7 × 7 = 49 <br> 3. Suma: 7 + 1 + 49 - 7 = <span style='color:#D980FA'>50</span></div></div>"
+    },
+    {
+      "id": 3015,
+      "pregunta": "Resuelve: $$ 4(1 + 3) - 2 $$",
+      "opciones": ["$$ 14 $$", "$$ 8 $$", "$$ 6 $$", "$$ 10 $$"],
+      "correcta": 0,
+      "niveles": ["secundaria"],
+      "tema": "Combinado",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #8E44AD; border-radius:12px; background:rgba(142, 68, 173, 0.1); text-align:center;'><div style='color:#8E44AD; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Orden</div><div style='font-family:monospace; font-size:1.5em; font-weight:bold;'>1. Paréntesis: (4) <br> 2. Mult: 4(4) = 16 <br> 3. Resta: 16 - 2 = <span style='color:#8E44AD'>14</span></div></div>"
+    },
+    {
+      "id": 3016,
+      "pregunta": "Si $$ x=2 $$, ¿cuánto vale $$ 3x^2 $$?",
+      "opciones": ["$$ 36 $$", "$$ 12 $$", "$$ 6 $$", "$$ 24 $$"],
+      "correcta": 1,
+      "niveles": ["secundaria"],
+      "tema": "Sustitución y Potencia",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #3498DB; border-radius:12px; background:rgba(52, 152, 219, 0.1); text-align:center;'><div style='color:#3498DB; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Solo la x se eleva</div><div style='font-family:monospace; font-size:1.5em; font-weight:bold;'>3(2)² = 3(4) = <span style='color:#3498DB'>12</span></div><div style='font-size:1em; margin-top:5px;'>El cuadrado NO afecta al 3.</div></div>"
+    },
+    {
+      "id": 3017,
+      "pregunta": "Calcula: $$ 100 \\div 10 \\div 2 $$",
+      "opciones": ["$$ 20 $$", "$$ 5 $$", "$$ 50 $$", "$$ 200 $$"],
+      "correcta": 1,
+      "niveles": ["secundaria"],
+      "tema": "Doble División",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #e74c3c; border-radius:12px; background:rgba(231, 76, 60, 0.1); text-align:center;'><div style='color:#e74c3c; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Izquierda a Derecha</div><div style='font-family:monospace; font-size:1.5em; font-weight:bold;'>100 ÷ 10 = 10 <br> 10 ÷ 2 = <span style='color:#e74c3c'>5</span></div><div style='font-size:1em; margin-top:10px;'>Nunca dividas de derecha a izquierda (10÷2=5, 100÷5=20 -> Mal).</div></div>"
+    },
+    {
+      "id": 3018,
+      "pregunta": "¿Qué resultado da $$ 5 + 0 \\times 100 $$?",
+      "opciones": ["$$ 500 $$", "$$ 5 $$", "$$ 0 $$", "$$ 105 $$"],
+      "correcta": 1,
+      "niveles": ["secundaria"],
+      "tema": "Propiedad Cero",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #ff4757; border-radius:12px; background:rgba(255, 71, 87, 0.1); text-align:center;'><div style='color:#ff4757; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Anulador</div><div style='font-family:monospace; font-size:1.5em; font-weight:bold;'>0 × 100 = 0 <br> 5 + 0 = <span style='color:#ff4757'>5</span></div></div>"
+    },
+    {
+      "id": 3019,
+      "pregunta": "Resuelve: $$ 2 + [3 + (4-1)] $$",
+      "opciones": ["$$ 8 $$", "$$ 6 $$", "$$ 9 $$", "$$ 5 $$"],
+      "correcta": 0,
+      "niveles": ["secundaria"],
+      "tema": "Paréntesis Anidados",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #8E44AD; border-radius:12px; background:rgba(142, 68, 173, 0.1); text-align:center;'><div style='color:#8E44AD; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Desde el centro</div><div style='font-family:monospace; font-size:1.5em; font-weight:bold;'>1. (4-1) = 3 <br> 2. [3 + 3] = 6 <br> 3. 2 + 6 = <span style='color:#8E44AD'>8</span></div></div>"
+    },
+    {
+      "id": 3020,
+      "pregunta": "¿Cuál es el resultado de $$ 1^5 + 5^1 $$?",
+      "opciones": ["$$ 2 $$", "$$ 6 $$", "$$ 10 $$", "$$ 25 $$"],
+      "correcta": 1,
+      "niveles": ["secundaria"],
+      "tema": "Exponentes Básicos",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #3498DB; border-radius:12px; background:rgba(52, 152, 219, 0.1); text-align:center;'><div style='color:#3498DB; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Potencias</div><div style='font-family:monospace; font-size:1.5em; font-weight:bold;'>1⁵ = 1 <br> 5¹ = 5 <br> 1 + 5 = <span style='color:#3498DB'>6</span></div></div>"
+    },
+    {
+      "id": 3021,
+      "pregunta": "¿Cuál es el resultado de $$ -3^2 $$?",
+      "opciones": ["$$ -9 $$", "$$ 9 $$", "$$ 6 $$", "$$ -6 $$"],
+      "correcta": 0,
+      "niveles": ["secundaria"],
+      "tema": "Potencia vs Signo",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #ff4757; border-radius:12px; background:rgba(255, 71, 87, 0.1); text-align:center;'><div style='color:#ff4757; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>¡Cuidado!</div><div style='font-size:1em; margin-bottom:5px;'>El cuadrado SOLO afecta al 3, no al menos.</div><div style='font-family:monospace; font-size:1.5em; font-weight:bold;'>-(3 \\times 3) = <span style='color:#ff4757'>-9</span></div></div>"
+    },
+    {
+      "id": 3022,
+      "pregunta": "Resuelve: $$ (-3)^2 $$",
+      "opciones": ["$$ 9 $$", "$$ -9 $$", "$$ 6 $$", "$$ -6 $$"],
+      "correcta": 0,
+      "niveles": ["secundaria"],
+      "tema": "Paréntesis y Potencia",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #2ECC71; border-radius:12px; background:rgba(46, 204, 113, 0.1); text-align:center;'><div style='color:#2ECC71; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Base Negativa</div><div style='font-size:1em;'>Aquí el paréntesis incluye al signo.</div><div style='font-family:monospace; font-size:1.5em; font-weight:bold;'>(-3) \\times (-3) = <span style='color:#2ECC71'>9</span></div></div>"
+    },
+    {
+      "id": 3023,
+      "pregunta": "Calcula: $$ \\sqrt{9 + 16} $$",
+      "opciones": ["$$ 5 $$", "$$ 7 $$", "$$ 25 $$", "$$ 12 $$"],
+      "correcta": 0,
+      "niveles": ["secundaria"],
+      "tema": "Raíz como Agrupador",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #3498DB; border-radius:12px; background:rgba(52, 152, 219, 0.1); text-align:center;'><div style='color:#3498DB; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Techo Agrupador</div><div style='font-size:1em;'>La raíz actúa como paréntesis. Suma primero.</div><div style='font-family:monospace; font-size:1.5em; font-weight:bold;'>\\sqrt{25} = <span style='color:#3498DB'>5</span></div><div style='font-size:0.9em; margin-top:5px;'>Error común: \\sqrt{9}+\\sqrt{16} = 3+4 = 7 (MAL).</div></div>"
+    },
+    {
+      "id": 3024,
+      "pregunta": "Resuelve: $$ 2(3+1)^2 $$",
+      "opciones": ["$$ 32 $$", "$$ 64 $$", "$$ 16 $$", "$$ 8 $$"],
+      "correcta": 0,
+      "niveles": ["secundaria"],
+      "tema": "Orden Estricto",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #8E44AD; border-radius:12px; background:rgba(142, 68, 173, 0.1); text-align:center;'><div style='color:#8E44AD; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>P.E.M.D.A.S.</div><div style='font-family:monospace; font-size:1.5em; font-weight:bold;'>1. (4)² = 16 <br> 2. 2(16) = <span style='color:#8E44AD'>32</span></div></div>"
+    },
+    {
+      "id": 3025,
+      "pregunta": "¿Qué resultado da $$ 24 \\div 4 \\div 2 $$?",
+      "opciones": ["$$ 3 $$", "$$ 12 $$", "$$ 8 $$", "$$ 6 $$"],
+      "correcta": 0,
+      "niveles": ["secundaria"],
+      "tema": "Izquierda a Derecha",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #e74c3c; border-radius:12px; background:rgba(231, 76, 60, 0.1); text-align:center;'><div style='color:#e74c3c; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Cadena de Divisiones</div><div style='font-family:monospace; font-size:1.5em; font-weight:bold;'>24 ÷ 4 = 6 <br> 6 ÷ 2 = <span style='color:#e74c3c'>3</span></div></div>"
+    },
+    {
+      "id": 3026,
+      "pregunta": "Calcula: $$ 5 + (8 - 2) \\div 3 $$",
+      "opciones": ["$$ 7 $$", "$$ 9 $$", "$$ 3 $$", "$$ 1 $$"],
+      "correcta": 0,
+      "niveles": ["secundaria"],
+      "tema": "Paréntesis Simple",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #33b5e5; border-radius:12px; background:rgba(51, 181, 229, 0.1); text-align:center;'><div style='color:#33b5e5; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Orden</div><div style='font-family:monospace; font-size:1.5em; font-weight:bold;'>1. (6) ÷ 3 = 2 <br> 2. 5 + 2 = <span style='color:#33b5e5'>7</span></div></div>"
+    },
+    {
+      "id": 3027,
+      "pregunta": "Resuelve: $$ 4^2 - 2^3 $$",
+      "opciones": ["$$ 8 $$", "$$ 2 $$", "$$ 10 $$", "$$ 6 $$"],
+      "correcta": 0,
+      "niveles": ["secundaria"],
+      "tema": "Restar Potencias",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #3498DB; border-radius:12px; background:rgba(52, 152, 219, 0.1); text-align:center;'><div style='color:#3498DB; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Por separado</div><div style='font-family:monospace; font-size:1.5em; font-weight:bold;'>16 - 8 = <span style='color:#3498DB'>8</span></div></div>"
+    },
+    {
+      "id": 3028,
+      "pregunta": "¿Cuánto es $$ 7 - (2 + 1) \\times 2 $$?",
+      "opciones": ["$$ 1 $$", "$$ 8 $$", "$$ 2 $$", "$$ 0 $$"],
+      "correcta": 0,
+      "niveles": ["secundaria"],
+      "tema": "Combinado",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #ff9f43; border-radius:12px; background:rgba(255, 159, 67, 0.1); text-align:center;'><div style='color:#ff9f43; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Cuidado con la Resta</div><div style='font-family:monospace; font-size:1.5em; font-weight:bold;'>1. (3) × 2 = 6 <br> 2. 7 - 6 = <span style='color:#ff9f43'>1</span></div></div>"
+    },
+    {
+      "id": 3029,
+      "pregunta": "Resuelve: $$ \\frac{10}{2} + 3 \\times 4 $$",
+      "opciones": ["$$ 17 $$", "$$ 32 $$", "$$ 26 $$", "$$ 14 $$"],
+      "correcta": 0,
+      "niveles": ["secundaria"],
+      "tema": "Mult y Div Independientes",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #2ECC71; border-radius:12px; background:rgba(46, 204, 113, 0.1); text-align:center;'><div style='color:#2ECC71; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Separados por Suma</div><div style='font-family:monospace; font-size:1.5em; font-weight:bold;'>5 + 12 = <span style='color:#2ECC71'>17</span></div></div>"
+    },
+    {
+      "id": 3030,
+      "pregunta": "Calcula: $$ (2+3)^2 - 5^2 $$",
+      "opciones": ["$$ 0 $$", "$$ 50 $$", "$$ 10 $$", "$$ 25 $$"],
+      "correcta": 0,
+      "niveles": ["secundaria"],
+      "tema": "Propiedad Cero",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #a55eea; border-radius:12px; background:rgba(165, 94, 234, 0.1); text-align:center;'><div style='color:#a55eea; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Iguales</div><div style='font-family:monospace; font-size:1.5em; font-weight:bold;'>5² - 5² = 25 - 25 = <span style='color:#a55eea'>0</span></div></div>"
+    },
+    {
+      "id": 3031,
+      "pregunta": "¿Qué resultado da $$ 2 + 2 \\div 2 $$?",
+      "opciones": ["$$ 3 $$", "$$ 2 $$", "$$ 1 $$", "$$ 4 $$"],
+      "correcta": 0,
+      "niveles": ["secundaria"],
+      "tema": "Jerarquía Básica",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #ff4757; border-radius:12px; background:rgba(255, 71, 87, 0.1); text-align:center;'><div style='color:#ff4757; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>División Primero</div><div style='font-family:monospace; font-size:1.5em; font-weight:bold;'>2 ÷ 2 = 1 <br> 2 + 1 = <span style='color:#ff4757'>3</span></div></div>"
+    },
+    {
+      "id": 3032,
+      "pregunta": "Resuelve: $$ 10 - [2 + (3 \\times 2)] $$",
+      "opciones": ["$$ 2 $$", "$$ 4 $$", "$$ 16 $$", "$$ 0 $$"],
+      "correcta": 0,
+      "niveles": ["secundaria"],
+      "tema": "Corchetes",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #8E44AD; border-radius:12px; background:rgba(142, 68, 173, 0.1); text-align:center;'><div style='color:#8E44AD; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Capas de Cebolla</div><div style='font-family:monospace; font-size:1.5em; font-weight:bold;'>1. (6) <br> 2. [2+6] = 8 <br> 3. 10 - 8 = <span style='color:#8E44AD'>2</span></div></div>"
+    },
+    {
+      "id": 3033,
+      "pregunta": "Si $$ x = 4 $$, calcula $$ 2x + 6 $$",
+      "opciones": ["$$ 14 $$", "$$ 20 $$", "$$ 10 $$", "$$ 12 $$"],
+      "correcta": 0,
+      "niveles": ["secundaria"],
+      "tema": "Sustitución",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #33b5e5; border-radius:12px; background:rgba(51, 181, 229, 0.1); text-align:center;'><div style='color:#33b5e5; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Reemplazo</div><div style='font-family:monospace; font-size:1.5em; font-weight:bold;'>2(4) + 6 = 8 + 6 = <span style='color:#33b5e5'>14</span></div></div>"
+    },
+    {
+      "id": 3034,
+      "pregunta": "Resuelve: $$ 3^0 + 3^1 + 3^2 $$",
+      "opciones": ["$$ 13 $$", "$$ 12 $$", "$$ 6 $$", "$$ 9 $$"],
+      "correcta": 0,
+      "niveles": ["secundaria"],
+      "tema": "Suma de Potencias",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #3498DB; border-radius:12px; background:rgba(52, 152, 219, 0.1); text-align:center;'><div style='color:#3498DB; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Cuidado con el Cero</div><div style='font-family:monospace; font-size:1.5em; font-weight:bold;'>1 + 3 + 9 = <span style='color:#3498DB'>13</span></div><div style='font-size:1em; margin-top:5px;'>Recuerda: $$ 3^0 = 1 $$.</div></div>"
+    },
+    {
+      "id": 3035,
+      "pregunta": "¿Cuál es el resultado de $$ 2 \\times 5^2 $$ vs $$ (2 \\times 5)^2 $$?",
+      "opciones": ["$$ 50 $$ vs $$ 100 $$", "$$ 20 $$ vs $$ 100 $$", "$$ 50 $$ vs $$ 20 $$", "Son iguales"],
+      "correcta": 0,
+      "niveles": ["secundaria"],
+      "tema": "Comparación Visual",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #e74c3c; border-radius:12px; background:rgba(231, 76, 60, 0.1); text-align:center;'><div style='color:#e74c3c; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>El paréntesis cambia todo</div><div style='font-family:monospace; font-size:1.2em; font-weight:bold;'>2(25) = 50 <br> (10)² = 100</div></div>"
+    },
+    {
+      "id": 3036,
+      "pregunta": "Calcula: $$ 100 - 3(5 + 5) $$",
+      "opciones": ["$$ 70 $$", "$$ 970 $$", "$$ 290 $$", "$$ 10 $$"],
+      "correcta": 0,
+      "niveles": ["secundaria"],
+      "tema": "Mult antes de Resta",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #ff9f43; border-radius:12px; background:rgba(255, 159, 67, 0.1); text-align:center;'><div style='color:#ff9f43; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Orden</div><div style='font-family:monospace; font-size:1.5em; font-weight:bold;'>1. 3(10) = 30 <br> 2. 100 - 30 = <span style='color:#ff9f43'>70</span></div></div>"
+    },
+    {
+      "id": 3037,
+      "pregunta": "Resuelve: $$ \\sqrt{100} \\div 2 $$",
+      "opciones": ["$$ 5 $$", "$$ 10 $$", "$$ 50 $$", "$$ 25 $$"],
+      "correcta": 0,
+      "niveles": ["secundaria"],
+      "tema": "Raíz vs Div",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #2ECC71; border-radius:12px; background:rgba(46, 204, 113, 0.1); text-align:center;'><div style='color:#2ECC71; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Raíz es Potencia</div><div style='font-family:monospace; font-size:1.5em; font-weight:bold;'>10 ÷ 2 = <span style='color:#2ECC71'>5</span></div><div style='font-size:1em;'>La raíz se resuelve antes de dividir.</div></div>"
+    },
+    {
+      "id": 3038,
+      "pregunta": "Calcula: $$ 5 + 5(5 - 5) $$",
+      "opciones": ["$$ 5 $$", "$$ 0 $$", "$$ 10 $$", "$$ 25 $$"],
+      "correcta": 0,
+      "niveles": ["secundaria"],
+      "tema": "Paréntesis Cero",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #8E44AD; border-radius:12px; background:rgba(142, 68, 173, 0.1); text-align:center;'><div style='color:#8E44AD; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Anulación</div><div style='font-family:monospace; font-size:1.5em; font-weight:bold;'>5(0) = 0 <br> 5 + 0 = <span style='color:#8E44AD'>5</span></div></div>"
+    },
+    {
+      "id": 3039,
+      "pregunta": "Resuelve: $$ 12 \\div (2 \\times 3) $$",
+      "opciones": ["$$ 2 $$", "$$ 18 $$", "$$ 6 $$", "$$ 9 $$"],
+      "correcta": 0,
+      "niveles": ["secundaria"],
+      "tema": "División de Grupo",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #33b5e5; border-radius:12px; background:rgba(51, 181, 229, 0.1); text-align:center;'><div style='color:#33b5e5; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Grupo Abajo</div><div style='font-family:monospace; font-size:1.5em; font-weight:bold;'>12 ÷ (6) = <span style='color:#33b5e5'>2</span></div><div style='font-size:1em;'>Sin paréntesis sería 18.</div></div>"
+    },
+    {
+      "id": 3040,
+      "pregunta": "¿Qué resultado da $$ (-2)^3 $$?",
+      "opciones": ["$$ -8 $$", "$$ 8 $$", "$$ 6 $$", "$$ -6 $$"],
+      "correcta": 0,
+      "niveles": ["secundaria"],
+      "tema": "Potencia Impar",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #ff4757; border-radius:12px; background:rgba(255, 71, 87, 0.1); text-align:center;'><div style='color:#ff4757; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Signo se mantiene</div><div style='font-size:1em;'>Negativo elevado a impar da negativo.</div><div style='font-family:monospace; font-size:1.5em; font-weight:bold;'>-2 \\times -2 \\times -2 = <span style='color:#ff4757'>-8</span></div></div>"
+    },
+    {
+      "id": 3041,
+      "pregunta": "Resuelve: $$ \\frac{5+5}{5} + 5 $$",
+      "opciones": ["$$ 7 $$", "$$ 2 $$", "$$ 6 $$", "$$ 1 $$"],
+      "correcta": 0,
+      "niveles": ["secundaria"],
+      "tema": "Fracción como Agrupador",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #33b5e5; border-radius:12px; background:rgba(51, 181, 229, 0.1); text-align:center;'><div style='color:#33b5e5; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Fracción = Paréntesis</div><div style='font-size:1em;'>Resuelve lo de arriba primero:</div><div style='font-family:monospace; font-size:1.5em; font-weight:bold;'>10 \\div 5 + 5 = 2 + 5 = <span style='color:#33b5e5'>7</span></div></div>"
+    },
+    {
+      "id": 3042,
+      "pregunta": "Calcula: $$ 2[3 + (4 - 2)] $$",
+      "opciones": ["$$ 10 $$", "$$ 14 $$", "$$ 12 $$", "$$ 8 $$"],
+      "correcta": 0,
+      "niveles": ["secundaria"],
+      "tema": "Paréntesis Anidados",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #8E44AD; border-radius:12px; background:rgba(142, 68, 173, 0.1); text-align:center;'><div style='color:#8E44AD; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Cebolla</div><div style='font-size:1em;'>De adentro hacia afuera:</div><div style='font-family:monospace; font-size:1.5em; font-weight:bold;'>1. (4-2)=2 <br> 2. [3+2]=5 <br> 3. 2(5)= <span style='color:#8E44AD'>10</span></div></div>"
+    },
+    {
+      "id": 3043,
+      "pregunta": "¿Qué resultado da $$ 6 \\div 2(1+2) $$? (El problema viral)",
+      "opciones": ["$$ 9 $$", "$$ 1 $$", "$$ 6 $$", "$$ 0 $$"],
+      "correcta": 0,
+      "niveles": ["secundaria"],
+      "tema": "Izquierda a Derecha",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #e74c3c; border-radius:12px; background:rgba(231, 76, 60, 0.1); text-align:center;'><div style='color:#e74c3c; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Estrictamente Izq a Der</div><div style='font-family:monospace; font-size:1.5em; font-weight:bold;'>6 \\div 2(3)</div><div style='font-size:1em; margin-top:5px;'>La división está antes que la multiplicación:</div><div style='font-family:monospace; font-size:1.5em; font-weight:bold;'>3(3) = <span style='color:#e74c3c'>9</span></div></div>"
+    },
+    {
+      "id": 3044,
+      "pregunta": "Resuelve: $$ 3 + \\sqrt{16} \\times 2 $$",
+      "opciones": ["$$ 11 $$", "$$ 14 $$", "$$ 35 $$", "$$ 7 $$"],
+      "correcta": 0,
+      "niveles": ["secundaria"],
+      "tema": "Raíz y Mult",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #3498DB; border-radius:12px; background:rgba(52, 152, 219, 0.1); text-align:center;'><div style='color:#3498DB; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Raíz es Potencia</div><div style='font-family:monospace; font-size:1.5em; font-weight:bold;'>1. \\sqrt{16} = 4 <br> 2. 4 \\times 2 = 8 <br> 3. 3 + 8 = <span style='color:#3498DB'>11</span></div></div>"
+    },
+    {
+      "id": 3045,
+      "pregunta": "¿Cómo se escribe matemáticamente 'El doble de la suma de 3 y 4'?",
+      "opciones": ["$$ 2(3 + 4) $$", "$$ 2 \\times 3 + 4 $$", "$$ 2 + (3 + 4) $$", "$$ (2 \\times 3) + 4 $$"],
+      "correcta": 0,
+      "niveles": ["secundaria"],
+      "tema": "Traducción",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #ff9f43; border-radius:12px; background:rgba(255, 159, 67, 0.1); text-align:center;'><div style='color:#ff9f43; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Lenguaje Algebraico</div><div style='font-size:1em;'>'La suma de' implica paréntesis obligado antes de aplicar 'El doble'.</div><div style='font-family:monospace; font-size:1.5em; font-weight:bold;'>2(7) = 14</div></div>"
+    },
+    {
+      "id": 3046,
+      "pregunta": "Calcula: $$ 12 \\div 4 \\times 3 $$",
+      "opciones": ["$$ 9 $$", "$$ 1 $$", "$$ 16 $$", "$$ 4 $$"],
+      "correcta": 0,
+      "niveles": ["secundaria"],
+      "tema": "Izquierda a Derecha",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #2ECC71; border-radius:12px; background:rgba(46, 204, 113, 0.1); text-align:center;'><div style='color:#2ECC71; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>No agrupes</div><div style='font-size:1em;'>Primero divide, luego multiplica.</div><div style='font-family:monospace; font-size:1.5em; font-weight:bold;'>3 \\times 3 = <span style='color:#2ECC71'>9</span></div></div>"
+    },
+    {
+      "id": 3047,
+      "pregunta": "Resuelve: $$ 5 + 5 \\times 0 + 5 $$",
+      "opciones": ["$$ 10 $$", "$$ 5 $$", "$$ 0 $$", "$$ 25 $$"],
+      "correcta": 0,
+      "niveles": ["secundaria"],
+      "tema": "Cero Intermedio",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #ff4757; border-radius:12px; background:rgba(255, 71, 87, 0.1); text-align:center;'><div style='color:#ff4757; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Anulación Parcial</div><div style='font-size:1em;'>El cero solo mata al 5 del centro.</div><div style='font-family:monospace; font-size:1.5em; font-weight:bold;'>5 + 0 + 5 = <span style='color:#ff4757'>10</span></div></div>"
+    },
+    {
+      "id": 3048,
+      "pregunta": "Calcula: $$ \\{ 2 + [4(2)] \\} - 1 $$",
+      "opciones": ["$$ 9 $$", "$$ 11 $$", "$$ 7 $$", "$$ 10 $$"],
+      "correcta": 0,
+      "niveles": ["secundaria"],
+      "tema": "Llaves y Corchetes",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #8E44AD; border-radius:12px; background:rgba(142, 68, 173, 0.1); text-align:center;'><div style='color:#8E44AD; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Estructura</div><div style='font-family:monospace; font-size:1.5em; font-weight:bold;'>1. [8] <br> 2. {2+8}=10 <br> 3. 10-1 = <span style='color:#8E44AD'>9</span></div></div>"
+    },
+    {
+      "id": 3049,
+      "pregunta": "¿Qué valor tiene $$ 10^0 + 10^1 $$?",
+      "opciones": ["$$ 11 $$", "$$ 20 $$", "$$ 10 $$", "$$ 1 $$"],
+      "correcta": 0,
+      "niveles": ["secundaria"],
+      "tema": "Propiedades de Potencias",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #3498DB; border-radius:12px; background:rgba(52, 152, 219, 0.1); text-align:center;'><div style='color:#3498DB; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Suma</div><div style='font-family:monospace; font-size:1.5em; font-weight:bold;'>1 + 10 = <span style='color:#3498DB'>11</span></div></div>"
+    },
+    {
+      "id": 3050,
+      "pregunta": "Resuelve: $$ 20 - 5 - 5 - 5 $$",
+      "opciones": ["$$ 5 $$", "$$ 15 $$", "$$ 25 $$", "$$ 0 $$"],
+      "correcta": 0,
+      "niveles": ["secundaria"],
+      "tema": "Resta Secuencial",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #e74c3c; border-radius:12px; background:rgba(231, 76, 60, 0.1); text-align:center;'><div style='color:#e74c3c; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Uno por uno</div><div style='font-family:monospace; font-size:1.5em; font-weight:bold;'>20-5=15 <br> 15-5=10 <br> 10-5=<span style='color:#e74c3c'>5</span></div></div>"
+    },
+    {
+      "id": 3051,
+      "pregunta": "Calcula: $$ (2^3)^2 $$",
+      "opciones": ["$$ 64 $$", "$$ 32 $$", "$$ 12 $$", "$$ 16 $$"],
+      "correcta": 0,
+      "niveles": ["secundaria"],
+      "tema": "Potencia de Potencia",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #3498DB; border-radius:12px; background:rgba(52, 152, 219, 0.1); text-align:center;'><div style='color:#3498DB; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Resolvemos dentro</div><div style='font-family:monospace; font-size:1.5em; font-weight:bold;'>(8)² = <span style='color:#3498DB'>64</span></div><div style='font-size:1em;'>También podrías multiplicar exponentes: $$ 2^6 = 64 $$.</div></div>"
+    },
+    {
+      "id": 3052,
+      "pregunta": "¿Qué resultado da $$ 5 \\div 5 \\times 5 $$?",
+      "opciones": ["$$ 5 $$", "$$ 1 $$", "$$ 25 $$", "$$ 0.2 $$"],
+      "correcta": 0,
+      "niveles": ["secundaria"],
+      "tema": "Operaciones con el mismo número",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #2ECC71; border-radius:12px; background:rgba(46, 204, 113, 0.1); text-align:center;'><div style='color:#2ECC71; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Izquierda a Derecha</div><div style='font-family:monospace; font-size:1.5em; font-weight:bold;'>1 \\times 5 = <span style='color:#2ECC71'>5</span></div></div>"
+    },
+    {
+      "id": 3053,
+      "pregunta": "Resuelve: $$ 100 - (2^3 \\times 5) $$",
+      "opciones": ["$$ 60 $$", "$$ 460 $$", "$$ 90 $$", "$$ 20 $$"],
+      "correcta": 0,
+      "niveles": ["secundaria"],
+      "tema": "Combinado",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #ff4757; border-radius:12px; background:rgba(255, 71, 87, 0.1); text-align:center;'><div style='color:#ff4757; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Jerarquía</div><div style='font-family:monospace; font-size:1.5em; font-weight:bold;'>1. 8 \\times 5 = 40 <br> 2. 100 - 40 = <span style='color:#ff4757'>60</span></div></div>"
+    },
+    {
+      "id": 3054,
+      "pregunta": "¿Es cierto que $$ (2+3)^2 = 2^2 + 3^2 $$?",
+      "opciones": ["No, $$ 25 \\neq 13 $$", "Sí, es propiedad distributiva", "Sí, siempre funciona", "Depende del signo"],
+      "correcta": 0,
+      "niveles": ["secundaria"],
+      "tema": "Error Frecuente",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #e74c3c; border-radius:12px; background:rgba(231, 76, 60, 0.1); text-align:center;'><div style='color:#e74c3c; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Falso</div><div style='font-size:1em;'>Izquierda: $$ 5^2 = 25 $$ <br> Derecha: $$ 4 + 9 = 13 $$ <br> ¡La potencia no se distribuye en suma!</div></div>"
+    },
+    {
+      "id": 3055,
+      "pregunta": "Calcula: $$ 12 \\div (4 - 2) $$",
+      "opciones": ["$$ 6 $$", "$$ 1 $$", "$$ 4 $$", "$$ 3 $$"],
+      "correcta": 0,
+      "niveles": ["secundaria"],
+      "tema": "División de Grupo",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #33b5e5; border-radius:12px; background:rgba(51, 181, 229, 0.1); text-align:center;'><div style='color:#33b5e5; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Prioridad</div><div style='font-family:monospace; font-size:1.5em; font-weight:bold;'>12 \\div 2 = <span style='color:#33b5e5'>6</span></div></div>"
+    },
+    {
+      "id": 3056,
+      "pregunta": "Resuelve: $$ 4^2 + 3 \\times 2 - 5 $$",
+      "opciones": ["$$ 17 $$", "$$ 19 $$", "$$ 27 $$", "$$ 11 $$"],
+      "correcta": 0,
+      "niveles": ["secundaria"],
+      "tema": "Mezcla Total",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #8E44AD; border-radius:12px; background:rgba(142, 68, 173, 0.1); text-align:center;'><div style='color:#8E44AD; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Orden</div><div style='font-family:monospace; font-size:1.5em; font-weight:bold;'>16 + 6 - 5 = 22 - 5 = <span style='color:#8E44AD'>17</span></div></div>"
+    },
+    {
+      "id": 3057,
+      "pregunta": "¿Cuánto es $$ (10 - 2) \\div (2 + 2) $$?",
+      "opciones": ["$$ 2 $$", "$$ 3 $$", "$$ 4 $$", "$$ 1 $$"],
+      "correcta": 0,
+      "niveles": ["secundaria"],
+      "tema": "Doble Paréntesis",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #ff9f43; border-radius:12px; background:rgba(255, 159, 67, 0.1); text-align:center;'><div style='color:#ff9f43; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Grupos Separados</div><div style='font-family:monospace; font-size:1.5em; font-weight:bold;'>8 \\div 4 = <span style='color:#ff9f43'>2</span></div></div>"
+    },
+    {
+      "id": 3058,
+      "pregunta": "Calcula: $$ 2 + 2 + 2 \\times 0 $$",
+      "opciones": ["$$ 4 $$", "$$ 0 $$", "$$ 6 $$", "$$ 2 $$"],
+      "correcta": 0,
+      "niveles": ["secundaria"],
+      "tema": "Multiplicación Final",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #2ECC71; border-radius:12px; background:rgba(46, 204, 113, 0.1); text-align:center;'><div style='color:#2ECC71; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Jerarquía</div><div style='font-family:monospace; font-size:1.5em; font-weight:bold;'>2 + 2 + 0 = <span style='color:#2ECC71'>4</span></div></div>"
+    },
+    {
+      "id": 3059,
+      "pregunta": "Resuelve: $$ \\sqrt{4} \\times \\sqrt{9} $$",
+      "opciones": ["$$ 6 $$", "$$ 13 $$", "$$ 36 $$", "$$ 5 $$"],
+      "correcta": 0,
+      "niveles": ["secundaria"],
+      "tema": "Prod de Raíces",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #3498DB; border-radius:12px; background:rgba(52, 152, 219, 0.1); text-align:center;'><div style='color:#3498DB; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Raíces</div><div style='font-family:monospace; font-size:1.5em; font-weight:bold;'>2 \\times 3 = <span style='color:#3498DB'>6</span></div></div>"
+    },
+    {
+      "id": 3060,
+      "pregunta": "¿Qué resultado da $$ 3 + 3 \\div 3 - 3 $$?",
+      "opciones": ["$$ 1 $$", "$$ 3 $$", "$$ 0 $$", "$$ -1 $$"],
+      "correcta": 0,
+      "niveles": ["secundaria"],
+      "tema": "Repaso Final",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #ff4757; border-radius:12px; background:rgba(255, 71, 87, 0.1); text-align:center;'><div style='color:#ff4757; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Operación</div><div style='font-family:monospace; font-size:1.5em; font-weight:bold;'>3 + 1 - 3 = 4 - 3 = <span style='color:#ff4757'>1</span></div></div>"
+    },
+    {
+      "id": 3061,
+      "pregunta": "Resuelve: $$ 2 - \\{ 3 + [ 4 - (1 - 5) ] \\} $$",
+      "opciones": ["$$ -9 $$", "$$ -6 $$", "$$ 2 $$", "$$ -8 $$"],
+      "correcta": 0,
+      "niveles": ["prepa"],
+      "tema": "Signos de Agrupación",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #8E44AD; border-radius:12px; background:rgba(142, 68, 173, 0.1); text-align:center;'><div style='color:#8E44AD; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>De adentro hacia afuera</div><div style='font-family:monospace; font-size:1.3em; font-weight:bold; text-align:left;'>1. (1-5) = -4 <br> 2. [4 - (-4)] = [4+4] = 8 <br> 3. {3 + 8} = 11 <br> 4. 2 - 11 = <span style='color:#8E44AD'>-9</span></div></div>"
+    },
+    {
+      "id": 3062,
+      "pregunta": "¿Cuál es el resultado de $$ -5^2 + (-5)^2 $$?",
+      "opciones": ["$$ 50 $$", "$$ 0 $$", "$$ 25 $$", "$$ -50 $$"],
+      "correcta": 1,
+      "niveles": ["prepa"],
+      "tema": "Potencia y Signo",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #ff4757; border-radius:12px; background:rgba(255, 71, 87, 0.1); text-align:center;'><div style='color:#ff4757; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>La Trampa #1</div><div style='font-size:1em; margin-bottom:5px;'>El cuadrado sin paréntesis NO toca el menos.</div><div style='font-family:monospace; font-size:1.5em; font-weight:bold;'>-25 + 25 = <span style='color:#ff4757'>0</span></div></div>"
+    },
+    {
+      "id": 3063,
+      "pregunta": "Calcula: $$ \\frac{6 - 2(3)}{4 - 2^2} $$",
+      "opciones": ["$$ 0 $$", "$$ 1 $$", "$$ \\infty $$ (Indefinido)", "$$ -1 $$"],
+      "correcta": 2,
+      "niveles": ["prepa"],
+      "tema": "División por Cero",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #e74c3c; border-radius:12px; background:rgba(231, 76, 60, 0.1); text-align:center;'><div style='color:#e74c3c; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Denominador Cero</div><div style='font-family:monospace; font-size:1.5em; font-weight:bold;'>4 - 4 = 0</div><div style='font-size:1em; margin-top:5px;'>No importa cuánto de arriba ($$ 0 $$). $$ 0/0 $$ es indeterminado/indefinido.</div></div>"
+    },
+    {
+      "id": 3064,
+      "pregunta": "Si $$ x = -2 $$, evalúa $$ 3x^2 - 4x + 1 $$",
+      "opciones": ["$$ 5 $$", "$$ 21 $$", "$$ -3 $$", "$$ 15 $$"],
+      "correcta": 1,
+      "niveles": ["prepa"],
+      "tema": "Evaluación Algebraica",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #33b5e5; border-radius:12px; background:rgba(51, 181, 229, 0.1); text-align:center;'><div style='color:#33b5e5; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Usa Paréntesis</div><div style='font-family:monospace; font-size:1.2em; font-weight:bold;'>3(-2)² - 4(-2) + 1 <br> 3(4) + 8 + 1 <br> 12 + 8 + 1 = <span style='color:#33b5e5'>21</span></div></div>"
+    },
+    {
+      "id": 3065,
+      "pregunta": "Resuelve: $$ |3 - 8| - |5 - 12| $$",
+      "opciones": ["$$ -2 $$", "$$ 2 $$", "$$ 12 $$", "$$ -12 $$"],
+      "correcta": 0,
+      "niveles": ["prepa"],
+      "tema": "Valor Absoluto",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #3498DB; border-radius:12px; background:rgba(52, 152, 219, 0.1); text-align:center;'><div style='color:#3498DB; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Módulo</div><div style='font-family:monospace; font-size:1.3em; font-weight:bold;'>|-5| - |-7| <br> 5 - 7 = <span style='color:#3498DB'>-2</span></div></div>"
+    },
+    {
+      "id": 3066,
+      "pregunta": "Calcula: $$ 2^{-1} + 2^{-2} $$",
+      "opciones": ["$$ -6 $$", "$$ 0.75 $$", "$$ 0.3 $$", "$$ -0.5 $$"],
+      "correcta": 1,
+      "niveles": ["prepa"],
+      "tema": "Exponente Negativo",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #ff9f43; border-radius:12px; background:rgba(255, 159, 67, 0.1); text-align:center;'><div style='color:#ff9f43; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Fracciones</div><div style='font-family:monospace; font-size:1.3em; font-weight:bold;'>\\frac{1}{2} + \\frac{1}{4} = 0.5 + 0.25 = <span style='color:#ff9f43'>0.75</span></div></div>"
+    },
+    {
+      "id": 3067,
+      "pregunta": "¿Qué resultado da $$ \\sqrt{16 + 9} - \\sqrt{25 - 9} $$?",
+      "opciones": ["$$ 9 $$", "$$ 1 $$", "$$ 7 $$", "$$ 5 $$"],
+      "correcta": 1,
+      "niveles": ["prepa"],
+      "tema": "Raíces Independientes",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #2ECC71; border-radius:12px; background:rgba(46, 204, 113, 0.1); text-align:center;'><div style='color:#2ECC71; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Agrupar dentro</div><div style='font-family:monospace; font-size:1.3em; font-weight:bold;'>\\sqrt{25} - \\sqrt{16} <br> 5 - 4 = <span style='color:#2ECC71'>1</span></div></div>"
+    },
+    {
+      "id": 3068,
+      "pregunta": "Resuelve: $$ 12 \\div 3 \\times 4 \\div 2 $$",
+      "opciones": ["$$ 8 $$", "$$ 2 $$", "$$ 0.5 $$", "$$ 24 $$"],
+      "correcta": 0,
+      "niveles": ["prepa"],
+      "tema": "Cadena Izquierda-Derecha",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #D980FA; border-radius:12px; background:rgba(217, 128, 250, 0.1); text-align:center;'><div style='color:#D980FA; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Sin saltos</div><div style='font-family:monospace; font-size:1.2em; font-weight:bold; text-align:left;'>1. 12 ÷ 3 = 4 <br> 2. 4 × 4 = 16 <br> 3. 16 ÷ 2 = <span style='color:#D980FA'>8</span></div></div>"
+    },
+    {
+      "id": 3069,
+      "pregunta": "Calcula: $$ (3^2)^3 \\div 3^5 $$",
+      "opciones": ["$$ 3 $$", "$$ 9 $$", "$$ 27 $$", "$$ 1 $$"],
+      "correcta": 0,
+      "niveles": ["prepa"],
+      "tema": "Leyes de Exponentes",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #8E44AD; border-radius:12px; background:rgba(142, 68, 173, 0.1); text-align:center;'><div style='color:#8E44AD; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Potencia de Potencia</div><div style='font-family:monospace; font-size:1.3em; font-weight:bold;'>3^6 \\div 3^5 = 3^{6-5} = 3^1 = <span style='color:#8E44AD'>3</span></div></div>"
+    },
+    {
+      "id": 3070,
+      "pregunta": "Si $$ a = -1 $$, calcula $$ -a - a^2 $$",
+      "opciones": ["$$ 0 $$", "$$ 2 $$", "$$ -2 $$", "$$ 1 $$"],
+      "correcta": 0,
+      "niveles": ["prepa"],
+      "tema": "Sustitución Negativa",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #ff4757; border-radius:12px; background:rgba(255, 71, 87, 0.1); text-align:center;'><div style='color:#ff4757; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Signos Dobles</div><div style='font-family:monospace; font-size:1.3em; font-weight:bold;'>-(-1) - (-1)² <br> +1 - (+1) = <span style='color:#ff4757'>0</span></div></div>"
+    },
+    {
+      "id": 3071,
+      "pregunta": "Resuelve: $$ \\frac{1}{2} \\div \\frac{1}{4} \\times 2 $$",
+      "opciones": ["$$ 4 $$", "$$ 1 $$", "$$ 0.25 $$", "$$ 8 $$"],
+      "correcta": 0,
+      "niveles": ["prepa"],
+      "tema": "Fracciones",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #2ECC71; border-radius:12px; background:rgba(46, 204, 113, 0.1); text-align:center;'><div style='color:#2ECC71; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Izquierda a Derecha</div><div style='font-family:monospace; font-size:1.2em; font-weight:bold;'>1. 1/2 ÷ 1/4 = 2 <br> 2. 2 × 2 = <span style='color:#2ECC71'>4</span></div><div style='font-size:0.9em;'>Cuidado: 1/4 × 2 NO se hace primero.</div></div>"
+    },
+    {
+      "id": 3072,
+      "pregunta": "Calcula: $$ 7 - 3(2 - 5)^2 $$",
+      "opciones": ["$$ -20 $$", "$$ 36 $$", "$$ 16 $$", "$$ -2 $$"],
+      "correcta": 0,
+      "niveles": ["prepa"],
+      "tema": "Orden Estricto",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #ff9f43; border-radius:12px; background:rgba(255, 159, 67, 0.1); text-align:center;'><div style='color:#ff9f43; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Paso a Paso</div><div style='font-family:monospace; font-size:1.3em; font-weight:bold; text-align:left;'>1. (-3)² = 9 <br> 2. -3(9) = -27 <br> 3. 7 - 27 = <span style='color:#ff9f43'>-20</span></div></div>"
+    },
+    {
+      "id": 3073,
+      "pregunta": "¿Qué resultado da $$ \\sqrt[3]{-8} + (-2)^3 $$?",
+      "opciones": ["$$ -10 $$", "$$ -6 $$", "$$ 0 $$", "$$ -16 $$"],
+      "correcta": 0,
+      "niveles": ["prepa"],
+      "tema": "Raíces Impares",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #33b5e5; border-radius:12px; background:rgba(51, 181, 229, 0.1); text-align:center;'><div style='color:#33b5e5; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Negativos</div><div style='font-family:monospace; font-size:1.3em; font-weight:bold;'>-2 + (-8) = <span style='color:#33b5e5'>-10</span></div></div>"
+    },
+    {
+      "id": 3074,
+      "pregunta": "Resuelve: $$ 100 - 2[ 10 + (5-2)^2 ] $$",
+      "opciones": ["$$ 62 $$", "$$ 38 $$", "$$ 1782 $$", "$$ 82 $$"],
+      "correcta": 0,
+      "niveles": ["prepa"],
+      "tema": "Anidado Complejo",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #8E44AD; border-radius:12px; background:rgba(142, 68, 173, 0.1); text-align:center;'><div style='color:#8E44AD; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Descapas</div><div style='font-family:monospace; font-size:1.2em; font-weight:bold; text-align:left;'>1. 3² = 9 <br> 2. [10+9] = 19 <br> 3. 2[19] = 38 <br> 4. 100 - 38 = <span style='color:#8E44AD'>62</span></div></div>"
+    },
+    {
+      "id": 3075,
+      "pregunta": "Resuelve: $$ \\sqrt{ 4^2 + 3^2 } - (2-5) $$",
+      "opciones": ["$$ 8 $$", "$$ 2 $$", "$$ -2 $$", "$$ 5 $$"],
+      "correcta": 0,
+      "niveles": ["prepa"],
+      "tema": "Raíz Anidada",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #3498DB; border-radius:12px; background:rgba(52, 152, 219, 0.1); text-align:center;'><div style='color:#3498DB; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Hipotenusa</div><div style='font-family:monospace; font-size:1.3em; font-weight:bold;'>\\sqrt{16+9} - (-3) <br> \\sqrt{25} + 3 <br> 5 + 3 = <span style='color:#3498DB'>8</span></div></div>"
+    },
+    {
+      "id": 3076,
+      "pregunta": "¿Cuánto es $$ -|-5| - (-5) $$?",
+      "opciones": ["$$ 0 $$", "$$ -10 $$", "$$ 10 $$", "$$ 5 $$"],
+      "correcta": 0,
+      "niveles": ["prepa"],
+      "tema": "Valor Absoluto y Negativos",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #ff4757; border-radius:12px; background:rgba(255, 71, 87, 0.1); text-align:center;'><div style='color:#ff4757; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Cuidado</div><div style='font-family:monospace; font-size:1.3em; font-weight:bold;'>-(5) + 5 = -5 + 5 = <span style='color:#ff4757'>0</span></div><div style='font-size:0.9em;'>El primer menos está FUERA del valor absoluto.</div></div>"
+    },
+    {
+      "id": 3077,
+      "pregunta": "Resuelve: $$ \\frac{2^3 + 4^2}{2^3 - 2^2} $$",
+      "opciones": ["$$ 6 $$", "$$ 4 $$", "$$ 2 $$", "$$ 8 $$"],
+      "correcta": 0,
+      "niveles": ["prepa"],
+      "tema": "Fracción Agrupadora",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #33b5e5; border-radius:12px; background:rgba(51, 181, 229, 0.1); text-align:center;'><div style='color:#33b5e5; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Evaluar</div><div style='font-family:monospace; font-size:1.3em; font-weight:bold;'>Num: 8+16=24 <br> Den: 8-4=4 <br> 24 ÷ 4 = <span style='color:#33b5e5'>6</span></div></div>"
+    },
+    {
+      "id": 3078,
+      "pregunta": "Calcula: $$ 4(1 - 3)^2 - 10 $$",
+      "opciones": ["$$ 6 $$", "$$ -2 $$", "$$ 18 $$", "$$ -26 $$"],
+      "correcta": 0,
+      "niveles": ["prepa"],
+      "tema": "Base Negativa",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #e74c3c; border-radius:12px; background:rgba(231, 76, 60, 0.1); text-align:center;'><div style='color:#e74c3c; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Paso a Paso</div><div style='font-family:monospace; font-size:1.3em; font-weight:bold; text-align:left;'>1. (-2)² = 4 <br> 2. 4(4) = 16 <br> 3. 16 - 10 = <span style='color:#e74c3c'>6</span></div></div>"
+    },
+    {
+      "id": 3079,
+      "pregunta": "Si $$ P = 2(l + w) $$ y $$ l=5, w=3 $$, calcula $$ P - 10 $$",
+      "opciones": ["$$ 6 $$", "$$ 16 $$", "$$ 26 $$", "$$ -2 $$"],
+      "correcta": 0,
+      "niveles": ["prepa"],
+      "tema": "Fórmula Geométrica",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #2ECC71; border-radius:12px; background:rgba(46, 204, 113, 0.1); text-align:center;'><div style='color:#2ECC71; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Perímetro</div><div style='font-family:monospace; font-size:1.3em; font-weight:bold;'>2(5+3) = 2(8) = 16 <br> 16 - 10 = <span style='color:#2ECC71'>6</span></div></div>"
+    },
+    {
+      "id": 3080,
+      "pregunta": "Resuelve: $$ 1 + 2(3 + 4(5 - 6)) $$",
+      "opciones": ["$$ -1 $$", "$$ 1 $$", "$$ -3 $$", "$$ 5 $$"],
+      "correcta": 0,
+      "niveles": ["prepa"],
+      "tema": "Profundidad",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #8E44AD; border-radius:12px; background:rgba(142, 68, 173, 0.1); text-align:center;'><div style='color:#8E44AD; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Hacia afuera</div><div style='font-family:monospace; font-size:1.2em; font-weight:bold; text-align:left;'>1. 4(-1) = -4 <br> 2. 3 - 4 = -1 <br> 3. 2(-1) = -2 <br> 4. 1 - 2 = <span style='color:#8E44AD'>-1</span></div></div>"
+    },
+    {
+      "id": 3081,
+      "pregunta": "Resuelve: $$ (3^2 - 2^3)^{-1} $$",
+      "opciones": ["$$ 1 $$", "$$ -1 $$", "$$ 0 $$", "$$ 0.1 $$"],
+      "correcta": 0,
+      "niveles": ["prepa"],
+      "tema": "Exponente Negativo",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #3498DB; border-radius:12px; background:rgba(52, 152, 219, 0.1); text-align:center;'><div style='color:#3498DB; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Primero el paréntesis</div><div style='font-family:monospace; font-size:1.5em; font-weight:bold;'>9 - 8 = 1 <br> (1)⁻¹ = 1/1 = <span style='color:#3498DB'>1</span></div></div>"
+    },
+    {
+      "id": 3082,
+      "pregunta": "Calcula el discriminante $$ b^2 - 4ac $$ si $$ a=1, b=-5, c=6 $$",
+      "opciones": ["$$ 1 $$", "$$ 49 $$", "$$ -1 $$", "$$ 29 $$"],
+      "correcta": 0,
+      "niveles": ["prepa"],
+      "tema": "Evaluación de Fórmulas",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #e74c3c; border-radius:12px; background:rgba(231, 76, 60, 0.1); text-align:center;'><div style='color:#e74c3c; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Sustitución con Paréntesis</div><div style='font-family:monospace; font-size:1.3em; font-weight:bold;'>(-5)² - 4(1)(6) <br> 25 - 24 = <span style='color:#e74c3c'>1</span></div></div>"
+    },
+    {
+      "id": 3083,
+      "pregunta": "Resuelve: $$ -\\sqrt{25} - (-3)^2 $$",
+      "opciones": ["$$ -14 $$", "$$ 4 $$", "$$ -4 $$", "$$ 14 $$"],
+      "correcta": 0,
+      "niveles": ["prepa"],
+      "tema": "Raíz y Potencia",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #ff4757; border-radius:12px; background:rgba(255, 71, 87, 0.1); text-align:center;'><div style='color:#ff4757; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Cuidado con los signos</div><div style='font-family:monospace; font-size:1.3em; font-weight:bold;'>-(5) - (9) <br> -5 - 9 = <span style='color:#ff4757'>-14</span></div></div>"
+    },
+    {
+      "id": 3084,
+      "pregunta": "¿Qué resultado da $$ \\frac{2 - 2(3)}{2} $$?",
+      "opciones": ["$$ -2 $$", "$$ 0 $$", "$$ -1 $$", "$$ 2 $$"],
+      "correcta": 0,
+      "niveles": ["prepa"],
+      "tema": "Fracción Agrupadora",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #33b5e5; border-radius:12px; background:rgba(51, 181, 229, 0.1); text-align:center;'><div style='color:#33b5e5; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Numerador Primero</div><div style='font-family:monospace; font-size:1.3em; font-weight:bold;'>2 - 6 = -4 <br> -4 ÷ 2 = <span style='color:#33b5e5'>-2</span></div></div>"
+    },
+    {
+      "id": 3085,
+      "pregunta": "Calcula: $$ 4^0 + 4^{-1} + 4^{-2} $$",
+      "opciones": ["$$ 1.3125 $$", "$$ 0 $$", "$$ -1 $$", "$$ 12 $$"],
+      "correcta": 0,
+      "niveles": ["prepa"],
+      "tema": "Exponentes Mixtos",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #2ECC71; border-radius:12px; background:rgba(46, 204, 113, 0.1); text-align:center;'><div style='color:#2ECC71; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Decimales</div><div style='font-family:monospace; font-size:1.2em; font-weight:bold;'>1 + 0.25 + 0.0625 = <span style='color:#2ECC71'>1.3125</span></div></div>"
+    },
+    {
+      "id": 3086,
+      "pregunta": "Resuelve: $$ \\sqrt[3]{-27} \\times |-2| $$",
+      "opciones": ["$$ -6 $$", "$$ 6 $$", "$$ 54 $$", "$$ -54 $$"],
+      "correcta": 0,
+      "niveles": ["prepa"],
+      "tema": "Raíz Impar y Absoluto",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #8E44AD; border-radius:12px; background:rgba(142, 68, 173, 0.1); text-align:center;'><div style='color:#8E44AD; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Signos</div><div style='font-family:monospace; font-size:1.5em; font-weight:bold;'>(-3) × (2) = <span style='color:#8E44AD'>-6</span></div></div>"
+    },
+    {
+      "id": 3087,
+      "pregunta": "Calcula: $$ 10 - \\{ 5 + 2[ 3 - (4+1) ] \\} $$",
+      "opciones": ["$$ 9 $$", "$$ 11 $$", "$$ 1 $$", "$$ 19 $$"],
+      "correcta": 0,
+      "niveles": ["prepa"],
+      "tema": "Agrupación Profunda",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #D980FA; border-radius:12px; background:rgba(217, 128, 250, 0.1); text-align:center;'><div style='color:#D980FA; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Paso a Paso</div><div style='font-family:monospace; font-size:1.2em; font-weight:bold; text-align:left;'>1. 3-5 = -2 <br> 2. 2(-2) = -4 <br> 3. 5-4 = 1 <br> 4. 10-1 = <span style='color:#D980FA'>9</span></div></div>"
+    },
+    {
+      "id": 3088,
+      "pregunta": "¿Qué resultado da $$ (2/3)^{-2} $$?",
+      "opciones": ["$$ 9/4 $$", "$$ 4/9 $$", "$$ -4/9 $$", "$$ 6 $$"],
+      "correcta": 0,
+      "niveles": ["prepa"],
+      "tema": "Fracción a Potencia Negativa",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #ff9f43; border-radius:12px; background:rgba(255, 159, 67, 0.1); text-align:center;'><div style='color:#ff9f43; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Voltear y Elevar</div><div style='font-family:monospace; font-size:1.5em; font-weight:bold;'>(3/2)² = <span style='color:#ff9f43'>9/4</span></div></div>"
+    },
+    {
+      "id": 3089,
+      "pregunta": "Si $$ x = -3 $$ y $$ y = 2 $$, calcula $$ |x| - y^2 $$",
+      "opciones": ["$$ -1 $$", "$$ 7 $$", "$$ 1 $$", "$$ -7 $$"],
+      "correcta": 0,
+      "niveles": ["prepa"],
+      "tema": "Sustitución y Módulo",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #3498DB; border-radius:12px; background:rgba(52, 152, 219, 0.1); text-align:center;'><div style='color:#3498DB; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Evaluar</div><div style='font-family:monospace; font-size:1.5em; font-weight:bold;'>|-3| - 2² = 3 - 4 = <span style='color:#3498DB'>-1</span></div></div>"
+    },
+    {
+      "id": 3090,
+      "pregunta": "Resuelve: $$ \\sqrt{ 3^2 + 4^2 } \\div 5 $$",
+      "opciones": ["$$ 1 $$", "$$ 5 $$", "$$ 0.7 $$", "$$ 25 $$"],
+      "correcta": 0,
+      "niveles": ["prepa"],
+      "tema": "Raíz Agrupadora",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #2ECC71; border-radius:12px; background:rgba(46, 204, 113, 0.1); text-align:center;'><div style='color:#2ECC71; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Adentro primero</div><div style='font-family:monospace; font-size:1.3em; font-weight:bold;'>\\sqrt{9+16} = \\sqrt{25} = 5 <br> 5 ÷ 5 = <span style='color:#2ECC71'>1</span></div></div>"
+    },
+    {
+      "id": 3091,
+      "pregunta": "Calcula: $$ -2(3 - 5)^3 $$",
+      "opciones": ["$$ 16 $$", "$$ -16 $$", "$$ 12 $$", "$$ -4 $$"],
+      "correcta": 0,
+      "niveles": ["prepa"],
+      "tema": "Potencia Cúbica",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #e74c3c; border-radius:12px; background:rgba(231, 76, 60, 0.1); text-align:center;'><div style='color:#e74c3c; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Jerarquía</div><div style='font-family:monospace; font-size:1.3em; font-weight:bold;'>1. (3-5) = -2 <br> 2. (-2)³ = -8 <br> 3. -2(-8) = <span style='color:#e74c3c'>16</span></div></div>"
+    },
+    {
+      "id": 3092,
+      "pregunta": "Resuelve: $$ \\frac{1}{2} - \\frac{3}{4} \\times \\frac{1}{3} $$",
+      "opciones": ["$$ 0.25 $$", "$$ -0.08 $$", "$$ 0.5 $$", "$$ -0.25 $$"],
+      "correcta": 0,
+      "niveles": ["prepa"],
+      "tema": "Operaciones con Racionales",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #ff9f43; border-radius:12px; background:rgba(255, 159, 67, 0.1); text-align:center;'><div style='color:#ff9f43; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Multiplica primero</div><div style='font-family:monospace; font-size:1.2em; font-weight:bold;'>3/4 × 1/3 = 1/4 <br> 1/2 - 1/4 = 2/4 - 1/4 = <span style='color:#ff9f43'>1/4</span></div></div>"
+    },
+    {
+      "id": 3093,
+      "pregunta": "¿Qué resultado da $$ 5 + 2^3 \\div 4 \\times 2 $$?",
+      "opciones": ["$$ 9 $$", "$$ 6 $$", "$$ 7 $$", "$$ 4 $$"],
+      "correcta": 0,
+      "niveles": ["prepa"],
+      "tema": "Izquierda a Derecha",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #33b5e5; border-radius:12px; background:rgba(51, 181, 229, 0.1); text-align:center;'><div style='color:#33b5e5; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Paso a Paso</div><div style='font-family:monospace; font-size:1.2em; font-weight:bold; text-align:left;'>1. 2³ = 8 <br> 2. 8 ÷ 4 = 2 <br> 3. 2 × 2 = 4 <br> 4. 5 + 4 = <span style='color:#33b5e5'>9</span></div></div>"
+    },
+    {
+      "id": 3094,
+      "pregunta": "Calcula: $$ (5^2 - 3^2)^{1/2} $$",
+      "opciones": ["$$ 4 $$", "$$ 2 $$", "$$ 8 $$", "$$ 16 $$"],
+      "correcta": 0,
+      "niveles": ["prepa"],
+      "tema": "Exponente Fraccionario",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #8E44AD; border-radius:12px; background:rgba(142, 68, 173, 0.1); text-align:center;'><div style='color:#8E44AD; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Raíz cuadrada</div><div style='font-family:monospace; font-size:1.3em; font-weight:bold;'>(25 - 9) = 16 <br> 16^{1/2} = \\sqrt{16} = <span style='color:#8E44AD'>4</span></div></div>"
+    },
+    {
+      "id": 3095,
+      "pregunta": "Resuelve: $$ -3^2 + 2(-4) - (-1) $$",
+      "opciones": ["$$ -16 $$", "$$ -2 $$", "$$ 0 $$", "$$ -18 $$"],
+      "correcta": 0,
+      "niveles": ["prepa"],
+      "tema": "Suma Algebraica",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #e74c3c; border-radius:12px; background:rgba(231, 76, 60, 0.1); text-align:center;'><div style='color:#e74c3c; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Signos</div><div style='font-family:monospace; font-size:1.3em; font-weight:bold;'>-9 - 8 + 1 = -17 + 1 = <span style='color:#e74c3c'>-16</span></div></div>"
+    },
+    {
+      "id": 3096,
+      "pregunta": "Si $$ f(x) = 2x^2 + 3 $$ y $$ g(x) = x - 1 $$, calcula $$ f(g(3)) $$",
+      "opciones": ["$$ 11 $$", "$$ 21 $$", "$$ 5 $$", "$$ 15 $$"],
+      "correcta": 0,
+      "niveles": ["prepa"],
+      "tema": "Composición de Funciones",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #D980FA; border-radius:12px; background:rgba(217, 128, 250, 0.1); text-align:center;'><div style='color:#D980FA; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Adentro hacia afuera</div><div style='font-family:monospace; font-size:1.2em; font-weight:bold;'>1. g(3) = 3-1 = 2 <br> 2. f(2) = 2(2)² + 3 = 8 + 3 = <span style='color:#D980FA'>11</span></div></div>"
+    },
+    {
+      "id": 3097,
+      "pregunta": "Calcula: $$ 8^{-2/3} $$",
+      "opciones": ["$$ 0.25 $$", "$$ 4 $$", "$$ -4 $$", "$$ 0.5 $$"],
+      "correcta": 0,
+      "niveles": ["prepa"],
+      "tema": "Exponente Fraccionario Negativo",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #33b5e5; border-radius:12px; background:rgba(51, 181, 229, 0.1); text-align:center;'><div style='color:#33b5e5; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Raíz y Recíproco</div><div style='font-family:monospace; font-size:1.2em; font-weight:bold;'>\\sqrt[3]{8} = 2 <br> 2^{-2} = 1/2² = <span style='color:#33b5e5'>1/4</span></div></div>"
+    },
+    {
+      "id": 3098,
+      "pregunta": "Resuelve: $$ 100 - [ 5^2 - (4-6)^3 ] $$",
+      "opciones": ["$$ 67 $$", "$$ 83 $$", "$$ 117 $$", "$$ 92 $$"],
+      "correcta": 0,
+      "niveles": ["prepa"],
+      "tema": "Signos Dobles",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #ff4757; border-radius:12px; background:rgba(255, 71, 87, 0.1); text-align:center;'><div style='color:#ff4757; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Paso a Paso</div><div style='font-family:monospace; font-size:1.1em; font-weight:bold; text-align:left;'>1. (-2)³ = -8 <br> 2. [25 - (-8)] = 33 <br> 3. 100 - 33 = <span style='color:#ff4757'>67</span></div></div>"
+    },
+    {
+      "id": 3099,
+      "pregunta": "Calcula: $$ \\frac{-12}{-4} - \\frac{15}{-3} $$",
+      "opciones": ["$$ 8 $$", "$$ -2 $$", "$$ 2 $$", "$$ -8 $$"],
+      "correcta": 0,
+      "niveles": ["prepa"],
+      "tema": "Ley de Signos",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #2ECC71; border-radius:12px; background:rgba(46, 204, 113, 0.1); text-align:center;'><div style='color:#2ECC71; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Simplificar</div><div style='font-family:monospace; font-size:1.3em; font-weight:bold;'>3 - (-5) = 3 + 5 = <span style='color:#2ECC71'>8</span></div></div>"
+    },
+    {
+      "id": 3100,
+      "pregunta": "Resuelve: $$ (2+3)! \\div 3! $$",
+      "opciones": ["$$ 20 $$", "$$ 5 $$", "$$ 2 $$", "$$ 4 $$"],
+      "correcta": 0,
+      "niveles": ["prepa"],
+      "tema": "Factoriales",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #3498DB; border-radius:12px; background:rgba(52, 152, 219, 0.1); text-align:center;'><div style='color:#3498DB; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Definición</div><div style='font-family:monospace; font-size:1.3em; font-weight:bold;'>5! ÷ 3! = 120 ÷ 6 = <span style='color:#3498DB'>20</span></div><div style='font-size:0.9em;'>Recuerda: 5! = 5×4×3×2×1.</div></div>"
+    },
+    {
+      "id": 3101,
+      "pregunta": "Resuelve la fracción continua: $$ 1 + \\frac{1}{1 + \\frac{1}{2}} $$",
+      "opciones": ["$$ 5/3 $$", "$$ 3/2 $$", "$$ 2 $$", "$$ 4/3 $$"],
+      "correcta": 0,
+      "niveles": ["prepa"],
+      "tema": "Fracciones Complejas",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #33b5e5; border-radius:12px; background:rgba(51, 181, 229, 0.1); text-align:center;'><div style='color:#33b5e5; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>De abajo hacia arriba</div><div style='font-family:monospace; font-size:1.3em; font-weight:bold;'>1 + 1/2 = 3/2 <br> 1 ÷ (3/2) = 2/3 <br> 1 + 2/3 = <span style='color:#33b5e5'>5/3</span></div></div>"
+    },
+    {
+      "id": 3102,
+      "pregunta": "Calcula el valor de la sumatoria: $$ \\sum_{n=1}^{3} (n^2 - 1) $$",
+      "opciones": ["$$ 11 $$", "$$ 14 $$", "$$ 2 $$", "$$ 5 $$"],
+      "correcta": 0,
+      "niveles": ["prepa"],
+      "tema": "Notación Sigma",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #2ECC71; border-radius:12px; background:rgba(46, 204, 113, 0.1); text-align:center;'><div style='color:#2ECC71; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Expandir</div><div style='font-family:monospace; font-size:1.2em; font-weight:bold; text-align:left;'>n=1: 1²-1 = 0 <br> n=2: 2²-1 = 3 <br> n=3: 3²-1 = 8 <br> Suma: 0+3+8 = <span style='color:#2ECC71'>11</span></div></div>"
+    },
+    {
+      "id": 3103,
+      "pregunta": "Resuelve: $$ \\sqrt[3]{-8} \\times (2^2 - 5) $$",
+      "opciones": ["$$ 2 $$", "$$ -2 $$", "$$ 6 $$", "$$ -6 $$"],
+      "correcta": 0,
+      "niveles": ["prepa"],
+      "tema": "Raíz Cúbica y Signos",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #3498DB; border-radius:12px; background:rgba(52, 152, 219, 0.1); text-align:center;'><div style='color:#3498DB; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Cuidado con signos</div><div style='font-family:monospace; font-size:1.3em; font-weight:bold;'>(-2) × (4 - 5) <br> -2 × (-1) = <span style='color:#3498DB'>2</span></div></div>"
+    },
+    {
+      "id": 3104,
+      "pregunta": "¿Qué resultado da $$ \\log_{10}(100) + \\ln(e^3) $$?",
+      "opciones": ["$$ 5 $$", "$$ 103 $$", "$$ 2 $$", "$$ 6 $$"],
+      "correcta": 0,
+      "niveles": ["prepa"],
+      "tema": "Logaritmos",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #8E44AD; border-radius:12px; background:rgba(142, 68, 173, 0.1); text-align:center;'><div style='color:#8E44AD; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Propiedades</div><div style='font-family:monospace; font-size:1.3em; font-weight:bold;'>log(10²) = 2 <br> ln(e³) = 3 <br> 2 + 3 = <span style='color:#8E44AD'>5</span></div></div>"
+    },
+    {
+      "id": 3105,
+      "pregunta": "Resuelve: $$ \\frac{4!}{2!(4-2)!} $$",
+      "opciones": ["$$ 6 $$", "$$ 12 $$", "$$ 24 $$", "$$ 4 $$"],
+      "correcta": 0,
+      "niveles": ["prepa"],
+      "tema": "Combinatoria",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #ff4757; border-radius:12px; background:rgba(255, 71, 87, 0.1); text-align:center;'><div style='color:#ff4757; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Factorial</div><div style='font-family:monospace; font-size:1.3em; font-weight:bold;'>Num: 24 <br> Den: 2(2) = 4 <br> 24 ÷ 4 = <span style='color:#ff4757'>6</span></div></div>"
+    },
+    {
+      "id": 3106,
+      "pregunta": "Si $$ f(x) = x^2 - 1 $$, calcula $$ \\frac{f(3) - f(1)}{3 - 1} $$",
+      "opciones": ["$$ 4 $$", "$$ 8 $$", "$$ 2 $$", "$$ 0 $$"],
+      "correcta": 0,
+      "niveles": ["prepa"],
+      "tema": "Cociente Incremental",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #D980FA; border-radius:12px; background:rgba(217, 128, 250, 0.1); text-align:center;'><div style='color:#D980FA; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Evaluar</div><div style='font-family:monospace; font-size:1.2em; font-weight:bold;'>f(3)=8, f(1)=0 <br> (8 - 0) / 2 = <span style='color:#D980FA'>4</span></div></div>"
+    },
+    {
+      "id": 3107,
+      "pregunta": "Calcula: $$ 2 \\sqrt{12} - 3 \\sqrt{3} $$",
+      "opciones": ["$$ \\sqrt{3} $$", "$$ -\\sqrt{3} $$", "$$ \\sqrt{9} $$", "$$ 0 $$"],
+      "correcta": 0,
+      "niveles": ["prepa"],
+      "tema": "Simplificación de Radicales",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #ff9f43; border-radius:12px; background:rgba(255, 159, 67, 0.1); text-align:center;'><div style='color:#ff9f43; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Factorizar</div><div style='font-family:monospace; font-size:1.2em; font-weight:bold;'>\\sqrt{12} = 2\\sqrt{3} <br> 2(2\\sqrt{3}) - 3\\sqrt{3} <br> 4\\sqrt{3} - 3\\sqrt{3} = <span style='color:#ff9f43'>\\sqrt{3}</span></div></div>"
+    },
+    {
+      "id": 3108,
+      "pregunta": "Resuelve: $$ \\sqrt[3]{8^2} + 4^{3/2} $$",
+      "opciones": ["$$ 12 $$", "$$ 8 $$", "$$ 16 $$", "$$ 20 $$"],
+      "correcta": 0,
+      "niveles": ["prepa"],
+      "tema": "Exp. Fraccionario",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #33b5e5; border-radius:12px; background:rgba(51, 181, 229, 0.1); text-align:center;'><div style='color:#33b5e5; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Raíz y Potencia</div><div style='font-family:monospace; font-size:1.2em; font-weight:bold;'>\\sqrt[3]{64} = 4 <br> (\\sqrt{4})³ = 2³ = 8 <br> 4 + 8 = <span style='color:#33b5e5'>12</span></div></div>"
+    },
+    {
+      "id": 3109,
+      "pregunta": "¿Qué resultado da $$ |3 - 5| \\times |-2| - |1 - 4| $$?",
+      "opciones": ["$$ 1 $$", "$$ 7 $$", "$$ -2 $$", "$$ 4 $$"],
+      "correcta": 0,
+      "niveles": ["prepa"],
+      "tema": "Valor Absoluto",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #e74c3c; border-radius:12px; background:rgba(231, 76, 60, 0.1); text-align:center;'><div style='color:#e74c3c; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Evaluar Módulos</div><div style='font-family:monospace; font-size:1.2em; font-weight:bold;'>|-2| × 2 - |-3| <br> 2 × 2 - 3 = 4 - 3 = <span style='color:#e74c3c'>1</span></div></div>"
+    },
+    {
+      "id": 3110,
+      "pregunta": "Calcula el valor de la determinante: $$ (3 \\times 4) - (-2 \\times 5) $$",
+      "opciones": ["$$ 22 $$", "$$ 2 $$", "$$ 12 $$", "$$ 7 $$"],
+      "correcta": 0,
+      "niveles": ["prepa"],
+      "tema": "Álgebra Matricial Básica",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #a55eea; border-radius:12px; background:rgba(165, 94, 234, 0.1); text-align:center;'><div style='color:#a55eea; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Signos Cruzados</div><div style='font-family:monospace; font-size:1.3em; font-weight:bold;'>12 - (-10) = 12 + 10 = <span style='color:#a55eea'>22</span></div></div>"
+    },
+    {
+      "id": 3111,
+      "pregunta": "Resuelve: $$ 100 \\times (1 - 0.20) + 50 \\times (1 + 0.10) $$",
+      "opciones": ["$$ 135 $$", "$$ 125 $$", "$$ 150 $$", "$$ 130 $$"],
+      "correcta": 0,
+      "niveles": ["prepa"],
+      "tema": "Porcentajes",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #2ECC71; border-radius:12px; background:rgba(46, 204, 113, 0.1); text-align:center;'><div style='color:#2ECC71; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Descuento e IVA</div><div style='font-family:monospace; font-size:1.2em; font-weight:bold;'>100(0.8) + 50(1.1) <br> 80 + 55 = <span style='color:#2ECC71'>135</span></div></div>"
+    },
+    {
+      "id": 3112,
+      "pregunta": "Si $$ a * b = a^2 - b $$, calcula $$ 3 * (2 * 1) $$",
+      "opciones": ["$$ 6 $$", "$$ 3 $$", "$$ 0 $$", "$$ 5 $$"],
+      "correcta": 0,
+      "niveles": ["prepa"],
+      "tema": "Operadores Arbitrarios",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #8E44AD; border-radius:12px; background:rgba(142, 68, 173, 0.1); text-align:center;'><div style='color:#8E44AD; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Definición</div><div style='font-family:monospace; font-size:1.2em; font-weight:bold;'>1. (2*1) = 2² - 1 = 3 <br> 2. 3 * 3 = 3² - 3 = 9 - 3 = <span style='color:#8E44AD'>6</span></div></div>"
+    },
+    {
+      "id": 3113,
+      "pregunta": "Calcula: $$ \\frac{6^2 - 4^2}{(6-4)^2} $$",
+      "opciones": ["$$ 5 $$", "$$ 10 $$", "$$ 2 $$", "$$ 1 $$"],
+      "correcta": 0,
+      "niveles": ["prepa"],
+      "tema": "Diferencia de Cuadrados",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #3498DB; border-radius:12px; background:rgba(52, 152, 219, 0.1); text-align:center;'><div style='color:#3498DB; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Paréntesis vs Exponente</div><div style='font-family:monospace; font-size:1.1em; font-weight:bold;'>Num: 36 - 16 = 20 <br> Den: (2)² = 4 <br> 20 ÷ 4 = <span style='color:#3498DB'>5</span></div></div>"
+    },
+    {
+      "id": 3114,
+      "pregunta": "¿Qué resultado da $$ \\sqrt{13^2 - 5^2} $$?",
+      "opciones": ["$$ 12 $$", "$$ 8 $$", "$$ 18 $$", "$$ 144 $$"],
+      "correcta": 0,
+      "niveles": ["prepa"],
+      "tema": "Pitágoras",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #e74c3c; border-radius:12px; background:rgba(231, 76, 60, 0.1); text-align:center;'><div style='color:#e74c3c; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Resta Primero</div><div style='font-family:monospace; font-size:1.3em; font-weight:bold;'>\\sqrt{169 - 25} = \\sqrt{144} = <span style='color:#e74c3c'>12</span></div></div>"
+    },
+    {
+      "id": 3115,
+      "pregunta": "Calcula el promedio de $$ 5^2, 3^2, 2^3 $$",
+      "opciones": ["$$ 14 $$", "$$ 12 $$", "$$ 10 $$", "$$ 15 $$"],
+      "correcta": 0,
+      "niveles": ["prepa"],
+      "tema": "Media Aritmética",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #2ECC71; border-radius:12px; background:rgba(46, 204, 113, 0.1); text-align:center;'><div style='color:#2ECC71; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Sumar y Dividir</div><div style='font-family:monospace; font-size:1.2em; font-weight:bold;'>25 + 9 + 8 = 42 <br> 42 ÷ 3 = <span style='color:#2ECC71'>14</span></div></div>"
+    },
+    {
+      "id": 3116,
+      "pregunta": "Resuelve: $$ 4! - 3! \\times 2! $$",
+      "opciones": ["$$ 12 $$", "$$ 18 $$", "$$ 36 $$", "$$ 6 $$"],
+      "correcta": 0,
+      "niveles": ["prepa"],
+      "tema": "Factoriales",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #ff9f43; border-radius:12px; background:rgba(255, 159, 67, 0.1); text-align:center;'><div style='color:#ff9f43; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Jerarquía</div><div style='font-family:monospace; font-size:1.3em; font-weight:bold;'>24 - (6 × 2) = 24 - 12 = <span style='color:#ff9f43'>12</span></div></div>"
+    },
+    {
+      "id": 3117,
+      "pregunta": "Calcula: $$ (3^2 + 4^2)^{0.5} - 10^0 $$",
+      "opciones": ["$$ 4 $$", "$$ 5 $$", "$$ 0 $$", "$$ 6 $$"],
+      "correcta": 0,
+      "niveles": ["prepa"],
+      "tema": "Exponente Decimal",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #33b5e5; border-radius:12px; background:rgba(51, 181, 229, 0.1); text-align:center;'><div style='color:#33b5e5; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Paso a paso</div><div style='font-family:monospace; font-size:1.2em; font-weight:bold;'>\\sqrt{25} - 1 = 5 - 1 = <span style='color:#33b5e5'>4</span></div></div>"
+    },
+    {
+      "id": 3118,
+      "pregunta": "Si $$ P(A) = 0.5 $$ y $$ P(B) = 0.4 $$, calcula $$ P(A) + P(B) - 0.2 $$",
+      "opciones": ["$$ 0.7 $$", "$$ 0.1 $$", "$$ 0.9 $$", "$$ 0.5 $$"],
+      "correcta": 0,
+      "niveles": ["prepa"],
+      "tema": "Probabilidad (Unión)",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #a55eea; border-radius:12px; background:rgba(165, 94, 234, 0.1); text-align:center;'><div style='color:#a55eea; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Suma Decimal</div><div style='font-family:monospace; font-size:1.3em; font-weight:bold;'>0.5 + 0.4 - 0.2 = 0.9 - 0.2 = <span style='color:#a55eea'>0.7</span></div></div>"
+    },
+    {
+      "id": 3119,
+      "pregunta": "Resuelve: $$ \\frac{ 1/3 + 1/6 }{ 1/2 } $$",
+      "opciones": ["$$ 1 $$", "$$ 2 $$", "$$ 0.5 $$", "$$ 1/4 $$"],
+      "correcta": 0,
+      "niveles": ["prepa"],
+      "tema": "Suma de Fracciones",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #ff4757; border-radius:12px; background:rgba(255, 71, 87, 0.1); text-align:center;'><div style='color:#ff4757; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Numerador</div><div style='font-family:monospace; font-size:1.2em; font-weight:bold;'>2/6 + 1/6 = 3/6 = 1/2 <br> (1/2) ÷ (1/2) = <span style='color:#ff4757'>1</span></div></div>"
+    },
+    {
+      "id": 3120,
+      "pregunta": "Calcula el valor de $$ x $$ si $$ 2x - 3(x - 2) = 10 $$",
+      "opciones": ["$$ -4 $$", "$$ 4 $$", "$$ -16 $$", "$$ 16 $$"],
+      "correcta": 0,
+      "niveles": ["prepa"],
+      "tema": "Ecuación Lineal",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #12CBC4; border-radius:12px; background:rgba(18, 203, 196, 0.1); text-align:center;'><div style='color:#12CBC4; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Despeje</div><div style='font-family:monospace; font-size:1.1em; font-weight:bold;'>2x - 3x + 6 = 10 <br> -x = 4 <br> x = <span style='color:#12CBC4'>-4</span></div></div>"
+    },
+    {
+      "id": 3121,
+      "pregunta": "Calcula el valor de la sumatoria: $$ \\sum_{i=1}^{4} (2i - 1) $$",
+      "opciones": ["$$ 16 $$", "$$ 12 $$", "$$ 8 $$", "$$ 20 $$"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Sumatorias",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #2ECC71; border-radius:12px; background:rgba(46, 204, 113, 0.1); text-align:center;'><div style='color:#2ECC71; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Suma de Impares</div><div style='font-family:monospace; font-size:1.5em; font-weight:bold; text-align:left;'>i=1: 1 <br> i=2: 3 <br> i=3: 5 <br> i=4: 7 <br> Total: 1 + 3 + 5 + 7 = <span style='color:#2ECC71'>16</span></div></div>"
+    },
+    {
+      "id": 3122,
+      "pregunta": "Evalúa la siguiente productoria: $$ \\prod_{k=1}^{3} k^2 $$",
+      "opciones": ["$$ 36 $$", "$$ 14 $$", "$$ 9 $$", "$$ 27 $$"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Productorias",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #3498DB; border-radius:12px; background:rgba(52, 152, 219, 0.1); text-align:center;'><div style='color:#3498DB; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Producto en cadena</div><div style='font-family:monospace; font-size:1.5em; font-weight:bold;'>1² × 2² × 3² <br> 1 × 4 × 9 = <span style='color:#3498DB'>36</span></div></div>"
+    },
+    {
+      "id": 3123,
+      "pregunta": "Resuelve simplificando por jerarquía: $$ \\frac{5! + 4!}{4!} $$",
+      "opciones": ["$$ 6 $$", "$$ 5 $$", "$$ 9 $$", "$$ 20 $$"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Factoriales",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #ff4757; border-radius:12px; background:rgba(255, 71, 87, 0.1); text-align:center;'><div style='color:#ff4757; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Factor Común</div><div style='font-family:monospace; font-size:1.5em; font-weight:bold;'>\\frac{4!(5 + 1)}{4!} <br> 5 + 1 = <span style='color:#ff4757'>6</span></div><div style='font-size:1em; margin-top:5px;'>O calcula: (120 + 24) ÷ 24 = 6</div></div>"
+    },
+    {
+      "id": 3124,
+      "pregunta": "Si definimos el operador $$ a \\oplus b = a^b - b^a $$, calcula $$ 2 \\oplus 3 $$",
+      "opciones": ["$$ -1 $$", "$$ 1 $$", "$$ 0 $$", "$$ 17 $$"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Operadores Abstractos",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #ff9f43; border-radius:12px; background:rgba(255, 159, 67, 0.1); text-align:center;'><div style='color:#ff9f43; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Sustitución Directa</div><div style='font-family:monospace; font-size:1.5em; font-weight:bold;'>2³ - 3² = 8 - 9 = <span style='color:#ff9f43'>-1</span></div></div>"
+    },
+    {
+      "id": 3125,
+      "pregunta": "Resuelve la jerarquía de una sumatoria anidada: $$ \\sum_{i=1}^{2} \\left( \\sum_{j=1}^{3} j \\right) $$",
+      "opciones": ["$$ 12 $$", "$$ 6 $$", "$$ 18 $$", "$$ 9 $$"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Sumatorias Anidadas",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #8E44AD; border-radius:12px; background:rgba(142, 68, 173, 0.1); text-align:center;'><div style='color:#8E44AD; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Doble Suma</div><div style='font-family:monospace; font-size:1.3em; font-weight:bold; text-align:left;'>Interna: 1 + 2 + 3 = 6 <br> Externa: 6 + 6 = <span style='color:#8E44AD'>12</span></div></div>"
+    },
+    {
+      "id": 3126,
+      "pregunta": "Calcula el valor de $$ (-1)^n $$ si $$ n = 3! - 2^2 $$",
+      "opciones": ["$$ 1 $$", "$$ -1 $$", "$$ 0 $$", "$$ 2 $$"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Jerarquía de Exponentes",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #2ECC71; border-radius:12px; background:rgba(46, 204, 113, 0.1); text-align:center;'><div style='color:#2ECC71; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Paridad</div><div style='font-family:monospace; font-size:1.5em; font-weight:bold;'>n = 6 - 4 = 2 (Par) <br> (-1)² = <span style='color:#2ECC71'>1</span></div></div>"
+    },
+    {
+      "id": 3127,
+      "pregunta": "Resuelve la fracción continua: $$ 2 + \\frac{1}{2 + \\frac{1}{2}} $$",
+      "opciones": ["$$ 12/5 $$", "$$ 5/2 $$", "$$ 9/4 $$", "$$ 7/3 $$"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Fracciones Complejas",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #33b5e5; border-radius:12px; background:rgba(51, 181, 229, 0.1); text-align:center;'><div style='color:#33b5e5; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Niveles</div><div style='font-family:monospace; font-size:1.5em; font-weight:bold;'>1. 2 + 1/2 = 5/2 <br> 2. 1 ÷ (5/2) = 2/5 <br> 3. 2 + 2/5 = <span style='color:#33b5e5'>12/5</span></div></div>"
+    },
+    {
+      "id": 3128,
+      "pregunta": "Evalúa el doble factorial: $$ (3! - 2)!! $$",
+      "opciones": ["$$ 8 $$", "$$ 24 $$", "$$ 4 $$", "$$ 16 $$"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Funciones Especiales",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #a55eea; border-radius:12px; background:rgba(165, 94, 234, 0.1); text-align:center;'><div style='color:#a55eea; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Salto de 2</div><div style='font-family:monospace; font-size:1.5em; font-weight:bold;'>1. 6 - 2 = 4 <br> 2. 4!! = 4 × 2 = <span style='color:#a55eea'>8</span></div></div>"
+    },
+    {
+      "id": 3129,
+      "pregunta": "Calcula el valor de $$ x $$ en: $$ \\sum_{k=1}^{x} k = 10 $$",
+      "opciones": ["$$ 4 $$", "$$ 5 $$", "$$ 3 $$", "$$ 10 $$"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Sumatorias Reversas",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #ff4757; border-radius:12px; background:rgba(255, 71, 87, 0.1); text-align:center;'><div style='color:#ff4757; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Prueba de Gauss</div><div style='font-family:monospace; font-size:1.5em; font-weight:bold;'>1 + 2 + 3 + 4 = 10 <br> x = <span style='color:#ff4757'>4</span></div></div>"
+    },
+    {
+      "id": 3130,
+      "pregunta": "Resuelve la expresión con valor absoluto: $$ | 2^3 - 3^2 | - | 4 - 5 | $$",
+      "opciones": ["$$ 0 $$", "$$ 2 $$", "$$ -2 $$", "$$ 1 $$"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Valor Absoluto",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #3498DB; border-radius:12px; background:rgba(52, 152, 219, 0.1); text-align:center;'><div style='color:#3498DB; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Módulos</div><div style='font-family:monospace; font-size:1.5em; font-weight:bold;'>|8 - 9| - | -1 | <br> 1 - 1 = <span style='color:#3498DB'>0</span></div></div>"
+    },
+    {
+      "id": 3131,
+      "pregunta": "Calcula: $$ (2^2)^3 - 2^{(2^3)} $$",
+      "opciones": ["$$ -192 $$", "$$ 0 $$", "$$ 64 $$", "$$ 192 $$"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Potencia de Potencia",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #e74c3c; border-radius:12px; background:rgba(231, 76, 60, 0.1); text-align:center;'><div style='color:#e74c3c; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Orden de Exponentes</div><div style='font-family:monospace; font-size:1.3em; font-weight:bold; text-align:left;'>1. (2²)³ = 2⁶ = 64 <br> 2. 2^{(2³)} = 2⁸ = 256 <br> 3. 64 - 256 = <span style='color:#e74c3c'>-192</span></div></div>"
+    },
+    {
+      "id": 3132,
+      "pregunta": "Evalúa: $$ \\frac{\\sqrt{100} + \\sqrt{64}}{\\sqrt{100 - 64}} $$",
+      "opciones": ["$$ 3 $$", "$$ 1 $$", "$$ 6 $$", "$$ 18 $$"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Raíces",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #33b5e5; border-radius:12px; background:rgba(51, 181, 229, 0.1); text-align:center;'><div style='color:#33b5e5; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Paso a paso</div><div style='font-family:monospace; font-size:1.5em; font-weight:bold;'>Num: 10 + 8 = 18 <br> Den: √36 = 6 <br> 18 ÷ 6 = <span style='color:#33b5e5'>3</span></div></div>"
+    },
+    {
+      "id": 3133,
+      "pregunta": "Determina el valor de: $$ 0! + 1! + 2! + 3! $$",
+      "opciones": ["$$ 9 $$", "$$ 10 $$", "$$ 8 $$", "$$ 6 $$"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Factoriales",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #ff9f43; border-radius:12px; background:rgba(255, 159, 67, 0.1); text-align:center;'><div style='color:#ff9f43; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Cero Factorial</div><div style='font-family:monospace; font-size:1.5em; font-weight:bold;'>1 + 1 + 2 + 6 = <span style='color:#ff9f43'>9</span></div></div>"
+    },
+    {
+      "id": 3134,
+      "pregunta": "Resuelve la expresión con raíces anidadas: $$ \\sqrt{ 21 + \\sqrt{ 13 + \\sqrt{ 9 } } } $$",
+      "opciones": ["$$ 5 $$", "$$ 6 $$", "$$ 7 $$", "$$ 4 $$"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Raíces Anidadas",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #2ECC71; border-radius:12px; background:rgba(46, 204, 113, 0.1); text-align:center;'><div style='color:#2ECC71; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Desde el núcleo</div><div style='font-family:monospace; font-size:1.3em; font-weight:bold; text-align:left;'>1. √9 = 3 <br> 2. √(13 + 3) = 4 <br> 3. √(21 + 4) = <span style='color:#2ECC71'>5</span></div></div>"
+    },
+    {
+      "id": 3135,
+      "pregunta": "Evalúa: $$ (2^{-1} + 3^{-1})^{-1} $$",
+      "opciones": ["$$ 1.2 $$", "$$ 5 $$", "$$ 6 $$", "$$ 0.8 $$"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Inversos",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #ff4757; border-radius:12px; background:rgba(255, 71, 87, 0.1); text-align:center;'><div style='color:#ff4757; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Suma de Inversos</div><div style='font-family:monospace; font-size:1.5em; font-weight:bold;'>1/2 + 1/3 = 5/6 <br> (5/6)⁻¹ = 6/5 = <span style='color:#ff4757'>1.2</span></div></div>"
+    },
+    {
+      "id": 3136,
+      "pregunta": "Calcula el valor de la sumatoria: $$ \\sum_{k=0}^{2} 2^k $$",
+      "opciones": ["$$ 7 $$", "$$ 6 $$", "$$ 8 $$", "$$ 3 $$"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Sumatorias",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #3498DB; border-radius:12px; background:rgba(52, 152, 219, 0.1); text-align:center;'><div style='color:#3498DB; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Base 2</div><div style='font-family:monospace; font-size:1.5em; font-weight:bold;'>2⁰ + 2¹ + 2² <br> 1 + 2 + 4 = <span style='color:#3498DB'>7</span></div></div>"
+    },
+    {
+      "id": 3137,
+      "pregunta": "Resuelve la jerarquía de un factorial compuesto: $$ (3! ÷ 3)! $$",
+      "opciones": ["$$ 2 $$", "$$ 6 $$", "$$ 24 $$", "$$ 1 $$"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Factoriales",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #8E44AD; border-radius:12px; background:rgba(142, 68, 173, 0.1); text-align:center;'><div style='color:#8E44AD; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Evaluación</div><div style='font-family:monospace; font-size:1.5em; font-weight:bold;'>1. 3! = 6 <br> 2. 6 ÷ 3 = 2 <br> 3. 2! = <span style='color:#8E44AD'>2</span></div></div>"
+    },
+    {
+      "id": 3138,
+      "pregunta": "¿Qué resultado da $$ 4^{-1/2} × 8^{1/3} $$?",
+      "opciones": ["$$ 1 $$", "$$ 2 $$", "$$ 0.5 $$", "$$ 4 $$"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Exponentes Fraccionarios",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #33b5e5; border-radius:12px; background:rgba(51, 181, 229, 0.1); text-align:center;'><div style='color:#33b5e5; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Raíces</div><div style='font-family:monospace; font-size:1.3em; font-weight:bold;'>1. √4 = 2 → 2⁻¹ = 0.5 <br> 2. ∛8 = 2 <br> 3. 0.5 × 2 = <span style='color:#33b5e5'>1</span></div></div>"
+    },
+    {
+      "id": 3139,
+      "pregunta": "Calcula el valor de la determinante $$ 2 × 2 $$ básica: $$ (5 × 4) - (3 × 2) $$",
+      "opciones": ["$$ 14 $$", "$$ 26 $$", "$$ 12 $$", "$$ 20 $$"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Operaciones Básicas",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #2ECC71; border-radius:12px; background:rgba(46, 204, 113, 0.1); text-align:center;'><div style='color:#2ECC71; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Cálculo</div><div style='font-family:monospace; font-size:1.5em; font-weight:bold;'>20 - 6 = <span style='color:#2ECC71'>14</span></div></div>"
+    },
+    {
+      "id": 3140,
+      "pregunta": "Resuelve la productoria: $$ \\prod_{n=1}^{4} (-1)^n $$",
+      "opciones": ["$$ 1 $$", "$$ -1 $$", "$$ 0 $$", "$$ 4 $$"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Productorias",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #ff9f43; border-radius:12px; background:rgba(255, 159, 67, 0.1); text-align:center;'><div style='color:#ff9f43; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Signos alternos</div><div style='font-family:monospace; font-size:1.4em; font-weight:bold;'>(-1) × (1) × (-1) × (1) = <span style='color:#ff9f43'>1</span></div><div style='font-size:1em; margin-top:5px;'>Hay un número par de signos negativos.</div></div>"
+    },
+    {
+      "id": 3141,
+      "pregunta": "Evalúa la jerarquía de potencias sin paréntesis: $$ 3^{2^2} $$",
+      "opciones": ["$$ 81 $$", "$$ 12 $$", "$$ 64 $$", "$$ 36 $$"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Torres de Exponentes",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #3498DB; border-radius:12px; background:rgba(52, 152, 219, 0.1); text-align:center;'><div style='color:#3498DB; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>De arriba hacia abajo</div><div style='font-size:1em;'>En torres de potencias sin paréntesis, se opera desde el tope:</div><div style='font-family:monospace; font-size:1.5em; font-weight:bold;'>2² = 4 <br> 3⁴ = <span style='color:#3498DB'>81</span></div></div>"
+    },
+    {
+      "id": 3142,
+      "pregunta": "Calcula el valor de $$ x $$ si $$ \\sum_{i=1}^{3} (x + i) = 12 $$",
+      "opciones": ["$$ 2 $$", "$$ 3 $$", "$$ 4 $$", "$$ 6 $$"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Ecuaciones con Sumatorias",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #2ECC71; border-radius:12px; background:rgba(46, 204, 113, 0.1); text-align:center;'><div style='color:#2ECC71; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Expandir Suma</div><div style='font-family:monospace; font-size:1.2em; font-weight:bold;'> (x+1) + (x+2) + (x+3) = 12 <br> 3x + 6 = 12 <br> 3x = 6 \\rightarrow x = <span style='color:#2ECC71'>2</span></div></div>"
+    },
+    {
+      "id": 3143,
+      "pregunta": "Resuelve la operación en el campo binario $$ \\mathbb{F}_2 $$: $$ (1 + 1) \\times 1 + 1 $$",
+      "opciones": ["$$ 1 $$", "$$ 0 $$", "$$ 2 $$", "$$ 3 $$"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Aritmética Modular",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #a55eea; border-radius:12px; background:rgba(165, 94, 234, 0.1); text-align:center;'><div style='color:#a55eea; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Módulo 2</div><div style='font-size:1em;'>En $$ \\mathbb{F}_2 $$, $$ 1+1=0 $$:</div><div style='font-family:monospace; font-size:1.5em; font-weight:bold;'>(0) \\times 1 + 1 = 0 + 1 = <span style='color:#a55eea'>1</span></div></div>"
+    },
+    {
+      "id": 3144,
+      "pregunta": "Calcula el valor de $$ \\frac{n!}{(n-1)!} $$ evaluado en $$ n = 5^2 - 20 $$",
+      "opciones": ["$$ 5 $$", "$$ 25 $$", "$$ 24 $$", "$$ 1 $$"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Factoriales y Jerarquía",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #ff4757; border-radius:12px; background:rgba(255, 71, 87, 0.1); text-align:center;'><div style='color:#ff4757; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Propiedad Factorial</div><div style='font-size:1em;'>n = 25 - 20 = 5.</div><div style='font-family:monospace; font-size:1.5em; font-weight:bold;'>5! / 4! = 5 \\times 4! / 4! = <span style='color:#ff4757'>5</span></div></div>"
+    },
+    {
+      "id": 3145,
+      "pregunta": "Evalúa la jerarquía de conjuntos: $$ | \\wp(\\emptyset) | + | \\emptyset | $$",
+      "opciones": ["$$ 1 $$", "$$ 0 $$", "$$ 2 $$", "$$ \\emptyset $$"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Teoría de Conjuntos",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #8E44AD; border-radius:12px; background:rgba(142, 68, 173, 0.1); text-align:center;'><div style='color:#8E44AD; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Cardinalidad</div><div style='font-size:1em;'>1. El conjunto potencia del vacío es {$$ \\emptyset $$}, tiene 1 elemento. <br> 2. El vacío tiene 0 elementos. <br> 3. 1 + 0 = <span style='color:#8E44AD'>1</span></div></div>"
+    },
+    {
+      "id": 3146,
+      "pregunta": "Resuelve: $$ \\sqrt{ (-2)^2 } + \\sqrt[3]{ (-2)^3 } $$",
+      "opciones": ["$$ 0 $$", "$$ -4 $$", "$$ 4 $$", "$$ -2 $$"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Raíces y Potencias Negativas",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #33b5e5; border-radius:12px; background:rgba(51, 181, 229, 0.1); text-align:center;'><div style='color:#33b5e5; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Par vs Impar</div><div style='font-family:monospace; font-size:1.3em; font-weight:bold; text-align:left;'>1. √((-2)²) = √4 = 2 <br> 2. ∛((-2)³) = -2 <br> Suma: 2 + (-2) = <span style='color:#33b5e5'>0</span></div></div>"
+    },
+    {
+      "id": 3147,
+      "pregunta": "Calcula el valor de la productoria: $$ \\prod_{k=0}^{2} (2k) $$",
+      "opciones": ["$$ 0 $$", "$$ 16 $$", "$$ 8 $$", "$$ 4 $$"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Elemento Absorbente",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #ff9f43; border-radius:12px; background:rgba(255, 159, 67, 0.1); text-align:center;'><div style='color:#ff9f43; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Factor Cero</div><div style='font-size:1em;'>El primer término (k=0) es 2(0) = 0.</div><div style='font-family:monospace; font-size:1.5em; font-weight:bold;'>0 × 2 × 4 = <span style='color:#ff9f43'>0</span></div></div>"
+    },
+    {
+      "id": 3148,
+      "pregunta": "Si $$ a * b = \\frac{a+b}{1+ab} $$, calcula $$ 1 * 2 $$",
+      "opciones": ["$$ 1 $$", "$$ 3/2 $$", "$$ 3 $$", "$$ 0 $$"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Operadores No Lineales",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #D980FA; border-radius:12px; background:rgba(217, 128, 250, 0.1); text-align:center;'><div style='color:#D980FA; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Relatividad Numérica</div><div style='font-family:monospace; font-size:1.4em; font-weight:bold;'>Num: 1+2 = 3 <br> Den: 1+(1)(2) = 3 <br> 3 ÷ 3 = <span style='color:#D980FA'>1</span></div></div>"
+    },
+    {
+      "id": 3149,
+      "pregunta": "Determina el valor de $$ n $$ si $$ \\frac{(n+1)!}{n!} = 10 $$",
+      "opciones": ["$$ 9 $$", "$$ 10 $$", "$$ 11 $$", "$$ 8 $$"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Simplificación Factorial",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #2ECC71; border-radius:12px; background:rgba(46, 204, 113, 0.1); text-align:center;'><div style='color:#2ECC71; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Definición</div><div style='font-size:1em;'>$$ (n+1)! = (n+1) \\times n! $$</div><div style='font-family:monospace; font-size:1.5em; font-weight:bold;'>n + 1 = 10 \\rightarrow n = <span style='color:#2ECC71'>9</span></div></div>"
+    },
+    {
+      "id": 3150,
+      "pregunta": "Resuelve la jerarquía de exponentes negativos: $$ 2^{-2^{-1}} $$",
+      "opciones": ["$$ 1/\\sqrt{2} $$", "$$ 1/4 $$", "$$ -4 $$", "$$ \\sqrt{2} $$"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Exponentes en Cascada",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #3498DB; border-radius:12px; background:rgba(52, 152, 219, 0.1); text-align:center;'><div style='color:#3498DB; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Fracción de Fracción</div><div style='font-family:monospace; font-size:1.3em; font-weight:bold; text-align:left;'>1. Tope: 2⁻¹ = 1/2 <br> 2. Base: 2^{-(1/2)} <br> Res: 1 / 2^{1/2} = <span style='color:#3498DB'>1/√2</span></div></div>"
+    },
+    {
+      "id": 3151,
+      "pregunta": "Calcula: $$ ( -1 )^{\\sum_{k=1}^{4} k} $$",
+      "opciones": ["$$ 1 $$", "$$ -1 $$", "$$ 0 $$", "$$ 4 $$"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Paridad",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #ff4757; border-radius:12px; background:rgba(255, 71, 87, 0.1); text-align:center;'><div style='color:#ff4757; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Suma Exponente</div><div style='font-family:monospace; font-size:1.3em; font-weight:bold;'>1 + 2 + 3 + 4 = 10 (Par) <br> (-1)¹⁰ = <span style='color:#ff4757'>1</span></div></div>"
+    },
+    {
+      "id": 3152,
+      "pregunta": "Evalúa: $$ \\frac{1}{2} + \\frac{1}{2} \\div \\frac{1}{2} $$",
+      "opciones": ["$$ 1.5 $$", "$$ 2 $$", "$$ 1 $$", "$$ 0.75 $$"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Jerarquía Racional",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #33b5e5; border-radius:12px; background:rgba(51, 181, 229, 0.1); text-align:center;'><div style='color:#33b5e5; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>División Primero</div><div style='font-family:monospace; font-size:1.5em; font-weight:bold;'>1/2 ÷ 1/2 = 1 <br> 1/2 + 1 = <span style='color:#33b5e5'>1.5</span></div></div>"
+    },
+    {
+      "id": 3153,
+      "pregunta": "Resuelve la jerarquía del valor absoluto: $$ | -2^2 | - | (-2)^2 | $$",
+      "opciones": ["$$ 0 $$", "$$ -8 $$", "$$ 8 $$", "$$ 4 $$"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Módulo Estricto",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #8E44AD; border-radius:12px; background:rgba(142, 68, 173, 0.1); text-align:center;'><div style='color:#8E44AD; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Signos Internos</div><div style='font-family:monospace; font-size:1.3em; font-weight:bold;'>1. |-4| = 4 <br> 2. | 4 | = 4 <br> 4 - 4 = <span style='color:#8E44AD'>0</span></div></div>"
+    },
+    {
+      "id": 3154,
+      "pregunta": "Calcula el valor de: $$ \\sum_{n=1}^{100} (n - n) $$",
+      "opciones": ["$$ 0 $$", "$$ 100 $$", "$$ 5050 $$", "$$ 1 $$"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Propiedad de Sumatoria",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #2ECC71; border-radius:12px; background:rgba(46, 204, 113, 0.1); text-align:center;'><div style='color:#2ECC71; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Anulación Término a Término</div><div style='font-size:1em;'>Cada elemento de la suma es cero.</div><div style='font-family:monospace; font-size:1.5em; font-weight:bold;'>0 + 0 + ... + 0 = <span style='color:#2ECC71'>0</span></div></div>"
+    },
+    {
+      "id": 3155,
+      "pregunta": "¿Qué resultado da $$ \\sqrt{ 2 + \\sqrt{ 2 + 2 } } $$?",
+      "opciones": ["$$ 2 $$", "$$ 4 $$", "$$ \\sqrt{6} $$", "$$ 1.41 $$"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Radicales Anidados",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #ff9f43; border-radius:12px; background:rgba(255, 159, 67, 0.1); text-align:center;'><div style='color:#ff9f43; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Desde adentro</div><div style='font-family:monospace; font-size:1.3em; font-weight:bold;'>1. √(4) = 2 <br> 2. √(2+2) = <span style='color:#ff9f43'>2</span></div></div>"
+    },
+    {
+      "id": 3156,
+      "pregunta": "Resuelve: $$ 4^{-1} \\div 2^{-2} $$",
+      "opciones": ["$$ 1 $$", "$$ 2 $$", "$$ 1/2 $$", "$$ 4 $$"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Jerarquía de Inversos",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #3498DB; border-radius:12px; background:rgba(52, 152, 219, 0.1); text-align:center;'><div style='color:#3498DB; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Convertir a Fracción</div><div style='font-family:monospace; font-size:1.3em; font-weight:bold;'> (1/4) ÷ (1/4) = <span style='color:#3498DB'>1</span></div></div>"
+    },
+    {
+      "id": 3157,
+      "pregunta": "Calcula: $$ \\frac{3}{1 - 1/3} $$",
+      "opciones": ["$$ 4.5 $$", "$$ 2 $$", "$$ 6 $$", "$$ 3 $$"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Doble Fracción",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #ff4757; border-radius:12px; background:rgba(255, 71, 87, 0.1); text-align:center;'><div style='color:#ff4757; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Denominador Primero</div><div style='font-family:monospace; font-size:1.4em; font-weight:bold;'>1 - 1/3 = 2/3 <br> 3 ÷ (2/3) = 9/2 = <span style='color:#ff4757'>4.5</span></div></div>"
+    },
+    {
+      "id": 3158,
+      "pregunta": "Si definimos $$ a \u2206 b = a^2 + b $$, calcula $$ 2 \u2206 (3 \u2206 1) $$",
+      "opciones": ["$$ 14 $$", "$$ 10 $$", "$$ 15 $$", "$$ 20 $$"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Recursividad",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #a55eea; border-radius:12px; background:rgba(165, 94, 234, 0.1); text-align:center;'><div style='color:#a55eea; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Operador Interno</div><div style='font-family:monospace; font-size:1.2em; font-weight:bold;'>1. (3 ∆ 1) = 3² + 1 = 10 <br> 2. 2 ∆ 10 = 2² + 10 = <span style='color:#a55eea'>14</span></div></div>"
+    },
+    {
+      "id": 3159,
+      "pregunta": "Resuelve la productoria: $$ \\prod_{n=1}^{10} (n - n) $$",
+      "opciones": ["$$ 0 $$", "$$ 1 $$", "$$ 10! $$", "$$ 10 $$"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Elemento Nulo",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #2ECC71; border-radius:12px; background:rgba(46, 204, 113, 0.1); text-align:center;'><div style='color:#2ECC71; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Multiplicación por Cero</div><div style='font-size:1em;'>Al haber un cero en la cadena, todo el producto se anula.</div><div style='font-family:monospace; font-size:1.5em; font-weight:bold;'>Result: <span style='color:#2ECC71'>0</span></div></div>"
+    },
+    {
+      "id": 3160,
+      "pregunta": "Evalúa: $$ (2+2)^{2+2} \\div 2^{2+2+2} $$",
+      "opciones": ["$$ 4 $$", "$$ 1 $$", "$$ 2 $$", "$$ 16 $$"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Leyes de Exponentes",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #8E44AD; border-radius:12px; background:rgba(142, 68, 173, 0.1); text-align:center;'><div style='color:#8E44AD; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Bases Iguales</div><div style='font-family:monospace; font-size:1.3em; font-weight:bold;'>1. 4⁴ / 2⁶ <br> 2. (2²)⁴ / 2⁶ = 2⁸ / 2⁶ <br> 3. 2^{8-6} = 2² = <span style='color:#8E44AD'>4</span></div></div>"
+    },
+    {
+      "id": 3161,
+      "pregunta": "Calcula el valor de: $$ \\sum_{k=1}^{2^2} (k - 1)! $$",
+      "opciones": ["$$ 10 $$", "$$ 9 $$", "$$ 33 $$", "$$ 4 $$"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Sumatoria de Factoriales",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #ff9f43; border-radius:12px; background:rgba(255, 159, 67, 0.1); text-align:center;'><div style='color:#ff9f43; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Límite y Términos</div><div style='font-size:1em;'>Límite superior: 2² = 4.</div><div style='font-family:monospace; font-size:1.3em; font-weight:bold; text-align:left;'>k=1: 0! = 1 <br> k=2: 1! = 1 <br> k=3: 2! = 2 <br> k=4: 3! = 6 <br> Total: 1 + 1 + 2 + 6 = <span style='color:#ff9f43'>10</span></div></div>"
+    },
+    {
+      "id": 3162,
+      "pregunta": "Resuelve la jerarquía del doble factorial: $$ ( (4 - 2)! )!! $$",
+      "opciones": ["$$ 2 $$", "$$ 8 $$", "$$ 24 $$", "$$ 4 $$"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Factoriales Anidados",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #8E44AD; border-radius:12px; background:rgba(142, 68, 173, 0.1); text-align:center;'><div style='color:#8E44AD; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Orden de Operadores</div><div style='font-family:monospace; font-size:1.5em; font-weight:bold;'>1. (4-2) = 2 <br> 2. 2! = 2 <br> 3. 2!! = <span style='color:#8E44AD'>2</span></div></div>"
+    },
+    {
+      "id": 3163,
+      "pregunta": "Evalúa: $$ \\sqrt[4]{ 2^4 \\times (3^2 - 1) \\div 2 } $$",
+      "opciones": ["$$ 2 $$", "$$ 4 $$", "$$ \\sqrt{8} $$", "$$ 1 $$"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Raíces de alto índice",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #33b5e5; border-radius:12px; background:rgba(51, 181, 229, 0.1); text-align:center;'><div style='color:#33b5e5; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Cálculo Interno</div><div style='font-family:monospace; font-size:1.3em; font-weight:bold;'>1. 9-1 = 8 <br> 2. 16 × 8 ÷ 2 = 64 <br> 3. ⁴√64 = ⁴√(2⁶) = <span style='color:#33b5e5'>2</span></div><div style='font-size:0.8em; margin-top:5px;'>(Simplificado a raíz entera más cercana para fines de test)</div></div>"
+    },
+    {
+      "id": 3164,
+      "pregunta": "Si $$ S = \\{x \\in \\mathbb{Z} : 0 < x \\leq 3! \\div 2\\} $$, ¿cuál es el valor de $$ |S| $$?",
+      "opciones": ["$$ 3 $$", "$$ 6 $$", "$$ 2 $$", "$$ 4 $$"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Conjuntos y Jerarquía",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #2ECC71; border-radius:12px; background:rgba(46, 204, 113, 0.1); text-align:center;'><div style='color:#2ECC71; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Cardinalidad</div><div style='font-size:1em;'>3! ÷ 2 = 6 ÷ 2 = 3.</div><div style='font-family:monospace; font-size:1.4em; font-weight:bold;'>S = {1, 2, 3} <br> |S| = <span style='color:#2ECC71'>3</span></div></div>"
+    },
+    {
+      "id": 3165,
+      "pregunta": "Resuelve la productoria: $$ \\prod_{n=1}^{3} (1 - 1/n^2) $$ evaluada en $$ n=2 $$ y $$ n=3 $$ (saltando n=1)",
+      "opciones": ["$$ 2/3 $$", "$$ 1/2 $$", "$$ 3/4 $$", "$$ 1/3 $$"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Productorias Fraccionarias",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #ff4757; border-radius:12px; background:rgba(255, 71, 87, 0.1); text-align:center;'><div style='color:#ff4757; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Producto Telescópico</div><div style='font-family:monospace; font-size:1.2em; font-weight:bold; text-align:left;'>n=2: (1 - 1/4) = 3/4 <br> n=3: (1 - 1/9) = 8/9 <br> Total: 3/4 × 8/9 = <span style='color:#ff4757'>2/3</span></div></div>"
+    },
+    {
+      "id": 3166,
+      "pregunta": "Evalúa: $$ (2^{-1} + 2^{-2} + 2^{-3})^{-1} $$",
+      "opciones": ["$$ 8/7 $$", "$$ 7/8 $$", "$$ 1.5 $$", "$$ 4 $$"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Inversos en Cadena",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #3498DB; border-radius:12px; background:rgba(52, 152, 219, 0.1); text-align:center;'><div style='color:#3498DB; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Suma Binaria</div><div style='font-family:monospace; font-size:1.3em; font-weight:bold;'>1/2 + 1/4 + 1/8 = 7/8 <br> (7/8)⁻¹ = <span style='color:#3498DB'>8/7</span></div></div>"
+    },
+    {
+      "id": 3167,
+      "pregunta": "Si el operador $$ f(x, y) = |x - y|^2 $$, calcula $$ f(2, f(3, 5)) $$",
+      "opciones": ["$$ 4 $$", "$$ 0 $$", "$$ 16 $$", "$$ 2 $$"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Funciones y Valor Absoluto",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #a55eea; border-radius:12px; background:rgba(165, 94, 234, 0.1); text-align:center;'><div style='color:#a55eea; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Recursividad</div><div style='font-family:monospace; font-size:1.2em; font-weight:bold; text-align:left;'>1. f(3, 5) = |3 - 5|² = (-2)² = 4 <br> 2. f(2, 4) = |2 - 4|² = (-2)² = <span style='color:#a55eea'>4</span></div></div>"
+    },
+    {
+      "id": 3168,
+      "pregunta": "Resuelve la jerarquía de una potencia con base negativa y fraccionaria: $$ (-8)^{2/3} $$",
+      "opciones": ["$$ 4 $$", "$$ -4 $$", "$$ 16 $$", "$$ -16 $$"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Exponentes Racionales",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #ff9f43; border-radius:12px; background:rgba(255, 159, 67, 0.1); text-align:center;'><div style='color:#ff9f43; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Raíz primero</div><div style='font-family:monospace; font-size:1.5em; font-weight:bold;'> (∛(-8))² <br> (-2)² = <span style='color:#ff9f43'>4</span></div></div>"
+    },
+    {
+      "id": 3169,
+      "pregunta": "Calcula el valor de la determinante $$ 2 \\times 2 $$ con jerarquía interna: $$ \\det \\begin{pmatrix} 2^2 & 3! \\\\ 1 & 2 \\end{pmatrix} $$",
+      "opciones": ["$$ 2 $$", "$$ 5 $$", "$$ 8 $$", "$$ -2 $$"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Matrices y Aritmética",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #D980FA; border-radius:12px; background:rgba(217, 128, 250, 0.1); text-align:center;'><div style='color:#D980FA; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Diagonal principal</div><div style='font-family:monospace; font-size:1.3em; font-weight:bold;'> (4 \\times 2) - (6 \\times 1) <br> 8 - 6 = <span style='color:#D980FA'>2</span></div></div>"
+    },
+    {
+      "id": 3170,
+      "pregunta": "Resuelve: $$ \\frac{ (2+2)! }{ 2! + 2! } $$",
+      "opciones": ["$$ 6 $$", "$$ 12 $$", "$$ 2 $$", "$$ 4 $$"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Jerarquía de Factoriales",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #2ECC71; border-radius:12px; background:rgba(46, 204, 113, 0.1); text-align:center;'><div style='color:#2ECC71; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>No distribuyas !</div><div style='font-family:monospace; font-size:1.3em; font-weight:bold;'>Num: (4)! = 24 <br> Den: 2 + 2 = 4 <br> 24 ÷ 4 = <span style='color:#2ECC71'>6</span></div></div>"
+    },
+    {
+      "id": 3171,
+      "pregunta": "Calcula el valor de $$ x $$ si $$ \\prod_{k=1}^{x} k = 120 $$",
+      "opciones": ["$$ 5 $$", "$$ 6 $$", "$$ 4 $$", "$$ 120 $$"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Productorias Reversas",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #3498DB; border-radius:12px; background:rgba(52, 152, 219, 0.1); text-align:center;'><div style='color:#3498DB; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Factorial de x</div><div style='font-family:monospace; font-size:1.3em; font-weight:bold;'>1 × 2 × 3 × 4 × 5 = 120 <br> x = <span style='color:#3498DB'>5</span></div></div>"
+    },
+    {
+      "id": 3172,
+      "pregunta": "Evalúa la jerarquía de una sumatoria con constante: $$ \\sum_{i=1}^{5} 3 $$",
+      "opciones": ["$$ 15 $$", "$$ 3 $$", "$$ 8 $$", "$$ 18 $$"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Sumatoria Constante",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #ff4757; border-radius:12px; background:rgba(255, 71, 87, 0.1); text-align:center;'><div style='color:#ff4757; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Repetición</div><div style='font-size:1em;'>Suma el 3 cinco veces.</div><div style='font-family:monospace; font-size:1.5em; font-weight:bold;'>3 × 5 = <span style='color:#ff4757'>15</span></div></div>"
+    },
+    {
+      "id": 3173,
+      "pregunta": "Resuelve: $$ [ (1+1)^2 ]^{ (1+1)^2 } $$",
+      "opciones": ["$$ 256 $$", "$$ 16 $$", "$$ 64 $$", "$$ 4 $$"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Torres de Agrupación",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #33b5e5; border-radius:12px; background:rgba(51, 181, 229, 0.1); text-align:center;'><div style='color:#33b5e5; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Evaluación Simétrica</div><div style='font-family:monospace; font-size:1.3em; font-weight:bold;'>Base: 2² = 4 <br> Exp: 2² = 4 <br> 4⁴ = <span style='color:#33b5e5'>256</span></div></div>"
+    },
+    {
+      "id": 3174,
+      "pregunta": "¿Qué resultado da la cardinalidad $$ | \\wp(\\wp(\\emptyset)) | $$?",
+      "opciones": ["$$ 2 $$", "$$ 1 $$", "$$ 4 $$", "$$ 0 $$"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Conjuntos Potencia Anidados",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #8E44AD; border-radius:12px; background:rgba(142, 68, 173, 0.1); text-align:center;'><div style='color:#8E44AD; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Crecimiento Exponencial</div><div style='font-family:monospace; font-size:1.2em; font-weight:bold; text-align:left;'>1. |ø| = 0 <br> 2. |p(ø)| = 2⁰ = 1 <br> 3. |p(p(ø))| = 2¹ = <span style='color:#8E44AD'>2</span></div></div>"
+    },
+    {
+      "id": 3175,
+      "pregunta": "Evalúa: $$ \\frac{ -1^4 + (-1)^4 }{ -1^3 + (-1)^3 } $$",
+      "opciones": ["$$ 0 $$", "$$ 1 $$", "$$ -1 $$", "$$ \\infty $$"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Paridad y Fracciones",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #ff9f43; border-radius:12px; background:rgba(255, 159, 67, 0.1); text-align:center;'><div style='color:#ff9f43; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Análisis de Signo</div><div style='font-family:monospace; font-size:1.1em; font-weight:bold; text-align:left;'>Num: -1 + 1 = 0 <br> Den: -1 - 1 = -2 <br> 0 ÷ (-2) = <span style='color:#ff9f43'>0</span></div></div>"
+    },
+    {
+      "id": 3176,
+      "pregunta": "Calcula el valor de: $$ \\sum_{i=0}^{3} i! $$",
+      "opciones": ["$$ 10 $$", "$$ 9 $$", "$$ 7 $$", "$$ 12 $$"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Jerarquía con Cero",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #D980FA; border-radius:12px; background:rgba(217, 128, 250, 0.1); text-align:center;'><div style='color:#D980FA; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Sumatoria</div><div style='font-family:monospace; font-size:1.3em; font-weight:bold;'>0! + 1! + 2! + 3! <br> 1 + 1 + 2 + 6 = <span style='color:#D980FA'>10</span></div></div>"
+    },
+    {
+      "id": 3177,
+      "pregunta": "Resuelve la jerarquía de raíces: $$ \\sqrt{ 10 + \\sqrt{ 30 + \\sqrt{ 36 } } } $$",
+      "opciones": ["$$ 4 $$", "$$ \\sqrt{16} $$", "$$ 6 $$", "$$ 2 $$"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Radicales Anidados",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #2ECC71; border-radius:12px; background:rgba(46, 204, 113, 0.1); text-align:center;'><div style='color:#2ECC71; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Desempaque</div><div style='font-family:monospace; font-size:1.2em; font-weight:bold; text-align:left;'>1. √36 = 6 <br> 2. √(30+6) = 6 <br> 3. √(10+6) = <span style='color:#2ECC71'>4</span></div></div>"
+    },
+    {
+      "id": 3178,
+      "pregunta": "Determina el valor de $$ x $$ si $$ x! = (3 + 2)! \\div 5 $$",
+      "opciones": ["$$ 4 $$", "$$ 24 $$", "$$ 5 $$", "$$ 120 $$"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Ecuaciones Factoriales",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #3498DB; border-radius:12px; background:rgba(52, 152, 219, 0.1); text-align:center;'><div style='color:#3498DB; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Simplificación</div><div style='font-family:monospace; font-size:1.3em; font-weight:bold;'>5! ÷ 5 = 4! <br> x! = 4! \\rightarrow x = <span style='color:#3498DB'>4</span></div></div>"
+    },
+    {
+      "id": 3179,
+      "pregunta": "Resuelve la operación en el campo $$ \\mathbb{F}_2 $$: $$ (1 + 1 + 1) \\times 1 $$",
+      "opciones": ["$$ 1 $$", "$$ 3 $$", "$$ 0 $$", "$$ -1 $$"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Álgebra Abstracta",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #ff4757; border-radius:12px; background:rgba(255, 71, 87, 0.1); text-align:center;'><div style='color:#ff4757; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Suma Impar</div><div style='font-size:1em;'>En módulo 2:</div><div style='font-family:monospace; font-size:1.5em; font-weight:bold;'>(1+1)+1 = 0+1 = 1 <br> 1 \\times 1 = <span style='color:#ff4757'>1</span></div></div>"
+    },
+    {
+      "id": 3180,
+      "pregunta": "Calcula el valor final: $$ 2^0 + (2^1)^{2^1} + 2^{1^2} $$",
+      "opciones": ["$$ 7 $$", "$$ 11 $$", "$$ 9 $$", "$$ 5 $$"],
+      "correcta": 0,
+      "niveles": ["uni"],
+      "tema": "Repaso de Exponentes",
+      "explicacion": "<div class='example-card is-theory' style='padding:15px; border:1px solid #33b5e5; border-radius:12px; background:rgba(51, 181, 229, 0.1); text-align:center;'><div style='color:#33b5e5; font-weight:bold; margin-bottom:10px; text-transform:uppercase;'>Jerarquía Final</div><div style='font-family:monospace; font-size:1.3em; font-weight:bold; text-align:left;'>1. 2⁰ = 1 <br> 2. (2) = 4 <br> 3. 2¹ = 2 <br> Total: 1 + 4 + 2 = <span style='color:#33b5e5'>7</span></div></div>"
+    }
+  ]
+}

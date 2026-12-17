@@ -1,0 +1,241 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "leng-ortografia-grafias-dificiles",
+  "preguntas": [
+    {
+      "id": "leng-ortografia-grafias-dificiles-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Uso de B vs V",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Completa la palabra: 'Ayer estu__imos en el parque'.",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "estubimos",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "estuvimos",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "estugimos",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "estuhimos",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Pretéritos Irregulares:**\nLos pasados de estar, andar y tener **siempre** van con **V**.\nEstu**v**e, Andu**v**e, Tu**v**e.\nNunca escribas 'estube' (eso duele a la vista 😖)."
+      }
+    },
+    {
+      "id": "leng-ortografia-grafias-dificiles-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Uso de G vs J",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cómo se escribe correctamente el lugar donde guardas el coche?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Garage",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Garaje",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Garaue",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Garagje",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Terminación -AJE:**\nEn español, las palabras que terminan en **-aje** siempre se escriben con **J**.\nEjemplos: Gara**j**e, Equipa**j**e, Via**j**e.\n(Garage con G es inglés o francés)."
+      }
+    },
+    {
+      "id": "leng-ortografia-grafias-dificiles-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Uso de H (Ha vs A)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Selecciona la opción correcta para completar: 'Juan se ___ ido a casa'.",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "a",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "ha",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "ah",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "eh",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**¿Verbo o Preposición?**\nAquí funciona como auxiliar del verbo 'ido' (participio).\nTruco: Si puedes cambiarlo por 'han' (Ellos **han** ido), entonces lleva H.\nRespuesta: 'Juan **ha** ido'."
+      }
+    },
+    {
+      "id": "leng-ortografia-grafias-dificiles-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Uso de C/S/Z (Plurales)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál es el plural correcto de la palabra 'Lápiz'?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Lápizes",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Lápices",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Lápises",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Lápicez",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**La Z se transforma:**\nRegla de oro: Cuando una palabra termina en **Z**, su plural cambia la Z por **C**.\nLápi**z** $\\to$ Lápi**c**es.\nVez $\\to$ Veces."
+      }
+    },
+    {
+      "id": "leng-ortografia-grafias-dificiles-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Uso de C/S/Z (-ción vs -sión)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "La palabra 'Invasión' se escribe con S porque proviene de:",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Invadir (termina en -dir)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Invasor (termina en -sor)",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Invado (termina en -do)",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Invento (termina en -to)",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**La Familia de la Palabra:**\nEscribimos **-sión** cuando la palabra deriva de otra terminada en **-so, -sor, -sivo**.\nInva**sor** $\\to$ Inva**sión**.\n(Si viniera de -to o -do, como 'Canto', sería 'Canción' con C)."
+      }
+    }
+  ]
+}

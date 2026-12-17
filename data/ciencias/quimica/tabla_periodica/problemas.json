@@ -1,0 +1,251 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "cien-quimica-tabla-periodica",
+  "preguntas": [
+    {
+      "id": "cien-quimica-tabla-periodica-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Ubicación por Configuración",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Un elemento desconocido 'X' tiene la configuración terminal $...4s^2 3d^{10} 4p^5$. ¿En qué Grupo y Periodo se encuentra?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Periodo 4, Grupo VA (15)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Periodo 4, Grupo VIIA (17)",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Periodo 3, Grupo VIIA (17)",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Periodo 5, Grupo IIA (2)",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Análisis:**\nEs el Grupo **VIIA (17)**, los Halógenos.\n(Corresponde al Bromo).",
+        "pasos": [
+          "**Periodo:** El nivel más alto es $n=4$.",
+          "**Grupo:** Sumamos electrones del nivel 4 ($4s^2 + 4p^5 = 7$)."
+        ]
+      }
+    },
+    {
+      "id": "cien-quimica-tabla-periodica-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Radio Atómico vs Iónico",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál de las siguientes especies químicas es la más GRANDE en tamaño?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Átomo neutro de Magnesio ($Mg$)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Catión Magnesio ($Mg^{+2}$)",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Anión Oxígeno ($O^{-2}$)",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Átomo neutro de Oxígeno ($O$)",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Lógica de Iones:**\n1. **Cationes (**$+$**):** Al perder electrones, la nube se contrae. Son **más pequeños** que su átomo original.\n2. **Aniones (**$-$**):** Al ganar electrones, se repelen entre ellos y la nube se expande. Son **más grandes**.\nEl $O^{-2}$ (Isoelectrónico al Neón) está 'inflado' de electrones extra."
+      }
+    },
+    {
+      "id": "cien-quimica-tabla-periodica-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Tendencias: Energía de Ionización",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Por qué la Primera Energía de Ionización del Sodio ($Na$) es muy baja, pero la Segunda Energía de Ionización es monstruosamente alta?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Porque el Sodio es un gas noble",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Porque al quitar el primer electrón, adquiere configuración de Gas Noble (estable) y ya no quiere perder más",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Porque el segundo electrón está en el núcleo",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Es un error, la segunda siempre es menor",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Efecto de Capa Llena:**\n$Na$: $[Ne] 3s^1$.\n1. Quitar el $3s^1$ es fácil (quiere regalarlo).\n2. Ahora es $Na^+$ ($[Ne]$). Romper esa estructura perfecta de gas noble requiere muchísima energía."
+      }
+    },
+    {
+      "id": "cien-quimica-tabla-periodica-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Carácter Metálico",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si te mueves de izquierda a derecha a lo largo del Periodo 3 (de Na a Ar), ¿qué le pasa al carácter metálico?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Aumenta (se vuelven más metales)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Disminuye (pasan de metal a no-metal)",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Se mantiene constante",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Primero baja y luego sube",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Transición:**\nEmpezamos con Sodio (Metal reactivo) $\\to$ Magnesio (Metal) $\\to$ Aluminio (Metal) $\\to$ Silicio (Metaloide) $\\to$ Fósforo/Azufre (No Metales) $\\to$ Argón (Gas Noble).\nEl carácter metálico **DISMINUYE**."
+      }
+    },
+    {
+      "id": "cien-quimica-tabla-periodica-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Predicción de Enlaces",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "El elemento A tiene electronegatividad 0.9 y el elemento B tiene 3.5. Si se unen, ¿qué tipo de compuesto formarán probablemente?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Un gas covalente",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Una sal iónica sólida",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Una aleación metálica",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Una mezcla heterogénea",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Diferencia de Electronegatividad (**$\\Delta EN$**):**\nComo la diferencia es muy grande ($> 1.7$), indica que B le robó los electrones a A.\nEs un **Enlace Iónico** (Metal + No Metal).",
+        "formula": "3.5 - 0.9 = 2.6"
+      }
+    }
+  ]
+}

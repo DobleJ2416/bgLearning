@@ -1,0 +1,72 @@
+[
+  {
+    "id": "comp-inv-01",
+    "nivel": "básico",
+    "tema": "Ficha Hemerográfica",
+    "pregunta": "Si estás realizando una investigación y necesitas registrar los datos de un artículo encontrado en la revista 'National Geographic', ¿qué tipo de ficha debes usar?",
+    "opciones": [
+      "Ficha Bibliográfica",
+      "Ficha Hemerográfica",
+      "Ficha de Trabajo",
+      "Ficha de Resumen"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #E67E22; padding-left:10px; background:rgba(230, 126, 34, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#E67E22; font-weight:bold; margin-bottom:5px;'>📰 Pista: El Tipo de Fuente</div><div style='font-size:0.9em;'>La distinción es simple:<br>$\\bullet$ Libros $\\to$ Bibliográfica.<br>$\\bullet$ Publicaciones periódicas (Revistas, Periódicos) $\\to$ <b>Hemerográfica</b>.<br>Al ser una revista, corresponde la segunda opción.</div></div></div>"
+  },
+  {
+    "id": "comp-inv-02",
+    "nivel": "básico",
+    "tema": "Cita Textual",
+    "pregunta": "Identifica cuál de los siguientes fragmentos corresponde a una <b>Cita Textual</b> directa:",
+    "opciones": [
+      "Según el autor, la vida es bella.",
+      "El texto menciona que debemos disfrutar la existencia.",
+      "\"La vida es aquello que te va sucediendo mientras te empeñas en hacer otros planes\" (Lennon, 1980).",
+      "Lennon pensaba que planear mucho arruina la vida."
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #2ECC71; padding-left:10px; background:rgba(46, 204, 113, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#2ECC71; font-weight:bold; margin-bottom:5px;'>💬 Pista: Las Comillas</div><div style='font-size:0.9em;'>Una cita textual copia <b>exactamente</b> las palabras del autor.<br>La marca ortográfica obligatoria para esto son las <b>comillas (\"\")</b>. Las otras opciones son paráfrasis (explicaciones con otras palabras).</div></div></div>"
+  },
+  {
+    "id": "comp-inv-03",
+    "nivel": "intermedio",
+    "tema": "Formato APA (Citas Cortas)",
+    "pregunta": "Según las normas APA, ¿cómo debe formatearse una cita textual de <b>menos de 40 palabras</b>?",
+    "opciones": [
+      "En un párrafo aparte, sin comillas y con sangría.",
+      "Integrada en el texto, entre comillas y con el número de página.",
+      "En letra cursiva y negrita para resaltarla.",
+      "Al final del documento en la bibliografía."
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #3498DB; padding-left:10px; background:rgba(52, 152, 219, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#3498DB; font-weight:bold; margin-bottom:5px;'>📏 Pista: La Regla del 40</div><div style='font-size:0.9em;'>$\\bullet$ <b>< 40 palabras:</b> Van \"dentro\" del renglón y usan comillas.<br>$\\bullet$ <b>> 40 palabras:</b> Se sacan a un bloque aparte (sangría) y NO usan comillas.<br>La opción correcta describe el caso de citas cortas.</div></div></div>"
+  },
+  {
+    "id": "comp-inv-04",
+    "nivel": "intermedio",
+    "tema": "Fichas de Trabajo (Paráfrasis)",
+    "pregunta": "¿En qué consiste la técnica de la <b>Paráfrasis</b> en una ficha de trabajo?",
+    "opciones": [
+      "Copiar el texto tal cual aparece en el libro.",
+      "Escribir solo las ideas principales en forma de lista.",
+      "Explicar o interpretar el texto del autor usando tus propias palabras.",
+      "Criticar negativamente la obra del autor."
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-practice'><div style='border-left:4px solid #F1C40F; padding-left:10px; background:rgba(241, 196, 15, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#F39C12; font-weight:bold; margin-bottom:5px;'>🗣️ Pista: Traducción Propia</div><div style='font-size:0.9em;'>Parafrasear es decir lo mismo pero \"a tu manera\".<br>No es copiar (Cita Textual) ni resumir (Síntesis), es <b>reescribir</b> la idea para demostrar que la entendiste.</div></div></div>"
+  },
+  {
+    "id": "comp-inv-05",
+    "nivel": "avanzado",
+    "tema": "Referencias Bibliográficas (Orden)",
+    "pregunta": "Elige la referencia bibliográfica ordenada correctamente según APA:",
+    "opciones": [
+      "Cien años de soledad. Gabriel García Márquez. 1967. Editorial Sudamericana.",
+      "García Márquez, G. (1967). Cien años de soledad. Editorial Sudamericana.",
+      "1967. García Márquez, G. Cien años de soledad.",
+      "Editorial Sudamericana. (1967). Cien años de soledad. García Márquez."
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #9B59B6; padding-left:10px; background:rgba(155, 89, 182, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#9B59B6; font-weight:bold; margin-bottom:5px;'>🧩 Pista: La Fórmula Sagrada</div><div style='font-size:0.9em;'>El orden APA es estricto:<br>1. <b>Autor</b> (Apellido, Inicial.) $\\to$ 2. <b>(Año)</b> $\\to$ 3. <b><i>Título</i></b> (Cursiva) $\\to$ 4. <b>Editorial</b>.<br>Solo la opción B sigue esta secuencia lógica.</div></div></div>"
+  }
+]

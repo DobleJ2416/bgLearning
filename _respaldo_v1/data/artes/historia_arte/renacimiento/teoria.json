@@ -1,0 +1,24 @@
+{
+  "meta": {
+    "materia": "Artes",
+    "bloque": "Historia del Arte",
+    "tema": "Renacimiento, Barroco y Neoclásico"
+  },
+  "contenido": [
+    {
+      "titulo": "1. El Renacimiento (S. XV-XVI): El Despertar",
+      "texto": "Después de la Edad Media, el arte volvió a mirar a Grecia y Roma. Nace en Italia (Florencia).",
+      "formula": "<div class='example-card is-theory'><div style='display:grid; grid-template-columns: 1fr 1fr; gap:10px;'><div style='background:rgba(241, 196, 15, 0.1); border-top:4px solid #F1C40F; padding:8px;'><div style='color:#D35400; font-weight:bold;'>📐 Perspectiva Lineal</div><div style='font-size:0.9em;'>El gran invento. Usar un <b>punto de fuga</b> para crear ilusión de profundidad 3D en un cuadro plano. Antes, el arte se veía 'plano'.</div></div><div style='background:rgba(52, 152, 219, 0.1); border-top:4px solid #3498DB; padding:8px;'><div style='color:#2980B9; font-weight:bold;'>🐢 Los Genios</div><div style='font-size:0.9em;'><b>Leonardo da Vinci:</b> (Mona Lisa, La Última Cena). Maestro del <i>Sfumato</i> (bordes suaves).<br><b>Miguel Ángel:</b> (El David, Capilla Sixtina). Poder y musculatura.</div></div></div></div>"
+    },
+    {
+      "titulo": "2. El Barroco (S. XVII): Luz y Drama",
+      "texto": "El arte se volvió teatral. La Iglesia Católica lo usó para impresionar a los fieles y combatir a los protestantes.",
+      "formula": "<div class='example-card is-theory'><div style='border-left:4px solid #8E44AD; padding-left:10px;'><div style='font-weight:bold; color:#8E44AD;'>🎭 Características Clave</div><ul style='padding-left:20px; margin:0; font-size:0.9em;'><li><b>Movimiento:</b> Nada está quieto. La ropa vuela, los cuerpos se retuercen.</li><li><b>Claroscuro (Tenebrismo):</b> Contrastes violentos de luz y sombra (Fondo negro, luz fuerte en la cara). Como una película de terror.</li><li><b>Artistas:</b> Caravaggio, Rembrandt, Bernini.</li></ul></div></div>"
+    },
+    {
+      "titulo": "3. Neoclásico (S. XVIII-XIX): La Razón",
+      "texto": "Surgió con la Ilustración y la Revolución Francesa. Odiaban el exceso del Barroco y querían volver al orden.",
+      "formula": "<div class='example-card is-theory'><div style='border:1px solid #7F8C8D; padding:10px; border-radius:6px;'><div style='font-weight:bold; color:#2C3E50; text-align:center;'>🏛️ Vuelta a lo Romano</div><div style='font-size:0.9em; margin-top:5px;'>Arte serio, educativo y patriótico. Predominan las líneas rectas y los temas heroicos.<br><i>Ejemplo:</i> Los cuadros de <b>Jacques-Louis David</b> (Napoleón a caballo). Es el arte 'oficial' de los nuevos gobiernos.</div></div></div>"
+    }
+  ]
+}

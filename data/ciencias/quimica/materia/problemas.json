@@ -1,0 +1,255 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "cien-quimica-materia",
+  "preguntas": [
+    {
+      "id": "cien-quimica-materia-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Propiedades y Separación",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Tienes una mezcla de agua y alcohol (líquidos miscibles). Sabiendo que el alcohol hierve a 78°C y el agua a 100°C, ¿qué método físico usarías para separarlos basándote en esta propiedad intensiva?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Decantación",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Filtración",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Destilación Fraccionada",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Centrifugación",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Destilación:**\nEste método separa líquidos aprovechando sus diferentes **Puntos de Ebullición**.\nAl calentar la mezcla, el alcohol se evapora primero (78°C), se atrapa en un condensador y se recupera líquido al otro lado, dejando el agua atrás."
+      }
+    },
+    {
+      "id": "cien-quimica-materia-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Masa Atómica Promedio (Isótopos)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "El Cloro natural se presenta en dos isótopos: Cl-35 (75% de abundancia) y Cl-37 (25% de abundancia). ¿Cuál es la masa atómica promedio que aparece en la tabla periódica?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "36.0 uma",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "35.5 uma",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "35.0 uma",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "37.0 uma",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Promedio Ponderado:**\nNo se suma y divide entre 2. Se multiplica la masa por su porcentaje:\n$(35 \\times 0.75) + (37 \\times 0.25)$\nPor eso los pesos en la tabla tienen decimales.",
+        "formula": "26.25 + 9.25 = \\mathbf{35.5 \\, uma}"
+      }
+    },
+    {
+      "id": "cien-quimica-materia-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Especies Isoelectrónicas",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál de las siguientes especies tiene el MISMO número de electrones que el gas noble Argón ($Z=18$)?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Ion Calcio ($Ca^{+2}$) con $Z=20$",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Ion Sodio ($Na^+$) con $Z=11$",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Ion Fluoruro ($F^-$) con $Z=9$",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Oxígeno neutro ($O$) con $Z=8$",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Análisis:**\nEl Argón tiene **18 electrones**.\nSon **Isoelectrónicos** (misma configuración electrónica).",
+        "pasos": [
+          "$Ca^{+2}$: Tiene 20 protones, pero perdió 2 electrones. ($20 - 2 = 18$). **¡Coincide!**",
+          "$Na^+$: $11 - 1 = 10$ (Como el Neón)."
+        ]
+      }
+    },
+    {
+      "id": "cien-quimica-materia-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Termodinámica de Fases",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Durante la fusión del hielo (paso de sólido a líquido), se le sigue aplicando calor, pero el termómetro se queda 'congelado' en 0°C. ¿Por qué no sube la temperatura?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Porque el termómetro está roto",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Porque la energía se usa para romper la estructura cristalina (Calor Latente)",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Porque el hielo absorbe el frío",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Porque la energía cinética molecular está aumentando",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Calor Latente:**\nDurante un cambio de fase, la temperatura **ES CONSTANTE**.\nToda la energía que entra no se usa para vibrar más rápido (subir temperatura), sino para **romper los enlaces** que mantienen unido al sólido."
+      }
+    },
+    {
+      "id": "cien-quimica-materia-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Números Cuánticos",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Cada electrón se define por 4 números $(n, l, m, s)$. ¿Cuál de las siguientes combinaciones es IMPOSIBLE?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "(3, 2, -2, +1/2)",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "(2, 0, 0, -1/2)",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "(1, 1, 0, +1/2)",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "(4, 3, +3, -1/2)",
+          "esFormula": true
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Reglas Cuánticas:**\nSi $n=1$, entonces $l$ **SOLO** puede ser $0$.\nLa opción C dice $n=1, l=1$. ¡Eso no existe! (No existe el orbital $1p$).",
+        "pasos": [
+          "Nivel $n=1$.",
+          "Subnivel $l$: Puede valer desde $0$ hasta $n-1$."
+        ]
+      }
+    }
+  ]
+}

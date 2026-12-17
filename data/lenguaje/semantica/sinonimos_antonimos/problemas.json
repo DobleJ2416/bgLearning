@@ -1,0 +1,250 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "leng-semantica-sinonimos-antonimos",
+  "preguntas": [
+    {
+      "id": "leng-semantica-sinonimos-antonimos-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Sinónimos Contextuales",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "En la frase 'El alumno **cobró** conciencia de sus actos', ¿cuál es el mejor sinónimo para la palabra resaltada?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Recibió (dinero)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Adquirió (tomó)",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Ejecutó (realizó)",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Reclamó (pidió)",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**El contexto manda:**\nAquí no hablamos de dinero.\n'Cobrar conciencia' es una frase hecha que significa **tomar** o **adquirir** conocimiento de algo.\nPor tanto, la respuesta es **Adquirió**."
+      }
+    },
+    {
+      "id": "leng-semantica-sinonimos-antonimos-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Antónimos Recíprocos",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué tipo de relación existe entre las palabras 'Comprar' y 'Vender'?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Sinónimos Parciales",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Antónimos Graduales (hay intermedios)",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Antónimos Recíprocos (uno implica al otro)",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Antónimos Complementarios (se excluyen)",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "**El Tango de a dos:**\nNo puedes comprar si nadie vende, y viceversa.\nCuando la existencia de uno exige la existencia del otro, son **Antónimos Recíprocos** (como Padre/Hijo)."
+      }
+    },
+    {
+      "id": "leng-semantica-sinonimos-antonimos-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Vocabulario Académico",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál es el antónimo de la palabra **'Efímero'**?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Fugaz",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Duradero",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Extraño",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Diario",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Definición precisa:**\n(Nota: 'Fugaz' sería su sinónimo, ¡cuidado!).",
+        "pasos": [
+          "**Efímero:** Que dura muy poco tiempo (Pasajero).",
+          "Antónimo: Algo que permanece en el tiempo = **Duradero** (o Eterno)."
+        ]
+      }
+    },
+    {
+      "id": "leng-semantica-sinonimos-antonimos-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Sinónimo Parcial vs Total",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Identifica la opción donde el sinónimo propuesto NO encaja en el contexto:",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Se quebró el vaso / Se rompió el vaso.",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Tiene el pelo rubio / Tiene el cabello rubio.",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Es un hombre pesado / Es un hombre indigesto.",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Tomó el autobús / Agarró el autobús.",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "**El error de contexto:**\n'Pesado' e 'Indigesto' son sinónimos solo hablando de comida.\nPero referidos a una persona (carácter molesto), no decimos que alguien es 'indigesto'. Aquí el sinónimo parcial falla."
+      }
+    },
+    {
+      "id": "leng-semantica-sinonimos-antonimos-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Antónimos Complementarios",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál par de palabras representa un antónimo complementario (si eres uno, no puedes ser el otro)?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Frío / Caliente",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Sano / Enfermo",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Alto / Bajo",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Luz / Oscuridad",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Sin punto medio:**\n(Nota: Vivo/Muerto es el ejemplo más puro de esto).",
+        "pasos": [
+          "Frío/Caliente: Hay tibio (Gradual).",
+          "Alto/Bajo: Hay estatura media (Gradual).",
+          "**Sano/Enfermo:** Clínicamente, o tienes salud o tienes enfermedad. Se consideran excluyentes en lógica binaria (aunque en la vida real se discuta, en gramática suelen usarse como ejemplo de exclusión)."
+        ]
+      }
+    }
+  ]
+}

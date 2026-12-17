@@ -1,0 +1,230 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "mate-aritmetica-porcentajes",
+    "materia": "Matemáticas",
+    "bloque": "Aritmética",
+    "tema": "Porcentajes",
+    "niveles": [
+      "secundaria",
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": {
+      "youtubeId": "ETvdnLWIFhU",
+      "duracionMin": 6,
+      "titulo": "Porcentajes"
+    },
+    "tags": [
+      "porcentaje",
+      "error",
+      "ingenieria",
+      "calculo"
+    ]
+  },
+  "secciones": [
+    {
+      "id": "que-es-un-porcentaje",
+      "titulo": "¿Qué es un Porcentaje? (%)",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Es una forma de expresar un número como una fracción de 100. Fundamental para entender proporciones."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "$x\\% = \\frac{x}{100}$\n\"Por cada Ciento\""
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "0%",
+              "descripcion": "Nada",
+              "tono": "principal",
+              "ejemplo": "$0$"
+            },
+            {
+              "titulo": "50%",
+              "descripcion": "La Mitad",
+              "tono": "principal",
+              "ejemplo": "$\\frac{1}{2}$"
+            },
+            {
+              "titulo": "100%",
+              "descripcion": "El Total",
+              "tono": "principal",
+              "ejemplo": "$1$"
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "El símbolo % es un operador que divide entre 100.",
+        "En programación (C++/Python), el símbolo % es 'Módulo' (residuo), no porcentaje. ¡No te confundas!"
+      ]
+    },
+    {
+      "id": "la-trinidad-fraccion-decimal",
+      "titulo": "La Trinidad: Fracción - Decimal",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Todo porcentaje tiene dos identidades. En ingeniería, casi siempre operarás con la versión decimal."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Porcentaje",
+            "Fracción",
+            "Decimal"
+          ],
+          "filas": [
+            [
+              "50%",
+              "$\\frac{1}{2}$",
+              {
+                "texto": "0.5",
+                "etiquetaTono": "info"
+              }
+            ],
+            [
+              "25%",
+              "$\\frac{1}{4}$",
+              {
+                "texto": "0.25",
+                "etiquetaTono": "exito"
+              }
+            ],
+            [
+              "10%",
+              "$\\frac{1}{10}$",
+              {
+                "texto": "0.1",
+                "etiquetaTono": "info"
+              }
+            ],
+            [
+              "1%",
+              "$\\frac{1}{100}$",
+              {
+                "texto": "0.01",
+                "etiquetaTono": "alerta"
+              }
+            ]
+          ]
+        }
+      ],
+      "puntosClave": [
+        "Regla rápida: Recorre el punto dos lugares a la izquierda (20% → 0.20)."
+      ]
+    },
+    {
+      "id": "como-calcularlo-rapido",
+      "titulo": "Cómo Calcularlo Rápido ⚡",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Olvídate de la regla de tres. En la universidad multiplicamos directamente por el decimal."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "El 20% de 500\n500\n×\n0.20\n\n= 100\nTransformamos el 20% en 0.20 y multiplicamos."
+        }
+      ],
+      "puntosClave": [
+        "La palabra \"de\" significa multiplicación.",
+        "Ejemplo práctico: Calcular el 16% de IVA es multiplicar precio por 0.16."
+      ]
+    },
+    {
+      "id": "bonus-descuentos-reales",
+      "titulo": "Bonus: Descuentos Reales 🏷️",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Si una tienda te da el 30% de descuento, calcula cuánto pagas (70%), no cuánto ahorras."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "Camisa \\$500\n-30% OFF\n\nPrecio Total: 100%\nDescuento: -30%\n\nTú Pagas: 70%\n\n$500 \\times 0.70 = \\$350$"
+        }
+      ],
+      "puntosClave": [
+        "Es más eficiente calcular el 'complemento' del porcentaje."
+      ]
+    },
+    {
+      "id": "variacion-y-error-porcentual",
+      "titulo": "Variación y Error Porcentual",
+      "niveles": [
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Esencial en laboratorios de física y química. Mide qué tan lejos está tu medición de la realidad."
+        },
+        {
+          "tipo": "formula",
+          "latex": "\\%E = \\left| \\frac{V_{real} - V_{medido}}{V_{real}} \\right| \\times 100",
+          "tono": "principal",
+          "etiqueta": "Fórmula de Error Relativo"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Valor Real:\n9.81 m/s²\n\nTu dato:\n9.75 m/s²\n\nError: 0.61%"
+        }
+      ],
+      "puntosClave": [
+        "Variación Porcentual: $\\frac{Final - Inicial}{Inicial} \\times 100$",
+        "Si el resultado es positivo, hubo un aumento. Si es negativo, una disminución."
+      ]
+    }
+  ]
+}

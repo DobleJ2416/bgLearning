@@ -1,0 +1,140 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "arte-dinamicas-musica",
+    "materia": "Artes",
+    "bloque": "Artes Dinámicas (Tiempo)",
+    "tema": "Apreciación Musical",
+    "niveles": [
+      "secundaria",
+      "prepa"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": []
+  },
+  "secciones": [
+    {
+      "id": "las-cualidades-del-sonido",
+      "titulo": "Las Cualidades del Sonido",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "El sonido es vibración. Tiene 4 propiedades que nos permiten distinguirlo."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "🔊 Intensidad",
+              "descripcion": "Fuerte o Débil (Volumen).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "📏 Duración",
+              "descripcion": "Largo o Corto (Tiempo).",
+              "tono": "alerta"
+            },
+            {
+              "titulo": "📈 Altura (Tono)",
+              "descripcion": "Agudo (Chillón) o Grave (Ronco).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "🆔 Timbre",
+              "descripcion": "La 'personalidad' del sonido. Es lo que te permite distinguir un piano de una guitarra aunque toquen la misma nota.",
+              "tono": "definicion"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "los-3-elementos-de-la-musica",
+      "titulo": "Los 3 Elementos de la Música",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La receta de toda canción. Si falta uno, se siente vacía."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Ritmo (El Esqueleto)",
+              "descripcion": "Es el pulso, lo que te hace mover el pie. Determina cuándo suena algo y cuánto dura. (Batería).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Melodía (El Alma)",
+              "descripcion": "Es la sucesión de notas que puedes silbar o cantar. Es lo que recuerdas de la canción. (Voz, solo de guitarra).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Armonía (El Cuerpo)",
+              "descripcion": "Son los acordes que acompañan a la melodía para darle profundidad y ambiente. (Guitarra rítmica, Piano).",
+              "tono": "principal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "familias-de-instrumentos",
+      "titulo": "Familias de Instrumentos",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Se clasifican según cómo producen la vibración."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "🎻 Cuerda (Cordófonos)",
+              "descripcion": "Vibran al frotarlas (Violín), pulsarlas (Guitarra) o golpearlas (Piano).",
+              "tono": "exito"
+            },
+            {
+              "titulo": "🎺 Viento (Aerófonos)",
+              "descripcion": "Vibra una columna de aire.\n**Madera:** Flauta, Clarinete, Saxofón (usan caña).\n**Metal:** Trompeta, Trombón (usan boquilla).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "🥁 Percusión (Idiófonos/Membranófonos)",
+              "descripcion": "Vibran al ser golpeados o agitados. (Tambor, Maracas, Platillos).",
+              "tono": "principal"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

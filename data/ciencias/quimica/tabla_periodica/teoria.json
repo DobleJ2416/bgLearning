@@ -1,0 +1,260 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "cien-quimica-tabla-periodica",
+    "materia": "Ciencias Experimentales",
+    "bloque": "Química",
+    "tema": "Organización y Tendencias",
+    "niveles": [
+      "secundaria",
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": []
+  },
+  "secciones": [
+    {
+      "id": "la-ley-periodica",
+      "titulo": "La Ley Periódica",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Mendeleiev organizó la tabla por peso, pero Moseley lo corrigió: el orden correcto es por **Número Atómico (**$Z$**)** (cantidad de protones)."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Periodos (Filas 1-7)",
+              "descripcion": "Indican el nivel de energía más alto ($n$).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Grupos (Columnas 1-18)",
+              "descripcion": "Familias. Todos en la misma columna tienen la misma terminación electrónica y reaccionan igual.",
+              "tono": "principal"
+            }
+          ],
+          "titulo": "Coordenadas"
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "Ej: Todos los del Grupo 1 explotan con agua."
+        }
+      ]
+    },
+    {
+      "id": "bloques-cuanticos-s-p-d-f",
+      "titulo": "Bloques Cuánticos (s, p, d, f)",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La tabla está dividida en barrios según en qué subnivel termina la configuración electrónica del átomo."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Bloque s (Izq)",
+              "descripcion": "Metales ligeros (Grupos 1-2).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Bloque p (Der)",
+              "descripcion": "Mezcla (No metales, metaloides).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Bloque d (Centro)",
+              "descripcion": "Metales de Transición (Duros, conductores).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Bloque f (Abajo)",
+              "descripcion": "Tierras raras (Lantánidos/Actínidos).",
+              "tono": "principal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "radio-atomico-tamano",
+      "titulo": "Radio Atómico (Tamaño)",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "¿Qué tan gordo es un átomo? Define qué tan fácil es arrancarle electrones."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Hacia Abajo",
+              "descripcion": "AUMENTA. Cada periodo agrega una capa nueva de ropa (nivel de energía).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Hacia la Derecha",
+              "descripcion": "DISMINUYE. Al haber más protones en el núcleo, atraen con más fuerza a la corteza y la 'compactan'.",
+              "tono": "principal"
+            }
+          ],
+          "titulo": "Tendencia 'Muñeco de Nieve'"
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "El Francio es gigante; el Helio es diminuto."
+        }
+      ]
+    },
+    {
+      "id": "electronegatividad-la-ambicion",
+      "titulo": "Electronegatividad (La Ambición)",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Es la capacidad de un átomo para robar electrones en un enlace. Es la propiedad más importante para predecir reacciones."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Flúor ($F$)",
+              "descripcion": "El más electronegativo (4.0). Roba a todos.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Francio ($Fr$)",
+              "descripcion": "El menos electronegativo (0.7). Siempre pierde.",
+              "tono": "principal"
+            }
+          ],
+          "titulo": "El Rey Flúor"
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "Aumenta hacia **Arriba** y a la **Derecha**.\nLos Gases Nobles no juegan (casi) porque ya son estables."
+        }
+      ]
+    },
+    {
+      "id": "energia-de-ionizacion",
+      "titulo": "Energía de Ionización",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "¿Cuánta energía cuesta arrancarle un electrón a un átomo?"
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Metales (Izq)",
+              "descripcion": "BAJA. Quieren regalar sus electrones para ser estables.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "No Metales (Der)",
+              "descripcion": "ALTA. Aman sus electrones, cuesta muchísimo quitárselos.",
+              "tono": "principal"
+            }
+          ],
+          "titulo": "Es 'hermana' de la electronegatividad."
+        }
+      ]
+    },
+    {
+      "id": "familias-clave",
+      "titulo": "Familias Clave",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Grupos con personalidad propia que debes conocer."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Alcalinos (Gpo 1)",
+              "descripcion": "Muy reactivos, blandos (Litio, Sodio).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Halógenos (Gpo 17)",
+              "descripcion": "Tóxicos, muy reactivos (Cloro, Yodo).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Gases Nobles (Gpo 18)",
+              "descripcion": "Inertes, no reaccionan, tienen su última capa llena (Octeto completo).",
+              "tono": "principal"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

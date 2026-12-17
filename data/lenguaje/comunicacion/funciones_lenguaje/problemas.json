@@ -1,0 +1,246 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "leng-comunicacion-funciones-lenguaje",
+  "preguntas": [
+    {
+      "id": "leng-comunicacion-funciones-lenguaje-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Función Referencial",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál de los siguientes enunciados utiliza predominantemente la función Referencial del lenguaje?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "¡Ojalá llueva café en el campo!",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "El agua hierve a 100 grados Celsius al nivel del mar.",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Cierra la puerta al salir, por favor.",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "¿Me escuchas bien?",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Datos, no opiniones:**\nLa función referencial transmite **información objetiva** sobre la realidad.\nLas otras opciones son deseos (Emotiva), órdenes (Apelativa) o preguntas de contacto (Fática)."
+      }
+    },
+    {
+      "id": "leng-comunicacion-funciones-lenguaje-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Función Apelativa",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "En un cartel publicitario se lee: '¡Vota por el Partido Verde, tu mejor opción!'. ¿Qué función del lenguaje predomina?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Poética",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Referencial",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Apelativa",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Metalingüística",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Persuasión:**\nEl objetivo no es informar, sino **convencerte** de hacer algo (votar).\nSiempre que veas publicidad, mandatos o propaganda política, es 📢 Apelativa."
+      }
+    },
+    {
+      "id": "leng-comunicacion-funciones-lenguaje-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Función Metalingüística",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si un profesor dice: 'La palabra *héroe* lleva tilde en la primera *e* porque es esdrújula', ¿qué función está utilizando?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Referencial",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Metalingüística",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Fática",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Poética",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Código sobre Código:**\nAunque da información, el tema es el **propio lenguaje** (reglas de acentuación).\nCuando el idioma se usa para explicarse a sí mismo, es Metalingüística."
+      }
+    },
+    {
+      "id": "leng-comunicacion-funciones-lenguaje-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Poética vs Emotiva",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Lee el siguiente verso: 'Tus dientes son perlas que muerden mi alma'. ¿Qué función predomina?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Referencial (Describe los dientes)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Emotiva (Expresa dolor)",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Poética (Embellece el mensaje)",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Apelativa (Pide que deje de morder)",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Arte con palabras:**\nUsa una **metáfora** (dientes = perlas).\nAunque expresa un sentimiento, la intención principal es crear belleza y usar un lenguaje figurado, por eso gana la 🌹 Poética."
+      }
+    },
+    {
+      "id": "leng-comunicacion-funciones-lenguaje-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Función Fática",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Dos personas se encuentran en un elevador y para romper el silencio, una dice: 'Parece que va a llover, ¿verdad?'. En este contexto, ¿cuál es la función REAL de la frase?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Informar sobre el clima (Referencial)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Iniciar el contacto social (Fática)",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Expresar miedo a la lluvia (Emotiva)",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Pedir un paraguas (Apelativa)",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**No importa el clima:**\nA nadie le importa realmente si llueve. La frase solo sirve para **abrir el canal** de comunicación y evitar la incomodidad.\nEs una típica frase de contacto o 📞 Fática."
+      }
+    }
+  ]
+}

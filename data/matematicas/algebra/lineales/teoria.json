@@ -1,0 +1,220 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "mate-algebra-lineales",
+    "materia": "Matemáticas",
+    "bloque": "Álgebra",
+    "tema": "Ecuaciones Lineales (Despejes)",
+    "niveles": [
+      "secundaria",
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": {
+      "youtubeId": "4h2-gp2Aq4E",
+      "duracionMin": 8,
+      "titulo": "Ecuaciones Lineales"
+    },
+    "tags": [
+      "despejes",
+      "igualdad",
+      "x"
+    ]
+  },
+  "secciones": [
+    {
+      "id": "que-es-una-ecuacion",
+      "titulo": "¿Qué es una Ecuación?",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Es una igualdad con un valor desconocido (incógnita). Imagina una balanza equilibrada: lo que pesa el lado izquierdo es idéntico al derecho."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "$\\underbrace{3x + 5}_{\\text{Platillo Izq.}} \\quad \\mathbf{=} \\quad \\underbrace{20}_{\\text{Platillo Der.}}$\nEl signo '=' es el punto de equilibrio"
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Concepto",
+              "descripcion": "Objetivo\nDejar a la $x$ sola.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Concepto",
+              "descripcion": "Regla de Oro\nLo que haces de un lado, hazlo del otro.",
+              "tono": "principal"
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "Despejar significa quitar todo lo que estorba a la $x$.",
+        "Siempre mantén el signo igual ($=$) alineado mentalmente."
+      ]
+    },
+    {
+      "id": "operaciones-inversas-el-peaje",
+      "titulo": "Operaciones Inversas (El Peaje)",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Para pasar un número al otro lado del muro (=), debe pagar un precio: transformarse en su contrario."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Si está...",
+            "Pasa..."
+          ],
+          "filas": [
+            [
+              "**Sumando (+)**",
+              {
+                "texto": "Restando (-)",
+                "etiquetaTono": "alerta"
+              }
+            ],
+            [
+              "**Restando (-)**",
+              {
+                "texto": "Sumando (+)",
+                "etiquetaTono": "exito"
+              }
+            ],
+            [
+              "**Multiplicando (·)**",
+              {
+                "texto": "Dividiendo (÷)",
+                "etiquetaTono": "info"
+              }
+            ],
+            [
+              "**Dividiendo (÷)**",
+              {
+                "texto": "Multiplicando (·)",
+                "etiquetaTono": "info"
+              }
+            ]
+          ]
+        }
+      ],
+      "puntosClave": [
+        "El orden importa: Primero mueve sumas/restas (los vecinos lejanos), al final multiplicaciones/divisiones (los pegados)."
+      ]
+    },
+    {
+      "id": "ejemplo-paso-a-paso",
+      "titulo": "Ejemplo Paso a Paso",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Resolvamos\n. Sigue el rastro del número rojo que se mueve."
+        },
+        {
+          "tipo": "formula",
+          "latex": "2x + 3 = 9",
+          "tono": "principal"
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Punto clave",
+              "descripcion": "1. Ecuación:\n$2x \\mathbf{+ 3} = 9$",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Punto clave",
+              "descripcion": "2. Mueve el 3:\n$2x = 9 \\mathbf{- 3}$",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Punto clave",
+              "descripcion": "Simplifica:\n$\\mathbf{2}x = 6$",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Punto clave",
+              "descripcion": "3. Mueve el 2:\n$x = \\frac{6}{\\mathbf{2}}$",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Punto clave",
+              "descripcion": "$x = 3$",
+              "tono": "principal"
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "Nota que el 3 pasó restando.",
+        "Nota que el 2 estaba multiplicando a la x, por eso pasó abajo (dividiendo)."
+      ]
+    },
+    {
+      "id": "la-verificacion-la-prueba",
+      "titulo": "La Verificación (La Prueba)",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "¿Cómo sabes si estás bien? Sustituye tu resultado en la ecuación original. Si da lo mismo, ¡ganaste!"
+        },
+        {
+          "tipo": "formula",
+          "latex": "2x + 3 = 9",
+          "tono": "principal",
+          "etiqueta": "Original:"
+        },
+        {
+          "tipo": "formula",
+          "latex": "2(\\mathbf{3}) + 3 = 9",
+          "tono": "exito",
+          "etiqueta": "Sustituyendo x = 3",
+          "nota": "✅"
+        }
+      ],
+      "puntosClave": [
+        "Si obtienes algo como $8=9$, revisa tu despeje, algo salió mal."
+      ]
+    }
+  ]
+}

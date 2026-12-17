@@ -1,0 +1,61 @@
+{
+  "meta": {
+    "uuid": "fun-inversa-001",
+    "bloque": "Funciones",
+    "tema": "Función Inversa (Visual Pro)",
+    "video_info": {
+      "url": "https://youtu.be/dummy",
+      "id_youtube": "dummy",
+      "duracion": "12 min"
+    },
+    "tags": ["inversa", "despeje", "simetria", "graficas", "intercambio"]
+  },
+  "contenido": [
+    {
+      "id": "fun-inv-01",
+      "orden": 1,
+      "tipo_visual": "html_custom",
+      "titulo": "1. ¿Qué es la Inversa ($f^{-1}$)?",
+      "texto": "Es la máquina que hace exactamente lo contrario (como el botón 'Deshacer'). Si la función original transforma un 2 en un 8, la inversa toma el 8 y te devuelve el 2.",
+      "niveles": ["prepa", "uni"],
+      "contenido_html": "<div class='example-card is-theory' style='padding:20px;'><div style='text-align:center; margin-bottom:15px; font-weight:bold; color:var(--text); text-transform:uppercase;'>El Gran Intercambio</div><div style='display:flex; flex-direction:row; align-items:center; justify-content:center; flex-wrap:nowrap; gap:15px; width:100%;'><div class='box-result' style='flex:1; border-color:var(--primary); background:rgba(74, 144, 226, 0.05);'><div style='font-size:1.5rem; margin-bottom:5px;'>🔵</div><div style='font-weight:900; color:var(--primary); margin-bottom:5px;'>Función Original $f(x)$</div><div style='font-size:0.85rem;'>Dominio = Las $x$<br>Rango = Las $y$</div></div><div style='font-size:2rem; color:var(--text-light); display:flex; align-items:center; justify-content:center;'>⇄</div><div class='box-result' style='flex:1; border-color:var(--accent); background:rgba(230, 126, 34, 0.05);'><div style='font-size:1.5rem; margin-bottom:5px;'>🟠</div><div style='font-weight:900; color:var(--accent); margin-bottom:5px;'>Función Inversa $f^{-1}(x)$</div><div style='font-size:0.85rem;'>Dominio = Eran las $y$<br>Rango = Eran las $x$</div></div></div></div>",
+      "puntos_clave": [
+        "El símbolo $f^{-1}$ NO significa elevar a la potencia $-1$ (no es una fracción). Es solo una etiqueta matemática para decir 'Inversa'.",
+        "Solo las funciones <b>Biyectivas</b> (las que pasan la prueba de la línea horizontal) pueden tener inversa."
+      ]
+    },
+    {
+      "id": "fun-inv-02",
+      "orden": 2,
+      "tipo_visual": "html_custom",
+      "titulo": "2. Método Algebraico (La Receta)",
+      "texto": "Para encontrar la ecuación de la función inversa, el secreto está en forzar algebraicamente 'El Gran Intercambio'. Sigue estos 3 pasos sagrados:",
+      "niveles": ["prepa", "uni"],
+      "contenido_html": "<div class='example-card is-definition' style='padding:15px;'><div class='modern-table-wrapper'><table class='modern-table'><thead><tr><th>Paso</th><th>Acción</th></tr></thead><tbody><tr><td><strong style='color:var(--text-light); font-size:1.1rem;'>1. Preparar</strong></td><td>Cambia la etiqueta $f(x)$ por una simple $\\mathbf{\\textcolor{#E74C3C}{y}}$.</td></tr><tr><td><strong style='color:var(--primary); font-size:1.1rem;'>2. Intercambiar</strong></td><td><b>(La Magia)</b> Donde veas una $y$, pon una $x$. Donde veas una $x$, pon una $y$. <br>$$ \\mathbf{\\textcolor{#4A90E2}{x}} \\leftrightarrow \\mathbf{\\textcolor{#E74C3C}{y}} $$</td></tr><tr><td><strong style='color:var(--success); font-size:1.1rem;'>3. Despejar</strong></td><td>Despeja completamente la nueva $\\mathbf{\\textcolor{#E74C3C}{y}}$. Ese resultado es tu $f^{-1}(x)$.</td></tr></tbody></table></div></div>",
+      "puntos_clave": [
+        "El paso 2 es el momento exacto donde la función deja de ser la original y se convierte en la inversa."
+      ]
+    },
+    {
+      "id": "fun-inv-03",
+      "orden": 3,
+      "tipo_visual": "html_custom",
+      "titulo": "3. Ejemplo Práctico (Despeje)",
+      "texto": "Apliquemos la receta a una función lineal típica de examen:",
+      "niveles": ["prepa", "uni"],
+      "contenido_html": "<div class='example-card is-theory' style='padding:15px;'><div style='text-align:center; font-weight:bold; margin-bottom:15px; font-family:monospace; font-size:1.2rem; background:var(--surface); padding:10px; border-radius:8px;'>Encuentra la inversa de: $$ f(x) = 3x - 6 $$</div><div class='custom-grid-row'><div class='box-result' style='border-color:var(--primary); background:rgba(74, 144, 226, 0.05); text-align:left;'><div style='font-weight:900; color:var(--primary); margin-bottom:10px; text-align:center;'>1. Preparar e Intercambiar</div><div style='font-size:0.8rem; color:var(--text-light); margin-bottom:5px;'>Cambiamos a $y$:</div><div style='font-family:monospace; font-size:1.1rem; text-align:center; margin-bottom:10px;'>$$ \\mathbf{\\textcolor{#E74C3C}{y}} = 3\\mathbf{\\textcolor{#4A90E2}{x}} - 6 $$</div><div style='font-size:0.8rem; color:var(--text-light); margin-bottom:5px;'>Hacemos el GRAN INTERCAMBIO:</div><div style='font-family:monospace; font-size:1.2rem; text-align:center; font-weight:bold; background:rgba(231, 76, 60, 0.1); padding:5px; border-radius:5px;'>$$ \\mathbf{\\textcolor{#4A90E2}{x}} = 3\\mathbf{\\textcolor{#E74C3C}{y}} - 6 $$</div></div><div class='box-result' style='border-color:var(--success); background:rgba(46, 204, 113, 0.05); text-align:left;'><div style='font-weight:900; color:var(--success); margin-bottom:10px; text-align:center;'>2. Despejar la nueva \"y\"</div><div style='font-size:0.8rem; color:var(--text-light); margin-bottom:5px;'>Pasa el 6 sumando:</div><div style='font-family:monospace; font-size:1.1rem; text-align:center; margin-bottom:10px;'>$$ x + 6 = 3y $$</div><div style='font-size:0.8rem; color:var(--text-light); margin-bottom:5px;'>Pasa el 3 dividiendo:</div><div style='font-family:monospace; font-size:1.2rem; text-align:center; font-weight:bold; color:var(--success);'>$$ y = \\frac{x + 6}{3} $$</div><div style='font-size:0.85rem; margin-top:10px; text-align:center;'><b>¡Listo!</b> $$ f^{-1}(x) = \\frac{x + 6}{3} $$</div></div></div></div>"
+    },
+    {
+      "id": "fun-inv-04",
+      "orden": 4,
+      "tipo_visual": "html_custom",
+      "titulo": "4. La Gráfica (El Espejo)",
+      "texto": "Visualmente, una función y su inversa son un reflejo perfecto una de la otra. El espejo siempre es una línea diagonal exacta.",
+      "niveles": ["prepa", "uni"],
+      "contenido_html": "<div class='example-card is-engineering' style='padding:20px;'><div class='hero-math-box' style='background:var(--surface); border:1px solid var(--border-color); padding:15px; margin-bottom:15px;'><div class='hero-formula' style='font-size:1.2rem;'>Eje de Simetría: $$ y = x $$</div></div><div style='text-align:center; font-size:0.95rem;'>Si dibujas la gráfica de $f(x)$ y la gráfica de $f^{-1}(x)$ en el mismo plano, y luego doblas la hoja de papel por la línea diagonal $y = x$, <strong>ambas curvas coincidirán perfectamente</strong>.</div></div>",
+      "puntos_clave": [
+        "Si la original pasa por el punto $(2, 5)$, la gráfica inversa obligatoriamente pasará por el punto $(5, 2)$."
+      ]
+    }
+  ]
+}

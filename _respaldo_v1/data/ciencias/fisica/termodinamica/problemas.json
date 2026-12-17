@@ -1,0 +1,100 @@
+[
+  {
+    "id": "fis-term-01",
+    "nivel": "básico",
+    "tema": "Dirección del Calor",
+    "pregunta": "Si abres la ventana en invierno, ¿qué sucede físicamente?",
+    "opciones": [
+      "El frío entra a la casa",
+      "El calor sale de la casa",
+      "El frío y el calor se mezclan",
+      "La temperatura se destruye"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><b style='color:#3498DB;'>Ley de la Termodinámica:</b><br>El calor SIEMPRE viaja del cuerpo de <b style='color:#E74C3C;'>Mayor Temperatura</b> al de <b style='color:#3498DB;'>Menor Temperatura</b>.<br><br><div style='background:rgba(231, 76, 60, 0.1); padding:5px; border-radius:4px; border-left:3px solid #E74C3C;'><b style='color:#E74C3C;'>Mito:</b><br>El 'frío' no es una energía que se mueve; es simplemente la ausencia de calor. Por eso el calor <b>sale</b>, no es que el frío entre.</div></div>"
+  },
+  {
+    "id": "fis-term-02",
+    "nivel": "básico",
+    "tema": "Conversión de Unidades (K)",
+    "pregunta": "La temperatura corporal normal es $37^{\\circ}\\text{C}$. ¿Cuánto es en Kelvin?",
+    "opciones": [
+      "310 K",
+      "236 K",
+      "300 K",
+      "37 K"
+    ],
+    "correcta": 0,
+    "explicacion": "<div class='example-card is-practice'><div style='text-align:center; margin-bottom:8px;'><b>Fórmula:</b> $$ K = ^{\\circ}\\text{C} + 273 $$</div>Simplemente sumamos:<br>$$ K = 37 + 273 $$<br><div style='border-top:1px solid rgba(150,150,150,0.3); padding-top:5px; margin-top:5px;'> Resultado: <b style='color:#2ECC71; font-size:1.1em;'>310 K</b></div></div>"
+  },
+  {
+    "id": "fis-term-03",
+    "nivel": "intermedio",
+    "tema": "Conversión de Unidades (F)",
+    "pregunta": "Un día caluroso registra $86^{\\circ}\\text{F}$. ¿A cuántos grados Celsius equivale?",
+    "opciones": [
+      "30°C",
+      "25°C",
+      "40°C",
+      "15°C"
+    ],
+    "correcta": 0,
+    "explicacion": "<div class='example-card is-practice'><div style='text-align:center; margin-bottom:8px;'><b>Fórmula:</b> $$ ^{\\circ}\\text{C} = \\frac{^{\\circ}\\text{F} - 32}{1.8} $$</div>1. Restamos 32: $86 - 32 = 54$<br>2. Dividimos: $54 / 1.8$<br><div style='border-top:1px solid rgba(150,150,150,0.3); padding-top:5px; margin-top:5px;'> Resultado: <b style='color:#2ECC71; font-size:1.1em;'>30°C</b></div></div>"
+  },
+  {
+    "id": "fis-term-04",
+    "nivel": "intermedio",
+    "tema": "Calor Específico (Concepto)",
+    "pregunta": "¿Por qué la arena de la playa quema al mediodía, pero el agua del mar sigue fresca?",
+    "opciones": [
+      "Porque el sol solo le pega a la arena",
+      "Porque el agua tiene un Calor Específico muy ALTO",
+      "Porque la arena es un líquido",
+      "Porque el agua refleja todo el calor"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><b style='color:#3498DB;'>Inercia Térmica ($c_e$):</b><br>El agua es muy 'terca' para calentarse; necesita absorber muchísima energía para subir 1 grado (tiene $c_e$ alto).<br>La arena tiene $c_e$ bajo, por lo que se calienta rapidísimo con la misma energía del sol.</div>"
+  },
+  {
+    "id": "fis-term-05",
+    "nivel": "avanzado",
+    "tema": "Cálculo de Calor ($Q$)",
+    "pregunta": "¿Cuánto calor se requiere para calentar $100 \\text{ g}$ de agua de $20^{\\circ}\\text{C}$ a $80^{\\circ}\\text{C}$? ($c_e$ del agua = $1 \\text{ cal/g}^{\\circ}\\text{C}$)",
+    "opciones": [
+      "6000 cal",
+      "8000 cal",
+      "2000 cal",
+      "60 cal"
+    ],
+    "correcta": 0,
+    "explicacion": "<div class='example-card is-practice'><div style='text-align:center; margin-bottom:8px;'><b>Fórmula:</b> $$ Q = m \\cdot c_e \\cdot \\Delta T $$</div>1. Calculamos el cambio de temperatura ($\\Delta T$):<br>$$ 80 - 20 = 60^{\\circ}\\text{C} $$<br>2. Multiplicamos todo:<br>$$ Q = 100 \\cdot 1 \\cdot 60 $$<br><div style='border-top:1px solid rgba(150,150,150,0.3); padding-top:5px; margin-top:5px;'> Resultado: <b style='color:#2ECC71; font-size:1.1em;'>6000 cal</b></div></div>"
+  },
+  {
+    "id": "fis-term-06",
+    "nivel": "avanzado",
+    "tema": "Formas de Transmisión",
+    "pregunta": "La luz del Sol llega a la Tierra viajando por el espacio vacío. ¿Qué tipo de transmisión es?",
+    "opciones": [
+      "Conducción",
+      "Convección",
+      "Radiación",
+      "Fusión"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-theory'><b style='color:#3498DB;'>Análisis:</b><br>$\\bullet$ <b>Conducción</b> requiere contacto (no tocamos al sol).<br>$\\bullet$ <b>Convección</b> requiere aire o líquido (en el espacio no hay aire).<br>$\\bullet$ <b>Radiación:</b> Viaja en ondas electromagnéticas y <b>SÍ</b> atraviesa el vacío.</div>"
+  },
+  {
+    "id": "fis-term-07",
+    "nivel": "avanzado",
+    "tema": "Dilatación Lineal",
+    "pregunta": "Un cable de metal se cuelga entre dos postes en verano. En invierno, el cable se rompe. ¿Por qué?",
+    "opciones": [
+      "Porque el frío vuelve frágil el metal",
+      "Porque el metal se contrae (se encoge) al bajar la temperatura",
+      "Porque el peso de la nieve lo rompe",
+      "Porque el calor se expandió"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><b style='color:#3498DB;'>Contracción Térmica:</b><br>Así como el calor dilata (expande), el frío contrae (encoge).<br>Si el cable estaba tenso y se encoge al enfriarse, la tensión aumenta hasta reventarlo.<br><br><small>Por eso siempre se dejan los cables un poco colgados ('holgura').</small></div>"
+  }
+]

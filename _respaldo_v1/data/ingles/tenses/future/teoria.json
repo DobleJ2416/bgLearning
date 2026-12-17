@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "materia": "Inglés",
+    "bloque": "Tenses",
+    "tema": "Future: Will vs Going To"
+  },
+  "contenido": [
+    {
+      "titulo": "1. Will (Futuro Incierto/Espontáneo)",
+      "texto": "Se usa para decisiones tomadas en el momento, promesas o predicciones sin pruebas.",
+      "formula": "<div class='example-card is-theory'><div style='background:rgba(155, 89, 182, 0.1); border-left:4px solid #9B59B6; padding:8px;'><div style='font-weight:bold; color:#8E44AD;'>🔮 Estructura</div><div style='font-size:0.9em;'>Sujeto + <b>Will</b> + Verbo Base<br><i>I think I <b>will go</b> to the party.</i> (Creo que iré).<br><i>I <b>will help</b> you!</i> (Promesa).</div></div></div>"
+    },
+    {
+      "titulo": "2. Going To (Futuro Planeado)",
+      "texto": "Se usa para planes seguros o predicciones obvias (con evidencia).",
+      "formula": "<div class='example-card is-theory'><div style='background:rgba(46, 204, 113, 0.1); border-left:4px solid #27AE60; padding:8px;'><div style='font-weight:bold; color:#27AE60;'>📅 Estructura</div><div style='font-size:0.9em;'>Sujeto + <b>Am/Is/Are + Going to</b> + Verbo<br><i>Look at those clouds! It <b>is going to rain</b>.</i> (Evidencia).<br><i>I <b>am going to visit</b> my mom tomorrow.</i> (Plan).</div></div></div>"
+    }
+  ]
+}

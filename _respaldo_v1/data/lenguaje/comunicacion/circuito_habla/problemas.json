@@ -1,0 +1,72 @@
+[
+  {
+    "id": "len-cir-01",
+    "nivel": "básico",
+    "tema": "Elementos de la Comunicación",
+    "pregunta": "En el proceso comunicativo, ¿cómo se le llama a la persona que tiene la intención de comunicar y se encarga de 'codificar' el mensaje?",
+    "opciones": [
+      "Receptor",
+      "Canal",
+      "Emisor",
+      "Referente"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-theory'><b style='color:#3498DB;'>El Origen:</b><br>El <b>Emisor</b> es quien inicia el ciclo. Su tarea mental es elegir el código (palabras) para convertir sus ideas en un mensaje.</div>"
+  },
+  {
+    "id": "len-cir-02",
+    "nivel": "básico",
+    "tema": "Canal vs Código",
+    "pregunta": "Estás leyendo un mensaje de WhatsApp en tu teléfono. En este ejemplo, ¿cuál es el Canal?",
+    "opciones": [
+      "El idioma español",
+      "El teléfono celular / Internet",
+      "Tu amigo que escribió",
+      "El texto escrito"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-practice'><b style='color:#E67E22;'>El medio físico:</b><br>No confundas el idioma (Código) con el vehículo.<br>El <b>Canal</b> es por donde viaja el mensaje; en este caso, el dispositivo electrónico y la red.</div>"
+  },
+  {
+    "id": "len-cir-03",
+    "nivel": "intermedio",
+    "tema": "Barreras de Comunicación",
+    "pregunta": "Durante una conferencia, el micrófono empieza a fallar y se escucha mucha estática, impidiendo que el público entienda al orador. ¿Qué tipo de ruido es este?",
+    "opciones": [
+      "Ruido Semántico",
+      "Ruido Psicológico",
+      "Ruido Físico",
+      "Ruido Fisiológico"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-theory'><b style='color:#E74C3C;'>Fallas externas:</b><br>El problema no está en las personas ni en el idioma.<br>Es una barrera en el <b>medio ambiente o el canal</b> (el micrófono), por lo tanto, es <span style='background:rgba(231, 76, 60, 0.2); color:#F1948A; border:1px solid #F1948A; padding:0 4px; border-radius:4px;'>🚧 Ruido Físico</span>.</div>"
+  },
+  {
+    "id": "len-cir-04",
+    "nivel": "intermedio",
+    "tema": "Decodificación",
+    "pregunta": "Si un Emisor envía un mensaje en Código Morse, pero el Receptor no conoce ese código, ¿qué proceso falla?",
+    "opciones": [
+      "La Retroalimentación",
+      "La Decodificación",
+      "La Transmisión",
+      "La Codificación"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-practice'><b style='color:#9B59B6;'>Traducir el mensaje:</b><br>El mensaje llegó bien, pero el Receptor no puede <b>Decodificarlo</b> (interpretarlo) porque le falta la clave del código. Es como recibir una carta en un idioma que no hablas.</div>"
+  },
+  {
+    "id": "len-cir-05",
+    "nivel": "avanzado",
+    "tema": "Contexto",
+    "pregunta": "La palabra 'Banco' puede significar 'lugar para sentarse' o 'institución financiera'. ¿Qué elemento nos permite saber a cuál se refiere el hablante en una oración específica?",
+    "opciones": [
+      "El Canal",
+      "El Ruido",
+      "El Contexto",
+      "La Retroalimentación"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-theory'><b style='color:#F1C40F;'>La situación manda:</b><br>Si estamos en un parque, el <b>Contexto</b> nos dice que es un asiento.<br>Sin el contexto, el mensaje puede ser ambiguo y causar <b>Ruido Semántico</b>.</div>"
+  }
+]

@@ -1,0 +1,29 @@
+{
+  "meta": {
+    "materia": "Lenguaje",
+    "bloque": "Ortografía",
+    "tema": "Uso de Mayúsculas"
+  },
+  "contenido": [
+    {
+      "titulo": "1. Nombres Propios vs Comunes",
+      "texto": "Lo básico: Si es el nombre único de alguien o algo, lleva mayúscula. Si es la clase de cosa, va en minúscula.",
+      "formula": "<div class='example-card is-theory'><div style='display:flex; gap:10px;'><div style='flex:1; border:1px solid #2ECC71; border-radius:8px; padding:10px; text-align:center;'><div style='color:#2ECC71; font-weight:bold; margin-bottom:4px;'>Mayúscula (Propios)</div><div style='background:rgba(46, 204, 113, 0.1); padding:4px; border-radius:4px;'>María<br>México<br>Amazonas (Río)</div></div><div style='flex:1; border:1px solid #7F8C8D; border-radius:8px; padding:10px; text-align:center;'><div style='color:#7F8C8D; font-weight:bold; margin-bottom:4px;'>Minúscula (Comunes)</div><div style='background:rgba(127, 140, 141, 0.1); padding:4px; border-radius:4px;'>mujer<br>país<br>río</div></div></div></div>"
+    },
+    {
+      "titulo": "2. Días y Meses (¡Ojo!)",
+      "texto": "Diferencia clave con el inglés: En español, los días de la semana y los meses se escriben en <b>minúscula</b>.",
+      "formula": "<div class='example-card is-theory'><div style='display:grid; grid-template-columns: 1fr 1fr; gap:10px;'><div style='background:rgba(231, 76, 60, 0.1); border:1px solid #E74C3C; border-radius:8px; padding:10px; text-align:center;'><div style='color:#E74C3C; font-weight:bold; margin-bottom:4px;'>❌ Incorrecto (English Style)</div><div style='font-size:0.9em;'>\"Hoy es <b style='color:#E74C3C;'>L</b>unes.\"</div><div style='font-size:0.9em; margin-top:4px;'>\"Nací en <b style='color:#E74C3C;'>E</b>nero.\"</div></div><div style='background:rgba(46, 204, 113, 0.1); border:1px solid #2ECC71; border-radius:8px; padding:10px; text-align:center;'><div style='color:#2ECC71; font-weight:bold; margin-bottom:4px;'>✅ Correcto (Español)</div><div style='font-size:0.9em;'>\"Hoy es <b style='color:#2ECC71;'>l</b>unes.\"</div><div style='font-size:0.9em; margin-top:4px;'>\"Nací en <b style='color:#2ECC71;'>e</b>nero.\"</div></div></div></div>"
+    },
+    {
+      "titulo": "3. Cargos y Títulos",
+      "texto": "La RAE actual dice: Los cargos (presidente, rey, papa, director) van en <b>minúscula</b>, incluso si van solos.",
+      "formula": "<div class='example-card is-theory'><table style='width:100%; border-collapse:collapse; font-size:0.9em; text-align:center;'><tr style='background:#1a1a1a; color:#aaa; font-size:0.8em;'><th style='padding:6px; border-bottom:1px solid #444;'>Cargo</th><th style='padding:6px; border-bottom:1px solid #444; color:#E74C3C;'>❌ Así NO</th><th style='padding:6px; border-bottom:1px solid #444; color:#2ECC71;'>✅ Así SÍ</th></tr><tr><td style='padding:8px; border-bottom:1px solid #333;'>Presidencia</td><td style='padding:8px; border-bottom:1px solid #333;'>El <b style='color:#E74C3C;'>P</b>residente</td><td style='padding:8px; border-bottom:1px solid #333;'>El <b style='color:#2ECC71;'>p</b>residente</td></tr><tr><td style='padding:8px; border-bottom:1px solid #333;'>Religioso</td><td style='padding:8px; border-bottom:1px solid #333;'>El <b style='color:#E74C3C;'>P</b>apa Francisco</td><td style='padding:8px; border-bottom:1px solid #333;'>El <b style='color:#2ECC71;'>p</b>apa Francisco</td></tr><tr><td style='padding:8px;'>Monarquía</td><td style='padding:8px;'>El <b style='color:#E74C3C;'>R</b>ey Felipe</td><td style='padding:8px;'>El <b style='color:#2ECC71;'>r</b>ey Felipe</td></tr></table></div>"
+    },
+    {
+      "titulo": "4. Títulos de Obras (Libros/Cine)",
+      "texto": "Otra diferencia con el inglés: Solo la <b>primera letra</b> va en mayúscula (y los nombres propios si los hay).",
+      "formula": "<div class='example-card is-theory'><table style='width:100%; border-collapse:collapse; font-size:0.9em;'><tr style='border-bottom:1px solid #555;'><th style='padding:8px; text-align:left;'>Forma Escrita</th><th style='padding:8px; text-align:left;'>Explicación</th></tr><tr><td style='padding:10px; border-bottom:1px solid #333;'><span style='color:#E74C3C; font-weight:bold; font-size:1.1em;'>❌</span> <span style='color:#E74C3C;'>Cien Años De Soledad</span></td><td style='padding:10px; border-bottom:1px solid #333; font-size:0.9em;'>Demasiadas mayúsculas.<br><span style='color:#aaa;'>(Estilo Inglés)</span></td></tr><tr><td style='padding:10px;'><span style='color:#2ECC71; font-weight:bold; font-size:1.1em;'>✅</span> <span style='color:#2ECC71;'>Cien años de soledad</span></td><td style='padding:10px; font-size:0.9em;'>Correcto.<br><span style='color:#aaa;'>(Solo la primera letra)</span></td></tr></table></div>"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "materia": "Historia Universal",
+    "bloque": "Ilustración y Revoluciones",
+    "tema": "El Siglo de las Luces y la caída del Absolutismo"
+  },
+  "contenido": [
+    {
+      "titulo": "1. La Ilustración (El Siglo de las Luces)",
+      "texto": "Un movimiento intelectual (S. XVIII) que decía que la Razón (luz) debía acabar con la ignorancia y tiranía (oscuridad).",
+      "formula": "<div class='example-card is-theory'><div style='display:grid; grid-template-columns: 1fr 1fr; gap:10px;'><div style='background:rgba(241, 196, 15, 0.1); border-top:4px solid #F1C40F; padding:10px;'><div style='color:#D35400; font-weight:bold;'>💡 La Enciclopedia</div><div style='font-size:0.9em;'>Diderot y D'Alembert recopilaron todo el conocimiento humano en libros para educar al pueblo. \"Saber es poder\".</div></div><div style='background:rgba(52, 152, 219, 0.1); border-top:4px solid #3498DB; padding:10px;'><div style='color:#2980B9; font-weight:bold;'>🧠 Los Pensadores</div><ul style='padding-left:15px; margin:0; font-size:0.85em;'><li><b>Montesquieu:</b> División de Poderes (Ejecutivo, Legislativo, Judicial).</li><li><b>Rousseau:</b> Contrato Social (El pueblo tiene la soberanía, no el rey).</li><li><b>Voltaire:</b> Libertad de expresión y tolerancia.</li></ul></div></div></div>"
+    },
+    {
+      "titulo": "2. Independencia de las 13 Colonias (1776)",
+      "texto": "El primer lugar donde pusieron en práctica las ideas de la Ilustración. Nacimiento de EE.UU.",
+      "formula": "<div class='example-card is-theory'><div style='border-left:4px solid #C0392B; padding-left:10px;'><div style='font-weight:bold; color:#C0392B;'>🇺🇸 4 de Julio de 1776</div><div style='font-size:0.9em;'>Los colonos ingleses se rebelaron contra el Rey Jorge III porque les cobraba impuestos (té, timbre) sin dejarles votar.<br><b>Líderes:</b> George Washington, Thomas Jefferson, Benjamin Franklin.<br><b>Importancia:</b> Fue la primera democracia moderna y ejemplo para la Revolución Francesa.</div></div></div>"
+    },
+    {
+      "titulo": "3. Revolución Francesa (1789): El Gran Cambio",
+      "texto": "El evento político más importante de la historia moderna. Acabó con el Antiguo Régimen.",
+      "formula": "<div class='example-card is-theory'><div style='display:flex; flex-direction:column; gap:10px;'><div style='background:rgba(41, 128, 185, 0.1); border:1px solid #2980B9; padding:10px; border-radius:6px;'><div style='font-weight:bold; color:#2980B9; text-align:center;'>🇫🇷 Libertad, Igualdad, Fraternidad</div><div style='font-size:0.9em; margin-top:5px;'>El pueblo de París, hambriento, toma la prisión de <b>La Bastilla (14 Julio 1789)</b>. El Rey Luis XVI y María Antonieta terminan en la guillotina.</div></div><div style='background:rgba(0,0,0,0.05); padding:8px; border-radius:4px;'><div style='font-weight:bold; font-size:0.9em;'>📄 Declaración de los Derechos del Hombre</div><div style='font-size:0.85em;'>Documento base: Todos los hombres nacen libres e iguales ante la ley.</div></div><div style='background:rgba(0,0,0,0.05); padding:8px; border-radius:4px;'><div style='font-weight:bold; font-size:0.9em;'>🩸 El Terror</div><div style='font-size:0.85em;'>Robespierre toma el poder y guillotina a miles de \"enemigos\". Al final, él también fue guillotinado.</div></div></div></div>"
+    },
+    {
+      "titulo": "4. La Era Napoleónica (1799-1815)",
+      "texto": "Napoleón Bonaparte pone orden en el caos, se corona Emperador y conquista casi toda Europa.",
+      "formula": "<div class='example-card is-theory'><div style='border-left:4px solid #8E44AD; padding-left:10px;'><div style='font-weight:bold; color:#8E44AD;'>🐎 La Expansión</div><div style='font-size:0.9em;'>Napoleón expandió las ideas liberales (Código Civil) a la fuerza.<br>Invadió España en 1808 (lo que provocó la Independencia de México).<br><b>El Fin:</b> Fue derrotado definitivamente en la <b>Batalla de Waterloo (1815)</b>.</div></div></div>"
+    },
+    {
+      "titulo": "5. Revolución Industrial (S. XVIII - XIX)",
+      "texto": "Mientras Francia cambiaba leyes, Inglaterra cambiaba herramientas. Dejamos de usar las manos y empezamos a usar máquinas.",
+      "formula": "<div class='example-card is-theory'><div style='display:grid; grid-template-columns: 1fr 1fr; gap:10px;'><div style='background:rgba(127, 140, 141, 0.1); border-top:4px solid #7F8C8D; padding:8px;'><div style='color:#2C3E50; font-weight:bold;'>🏭 Máquina de Vapor</div><div style='font-size:0.9em;'>Perfeccionada por <b>James Watt</b>. Usaba carbón para mover telares y trenes.</div></div><div style='background:rgba(46, 204, 113, 0.1); border-top:4px solid #27AE60; padding:8px;'><div style='color:#27AE60; font-weight:bold;'>👥 Clases Sociales</div><div style='font-size:0.9em;'>Surgen dos nuevas clases rivales:<br><b>Burguesía:</b> Dueños de las fábricas (Ricos).<br><b>Proletariado:</b> Obreros que venden su trabajo (Pobres).</div></div></div></div>"
+    }
+  ]
+}

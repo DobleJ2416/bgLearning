@@ -1,0 +1,240 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "cien-fisica-termodinamica",
+    "materia": "Ciencias Experimentales",
+    "bloque": "Física",
+    "tema": "Calor y Temperatura",
+    "niveles": [
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": []
+  },
+  "secciones": [
+    {
+      "id": "calor-vs-temperatura-no-son-lo-mismo",
+      "titulo": "Calor vs Temperatura (No son lo mismo)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "En el habla cotidiana son sinónimos, pero en física son conceptos distintos."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Temperatura",
+              "descripcion": "Mide qué tan rápido vibran las moléculas (Energía Cinética promedio).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Calor ($Q$)",
+              "descripcion": "Es la **Energía en tránsito** que pasa de un cuerpo caliente a uno frío.",
+              "tono": "principal"
+            }
+          ]
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "**⚠ Regla de Oro:**\nEl frío NO existe en física. Solo es 'ausencia de calor'."
+        }
+      ]
+    },
+    {
+      "id": "escalas-de-temperatura",
+      "titulo": "Escalas de Temperatura",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Para medir la temperatura usamos 3 escalas principales. ¡Apréndete las conversiones!"
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Celsius ($^{\\circ}C$)",
+              "descripcion": "La más común. (Agua congela a 0°, hierve a 100°).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Fahrenheit ($^{\\circ}F$)",
+              "descripcion": "Usada en EE.UU.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Kelvin ($K$)",
+              "descripcion": "La escala científica (SI). No tiene grados negativos. El 0 K es el cero absoluto.",
+              "tono": "principal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "formulas-de-conversion",
+      "titulo": "Fórmulas de Conversión",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "El pan de cada día en los exámenes. Tenlas a la mano."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "titulo": "De Celsius a Kelvin",
+          "texto": "$K = ^{\\circ}C + 273$\n**De Celsius a Fahrenheit:**\n$^{\\circ}F = (1.8 \\times ^{\\circ}C) + 32$\n**De Fahrenheit a Celsius:**\n$^{\\circ}C = \\frac{^{\\circ}F - 32}{1.8}$"
+        }
+      ]
+    },
+    {
+      "id": "dilatacion-termica",
+      "titulo": "Dilatación Térmica",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Cuando las cosas se calientan, se hinchan (sus moléculas se separan)."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Lineal (",
+              "descripcion": "• $L$**):** Cables o varillas que se alargan.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Superficial (",
+              "descripcion": "• $A$**):** Placas que se agrandan.",
+              "tono": "definicion"
+            },
+            {
+              "titulo": "Volumétrica (",
+              "descripcion": "• $V$**):** Líquidos o gases que se expanden.\n• $\\Delta L = L_0 \\cdot \\alpha \\cdot \\Delta T$\n• ($\\alpha$: Coeficiente de dilatación del material).",
+              "tono": "principal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "calor-especifico-c-e",
+      "titulo": "Calor Específico ($c_e$)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "¿Por qué la arena quema y el mar está frío, si les da el mismo sol? Porque el agua es 'difícil' de calentar."
+        },
+        {
+          "tipo": "formula",
+          "latex": "Q = m \\cdot c_e \\cdot \\Delta T",
+          "tono": "principal"
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "$Q$",
+              "descripcion": "Calor transferido ($Calorías$ o $Joules$).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "$c_e$",
+              "descripcion": "Calor específico (Inercia térmica).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "$\\Delta T$",
+              "descripcion": "Cambio de temperatura ($T_f - T_i$).",
+              "tono": "principal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transmision-del-calor",
+      "titulo": "Transmisión del Calor",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "El calor siempre viaja del Caliente al Frío. Hay 3 formas de viajar:"
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Conducción",
+              "descripcion": "Contacto directo (tocar una olla). Sólidos.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Convección",
+              "descripcion": "Movimiento de fluidos (el aire caliente sube). Líquidos y gases.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Radiación",
+              "descripcion": "Ondas invisibles (el Sol, microondas). Vacío.",
+              "tono": "principal"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

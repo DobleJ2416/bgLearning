@@ -1,0 +1,1080 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "mate-geometria-tr-triangulos",
+  "preguntas": [
+    {
+      "id": "mate-geometria-tr-triangulos-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Clasificación por Lados",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cómo se llama el triángulo que tiene dos lados iguales y uno diferente?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Isósceles",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Equilátero",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Escaleno",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Rectángulo",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Regla de lados:\n1. **Equilátero:** $\\mathbf{3}$ lados iguales.\n2. **Isósceles:** $\\mathbf{2}$ iguales.\n3. **Escaleno:** $\\mathbf{0}$ iguales (todos distintos)."
+      }
+    },
+    {
+      "id": "mate-geometria-tr-triangulos-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Suma de Ángulos Internos",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "En un triángulo, dos de sus ángulos miden $50^\\circ$ y $60^\\circ$. ¿Cuánto mide el tercero?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "70°",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "110°",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "90°",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "180°",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "La suma interna **SIEMPRE** es $\\mathbf{180^\\circ}$.",
+        "formula": "180 - (50 + 60) = 180 - 110 = \\mathbf{70^\\circ}"
+      }
+    },
+    {
+      "id": "mate-geometria-tr-triangulos-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Propiedad del Isósceles",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "En un triángulo isósceles, el ángulo diferente mide $40^\\circ$. ¿Cuánto miden los otros dos?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "70° y 70°",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "40° y 100°",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "60° y 80°",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "140° y 140°",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Primero vemos cuánto sobra: $180 - 40 = 140$. Como es **Isósceles**, los dos ángulos restantes son idénticos, así que repartimos:",
+        "formula": "\\frac{140}{2} = \\mathbf{70^\\circ} \\text{ cada uno.}"
+      }
+    },
+    {
+      "id": "mate-geometria-tr-triangulos-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Clasificación por Ángulos",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si un triángulo tiene un ángulo de $90^\\circ$, se clasifica como:",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Rectángulo",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Acutángulo",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Obtusángulo",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Equiángulo",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "La presencia de un solo ángulo recto ($\\mathbf{90^\\circ}$) define automáticamente al triángulo como **Rectángulo**."
+      }
+    },
+    {
+      "id": "mate-geometria-tr-triangulos-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Ángulo Exterior",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "El ángulo exterior de un triángulo es igual a:",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "La suma de los dos ángulos internos no adyacentes",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "180 menos el interno adyacente",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "360 grados",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "La suma de todos los internos",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Teorema del Ángulo Exterior:** Mide lo mismo que sumar los dos de adentro que están 'al frente'.",
+        "formula": "\\text{Ext} = \\mathbf{\\alpha} + \\mathbf{\\beta}"
+      }
+    },
+    {
+      "id": "mate-geometria-tr-triangulos-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Líneas Notables (Altura)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué línea notable va desde un vértice y corta al lado opuesto formando un ángulo de $90^\\circ$?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Altura",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Mediana",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Bisectriz",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Mediatriz",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "La **Altura** es la distancia perpendicular ($\\mathbf{90^\\circ}$) desde el vértice a la base opuesta (o su prolongación)."
+      }
+    },
+    {
+      "id": "mate-geometria-tr-triangulos-007",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Puntos Notables",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "El punto donde se cruzan las tres medianas (y que es el centro de gravedad del triángulo) se llama:",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Baricentro",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Ortocentro",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Incentro",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Circuncentro",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Es el **Baricentro** (centro de masa).\nRecuerda:",
+        "pasos": [
+          "Ortocentro (Alturas)",
+          "Incentro (Bisectrices)",
+          "Circuncentro (Mediatrices)."
+        ]
+      }
+    },
+    {
+      "id": "mate-geometria-tr-triangulos-008",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Desigualdad Triangular",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál de estos grupos de medidas **NO** puede formar un triángulo?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "2, 3, 10",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "3, 4, 5",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "5, 5, 5",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "6, 8, 10",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Regla: La suma de los dos lados pequeños (**Rojos**) DEBE ser mayor al lado grande (**Azul**).\nComo $5$ no es mayor que $\\mathbf{10}$, el triángulo no cierra.",
+        "formula": "\\mathbf{2} + \\mathbf{3} = 5"
+      }
+    },
+    {
+      "id": "mate-geometria-tr-triangulos-009",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Álgebra en Triángulos",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Los ángulos internos de un triángulo son $x$, $2x$ y $3x$. ¿Cuál es el valor del ángulo mayor?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "90°",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "30°",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "60°",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "120°",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Sumamos todo e igualamos a 180:\nEl mayor es $3x$, o sea: $3(30) = \\mathbf{90^\\circ}$.",
+        "formula": "\\begin{aligned} x + 2x + 3x &= \\mathbf{180} \\\\ 6x &= 180 \\\\ x &= 30 \\end{aligned}"
+      }
+    },
+    {
+      "id": "mate-geometria-tr-triangulos-010",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Triángulo Rectángulo (Propiedad)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "En un triángulo rectángulo, si un ángulo agudo mide $x$ y el otro $x + 20$, ¿cuánto mide el menor?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "35°",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "45°",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "55°",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "20°",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "En un triángulo rectángulo, los dos agudos suman $\\mathbf{90^\\circ}$ (son complementarios):",
+        "formula": "\\begin{aligned} x + (x + 20) &= 90 \\\\ 2x &= 70 \\\\ x &= \\mathbf{35^\\circ} \\end{aligned}"
+      }
+    },
+    {
+      "id": "mate-geometria-tr-triangulos-011",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Proporciones",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si los ángulos de un triángulo están en razón $2:3:5$, ¿qué tipo de triángulo es?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Rectángulo",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Acutángulo",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Obtusángulo",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Isósceles",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Usamos una constante $k$ y sumamos a $\\mathbf{180}$:\nEl ángulo mayor es $5(18) = \\mathbf{90^\\circ}$. Al tener un recto, es **Rectángulo**.",
+        "formula": "10k = 180 \\to k=18"
+      }
+    },
+    {
+      "id": "mate-geometria-tr-triangulos-012",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Ortocentro (Concepto)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Dónde se encuentra el Ortocentro (cruce de alturas) en un triángulo Obtusángulo?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Fuera del triángulo",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Dentro del triángulo",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "En uno de los vértices",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "En el punto medio del lado mayor",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "En los triángulos obtusángulos (con un ángulo $>\\mathbf{90^\\circ}$), las alturas se proyectan **fuera** de la figura, por lo que se cruzan en el exterior."
+      }
+    },
+    {
+      "id": "mate-geometria-tr-triangulos-013",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Clasificación (Obtusángulo)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Un triángulo tiene ángulos internos de $30^\\circ, 40^\\circ$ y $110^\\circ$. Por sus ángulos, se clasifica como:",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Obtusángulo",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Acutángulo",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Rectángulo",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Equiángulo",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Basta con que tenga **UN** ángulo mayor a $90^\\circ$ (el de $\\mathbf{110^\\circ}$) para que sea **Obtusángulo**."
+      }
+    },
+    {
+      "id": "mate-geometria-tr-triangulos-014",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Clasificación (Acutángulo)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si los tres ángulos de un triángulo miden $50^\\circ, 60^\\circ$ y $70^\\circ$, ¿qué tipo de triángulo es?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Acutángulo",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Rectángulo",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Obtusángulo",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Llano",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Como los **tres** ángulos son menores de $90^\\circ$ (agudos), el triángulo es **Acutángulo**."
+      }
+    },
+    {
+      "id": "mate-geometria-tr-triangulos-015",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Líneas Notables (Bisectriz)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cómo se llama la recta que divide a un ángulo interior del triángulo en dos partes iguales?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Bisectriz",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Mediana",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Altura",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Mediatriz",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "La **Bisectriz** corta el ángulo a la mitad. No confundir con la Mediana (que corta el lado opuesto a la mitad)."
+      }
+    },
+    {
+      "id": "mate-geometria-tr-triangulos-016",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Líneas Notables (Mediatriz)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Es la recta perpendicular que pasa por el punto medio de un lado (no necesariamente sale del vértice opuesto):",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Mediatriz",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Altura",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Mediana",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Bisectriz",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "La **Mediatriz** es especial porque es la única que **no necesita salir de un vértice**; solo necesita ser perpendicular ($\\mathbf{90^\\circ}$) al centro del lado."
+      }
+    },
+    {
+      "id": "mate-geometria-tr-triangulos-017",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Teorema de Pitágoras (Hipotenusa)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "En un triángulo rectángulo, los catetos miden 3 cm y 4 cm. ¿Cuánto mide la hipotenusa?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "5 cm",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "7 cm",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "12 cm",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "25 cm",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Buscamos la **Hipotenusa** (Suma):",
+        "formula": "c = \\sqrt{\\mathbf{3}^2 + \\mathbf{4}^2} = \\sqrt{9 + 16} = \\mathbf{5}"
+      }
+    },
+    {
+      "id": "mate-geometria-tr-triangulos-018",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Teorema de Pitágoras (Cateto)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "La hipotenusa mide 13 m y uno de los catetos 5 m. ¿Cuánto mide el otro cateto?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "12 m",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "8 m",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "18 m",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "10 m",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Al buscar **Cateto**, usamos resta:",
+        "formula": "a = \\sqrt{\\mathbf{13}^2 - \\mathbf{5}^2} = \\sqrt{169 - 25} = \\mathbf{12}"
+      }
+    },
+    {
+      "id": "mate-geometria-tr-triangulos-019",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Aplicación (Escalera)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Una escalera de 10 m se apoya en una pared. Si la base está a 6 m de la pared, ¿a qué altura llega la escalera?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "8 m",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "4 m",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "16 m",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "11.6 m",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "La escalera es la Hipotenusa ($\\mathbf{10}$) y la base un Cateto ($\\mathbf{6}$). Altura = Cateto restante:",
+        "formula": "h = \\sqrt{10^2 - 6^2} = \\sqrt{100 - 36} = \\mathbf{8 \\text{ m}}"
+      }
+    },
+    {
+      "id": "mate-geometria-tr-triangulos-020",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Ternas Pitagóricas",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál de los siguientes conjuntos de lados forma un triángulo rectángulo?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "6, 8, 10",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "5, 5, 5",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "3, 4, 6",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "1, 2, 3",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Verificamos si $\\mathbf{a}^2 + \\mathbf{b}^2 = \\mathbf{c}^2$:\nComo $\\mathbf{10}^2$ también es 100, ¡es rectángulo!",
+        "formula": "6^2 + 8^2 = 36 + 64 = \\mathbf{100}"
+      }
+    },
+    {
+      "id": "mate-geometria-tr-triangulos-021",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Terna Pitagórica (5-12-13)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Calcula la hipotenusa de un triángulo rectángulo cuyos catetos miden 5 y 12.",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "13",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "17",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "15",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "14",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Es una terna pitagórica clásica (5-12-13). Si haces la cuenta:",
+        "formula": "\\sqrt{25 + 144} = \\sqrt{169} = \\mathbf{13}"
+      }
+    },
+    {
+      "id": "mate-geometria-tr-triangulos-022",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Identificación Rápida",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál de estas combinaciones **NO** forma un triángulo rectángulo?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "4, 5, 6",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "6, 8, 10",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "8, 15, 17",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "9, 12, 15",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Probamos la primera:\nPero $\\mathbf{6}^2 = 36$. Como $41 \\neq 36$, **NO** es rectángulo.",
+        "formula": "\\mathbf{4}^2 + \\mathbf{5}^2 = 16 + 25 = 41"
+      }
+    }
+  ]
+}

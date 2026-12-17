@@ -1,0 +1,78 @@
+{
+  "meta": {
+    "bloque": "Probabilidad y Estadística",
+    "tema": "Estadística Descriptiva (Modular: Teoría vs Práctica)"
+  },
+  "contenido": [
+    {
+      "titulo": "1.1.1 Media: Definición",
+      "texto": "Conocida como promedio. Es el centro de gravedad de los datos. Se usa $\\bar{x}$ para muestras y $\\mu$ para población.",
+      "formula": "<div class='example-card is-theory'><b>Fórmula Muestral:</b><br>$$ \\bar{x} = \\frac{\\sum x}{n} $$</div>"
+    },
+    {
+      "titulo": "1.1.2 Media: Práctica",
+      "texto": "Calcula el promedio de las calificaciones: $\\{2, 5, 8\\}$.",
+      "formula": "<div class='example-card is-practice'><b>Solución:</b><br>1. Sumar datos: $2+5+8 = 15$<br>2. Dividir entre $n=3$:<br>$$ \\frac{15}{3} = \\mathbf{\\textcolor{#2ECC71}{5}} $$</div>"
+    },
+    {
+      "titulo": "1.2.1 Mediana: Definición",
+      "texto": "El valor central por posición ($\\tilde{x}$). Divide a la población en dos mitades exactas (50% / 50%).",
+      "formula": "<div class='example-card is-theory'><b>Regla de Oro:</b><br>¡Siempre debes ordenar los datos de menor a mayor antes de elegir!</div>"
+    },
+    {
+      "titulo": "1.2.2 Mediana: Práctica",
+      "texto": "Encuentra la mediana de: $\\{10, 2, 50\\}$.",
+      "formula": "<div class='example-card is-practice'><b>Solución:</b><br>1. Ordenar: $\\{2, \\mathbf{10}, 50\\}$<br>2. Seleccionar centro:<br>$$ \\tilde{x} = \\mathbf{\\textcolor{#2ECC71}{10}} $$</div>"
+    },
+    {
+      "titulo": "1.3.1 Moda: Definición",
+      "texto": "El valor con mayor frecuencia ($Mo$). Es la única medida central que sirve para datos cualitativos (etiquetas).",
+      "formula": "<div class='example-card is-theory'><b>Tip:</b><br>Si ningún dato se repite, no hay moda (amodal). Si hay varios líderes, es multimodal.</div>"
+    },
+    {
+      "titulo": "1.3.2 Moda: Práctica",
+      "texto": "Encuentra la moda de: $\\{5, 2, 5, 9, 5\\}$.",
+      "formula": "<div class='example-card is-practice'><b>Solución:</b><br>Contamos frecuencias:<br>- El 5 aparece 3 veces (Ganador)<br>$$ Mo = \\mathbf{\\textcolor{#2ECC71}{5}} $$</div>"
+    },
+    {
+      "titulo": "2.1.1 Rango: Definición",
+      "texto": "Mide la distancia total que cubren los datos. Es la medida de dispersión más sencilla.",
+      "formula": "<div class='example-card is-theory'><b>Fórmula:</b><br>$$ R = x_{max} - x_{min} $$</div>"
+    },
+    {
+      "titulo": "2.1.2 Rango: Práctica",
+      "texto": "Calcula el rango de edades: $\\{12, 20, 80\\}$.",
+      "formula": "<div class='example-card is-practice'><b>Solución:</b><br>Identificamos extremos (12 y 80):<br>$$ 80 - 12 = \\mathbf{\\textcolor{#2ECC71}{68}} $$</div>"
+    },
+    {
+      "titulo": "2.2.1 Varianza: Definición",
+      "texto": "Promedio de los errores al cuadrado ($s^2$). Se usa $n-1$ en el denominador para corregir el sesgo en muestras pequeñas.",
+      "formula": "<div class='example-card is-theory'><b>Fórmula Muestral:</b><br>$$ s^2 = \\frac{\\sum (x - \\bar{x})^2}{n - 1} $$</div>"
+    },
+    {
+      "titulo": "2.2.2 Varianza: Práctica",
+      "texto": "Calcula la varianza de $\\{3, 5, 7\\}$ sabiendo que su media es 5.",
+      "formula": "<div class='example-card is-practice'><b>Solución:</b><br>1. Errores al cuadrado: $(3-5)^2=4$, $0$, $4$.<br>2. Suma: 8.<br>3. Dividir entre $n-1$ (2):<br>$$ \\frac{8}{2} = \\mathbf{\\textcolor{#2ECC71}{4}} $$</div>"
+    },
+    {
+      "titulo": "2.3.1 Desv. Estándar: Definición",
+      "texto": "Es la raíz de la varianza ($s$). Nos devuelve a las unidades originales (ej: de 'metros cuadrados' a 'metros').",
+      "formula": "<div class='example-card is-theory'><b>Fórmula:</b><br>$$ s = \\sqrt{s^2} $$</div>"
+    },
+    {
+      "titulo": "2.3.2 Desv. Estándar: Práctica",
+      "texto": "Si la varianza del ejercicio anterior fue $s^2 = 4$, calcula la desviación.",
+      "formula": "<div class='example-card is-practice'><b>Solución:</b><br>Aplicamos raíz cuadrada:<br>$$ s = \\sqrt{4} = \\mathbf{\\textcolor{#2ECC71}{2}} $$</div>"
+    },
+    {
+      "titulo": "3.1.1 Gráficas: Histograma",
+      "texto": "Se usa para variables cuantitativas continuas (ej: estatura, tiempo).",
+      "formula": "<div class='example-card is-theory'><b>Característica Visual:</b><br>Las barras están <b>pegadas</b> una a la otra porque existe continuidad numérica.</div>"
+    },
+    {
+      "titulo": "3.1.2 Gráficas: Barras",
+      "texto": "Se usa para variables cualitativas o discretas (ej: marcas, colores).",
+      "formula": "<div class='example-card is-theory' style='border-left-color: #9b59b6;'><b>Característica Visual:</b><br>Las barras están <b>separadas</b> para indicar que son categorías distintas.</div>"
+    }
+  ]
+}

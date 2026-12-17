@@ -1,0 +1,198 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "hist-historia-uni-ww1",
+  "preguntas": [
+    {
+      "id": "hist-historia-uni-ww1-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Causas de la Guerra",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué suceso ocurrido en Sarajevo el 28 de junio de 1914 fue el detonante inmediato de la Primera Guerra Mundial?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "La invasión de Polonia",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "El hundimiento del Lusitania",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "El asesinato del Archiduque Francisco Fernando",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "La Revolución Rusa",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "🔫 Pista: El Heredero Austriaco\nEl asesinato del archiduque **Francisco Fernando** a manos de un nacionalista serbio activó el sistema de alianzas. Austria atacó a Serbia, Rusia defendió a Serbia, Alemania a Austria, y así comenzó todo."
+      }
+    },
+    {
+      "id": "hist-historia-uni-ww1-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Alianzas",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué países conformaban la **Triple Entente** (Los Aliados) al inicio de la guerra?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Alemania, Austria-Hungría e Italia",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Francia, Inglaterra y Rusia",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Estados Unidos, Japón y Alemania",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "España, Portugal y Suiza",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "🇬🇧 Pista: Los enemigos de Alemania\nLa Triple Entente estaba formada por **Francia, Gran Bretaña (Inglaterra) y Rusia**. Estados Unidos se unió hasta 1917, cuando Rusia tuvo que salir por su propia revolución."
+      }
+    },
+    {
+      "id": "hist-historia-uni-ww1-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Imperialismo",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué conferencia celebrada en 1884 reunió a las potencias europeas para repartirse el continente africano, antecedente clave de la guerra?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Conferencia de Yalta",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Conferencia de Berlín",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Tratado de Versalles",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Congreso de Viena",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "🌍 Pista: El Reparto de África\nEn la **Conferencia de Berlín**, Europa trazó fronteras artificiales en África para explotar sus recursos. Alemania sintió que le tocó \"poco\", lo que generó tensiones con Inglaterra y Francia."
+      }
+    },
+    {
+      "id": "hist-historia-uni-ww1-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Consecuencias",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué tratado firmado en 1919 puso fin oficialmente a la guerra e impuso castigos severos a Alemania (pérdida de territorio y pago de indemnizaciones)?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Tratado de Brest-Litovsk",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Tratado de Versalles",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Tratado de Tordesillas",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Tratado de Roma",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "📜 Pista: Humillación Alemana\nEl **Tratado de Versalles** fue firmado en Francia. Declaró a Alemania como la única culpable de la guerra, obligándola a pagar deudas impagables. Esto creó el resentimiento que Hitler usaría después."
+      }
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "mate-calculo-inte-definida",
+    "materia": "Matemáticas",
+    "bloque": "Cálculo Integral",
+    "tema": "Integral Definida (Visual Pro)",
+    "niveles": [
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": [
+      "integral-definida",
+      "area",
+      "barrow",
+      "teorema-fundamental",
+      "propiedades"
+    ]
+  },
+  "secciones": [
+    {
+      "id": "teorema-fundamental-del-calculo",
+      "titulo": "Teorema Fundamental del Cálculo",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Es la regla de oro (Regla de Barrow). Para calcular el área exacta, evalúas la función ya integrada en el límite final y le restas la evaluación del límite inicial. El cántico es: **'El de arriba menos el de abajo'**."
+        },
+        {
+          "tipo": "formula",
+          "latex": "\\int_{\\mathbf{a}}^{\\mathbf{b}} f(x) \\, dx = F(\\mathbf{b}) - F(\\mathbf{a})",
+          "tono": "principal"
+        },
+        {
+          "tipo": "formula",
+          "latex": "+C",
+          "tono": "principal",
+          "etiqueta": "Límite Superior (Naranja) **MENOS** Límite Inferior (Azul).",
+          "nota": "¡Nota que aquí la constante se cancela y desaparece por completo!"
+        }
+      ],
+      "puntosClave": [
+        "Paso 1: Integra la función normal (sin evaluar nada).",
+        "Paso 2: Sustituye la $x$ por el número de arriba.",
+        "Paso 3: Sustituye la $x$ por el número de abajo y RÉSTALO al resultado anterior."
+      ]
+    },
+    {
+      "id": "el-signo-del-area-montanas-y-valles",
+      "titulo": "El Signo del Área (Montañas y Valles)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "A diferencia de la geometría básica, en el cálculo el área **SÍ** tiene signo. Esto depende completamente de si la curva viaja por encima o por debajo del piso (el Eje X)."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Punto clave",
+              "descripcion": "⛰️\nLa Montaña (Positiva)\n$\\int f(x) \\, dx > \\mathbf{0}$\nSi la curva está por **ENCIMA** del eje X, el cálculo suma área a tu total.",
+              "tono": "exito"
+            },
+            {
+              "titulo": "Punto clave",
+              "descripcion": "🕳️\nEl Valle (Negativa)\n$\\int f(x) \\, dx < \\mathbf{0}$\nSi la curva está por **DEBAJO** del eje X, el área se resta de tu total (cuenta en negativo).",
+              "tono": "alerta"
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "Si una función tiene una montaña y un valle del mismo tamaño exacto (como $\\sin(x)$ de $0$ a $2\\pi$), al calcular la integral total el resultado será $0$, porque se cancelan entre sí."
+      ]
+    },
+    {
+      "id": "propiedades-clave-los-atajos",
+      "titulo": "Propiedades Clave (Los Atajos)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Estas tres reglas son trucos que te salvarán la vida en los exámenes cuando las integrales parezcan imposibles de resolver o necesites manipular los límites:"
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Ancho Cero",
+              "descripcion": "$\\int_{\\mathbf{a}}^{\\mathbf{a}} f(x) \\, dx = \\mathbf{0}$\nSi empiezas y terminas en el mismo punto, no hay viaje. El área de una simple línea vertical es nula.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Invertir Límites",
+              "descripcion": "$\\int_{\\mathbf{b}}^{\\mathbf{a}} = \\mathbf{-} \\int_{\\mathbf{a}}^{\\mathbf{b}}$\nSi caminas hacia atrás en el Eje X (de derecha a izquierda), debes pagar un 'impuesto' de un signo menos.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Parada Técnica",
+              "descripcion": "$\\int_a^b = \\int_a^{\\mathbf{c}} + \\int_{\\mathbf{c}}^b$\nPuedes dividir un área gigante haciendo una parada en un punto intermedio $c$ y sumando ambos pedazos.",
+              "tono": "principal"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

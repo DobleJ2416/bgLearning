@@ -1,0 +1,51 @@
+{
+  "meta": {
+    "uuid": "calc-derivadas-trasc-001",
+    "bloque": "Cálculo Diferencial",
+    "tema": "Derivadas Trascendentes (Visual Pro)",
+    "video_info": {
+      "url": "https://youtu.be/dummy",
+      "id_youtube": "dummy",
+      "duracion": "18 min"
+    },
+    "tags": ["trigonometricas", "exponencial", "logaritmo", "regla-cadena"]
+  },
+  "contenido": [
+    {
+      "id": "der-tras-01",
+      "orden": 1,
+      "tipo_visual": "html_custom",
+      "titulo": "1. Trigonométricas (Seno, Coseno, Tangente)",
+      "texto": "Las 3 funciones trigonométricas principales. Para los exámenes, el truco visual más importante es la <b>Regla del CO</b>: Toda función que empieza con 'Co' (Coseno, Cotangente, Cosecante) tiene una derivada NEGATIVA.",
+      "niveles": ["prepa", "uni"],
+      "contenido_html": "<div class='example-card is-theory' style='padding:20px;'><div style='display:flex; flex-direction:row; flex-wrap:nowrap; gap:10px; width:100%; align-items:stretch;'><div class='box-result' style='flex:1; border-color:var(--primary); background:rgba(74, 144, 226, 0.05); text-align:center;'><div style='font-weight:900; color:var(--primary); margin-bottom:5px;'>Seno</div><div style='font-family:monospace; font-size:1.1rem; font-weight:bold; margin-bottom:5px;'>$$(\\sin \\mathbf{\\textcolor{#4A90E2}{u}})' = \\cos \\mathbf{\\textcolor{#4A90E2}{u}} \\cdot \\mathbf{\\textcolor{#E74C3C}{u'}}$$</div><div style='font-size:0.8rem; color:var(--text);'>Directa y positiva.</div></div><div class='box-result' style='flex:1; border-color:var(--wrong); background:rgba(231, 76, 60, 0.05); text-align:center;'><div style='font-weight:900; color:var(--wrong); margin-bottom:5px;'>Coseno</div><div style='font-family:monospace; font-size:1.1rem; font-weight:bold; margin-bottom:5px;'>$$(\\cos \\mathbf{\\textcolor{#4A90E2}{u}})' = \\mathbf{\\textcolor{#E67E22}{-}}\\sin \\mathbf{\\textcolor{#4A90E2}{u}} \\cdot \\mathbf{\\textcolor{#E74C3C}{u'}}$$</div><div style='font-size:0.8rem; color:var(--text);'>Aparece el signo menos.</div></div><div class='box-result' style='flex:1; border-color:var(--success); background:rgba(46, 204, 113, 0.05); text-align:center;'><div style='font-weight:900; color:var(--success); margin-bottom:5px;'>Tangente</div><div style='font-family:monospace; font-size:1.1rem; font-weight:bold; margin-bottom:5px;'>$$(\\tan \\mathbf{\\textcolor{#4A90E2}{u}})' = \\sec^2 \\mathbf{\\textcolor{#4A90E2}{u}} \\cdot \\mathbf{\\textcolor{#E74C3C}{u'}}$$</div><div style='font-size:0.8rem; color:var(--text);'>Explosiva (secante cuadrada).</div></div></div><div style='margin-top:15px; padding-top:10px; border-top:1px dashed var(--border-color); text-align:center; font-size:0.85rem; color:var(--text-light);'>*Nota: La $\\mathbf{\\textcolor{#E74C3C}{u'}}$ (Rojo) multiplicando al final es la famosísima <strong>Regla de la Cadena</strong>. ¡Es obligatorio ponerla siempre!</div></div>",
+      "puntos_clave": [
+        "El ángulo (la letra azul $\\mathbf{\\textcolor{#4A90E2}{u}}$) JAMÁS se toca ni se altera en la función principal. Solo se deriva aparte al final."
+      ]
+    },
+    {
+      "id": "der-tras-02",
+      "orden": 2,
+      "tipo_visual": "html_custom",
+      "titulo": "2. Exponenciales ($e^u$ vs $a^u$)",
+      "texto": "La función exponencial base $e$ es la 'Reina del Cálculo' porque es la única función en el universo que al derivarla se queda exactamente igual. Cualquier otra base tiene que pagar un 'impuesto'.",
+      "niveles": ["prepa", "uni"],
+      "contenido_html": "<div class='example-card is-definition' style='padding:15px;'><div style='display:flex; flex-direction:row; flex-wrap:nowrap; gap:15px; width:100%; align-items:stretch;'><div class='box-result' style='flex:1; border-color:var(--primary); background:rgba(74, 144, 226, 0.05); text-align:left;'><div style='font-weight:900; color:var(--primary); margin-bottom:10px; text-align:center;'>La Reina (Base e)</div><div style='font-family:monospace; font-size:1.3rem; text-align:center; margin-bottom:10px;'>$$(e^{\\mathbf{\\textcolor{#4A90E2}{u}}})' = e^{\\mathbf{\\textcolor{#4A90E2}{u}}} \\cdot \\mathbf{\\textcolor{#E74C3C}{u'}}$$</div><div style='font-size:0.85rem; text-align:center;'>La copias igualita y solo la multiplicas por la derivada de su \"sombrerito\".</div></div><div class='box-result' style='flex:1; border-color:var(--accent); background:rgba(230, 126, 34, 0.05); text-align:left;'><div style='font-weight:900; color:var(--accent); margin-bottom:10px; text-align:center;'>La General (Base a)</div><div style='font-family:monospace; font-size:1.3rem; text-align:center; margin-bottom:10px;'>$$(a^{\\mathbf{\\textcolor{#4A90E2}{u}}})' = a^{\\mathbf{\\textcolor{#4A90E2}{u}}} \\cdot \\ln(a) \\cdot \\mathbf{\\textcolor{#E74C3C}{u'}}$$</div><div style='font-size:0.85rem; text-align:center;'>Cualquier otra base (ej. $2^x, 10^x$) paga el impuesto agregando un $\\ln(a)$.</div></div></div></div>",
+      "puntos_clave": [
+        "Ejemplo práctico: La derivada de $e^{5x}$ es simplemente $e^{5x} \\cdot 5$. ¡Súper rápido!"
+      ]
+    },
+    {
+      "id": "der-tras-03",
+      "orden": 3,
+      "tipo_visual": "html_custom",
+      "titulo": "3. Logarítmicas ($\\ln$ vs $\\log_a$)",
+      "texto": "El proceso de derivar <b>destruye</b> por completo la palabra logaritmo y manda su contenido directo al sótano (denominador) en forma de fracción.",
+      "niveles": ["prepa", "uni"],
+      "contenido_html": "<div class='example-card is-engineering' style='padding:15px;'><div style='display:flex; flex-direction:row; flex-wrap:nowrap; gap:15px; width:100%; align-items:stretch;'><div class='box-result' style='flex:1; border-color:var(--success); background:rgba(46, 204, 113, 0.05); text-align:center;'><div style='font-weight:900; color:var(--success); margin-bottom:10px;'>Logaritmo Natural (ln)</div><div style='font-family:monospace; font-size:1.5rem; font-weight:bold; margin-bottom:10px;'>$$(\\ln \\mathbf{\\textcolor{#4A90E2}{u}})' = \\frac{\\mathbf{\\textcolor{#E74C3C}{u'}}}{\\mathbf{\\textcolor{#4A90E2}{u}}}$$</div><div style='font-size:0.85rem; color:var(--text);'>Arriba la derivada,<br>abajo el original intacto.</div></div><div class='box-result' style='flex:1; border-color:var(--text); background:rgba(100, 100, 100, 0.05); text-align:center;'><div style='font-weight:900; color:var(--text); margin-bottom:10px;'>Logaritmo General</div><div style='font-family:monospace; font-size:1.5rem; font-weight:bold; margin-bottom:10px;'>$$(\\log_a \\mathbf{\\textcolor{#4A90E2}{u}})' = \\frac{\\mathbf{\\textcolor{#E74C3C}{u'}}}{\\mathbf{\\textcolor{#4A90E2}{u}} \\cdot \\ln(a)}$$</div><div style='font-size:0.85rem; color:var(--text);'>Igual, pero en el sótano también se cobra el impuesto $\\ln(a)$.</div></div></div></div>",
+      "puntos_clave": [
+        "Aprovecha las <b>Leyes de los Logaritmos</b> que vimos en el bloque de Funciones ANTES de derivar. Transformar multiplicaciones en sumas te evitará usar la terrible Regla del Producto/Cociente."
+      ]
+    }
+  ]
+}

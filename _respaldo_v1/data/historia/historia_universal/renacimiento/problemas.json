@@ -1,0 +1,58 @@
+[
+  {
+    "id": "univ-ren-01",
+    "nivel": "básico",
+    "tema": "Sistema Feudal",
+    "pregunta": "¿Cómo se llamaba el sistema económico y social de la Edad Media basado en la propiedad de la tierra y la relación de vasallaje entre señores y siervos?",
+    "opciones": [
+      "Capitalismo",
+      "Feudalismo",
+      "Esclavismo",
+      "Socialismo"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #3498DB; padding-left:10px; background:rgba(52, 152, 219, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#2980B9; font-weight:bold; margin-bottom:5px;'>🏰 Pista: Señores y Vasallos</div><div style='font-size:0.9em;'>El <b>Feudalismo</b> fue el sistema dominante. La riqueza no era el dinero, sino la tierra (Feudo). Los siervos trabajaban la tierra a cambio de protección física dentro del castillo del Señor.</div></div></div>"
+  },
+  {
+    "id": "univ-ren-02",
+    "nivel": "básico",
+    "tema": "Fin de la Edad Media",
+    "pregunta": "¿Qué suceso histórico ocurrido en 1453 marcó el fin de la Edad Media y obligó a los europeos a buscar nuevas rutas comerciales hacia Asia?",
+    "opciones": [
+      "La caída del Imperio Romano de Occidente",
+      "El descubrimiento de América",
+      "La caída de Constantinopla (Imperio Romano de Oriente)",
+      "La invención de la imprenta"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #C0392B; padding-left:10px; background:rgba(192, 57, 43, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#C0392B; font-weight:bold; margin-bottom:5px;'>⚔️ Pista: Los Turcos</div><div style='font-size:0.9em;'>Al caer <b>Constantinopla</b> en manos de los turcos otomanos, se cerró el paso al comercio de especias. Esto impulsó a navegantes como Colón a buscar rutas alternas por el mar.</div></div></div>"
+  },
+  {
+    "id": "univ-ren-03",
+    "nivel": "intermedio",
+    "tema": "Pensamiento Renacentista",
+    "pregunta": "¿Cuál es la característica principal del <b>Humanismo</b> durante el Renacimiento, en contraposición al pensamiento medieval?",
+    "opciones": [
+      "El Teocentrismo (Dios es el centro).",
+      "El Antropocentrismo (El ser humano es el centro).",
+      "El rechazo total a la cultura griega.",
+      "La prohibición de la ciencia."
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #F1C40F; padding-left:10px; background:rgba(241, 196, 15, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#D35400; font-weight:bold; margin-bottom:5px;'>🧠 Pista: El Hombre como medida</div><div style='font-size:0.9em;'>Mientras la Edad Media era Teocéntrica (todo giraba en torno a Dios), el Renacimiento fue <b>Antropocéntrico</b>. Se valoró la razón humana, la anatomía, el arte y la ciencia, inspirándose en los griegos.</div></div></div>"
+  },
+  {
+    "id": "univ-ren-04",
+    "nivel": "avanzado",
+    "tema": "Reforma Protestante",
+    "pregunta": "¿Quién inició la Reforma Protestante en 1517 al criticar la venta de indulgencias y la corrupción de la Iglesia Católica?",
+    "opciones": [
+      "Juan Calvino",
+      "Enrique VIII",
+      "Martín Lutero",
+      "Ignacio de Loyola"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #9B59B6; padding-left:10px; background:rgba(155, 89, 182, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#8E44AD; font-weight:bold; margin-bottom:5px;'>🔨 Pista: 95 Tesis</div><div style='font-size:0.9em;'>El monje alemán <b>Martín Lutero</b> desafió al Papa. Tradujo la Biblia al alemán para que todos pudieran leerla y afirmó que la salvación era por la fe, no por pagar dinero (indulgencias).</div></div></div>"
+  }
+]

@@ -1,0 +1,251 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "leng-semantica-denotacion-connotacion",
+  "preguntas": [
+    {
+      "id": "leng-semantica-denotacion-connotacion-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Identificación Básica",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál de las siguientes frases utiliza el lenguaje **Denotativo**?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Eres la luz de mis ojos.",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "La lámpara ilumina la habitación.",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Se me prendió el foco con esa idea.",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Su futuro es brillante.",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Prueba de Realidad:**\nPor eso, la opción 2 es **Denotativa** (Objetiva).",
+        "pasos": [
+          "¿Puedes ser literalmente una luz? No.",
+          "¿Se te puede prender un foco en la cabeza? No.",
+          "¿Una lámpara ilumina? **Sí**. Es un hecho físico verificable."
+        ]
+      }
+    },
+    {
+      "id": "leng-semantica-denotacion-connotacion-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Significado Connotativo",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si alguien dice: 'Pedro es una tumba', ¿qué significado **connotativo** tiene?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Que Pedro está muerto.",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Que Pedro es muy frío y duro.",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Que Pedro sabe guardar secretos.",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Que Pedro trabaja en un cementerio.",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Interpretación Figurada:**\nLiteralmente (denotativamente), nadie puede ser una tumba.\nConnotativamente, asociamos las tumbas al silencio eterno. Por tanto, significa que **no dirá nada** (guarda secretos)."
+      }
+    },
+    {
+      "id": "leng-semantica-denotacion-connotacion-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Publicidad y Lemas",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "En el eslogan 'La chispa de la vida', la palabra 'chispa' se usa con valor:",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Denotativo (Partícula encendida)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Científico (Reacción química)",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Connotativo (Alegría/Energía)",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Literal (Fuego real)",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Lenguaje Publicitario:**\nLa publicidad vive de la **Connotación**.\nNo venden una chispa de fuego real (eso quemaría), venden la sensación de energía y felicidad asociada a la palabra."
+      }
+    },
+    {
+      "id": "leng-semantica-denotacion-connotacion-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Doble Sentido",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Elige la oración donde la palabra **'estrella'** tenga valor denotativo:",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Shakira es una estrella mundial.",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Tienes buena estrella para los negocios.",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "El Sol es la estrella más cercana.",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Se estrelló contra la realidad.",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Busca la definición de diccionario:**",
+        "pasos": [
+          "Opción 1 (Famosa) $\\to$ Connotativo.",
+          "Opción 2 (Suerte) $\\to$ Connotativo.",
+          "Opción 3 (Cuerpo celeste) $\\to$ **Denotativo** (Es la definición astronómica real)."
+        ]
+      }
+    },
+    {
+      "id": "leng-semantica-denotacion-connotacion-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Análisis Literario",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "En el verso: 'Las perlas de tu boca', ¿qué figura retórica justifica el uso connotativo?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "No es connotativo, es literal.",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Es una Metáfora (Dientes = Perlas).",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Es una Hipérbole (Exageración).",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Es una Onomatopeya.",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**La base de la Metáfora:**\nLa literatura usa la connotación para embellecer.\nSustituimos 'dientes' por 'perlas' debido a una semejanza (blancura, brillo, valor). Es el uso más clásico del lenguaje figurado."
+      }
+    }
+  ]
+}

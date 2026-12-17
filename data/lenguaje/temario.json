@@ -1,0 +1,320 @@
+{
+  "area": "Lenguaje y Comunicación",
+  "subtitulo": "Dominio de la lengua, gramática, redacción y literatura",
+  "icono": "📚",
+  "ruta_base": "data/lenguaje",
+  "bloques": [
+    {
+      "titulo_corto": "Comunicación",
+      "carpeta": "comunicacion",
+      "icono": "📡",
+      "descripcion": "El proceso comunicativo y sus variaciones",
+      "es_contenedor_especial": false,
+      "temas": [
+        {
+          "nombre": "El Circuito del Habla",
+          "carpeta": "circuito_habla",
+          "icono": "🗣️",
+          "niveles": [
+            "secundaria",
+            "prepa",
+            "uni"
+          ]
+        },
+        {
+          "nombre": "Funciones del Lenguaje",
+          "carpeta": "funciones_lenguaje",
+          "icono": "🎯",
+          "niveles": [
+            "secundaria",
+            "prepa",
+            "uni"
+          ]
+        },
+        {
+          "nombre": "Intención Comunicativa",
+          "carpeta": "intencion",
+          "icono": "💭",
+          "niveles": [
+            "prepa",
+            "uni"
+          ]
+        },
+        {
+          "nombre": "Variaciones de la Lengua (Dialecto, Jerga)",
+          "carpeta": "variaciones_lengua",
+          "icono": "🌍",
+          "niveles": [
+            "prepa",
+            "uni"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo_corto": "Gramática",
+      "carpeta": "gramatica",
+      "icono": "🧱",
+      "descripcion": "Estructura correcta de las oraciones",
+      "es_contenedor_especial": false,
+      "temas": [
+        {
+          "nombre": "Categorías Gramaticales (Sust, Adj, Verb...)",
+          "carpeta": "categorias_gramaticales",
+          "icono": "🏷️",
+          "niveles": [
+            "secundaria",
+            "prepa",
+            "uni"
+          ]
+        },
+        {
+          "nombre": "Sintaxis: Sujeto y Predicado",
+          "carpeta": "sintaxis_simple",
+          "icono": "🔗",
+          "niveles": [
+            "secundaria",
+            "prepa",
+            "uni"
+          ]
+        },
+        {
+          "nombre": "Objetos Directo, Indirecto y Circunstancial",
+          "carpeta": "complementos_oracion",
+          "icono": "🎯",
+          "niveles": [
+            "prepa",
+            "uni"
+          ]
+        },
+        {
+          "nombre": "Oraciones Compuestas y Nexos",
+          "carpeta": "oraciones_compuestas",
+          "icono": "🧩",
+          "niveles": [
+            "prepa",
+            "uni"
+          ]
+        },
+        {
+          "nombre": "Vicios del Lenguaje (Barbarismos...)",
+          "carpeta": "vicios_lenguaje",
+          "icono": "🚫",
+          "niveles": [
+            "prepa",
+            "uni"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo_corto": "Ortografía",
+      "carpeta": "ortografia",
+      "icono": "✍️",
+      "descripcion": "Reglas de escritura y acentuación",
+      "es_contenedor_especial": false,
+      "temas": [
+        {
+          "nombre": "Reglas de Acentuación (Agudas, Graves...)",
+          "carpeta": "acentuacion_general",
+          "icono": "á",
+          "niveles": [
+            "secundaria",
+            "prepa",
+            "uni"
+          ]
+        },
+        {
+          "nombre": "Acento Diacrítico y Enfático",
+          "carpeta": "acento_diacritico",
+          "icono": "⁉️",
+          "niveles": [
+            "prepa",
+            "uni"
+          ]
+        },
+        {
+          "nombre": "Signos de Puntuación",
+          "carpeta": "puntuacion",
+          "icono": "❗",
+          "niveles": [
+            "secundaria",
+            "prepa",
+            "uni"
+          ]
+        },
+        {
+          "nombre": "Uso de Mayúsculas",
+          "carpeta": "mayusculas",
+          "icono": "ABC",
+          "niveles": [
+            "secundaria",
+            "prepa"
+          ]
+        },
+        {
+          "nombre": "Grafías Difíciles (B/V, C/S/Z, G/J, H)",
+          "carpeta": "grafias_dificiles",
+          "icono": "🔤",
+          "niveles": [
+            "secundaria",
+            "prepa"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo_corto": "Semántica",
+      "carpeta": "semantica",
+      "icono": "🧠",
+      "descripcion": "Significado y relaciones entre palabras",
+      "es_contenedor_especial": false,
+      "temas": [
+        {
+          "nombre": "Sinónimos y Antónimos",
+          "carpeta": "sinonimos_antonimos",
+          "icono": "↔️",
+          "niveles": [
+            "prepa",
+            "uni"
+          ]
+        },
+        {
+          "nombre": "Homónimos, Homófonos y Parónimos",
+          "carpeta": "homonimos_paronimos",
+          "icono": "👯",
+          "niveles": [
+            "prepa",
+            "uni"
+          ]
+        },
+        {
+          "nombre": "Denotación y Connotación",
+          "carpeta": "denotacion_connotacion",
+          "icono": "🌗",
+          "niveles": [
+            "prepa",
+            "uni"
+          ]
+        },
+        {
+          "nombre": "Analogías Verbales",
+          "carpeta": "analogias",
+          "icono": "⚖️",
+          "niveles": [
+            "prepa",
+            "uni"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo_corto": "Comprensión",
+      "carpeta": "comprension",
+      "icono": "🤓",
+      "descripcion": "Análisis, estructura y tipos de texto",
+      "es_contenedor_especial": false,
+      "temas": [
+        {
+          "nombre": "Propiedades del Texto (Cohesión...)",
+          "carpeta": "propiedades_texto",
+          "icono": "🏗️",
+          "niveles": [
+            "prepa",
+            "uni"
+          ]
+        },
+        {
+          "nombre": "Prototipos Textuales (Narración...)",
+          "carpeta": "prototipos_textuales",
+          "icono": "📝",
+          "niveles": [
+            "prepa",
+            "uni"
+          ]
+        },
+        {
+          "nombre": "Tipos de Texto (Periodístico, Científico)",
+          "carpeta": "tipos_texto",
+          "icono": "📰",
+          "niveles": [
+            "prepa",
+            "uni"
+          ]
+        },
+        {
+          "nombre": "Investigación (Fichas y Referencias)",
+          "carpeta": "investigacion_fichas",
+          "icono": "🗂️",
+          "niveles": [
+            "prepa",
+            "uni"
+          ]
+        },
+        {
+          "nombre": "Ideas Principales e Inferencia",
+          "carpeta": "analisis_lectura",
+          "icono": "💡",
+          "niveles": [
+            "prepa",
+            "uni"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo_corto": "Literatura",
+      "carpeta": "literatura",
+      "icono": "🎭",
+      "descripcion": "Arte literario, épocas y análisis",
+      "es_contenedor_especial": false,
+      "temas": [
+        {
+          "nombre": "Géneros Literarios (Épico, Lírico...)",
+          "carpeta": "generos_literarios",
+          "icono": "📖",
+          "niveles": [
+            "prepa",
+            "uni"
+          ]
+        },
+        {
+          "nombre": "Análisis Narrativo (Narrador, Personajes)",
+          "carpeta": "analisis_narrativo",
+          "icono": "🏰",
+          "niveles": [
+            "prepa",
+            "uni"
+          ]
+        },
+        {
+          "nombre": "Análisis Lírico (Verso, Metro, Rima)",
+          "carpeta": "analisis_lirico",
+          "icono": "🎶",
+          "niveles": [
+            "prepa",
+            "uni"
+          ]
+        },
+        {
+          "nombre": "Figuras Retóricas (Metáfora...)",
+          "carpeta": "figuras_retoricas",
+          "icono": "🌹",
+          "niveles": [
+            "prepa",
+            "uni"
+          ]
+        },
+        {
+          "nombre": "Corrientes Literarias (Historia)",
+          "carpeta": "corrientes_literarias",
+          "icono": "⏳",
+          "niveles": [
+            "prepa",
+            "uni"
+          ]
+        }
+      ]
+    }
+  ]
+}

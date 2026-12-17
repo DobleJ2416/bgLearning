@@ -1,0 +1,236 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "mate-geometria-an-hiperbola",
+    "materia": "Matemáticas",
+    "bloque": "Geom. Analítica",
+    "tema": "La Hipérbola (Visual Pro)",
+    "niveles": [
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": [
+      "focos",
+      "asintotas",
+      "ecuacion-canonica",
+      "ecuacion-general",
+      "conicas"
+    ]
+  },
+  "secciones": [
+    {
+      "id": "definicion-y-elementos",
+      "titulo": "Definición y Elementos",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Es el lugar geométrico donde la **RESTA** de distancias a los focos es constante. Visualmente son dos ramas abiertas dándose la espalda."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El Pitágoras Real\n$\\mathbf{c}^2 = \\mathbf{a}^2 + b^2$\nA diferencia de la elipse, aquí **c** (el Foco) SÍ es la hipotenusa."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Eje Real (a)",
+              "descripcion": "Distancia entre Vértices.\nEs el eje que 'corta' la gráfica.",
+              "tono": "exito"
+            },
+            {
+              "titulo": "Eje Imag. (b)",
+              "descripcion": "Ancho de la 'caja' central.\nDefine las asíntotas.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Focal (c)",
+              "descripcion": "Dist. al Foco.\n¡Es el más lejano!",
+              "tono": "principal"
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "Los Focos siempre están 'dentro' de la cuchara (más lejos del centro que los vértices).",
+        "Aquí $\\mathbf{a}$ NO tiene que ser el mayor. Puede ser más chico que $b$."
+      ]
+    },
+    {
+      "id": "ecuacion-canonica-manda-el-positivo",
+      "titulo": "Ecuación Canónica (Manda el Positivo)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "¡Olvida quién es más grande! Aquí manda el término **POSITIVO**. El que tenga el signo más ($+$) es el eje donde se abre la hipérbola."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Apertura",
+            "¿Quién es Positivo?",
+            "Ecuación Ordinaria"
+          ],
+          "filas": [
+            [
+              "**Horizontal ↔️**",
+              "La $\\mathbf{X}$",
+              "$\\frac{\\mathbf{x}^2}{\\mathbf{a^2}} - \\frac{y^2}{b^2} = 1$"
+            ],
+            [
+              "**Vertical ↕️**",
+              "La $\\mathbf{Y}$",
+              "$\\frac{\\mathbf{y}^2}{\\mathbf{a^2}} - \\frac{x^2}{b^2} = 1$"
+            ]
+          ]
+        }
+      ],
+      "puntosClave": [
+        "Regla de Oro: $\\mathbf{a^2}$ **SIEMPRE** está debajo del término positivo (el primero).",
+        "El término negativo siempre lleva a $b^2$ debajo."
+      ]
+    },
+    {
+      "id": "las-asintotas",
+      "titulo": "Las Asíntotas",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Son las rectas cruzadas (guías en forma de X) que la curva intenta tocar pero nunca logra. Pasan por el centro."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Horizontal",
+              "descripcion": "Sube $b$, Avanza $a$",
+              "tono": "principal",
+              "ejemplo": "$y = \\pm \\frac{b}{\\mathbf{a}}x$"
+            },
+            {
+              "titulo": "Vertical",
+              "descripcion": "Sube $a$, Avanza $b$",
+              "tono": "principal",
+              "ejemplo": "$y = \\pm \\frac{\\mathbf{a}}{b}x$"
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "La pendiente siempre es 'lo que subo (Y) entre lo que avanzo (X)'.",
+        "En la horizontal subes $b$ (eje imaginario). En la vertical subes $a$ (eje real)."
+      ]
+    },
+    {
+      "id": "ecuacion-general",
+      "titulo": "Ecuación General",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La forma desarrollada igualada a cero. ¿Cómo distinguirla de una elipse? ¡Por el signo de guerra!"
+        },
+        {
+          "tipo": "formula",
+          "latex": "\\mathbf{A}x^2 - \\mathbf{C}y^2 + Dx + Ey + F = 0",
+          "tono": "principal"
+        },
+        {
+          "tipo": "formula",
+          "latex": "\\text{Signos Opuestos}",
+          "tono": "principal",
+          "etiqueta": "La Clave de Oro",
+          "nota": "Una cuadrada es positiva y la otra es negativa. (Ej: )."
+        }
+      ],
+      "puntosClave": [
+        "Si $A$ y $C$ tienen el mismo signo (+ y +), es Elipse.",
+        "Si $A$ y $C$ tienen signos contrarios (+ y -), es Hipérbola.",
+        "Si falta alguna cuadrada, es Parábola."
+      ]
+    },
+    {
+      "id": "conversiones-cuidado-con-el-menos",
+      "titulo": "Conversiones (Cuidado con el Menos)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "El proceso es idéntico a la elipse (doble cuadrado), pero factorizar el signo negativo es donde el 90% reprueba. Mira el paso 2:"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "A Ordinaria (Factorizar Signo)",
+            "A General (Desarrollar)"
+          ],
+          "filas": [
+            [
+              "1. Tienes la General: $4x^2 - 9y^2 - 16x + 18y - 29 = 0$",
+              "1. Tienes la Ordinaria: $\\frac{(x-2)^2}{9} - \\frac{(y-1)^2}{4} = 1$"
+            ],
+            [
+              "2. Factoriza (¡El signo cambia!): $4(x^2-4x) \\mathbf{- 9}(y^2 \\mathbf{- 2y}) = 29$",
+              "2. Multiplica por el MCM (36): $4(x-2)^2 - 9(y-1)^2 = 36$"
+            ],
+            [
+              "3. Completa y balancea (Ojo): $4(x^2-4x+4) - 9(y^2-2y\\mathbf{+1}) = 29 \\mathbf{+16} \\mathbf{-9}$",
+              "3. Desarrolla binomios: $4(x^2-4x+4) - 9(y^2-2y+1) = 36$"
+            ],
+            [
+              "4. Factoriza y Divide: $\\frac{(x-2)^2}{9} - \\frac{(y-1)^2}{4} = 1$",
+              "4. Simplifica e iguala a 0: $4x^2-9y^2-16x+18y-29=0$"
+            ]
+          ]
+        }
+      ],
+      "puntosClave": [
+        "**Trampa mortal en el Paso 2:** Al sacar el $-9$, el $+18y$ se convierte en $-2y$ adentro del paréntesis. ¡No olvides cambiar ese signo!",
+        "**Balanceo en el Paso 3:** Al agregar el $+1$ adentro, en realidad estás restando 9 (porque $-9 \\times 1 = -9$). Por eso restas 9 del otro lado."
+      ]
+    }
+  ]
+}

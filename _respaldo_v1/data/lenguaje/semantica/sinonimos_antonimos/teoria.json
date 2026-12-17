@@ -1,0 +1,24 @@
+{
+  "meta": {
+    "materia": "Lenguaje",
+    "bloque": "Semántica",
+    "tema": "Sinónimos y Antónimos"
+  },
+  "contenido": [
+    {
+      "titulo": "1. Sinónimos: ¿Gemelos o Primos?",
+      "texto": "No todos los sinónimos son intercambiables. Hay dos tipos principales.",
+      "formula": "<div class='example-card is-theory'><div style='display:flex; gap:10px;'><div style='flex:1; border:1px solid #27AE60; border-radius:8px; padding:10px; text-align:center;'><div style='color:#27AE60; font-weight:bold; margin-bottom:4px;'>Sinónimos Totales</div><div style='font-size:0.8em; margin-bottom:6px;'>Significan EXACTAMENTE lo mismo en cualquier contexto.</div><div style='background:rgba(39, 174, 96, 0.1); padding:4px; border-radius:4px;'>Marido = Esposo<br>Abecedario = Alfabeto</div></div><div style='flex:1; border:1px solid #F39C12; border-radius:8px; padding:10px; text-align:center;'><div style='color:#F39C12; font-weight:bold; margin-bottom:4px;'>Sinónimos Parciales</div><div style='font-size:0.8em; margin-bottom:6px;'>Dependen del contexto. No siempre se pueden cambiar.</div><div style='background:rgba(243, 156, 18, 0.1); padding:4px; border-radius:4px;'><i>Pesado / Indigesto</i><br>✅ La comida cayó <b>pesada</b>.<br>❌ Juan es muy <b>indigesto</b> (Mal).</div></div></div></div>"
+    },
+    {
+      "titulo": "2. Antónimos: La Guerra de los Opuestos",
+      "texto": "Hay tres formas de oponerse. Identificarlas es clave para las analogías.",
+      "formula": "<div class='example-card is-theory'><table style='width:100%; border-collapse:collapse; font-size:0.9em;'><tr style='border-bottom:1px solid #555;'><th style='padding:6px; color:#E74C3C;'>Tipo</th><th style='padding:6px;'>Definición</th><th style='padding:6px;'>Ejemplo</th></tr><tr><td style='padding:8px; border-bottom:1px solid #333;'><b>Complementarios</b><br><span style='font-size:0.8em; color:#aaa;'>(A muerte)</span></td><td style='padding:8px; border-bottom:1px solid #333;'>Si eres uno, NO puedes ser el otro. Se excluyen.</td><td style='padding:8px; border-bottom:1px solid #333;'>Vivo / Muerto<br>Legal / Ilegal</td></tr><tr><td style='padding:8px; border-bottom:1px solid #333;'><b>Graduales</b><br><span style='font-size:0.8em; color:#aaa;'>(Escala)</span></td><td style='padding:8px; border-bottom:1px solid #333;'>Hay puntos intermedios (gris).</td><td style='padding:8px; border-bottom:1px solid #333;'>Frío / Caliente<br>(Existe 'Tibio')</td></tr><tr><td style='padding:8px;'><b>Recíprocos</b><br><span style='font-size:0.8em; color:#aaa;'>(Tango)</span></td><td style='padding:8px;'>Uno necesita al otro para existir.</td><td style='padding:8px;'>Comprar / Vender<br>Padre / Hijo</td></tr></table></div>"
+    },
+    {
+      "titulo": "3. El Contexto Manda (Polisemia)",
+      "texto": "Una misma palabra cambia de sinónimo según la frase. Mira cómo muta el verbo 'COBRAR':",
+      "formula": "<div class='example-card is-theory'><table style='width:100%; border-collapse:collapse; font-size:0.9em;'><tr style='border-bottom:2px solid #3498DB;'><th style='padding:8px; text-align:left;'>Si la frase dice...</th><th style='padding:8px; text-align:left; color:#2ECC71;'>El sinónimo es...</th></tr><tr><td style='padding:8px; border-bottom:1px solid #444;'>Cobrar un <b>salario</b></td><td style='padding:8px; border-bottom:1px solid #444; font-weight:bold; color:#2ECC71;'>Percibir</td></tr><tr><td style='padding:8px; border-bottom:1px solid #444;'>Cobrar una <b>deuda</b></td><td style='padding:8px; border-bottom:1px solid #444; font-weight:bold; color:#2ECC71;'>Recaudar</td></tr><tr><td style='padding:8px; border-bottom:1px solid #444;'>Cobrar <b>ánimo / fuerza</b></td><td style='padding:8px; border-bottom:1px solid #444; font-weight:bold; color:#2ECC71;'>Adquirir</td></tr><tr><td style='padding:8px;'>Cobrar una <b>falta</b> (fútbol)</td><td style='padding:8px; font-weight:bold; color:#2ECC71;'>Ejecutar</td></tr></table></div>"
+    }
+  ]
+}

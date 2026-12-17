@@ -1,0 +1,726 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "mate-algebra-exponentes",
+  "preguntas": [
+    {
+      "id": "mate-algebra-exponentes-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Multiplicación y División",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Simplifica: (x³ · x⁵) / x²",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "x⁶",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "x⁸",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "x⁴",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "x¹⁵",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Arriba multiplicamos (se suman exponentes): 3+5=8. Queda x⁸/x². Ahora dividimos (se restan): 8-2=6. Resultado x⁶."
+      }
+    },
+    {
+      "id": "mate-algebra-exponentes-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Potencia de un Producto",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿A qué es igual (2x³)²?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "2x⁶",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "4x⁶",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "4x⁵",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "2x⁵",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "El exponente afecta al número Y a la letra. 2² = 4. Y (x³)² se multiplican exponentes (3×2=6). Resultado 4x⁶."
+      }
+    },
+    {
+      "id": "mate-algebra-exponentes-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Exponente Negativo",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Simplifica la expresión con exponente negativo: 3x⁻²",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "-6x",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "1/(3x²)",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "3/x²",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "-3x²",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "El exponente negativo solo afecta a la x, mandándola al denominador. El 3 no tiene exponente negativo, se queda arriba."
+      }
+    },
+    {
+      "id": "mate-algebra-exponentes-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Exponente Cero",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál es el valor de 5x⁰ (si x ≠ 0)?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "5",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "1",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "0",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "5x",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Por ley, x⁰ = 1. Entonces queda 5(1) = 5. ¡Ojo! No es 1 porque el 5 no está elevado a la cero."
+      }
+    },
+    {
+      "id": "mate-algebra-exponentes-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Exponente Fraccionario",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Convierte la raíz a exponente fraccionario: ∛(x²)",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "x^(2/3)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "x^(3/2)",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "x^(1/3)",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "x⁶",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "El exponente de adentro (2) va arriba, el índice de la raíz (3) va abajo. El de adentro es el numerador, el de afuera el denominador."
+      }
+    },
+    {
+      "id": "mate-algebra-exponentes-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Raíces con Potencias",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Simplifica la raíz cuadrada: √(36x⁴)",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "6x²",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "6x",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "18x²",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "6x⁴",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Raíz de 36 es 6. Para la letra, el exponente se divide entre el índice (4 ÷ 2 = 2). Resultado 6x²."
+      }
+    },
+    {
+      "id": "mate-algebra-exponentes-007",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Simplificación Mixta",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cómo se escribe ∛(x⁶y³) como potencia simplificada?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "x²y",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "x³y",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "xy²",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "xy",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Dividimos exponentes entre 3: x(6÷3) = x². y(3÷3) = y¹. Resultado x²y."
+      }
+    },
+    {
+      "id": "mate-algebra-exponentes-008",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Multiplicación de Raíces",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Multiplica: (√x)(√x³)",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "x²",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "x",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "√x⁴",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "x³",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Dentro de la raíz se suman exponentes: x¹ · x³ = x⁴. La raíz cuadrada de x⁴ (4÷2) es x²."
+      }
+    },
+    {
+      "id": "mate-algebra-exponentes-009",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Multiplicación Simple",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve: x · x · x · x",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "4x",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "x⁴",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "x + 4",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "4ˣ",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "Cuando multiplicas la misma base, sumas los exponentes (1+1+1+1). Resultado x⁴."
+      }
+    },
+    {
+      "id": "mate-algebra-exponentes-010",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Potencia Negativa en Fracción",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Simplifica: (x / y)⁻¹",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "y / x",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "-x / y",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "x⁻¹ / y",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "xy",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Un exponente negativo -1 le da la vuelta a la fracción completa (el inverso multiplicativo). x/y se convierte en y/x."
+      }
+    },
+    {
+      "id": "mate-algebra-exponentes-r-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Leyes de Exponentes",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Simplifica: (x³ · x⁵) / x²",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "x⁶",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "x⁸",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "x⁴",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "x¹⁵",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "En multiplicación se suman exponentes (3+5=8). En división se restan (8-2=6). Resultado x⁶."
+      }
+    },
+    {
+      "id": "mate-algebra-exponentes-r-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Leyes de Exponentes",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿A qué es igual (2x³)²?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "2x⁶",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "4x⁶",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "4x⁵",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "2x⁵",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "El exponente afecta al número Y a la letra. 2 al cuadrado es 4. x³ al cuadrado (potencia de potencia) es x⁶."
+      }
+    },
+    {
+      "id": "mate-algebra-exponentes-r-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Leyes de Exponentes",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Simplifica la expresión con exponente negativo: 3x⁻²",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "-6x",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "1/(3x²)",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "3/x²",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "-3x²",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "El exponente negativo indica recíproco. Solo afecta a la x, mandándola al denominador. El 3 se queda arriba."
+      }
+    },
+    {
+      "id": "mate-algebra-exponentes-r-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Exponente Cero",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál es el valor de 5x⁰ (si x es diferente de 0)?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "5",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "1",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "0",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "5x",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Por ley de exponentes, x⁰ = 1. El 5 multiplica al 1. Por lo tanto: 5(1) = 5. ¡Cuidado! No es 1 porque el 5 no está elevado a la cero."
+      }
+    },
+    {
+      "id": "mate-algebra-exponentes-r-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Exponentes Fraccionarios",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Convierte la raíz a exponente fraccionario: ∛(x²)",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "x^(2/3)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "x^(3/2)",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "x^(1/3)",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "x⁶",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Regla: El exponente de adentro (2) va arriba, el índice de la raíz (3) va abajo. Resultado x a la 2/3."
+      }
+    }
+  ]
+}

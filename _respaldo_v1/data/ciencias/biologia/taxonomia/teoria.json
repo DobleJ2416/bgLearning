@@ -1,0 +1,29 @@
+{
+  "meta": {
+    "materia": "Biología",
+    "bloque": "Taxonomía",
+    "tema": "Clasificación de los Seres Vivos"
+  },
+  "contenido": [
+    {
+      "titulo": "5.1.1 La Jerarquía Taxonómica",
+      "texto": "Sistema creado por Linneo. Va de lo más grande a lo más pequeño.",
+      "formula": "<div class='example-card is-theory'><div style='margin-bottom:10px;'><div style='text-align:right; font-weight:bold; color:#E74C3C; margin-bottom:4px;'>1. Dominio y Reino</div><div style='text-align:left; border-right:3px solid #E74C3C; padding-right:8px;'>Las categorías más amplias (Ej. Eukarya, Animalia).</div></div><div style='margin-bottom:10px;'><div style='text-align:right; font-weight:bold; color:#E67E22; margin-bottom:4px;'>2. Filo, Clase, Orden</div><div style='text-align:left; border-right:3px solid #E67E22; padding-right:8px;'>Categorías intermedias. (Ej. Cordados, Mamíferos, Primates).</div></div><div style='margin-bottom:10px;'><div style='text-align:right; font-weight:bold; color:#F1C40F; margin-bottom:4px;'>3. Familia, Género</div><div style='text-align:left; border-right:3px solid #F1C40F; padding-right:8px;'>Agrupaciones cercanas. (Ej. Homínidos, <i>Homo</i>).</div></div><div><div style='text-align:right; font-weight:bold; color:#2ECC71; margin-bottom:4px;'>4. Especie</div><div style='text-align:left; border-right:3px solid #2ECC71; padding-right:8px;'>La unidad básica. Organismos que pueden reproducirse entre sí y tener descendencia fértil. (Ej. <i>Homo sapiens</i>).</div></div></div>"
+    },
+    {
+      "titulo": "5.2.1 Nomenclatura Binomial",
+      "texto": "La regla universal para nombrar organismos y evitar confusiones entre idiomas.",
+      "formula": "<div class='example-card is-theory'><div style='text-align:center; font-size:1.3em; margin-bottom:15px; font-family:serif;'>$$ \\textit{Homo sapiens} $$</div><div style='margin-bottom:12px;'><div style='text-align:right; font-weight:bold; color:#E67E22; margin-bottom:4px;'>1. Género (Mayúscula)</div><div style='text-align:left; border-right:3px solid #E67E22; padding-right:8px;'>Es la primera palabra. <b>Siempre</b> debe iniciar con mayúscula (<i>Homo</i>).</div></div><div style='margin-bottom:12px;'><div style='text-align:right; font-weight:bold; color:#3498DB; margin-bottom:4px;'>2. Especie (Minúscula)</div><div style='text-align:left; border-right:3px solid #3498DB; padding-right:8px;'>Es la segunda palabra. <b>Siempre</b> va en minúsculas (<i>sapiens</i>).</div></div><div><div style='text-align:right; font-weight:bold; color:#9B59B6; margin-bottom:4px;'>3. Formato (Cursiva)</div><div style='text-align:left; border-right:3px solid #9B59B6; padding-right:8px;'>Si es digital, va en <i>cursiva</i>. Si es a mano, va <u>subrayado</u>.</div></div></div>"
+    },
+    {
+      "titulo": "5.3.1 Los 5 Reinos de la Vida",
+      "texto": "Propuestos por Whittaker. Se clasifican por su tipo de célula y alimentación.",
+      "formula": "<div class='example-card is-theory'><table style='width:100%; border-collapse:collapse; font-size:0.85em; text-align:center;'><tr style='border-bottom:2px solid #BDC3C7;'><th style='padding:5px; border-right:1px solid #eee;'>Reino</th><th style='padding:5px; border-right:1px solid #eee;'>Célula</th><th style='padding:5px;'>Alimentación</th></tr><tr style='border-bottom:1px solid #eee;'><td style='padding:6px; font-weight:bold; border-right:1px solid #eee; color:#7F8C8D;'>🦠 Monera<br><small>(Bacterias)</small></td><td style='padding:6px; border-right:1px solid #eee;'><b>Procariota</b><br>Unicelular</td><td style='padding:6px;'>Autótrofa o<br>Heterótrofa</td></tr><tr style='border-bottom:1px solid #eee;'><td style='padding:6px; font-weight:bold; border-right:1px solid #eee; color:#3498DB;'>💧 Protista<br><small>(Algas, Protozoos)</small></td><td style='padding:6px; border-right:1px solid #eee;'>Eucariota<br>Uni/Pluricelular</td><td style='padding:6px;'>Variada</td></tr><tr style='border-bottom:1px solid #eee;'><td style='padding:6px; font-weight:bold; border-right:1px solid #eee; color:#9B59B6;'>🍄 Fungi<br><small>(Hongos)</small></td><td style='padding:6px; border-right:1px solid #eee;'>Eucariota<br>Con Pared (Quitina)</td><td style='padding:6px;'>Heterótrofa<br>(Absorción)</td></tr><tr style='border-bottom:1px solid #eee;'><td style='padding:6px; font-weight:bold; border-right:1px solid #eee; color:#2ECC71;'>🌿 Plantae<br><small>(Plantas)</small></td><td style='padding:6px; border-right:1px solid #eee;'>Eucariota<br>Pared (Celulosa)</td><td style='padding:6px;'><b>Autótrofa</b><br>(Fotosíntesis)</td></tr><tr><td style='padding:6px; font-weight:bold; border-right:1px solid #eee; color:#E74C3C;'>🦁 Animalia<br><small>(Animales)</small></td><td style='padding:6px; border-right:1px solid #eee;'>Eucariota<br>Sin Pared</td><td style='padding:6px;'><b>Heterótrofa</b><br>(Ingestión)</td></tr></table></div> "
+    },
+    {
+      "titulo": "5.4.1 Los 3 Dominios (Carl Woese)",
+      "texto": "Una clasificación más moderna basada en el ADN, superior a los Reinos.",
+      "formula": "<div class='example-card is-theory'><div style='margin-bottom:8px;'><div style='text-align:right; font-weight:bold; color:#E67E22; margin-bottom:2px;'>Archaea</div><div style='text-align:left; border-right:3px solid #E67E22; padding-right:8px;'>Bacterias antiguas y extremófilas (viven en volcanes o salinas).</div></div><div style='margin-bottom:8px;'><div style='text-align:right; font-weight:bold; color:#95A5A6; margin-bottom:2px;'>Bacteria</div><div style='text-align:left; border-right:3px solid #95A5A6; padding-right:8px;'>Bacterias verdaderas (las comunes).</div></div><div><div style='text-align:right; font-weight:bold; color:#8E44AD; margin-bottom:2px;'>Eukarya</div><div style='text-align:left; border-right:3px solid #8E44AD; padding-right:8px;'>Todo lo que tiene núcleo (Protistas, Hongos, Plantas y Animales).</div></div></div>"
+    }
+  ]
+}

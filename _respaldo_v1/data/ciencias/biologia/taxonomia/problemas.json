@@ -1,0 +1,72 @@
+[
+  {
+    "id": "bio-tax-01",
+    "nivel": "básico",
+    "tema": "Nomenclatura Binomial",
+    "pregunta": "Según las reglas de Linneo, ¿cuál es la forma CORRECTA de escribir el nombre científico del ser humano?",
+    "opciones": [
+      "Homo Sapiens",
+      "homo sapiens",
+      "Homo sapiens (en cursiva)",
+      "HOMO SAPIENS"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-practice'><b style='color:#E67E22;'>Regla de Oro:</b><br>1. <b>Género:</b> Mayúscula inicial (<i>Homo</i>).<br>2. <b>Especie:</b> Minúscula (<i>sapiens</i>).<br>3. <b>Formato:</b> Siempre en <i>cursiva</i> o subrayado.<br>La opción 'Homo Sapiens' es incorrecta porque la segunda palabra tiene mayúscula.</div>"
+  },
+  {
+    "id": "bio-tax-02",
+    "nivel": "básico",
+    "tema": "Los 5 Reinos",
+    "pregunta": "¿Cuál es el ÚNICO reino que está formado por células Procariotas (sin núcleo definido)?",
+    "opciones": [
+      "Reino Protista",
+      "Reino Fungi",
+      "Reino Monera",
+      "Reino Plantae"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-theory'><b style='color:#7F8C8D;'>Los más antiguos:</b><br>El Reino <b>Monera</b> (bacterias) es el único procariota.<br>Todos los demás (Protista, Fungi, Plantae, Animalia) tienen células Eucariotas con núcleo.</div>"
+  },
+  {
+    "id": "bio-tax-03",
+    "nivel": "intermedio",
+    "tema": "Reino Fungi vs Plantae",
+    "pregunta": "Encuentras un organismo en el bosque: no se mueve, tiene pared celular, pero NO hace fotosíntesis (se alimenta absorbiendo materia en descomposición). ¿Qué es?",
+    "opciones": [
+      "Una Planta",
+      "Un Hongo (Fungi)",
+      "Una Bacteria",
+      "Un Animal"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-practice'><b style='color:#9B59B6;'>Parece planta, pero no es:</b><br>$\\bullet$ <b>Plantas:</b> Pared de Celulosa + Autótrofas (Fotosíntesis).<br>$\\bullet$ <b>Hongos:</b> Pared de Quitina + Heterótrofos (Comen descomposición).<br>Si no hace fotosíntesis, ¡es un Hongo!</div>"
+  },
+  {
+    "id": "bio-tax-04",
+    "nivel": "intermedio",
+    "tema": "Jerarquía Taxonómica",
+    "pregunta": "¿Cuál es el orden correcto de las categorías taxonómicas, de lo más general a lo más específico?",
+    "opciones": [
+      "Reino -> Especie -> Orden -> Clase",
+      "Reino -> Filo -> Clase -> Orden -> Familia -> Género -> Especie",
+      "Especie -> Género -> Familia -> Orden",
+      "Filo -> Reino -> Clase -> Especie"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><b style='color:#3498DB;'>El Embudo de Linneo:</b><br>Memoriza: <b>R</b>eino, <b>F</b>ilo, <b>C</b>lase, <b>O</b>rden, <b>F</b>amilia, <b>G</b>énero, <b>E</b>specie.<br><i>Mnemotecnia: 'El Rey Fiero Comió Ostras Fritas Grandes y Especiales'.</i></div>"
+  },
+  {
+    "id": "bio-tax-05",
+    "nivel": "avanzado",
+    "tema": "Dominios (Woese)",
+    "pregunta": "Las bacterias que viven en condiciones extremas (como volcanes o aguas muy saladas) y tienen una genética distinta a las bacterias comunes, pertenecen al Dominio:",
+    "opciones": [
+      "Eukarya",
+      "Bacteria",
+      "Archaea",
+      "Monera"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-theory'><b style='color:#E67E22;'>Los Extremófilos:</b><br>Carl Woese separó a las bacterias en dos:<br>1. <b>Bacteria:</b> Las normales.<br>2. <b>Archaea:</b> Las antiguas y extremas. Son evolutivamente más cercanas a nosotros (Eukarya) que a las bacterias comunes.</div>"
+  }
+]

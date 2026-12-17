@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#3B82F6">
+    <meta name="description" content="BG Learning: plataforma de estudio para repaso escolar por grado y preparación de exámenes de admisión universitaria.">
+
+    <title>BG Learning | Plataforma de Estudio</title>
+
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🧊</text></svg>">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+
+    <!-- KaTeX (renderizado directo vía mathRenderer.js, sin auto-render) -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+
+    <!-- Mascota Lottie -->
+    <script defer src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-theme="claro" data-mode="escolar">
+
+    <!-- Pantalla de carga global -->
+    <div id="app-loader" class="loader-overlay" role="status" aria-live="polite">
+        <div class="loader-card">
+            <div class="blocks-animation" aria-hidden="true">
+                <span class="block b-1"></span>
+                <span class="block b-2"></span>
+                <span class="block b-3"></span>
+                <span class="block b-4"></span>
+            </div>
+            <p class="loader-title">BG Learning</p>
+            <p id="loader-message" class="loader-subtitle">Preparando tu espacio de estudio...</p>
+        </div>
+    </div>
+
+    <!-- Cabecera persistente -->
+    <header id="app-header" class="app-header">
+        <button type="button" class="brand-btn" data-action="ir-dashboard" aria-label="Ir al inicio">
+            <span class="brand-icon" aria-hidden="true">🧊</span>
+            <span class="brand-name">BG Learning</span>
+        </button>
+
+        <div class="header-actions">
+            <button type="button" class="icon-btn" data-action="abrir-temario-global" title="Mapa global de temas" aria-label="Abrir mapa global de temas">
+                🗺️
+            </button>
+            <button type="button" class="icon-btn" id="btn-quick-theme" data-action="toggle-tema" title="Cambiar tema claro/oscuro" aria-label="Cambiar tema claro u oscuro">
+                🌙
+            </button>
+
+            <div class="user-menu-wrap">
+                <button type="button" id="btn-user-menu" class="user-trigger" data-action="toggle-menu" aria-expanded="false" aria-controls="user-dropdown">
+                    <span id="header-avatar" class="avatar-circle">👤</span>
+                    <span id="header-username" class="header-username">Invitado</span>
+                    <span class="chevron" aria-hidden="true">▾</span>
+                </button>
+
+                <nav id="user-dropdown" class="dropdown-menu hidden" aria-label="Menú de usuario">
+                    <button type="button" class="dropdown-profile" data-action="abrir-perfil">
+                        <span id="menu-avatar" class="avatar-circle">👤</span>
+                        <span class="dropdown-profile-text">
+                            <strong id="menu-username">Invitado</strong>
+                            <small id="menu-role">Modo local sin cuenta</small>
+                        </span>
+                    </button>
+
+                    <hr class="menu-divider">
+
+                    <button type="button" class="dropdown-item" data-action="abrir-historial">
+                        <span>📜</span> Historial y métricas
+                    </button>
+                    <button type="button" class="dropdown-item" data-action="abrir-config">
+                        <span>⚙️</span> Configuración
+                    </button>
+
+                    <hr class="menu-divider">
+
+                    <button type="button" id="menu-btn-login" class="dropdown-item is-accent" data-action="abrir-auth">
+                        <span>🔐</span> Iniciar sesión / Registrarse
+                    </button>
+                    <button type="button" id="menu-btn-logout" class="dropdown-item is-danger hidden" data-action="cerrar-sesion">
+                        <span>🚪</span> Cerrar sesión
+                    </button>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Contenedor principal de vistas -->
+    <main id="app-main" class="app-main">
+
+        <!-- 1. Onboarding -->
+        <section id="view-onboarding" class="app-view hidden" data-view="onboarding" aria-label="Bienvenida y configuración inicial"></section>
+
+        <!-- 2. Panel Principal (Dashboard) -->
+        <section id="view-dashboard" class="app-view hidden" data-view="dashboard" aria-label="Panel principal de estudio">
+
+            <!-- Hero + Selector de Modo Dual -->
+            <div class="dashboard-hero">
+                <div class="hero-copy">
+                    <p id="dash-greeting" class="hero-kicker">Tu ruta bloque a bloque</p>
+                    <h1 id="dash-headline" class="hero-title">Domina tus materias paso a paso</h1>
+                    <p id="dash-subtitle" class="hero-subtitle">Alterna entre repaso escolar por grado o simulacros cronometrados de admisión.</p>
+                </div>
+
+                <div class="hero-mascot" aria-hidden="true">
+                    <lottie-player
+                        src="assets/animaciones/mascota.json"
+                        background="transparent"
+                        speed="1"
+                        style="width: 112px; height: 112px;"
+                        loop
+                        autoplay>
+                    </lottie-player>
+                </div>
+            </div>
+
+            <!-- Selector de Enfoque Dual -->
+            <div class="mode-switcher-bar" role="tablist" aria-label="Modo de estudio">
+                <button type="button" role="tab" id="tab-mode-escolar" class="mode-tab is-active" data-action="cambiar-modo" data-modo="escolar" aria-selected="true">
+                    <span class="mode-tab-icon" aria-hidden="true">📚</span>
+                    <span class="mode-tab-text">
+                        <strong>Repaso Escolar</strong>
+                        <small>Por grado, con pistas y teoría</small>
+                    </span>
+                </button>
+                <button type="button" role="tab" id="tab-mode-admision" class="mode-tab" data-action="cambiar-modo" data-modo="admision" aria-selected="false">
+                    <span class="mode-tab-icon" aria-hidden="true">🎓</span>
+                    <span class="mode-tab-text">
+                        <strong>Admisión Universitaria</strong>
+                        <small>Simulacros con tiempo y diagnóstico</small>
+                    </span>
+                </button>
+            </div>
+
+            <!-- Resumen de Estado + Barra de XP -->
+            <div class="stats-overview">
+                <button type="button" class="stat-card clickable" data-action="abrir-perfil" title="Cambiar grado educativo">
+                    <span id="dash-level-icon" class="stat-icon">🎒</span>
+                    <span class="stat-body">
+                        <span class="stat-label">Nivel escolar</span>
+                        <strong id="dash-level-text">Secundaria</strong>
+                    </span>
+                </button>
+
+                <div class="stat-card">
+                    <span id="dash-streak-icon" class="stat-icon is-streak">🔥</span>
+                    <span class="stat-body">
+                        <span class="stat-label">Racha</span>
+                        <strong id="dash-streak-text">0 días</strong>
+                    </span>
+                </div>
+
+                <div class="xp-strip-card">
+                    <div class="lvl-badge">
+                        <span id="dash-xp-level">1</span>
+                        <small>LVL</small>
+                    </div>
+                    <div class="xp-strip-info">
+                        <div class="xp-strip-top">
+                            <strong id="dash-xp-rank">Explorador Novato</strong>
+                            <span id="dash-xp-numbers">0 / 100 XP</span>
+                        </div>
+                        <div class="progress-track">
+                            <div id="dash-xp-fill" class="progress-fill" style="width: 0%;"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tarjetas de Acción Rápida (adaptables al modo) -->
+            <div class="quick-actions-grid">
+                <button type="button" id="card-daily" class="action-card action-daily" data-action="iniciar-diario">
+                    <span class="action-icon">📅</span>
+                    <span class="action-info">
+                        <strong>Ejercicio del Día</strong>
+                        <small id="daily-subtitle">Mantén tu racha activa (+1 día)</small>
+                    </span>
+                    <span id="daily-status-pill" class="pill pill-neutral">Pendiente</span>
+                </button>
+
+                <button type="button" id="card-errors" class="action-card action-errors" data-action="repasar-errores">
+                    <span class="action-icon">🎯</span>
+                    <span class="action-info">
+                        <strong>Repasar Errores</strong>
+                        <small id="errors-subtitle">Sin fallos pendientes</small>
+                    </span>
+                    <span id="errors-count-pill" class="pill pill-neutral">0</span>
+                </button>
+
+                <button type="button" id="card-simulacro" class="action-card action-simulacro hidden" data-action="abrir-simulacro">
+                    <span class="action-icon">⏱️</span>
+                    <span class="action-info">
+                        <strong>Simulacro de Admisión</strong>
+                        <small>Mezcla temas con temporizador real</small>
+                    </span>
+                    <span class="pill pill-mode-admision">Configurar →</span>
+                </button>
+
+                <button type="button" id="card-last-session" class="action-card action-history" data-action="abrir-ultimo-resumen">
+                    <span class="action-icon">↺</span>
+                    <span class="action-info">
+                        <strong id="last-session-title">Último repaso</strong>
+                        <small id="last-session-meta">Completa tu primera práctica</small>
+                    </span>
+                    <span id="last-session-score" class="score-pill">--</span>
+                </button>
+            </div>
+
+            <!-- Catálogo de Materias y Temas -->
+            <section class="catalog-section" aria-label="Catálogo de materias">
+                <div class="catalog-header">
+                    <h2 id="catalog-title" class="section-heading">Explora por materia</h2>
+                    <button type="button" id="btn-indice-materia" class="btn btn-ghost hidden" data-action="abrir-indice-materia">
+                        📋 Ver índice completo
+                    </button>
+                </div>
+
+                <div class="subject-ribbon-wrap">
+                    <button type="button" class="ribbon-arrow" data-action="scroll-materias" data-dir="-1" aria-label="Desplazar materias a la izquierda">‹</button>
+                    <div id="subject-tabs" class="subject-tabs" role="tablist" aria-label="Materias disponibles"></div>
+                    <button type="button" class="ribbon-arrow" data-action="scroll-materias" data-dir="1" aria-label="Desplazar materias a la derecha">›</button>
+                </div>
+
+                <div id="subject-workspace" class="subject-workspace">
+                    <div id="subject-empty-state" class="empty-state-box">
+                        <p class="empty-emoji" aria-hidden="true">🧭</p>
+                        <h3>Elige una materia arriba</h3>
+                        <p>Verás los bloques y lecciones filtrados automáticamente para tu nivel y modo de estudio.</p>
+                    </div>
+                    <div id="blocks-grid" class="blocks-grid hidden"></div>
+                </div>
+            </section>
+        </section>
+
+        <!-- 3. Vista de Teoría (montada por TheoryView) -->
+        <section id="view-theory" class="app-view hidden" data-view="theory" aria-label="Lección teórica"></section>
+
+        <!-- 4. Vista de Examen (montada por QuizView) -->
+        <section id="view-quiz" class="app-view hidden" data-view="quiz" aria-label="Sesión de práctica o examen"></section>
+
+        <!-- 5. Vista de Resultados (montada por ResultsView) -->
+        <section id="view-results" class="app-view hidden" data-view="results" aria-label="Resultados de la sesión"></section>
+
+    </main>
+
+    <!-- Host unificado para modales (Auth, Perfil, Subtemas, Historial, Config, Simulacro, Video) -->
+    <div id="modal-root" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-hidden="true"></div>
+
+    <!-- Notificaciones ligeras -->
+    <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+    <!-- Punto de entrada único (Módulos ES) -->
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>

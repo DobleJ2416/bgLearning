@@ -1,0 +1,1216 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "mate-algebra-lineales",
+  "preguntas": [
+    {
+      "id": "mate-algebra-lineales-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Despeje Simple",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve para $x$:",
+        "formula": "x + 5 = 12",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "7",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "17",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "-7",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "5",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "El 5 está sumando, así que pasa al otro lado **restando**:",
+        "formula": "\\begin{aligned} x &= 12 - 5 \\\\ x &= \\mathbf{7} \\end{aligned}"
+      }
+    },
+    {
+      "id": "mate-algebra-lineales-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Multiplicación",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Encuentra el valor de $x$:",
+        "formula": "3x = 15",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "5",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "45",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "12",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "3",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "El 3 está multiplicando a la $x$ (están pegados), así que pasa **dividiendo**:",
+        "formula": "\\begin{aligned} x &= \\frac{15}{3} \\\\ x &= \\mathbf{5} \\end{aligned}"
+      }
+    },
+    {
+      "id": "mate-algebra-lineales-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Dos Pasos",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve:",
+        "formula": "2x - 4 = 10",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "7",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "3",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "14",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "6",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Orden de operaciones inverso: 1. Mueve sumas/restas. 2. Mueve mult/div.",
+        "formula": "\\begin{aligned} 2x &= 10 + 4 \\\\ 2x &= 14 \\\\ x &= \\frac{14}{2} \\to \\mathbf{7} \\end{aligned}"
+      }
+    },
+    {
+      "id": "mate-algebra-lineales-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Variables en ambos lados",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve:",
+        "formula": "5x = 2x + 12",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "4",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "6",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "2",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "3",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Llevamos las letras al lado izquierdo (el $2x$ pasa **restando**):",
+        "formula": "\\begin{aligned} 5x - 2x &= 12 \\\\ 3x &= 12 \\\\ x &= \\frac{12}{3} \\to \\mathbf{4} \\end{aligned}"
+      }
+    },
+    {
+      "id": "mate-algebra-lineales-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Con Paréntesis",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve:",
+        "formula": "2(x + 1) = 8",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "3",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "4",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "2",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "5",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Primero eliminamos paréntesis multiplicando (propiedad distributiva):",
+        "formula": "\\begin{aligned} 2 \\cdot x + 2 \\cdot 1 &= 8 \\\\ 2x + 2 &= 8 \\\\ 2x &= 6 \\to \\mathbf{x=3} \\end{aligned}"
+      }
+    },
+    {
+      "id": "mate-algebra-lineales-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "División",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si $\\frac{x}{2} = 10$, ¿cuánto vale $x$?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "20",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "5",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "12",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "100",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "El 2 está abajo (dividiendo), así que sube al otro lado **multiplicando**:",
+        "formula": "\\begin{aligned} x &= 10 \\cdot 2 \\\\ x &= \\mathbf{20} \\end{aligned}"
+      }
+    },
+    {
+      "id": "mate-algebra-lineales-007",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Problema Verbal",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "El doble de un número más 3 es igual a 11. ¿Cuál es el número?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "4",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "7",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "5",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "8",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Traducimos a lenguaje matemático:",
+        "formula": "\\begin{aligned} \\text{Doble} (2x) + 3 &= 11 \\\\ 2x &= 11 - 3 \\\\ 2x &= 8 \\to \\mathbf{x=4} \\end{aligned}"
+      }
+    },
+    {
+      "id": "mate-algebra-lineales-008",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Signos Negativos",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve:",
+        "formula": "-x + 4 = 0",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "4",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "-4",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "0",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "1",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "La forma más rápida es mover la $x$ negativa al otro lado para que se vuelva **positiva**:",
+        "formula": "\\begin{aligned} 4 &= x \\\\ x &= \\mathbf{4} \\end{aligned}"
+      }
+    },
+    {
+      "id": "mate-algebra-lineales-009",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Agrupación",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve:",
+        "formula": "3x + x = 20",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "5",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "10",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "4",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "6",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Recuerda que $x$ solita cuenta como $1x$. Sumamos términos semejantes:",
+        "formula": "\\begin{aligned} (3+1)x &= 20 \\\\ 4x &= 20 \\\\ x &= \\mathbf{5} \\end{aligned}"
+      }
+    },
+    {
+      "id": "mate-algebra-lineales-010",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Consecutivos",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "La suma de dos números consecutivos es 15. ¿Cuáles son?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "7 y 8",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "6 y 9",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "10 y 5",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "7.5",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Un número es $x$, el siguiente es $x+1$.\nLos números son 7 y 8.",
+        "formula": "\\begin{aligned} x + (x+1) &= 15 \\\\ 2x + 1 &= 15 \\\\ 2x &= 14 \\to \\mathbf{x=7} \\end{aligned}"
+      }
+    },
+    {
+      "id": "mate-algebra-lineales-r-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Despeje Simple (Suma/Resta)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve para x: x - 8 = 15",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "23",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "7",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "-7",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "120",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "La operación inversa de restar 8 es sumar 8. Pasamos el -8 al otro lado sumando: x = 15 + 8 = 23."
+      }
+    },
+    {
+      "id": "mate-algebra-lineales-r-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Despeje Simple (Multiplicación)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Encuentra el valor de x: 5x = -30",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "-6",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "6",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "-150",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "-25",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "El 5 está multiplicando a la x. Pasa al otro lado dividiendo (con su mismo signo): x = -30 / 5 = -6."
+      }
+    },
+    {
+      "id": "mate-algebra-lineales-r-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Ecuación de Dos Pasos",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve: 3x + 4 = 19",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "5",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "15",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "7.6",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "4",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Primero quitamos sumas/restas: 3x = 19 - 4 → 3x = 15. Luego quitamos multiplicación: x = 15 / 3 = 5."
+      }
+    },
+    {
+      "id": "mate-algebra-lineales-r-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Variables en ambos lados",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve: 7x - 5 = 2x + 15",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "4",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "2",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "5",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "3",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Agrupamos x de un lado y números del otro. 7x - 2x = 15 + 5. Esto da 5x = 20. Dividimos: x = 20 / 5 = 4."
+      }
+    },
+    {
+      "id": "mate-algebra-lineales-r-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Signos Negativos",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve: 10 - x = 12",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "-2",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "2",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "22",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "-22",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Despejamos -x = 12 - 10 → -x = 2. Multiplicamos todo por -1 para hacer positiva la x: x = -2."
+      }
+    },
+    {
+      "id": "mate-algebra-lineales-r-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Ecuación con Paréntesis",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Encuentra x: 2(x + 3) = 14",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "4",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "5.5",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "11",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "7",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Primero dividimos entre 2 o distribuimos. Distribuyendo: 2x + 6 = 14. Restamos 6: 2x = 8. Dividimos: x = 4."
+      }
+    },
+    {
+      "id": "mate-algebra-lineales-r-007",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Ecuación con Paréntesis y Resta",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve: 3(x - 2) = x + 4",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "5",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "3",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "1",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "10",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Distribuimos: 3x - 6 = x + 4. Agrupamos x: 3x - x = 4 + 6. Queda 2x = 10. Resultado x = 5."
+      }
+    },
+    {
+      "id": "mate-algebra-lineales-r-008",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Ecuación Fraccionaria Simple",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve: x / 4 = 6",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "24",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "1.5",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "10",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "2",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "El 4 está dividiendo. Pasa al otro lado multiplicando: x = 6 * 4 = 24."
+      }
+    },
+    {
+      "id": "mate-algebra-lineales-r-009",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Proporciones (Cruzado)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Encuentra x: (x + 2) / 3 = (x - 1) / 2",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "7",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "5",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "1",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "-1",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Multiplicamos cruzado: 2(x + 2) = 3(x - 1). Desarrollamos: 2x + 4 = 3x - 3. Agrupamos: 4 + 3 = 3x - 2x. Queda 7 = x."
+      }
+    },
+    {
+      "id": "mate-algebra-lineales-r-010",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Ecuación Fraccionaria (MCM)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Resuelve: x/2 + x/3 = 10",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "12",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "6",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "10",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "5",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Multiplicamos toda la ecuación por el mcm (6) para eliminar fracciones. 3x + 2x = 60. 5x = 60. x = 12."
+      }
+    },
+    {
+      "id": "mate-algebra-lineales-r-011",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Problema Verbal (Números)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "El doble de un número aumentado en 5 es igual a 25. ¿Cuál es el número?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "10",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "15",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "20",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "5",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Planteamos: 2x + 5 = 25. Restamos 5: 2x = 20. Dividimos: x = 10."
+      }
+    },
+    {
+      "id": "mate-algebra-lineales-r-012",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Problema Verbal (Consecutivos)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "La suma de tres números enteros consecutivos es 63. ¿Cuál es el número menor?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "20",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "21",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "19",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "22",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Planteamos: x + (x+1) + (x+2) = 63. Simplificamos: 3x + 3 = 63. 3x = 60. x = 20."
+      }
+    },
+    {
+      "id": "mate-algebra-lineales-r-013",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Problema Verbal (Edades)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Ana tiene el triple de la edad de Luis. Si suman 48 años, ¿cuántos años tiene Luis?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "12",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "36",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "16",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "24",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Luis = x, Ana = 3x. Ecuación: x + 3x = 48. 4x = 48. x = 12. Luis tiene 12 años."
+      }
+    },
+    {
+      "id": "mate-algebra-lineales-r-014",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Despeje Literal (Física)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Despeja la variable 'm' de la fórmula F = ma.",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "m = F / a",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "m = F - a",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "m = Fa",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "m = a / F",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "La 'a' está multiplicando a la 'm'. Para dejar sola a la 'm', la 'a' pasa dividiendo a la F."
+      }
+    },
+    {
+      "id": "mate-algebra-lineales-r-015",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Ecuación sin solución",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Analiza: 2x + 5 = 2x - 3",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "No tiene solución",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "0",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Todos los reales",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "2",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Si restamos 2x a ambos lados, nos queda 5 = -3, lo cual es FALSO e imposible. Por tanto, no existe valor de x que cumpla la igualdad."
+      }
+    }
+  ]
+}

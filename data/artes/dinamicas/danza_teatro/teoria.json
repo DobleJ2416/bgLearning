@@ -1,0 +1,145 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "arte-dinamicas-danza-teatro",
+    "materia": "Artes",
+    "bloque": "Artes Dinámicas (Tiempo)",
+    "tema": "Teatro y Danza",
+    "niveles": [
+      "secundaria",
+      "prepa"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": []
+  },
+  "secciones": [
+    {
+      "id": "el-teatro-la-vida-en-un-escenario",
+      "titulo": "El Teatro: La vida en un escenario",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Nació en Grecia como rituales al dios del vino (Dionisio). Se basa en el conflicto."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "😭 Tragedia",
+              "descripcion": "Personajes nobles luchan contra el destino, pero siempre pierden. El final es funesto (muerte/destrucción).\n**Objetivo:** Catarsis (purificar al público mediante el miedo y la compasión).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "😂 Comedia",
+              "descripcion": "Personajes comunes en situaciones ridículas o de enredo. El final es feliz.\n**Objetivo:** Criticar los vicios de la sociedad mediante la risa.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "🎭 Drama (Tragicomedia)",
+              "descripcion": "Mezcla lo serio y lo gracioso, como la vida misma. Busca el realismo.",
+              "tono": "definicion"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "la-danza-poesia-en-movimiento",
+      "titulo": "La Danza: Poesía en movimiento",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Es el arte de mover el cuerpo en el espacio y el tiempo, generalmente con música."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "advertencia",
+          "texto": "Elementos de la Danza"
+        },
+        {
+          "tipo": "pasos",
+          "lista": [
+            {
+              "titulo": "Cuerpo",
+              "detalle": "La herramienta principal.",
+              "tono": "alerta"
+            },
+            {
+              "titulo": "Espacio",
+              "detalle": "¿Dónde me muevo? (Niveles: alto, medio, bajo / Desplazamientos).",
+              "tono": "alerta"
+            },
+            {
+              "titulo": "Tiempo",
+              "detalle": "El ritmo, la velocidad y la duración.",
+              "tono": "alerta"
+            },
+            {
+              "titulo": "Energía",
+              "detalle": "La fuerza o suavidad del movimiento (un golpe vs. una caricia).",
+              "tono": "alerta"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tipos-de-danza",
+      "titulo": "Tipos de Danza",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "No es lo mismo bailar en puntas que zapatear."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "🦢 Clásica (Ballet)",
+              "descripcion": "Técnica muy estricta, verticalidad, puntas, elegancia y control total.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "💃 Folklórica",
+              "descripcion": "Tradicional de una región. Expresa la cultura e identidad de un pueblo (Ej: Jarabe Tapatío).",
+              "tono": "exito"
+            },
+            {
+              "titulo": "🩰 Contemporánea",
+              "descripcion": "Rompe las reglas del ballet. Usa el suelo, la caída, la improvisación y la libertad emocional.",
+              "tono": "definicion"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

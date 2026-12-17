@@ -1,0 +1,86 @@
+[
+  {
+    "id": "fis-em-01",
+    "nivel": "básico",
+    "tema": "Descubrimiento de Oersted",
+    "pregunta": "¿Qué demuestra el experimento de Oersted con la brújula y el cable?",
+    "opciones": [
+      "Que los cables atraen a las brújulas por gravedad",
+      "Que una corriente eléctrica crea un campo magnético",
+      "Que el magnetismo crea electricidad",
+      "Que las brújulas se descomponen con la electricidad"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><b style='color:#3498DB;'>Relación Causa-Efecto:</b><br>Antes de Oersted, se creía que electricidad y magnetismo eran cosas separadas.<br>Él demostró que <b style='color:#2ECC71;'>Electricidad en Movimiento = Magnetismo</b>.</div>"
+  },
+  {
+    "id": "fis-em-02",
+    "nivel": "básico",
+    "tema": "Inducción (Faraday)",
+    "pregunta": "Tienes una bobina de alambre y colocas un imán potente justo en el centro, dejándolo totalmente quieto. ¿Cuánto voltaje se genera?",
+    "opciones": [
+      "Muchísimo voltaje (porque el imán es potente)",
+      "Cero volts",
+      "Depende del número de vueltas",
+      "Voltaje infinito"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><div style='text-align:center; margin-bottom:8px;'><b>Ley de Faraday:</b> $$ \\varepsilon = -N \\frac{\\Delta \\Phi}{\\Delta t} $$</div><div style='background:rgba(231, 76, 60, 0.1); padding:5px; border-radius:4px; border-left:3px solid #E74C3C;'><b style='color:#E74C3C;'>¡Trampa!</b><br>La fórmula pide CAMBIO ($\\Delta$). Si el imán está <b>QUIETO</b>, no hay cambio en el flujo magnético.<br>Sin movimiento, el voltaje es <b>CERO</b>.</div></div>"
+  },
+  {
+    "id": "fis-em-03",
+    "nivel": "intermedio",
+    "tema": "Cálculo de Transformador",
+    "pregunta": "Un transformador tiene 100 vueltas en la entrada y 500 vueltas en la salida. Si entran 12 Volts, ¿cuántos salen?",
+    "opciones": [
+      "60 Volts",
+      "2.4 Volts",
+      "12 Volts",
+      "1200 Volts"
+    ],
+    "correcta": 0,
+    "explicacion": "<div class='example-card is-practice'><b style='color:#3498DB;'>Regla de Proporción:</b><br>Las vueltas se multiplicaron por 5 ($100 \\to 500$).<br>Por tanto, el voltaje también se multiplica por 5.<br>$$ 12 \\text{ V} \\times 5 = \\mathbf{\\textcolor{#2ECC71}{60 \\text{ V}}} $$</div>"
+  },
+  {
+    "id": "fis-em-04",
+    "nivel": "intermedio",
+    "tema": "Ley de Lenz",
+    "pregunta": "Si acercas rápidamente el polo Norte de un imán a una bobina, la corriente inducida creará un campo magnético que...",
+    "opciones": [
+      "Atraerá al imán (Polo Sur)",
+      "Repelerá al imán (Polo Norte)",
+      "No hará nada",
+      "Calentará el imán"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><b style='color:#3498DB;'>Oposición al Cambio:</b><br>La naturaleza odia los cambios bruscos. Si intentas meter un Norte a la fuerza, la bobina creará su propio Norte para <b>empujarte hacia afuera</b> (Repulsión).</div>"
+  },
+  {
+    "id": "fis-em-05",
+    "nivel": "avanzado",
+    "tema": "Tipos de Transformador",
+    "pregunta": "El cargador de tu celular se conecta a $120 \\text{ V}$ (pared) y entrega $5 \\text{ V}$ al teléfono. ¿Qué tipo de transformador tiene adentro?",
+    "opciones": [
+      "Elevador (Step-up)",
+      "Reductor (Step-down)",
+      "Igualador",
+      "No tiene transformador"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><b style='color:#3498DB;'>Análisis:</b><br>Como el voltaje de salida ($5\\text{V}$) es <b style='color:#E74C3C;'>MENOR</b> que la entrada ($120\\text{V}$), es un transformador <b>Reductor</b>.<br>Físicamente, esto significa que la bobina de salida tiene muchas menos vueltas de alambre.</div>"
+  },
+  {
+    "id": "fis-em-06",
+    "nivel": "avanzado",
+    "tema": "Leyes de Maxwell",
+    "pregunta": "Según Maxwell, la luz visible (como la del Sol) es en realidad...",
+    "opciones": [
+      "Un flujo de electrones puros",
+      "Una onda de sonido",
+      "Una Onda Electromagnética",
+      "Calor puro sin forma"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-theory'><b style='color:#3498DB;'>Unificación:</b><br>Maxwell calculó la velocidad de las ondas electromagnéticas y le dio $300,000 \\text{ km/s}$.<br>¡Exactamente la velocidad de la luz! Así descubrió que la luz es electricidad y magnetismo vibrando juntos.</div>"
+  }
+]

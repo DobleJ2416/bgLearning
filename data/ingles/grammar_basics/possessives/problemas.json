@@ -1,0 +1,488 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "ingl-grammar-basi-possessives",
+  "preguntas": [
+    {
+      "id": "ingl-grammar-basi-possessives-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Possessive Adjectives",
+      "seccionTeoriaId": "posesivos-adjetivos-vs-pronombres",
+      "enunciado": {
+        "texto": "I have a brother. ______ name is David.",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Your", "esFormula": false },
+        { "id": "b", "texto": "His", "esFormula": false },
+        { "id": "c", "texto": "Her", "esFormula": false },
+        { "id": "d", "texto": "My", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "El sustantivo 'brother' corresponde al pronombre masculino 'he'.",
+      "explicacion": {
+        "texto": "Hablamos del hermano (**he**). El adjetivo posesivo para 'él' que va antes del sustantivo ('name') es **His**. ('Her' se usa para ella)."
+      }
+    },
+    {
+      "id": "ingl-grammar-basi-possessives-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Demonstratives",
+      "seccionTeoriaId": "demonstratives-this-that",
+      "enunciado": {
+        "texto": "Look at ______ birds in the sky!",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "this", "esFormula": false },
+        { "id": "b", "texto": "that", "esFormula": false },
+        { "id": "c", "texto": "these", "esFormula": false },
+        { "id": "d", "texto": "those", "esFormula": false }
+      ],
+      "correcta": "d",
+      "pista": "Identifica dos datos: 'birds' está en plural y 'in the sky' indica distancia lejana.",
+      "explicacion": {
+        "texto": "Los pájaros están en el cielo (**lejos**) y son varios (**plural**). Para plural lejano se usa **those**."
+      }
+    },
+    {
+      "id": "ingl-grammar-basi-possessives-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Possessive Adjectives",
+      "seccionTeoriaId": "posesivos-adjetivos-vs-pronombres",
+      "enunciado": {
+        "texto": "Complete the sentence: 'Anna loves animals. ______ cat is very playful.'",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Her", "esFormula": false },
+        { "id": "b", "texto": "Hers", "esFormula": false },
+        { "id": "c", "texto": "His", "esFormula": false },
+        { "id": "d", "texto": "She", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Como va justo antes del objeto ('cat'), necesitas un adjetivo posesivo para 'she'.",
+      "explicacion": {
+        "texto": "Antes de un sustantivo ('cat') se usa el adjetivo posesivo **Her** ('Her cat'). 'Hers' es pronombre posesivo y no lleva sustantivo después."
+      }
+    },
+    {
+      "id": "ingl-grammar-basi-possessives-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Possessive Pronouns",
+      "seccionTeoriaId": "posesivos-adjetivos-vs-pronombres",
+      "enunciado": {
+        "texto": "Choose the correct word: 'Don't take that backpack. It is ______.'",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "my", "esFormula": false },
+        { "id": "b", "texto": "me", "esFormula": false },
+        { "id": "c", "texto": "mine", "esFormula": false },
+        { "id": "d", "texto": "I", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "El espacio está al final de la oración y no tiene ningún sustantivo después.",
+      "explicacion": {
+        "texto": "Cuando el posesivo sustituye al objeto al final de la oración ('es mía'), se usa el pronombre posesivo **mine**, nunca 'my'."
+      }
+    },
+    {
+      "id": "ingl-grammar-basi-possessives-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Demonstratives",
+      "seccionTeoriaId": "demonstratives-this-that",
+      "enunciado": {
+        "texto": "Complete the sentence: '______ pen right here in my hand is blue.'",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "This", "esFormula": false },
+        { "id": "b", "texto": "That", "esFormula": false },
+        { "id": "c", "texto": "These", "esFormula": false },
+        { "id": "d", "texto": "Those", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "'Pen' es singular y 'right here in my hand' indica cercanía.",
+      "explicacion": {
+        "texto": "Para un solo objeto (**singular**) que está **cerca** ('here in my hand') se usa **This**."
+      }
+    },
+    {
+      "id": "ingl-grammar-basi-possessives-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Demonstratives",
+      "seccionTeoriaId": "demonstratives-this-that",
+      "enunciado": {
+        "texto": "Choose the correct demonstrative: '______ apples here on my desk are fresh.'",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "This", "esFormula": false },
+        { "id": "b", "texto": "That", "esFormula": false },
+        { "id": "c", "texto": "Those", "esFormula": false },
+        { "id": "d", "texto": "These", "esFormula": false }
+      ],
+      "correcta": "d",
+      "pista": "'Apples' es plural y 'here on my desk' indica que están cerca.",
+      "explicacion": {
+        "texto": "Para varios objetos (**plural**) que están **cerca** ('here on my desk') se usa **These**."
+      }
+    },
+    {
+      "id": "ingl-grammar-basi-possessives-007",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Adjectives vs Pronouns",
+      "seccionTeoriaId": "posesivos-adjetivos-vs-pronombres",
+      "enunciado": {
+        "texto": "Complete the sentence: 'I found a blue laptop on the desk. Is it ______?'",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "your", "esFormula": false },
+        { "id": "b", "texto": "yours", "esFormula": false },
+        { "id": "c", "texto": "you", "esFormula": false },
+        { "id": "d", "texto": "your's", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "Va al final sin sustantivo después, y los pronombres posesivos nunca llevan apóstrofo.",
+      "explicacion": {
+        "texto": "El pronombre posesivo de 'you' es **yours** (sin apóstrofo). 'Your' exigiría un sustantivo detrás (ej. 'your laptop')."
+      }
+    },
+    {
+      "id": "ingl-grammar-basi-possessives-008",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Adjectives vs Pronouns",
+      "seccionTeoriaId": "posesivos-adjetivos-vs-pronombres",
+      "enunciado": {
+        "texto": "Choose the correct option: 'We painted ______ living room last weekend, and the neighbors painted ______ too.'",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "ours / their", "esFormula": false },
+        { "id": "b", "texto": "our / their", "esFormula": false },
+        { "id": "c", "texto": "our / theirs", "esFormula": false },
+        { "id": "d", "texto": "us / theirs", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "El primer espacio va antes del sustantivo 'living room'; el segundo sustituye al objeto.",
+      "explicacion": {
+        "texto": "Observa la posición de cada posesivo:",
+        "pasos": [
+          "Antes de 'living room' (para 'we') → adjetivo posesivo **our**.",
+          "Al final, sustituyendo 'their living room' (para 'they') → pronombre posesivo **theirs**."
+        ]
+      }
+    },
+    {
+      "id": "ingl-grammar-basi-possessives-009",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Demonstratives",
+      "seccionTeoriaId": "demonstratives-this-that",
+      "enunciado": {
+        "texto": "Complete the sentence: 'Can you pass me ______ red notebook over there on the top shelf?'",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "that", "esFormula": false },
+        { "id": "b", "texto": "this", "esFormula": false },
+        { "id": "c", "texto": "these", "esFormula": false },
+        { "id": "d", "texto": "those", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "'Notebook' está en singular y 'over there' señala distancia lejana.",
+      "explicacion": {
+        "texto": "Hablamos de un solo cuaderno (**singular**) que está allá arriba (**lejos**). Por lo tanto corresponde **that**."
+      }
+    },
+    {
+      "id": "ingl-grammar-basi-possessives-010",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Demonstratives (Verb Agreement)",
+      "seccionTeoriaId": "demonstratives-this-that",
+      "enunciado": {
+        "texto": "Choose the grammatically correct sentence:",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "These exercise is very easy.", "esFormula": false },
+        { "id": "b", "texto": "Those shoes are too expensive.", "esFormula": false },
+        { "id": "c", "texto": "This keys are on the table.", "esFormula": false },
+        { "id": "d", "texto": "That books belong to Carlos.", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "Revisa que el demostrativo, el sustantivo y el verbo coincidan todos en singular o todos en plural.",
+      "explicacion": {
+        "texto": "**Those shoes are too expensive** mantiene concordancia plural en los tres elementos (those + shoes + are). Las demás mezclan demostrativos singulares con sustantivos plurales o viceversa."
+      }
+    },
+    {
+      "id": "ingl-grammar-basi-possessives-011",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Possessive Pronouns",
+      "seccionTeoriaId": "posesivos-adjetivos-vs-pronombres",
+      "enunciado": {
+        "texto": "Complete the sentence: 'My phone battery died, so Sofia lent me ______.'",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "her", "esFormula": false },
+        { "id": "b", "texto": "she", "esFormula": false },
+        { "id": "c", "texto": "hers", "esFormula": false },
+        { "id": "d", "texto": "her's", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "Significa 'el suyo (de ella)' y reemplaza a 'her phone'.",
+      "explicacion": {
+        "texto": "Para evitar repetir 'phone', usamos el pronombre posesivo femenino **hers** (nunca 'her' solo ni 'her's' con apóstrofo)."
+      }
+    },
+    {
+      "id": "ingl-grammar-basi-possessives-012",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Its vs It's",
+      "seccionTeoriaId": "posesivos-adjetivos-vs-pronombres",
+      "enunciado": {
+        "texto": "Choose the correct pair: 'The robot lost ______ balance because ______ missing a screw.'",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "it's / its", "esFormula": false },
+        { "id": "b", "texto": "its / it's", "esFormula": false },
+        { "id": "c", "texto": "it's / it's", "esFormula": false },
+        { "id": "d", "texto": "its / its", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "Prueba sustituir cada espacio por 'it is': si encaja, lleva apóstrofo (it's); si indica posesión, va sin apóstrofo (its).",
+      "explicacion": {
+        "texto": "Se distinguen según si expresan posesión o contracción:",
+        "pasos": [
+          "**its balance** = posesión del robot ('su equilibrio'), siempre sin apóstrofo.",
+          "**it's missing** = contracción de **it is** ('le falta un tornillo'), lleva apóstrofo."
+        ]
+      }
+    },
+    {
+      "id": "ingl-grammar-basi-possessives-013",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Their vs They're vs There",
+      "seccionTeoriaId": "posesivos-adjetivos-vs-pronombres",
+      "enunciado": {
+        "texto": "Complete the sentence: '______ excited because ______ project won first place over ______.'",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "They're / their / there", "esFormula": false },
+        { "id": "b", "texto": "Their / they're / there", "esFormula": false },
+        { "id": "c", "texto": "There / their / they're", "esFormula": false },
+        { "id": "d", "texto": "They're / there / their", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Distingue contracción ('they are'), posesión ('su proyecto') y lugar ('allá').",
+      "explicacion": {
+        "texto": "Son homófonos clásicos en exámenes de inglés:",
+        "pasos": [
+          "**They're** = They are ('Ellos están emocionados').",
+          "**their** = adjetivo posesivo antes de 'project' ('su proyecto').",
+          "**there** = adverbio de lugar ('over there' = allá)."
+        ]
+      }
+    },
+    {
+      "id": "ingl-grammar-basi-possessives-014",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Demonstratives (Time & Context)",
+      "seccionTeoriaId": "demonstratives-this-that",
+      "enunciado": {
+        "texto": "Choose the most natural option: 'I really enjoyed ______ summer we spent in Oaxaca five years ago, and ______ days right now are just as fun.'",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "this / those", "esFormula": false },
+        { "id": "b", "texto": "that / these", "esFormula": false },
+        { "id": "c", "texto": "those / this", "esFormula": false },
+        { "id": "d", "texto": "that / those", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "Los demostrativos también marcan distancia en el tiempo: pasado lejano vs. presente cercano.",
+      "explicacion": {
+        "texto": "La distancia temporal sigue la misma lógica que la física:",
+        "pasos": [
+          "'summer ... five years ago' es singular y lejano en el tiempo → **that**.",
+          "'days right now' es plural y cercano en el presente → **these**."
+        ]
+      }
+    },
+    {
+      "id": "ingl-grammar-basi-possessives-015",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Double Possessive (of + pronoun)",
+      "seccionTeoriaId": "posesivos-adjetivos-vs-pronombres",
+      "enunciado": {
+        "texto": "Which sentence is grammatically CORRECT?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Daniel is a friend of my.", "esFormula": false },
+        { "id": "b", "texto": "This notebook is of mine.", "esFormula": false },
+        { "id": "c", "texto": "Daniel is a friend of mine.", "esFormula": false },
+        { "id": "d", "texto": "That car is their.", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "En inglés, la estructura 'un amigo mío' usa 'a friend of + pronombre posesivo'.",
+      "explicacion": {
+        "texto": "La construcción correcta en inglés es **a friend of mine** (sustantivo + of + pronombre posesivo). 'A friend of my' es incorrecto porque 'my' necesita un sustantivo después, y 'That car is their' debería ser 'theirs'."
+      }
+    }
+  ]
+}

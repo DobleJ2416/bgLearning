@@ -1,0 +1,92 @@
+[
+  {
+    "id": "alg-121-04",
+    "nivel": "intermedio",
+    "tema": "Multiplicación y División",
+    "pregunta": "Simplifica: (x³ · x⁵) / x²",
+    "opciones": ["x⁶", "x⁸", "x⁴", "x¹⁵"],
+    "correcta": 0,
+    "explicacion": "Arriba multiplicamos (se suman exponentes): 3+5=8. Queda x⁸/x². Ahora dividimos (se restan): 8-2=6. Resultado x⁶."
+  },
+  {
+    "id": "alg-121-05",
+    "nivel": "intermedio",
+    "tema": "Potencia de un Producto",
+    "pregunta": "¿A qué es igual (2x³)²?",
+    "opciones": ["2x⁶", "4x⁶", "4x⁵", "2x⁵"],
+    "correcta": 1,
+    "explicacion": "El exponente afecta al número Y a la letra. 2² = 4. Y (x³)² se multiplican exponentes (3×2=6). Resultado 4x⁶."
+  },
+  {
+    "id": "alg-121-06",
+    "nivel": "avanzado",
+    "tema": "Exponente Negativo",
+    "pregunta": "Simplifica la expresión con exponente negativo: 3x⁻²",
+    "opciones": ["-6x", "1/(3x²)", "3/x²", "-3x²"],
+    "correcta": 2,
+    "explicacion": "El exponente negativo solo afecta a la x, mandándola al denominador. El 3 no tiene exponente negativo, se queda arriba."
+  },
+  {
+    "id": "alg-121-07",
+    "nivel": "intermedio",
+    "tema": "Exponente Cero",
+    "pregunta": "¿Cuál es el valor de 5x⁰ (si x ≠ 0)?",
+    "opciones": ["5", "1", "0", "5x"],
+    "correcta": 0,
+    "explicacion": "Por ley, x⁰ = 1. Entonces queda 5(1) = 5. ¡Ojo! No es 1 porque el 5 no está elevado a la cero."
+  },
+  {
+    "id": "alg-121-08",
+    "nivel": "avanzado",
+    "tema": "Exponente Fraccionario",
+    "pregunta": "Convierte la raíz a exponente fraccionario: ∛(x²)",
+    "opciones": ["x^(2/3)", "x^(3/2)", "x^(1/3)", "x⁶"],
+    "correcta": 0,
+    "explicacion": "El exponente de adentro (2) va arriba, el índice de la raíz (3) va abajo. El de adentro es el numerador, el de afuera el denominador."
+  },
+  {
+    "id": "alg-125-09",
+    "nivel": "básico",
+    "tema": "Raíces con Potencias",
+    "pregunta": "Simplifica la raíz cuadrada: √(36x⁴)",
+    "opciones": ["6x²", "6x", "18x²", "6x⁴"],
+    "correcta": 0,
+    "explicacion": "Raíz de 36 es 6. Para la letra, el exponente se divide entre el índice (4 ÷ 2 = 2). Resultado 6x²."
+  },
+  {
+    "id": "alg-125-10",
+    "nivel": "intermedio",
+    "tema": "Simplificación Mixta",
+    "pregunta": "¿Cómo se escribe ∛(x⁶y³) como potencia simplificada?",
+    "opciones": ["x²y", "x³y", "xy²", "xy"],
+    "correcta": 0,
+    "explicacion": "Dividimos exponentes entre 3: x(6÷3) = x². y(3÷3) = y¹. Resultado x²y."
+  },
+  {
+    "id": "alg-125-12",
+    "nivel": "avanzado",
+    "tema": "Multiplicación de Raíces",
+    "pregunta": "Multiplica: (√x)(√x³)",
+    "opciones": ["x²", "x", "√x⁴", "x³"],
+    "correcta": 0,
+    "explicacion": "Dentro de la raíz se suman exponentes: x¹ · x³ = x⁴. La raíz cuadrada de x⁴ (4÷2) es x²."
+  },
+  {
+    "id": "alg-extra-01",
+    "nivel": "básico",
+    "tema": "Multiplicación Simple",
+    "pregunta": "Resuelve: x · x · x · x",
+    "opciones": ["4x", "x⁴", "x + 4", "4ˣ"],
+    "correcta": 1,
+    "explicacion": "Cuando multiplicas la misma base, sumas los exponentes (1+1+1+1). Resultado x⁴."
+  },
+  {
+    "id": "alg-extra-02",
+    "nivel": "avanzado",
+    "tema": "Potencia Negativa en Fracción",
+    "pregunta": "Simplifica: (x / y)⁻¹",
+    "opciones": ["y / x", "-x / y", "x⁻¹ / y", "xy"],
+    "correcta": 0,
+    "explicacion": "Un exponente negativo -1 le da la vuelta a la fracción completa (el inverso multiplicativo). x/y se convierte en y/x."
+  }
+]

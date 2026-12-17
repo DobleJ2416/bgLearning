@@ -1,0 +1,72 @@
+[
+  {
+    "id": "bio-evo-01",
+    "nivel": "básico",
+    "tema": "Lamarck vs Darwin",
+    "pregunta": "Según Lamarck, ¿por qué las jirafas desarrollaron cuellos largos?",
+    "opciones": [
+      "Porque hubo una mutación genética aleatoria",
+      "Porque estiraron su cuello para alcanzar hojas altas y pasaron ese rasgo a sus hijos",
+      "Porque las de cuello corto se extinguieron por selección natural",
+      "Porque Dios las creó así desde el principio"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><b style='color:#E67E22;'>Uso y Desuso:</b><br>Lamarck creía (erróneamente) que el esfuerzo físico cambiaba el ADN.<br>Pensaba que si usabas mucho un órgano (cuello), este crecía y tus hijos nacían ya con esa mejora.</div>"
+  },
+  {
+    "id": "bio-evo-02",
+    "nivel": "básico",
+    "tema": "Selección Natural",
+    "pregunta": "¿Qué frase resume mejor la teoría de la Selección Natural de Darwin?",
+    "opciones": [
+      "El más fuerte siempre sobrevive",
+      "Los individuos cambian para adaptarse al ambiente",
+      "Sobrevive el que mejor se adapta a los cambios del entorno",
+      "La evolución es un proceso rápido y lineal"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-practice'><b style='color:#27AE60;'>No es el más fuerte:</b><br>Es el más <b>apto</b>.<br>Si hace frío, no sobrevive el más musculoso, sino el que tiene más pelo.<br>El ambiente 'selecciona' a los que ya tienen ventajas genéticas.</div>"
+  },
+  {
+    "id": "bio-evo-03",
+    "nivel": "intermedio",
+    "tema": "Evidencias Anatómicas",
+    "pregunta": "El ala de un murciélago y el brazo de un humano tienen la misma estructura ósea interna, aunque sirvan para cosas distintas. ¿Cómo se llaman estas estructuras?",
+    "opciones": [
+      "Estructuras Análogas",
+      "Estructuras Homólogas",
+      "Fósiles vivientes",
+      "Estructuras Vestigiales"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><b style='color:#3498DB;'>Homólogas = Parientes:</b><br>Tienen el <b>mismo origen</b> (huesos iguales) pero diferente función (volar vs agarrar).<br>Esto prueba que ambos vienen de un ancestro común.</div>"
+  },
+  {
+    "id": "bio-evo-04",
+    "nivel": "intermedio",
+    "tema": "Neodarwinismo",
+    "pregunta": "Darwin no pudo explicar de dónde salía la variedad en las poblaciones. ¿Qué aporta la Teoría Sintética (Neodarwinismo) para resolver esto?",
+    "opciones": [
+      "La Ley del Uso y Desuso",
+      "La Generación Espontánea",
+      "Las Mutaciones y la Recombinación Genética",
+      "La Panspermia"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-practice'><b style='color:#9B59B6;'>El Eslabón Perdido de Darwin:</b><br>Darwin no sabía genética.<br>El Neodarwinismo aclara que las <b>mutaciones</b> (errores en el ADN) son las que crean nuevos rasgos sobre los que actúa la selección.</div>"
+  },
+  {
+    "id": "bio-evo-05",
+    "nivel": "avanzado",
+    "tema": "Origen de la Vida",
+    "pregunta": "¿Qué demostró el experimento de Miller y Urey al simular la atmósfera primitiva de la Tierra?",
+    "opciones": [
+      "Que la vida llegó del espacio",
+      "Que se pueden formar moléculas orgánicas (aminoácidos) a partir de materia inorgánica",
+      "Que el oxígeno es necesario para la vida",
+      "Que las células se forman espontáneamente en segundos"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><b style='color:#F1C40F;'>Sopa Primordial:</b><br>Lograron crear los 'ladrillos de la vida' (aminoácidos) usando solo gases, agua y electricidad.<br>Confirmaron que la vida pudo surgir químicamente en la Tierra antigua.</div>"
+  }
+]

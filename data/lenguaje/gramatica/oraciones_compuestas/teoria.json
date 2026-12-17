@@ -1,0 +1,181 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "leng-gramatica-oraciones-compuestas",
+    "materia": "Lenguaje y Comunicación",
+    "bloque": "Gramática",
+    "tema": "Oraciones Compuestas",
+    "niveles": [
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": []
+  },
+  "secciones": [
+    {
+      "id": "simple-o-compuesta",
+      "titulo": "¿Simple o Compuesta?",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La clave es contar los verbos conjugados."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Oración Simple",
+              "descripcion": "Un solo núcleo verbal.\nJuan **corre** en el parque.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Oración Compuesta",
+              "descripcion": "Dos o más verbos.\nJuan **corre** y María **lee**.",
+              "tono": "alerta"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "coordinadas-independientes",
+      "titulo": "Coordinadas (Independientes)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Son oraciones con el mismo nivel jerárquico unidas por un nexo. Si quitas el nexo, ambas tienen sentido por separado."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "Relación de Igualdad (50/50)\nFui al cine\nY\ncomí palomitas\n\nAmbas frases podrían existir solas."
+        }
+      ]
+    },
+    {
+      "id": "tipos-de-coordinadas",
+      "titulo": "Tipos de Coordinadas",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Se clasifican según el nexo que las une (Suma, Opción o Choque)."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Tipo",
+            "Nexos Clave",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              "**Copulativas** (Suman)",
+              "y, e, ni",
+              "Canta **y** baila."
+            ],
+            [
+              "**Disyuntivas** (Eligen)",
+              "o, u",
+              "¿Vienes **o** te quedas?"
+            ],
+            [
+              "**Adversativas** (Oponen)",
+              "pero, mas, sino",
+              "Estudié, **pero** reprobé."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "subordinadas-dependientes",
+      "titulo": "Subordinadas (Dependientes)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Una oración 'pequeña' se mete dentro de la principal para cumplir una función (como si fuera un sustantivo o adjetivo)."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "Relación de Jerarquía (Jefe > Empleado)\n\"La chica **que vive aquí** es amable.\"\nLa parte en morado no tiene sentido sola (\"¿que vive aquí?\").\nDepende de 'La chica' para existir."
+        }
+      ]
+    },
+    {
+      "id": "tipos-de-subordinadas",
+      "titulo": "Tipos de Subordinadas",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Se llaman según a quién reemplazan."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Sustantivas:",
+              "descripcion": "Quiero que vengas $\\to$ Quiero **ESO**.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Adjetivas:",
+              "descripcion": "El libro que leí $\\to$ El libro **rojo**.",
+              "tono": "exito"
+            },
+            {
+              "titulo": "Adverbiales:",
+              "descripcion": "Iré cuando pueda $\\to$ Iré **mañana**.",
+              "tono": "alerta"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

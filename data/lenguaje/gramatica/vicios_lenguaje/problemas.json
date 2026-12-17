@@ -1,0 +1,241 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "leng-gramatica-vicios-lenguaje",
+  "preguntas": [
+    {
+      "id": "leng-gramatica-vicios-lenguaje-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Barbarismo",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué vicio del lenguaje se comete en la frase: 'Ojalá que no **haiga** mucha gente'?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Solecismo",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Barbarismo",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Pleonasmo",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Cacofonía",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Palabra mal escrita:**\nEl error está en la **forma** de la palabra. El verbo 'Haber' se conjuga como **Haya**.\nDecir 'Haiga', 'Fuistes' o 'Nadies' son ejemplos clásicos de Barbarismos."
+      }
+    },
+    {
+      "id": "leng-gramatica-vicios-lenguaje-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Pleonasmo",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Identifica el error en: 'Tuvo una **hemorragia de sangre** muy fuerte'.",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Cacofonía (Mal sonido)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Anfibología (Doble sentido)",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Pleonasmo (Redundancia)",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Barbarismo (Falta de ortografía)",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Repetir lo obvio:**\nUna hemorragia **siempre** es de sangre.\nAñadir 'de sangre' no aporta nada nuevo, es una redundancia innecesaria conocida como Pleonasmo. (Igual que 'Subir para arriba')."
+      }
+    },
+    {
+      "id": "leng-gramatica-vicios-lenguaje-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Solecismo (Concordancia)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál es la forma CORRECTA de escribir: '**Hubieron** muchas fiestas en el pueblo'?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Habían muchas fiestas",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Hubo muchas fiestas",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Han habido muchas fiestas",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Hubieron mucha fiesta",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**El error más común:**\nEl verbo **Haber** (cuando significa existencia) es impersonal y **nunca se pluraliza**.\nNo importa si son muchas fiestas, el verbo se queda en singular: **Hubo** muchas fiestas. Usar el plural es un Solecismo."
+      }
+    },
+    {
+      "id": "leng-gramatica-vicios-lenguaje-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Anfibología (Ambigüedad)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Analiza el anuncio: 'Se venden pañales para **adultos desechables**'. ¿Qué se entiende mal?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Que los pañales son caros.",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Que los adultos son los desechables.",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Que no hay pañales.",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Que está mal escrito 'desechables'.",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**¿Quién es desechable?**\nEl adjetivo 'desechables' está tan lejos de 'pañales' que parece calificar a 'adultos'.\nEste doble sentido confuso se llama Anfibología.\nCorrecto: 'Se venden pañales desechables para adultos'."
+      }
+    },
+    {
+      "id": "leng-gramatica-vicios-lenguaje-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Queísmo (Solecismo)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál frase contiene un error de construcción (Solecismo)?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Estoy seguro de que vendrás.",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Me di cuenta de que llovía.",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Ya es hora de que te vayas.",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Me acorde que tenía tarea.",
+          "esFormula": false
+        }
+      ],
+      "correcta": "d",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Comerse la 'DE':**\nEl verbo es 'Acordarse **DE** algo'.\nAl decir 'Me acordé **que**...', estás eliminando la preposición necesaria. Esto se llama **Queísmo**.\nLo correcto es: \"Me acordé **de que** tenía tarea\"."
+      }
+    }
+  ]
+}

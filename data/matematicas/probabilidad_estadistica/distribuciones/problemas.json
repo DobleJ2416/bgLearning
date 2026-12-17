@@ -1,0 +1,293 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "mate-probabilidad-distribuciones",
+  "preguntas": [
+    {
+      "id": "mate-probabilidad-distribuciones-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Variable Aleatoria",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si $X$ es 'el número de caras al lanzar 3 monedas', $X$ se clasifica como variable...",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Discreta",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Continua",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Nominal",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Imposible",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Criterio de 'Saltos':**\nSolo puedes obtener valores enteros $\\{0, 1, 2, 3\\}$.\nNo puedes obtener $1.5$ caras. Al ser contable y finito, es **Discreta**."
+      }
+    },
+    {
+      "id": "mate-probabilidad-distribuciones-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Distribución Normal",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué característica define la forma de la Distribución Normal Estándar?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Campana de Gauss (Simétrica)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Línea recta descendente",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Parábola invertida",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Crecimiento Exponencial",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Visualmente:**\nTiene forma de campana perfecta.\nEs simétrica respecto a su media ($\\mu$), lo que significa que el lado izquierdo es un espejo exacto del derecho."
+      }
+    },
+    {
+      "id": "mate-probabilidad-distribuciones-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Distribución Binomial",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuáles son las condiciones obligatorias para usar la Binomial?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Experimentos repetidos con solo 2 resultados (Éxito/Fracaso) independientes",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Cuando los datos son continuos (tiempo, peso)",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Para promedios de poblaciones grandes",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Cuando no conocemos el número total de intentos",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Clave Binaria (Bi = 2):**\n1. $n$ intentos fijos.\n2. Solo dos opciones: Éxito ($p$) o Fracaso ($q$).\nEj: Tirar a canasta (Entra / No entra)."
+      }
+    },
+    {
+      "id": "mate-probabilidad-distribuciones-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Regla Empírica 68-95-99",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "En una distribución normal, ¿qué porcentaje de datos cae dentro de $\\mu \\pm 1\\sigma$?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Aprox. 68%",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Exactamente 50%",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Aprox. 95%",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Casi el 100% (99.7%)",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "**La Regla de Oro:**",
+        "pasos": [
+          "$\\pm 1\\sigma$: **68%** (Mayoría central)",
+          "$\\pm 2\\sigma$: **95%** (Casi todos)",
+          "$\\pm 3\\sigma$: **99.7%** (Excepciones raras)"
+        ]
+      }
+    },
+    {
+      "id": "mate-probabilidad-distribuciones-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Valor Z (Estandarización)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál es el objetivo principal de la fórmula $Z = \\frac{x - \\mu}{\\sigma}$?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Convertir cualquier curva normal en la Estándar (Media 0, Desviación 1)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Calcular el promedio de los datos",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Eliminar el error de medición",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Graficar los datos en Excel",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Traducir al 'Idioma Universal':**\nNos permite usar una única tabla de probabilidades para todos los problemas del mundo, transformándolos a una escala donde el centro es $0$."
+      }
+    },
+    {
+      "id": "mate-probabilidad-distribuciones-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Distribución de Poisson",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál es el uso específico de la distribución de Poisson?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Modelar eventos raros en un intervalo de tiempo/espacio fijo",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Calcular probabilidad de ganar un volado",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Medir estaturas y pesos",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Encuestas de satisfacción",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Clave: El Intervalo**\nSe usa para contar ocurrencias dentro de un límite continuo.\nEj: Llamadas **por hora**, baches **por kilómetro**."
+      }
+    }
+  ]
+}

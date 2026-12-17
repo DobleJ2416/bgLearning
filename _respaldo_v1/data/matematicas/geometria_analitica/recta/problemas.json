@@ -1,0 +1,142 @@
+[
+  {
+    "id": "recta-01",
+    "nivel": "básico",
+    "tema": "Cálculo de Pendiente",
+    "pregunta": "Calcula la pendiente de la recta que pasa por A(1, 2) y B(3, 6).",
+    "opciones": [
+      "$2$",
+      "$4$",
+      "$0.5$",
+      "$1$"
+    ],
+    "correcta": 0,
+    "explicacion": "Usamos la fórmula de incrementos: $$ m = \\frac{\\mathbf{\\textcolor{#E74C3C}{6 - 2}}}{\\mathbf{\\textcolor{#4A90E2}{3 - 1}}} = \\frac{4}{2} = \\mathbf{\\textcolor{#E67E22}{2}} $$"
+  },
+  {
+    "id": "recta-02",
+    "nivel": "básico",
+    "tema": "Identificar m y b",
+    "pregunta": "En la ecuación $y = -3x + 5$, ¿cuánto vale la pendiente?",
+    "opciones": [
+      "$-3$",
+      "$5$",
+      "$3$",
+      "$-5$"
+    ],
+    "correcta": 0,
+    "explicacion": "La pendiente es el número que acompaña a la $x$. En este caso: $$ y = \\mathbf{\\textcolor{#E67E22}{-3}}x + 5 $$"
+  },
+  {
+    "id": "recta-03",
+    "nivel": "intermedio",
+    "tema": "Ordenada al Origen",
+    "pregunta": "¿En qué punto corta al eje Y la recta $y = 2x - 4$?",
+    "opciones": [
+      "$-4$",
+      "$2$",
+      "$4$",
+      "$-2$"
+    ],
+    "correcta": 0,
+    "explicacion": "El corte con Y es el término independiente $b$ (el que no tiene letra). Aquí es $\\mathbf{\\textcolor{#2ECC71}{-4}}$."
+  },
+  {
+    "id": "recta-04",
+    "nivel": "avanzado",
+    "tema": "Ecuación Dado Punto-Pendiente",
+    "pregunta": "Encuentra la ecuación de la recta con pendiente $m=2$ que pasa por el punto $(0, 3)$.",
+    "opciones": [
+      "$y = 2x + 3$",
+      "$y = 3x + 2$",
+      "$y = 2x - 3$",
+      "$y = x + 3$"
+    ],
+    "correcta": 0,
+    "explicacion": "Como pasa por $(0, 3)$, la ordenada al origen $b$ es $\\mathbf{\\textcolor{#2ECC71}{3}}$. Sustituyendo en $y=mx+b$, queda: $$ y = \\mathbf{\\textcolor{#E67E22}{2}}x + \\mathbf{\\textcolor{#2ECC71}{3}} $$"
+  },
+  {
+    "id": "recta-05",
+    "nivel": "básico",
+    "tema": "Pendiente Horizontal",
+    "pregunta": "¿Cuál es la pendiente de una recta horizontal?",
+    "opciones": [
+      "$0$",
+      "$1$",
+      "Indefinida",
+      "Infinita"
+    ],
+    "correcta": 0,
+    "explicacion": "Una recta horizontal no sube ni baja (es piso plano), por lo tanto su inclinación es $\\mathbf{\\textcolor{#2ECC71}{0}}$."
+  },
+  {
+    "id": "recta-06",
+    "nivel": "intermedio",
+    "tema": "General a Ordinaria",
+    "pregunta": "Convierte la ecuación general $2x + y - 6 = 0$ a su forma ordinaria (despeja $y$).",
+    "opciones": [
+      "$y = -2x + 6$",
+      "$y = 2x - 6$",
+      "$y = -2x - 6$",
+      "$y = 2x + 6$"
+    ],
+    "correcta": 0,
+    "explicacion": "Dejamos la $y$ sola. El $2x$ pasa restando y el $-6$ pasa sumando: $$ y = \\mathbf{\\textcolor{#4A90E2}{-2x}} + \\mathbf{\\textcolor{#2ECC71}{6}} $$"
+  },
+  {
+    "id": "recta-07",
+    "nivel": "avanzado",
+    "tema": "Rectas Paralelas",
+    "pregunta": "Dos rectas son paralelas si...",
+    "opciones": [
+      "Sus pendientes son iguales ($m_1 = m_2$)",
+      "Sus pendientes multiplicadas dan $-1$",
+      "Se cruzan en el origen",
+      "Tienen la misma $b$"
+    ],
+    "correcta": 0,
+    "explicacion": "Para que nunca se toquen (como vías de tren), deben tener exactamente la misma inclinación: $$ \\mathbf{\\textcolor{#E67E22}{m_1}} = \\mathbf{\\textcolor{#E67E22}{m_2}} $$"
+  },
+  {
+    "id": "recta-08",
+    "nivel": "avanzado",
+    "tema": "Rectas Perpendiculares",
+    "pregunta": "Si una recta tiene pendiente $m = 2$, ¿cuál debe ser la pendiente de una recta perpendicular a ella?",
+    "opciones": [
+      "$-\\frac{1}{2}$",
+      "$2$",
+      "$-2$",
+      "$\\frac{1}{2}$"
+    ],
+    "correcta": 0,
+    "explicacion": "Regla: Voltear la fracción y cambiar el signo. Si $m=\\frac{2}{1}$, la perpendicular es: $$ m_{\\perp} = \\mathbf{\\textcolor{#E67E22}{-\\frac{1}{2}}} $$"
+  },
+  {
+    "id": "recta-09",
+    "nivel": "intermedio",
+    "tema": "Pendiente Negativa",
+    "pregunta": "Calcula la pendiente entre $(1, 5)$ y $(3, 1)$.",
+    "opciones": [
+      "$-2$",
+      "$2$",
+      "$-4$",
+      "$0.5$"
+    ],
+    "correcta": 0,
+    "explicacion": "Formula de pendiente: $$ m = \\frac{\\mathbf{\\textcolor{#E74C3C}{1 - 5}}}{\\mathbf{\\textcolor{#4A90E2}{3 - 1}}} = \\frac{-4}{2} = \\mathbf{\\textcolor{#E67E22}{-2}} $$ (La recta va bajando)."
+  },
+  {
+    "id": "recta-10",
+    "nivel": "avanzado",
+    "tema": "Punto de Intersección",
+    "pregunta": "¿Dónde se cruzan las rectas $x = 3$ y $y = 2$?",
+    "opciones": [
+      "$(3, 2)$",
+      "$(2, 3)$",
+      "$(0, 0)$",
+      "No se cruzan"
+    ],
+    "correcta": 0,
+    "explicacion": "$x$ siempre vale 3 (Azul) y $y$ siempre vale 2 (Rojo). El único punto que cumple ambas coordenadas es $$ (\\mathbf{\\textcolor{#4A90E2}{3}}, \\mathbf{\\textcolor{#E74C3C}{2}}) $$"
+  }
+]

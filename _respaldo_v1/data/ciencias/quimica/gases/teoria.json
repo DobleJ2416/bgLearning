@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "materia": "Química",
+    "bloque": "Gases y sus Leyes",
+    "tema": "Comportamiento de los Gases Ideales"
+  },
+  "contenido": [
+    {
+      "titulo": "1.1.1 Teoría Cinética Molecular",
+      "texto": "¿Qué es un gas realmente? Son partículas libres chocando contra todo.",
+      "formula": "<div class='example-card is-theory'><b style='color:#3498DB;'>Postulados Clave:</b><br>1. Las partículas están muy separadas (el gas es mayormente vacío).<br>2. Se mueven en línea recta y al azar.<br>3. <b style='color:#E74C3C;'>Presión:</b> Es la fuerza de los choques de las partículas contra las paredes del recipiente. Más choques = Más presión.</div>"
+    },
+    {
+      "titulo": "1.2.1 La Regla de Oro (Kelvin)",
+      "texto": "En gases, el 0°C no es 'cero' real. Debemos usar la escala absoluta.",
+      "formula": "<div class='example-card is-theory'><div style='text-align:center; margin-bottom:8px;'><b style='color:#E74C3C;'>$$ K = ^\\circ C + 273 $$</b></div>¡NUNCA uses Celsius en las fórmulas!<br>$\\bullet$ <b>0 K (Cero Absoluto):</b> Las moléculas se detienen por completo.<br>$\\bullet$ <b>273 K:</b> Es el punto de congelación del agua (0°C).</div>"
+    },
+    {
+      "titulo": "2.1.1 Ley de Boyle (Presión-Volumen)",
+      "texto": "Temperatura constante ($T=cte$). Imagina una jeringa tapada.",
+      "formula": "<div class='example-card is-theory'><div style='text-align:center; margin-bottom:8px;'>$$ P_1 V_1 = P_2 V_2 $$</div><b style='color:#3498DB;'>Relación Inversa:</b><br>Si aprietas el gas (menor Volumen), las partículas chocan más (mayor Presión).<br>$\\downarrow$ Volumen = $\\uparrow$ Presión.</div>"
+    },
+    {
+      "titulo": "2.1.2 Ley de Charles (Volumen-Temperatura)",
+      "texto": "Presión constante ($P=cte$). Imagina un globo al sol.",
+      "formula": "<div class='example-card is-theory'><div style='text-align:center; margin-bottom:8px;'>$$ \\frac{V_1}{T_1} = \\frac{V_2}{T_2} $$</div><b style='color:#E74C3C;'>Relación Directa:</b><br>Si calientas el gas, las partículas se mueven más rápido y empujan las paredes, expandiendo el globo.<br>$\\uparrow$ Temperatura = $\\uparrow$ Volumen.</div>"
+    },
+    {
+      "titulo": "2.1.3 Ley de Gay-Lussac (Presión-Temperatura)",
+      "texto": "Volumen constante ($V=cte$). Imagina una olla exprés.",
+      "formula": "<div class='example-card is-theory'><div style='text-align:center; margin-bottom:8px;'>$$ \\frac{P_1}{T_1} = \\frac{P_2}{T_2} $$</div><b style='color:#E74C3C;'>Relación Directa:</b><br>Si calientas un tanque rígido, las partículas golpean más fuerte.<br>$\\uparrow$ Temperatura = $\\uparrow$ Presión.<br><small>¡Peligro de explosión!</small></div>"
+    },
+    {
+      "titulo": "3.1.1 Ley de los Gases Ideales",
+      "texto": "La ecuación que une todo. Funciona para cualquier estado estático.",
+      "formula": "<div class='example-card is-theory'><div style='text-align:center; font-size:1.2em; margin-bottom:8px;'><b style='color:#2ECC71;'>$$ PV = nRT $$</b></div>$\\bullet$ $P$: Presión (atm).<br>$\\bullet$ $V$: Volumen (Litros).<br>$\\bullet$ $n$: Moles.<br>$\\bullet$ $T$: Temperatura (Kelvin).<br>$\\bullet$ $R$: Constante ($0.082 \\, \\frac{atm \\cdot L}{mol \\cdot K}$).<br><br><i>Mnemotecnia: Pancho Villa no Reprobó Termodinámica.</i></div>"
+    },
+    {
+      "titulo": "3.2.1 Condiciones Estándar (TPN)",
+      "texto": "A veces el problema dice 'a condiciones estándar' y no da datos. Debes saber esto de memoria.",
+      "formula": "<div class='example-card is-theory'>$\\bullet$ <b>Presión:</b> 1 atm.<br>$\\bullet$ <b>Temperatura:</b> 0°C (273 K).<br><br><b style='color:#3498DB;'>Dato Útil:</b><br>A TPN, 1 mol de CUALQUIER gas ocupa siempre <b>22.4 Litros</b>.</div>"
+    }
+  ]
+}

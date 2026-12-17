@@ -1,0 +1,24 @@
+{
+  "meta": {
+    "materia": "Formación Cívica y Ética",
+    "bloque": "Derechos y Ciudadanía",
+    "tema": "Derechos Humanos y Constitución"
+  },
+  "contenido": [
+    {
+      "titulo": "1. ¿Qué son los Derechos Humanos?",
+      "texto": "Son facultades que tienes por el simple hecho de ser humano. No te los da el gobierno, el gobierno solo los reconoce.",
+      "formula": "<div class='example-card is-theory'><div style='border-left:4px solid #E67E22; padding-left:10px;'><div style='font-weight:bold; color:#D35400;'>Características Clave:</div><ul style='padding-left:20px; margin:0; font-size:0.9em;'><li><b>Universales:</b> Son para TODOS, sin importar raza, sexo o religión.</li><li><b>Inalienables:</b> Nadie te los puede quitar ni tú puedes renunciar a ellos (no puedes vender tu libertad).</li><li><b>Indivisibles:</b> No valen unos más que otros. Todos son igual de importantes.</li></ul></div></div>"
+    },
+    {
+      "titulo": "2. Las Garantías Individuales (Parte Dogmática)",
+      "texto": "Son los primeros 29 artículos de la Constitución. Se clasifican en 4 grupos:",
+      "formula": "<div class='example-card is-theory'><div style='display:grid; grid-template-columns: 1fr 1fr; gap:10px;'><div style='background:rgba(46, 204, 113, 0.1); border-top:4px solid #27AE60; padding:8px;'><div style='color:#27AE60; font-weight:bold;'>🟰 Igualdad</div><div style='font-size:0.9em;'>Prohibición de la esclavitud y discriminación (Art. 1, 2, 4).</div></div><div style='background:rgba(52, 152, 219, 0.1); border-top:4px solid #3498DB; padding:8px;'><div style='color:#2980B9; font-weight:bold;'>🕊️ Libertad</div><div style='font-size:0.9em;'>Libertad de expresión, trabajo, imprenta y culto (Art. 5, 6, 7, 24).</div></div><div style='background:rgba(241, 196, 15, 0.1); border-top:4px solid #F1C40F; padding:8px;'><div style='color:#D35400; font-weight:bold;'>🏠 Propiedad</div><div style='font-size:0.9em;'>La tierra es de la Nación, pero existe la propiedad privada y ejidal (Art. 27).</div></div><div style='background:rgba(142, 68, 173, 0.1); border-top:4px solid #8E44AD; padding:8px;'><div style='color:#8E44AD; font-weight:bold;'>⚖️ Seguridad Jurídica</div><div style='font-size:0.9em;'>Nadie puede ser molestado sin una orden escrita de un juez (Art. 14 y 16).</div></div></div></div>"
+    },
+    {
+      "titulo": "3. La Defensa: CNDH",
+      "texto": "¿Quién te defiende si el gobierno viola tus derechos?",
+      "formula": "<div class='example-card is-theory'><div style='display:flex; align-items:center; gap:10px; border:1px solid #7F8C8D; padding:10px; border-radius:6px;'><div style='font-size:2em;'>🛡️</div><div><div style='font-weight:bold; color:#2C3E50;'>Comisión Nacional de los Derechos Humanos</div><div style='font-size:0.9em;'>Es un organismo <b>Autónomo</b> (no obedece al Presidente).<br><b>¿Qué hace?</b> Recibe quejas e investiga.<br><b>¿Su poder?</b> Emite <b>Recomendaciones</b> públicas (vergüenza pública), pero NO puede meter a nadie a la cárcel ni anular leyes.</div></div></div></div>"
+    }
+  ]
+}

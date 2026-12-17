@@ -1,0 +1,136 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "mate-calculo-dife-limites",
+    "materia": "Matemáticas",
+    "bloque": "Cálculo Diferencial",
+    "tema": "Límites y Continuidad (Visual Pro)",
+    "niveles": [
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": [
+      "limites",
+      "indeterminacion",
+      "factorizacion",
+      "infinito",
+      "asintotas"
+    ]
+  },
+  "secciones": [
+    {
+      "id": "el-concepto-intuitivo",
+      "titulo": "El Concepto Intuitivo",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Un límite no pregunta '¿dónde estás?', sino **'¿hacia dónde vas?'**. Es observar a qué altura (y) se acerca la gráfica cuando la variable se acerca muchísimo a un número, ¡sin importar si realmente lo toca!"
+        },
+        {
+          "tipo": "formula",
+          "latex": "\\lim_{x \\to c} f(x) = L",
+          "tono": "principal"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Se lee: \"El límite de f(x) cuando x tiende a c, es igual a L\"."
+        }
+      ],
+      "puntosClave": [
+        "El límite existe si te acercas a la misma altura tanto por la izquierda como por la derecha.",
+        "¡El punto real puede estar vacío (un hueco) y el límite aún así existir!"
+      ]
+    },
+    {
+      "id": "indeterminacion-frac-0-0-el-hueco",
+      "titulo": "Indeterminación $\\frac{0}{0}$ (El Hueco)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Si al evaluar directo te da cero entre cero, la matemática te está gritando: '¡Hay un hueco en la gráfica, pero el límite sí existe! Tienes que reparar la función'."
+        },
+        {
+          "tipo": "formula",
+          "latex": "\\lim_{x \\to 2} \\frac{x^2 + x - 6}{x - 2}",
+          "tono": "principal"
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "1. El Problema (Evaluar)\n$\\frac{(2)^2 + (2) - 6}{2 - 2}$\n$\\frac{0}{0}$\n¡Error! Hay que reparar.\n\n2. La Solución (Factorizar)\n$\\lim_{x \\to 2} \\frac{\\mathbf{(x-2)}(x+3)}{\\mathbf{(x-2)}}$\nCancelamos al culpable y evaluamos:\n$2 + 3 = 5$"
+        }
+      ],
+      "puntosClave": [
+        "La indeterminación $\\frac{0}{0}$ casi siempre se cura factorizando (diferencias de cuadrados, trinomios) o multiplicando por el conjugado si hay raíces."
+      ]
+    },
+    {
+      "id": "limites-al-infinito-infty",
+      "titulo": "Límites al Infinito ($\\infty$)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Aquí preguntamos: '¿Hacia dónde va la gráfica si camino infinitamente hacia la derecha?'. Es exactamente la misma **Guerra de Grados** que vimos en las asíntotas horizontales."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Condición",
+            "¿Quién gana?",
+            "Resultado del Límite"
+          ],
+          "filas": [
+            [
+              "$n < m$",
+              "Gana Abajo",
+              "$0$ (Se aplasta al eje X)"
+            ],
+            [
+              "$n = m$",
+              "Empate",
+              "$\\frac{a}{b}$ (Divides sus coeficientes)"
+            ],
+            [
+              "$n > m$",
+              "Gana Arriba",
+              "$\\infty$ (Se dispara sin control)"
+            ]
+          ],
+          "notaPie": "Compara el exponente mayor de Arriba (n) vs Abajo (m):"
+        }
+      ],
+      "puntosClave": [
+        "Ejemplo de Empate: $\\lim_{x \\to \\infty} \\frac{6x^2}{3x^2} = \\frac{6}{3} = 2$."
+      ]
+    }
+  ]
+}

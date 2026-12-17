@@ -1,0 +1,291 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "mate-funciones-inversa",
+  "preguntas": [
+    {
+      "id": "mate-funciones-inversa-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Cálculo de Inversa (Lineal)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál es la función inversa de $f(x) = x + 5$?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "x - 5",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "5 - x",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "-x - 5",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "\\frac{1}{x+5}",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Lógica inversa simple: Si la máquina original **suma 5**, la máquina inversa debe hacer lo contrario: **restar 5**.\nAlgebraicamente:",
+        "formula": "y = x + 5 \\to x = y + 5 \\to \\mathbf{y = x - 5}"
+      }
+    },
+    {
+      "id": "mate-funciones-inversa-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Concepto de Inversa",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si en la función $f(x)$, el punto $(2, 8)$ pertenece a la gráfica, ¿qué punto debe pertenecer obligatoriamente a la inversa $f^{-1}(x)$?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "(8, 2)",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "(2, -8)",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "(-2, 8)",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "(-2, -8)",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "La inversa intercambia los papeles. La Entrada Azul se vuelve Salida, y la Salida Roja se vuelve Entrada.",
+        "formula": "(\\mathbf{2}, \\mathbf{8}) \\xrightarrow{\\text{Inversa}} (\\mathbf{8}, \\mathbf{2})"
+      }
+    },
+    {
+      "id": "mate-funciones-inversa-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Prueba de Inyectividad",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Para que una función tenga inversa, debe pasar la prueba de la recta...",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Horizontal (ser Uno a Uno)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Vertical",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Diagonal",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Paralela",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "La prueba vertical es para ver si es función. La **Horizontal** es para ver si tiene inversa. Si la recta horizontal corta dos veces, la inversa no existiría (porque fallaría su propia prueba vertical)."
+      }
+    },
+    {
+      "id": "mate-funciones-inversa-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Propiedad de Cancelación",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuánto vale $f(f^{-1}(x))$?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "x",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "1",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "0",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "f(x)",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Es como atar y desatar los zapatos. Si aplicas una acción y luego su inversa, regresas exactamente al punto de partida ($\\mathbf{x}$)."
+      }
+    },
+    {
+      "id": "mate-funciones-inversa-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Cálculo Inversa (Pasos)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Encuentra la inversa de $f(x) = 2x - 3$.",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "\\frac{x + 3}{2}",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "2x + 3",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "\\frac{x - 3}{2}",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "\\frac{1}{2x - 3}",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Pasos sagrados:",
+        "formula": "\\begin{aligned} 1. \\text{ Escribe:} &\\quad y = 2x - 3 \\\\ 2. \\text{ Intercambia:} &\\quad \\mathbf{x} = 2\\mathbf{y} - 3 \\\\ 3. \\text{ Despeja } y: &\\quad x + 3 = 2y \\to \\mathbf{y = \\frac{x + 3}{2}} \\end{aligned}"
+      }
+    },
+    {
+      "id": "mate-funciones-inversa-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Simetría Gráfica",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Gráficamente, la función inversa es un reflejo respecto a la recta:",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "$y = x$ (Identidad)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "El eje X",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "El eje Y",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "y = -x",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "La recta $y=x$ actúa como un espejo diagonal perfecto. Si doblas la hoja por esa línea, la gráfica de $f$ cae exactamente sobre la de $f^{-1}$."
+      }
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "meta": {
+    "uuid": "geo-analitica-001",
+    "bloque": "Geometría Analítica",
+    "tema": "Plano Cartesiano (Visual)",
+    "video_info": {
+      "url": "https://youtu.be/dummy",
+      "id_youtube": "dummy",
+      "duracion": "10 min"
+    },
+    "tags": ["coordenadas", "cuadrantes", "distancia", "punto-medio"]
+  },
+  "contenido": [
+    {
+      "id": "plano-01",
+      "orden": 1,
+      "tipo_visual": "html_custom",
+      "titulo": "1. Coordenadas y Cuadrantes",
+      "texto": "Es el mapa del tesoro matemático. Se forma por dos rectas numéricas perpendiculares que dividen el espacio en cuatro cuartos.",
+      "niveles": ["secundaria", "prepa"],
+      "contenido_html": "<div class='example-card is-theory' style='padding:15px;'><div class='modern-table-wrapper'><table class='modern-table'><thead><tr><th>Elemento</th><th>Dirección</th><th>Nombre Técnico</th></tr></thead><tbody><tr><td><strong style='color:var(--primary); font-size:1.2rem;'>Eje X</strong></td><td>Horizontal (↔)</td><td><span class='pill-tag pill-blue'>Abscisas</span></td></tr><tr><td><strong style='color:var(--wrong); font-size:1.2rem;'>Eje Y</strong></td><td>Vertical (↕)</td><td><span class='pill-tag pill-red'>Ordenadas</span></td></tr><tr><td><strong style='color:var(--success); font-size:1.2rem;'>(0,0)</strong></td><td>Centro</td><td><span style='font-weight:bold;'>El Origen</span></td></tr></tbody></table></div><div style='margin-top:15px; text-align:center; font-size:0.9rem;'>Los <strong>Cuadrantes</strong> (I, II, III, IV) se numeran en <em>contra</em> de las manecillas del reloj.</div></div>",
+      "puntos_clave": [
+        "Las coordenadas siempre se escriben en orden alfabético: primero la \\( x \\), luego la \\( y \\) → \\( (x, y) \\)."
+      ]
+    },
+    {
+      "id": "plano-02",
+      "orden": 2,
+      "tipo_visual": "html_custom",
+      "titulo": "2. Distancia entre dos puntos",
+      "texto": "Sirve para saber qué tan lejos está el punto A del punto B. En realidad, ¡es el <b>Teorema de Pitágoras</b> disfrazado!",
+      "niveles": ["secundaria", "prepa"],
+      "contenido_html": "<div class='example-card is-engineering' style='padding:0;'><div class='hero-math-box' style='margin:0; border:none; border-bottom:1px solid var(--border-color); border-radius:16px 16px 0 0;'><div class='hero-formula'>$$ \\mathbf{\\textcolor{#2ECC71}{d}} = \\sqrt{(\\mathbf{\\textcolor{#4A90E2}{x_2 - x_1}})^2 + (\\mathbf{\\textcolor{#E74C3C}{y_2 - y_1}})^2} $$</div><div style='font-size:0.9rem; opacity:0.7;'>Fórmula de la Distancia</div></div><div style='padding:20px;'><div class='custom-grid-row'><div class='box-result' style='border-color:var(--primary); background:rgba(74, 144, 226, 0.05);'><div style='font-weight:900; color:var(--primary); margin-bottom:5px;'>Paso 1: Restar</div><div style='font-size:0.85rem;'>Resta las X con las X (Azul) y las Y con las Y (Rojo). Esto te da los catetos.</div></div><div class='box-result' style='border-color:var(--success); background:rgba(46, 204, 113, 0.05);'><div style='font-weight:900; color:var(--success); margin-bottom:5px;'>Paso 2: Pitágoras</div><div style='font-size:0.85rem;'>Eleva esos resultados al cuadrado, súmalos y saca la raíz cuadrada.</div></div></div></div></div>",
+      "puntos_clave": [
+        "No importa el orden en que restes (A menos B, o B menos A), porque al elevar al cuadrado el resultado siempre se volverá positivo."
+      ]
+    },
+    {
+      "id": "plano-03",
+      "orden": 3,
+      "tipo_visual": "html_custom",
+      "titulo": "3. Punto Medio",
+      "texto": "Es la coordenada exacta a la mitad del camino. No te compliques con la fórmula, es simplemente el <b>PROMEDIO</b> de tus puntos.",
+      "niveles": ["secundaria", "prepa"],
+      "contenido_html": "<div class='example-card is-definition' style='padding:20px;'><div class='hero-math-box' style='background:var(--surface); border:1px solid var(--border-color); padding:15px; margin-bottom:15px;'><div class='hero-formula' style='font-size:1.3rem;'>$$ \\mathbf{M} = \\left( \\frac{\\mathbf{\\textcolor{#4A90E2}{x_1+x_2}}}{2}, \\; \\frac{\\mathbf{\\textcolor{#E74C3C}{y_1+y_2}}}{2} \\right) $$</div></div><div style='display:flex; justify-content:space-around; align-items:center; text-align:center; gap:10px;'><div style='flex:1; border:1px dashed var(--primary); padding:10px; border-radius:8px;'><div style='font-weight:bold; color:var(--primary); margin-bottom:5px;'>Mitad Horizontal</div><div style='font-size:0.85rem;'>Suma las X y divide entre 2.</div></div><div style='flex:1; border:1px dashed var(--wrong); padding:10px; border-radius:8px;'><div style='font-weight:bold; color:var(--wrong); margin-bottom:5px;'>Mitad Vertical</div><div style='font-size:0.85rem;'>Suma las Y y divide entre 2.</div></div></div></div>",
+      "puntos_clave": [
+        "Piensa en tus calificaciones: si sacaste 6 (\\( x_1 \\)) y 10 (\\( x_2 \\)), tu promedio es \\( (6+10)/2 = 8 \\). ¡Ese es tu punto medio!"
+      ]
+    }
+  ]
+}

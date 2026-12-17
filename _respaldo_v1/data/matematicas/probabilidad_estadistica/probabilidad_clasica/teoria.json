@@ -1,0 +1,58 @@
+{
+  "meta": {
+    "bloque": "Probabilidad y Estadística",
+    "tema": "Probabilidad Clásica (Corregido y Estilizado)"
+  },
+  "contenido": [
+    {
+      "titulo": "1.1.1 Regla de Laplace: Teoría",
+      "texto": "Es la base de la probabilidad para eventos equiprobables (misma chance).",
+      "formula": "<div class='example-card is-theory'><b>Definición:</b><br>$$ P(A) = \\frac{\\text{Casos Favorables}}{\\text{Casos Totales}} $$</div>"
+    },
+    {
+      "titulo": "1.1.2 Regla de Laplace: Práctica",
+      "texto": "¿Probabilidad de obtener un par al lanzar un dado?",
+      "formula": "<div class='example-card is-practice'><b>Solución:</b><br>1. Totales: $\\{1,2,3,4,5,6\\}$ ($n=6$)<br>2. Favorables: $\\{2,4,6\\}$ ($n=3$)<br>$$ \\frac{3}{6} = \\mathbf{\\textcolor{#2ECC71}{0.5}} $$</div>"
+    },
+    {
+      "titulo": "1.2.1 Regla del Complemento: Teoría",
+      "texto": "Calculamos lo que <b>NO</b> queremos y se lo restamos al 100%.",
+      "formula": "<div class='example-card is-theory'><b>Fórmula:</b><br>$$ P(A) = 1 - P(A^c) $$</div>"
+    },
+    {
+      "titulo": "1.2.2 Regla del Complemento: Práctica",
+      "texto": "Lanzas un dado. ¿Probabilidad de que <b>NO</b> salga el 5?",
+      "formula": "<div class='example-card is-practice'><b>Solución:</b><br>1. Probabilidad de que salga 5: $1/6$<br>2. Restamos del total:<br>$$ 1 - \\frac{1}{6} = \\mathbf{\\textcolor{#2ECC71}{\\frac{5}{6}}} $$</div>"
+    },
+    {
+      "titulo": "2.1.1 Regla de la Suma (O): Teoría",
+      "texto": "Evento A <b>O</b> Evento B. Si se pueden empalmar, restamos la intersección.",
+      "formula": "<div class='example-card is-theory'><b>Fórmula:</b><br>$$ P(A \\cup B) = P(A) + P(B) - P(A \\cap B) $$</div>"
+    },
+    {
+      "titulo": "2.1.2 Regla de la Suma: Práctica",
+      "texto": "De una baraja (52 cartas): ¿Probabilidad de sacar <b>Roja</b> O un <b>Rey</b>?",
+      "formula": "<div class='example-card is-practice'><b>Datos:</b><br>$\\bullet$ P(Roja): $\\frac{26}{52}$<br>$\\bullet$ P(Rey): $\\frac{4}{52}$<br>$\\bullet$ P(Rey Rojo): $\\frac{2}{52}$ (Intersección)<br><br><b>Cálculo (Restar intersección):</b><br>$$ \\frac{26+4-2}{52} = \\frac{28}{52} = \\mathbf{\\textcolor{#2ECC71}{\\frac{7}{13}}} $$</div>"
+    },
+    {
+      "titulo": "2.2.1 Regla del Producto (Y): Teoría",
+      "texto": "Evento A <b>Y</b> luego Evento B. La fórmula depende de si se afectan entre sí.",
+      "formula": "<div class='example-card is-theory'><b>Independientes:</b> $P(A) \\times P(B)$<br><b>Dependientes:</b> $P(A) \\times P(B|A)$</div>"
+    },
+    {
+      "titulo": "2.2.2 Producto (Independientes): Práctica",
+      "texto": "Lanzas una moneda y un dado. ¿Probabilidad de <b>Águila</b> Y <b>un 6</b>?",
+      "formula": "<div class='example-card is-practice'><b>Solución:</b><br>No se afectan entre sí.<br>$$ \\frac{1}{2} \\times \\frac{1}{6} = \\mathbf{\\textcolor{#2ECC71}{\\frac{1}{12}}} $$</div>"
+    },
+    {
+      "titulo": "2.2.3 Producto (Dependientes): Práctica",
+      "texto": "Urna con 3 rojas y 2 azules. Sacas 2 bolas <b>sin devolverlas</b>. ¿Probabilidad de dos rojas?",
+      "formula": "<div class='example-card is-practice'><b>Solución:</b><br>1. Primera roja: $\\frac{3}{5}$<br>2. Segunda roja (quedan menos): $\\frac{2}{4}$<br><br>$$ \\frac{3}{5} \\times \\frac{2}{4} = \\frac{6}{20} = \\mathbf{\\textcolor{#2ECC71}{0.3}} $$</div>"
+    },
+    {
+      "titulo": "3.1.1 Teorema de Bayes: Teoría",
+      "texto": "Probabilidad Inversa. Calcular la causa dado el efecto.",
+      "formula": "<div class='example-card is-theory'><b>Fórmula:</b><br>$$ P(A|B) = \\frac{P(B|A)P(A)}{P(B)} $$</div>"
+    }
+  ]
+}

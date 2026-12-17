@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "uuid": "calc-derivadas-reglas-001",
+    "bloque": "Cálculo Diferencial",
+    "tema": "Reglas de Derivación (Visual Pro)",
+    "video_info": {
+      "url": "https://youtu.be/dummy",
+      "id_youtube": "dummy",
+      "duracion": "16 min"
+    },
+    "tags": ["derivada", "potencia", "producto", "cociente", "reglas"]
+  },
+  "contenido": [
+    {
+      "id": "der-reg-01",
+      "orden": 1,
+      "tipo_visual": "html_custom",
+      "titulo": "1. Regla de la Constante",
+      "texto": "Imagina un número solo como un muro de concreto. No se mueve, no crece, no cambia. Su velocidad de cambio es, por lógica, CERO.",
+      "niveles": ["prepa", "uni"],
+      "contenido_html": "<div class='example-card is-theory' style='padding:20px;'><div class='custom-grid-row'><div class='box-result' style='border-color:var(--text); background:var(--surface); text-align:center;'><div style='font-weight:900; color:var(--text); margin-bottom:10px;'>Si $f(x) = c$ (Número solo)</div><div style='font-family:monospace; font-size:1.5rem; font-weight:bold;'>$$\\frac{d}{dx}(\\mathbf{\\textcolor{#4A90E2}{5}})=\\mathbf{\\textcolor{#2ECC71}{0}}$$</div><div style='font-size:0.85rem; margin-top:10px; color:var(--text-light);'>La derivada de 5, de 1000, o de $\\pi$, siempre será 0.</div></div></div></div>",
+      "puntos_clave": [
+        "¡Cuidado! Esto solo aplica si el número está completamente solo. Si está multiplicando a una $x$, se queda pegado a ella."
+      ]
+    },
+    {
+      "id": "der-reg-02",
+      "orden": 2,
+      "tipo_visual": "html_custom",
+      "titulo": "2. Regla de la Potencia",
+      "texto": "Es la técnica estrella de los exámenes. El exponente 'baja' a multiplicar al frente y pierde un grado de poder.",
+      "niveles": ["prepa", "uni"],
+      "contenido_html": "<div class='example-card is-definition' style='padding:0;'><div class='hero-math-box' style='margin:0; border:none; border-bottom:1px solid var(--border-color); border-radius:16px 16px 0 0;'><div class='hero-formula'>$$\\frac{d}{dx}(\\mathbf{\\textcolor{#4A90E2}{x}}^{\\mathbf{\\textcolor{#E74C3C}{n}}})=\\mathbf{\\textcolor{#E74C3C}{n}}\\cdot \\mathbf{\\textcolor{#4A90E2}{x}}^{\\mathbf{\\textcolor{#E74C3C}{n-1}}}$$</div></div><div style='padding:20px;'><div style='display:flex; flex-direction:row; flex-wrap:nowrap; gap:10px; width:100%; align-items:center; justify-content:center;'><div class='box-result' style='flex:1; border-color:var(--primary); background:rgba(74, 144, 226, 0.05); text-align:center;'><div style='font-weight:900; color:var(--primary); margin-bottom:5px;'>Original</div><div style='font-family:monospace; font-size:1.5rem; font-weight:bold;'>$$x^3$$</div></div><div style='font-size:2rem; color:var(--text-light);'>➡️</div><div class='box-result' style='flex:1; border-color:var(--success); background:rgba(46, 204, 113, 0.05); text-align:center;'><div style='font-weight:900; color:var(--success); margin-bottom:5px;'>Derivada</div><div style='font-family:monospace; font-size:1.5rem; font-weight:bold;'>$$3x^2$$</div></div></div></div></div>",
+      "puntos_clave": [
+        "Si la $x$ no tiene exponente visible (ej. $f(x) = x$), su exponente es 1. Al derivarlo, queda solo un 1.",
+        "Si hay un coeficiente inicial (ej. $4x^3$), el exponente que baja se multiplica con él: $3 \\times 4 = 12x^2$."
+      ]
+    },
+    {
+      "id": "der-reg-03",
+      "orden": 3,
+      "tipo_visual": "html_custom",
+      "titulo": "3. Regla del Producto (Multiplicación)",
+      "texto": "¡Alerta roja de examen! $(u \\cdot v)'$ <b>NO</b> es $u' \\cdot v'$. Deben tomar turnos: uno cambia (se deriva) mientras el otro espera.",
+      "niveles": ["prepa", "uni"],
+      "contenido_html": "<div class='example-card is-engineering' style='padding:20px;'><div class='hero-math-box' style='background:var(--surface); border:1px solid var(--border-color); padding:15px; margin-bottom:15px;'><div class='hero-formula' style='font-size:1.3rem;'>$$(\\mathbf{\\textcolor{#4A90E2}{u}}\\cdot \\mathbf{\\textcolor{#E67E22}{v}})'=\\mathbf{\\textcolor{#E74C3C}{u'}}\\cdot \\mathbf{\\textcolor{#E67E22}{v}}+\\mathbf{\\textcolor{#4A90E2}{u}}\\cdot \\mathbf{\\textcolor{#E74C3C}{v'}}$$</div></div><div style='display:flex; flex-direction:row; flex-wrap:nowrap; gap:10px; width:100%; align-items:stretch; justify-content:center;'><div class='box-result' style='flex:1; border-color:var(--primary); background:rgba(74, 144, 226, 0.05); text-align:center;'><div style='font-weight:900; color:var(--primary); margin-bottom:5px;'>Primer Turno</div><div style='font-size:0.85rem;'>Derivo al primero (Azul) y lo multiplico por el segundo normal.</div></div><div style='font-size:2rem; color:var(--success); display:flex; align-items:center;'>+</div><div class='box-result' style='flex:1; border-color:var(--accent); background:rgba(230, 126, 34, 0.05); text-align:center;'><div style='font-weight:900; color:var(--accent); margin-bottom:5px;'>Segundo Turno</div><div style='font-size:0.85rem;'>Dejo al primero normal y lo multiplico por el segundo derivado (Naranja).</div></div></div></div>",
+      "puntos_clave": [
+        "El orden aquí no importa tanto porque es una suma, pero acostumbrarse a este ritmo salva vidas en la regla del cociente."
+      ]
+    },
+    {
+      "id": "der-reg-04",
+      "orden": 4,
+      "tipo_visual": "html_custom",
+      "titulo": "4. Regla del Cociente (División)",
+      "texto": "Aquí el orden es de vida o muerte porque hay una <b>RESTA</b> en la fórmula. Aprende este cántico matemático para memorizarlo:",
+      "niveles": ["prepa", "uni"],
+      "contenido_html": "<div class='example-card is-theory' style='padding:20px;'><div class='hero-math-box' style='background:var(--surface); border:1px solid var(--border-color); padding:15px; margin-bottom:15px;'><div class='hero-formula' style='font-size:1.5rem;'>$$\\left(\\frac{\\mathbf{\\textcolor{#4A90E2}{u}}}{\\mathbf{\\textcolor{#E67E22}{v}}}\\right)'=\\frac{\\mathbf{\\textcolor{#E74C3C}{u'}}\\mathbf{\\textcolor{#E67E22}{v}}-\\mathbf{\\textcolor{#4A90E2}{u}}\\mathbf{\\textcolor{#E74C3C}{v'}}}{\\mathbf{\\textcolor{#E67E22}{v}}^2}$$</div></div><div style='background:rgba(231, 76, 60, 0.05); border-left:4px solid var(--wrong); padding:15px; border-radius:0 8px 8px 0; text-align:center;'><div style='font-style:italic; font-size:0.95rem; color:var(--text);'>\"El de abajo por la derivada del de arriba...<br><strong style='color:var(--wrong); font-size:1.2rem;'>MENOS</strong><br>el de arriba por la derivada del de abajo...<br><strong style='color:var(--text-light);'>todo sobre el de abajo al cuadrado\"</strong>.</div></div></div>",
+      "puntos_clave": [
+        "El término que va al cuadrado en el denominador ($\\mathbf{\\textcolor{#E67E22}{v}}^2$) casi nunca se desarrolla; se deja expresado así hasta el resultado final."
+      ]
+    }
+  ]
+}

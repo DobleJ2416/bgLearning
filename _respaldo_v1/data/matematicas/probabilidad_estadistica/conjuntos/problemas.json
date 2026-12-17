@@ -1,0 +1,114 @@
+[
+  {
+    "id": "prob-183-02",
+    "nivel": "básico",
+    "tema": "Diagrama de Venn (Unión)",
+    "pregunta": "En un diagrama de Venn, ¿qué representa $A \\cup B$ (A Unión B)?",
+    "opciones": [
+      "Todo lo que está en $A$, en $B$, o en ambos (Todo coloreado)",
+      "Solo lo que comparten $A$ y $B$ (el centro)",
+      "Solo $A$",
+      "Todo menos $A$ y $B$"
+    ],
+    "correcta": 0,
+    "explicacion": "La Unión es la suma lógica (O).<br>Es la bolsa grande donde metes los elementos de $\\mathbf{\\textcolor{#E67E22}{A}}$ más los de $\\mathbf{\\textcolor{#4A90E2}{B}}$."
+  },
+  {
+    "id": "prob-183-03",
+    "nivel": "básico",
+    "tema": "Diagrama de Venn (Intersección)",
+    "pregunta": "En un diagrama de Venn, ¿qué representa $A \\cap B$ (A Intersección B)?",
+    "opciones": [
+      "La zona donde se cruzan los círculos (elementos comunes)",
+      "Los dos círculos completos",
+      "Lo que está afuera",
+      "Solo $A$ sin tocar $B$"
+    ],
+    "correcta": 0,
+    "explicacion": "La Intersección es el 'Y' lógico.<br>Son los elementos que tienen doble nacionalidad: pertenecen a $\\mathbf{\\textcolor{#E67E22}{A}}$ <b>Y</b> también a $\\mathbf{\\textcolor{#4A90E2}{B}}$."
+  },
+  {
+    "id": "prob-183-04",
+    "nivel": "intermedio",
+    "tema": "Complemento",
+    "pregunta": "¿Qué es $A'$ (o $A^c$, el Complemento de A)?",
+    "opciones": [
+      "Todo lo que NO está en $A$",
+      "Lo que está en $A$",
+      "La intersección",
+      "El conjunto vacío"
+    ],
+    "correcta": 0,
+    "explicacion": "Es todo lo que le falta a $A$ para ser el Universo completo.<br>En probabilidad: $$ P(A') = 1 - P(A) $$"
+  },
+  {
+    "id": "prob-183-16",
+    "nivel": "intermedio",
+    "tema": "Diferencia de Conjuntos",
+    "pregunta": "En conjuntos, ¿qué significa la operación $A - B$?",
+    "opciones": [
+      "Elementos que están en $A$ pero NO en $B$",
+      "Elementos en $B$ pero no en $A$",
+      "La resta de sus probabilidades",
+      "Conjunto vacío"
+    ],
+    "correcta": 0,
+    "explicacion": "Es la 'mordida':<br>Tomas el círculo $\\mathbf{\\textcolor{#E67E22}{A}}$ completo y le recortas (restas) el pedazo que comparte con $\\mathbf{\\textcolor{#4A90E2}{B}}$."
+  },
+  {
+    "id": "prob-183-13",
+    "nivel": "básico",
+    "tema": "Conjunto Vacío",
+    "pregunta": "¿Qué característica tiene el conjunto vacío $\\emptyset$?",
+    "opciones": [
+      "No tiene elementos y es subconjunto de todos los conjuntos",
+      "Contiene al número cero",
+      "Es el universo",
+      "Tiene probabilidad 1"
+    ],
+    "correcta": 0,
+    "explicacion": "El conjunto vacío $\\emptyset$ (o $\\{\\}$) es único.<br>Por definición teórica, la 'nada' cabe dentro de cualquier conjunto."
+  },
+  {
+    "id": "prob-185-11",
+    "nivel": "avanzado",
+    "tema": "Leyes de De Morgan",
+    "pregunta": "El complemento de la unión $(A \\cup B)'$ es igual a:",
+    "opciones": [
+      "$A' \\cap B'$ (Intersección de complementos)",
+      "$A' \\cup B'$",
+      "$A - B$",
+      "$A \\cap B$"
+    ],
+    "correcta": 0,
+    "explicacion": "Leyes de De Morgan (Cambia el signo y voltea la U):<br>'Lo que NO está en (A o B)' es lo mismo que 'Ni en A... <b>Y</b>... Ni en B'."
+  },
+  {
+    "id": "conj-01",
+    "nivel": "intermedio",
+    "tema": "Cardinalidad (Disjuntos)",
+    "pregunta": "Si el conjunto $A$ tiene 5 elementos y el $B$ tiene 3, y son <b>disjuntos</b> (separados), ¿cuántos elementos tiene $A \\cup B$?",
+    "opciones": [
+      "8",
+      "2",
+      "15",
+      "5"
+    ],
+    "correcta": 0,
+    "explicacion": "Como son disjuntos (no hay intersección), nadie se repite.<br>Simplemente sumas: $$ 5 + 3 = \\mathbf{\\textcolor{#2ECC71}{8}} $$"
+  },
+  {
+    "id": "conj-02",
+    "nivel": "avanzado",
+    "tema": "Principio de Inclusión-Exclusión",
+    "pregunta": "Si $n(A)=10$, $n(B)=10$ y la intersección $n(A \\cap B)=5$, ¿cuántos elementos tiene la unión $n(A \\cup B)$?",
+    "opciones": [
+      "15",
+      "20",
+      "10",
+      "5"
+    ],
+    "correcta": 0,
+    "explicacion": "¡Cuidado! Si sumas $10+10$, cuentas el centro dos veces.<br>Debes restar lo repetido:<br>$$ 10 + 10 - \\mathbf{\\textcolor{#E74C3C}{5}} = \\mathbf{\\textcolor{#2ECC71}{15}} $$"
+  }
+]

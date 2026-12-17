@@ -1,0 +1,282 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "cien-quimica-materia",
+    "materia": "Ciencias Experimentales",
+    "bloque": "Química",
+    "tema": "Propiedades y Estructura Atómica",
+    "niveles": [
+      "secundaria",
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": []
+  },
+  "secciones": [
+    {
+      "id": "que-es-la-materia",
+      "titulo": "¿Qué es la Materia?",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Es todo aquello que tiene Masa e Inercia y ocupa un lugar en el espacio (Volumen)."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Extensivas",
+              "descripcion": "Dependen de la cantidad (Masa, Volumen, Peso).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Intensivas",
+              "descripcion": "NO dependen de la cantidad, sirven para identificar (Densidad, Punto de Ebullición).",
+              "tono": "principal"
+            }
+          ],
+          "titulo": "Propiedades"
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "Un litro de agua hierve a 100°C; una gota también."
+        }
+      ]
+    },
+    {
+      "id": "clasificacion-de-la-materia",
+      "titulo": "Clasificación de la Materia",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "No todo es igual. Debemos distinguir pureza de mezcla."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Sustancias Puras",
+              "descripcion": "• **Elementos:** Un solo tipo de átomo ($Au, O_2$). No se pueden descomponer.\n• **Compuestos:** Unión química de elementos ($H_2O, CO_2$). Se separan con reacciones.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Mezclas (Unión física)",
+              "descripcion": "• **Homogénea:** No ves los componentes (Aire, Agua con sal).\n• **Heterogénea:** Ves las fases (Agua y Aceite, Ensalada).",
+              "tono": "definicion"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "estados-de-agregacion",
+      "titulo": "Estados de Agregación",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "¿Cómo están organizadas las moléculas?"
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Sólido",
+              "descripcion": "Forma y volumen definidos. Partículas vibran juntas.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Líquido",
+              "descripcion": "Volumen definido, forma del recipiente. Partículas resbalan.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Gas",
+              "descripcion": "Sin forma ni volumen. Partículas libres y rápidas.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Plasma",
+              "descripcion": "Gas ionizado (fuego, estrellas).",
+              "tono": "principal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cambios-de-estado",
+      "titulo": "Cambios de Estado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Los nombres técnicos cuando la materia se calienta o enfría."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Sólido $\\to$ Líquido",
+              "descripcion": "**Fusión**.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Líquido $\\to$ Gas",
+              "descripcion": "**Evaporación**.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Gas $\\to$ Líquido",
+              "descripcion": "**Condensación**.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Líquido $\\to$ Sólido",
+              "descripcion": "**Solidificación**.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Sólido $\\leftrightarrow$ Gas (Directo)",
+              "descripcion": "**Sublimación**.",
+              "tono": "principal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evolucion-del-atomo",
+      "titulo": "Evolución del Átomo",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "El átomo no siempre fue como lo conocemos. Ha tenido 'versiones'."
+        },
+        {
+          "tipo": "pasos",
+          "lista": [
+            {
+              "titulo": "Dalton",
+              "tono": "principal",
+              "detalle": "Esfera sólida (bola de billar)."
+            },
+            {
+              "titulo": "Thomson",
+              "tono": "principal",
+              "detalle": "Budín de pasas (esfera positiva con electrones incrustados)."
+            },
+            {
+              "titulo": "Rutherford",
+              "tono": "principal",
+              "detalle": "Descubre el **Núcleo**. El átomo es mayormente vacío."
+            },
+            {
+              "titulo": "Bohr",
+              "tono": "principal",
+              "detalle": "Sistema Solar. Electrones en órbitas circulares."
+            },
+            {
+              "titulo": "Schrödinger (Actual)",
+              "tono": "principal",
+              "detalle": "Nube de probabilidad (Orbitales)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "estructura-actual-a-y-z",
+      "titulo": "Estructura Actual ($A$ y $Z$)",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Las matemáticas del átomo."
+        },
+        {
+          "tipo": "formula",
+          "latex": "_{Z}^{A}X",
+          "tono": "principal"
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "$Z$ (Atómico)",
+              "descripcion": "Protones (Identidad).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "$A$ (Másico)",
+              "descripcion": "Protones + Neutrones (Peso).",
+              "tono": "principal"
+            }
+          ]
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "**Isótopos:** Mismo elemento ($Z$), diferente peso ($A$). Ej: Carbono-12 y Carbono-14."
+        }
+      ]
+    }
+  ]
+}

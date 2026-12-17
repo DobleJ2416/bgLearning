@@ -1,0 +1,165 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "leng-comprension-tipos-texto",
+    "materia": "Lenguaje y Comunicación",
+    "bloque": "Comprensión",
+    "tema": "Tipos de Texto (Científico, Periodístico, Funcional y Literario)",
+    "niveles": [
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": []
+  },
+  "secciones": [
+    {
+      "id": "textos-cientificos-la-verdad",
+      "titulo": "Textos Científicos (La Verdad)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Su objetivo es comunicar conocimientos. Son objetivos, verificables y usan lenguaje técnico. Se dividen en tres:"
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "🔬 Científicos Especializados",
+              "descripcion": "De experto a experto. Lenguaje muy difícil.\nEj: Tesis doctoral sobre física cuántica.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "📢 De Divulgación",
+              "descripcion": "De experto a público general. Lenguaje accesible.\nEj: Revista 'Muy Interesante', artículos de Wikipedia.",
+              "tono": "exito"
+            },
+            {
+              "titulo": "📚 De Consulta / Didácticos",
+              "descripcion": "Para enseñar o buscar datos rápidos.\nEj: Libros de texto escolar, diccionarios, enciclopedias.",
+              "tono": "definicion"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "textos-periodisticos-la-actualidad",
+      "titulo": "Textos Periodísticos (La Actualidad)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Se clasifican según qué tanto opina el autor. Mira esta escala de subjetividad:"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [],
+          "filas": [
+            [
+              "🔵 Informativos Objetivos",
+              "**La Noticia / El Reportaje** Hechos puros. El autor se borra. \"Ayer hubo un sismo de 7.5 grados.\""
+            ],
+            [
+              "🔴 De Opinión Subjetivos",
+              "**Editorial / Artículo / Columna** El autor juzga y firma con su nombre. \"Es indignante la falta de prevención.\""
+            ],
+            [
+              "🟠 Híbridos Mezcla",
+              "**La Crónica / La Entrevista** Informa hechos (tiempo) pero permite interpretaciones del ambiente."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "diferencias-clave-cientifico-vs-periodisti",
+      "titulo": "Diferencias Clave: Científico vs Periodístico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Para no confundirlos en el examen, fíjate en la vigencia de la información."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "🧪",
+              "descripcion": "Científico",
+              "tono": "principal",
+              "ejemplo": "**Atemporal**\nLa fórmula del agua (H2O) es la misma hoy que hace 100 años."
+            },
+            {
+              "titulo": "📰",
+              "descripcion": "Periodístico",
+              "tono": "principal",
+              "ejemplo": "**Temporal**\nUna noticia de hace 10 años ya no sirve (\"Periódico de ayer\")."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "otros-tipos-importantes-funcional-y-litera",
+      "titulo": "Otros Tipos Importantes (Funcional y Literario)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Además de informar, escribimos para hacer trámites o crear arte."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "📋",
+              "descripcion": "Funcionales",
+              "tono": "exito",
+              "ejemplo": "**Utilidad Práctica**\nSirven para un trámite o gestión.\nEj: Currículum, Carta Petición, Oficio, Receta."
+            },
+            {
+              "titulo": "🎭",
+              "descripcion": "Literarios",
+              "tono": "definicion",
+              "ejemplo": "**Estética**\nBuscan la belleza del lenguaje.\nEj: Novela, Poema, Cuento."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

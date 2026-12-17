@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "materia": "Química",
+    "bloque": "Materia y Átomos",
+    "tema": "Propiedades y Estructura Atómica"
+  },
+  "contenido": [
+    {
+      "titulo": "1.1.1 ¿Qué es la Materia?",
+      "texto": "Es todo aquello que tiene Masa e Inercia y ocupa un lugar en el espacio (Volumen).",
+      "formula": "<div class='example-card is-theory'><b style='color:#3498DB;'>Propiedades:</b><br>$\\bullet$ <b>Extensivas:</b> Dependen de la cantidad (Masa, Volumen, Peso).<br>$\\bullet$ <b>Intensivas:</b> NO dependen de la cantidad, sirven para identificar (Densidad, Punto de Ebullición).<br><small>Un litro de agua hierve a 100°C; una gota también.</small></div>"
+    },
+    {
+      "titulo": "1.2.1 Clasificación de la Materia",
+      "texto": "No todo es igual. Debemos distinguir pureza de mezcla.",
+      "formula": "<div class='example-card is-theory'>1. <b>Sustancias Puras:</b><br>$\\bullet$ <b style='color:#E74C3C;'>Elementos:</b> Un solo tipo de átomo ($Au, O_2$). No se pueden descomponer.<br>$\\bullet$ <b style='color:#3498DB;'>Compuestos:</b> Unión química de elementos ($H_2O, CO_2$). Se separan con reacciones.<br><br>2. <b>Mezclas (Unión física):</b><br>$\\bullet$ <b>Homogénea:</b> No ves los componentes (Aire, Agua con sal).<br>$\\bullet$ <b>Heterogénea:</b> Ves las fases (Agua y Aceite, Ensalada).</div>"
+    },
+    {
+      "titulo": "1.3.1 Estados de Agregación",
+      "texto": "¿Cómo están organizadas las moléculas?",
+      "formula": "<div class='example-card is-theory'>$\\bullet$ <b>Sólido:</b> Forma y volumen definidos. Partículas vibran juntas.<br>$\\bullet$ <b>Líquido:</b> Volumen definido, forma del recipiente. Partículas resbalan.<br>$\\bullet$ <b>Gas:</b> Sin forma ni volumen. Partículas libres y rápidas.<br>$\\bullet$ <b>Plasma:</b> Gas ionizado (fuego, estrellas).</div>"
+    },
+    {
+      "titulo": "1.3.2 Cambios de Estado",
+      "texto": "Los nombres técnicos cuando la materia se calienta o enfría.",
+      "formula": "<div class='example-card is-theory'>$\\bullet$ Sólido $\\to$ Líquido: <b style='color:#2ECC71;'>Fusión</b>.<br>$\\bullet$ Líquido $\\to$ Gas: <b style='color:#2ECC71;'>Evaporación</b>.<br>$\\bullet$ Gas $\\to$ Líquido: <b style='color:#3498DB;'>Condensación</b>.<br>$\\bullet$ Líquido $\\to$ Sólido: <b style='color:#3498DB;'>Solidificación</b>.<br>$\\bullet$ Sólido $\\leftrightarrow$ Gas (Directo): <b style='color:#F1C40F;'>Sublimación</b>.</div>"
+    },
+    {
+      "titulo": "2.1.1 Evolución del Átomo",
+      "texto": "El átomo no siempre fue como lo conocemos. Ha tenido 'versiones'.",
+      "formula": "<div class='example-card is-theory'>1. <b>Dalton:</b> Esfera sólida (bola de billar).<br>2. <b>Thomson:</b> Budín de pasas (esfera positiva con electrones incrustados).<br>3. <b>Rutherford:</b> Descubre el <b style='color:#E74C3C;'>Núcleo</b>. El átomo es mayormente vacío.<br>4. <b>Bohr:</b> Sistema Solar. Electrones en órbitas circulares.<br>5. <b>Schrödinger (Actual):</b> Nube de probabilidad (Orbitales).</div>"
+    },
+    {
+      "titulo": "2.2.1 Estructura Actual ($A$ y $Z$)",
+      "texto": "Las matemáticas del átomo.",
+      "formula": "<div class='example-card is-theory'><div style='text-align:center; margin-bottom:8px;'>$$ _{Z}^{A}X $$</div>$\\bullet$ <b style='color:#3498DB;'>$Z$ (Atómico):</b> Protones (Identidad).<br>$\\bullet$ <b style='color:#E74C3C;'>$A$ (Másico):</b> Protones + Neutrones (Peso).<br><br><b>Isótopos:</b> Mismo elemento ($Z$), diferente peso ($A$). Ej: Carbono-12 y Carbono-14.</div>"
+    }
+  ]
+}

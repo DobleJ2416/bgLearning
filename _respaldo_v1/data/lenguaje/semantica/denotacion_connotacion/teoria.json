@@ -1,0 +1,24 @@
+{
+  "meta": {
+    "materia": "Lenguaje",
+    "bloque": "Semántica",
+    "tema": "Denotación y Connotación"
+  },
+  "contenido": [
+    {
+      "titulo": "1. Denotación (La Realidad)",
+      "texto": "Es el significado <b>objetivo</b> y universal. Es lo que encuentras en el diccionario. No depende de sentimientos ni interpretaciones.",
+      "formula": "<div class='example-card is-theory'><div style='display:flex; gap:10px;'><div style='flex:1; border:1px solid #3498DB; border-radius:8px; padding:10px; text-align:center;'><div style='font-size:2em;'>📖</div><div style='color:#3498DB; font-weight:bold; margin-bottom:4px;'>D de Diccionario</div><div style='font-size:0.9em;'>Significado literal.<br><i>\"El sol es una estrella.\"</i></div></div></div></div>"
+    },
+    {
+      "titulo": "2. Connotación (La Interpretación)",
+      "texto": "Es el significado <b>subjetivo</b> o figurado. Depende de la cultura, el contexto o la intención del hablante.",
+      "formula": "<div class='example-card is-theory'><div style='display:flex; gap:10px;'><div style='flex:1; border:1px solid #E74C3C; border-radius:8px; padding:10px; text-align:center;'><div style='font-size:2em;'>🎨</div><div style='color:#E74C3C; font-weight:bold; margin-bottom:4px;'>C de Contexto</div><div style='font-size:0.9em;'>Significado emocional.<br><i>\"Eres un sol (eres buena persona).\"</i></div></div></div></div>"
+    },
+    {
+      "titulo": "3. Tabla Comparativa: Mismo Término, Distinto Sentido",
+      "texto": "Mira cómo una misma palabra cambia radicalmente según si la usas denotativa o connotativamente.",
+      "formula": "<div class='example-card is-theory'><table style='width:100%; border-collapse:collapse; font-size:0.9em;'><tr style='background:#2C3E50; color:white;'><th style='padding:8px; width:20%; border:1px solid #444;'>Palabra</th><th style='padding:8px; width:40%; border:1px solid #444; color:#3498DB;'>Denotación (Literal)</th><th style='padding:8px; width:40%; border:1px solid #444; color:#E74C3C;'>Connotación (Figurado)</th></tr><tr><td style='padding:10px; border:1px solid #ddd; font-weight:bold; text-align:center;'>Zorro 🦊</td><td style='padding:10px; border:1px solid #ddd;'>Mamífero carnívoro de la familia de los cánidos.</td><td style='padding:10px; border:1px solid #ddd;'>Persona astuta, taimada o tramposa.<br><i>\"¡Qué zorro eres!\"</i></td></tr><tr><td style='padding:10px; border:1px solid #ddd; font-weight:bold; text-align:center;'>Mano 🤚</td><td style='padding:10px; border:1px solid #ddd;'>Parte del cuerpo humano unida al antebrazo.</td><td style='padding:10px; border:1px solid #ddd;'>Ayuda o castigo.<br><i>\"Dame una mano\"</i> (Ayuda)<br><i>\"Mano dura\"</i> (Severidad)</td></tr><tr><td style='padding:10px; border:1px solid #ddd; font-weight:bold; text-align:center;'>Invierno ❄️</td><td style='padding:10px; border:1px solid #ddd;'>Estación fría del año.</td><td style='padding:10px; border:1px solid #ddd;'>Tristeza, soledad, vejez.<br><i>\"El invierno de su vida.\"</i></td></tr></table></div>"
+    }
+  ]
+}

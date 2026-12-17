@@ -1,0 +1,24 @@
+{
+  "meta": {
+    "materia": "Artes",
+    "bloque": "Artes Dinámicas",
+    "tema": "Teatro y Danza"
+  },
+  "contenido": [
+    {
+      "titulo": "1. El Teatro: La vida en un escenario",
+      "texto": "Nació en Grecia como rituales al dios del vino (Dionisio). Se basa en el conflicto.",
+      "formula": "<div class='example-card is-theory'><div style='display:grid; grid-template-columns: 1fr 1fr; gap:10px;'><div style='background:rgba(44, 62, 80, 0.1); border-top:4px solid #2C3E50; padding:8px;'><div style='color:#2C3E50; font-weight:bold;'>😭 Tragedia</div><div style='font-size:0.9em;'>Personajes nobles luchan contra el destino, pero siempre pierden. El final es funesto (muerte/destrucción).<br><b>Objetivo:</b> Catarsis (purificar al público mediante el miedo y la compasión).</div></div><div style='background:rgba(241, 196, 15, 0.1); border-top:4px solid #F1C40F; padding:8px;'><div style='color:#D35400; font-weight:bold;'>😂 Comedia</div><div style='font-size:0.9em;'>Personajes comunes en situaciones ridículas o de enredo. El final es feliz.<br><b>Objetivo:</b> Criticar los vicios de la sociedad mediante la risa.</div></div><div style='grid-column: span 2; background:rgba(142, 68, 173, 0.1); border-left:4px solid #8E44AD; padding:8px;'><div style='font-weight:bold; color:#8E44AD;'>🎭 Drama (Tragicomedia)</div><div style='font-size:0.9em;'>Mezcla lo serio y lo gracioso, como la vida misma. Busca el realismo.</div></div></div></div>"
+    },
+    {
+      "titulo": "2. La Danza: Poesía en movimiento",
+      "texto": "Es el arte de mover el cuerpo en el espacio y el tiempo, generalmente con música.",
+      "formula": "<div class='example-card is-theory'><div style='border-left:4px solid #E74C3C; padding-left:10px;'><div style='font-weight:bold; color:#C0392B;'>Elementos de la Danza</div><ul style='padding-left:20px; margin:0; font-size:0.9em;'><li><b>Cuerpo:</b> La herramienta principal.</li><li><b>Espacio:</b> ¿Dónde me muevo? (Niveles: alto, medio, bajo / Desplazamientos).</li><li><b>Tiempo:</b> El ritmo, la velocidad y la duración.</li><li><b>Energía:</b> La fuerza o suavidad del movimiento (un golpe vs. una caricia).</li></ul></div></div>"
+    },
+    {
+      "titulo": "3. Tipos de Danza",
+      "texto": "No es lo mismo bailar en puntas que zapatear.",
+      "formula": "<div class='example-card is-theory'><div style='display:flex; flex-direction:column; gap:8px;'><div style='background:rgba(52, 152, 219, 0.1); border-left:4px solid #3498DB; padding:8px;'><div style='font-weight:bold; color:#2980B9;'>🦢 Clásica (Ballet)</div><div style='font-size:0.9em;'>Técnica muy estricta, verticalidad, puntas, elegancia y control total.</div></div><div style='background:rgba(46, 204, 113, 0.1); border-left:4px solid #27AE60; padding:8px;'><div style='font-weight:bold; color:#27AE60;'>💃 Folklórica</div><div style='font-size:0.9em;'>Tradicional de una región. Expresa la cultura e identidad de un pueblo (Ej: Jarabe Tapatío).</div></div><div style='background:rgba(155, 89, 182, 0.1); border-left:4px solid #9B59B6; padding:8px;'><div style='font-weight:bold; color:#8E44AD;'>🩰 Contemporánea</div><div style='font-size:0.9em;'>Rompe las reglas del ballet. Usa el suelo, la caída, la improvisación y la libertad emocional.</div></div></div></div>"
+    }
+  ]
+}

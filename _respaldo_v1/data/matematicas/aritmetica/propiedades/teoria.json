@@ -1,0 +1,66 @@
+{
+  "meta": {
+    "materia": "Matemáticas",
+    "bloque": "Aritmética",
+    "tema": "Propiedades de los Reales",
+    "video_url": "https://youtu.be/..."
+  },
+  "contenido": [
+    {
+      "titulo": "1. Estructura de Campo",
+      "texto": "Los Reales forman un 'Campo'. Esto significa que cumplen 11 leyes fundamentales divididas en dos operaciones: Suma y Multiplicación.",
+      "niveles": ["prepa", "uni"],
+      "formula": "<div class='example-card is-theory' style='padding:20px; border:1px solid rgba(255,255,255,0.1); border-radius:12px; background:#1e1e1e; text-align:center;'><div style='font-size:0.9em; color:#aaa; margin-bottom:15px; text-transform:uppercase; letter-spacing:1px;'>Total de Axiomas</div><div style='font-family:monospace; font-size:2.5em; font-weight:bold; color:#00e676; margin-bottom:10px; text-shadow: 0 0 10px rgba(0,230,118,0.3);'>11</div><div style='font-size:1.1em; color:#fff;'>5 de Suma + 5 de Mult. + 1 Distributiva</div></div>",
+      "puntos_clave": [
+        "Estas leyes permiten que el álgebra funcione.",
+        "Si falla una, no es un Campo."
+      ]
+    },
+    {
+      "titulo": "2. Axiomas de Cerradura (Clausura)",
+      "texto": "Si operas reales, obtienes reales. No te sales del universo numérico.",
+      "niveles": ["prepa", "uni"],
+      "formula": "<div class='example-card is-theory' style='padding:0; border:1px solid #a55eea; border-radius:12px; background:rgba(165, 94, 234, 0.05); overflow:hidden;'><div style='padding:15px; border-bottom:1px solid rgba(165,94,234,0.2);'><div style='color:#a55eea; font-weight:bold; font-size:0.9em; text-transform:uppercase; margin-bottom:5px;'>1. Cerradura de Suma</div><div style='font-size:1.4em; font-weight:bold; color:#fff;'>$$ (a+b) \\in \\mathbb{R} $$</div></div><div style='padding:15px;'><div style='color:#a55eea; font-weight:bold; font-size:0.9em; text-transform:uppercase; margin-bottom:5px;'>2. Cerradura de Mult.</div><div style='font-size:1.4em; font-weight:bold; color:#fff;'>$$ (ab) \\in \\mathbb{R} $$</div></div></div>"
+    },
+    {
+      "titulo": "3. Axiomas de Conmutatividad",
+      "texto": "El orden de los factores no altera el resultado.",
+      "niveles": ["secundaria", "prepa", "uni"],
+      "formula": "<div class='example-card is-theory' style='padding:0; border:1px solid #33b5e5; border-radius:12px; background:rgba(51, 181, 229, 0.05); overflow:hidden;'><div style='padding:15px; border-bottom:1px solid rgba(51,181,229,0.2); display:flex; justify-content:space-between; align-items:center;'><div style='text-align:left;'><div style='color:#33b5e5; font-weight:bold; font-size:0.9em; text-transform:uppercase;'>3. Suma</div><div style='font-size:0.8em; opacity:0.7;'>Cambio de lugar</div></div><div style='font-size:1.5em; font-weight:bold; color:#fff;'>$$ a+b = b+a $$</div></div><div style='padding:15px; display:flex; justify-content:space-between; align-items:center;'><div style='text-align:left;'><div style='color:#33b5e5; font-weight:bold; font-size:0.9em; text-transform:uppercase;'>4. Multiplicación</div><div style='font-size:0.8em; opacity:0.7;'>Cambio de lugar</div></div><div style='font-size:1.5em; font-weight:bold; color:#fff;'>$$ ab = ba $$</div></div></div>"
+    },
+    {
+      "titulo": "4. Axiomas de Asociatividad",
+      "texto": "Los paréntesis son flexibles si la operación es la misma.",
+      "niveles": ["secundaria", "prepa", "uni"],
+      "formula": "<div class='example-card is-theory' style='padding:0; border:1px solid #ff9f43; border-radius:12px; background:rgba(255, 159, 67, 0.05); overflow:hidden;'><div style='padding:15px; border-bottom:1px solid rgba(255,159,67,0.2);'><div style='color:#ff9f43; font-weight:bold; font-size:0.9em; text-transform:uppercase; margin-bottom:5px;'>5. Asociativa Suma</div><div style='font-size:1.4em; font-weight:bold; color:#fff;'>$$ (a+b)+c = a+(b+c) $$</div></div><div style='padding:15px;'><div style='color:#ff9f43; font-weight:bold; font-size:0.9em; text-transform:uppercase; margin-bottom:5px;'>6. Asociativa Mult.</div><div style='font-size:1.4em; font-weight:bold; color:#fff;'>$$ (ab)c = a(bc) $$</div></div></div>"
+    },
+    {
+      "titulo": "5. Axioma de Distributividad",
+      "texto": "El puente entre la suma y la multiplicación. El factor de afuera se reparte.",
+      "niveles": ["secundaria", "prepa", "uni"],
+      "formula": "<div class='example-card is-theory' style='padding:20px; border:1px solid #ff4757; border-radius:12px; background:rgba(255, 71, 87, 0.1); text-align:center;'><div style='color:#ff4757; font-weight:bold; font-size:0.9em; text-transform:uppercase; margin-bottom:10px;'>7. Distributiva</div><div style='font-size:1.8em; font-weight:bold; margin-bottom:10px; color:#fff;'>$$ a(b + c) = ab + ac $$</div><div style='font-size:1em; opacity:0.8;'>Conecta las dos operaciones.</div></div>"
+    },
+    {
+      "titulo": "6. Axiomas de Identidad (Neutros)",
+      "texto": "Elementos que no alteran al número original.",
+      "niveles": ["secundaria", "prepa", "uni"],
+      "formula": "<div class='example-card is-theory' style='padding:0; border:1px solid #00e676; border-radius:12px; background:rgba(0, 230, 118, 0.05); overflow:hidden;'><div style='padding:15px; border-bottom:1px solid rgba(0,230,118,0.2); display:flex; justify-content:space-between; align-items:center;'><div style='text-align:left;'><div style='color:#00e676; font-weight:bold; font-size:0.9em; text-transform:uppercase;'>8. Neutro Aditivo</div><div style='font-size:0.8em; opacity:0.7;'>Es el Cero</div></div><div style='font-size:1.5em; font-weight:bold; color:#fff;'>$$ a+0 = a $$</div></div><div style='padding:15px; display:flex; justify-content:space-between; align-items:center;'><div style='text-align:left;'><div style='color:#00e676; font-weight:bold; font-size:0.9em; text-transform:uppercase;'>9. Neutro Mult.</div><div style='font-size:0.8em; opacity:0.7;'>Es el Uno</div></div><div style='font-size:1.5em; font-weight:bold; color:#fff;'>$$ a \\cdot 1 = a $$</div></div></div>"
+    },
+    {
+      "titulo": "7. Axiomas de Inversos",
+      "texto": "Elementos que anulan al número original, regresándolo al Neutro.",
+      "niveles": ["prepa", "uni"],
+      "formula": "<div class='example-card is-theory' style='padding:0; border:1px solid #D980FA; border-radius:12px; background:rgba(217, 128, 250, 0.05); overflow:hidden;'><div style='padding:15px; border-bottom:1px solid rgba(217,128,250,0.2); display:flex; justify-content:space-between; align-items:center;'><div style='text-align:left;'><div style='color:#D980FA; font-weight:bold; font-size:0.9em; text-transform:uppercase;'>10. Inverso Aditivo</div><div style='font-size:0.8em; opacity:0.7;'>Da Cero</div></div><div style='font-size:1.4em; font-weight:bold; color:#fff;'>$$ a + (-a) = 0 $$</div></div><div style='padding:15px; display:flex; justify-content:space-between; align-items:center;'><div style='text-align:left;'><div style='color:#D980FA; font-weight:bold; font-size:0.9em; text-transform:uppercase;'>11. Inverso Mult.</div><div style='font-size:0.8em; opacity:0.7;'>Da Uno (si a≠0)</div></div><div style='font-size:1.4em; font-weight:bold; color:#fff;'>$$ a \\cdot a^{-1} = 1 $$</div></div></div>"
+    },
+    {
+      "titulo": "8. Axioma de Tricotomía (Orden)",
+      "texto": "Este es el Axioma #12. Define el orden estricto de los reales.",
+      "niveles": ["prepa", "uni"],
+      "formula": "<div class='example-card is-theory' style='padding:20px; border:1px solid #12CBC4; border-radius:12px; background:rgba(18, 203, 196, 0.05); text-align:center;'><div style='font-size:0.9em; color:#12CBC4; margin-bottom:15px; text-transform:uppercase;'>Para dos reales $$\\textcolor{#F1C40F}{a}$$ y $$\\textcolor{#F1C40F}{b}$$, SOLO una opción es verdadera:</div><div style='display:flex; justify-content:center; gap:10px; flex-wrap:wrap;'><div style='background:rgba(18, 203, 196, 0.15); border:1px solid #12CBC4; padding:8px 20px; border-radius:50px; font-weight:bold; color:#fff;'>$$ \\textcolor{#F1C40F}{a} < \\textcolor{#F1C40F}{b} $$</div><div style='background:rgba(18, 203, 196, 0.15); border:1px solid #12CBC4; padding:8px 20px; border-radius:50px; font-weight:bold; color:#fff;'>$$ \\textcolor{#F1C40F}{a} = \\textcolor{#F1C40F}{b} $$</div><div style='background:rgba(18, 203, 196, 0.15); border:1px solid #12CBC4; padding:8px 20px; border-radius:50px; font-weight:bold; color:#fff;'>$$ \\textcolor{#F1C40F}{a} > \\textcolor{#F1C40F}{b} $$</div></div></div>",
+      "puntos_clave": [
+        "No hay ambigüedad: o es menor, o es igual, o es mayor.",
+        "Fundamental para Desigualdades."
+      ]
+    }
+  ]
+}

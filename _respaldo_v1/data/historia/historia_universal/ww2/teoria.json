@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "materia": "Historia Universal",
+    "bloque": "Segunda Guerra Mundial",
+    "tema": "El conflicto global y sus consecuencias (1939-1945)"
+  },
+  "contenido": [
+    {
+      "titulo": "1. Los Equipos: Eje vs. Aliados",
+      "texto": "El mundo se dividió en dos bandos irreconciliables.",
+      "formula": "<div class='example-card is-theory'><div style='display:grid; grid-template-columns: 1fr 1fr; gap:10px;'><div style='background:rgba(44, 62, 80, 0.1); border-top:4px solid #2C3E50; padding:8px;'><div style='color:#2C3E50; font-weight:bold;'>😈 El Eje (RO-BER-TO)</div><div style='font-size:0.9em;'>Dictaduras totalitarias.<br><b>Ro</b>ma (Italia - Mussolini)<br><b>Ber</b>lín (Alemania - Hitler)<br><b>To</b>kio (Japón - Hirohito)</div></div><div style='background:rgba(46, 204, 113, 0.1); border-top:4px solid #27AE60; padding:8px;'><div style='color:#27AE60; font-weight:bold;'>🤝 Los Aliados</div><div style='font-size:0.9em;'>Democracias (y la URSS).<br>1. Inglaterra (Churchill)<br>2. Francia (De Gaulle)<br>3. URSS (Stalin - entró en 1941)<br>4. EE.UU. (Roosevelt - entró en 1941)</div></div></div></div>"
+    },
+    {
+      "titulo": "2. El Inicio: La Guerra Relámpago (1939)",
+      "texto": "Alemania quería recuperar territorio y expandir su 'Espacio Vital'.",
+      "formula": "<div class='example-card is-theory'><div style='border-left:4px solid #C0392B; padding-left:10px;'><div style='font-weight:bold; color:#C0392B;'>1 de Septiembre de 1939</div><div style='font-size:0.9em;'>Hitler invade <b>Polonia</b>. Francia e Inglaterra le declaran la guerra.<br><b>Estrategia Alemana:</b> <i>Blitzkrieg</i> (Guerra Relámpago). Ataques rápidos con tanques y aviones para no dar tiempo de reacción. Conquistaron Francia en semanas.</div></div></div>"
+    },
+    {
+      "titulo": "3. 1941: El Año que cambió todo",
+      "texto": "La guerra se volvió mundial de verdad. Hitler y Japón despertaron a dos gigantes.",
+      "formula": "<div class='example-card is-theory'><div style='display:flex; flex-direction:column; gap:10px;'><div style='background:rgba(52, 152, 219, 0.1); border-left:4px solid #3498DB; padding:8px;'><div style='font-weight:bold; color:#2980B9;'>❄️ Operación Barbarroja</div><div style='font-size:0.9em;'>Hitler traiciona a Stalin e invade la <b>URSS</b>. El invierno ruso detiene a los alemanes en la Batalla de Stalingrado (el punto de quiebre).</div></div><div style='background:rgba(231, 76, 60, 0.1); border-left:4px solid #E74C3C; padding:8px;'><div style='font-weight:bold; color:#C0392B;'>🚢 Pearl Harbor (7 Dic 1941)</div><div style='font-size:0.9em;'>Japón bombardea la base naval de Hawái. <b>Estados Unidos</b> entra a la guerra con toda su potencia industrial.</div></div></div></div>"
+    },
+    {
+      "titulo": "4. El Contraataque y el Fin en Europa (1944-1945)",
+      "texto": "Alemania es aplastada por dos frentes: los soviéticos por el Este y los aliados por el Oeste.",
+      "formula": "<div class='example-card is-theory'><div style='border-left:4px solid #27AE60; padding-left:10px;'><div style='font-weight:bold; color:#27AE60;'>🌊 Día D (6 Junio 1944)</div><div style='font-size:0.9em; margin-bottom:5px;'>Desembarco de Normandía. Los aliados liberan Francia y avanzan hacia Alemania.</div><div style='background:rgba(0,0,0,0.05); padding:8px; border-radius:4px;'><div style='font-weight:bold; font-size:0.9em;'>La Caída de Berlín (Mayo 1945)</div><div style='font-size:0.85em;'>Los rusos llegan primero a Berlín. Hitler se suicida en su búnker. Alemania se rinde.</div></div></div></div>"
+    },
+    {
+      "titulo": "5. El Fin en el Pacífico: La Era Atómica",
+      "texto": "Japón seguía peleando. EE.UU. decidió usar un arma nueva y terrible para terminar rápido.",
+      "formula": "<div class='example-card is-theory'><div style='background:rgba(142, 68, 173, 0.1); border:1px solid #9B59B6; padding:10px; border-radius:6px;'><div style='font-weight:bold; color:#8E44AD; text-align:center;'>🍄 Hiroshima y Nagasaki (Agosto 1945)</div><div style='font-size:0.9em; margin-top:5px;'>El presidente Harry S. Truman ordena lanzar dos bombas atómicas. Japón se rinde. La guerra termina con más de 60 millones de muertos.</div></div></div>"
+    },
+    {
+      "titulo": "6. Consecuencias: Un Nuevo Orden",
+      "texto": "El mundo ya no es dominado por Europa, sino por dos superpotencias.",
+      "formula": "<div class='example-card is-theory'><ul style='padding-left:20px; margin:0; font-size:0.9em;'><li><b>ONU (1945):</b> Se crea la Organización de las Naciones Unidas para evitar otra guerra así.</li><li><b>Guerra Fría:</b> El mundo se divide entre EE.UU. (Capitalismo) y la URSS (Comunismo).</li><li><b>Israel:</b> Se crea el estado judío (1948) tras el Holocausto.</li></ul></div>"
+    }
+  ]
+}

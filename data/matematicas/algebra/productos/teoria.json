@@ -1,0 +1,222 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "mate-algebra-productos",
+    "materia": "Matemáticas",
+    "bloque": "Álgebra",
+    "tema": "Productos Notables",
+    "niveles": [
+      "secundaria",
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": {
+      "youtubeId": "G-ym95yl3Es",
+      "duracionMin": 10,
+      "titulo": "Productos Notables"
+    },
+    "tags": [
+      "binomio",
+      "cuadrado",
+      "conjugados",
+      "cubo"
+    ]
+  },
+  "secciones": [
+    {
+      "id": "que-son",
+      "titulo": "¿Qué son?",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Son multiplicaciones tan famosas que los matemáticos crearon fórmulas directas (atajos) para no hacerlas paso a paso."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "$(a+b)^2 \\neq a^2 + b^2$\n¡Error Clásico!"
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Paso a Paso",
+              "descripcion": "Lento y propenso a errores de signo.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Producto Notable",
+              "descripcion": "Rápido, directo y seguro.",
+              "tono": "principal"
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "Ahorras tiempo en exámenes.",
+        "Evitas errores de signo al multiplicar término a término.",
+        "Son la base para aprender a factorizar."
+      ]
+    },
+    {
+      "id": "binomio-al-cuadrado-el-rey",
+      "titulo": "Binomio al Cuadrado (El Rey 👑)",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La regla de oro: El cuadrado del primero, más el DOBLE del primero por el segundo, más el cuadrado del segundo."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "¡Nunca olvides el término rojo ($2ab$)!"
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "SUMA (+)",
+              "descripcion": "$(a+b)^2 =$",
+              "tono": "principal",
+              "ejemplo": "$a^2 + 2ab + b^2$"
+            },
+            {
+              "titulo": "RESTA (-)",
+              "descripcion": "$(a-b)^2 =$",
+              "tono": "principal",
+              "ejemplo": "$a^2 - 2ab + b^2$"
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "Ejemplo: $(x+3)^2 = x^2 + 6x + 9$ (porque $2(x)(3) = 6x$).",
+        "El signo del medio ($\\pm$) depende del binomio original."
+      ]
+    },
+    {
+      "id": "binomios-conjugados-gemelos",
+      "titulo": "Binomios Conjugados (Gemelos)",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Son idénticos pero uno suma y el otro resta. Al multiplicarse, el término de en medio se cancela. Es el más fácil."
+        },
+        {
+          "tipo": "formula",
+          "latex": "(a + b)(a - b)",
+          "tono": "principal"
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "=$a^2-b^2$\nEjemplo: $(x+5)(x-5) = \\mathbf{x^2 - 25}$"
+        }
+      ],
+      "puntosClave": [
+        "El resultado SIEMPRE es una resta (Diferencia de Cuadrados).",
+        "No hay término medio (ni $x$ ni $ab$)."
+      ]
+    },
+    {
+      "id": "termino-comun-stevin",
+      "titulo": "Término Común (Stevin)",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Cuando tienen una letra igual ($x$) y números distintos ($a, b$). Suma los números para el medio, multiplícalos para el final."
+        },
+        {
+          "tipo": "formula",
+          "latex": "(x + 3)(x + 2)",
+          "tono": "principal"
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "Suma\n$3 + 2 = \\mathbf{5}$\n(Término Medio)\n\nMultiplica\n$3 \\cdot 2 = \\mathbf{6}$\n(Término Final)\n\n$x^2 + 5x + 6$"
+        }
+      ],
+      "puntosClave": [
+        "OJO con los signos negativos: Suma algebraicamente ($-3+2 = -1$).",
+        "Es el proceso inverso de factorizar trinomios $x^2+bx+c$."
+      ]
+    },
+    {
+      "id": "binomio-al-cubo-el-grande",
+      "titulo": "Binomio al Cubo (El Grande)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Es elevar a la 3. Los coeficientes siempre son 1, 3, 3, 1. Si es resta, los signos se alternan."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Tipo",
+            "Fórmula Desglosada"
+          ],
+          "filas": [
+            [
+              "**Suma (+)**",
+              "$a^3 + \\mathbf{3}a^2b + \\mathbf{3}ab^2 + b^3$"
+            ],
+            [
+              "**Resta (-)**",
+              "$a^3 \\mathbf{- 3}a^2b \\mathbf{+ 3}ab^2 \\mathbf{-} b^3$"
+            ]
+          ],
+          "notaPie": "Nota cómo 'a' baja ($a^3, a^2, a^1$) y 'b' sube ($b^1, b^2, b^3$)."
+        }
+      ],
+      "puntosClave": [
+        "Recuerda multiplicar los coeficientes: $3(x^2)(2) = 6x^2$.",
+        "El signo negativo se alterna: +, -, +, -."
+      ]
+    }
+  ]
+}

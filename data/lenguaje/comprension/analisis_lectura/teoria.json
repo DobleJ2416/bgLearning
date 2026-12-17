@@ -1,0 +1,160 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "leng-comprension-analisis-lectura",
+    "materia": "Lenguaje y Comunicación",
+    "bloque": "Comprensión",
+    "tema": "Ideas Principales e Inferencia",
+    "niveles": [
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": []
+  },
+  "secciones": [
+    {
+      "id": "jerarquia-del-texto-el-jefe-y-los-empleado",
+      "titulo": "Jerarquía del Texto: El Jefe y los Empleados",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Un texto no es una lista plana de frases. Tiene una estructura jerárquica que debes respetar."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "👑 Idea Principal",
+              "descripcion": "Es la afirmación más general. Abarca todo el texto. Si la quitas, el texto pierde su sentido.\nEj: \"Los seres vivos necesitan agua para sobrevivir.\"",
+              "tono": "principal"
+            },
+            {
+              "titulo": "🧱 Ideas Secundarias",
+              "descripcion": "Son detalles, ejemplos o datos que apoyan al jefe. Pueden eliminarse y la idea central sigue siendo cierta.\nEj: \"Las plantas la absorben por las raíces.\" / \"Los camellos la almacenan.\"",
+              "tono": "principal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "como-poner-un-titulo",
+      "titulo": "¿Cómo poner un Título?",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "El título perfecto debe funcionar como una etiqueta que cubra todo el contenido, sin que sobre ni falte nada."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "❌ Muy Específico",
+              "descripcion": "Solo cubre una parte del texto.\nTexto: Ciclo del agua.\nTítulo malo: \"La Lluvia\".",
+              "tono": "alerta"
+            },
+            {
+              "titulo": "❌ Muy General",
+              "descripcion": "Es demasiado vago.\nTexto: Ciclo del agua.\nTítulo malo: \"La Naturaleza\".",
+              "tono": "definicion"
+            },
+            {
+              "titulo": "✅ El Título Correcto",
+              "descripcion": "Abarca el tema central completo.\nTítulo ideal: \"Las Fases del Ciclo Hidrológico\".",
+              "tono": "exito"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inferencia-leer-entre-lineas",
+      "titulo": "Inferencia: Leer entre líneas",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Inferir es llegar a una conclusión lógica a partir de pistas, aunque el texto no lo diga explícitamente."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Lo que dice el texto (Explícito)",
+            "Lo que infieres (Implícito)"
+          ],
+          "filas": [
+            [
+              "\"María llegó con el abrigo mojado y cerrando el paraguas.\"",
+              "Está lloviendo afuera."
+            ],
+            [
+              "\"El alumno miraba el reloj cada dos minutos y suspiraba.\"",
+              "Está aburrido o tiene prisa."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "resumen-vs-sintesis",
+      "titulo": "Resumen vs. Síntesis",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Aunque parecen lo mismo, técnicamente tienen una diferencia sutil que a veces preguntan."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "✂️ Resumen",
+              "descripcion": "Es reducir el texto respetando las **mismas palabras** y el orden del autor. Es 'cortar y pegar' lo importante.",
+              "tono": "alerta"
+            },
+            {
+              "titulo": "🧠 Síntesis",
+              "descripcion": "Es captar la idea global y explicarla con **tus propias palabras** y estructura. Es un proceso de análisis personal.",
+              "tono": "principal"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

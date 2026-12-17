@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "uuid": "alg-inecuaciones-001",
+    "bloque": "Álgebra",
+    "tema": "Desigualdades e Inecuaciones",
+    "video_info": {
+      "url": "https://youtu.be/C-I0VvO8X4s",
+      "id_youtube": "C-I0VvO8X4s",
+      "duracion": "10 min"
+    },
+    "tags": ["intervalos", "desigualdad", "rango"]
+  },
+  "contenido": [
+    {
+      "id": "ineq-01",
+      "orden": 1,
+      "tipo_visual": "html_custom",
+      "titulo": "1. ¿Qué es una Inecuación?",
+      "texto": "Es como una ecuación, pero en lugar de buscar un valor exacto (\\( = \\)), buscas un 'terreno' o rango. La clave está en los símbolos.",
+      "niveles": ["secundaria", "prepa"],
+      "contenido_html": "<div class='example-card is-theory' style='padding:15px;'><div class='modern-table-wrapper'><table class='modern-table'><thead><tr><th>Símbolo</th><th>Significado</th><th>Círculo</th><th>Intervalo</th></tr></thead><tbody><tr><td><strong style='font-size:1.2rem;'>&gt; &lt;</strong></td><td>Mayor / Menor</td><td><span style='font-size:1.5rem;'>○</span><br><small>Abierto (No toca)</small></td><td><span class='pill-tag pill-blue'>( ... )</span></td></tr><tr><td><strong style='font-size:1.2rem;'>≥ ≤</strong></td><td>...o Igual</td><td><span style='font-size:1.5rem;'>●</span><br><small>Cerrado (Sí toca)</small></td><td><span class='pill-tag pill-green'>[ ... ]</span></td></tr></tbody></table></div></div>",
+      "puntos_clave": [
+        "Círculo vacío (\\( \\bigcirc \\)): El número frontera NO es parte de la solución (es como una cerca electrificada).",
+        "Círculo lleno (\\( \\bullet \\)): El número frontera SÍ cuenta (puedes pararte en la línea)."
+      ]
+    },
+    {
+      "id": "ineq-02",
+      "orden": 2,
+      "tipo_visual": "html_custom",
+      "titulo": "2. La Regla de Oro (¡PELIGRO! ⚠️)",
+      "texto": "Se resuelven igual que las ecuaciones, PERO hay una trampa mortal: los números negativos.",
+      "niveles": ["secundaria", "prepa"],
+      "contenido_html": "<div class='example-card is-definition' style='padding:20px; border-left:5px solid var(--wrong);'><div style='text-align:center; margin-bottom:15px; font-weight:bold;'>Caso: $$ -2x > 10 $$</div><div style='display:flex; flex-direction:column; gap:10px;'><div style='display:flex; align-items:center; gap:10px;'><div style='background:var(--wrong); color:white; width:30px; height:30px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-weight:bold;'>!</div><div>Vas a pasar dividiendo un <strong style='color:var(--wrong);'>-2</strong>.</div></div><div style='text-align:center; padding:10px; background:rgba(231, 76, 60, 0.1); border-radius:10px;'><div style='font-size:0.9rem; margin-bottom:5px; color:var(--wrong); font-weight:bold; text-transform:uppercase;'>¡EL SIGNO SE VOLTEA!</div><div style='font-family:monospace; font-size:1.3rem;'>$$ x \\; \\mathbf{\\textcolor{#E74C3C}{<}} \\; \\frac{10}{-2} $$</div></div><div style='text-align:center; margin-top:5px;'><span class='pill-tag pill-blue'>Resultado: $$ x < -5 $$</span></div></div></div>",
+      "puntos_clave": [
+        "Si divides entre positivo, el signo se queda igual (\\( > \\) sigue siendo \\( > \\)).",
+        "Solo cambia si el número que mueves (el que pasa dividiendo) es **negativo**."
+      ]
+    },
+    {
+      "id": "ineq-03",
+      "orden": 3,
+      "tipo_visual": "html_custom",
+      "titulo": "3. Intervalos (El Idioma Final)",
+      "texto": "Es la forma elegante de escribir la solución. Es un lenguaje de paréntesis y corchetes.",
+      "niveles": ["prepa", "uni"],
+      "contenido_html": "<div class='example-card is-engineering' style='padding:20px;'><div class='custom-grid-row'><div class='box-result' style='border-color:var(--primary); background:rgba(74, 144, 226, 0.05);'><div style='font-weight:900; color:var(--primary); margin-bottom:5px;'>Abierto ( )</div><div style='font-size:0.8rem;'>Estricto (\\( > \\) o \\( < \\))</div><div style='margin-top:5px; font-family:monospace;'>$$ x > 3 \\to (3, \\infty) $$</div></div><div class='box-result' style='border-color:var(--success); background:rgba(46, 204, 113, 0.05);'><div style='font-weight:900; color:var(--success); margin-bottom:5px;'>Cerrado [ ]</div><div style='font-size:0.8rem;'>Inclusivo (\\( \\ge \\) o \\( \\le \\))</div><div style='margin-top:5px; font-family:monospace;'>$$ x \\ge 3 \\to [3, \\infty) $$</div></div></div><div style='margin-top:15px; text-align:center; font-size:0.9rem;'><strong>Nota:</strong> El infinito (\\( \\infty \\)) SIEMPRE lleva paréntesis, nunca corchete.</div></div>",
+      "puntos_clave": [
+        "Piensa en el corchete \\( [ \\) como una mano cerrada que agarra el número.",
+        "Piensa en el paréntesis \\( ( \\) como una mano abierta que no alcanza a tocarlo."
+      ]
+    }
+  ]
+}

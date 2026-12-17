@@ -1,0 +1,148 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "mate-funciones-basicos",
+    "materia": "Matemáticas",
+    "bloque": "Funciones",
+    "tema": "Conceptos Básicos (Visual Pro)",
+    "niveles": [
+      "secundaria",
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": [
+      "funcion",
+      "variable",
+      "prueba-vertical",
+      "evaluacion",
+      "maquina"
+    ]
+  },
+  "secciones": [
+    {
+      "id": "que-es-una-funcion",
+      "titulo": "¿Qué es una Función?",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Imagínalo como una **Máquina Perfecta**: Le metes materia prima (una entrada) y siempre te entrega un producto terminado predecible (una salida)."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "$\\mathbf{y} = \\mathbf{f}(\\mathbf{x})$\nSe lee: \"La Salida (y) es igual a la Función evaluada en la Entrada (x)\""
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "📥",
+              "descripcion": "Entrada (x)",
+              "tono": "principal",
+              "ejemplo": "Var. Independiente"
+            },
+            {
+              "titulo": "⚙️",
+              "descripcion": "La Máquina",
+              "tono": "principal",
+              "ejemplo": "La Función $f(x)$"
+            },
+            {
+              "titulo": "📤",
+              "descripcion": "Salida (y)",
+              "tono": "alerta",
+              "ejemplo": "Var. Dependiente"
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "La variable $\\mathbf{x}$ es **independiente** porque tú eres libre de elegir qué número meterle a la máquina.",
+        "La variable $\\mathbf{y}$ es **dependiente** porque su resultado depende 100% de lo que la máquina le haga a la $x$."
+      ]
+    },
+    {
+      "id": "prueba-de-la-recta-vertical",
+      "titulo": "Prueba de la Recta Vertical",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Es la regla de oro visual para saber si un dibujo es una función válida o no. Solo tienes que trazar líneas verticales imaginarias sobre la gráfica:"
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "✅",
+              "descripcion": "Sí es Función",
+              "tono": "exito",
+              "ejemplo": "La línea vertical toca la curva **solo 1 vez** en cualquier punto.\n\n(Una entrada da exactamente una salida)."
+            },
+            {
+              "titulo": "❌",
+              "descripcion": "No es Función",
+              "tono": "alerta",
+              "ejemplo": "La línea vertical toca **2 o más veces**.\n\n(Ej: Círculos, óvalos o curvas en forma de 'S' o 'C')."
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "Si una máquina te escupe dos resultados diferentes (ejemplo: metes un 3 y te sale un 5 y un -5 al mismo tiempo), entonces está rota. ¡No es una función!"
+      ]
+    },
+    {
+      "id": "evaluacion-de-funciones",
+      "titulo": "Evaluación de Funciones",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Evaluar es simplemente **Sustituir**. Consiste en meterle un número a la máquina. Donde sea que veas una letra $x$, la quitas y pones tu número en su lugar:"
+        },
+        {
+          "tipo": "formula",
+          "latex": "f(\\mathbf{x}) = \\mathbf{x}^2 + 1",
+          "tono": "principal",
+          "etiqueta": "La Máquina Original"
+        },
+        {
+          "tipo": "formula",
+          "latex": "\\mathbf{x = 3}",
+          "tono": "principal",
+          "etiqueta": "Ejemplo: Evaluar con Entrada"
+        }
+      ],
+      "puntosClave": [
+        "**¡El error #1 en exámenes!** Siempre que sustituyas una $x$, usa paréntesis, especialmente si el número es negativo (ej: $(-3)^2 = 9$, pero $-3^2 = -9$)."
+      ]
+    }
+  ]
+}

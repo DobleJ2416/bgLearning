@@ -1,0 +1,237 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "mate-geometria-tr-identidades",
+    "materia": "Matemáticas",
+    "bloque": "Geom. y Trigonometría",
+    "tema": "Identidades Trigonométricas (Visual)",
+    "niveles": [
+      "secundaria",
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": [
+      "identidades",
+      "pitagoricas",
+      "reciprocas",
+      "angulo-doble",
+      "paridad"
+    ]
+  },
+  "secciones": [
+    {
+      "id": "identidades-de-cociente",
+      "titulo": "Identidades de Cociente",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La tangente y la cotangente son en realidad disfraces de seno y coseno. Memoriza quién va arriba mirando los colores:"
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Tangente",
+              "descripcion": "Seno arriba",
+              "tono": "alerta",
+              "ejemplo": "$\\tan \\theta = \\frac{\\mathbf{\\sin \\theta}}{\\mathbf{\\cos \\theta}}$"
+            },
+            {
+              "titulo": "Cotangente",
+              "descripcion": "Coseno arriba",
+              "tono": "principal",
+              "ejemplo": "$\\cot \\theta = \\frac{\\mathbf{\\cos \\theta}}{\\mathbf{\\sin \\theta}}$"
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "Tangente tiene al Seno (Rojo) arriba.",
+        "Cotangente es la inversa exacta: Coseno (Azul) arriba."
+      ]
+    },
+    {
+      "id": "la-identidad-pitagorica",
+      "titulo": "La Identidad Pitagórica",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Es la ley suprema de la trigonometría. Nace de aplicar el Teorema de Pitágoras ($a^2 + b^2 = c^2$) en un círculo unitario (radio 1):"
+        },
+        {
+          "tipo": "formula",
+          "latex": "\\mathbf{\\sin}^2 \\theta + \\mathbf{\\cos}^2 \\theta = \\mathbf{1}",
+          "tono": "principal",
+          "etiqueta": "La Identidad Maestra"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Si en un ejercicio ves senos y cosenos al cuadrado sumándose, cámbialos inmediatamente por un **1**."
+        }
+      ],
+      "puntosClave": [
+        "No importa de qué tamaño sea el ángulo: si elevas su seno y coseno al cuadrado y los sumas, **SIEMPRE** dará 1."
+      ]
+    },
+    {
+      "id": "identidades-reciprocas",
+      "titulo": "Identidades Recíprocas",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Multiplicar una función por su 'pareja inversa' cancela todo y deja la unidad. Es como multiplicar $2 \\times (1/2) = 1$."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Multiplicación",
+            "Resultado",
+            "Despeje Útil"
+          ],
+          "filas": [
+            [
+              "$\\sin \\theta \\cdot \\csc \\theta$",
+              "**= 1**",
+              "$\\csc \\theta = \\frac{1}{\\sin \\theta}$"
+            ],
+            [
+              "$\\cos \\theta \\cdot \\sec \\theta$",
+              "**= 1**",
+              "$\\sec \\theta = \\frac{1}{\\cos \\theta}$"
+            ],
+            [
+              "$\\tan \\theta \\cdot \\cot \\theta$",
+              "**= 1**",
+              "$\\cot \\theta = \\frac{1}{\\tan \\theta}$"
+            ]
+          ]
+        }
+      ],
+      "puntosClave": [
+        "En los ejercicios de demostración, el truco #1 es convertir las Secantes y Cosecantes a su versión de fracción (despeje útil) para poder simplificar."
+      ]
+    },
+    {
+      "id": "angulo-doble-el-clon",
+      "titulo": "Ángulo Doble (El Clon)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Cuando tienes un ángulo multiplicado por dos (ej. $2\\theta$), estas fórmulas te permiten 'partirlo' a la mitad para trabajar con ángulos simples."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Seno Doble",
+              "descripcion": "$\\sin(2\\theta) = 2 \\sin(\\theta) \\cos(\\theta)$",
+              "tono": "alerta"
+            },
+            {
+              "titulo": "Coseno Doble",
+              "descripcion": "$\\cos(2\\theta) = \\cos^2(\\theta) - \\sin^2(\\theta)$",
+              "tono": "principal"
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "Cuidado: $\\sin(2\\theta)$ **NO** es lo mismo que $2\\sin(\\theta)$. Tienes que usar la fórmula.",
+        "El Coseno Doble se parece mucho a la identidad Pitagórica, ¡pero con un signo de **resta**!"
+      ]
+    },
+    {
+      "id": "angulos-negativos-paridad",
+      "titulo": "Ángulos Negativos (Paridad)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "¿Qué pasa si el ángulo tiene un signo menos adentro? El Coseno se lo 'come', pero el Seno y la Tangente lo 'escupen' hacia afuera."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Función",
+            "Comportamiento",
+            "Fórmula"
+          ],
+          "filas": [
+            [
+              "**Coseno**",
+              {
+                "texto": "Par (Se lo come)",
+                "etiquetaTono": "info"
+              },
+              "$\\cos(-\\theta) = \\mathbf{\\cos(\\theta)}$"
+            ],
+            [
+              "**Seno**",
+              {
+                "texto": "Impar (Lo escupe)",
+                "etiquetaTono": "alerta"
+              },
+              "$\\sin(-\\theta) = \\mathbf{-\\sin(\\theta)}$"
+            ],
+            [
+              "**Tangente**",
+              {
+                "texto": "Impar (Lo escupe)",
+                "etiquetaTono": "info"
+              },
+              "$\\tan(-\\theta) = \\mathbf{-\\tan(\\theta)}$"
+            ]
+          ]
+        }
+      ],
+      "puntosClave": [
+        "El Coseno es una función **PAR** (como $x^2$), los signos negativos desaparecen.",
+        "El Seno y la Tangente son **IMPARES**, el signo negativo sale volando al frente de la función."
+      ]
+    }
+  ]
+}

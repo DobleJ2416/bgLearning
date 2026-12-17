@@ -1,0 +1,153 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "mate-calculo-dife-reglas",
+    "materia": "Matemáticas",
+    "bloque": "Cálculo Diferencial",
+    "tema": "Reglas de Derivación (Visual Pro)",
+    "niveles": [
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": [
+      "derivada",
+      "potencia",
+      "producto",
+      "cociente",
+      "reglas"
+    ]
+  },
+  "secciones": [
+    {
+      "id": "regla-de-la-constante",
+      "titulo": "Regla de la Constante",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Imagina un número solo como un muro de concreto. No se mueve, no crece, no cambia. Su velocidad de cambio es, por lógica, CERO."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Si $f(x) = c$ (Número solo)",
+              "descripcion": "$\\frac{d}{dx}(\\mathbf{5})=\\mathbf{0}$",
+              "tono": "principal",
+              "ejemplo": "La derivada de 5, de 1000, o de $\\pi$, siempre será 0."
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "¡Cuidado! Esto solo aplica si el número está completamente solo. Si está multiplicando a una $x$, se queda pegado a ella."
+      ]
+    },
+    {
+      "id": "regla-de-la-potencia",
+      "titulo": "Regla de la Potencia",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Es la técnica estrella de los exámenes. El exponente 'baja' a multiplicar al frente y pierde un grado de poder."
+        },
+        {
+          "tipo": "formula",
+          "latex": "\\frac{d}{dx}(\\mathbf{x}^{\\mathbf{n}})=\\mathbf{n}\\cdot \\mathbf{x}^{\\mathbf{n-1}}",
+          "tono": "principal"
+        },
+        {
+          "tipo": "formula",
+          "latex": "x^3",
+          "tono": "principal",
+          "etiqueta": "Original",
+          "nota": "➡️ Derivada"
+        }
+      ],
+      "puntosClave": [
+        "Si la $x$ no tiene exponente visible (ej. $f(x) = x$), su exponente es 1. Al derivarlo, queda solo un 1.",
+        "Si hay un coeficiente inicial (ej. $4x^3$), el exponente que baja se multiplica con él: $3 \\times 4 = 12x^2$."
+      ]
+    },
+    {
+      "id": "regla-del-producto-multiplicacion",
+      "titulo": "Regla del Producto (Multiplicación)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "¡Alerta roja de examen! $(u \\cdot v)'$ **NO** es $u' \\cdot v'$. Deben tomar turnos: uno cambia (se deriva) mientras el otro espera."
+        },
+        {
+          "tipo": "formula",
+          "latex": "(\\mathbf{u}\\cdot \\mathbf{v})'=\\mathbf{u'}\\cdot \\mathbf{v}+\\mathbf{u}\\cdot \\mathbf{v'}",
+          "tono": "principal"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Primer Turno\nDerivo al primero (Azul) y lo multiplico por el segundo normal.\n\n+\nSegundo Turno\nDejo al primero normal y lo multiplico por el segundo derivado (Naranja)."
+        }
+      ],
+      "puntosClave": [
+        "El orden aquí no importa tanto porque es una suma, pero acostumbrarse a este ritmo salva vidas en la regla del cociente."
+      ]
+    },
+    {
+      "id": "regla-del-cociente-division",
+      "titulo": "Regla del Cociente (División)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Aquí el orden es de vida o muerte porque hay una **RESTA** en la fórmula. Aprende este cántico matemático para memorizarlo:"
+        },
+        {
+          "tipo": "formula",
+          "latex": "\\left(\\frac{\\mathbf{u}}{\\mathbf{v}}\\right)'=\\frac{\\mathbf{u'}\\mathbf{v}-\\mathbf{u}\\mathbf{v'}}{\\mathbf{v}^2}",
+          "tono": "principal"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "\"El de abajo por la derivada del de arriba...\n**MENOS**\nel de arriba por la derivada del de abajo...\n**todo sobre el de abajo al cuadrado\"**."
+        }
+      ],
+      "puntosClave": [
+        "El término que va al cuadrado en el denominador ($\\mathbf{v}^2$) casi nunca se desarrolla; se deja expresado así hasta el resultado final."
+      ]
+    }
+  ]
+}

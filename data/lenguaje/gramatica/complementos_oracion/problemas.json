@@ -1,0 +1,241 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "leng-gramatica-complementos-oracion",
+  "preguntas": [
+    {
+      "id": "leng-gramatica-complementos-oracion-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Objeto Directo (OD)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "En la oración: 'El carpintero reparó la mesa ayer', ¿qué parte funciona como Objeto Directo?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Ayer",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "El carpintero",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Reparó",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "La mesa",
+          "esFormula": false
+        }
+      ],
+      "correcta": "d",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Prueba de Fuego:**\n1. ¿Qué reparó? $\\to$ La mesa.\n2. Sustitución: \"El carpintero **LA** reparó\".\nComo admite 'LA', es sin duda **Objeto Directo**."
+      }
+    },
+    {
+      "id": "leng-gramatica-complementos-oracion-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Objeto Indirecto (OI)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Analiza la parte en negrita: 'El jefe entregó el premio **al empleado**'. ¿Qué función cumple?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Objeto Directo (OD)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Objeto Indirecto (OI)",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Sujeto",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Circunstancial",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**El Destinatario:**\n1. ¿A quién entregó? $\\to$ Al empleado.\n2. Sustitución: \"El jefe **LE** entregó el premio\".\nEl pronombre 'LE' confirma que es **Objeto Indirecto**."
+      }
+    },
+    {
+      "id": "leng-gramatica-complementos-oracion-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "La Trampa de la 'A' (OD vs OI)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Cuidado con esta: En la frase 'Ayer vi **a María** en el cine', la parte en negrita es:",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Objeto Indirecto (porque empieza con 'a')",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Objeto Directo",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Sujeto",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Circunstancial de Compañía",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**¡No caigas en la trampa!**\nAunque tenga 'a', María recibe la acción de ver directamente.\nPrueba: ¿LE vi? (Incorrecto/Leísmo) vs **LA vi** (Correcto).\nAl sustituirse por **LA**, confirmamos que es **Objeto Directo**."
+      }
+    },
+    {
+      "id": "leng-gramatica-complementos-oracion-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Circunstanciales (CC)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Identifica el tipo de complemento circunstancial en: 'Cortó el papel **con unas tijeras**'.",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "CC de Modo (¿Cómo?)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "CC de Instrumento (¿Con qué?)",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "CC de Lugar (¿Dónde?)",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Objeto Indirecto",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**El Contexto:**\nResponde a la pregunta ¿Con qué cortó?.\nEs un **CC de Instrumento**. (Nota: En muchos exámenes básicos se agrupa dentro de Modo, pero Instrumento es más preciso)."
+      }
+    },
+    {
+      "id": "leng-gramatica-complementos-oracion-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Sustitución Doble",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si sustituimos los dos objetos en: 'Pedro dio **el libroa Ana**', ¿cómo queda la oración?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Pedro le lo dio",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Pedro se lo dio",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Pedro lo la dio",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Pedro se la dio",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Matemática Pura:**\nEl libro (OD) $\\to$ **LO**.\nA Ana (OI) $\\to$ **LE**.\nDebería ser 'Pedro LE LO dio', pero el español prohíbe 'Le Lo'. El 'Le' se transforma automáticamente en **SE**.\nResultado: \"Pedro **SELO** dio\"."
+      }
+    }
+  ]
+}

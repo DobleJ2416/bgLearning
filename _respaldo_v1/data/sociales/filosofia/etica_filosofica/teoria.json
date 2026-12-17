@@ -1,0 +1,29 @@
+{
+  "meta": {
+    "materia": "Filosofía",
+    "bloque": "Ética",
+    "tema": "Teorías Éticas Principales"
+  },
+  "contenido": [
+    {
+      "titulo": "1. Aristóteles: Eudemonismo (Felicidad)",
+      "texto": "Para Aristóteles, todos hacemos cosas buscando un fin final: Ser Felices.",
+      "formula": "<div class='example-card is-theory'><div style='border-left:4px solid #F1C40F; padding-left:10px;'><div style='font-weight:bold; color:#D35400;'>🏆 La Virtud es el punto medio</div><div style='font-size:0.9em; margin-bottom:5px;'>La felicidad no es placer momentáneo, es una vida virtuosa.<br><b>La Regla de Oro:</b> El \"Justo Medio\". Ni exceso ni defecto.<br><i>Ejemplo:</i> Valentía (Punto medio) está entre la Cobardía (Defecto) y la Temeridad (Exceso).</div></div></div>"
+    },
+    {
+      "titulo": "2. Epicuro: Hedonismo (Placer)",
+      "texto": "El fin de la vida es el placer y evitar el dolor. Pero ojo, no es puro desenfreno.",
+      "formula": "<div class='example-card is-theory'><div style='border-left:4px solid #E74C3C; padding-left:10px;'><div style='font-weight:bold; color:#C0392B;'>🍷 Ataraxia (Tranquilidad)</div><div style='font-size:0.9em;'>Epicuro decía que los placeres intelectuales y la paz mental son superiores a los placeres del cuerpo. La meta es la ausencia de dolor y miedo.</div></div></div>"
+    },
+    {
+      "titulo": "3. Immanuel Kant: Formalismo (El Deber)",
+      "texto": "A Kant no le importan las consecuencias ni la felicidad, le importa la intención y el Deber.",
+      "formula": "<div class='example-card is-theory'><div style='background:rgba(52, 152, 219, 0.1); border:1px solid #3498DB; padding:10px; border-radius:6px;'><div style='font-weight:bold; color:#2980B9; text-align:center;'>El Imperativo Categórico</div><div style='font-size:0.9em; margin-top:5px;'><i>\"Actúa solo según una máxima tal que puedas querer al mismo tiempo que se convierta en ley universal\".</i><br><b>Traducción:</b> Si vas a mentir, imagina un mundo donde TODOS mientan siempre. Si ese mundo es un caos, entonces mentir está mal, sin excepciones.</div></div></div>"
+    },
+    {
+      "titulo": "4. Utilitarismo (Bentham y Stuart Mill)",
+      "texto": "Lo bueno es lo Útil. Una acción es buena si genera felicidad a más gente.",
+      "formula": "<div class='example-card is-theory'><div style='border-left:4px solid #27AE60; padding-left:10px;'><div style='font-weight:bold; color:#27AE60;'>📊 El Mayor Bien para el Mayor Número</div><div style='font-size:0.9em;'>Aquí el fin justifica los medios. Si para salvar a 5 personas tienes que sacrificar a 1, el utilitarista lo hará porque el resultado matemático es \"mejor\".</div></div></div>"
+    }
+  ]
+}

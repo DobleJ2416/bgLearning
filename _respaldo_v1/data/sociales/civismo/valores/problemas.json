@@ -1,0 +1,58 @@
+[
+  {
+    "id": "civ-val-01",
+    "nivel": "básico",
+    "tema": "Diferencia Ética y Moral",
+    "pregunta": "¿Cuál es la diferencia principal entre ética y moral?",
+    "opciones": [
+      "La ética es religiosa y la moral es laica.",
+      "La ética es la reflexión interna sobre los actos (teoría) y la moral son las costumbres sociales (práctica).",
+      "La moral es universal y la ética cambia en cada país.",
+      "No hay diferencia, son sinónimos exactos."
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #3498DB; padding-left:10px; background:rgba(52, 152, 219, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#2980B9; font-weight:bold; margin-bottom:5px;'>🧠 Pista: Interior vs. Exterior</div><div style='font-size:0.9em;'>La <b>Ética</b> viene de tu interior (tu razón juzgando), mientras que la <b>Moral</b> viene del exterior (lo que la sociedad te dice que hagas).</div></div></div>"
+  },
+  {
+    "id": "civ-val-02",
+    "nivel": "básico",
+    "tema": "Valores",
+    "pregunta": "¿Qué valor se define como la capacidad de aceptar y respetar las ideas, creencias o prácticas de los demás cuando son diferentes o contrarias a las propias?",
+    "opciones": [
+      "Justicia",
+      "Libertad",
+      "Tolerancia",
+      "Honestidad"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #F1C40F; padding-left:10px; background:rgba(241, 196, 15, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#D35400; font-weight:bold; margin-bottom:5px;'>🤝 Pista: Convivencia</div><div style='font-size:0.9em;'>La <b>Tolerancia</b> es fundamental para la paz. No significa estar de acuerdo con el otro, sino respetar su derecho a ser diferente sin agredirlo.</div></div></div>"
+  },
+  {
+    "id": "civ-val-03",
+    "nivel": "intermedio",
+    "tema": "Democracia",
+    "pregunta": "Cuando decimos que la democracia no es solo votar, sino buscar el bienestar común mediante el diálogo y la participación diaria, nos referimos a la democracia como:",
+    "opciones": [
+      "Sistema electoral",
+      "Forma de gobierno",
+      "Forma de vida",
+      "Dictadura perfecta"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #27AE60; padding-left:10px; background:rgba(46, 204, 113, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#27AE60; font-weight:bold; margin-bottom:5px;'>🏡 Pista: Lo cotidiano</div><div style='font-size:0.9em;'>La democracia como <b>Forma de Vida</b> implica que en tu casa, escuela o trabajo, resuelves los problemas hablando y tomando en cuenta a los demás, no imponiendo tu voluntad.</div></div></div>"
+  },
+  {
+    "id": "civ-val-04",
+    "nivel": "avanzado",
+    "tema": "Libertad",
+    "pregunta": "¿Cuál es la condición necesaria para que exista la libertad genuina en una persona?",
+    "opciones": [
+      "Hacer lo que quiera sin que nadie le diga nada.",
+      "La responsabilidad sobre las consecuencias de sus actos.",
+      "Tener mucho dinero para no depender de nadie.",
+      "Vivir en una isla desierta."
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-practice'><div style='border-left:4px solid #E74C3C; padding-left:10px; background:rgba(231, 76, 60, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#C0392B; font-weight:bold; margin-bottom:5px;'>⚖️ Pista: Las dos caras de la moneda</div><div style='font-size:0.9em;'>No existe libertad sin <b>Responsabilidad</b>. Si decides algo (causa), debes asumir lo que pase después (efecto). Si no asumes las consecuencias, no eres libre, eres irresponsable.</div></div></div>"
+  }
+]

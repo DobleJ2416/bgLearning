@@ -1,0 +1,220 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "soci-filosofia-etica-filosofica",
+    "materia": "Ciencias Sociales",
+    "bloque": "Filosofía y Humanidades",
+    "tema": "Teorías Éticas Principales",
+    "niveles": [
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": [
+      "etica-filosofica",
+      "eudemonismo",
+      "hedonismo",
+      "kant",
+      "utilitarismo"
+    ]
+  },
+  "secciones": [
+    {
+      "id": "aristoteles-eudemonismo-felicidad",
+      "titulo": "Aristóteles: Eudemonismo, Virtud y Justo Medio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "En su obra 'Ética a Nicómaco', **Aristóteles** plantea una ética teleológica (orientada a un fin): mientras bienes como el dinero, la salud o la fama se buscan como medios para otra cosa, el fin último deseado por sí mismo es la **felicidad (eudaimonía)**, entendida como la plena realización humana mediante la razón y la vida virtuosa."
+        },
+        {
+          "tipo": "pasos",
+          "titulo": "Claves de la virtud aristotélica",
+          "lista": [
+            {
+              "titulo": "El Justo Medio",
+              "detalle": "La virtud ética es un punto de equilibrio racional entre dos extremos viciosos: uno por defecto y otro por exceso. Por ejemplo, la **valentía** está entre la **cobardía** (defecto) y la **temeridad** (exceso).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "La virtud como hábito práctico",
+              "detalle": "No nacemos virtuosos por genética ni basta memorizar definiciones teóricas: el carácter se forja mediante la **repetición constante de actos buenos** hasta convertir la virtud en un hábito firme.",
+              "tono": "exito"
+            },
+            {
+              "titulo": "Prudencia (Phrónesis)",
+              "detalle": "Como el justo medio no es una fórmula matemática rígida sino relativo a cada persona y circunstancia, Aristóteles señala la **prudencia (sabiduría práctica)** como la virtud intelectual que permite deliberar racionalmente y elegir la medida adecuada en cada caso.",
+              "tono": "definicion"
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "El **eudemonismo** sostiene que el fin último de los actos humanos es la **felicidad (eudaimonía)**, alcanzada mediante la vida virtuosa.",
+        "La virtud ética se adquiere por **hábito y práctica constante**, situándose en el **justo medio** entre defecto y exceso (ej. valentía entre cobardía y temeridad).",
+        "La **prudencia (phrónesis)** es la virtud intelectual que permite discernir el justo medio en cada situación concreta."
+      ]
+    },
+    {
+      "id": "epicuro-hedonismo-placer",
+      "titulo": "Epicuro: Hedonismo Racional y Ataraxia",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "El **hedonismo** (del griego 'hedoné', placer) fundado por **Epicuro** sostiene que el bien supremo consiste en alcanzar el placer y evitar el dolor. Sin embargo, lejos del desenfreno o los caprichos inmediatos, Epicuro defendió un **hedonismo racional y moderado**."
+        },
+        {
+          "tipo": "comparacion",
+          "titulo": "Los dos pilares de la felicidad epicúrea",
+          "items": [
+            {
+              "titulo": "🌿 Aponía (Ausencia de dolor físico)",
+              "descripcion": "Satisfacer con sencillez las necesidades naturales básicas y evitar los excesos corporales que después provocan malestar, resaca o enfermedad.",
+              "tono": "exito"
+            },
+            {
+              "titulo": "🕊️ Ataraxia (Tranquilidad del alma)",
+              "descripcion": "Estado de imperturbabilidad y serenidad mental, libre de angustias, deseos innecesarios y temores irracionales (como el miedo a los dioses o a la muerte).",
+              "tono": "principal"
+            }
+          ]
+        },
+        {
+          "tipo": "destacado",
+          "variante": "advertencia",
+          "titulo": "El cálculo prudente del placer",
+          "texto": "Epicuro advertía que no todo placer debe elegirse: debemos renunciar a un goce pasajero cuando trae consigo consecuencias dolorosas mayores. Por ello recomendaba cultivar placeres duraderos y serenos como la **amistad**, la vida sencilla y la **reflexión intelectual**."
+        }
+      ],
+      "puntosClave": [
+        "El **hedonismo epicúreo** define el placer supremo como **aponía** (ausencia de dolor corporal) y **ataraxia** (tranquilidad del alma).",
+        "Epicuro rechaza los excesos porque generan sufrimiento posterior, aplicando un **cálculo prudente del placer**.",
+        "La **amistad**, la moderación y el conocimiento son superiores a los placeres desenfrenados."
+      ]
+    },
+    {
+      "id": "immanuel-kant-formalismo-el-deber",
+      "titulo": "Immanuel Kant: Formalismo, Deber y Dignidad Humana",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "**Immanuel Kant** desarrolló una ética **formal y deontológica** (del deber). A diferencia de Aristóteles o Epicuro, sostiene que el valor moral de una acción no depende de sus resultados, del placer ni de la conveniencia, sino únicamente de la **buena voluntad** y la intención de obrar **por puro respeto al deber**."
+        },
+        {
+          "tipo": "comparacion",
+          "titulo": "Dos formulaciones clave del Imperativo Categórico",
+          "items": [
+            {
+              "titulo": "📜 Ley Universal (Universalización)",
+              "descripcion": "'Actúa solo según una máxima tal que puedas querer al mismo tiempo que se convierta en ley universal'.\nSi hacer una **promesa falsa** se volviera ley para todos, nadie confiaría jamás y la práctica misma de prometer se volvería contradictoria; por eso mentir es inmoral sin excepciones.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "🤝 Fin en sí mismo (Dignidad humana)",
+              "descripcion": "'Obra de tal modo que trates a la humanidad, tanto en tu persona como en cualquier otra, siempre como un **fin en sí mismo** y nunca únicamente como un **medio**'.\nLas cosas tienen precio, pero las personas tienen **dignidad**: engañar o explotar a un trabajador lo reduce a un objeto instrumental y viola su autonomía racional.",
+              "tono": "alerta"
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "Para **Kant**, lo único bueno sin restricción es la **buena voluntad**: obrar **por deber** y no por interés o conveniencia.",
+        "El **Imperativo Categórico** exige actuar solo bajo máximas **universalizables** sin contradicción (como no hacer promesas falsas).",
+        "Su segunda formulación protege la **dignidad humana**: toda persona es un **fin en sí mismo** y nunca debe usarse solo como un medio."
+      ]
+    },
+    {
+      "id": "utilitarismo-bentham-y-stuart-mill",
+      "titulo": "Utilitarismo (Bentham y Mill) vs. Deontología",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "El **utilitarismo** es una ética **consecuencialista**: una acción es moralmente correcta en la medida en que produce la mayor felicidad o bienestar neto para la mayoría (**el mayor bien para el mayor número**). En un dilema donde debe elegirse entre salvar a una persona o a cinco, el utilitarista clásico elige salvar a las cinco para maximizar el bienestar colectivo."
+        },
+        {
+          "tipo": "comparacion",
+          "titulo": "Jeremy Bentham vs. John Stuart Mill",
+          "items": [
+            {
+              "titulo": "📊 Jeremy Bentham (Criterio cuantitativo)",
+              "descripcion": "Fundó el utilitarismo clásico proponiendo medir la utilidad de forma **cuantitativa** (intensidad, duración, alcance y número de personas beneficiadas).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "📚 John Stuart Mill (Criterio cualitativo)",
+              "descripcion": "Perfeccionó el utilitarismo introduciendo la **calidad de los placeres**: los placeres intelectuales, artísticos y morales valen más que los meramente corporales ('es mejor ser un Sócrates insatisfecho que un cerdo satisfecho').",
+              "tono": "exito"
+            }
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "titulo": "Contraste clave de examen: Deontología (Kant) vs. Utilitarismo",
+          "columnas": [
+            "Criterio",
+            "Ética Deontológica (Kant)",
+            "Utilitarismo (Bentham y Mill)"
+          ],
+          "filas": [
+            [
+              "**Fundamento moral**",
+              "El **deber** y la buena voluntad (principios universales)",
+              "Las **consecuencias** (maximizar el bienestar colectivo)"
+            ],
+            [
+              "**Dignidad e individuo**",
+              "Los derechos y la dignidad de cada persona son inviolables (nunca usar a alguien solo como medio)",
+              "Riesgo crítico: priorizar el resultado global puede llevar a sacrificar derechos individuales o de una minoría"
+            ],
+            [
+              "**Regla resumida**",
+              "'Cumple el deber aunque las consecuencias no te convengan'",
+              "'El mayor bien para el mayor número'"
+            ]
+          ]
+        }
+      ],
+      "puntosClave": [
+        "El **utilitarismo** (Jeremy Bentham y John Stuart Mill) es una ética **consecuencialista** guiada por el principio del **mayor bien para el mayor número**.",
+        "**Bentham** evaluó los placeres de forma **cuantitativa**, mientras que **John Stuart Mill** priorizó la **calidad** (placeres intelectuales y morales sobre los sensoriales).",
+        "A diferencia de la **deontología kantiana** (que protege de forma absoluta la dignidad individual), el utilitarismo evalúa los actos por sus resultados colectivos."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+[
+  {
+    "id": "bio-gen-01",
+    "nivel": "básico",
+    "tema": "ADN vs ARN",
+    "pregunta": "¿Cuál es la base nitrogenada que es EXCLUSIVA del ARN y sustituye a la Timina?",
+    "opciones": [
+      "Adenina (A)",
+      "Guanina (G)",
+      "Citosina (C)",
+      "Uracilo (U)"
+    ],
+    "correcta": 3,
+    "explicacion": "<div class='example-card is-theory'><b style='color:#E67E22;'>La Marca del ARN:</b><br>El ADN usa Timina (T) para emparejarse con la Adenina.<br>El ARN, al ser una copia simple, cambia la Timina por <b>Uracilo (U)</b>.<br><i>Regla: Si ves una 'U', es ARN.</i></div>"
+  },
+  {
+    "id": "bio-gen-02",
+    "nivel": "básico",
+    "tema": "Genotipo vs Fenotipo",
+    "pregunta": "Si decimos que una planta tiene 'flores moradas', ¿a qué nos estamos refiriendo?",
+    "opciones": [
+      "A su Genotipo",
+      "A su Cariotipo",
+      "A su Fenotipo",
+      "A su Código Genético"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-practice'><b style='color:#1ABC9C;'>Fenotipo = Foto:</b><br>Es lo que puedes ver o medir (color, altura, tipo de sangre).<br>El Genotipo ($Aa$, $AA$) es la información interna que causa ese color, pero no se ve a simple vista.</div>"
+  },
+  {
+    "id": "bio-gen-03",
+    "nivel": "intermedio",
+    "tema": "Leyes de Mendel (Segregación)",
+    "pregunta": "Si cruzas dos organismos heterocigotos ($Aa \\times Aa$), ¿qué probabilidad hay de obtener un descendiente con el rasgo recesivo ($aa$)?",
+    "opciones": [
+      "100% (Todos)",
+      "50% (La mitad)",
+      "25% (Uno de cada cuatro)",
+      "0% (Ninguno)"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-practice'><b style='color:#E74C3C;'>El Cuadro de Punnett:</b><br>Cruza: $Aa \\times Aa$<br>Hijos posibles: $AA$, $Aa$, $Aa$, $aa$.<br>Solo 1 de 4 es $aa$.<br>Resultado: <b>25% Recesivo</b>.</div>"
+  },
+  {
+    "id": "bio-gen-04",
+    "nivel": "intermedio",
+    "tema": "Terminología Genética",
+    "pregunta": "¿Cómo se le llama a un organismo que tiene dos alelos IGUALES para un rasgo (ejemplo: $AA$ o $aa$)?",
+    "opciones": [
+      "Heterocigoto",
+      "Homocigoto",
+      "Híbrido",
+      "Mutante"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><b style='color:#2980B9;'>Homo = Igual:</b><br>$\\bullet$ <b>Homocigoto:</b> Alelos idénticos ($AA$ puros dominantes o $aa$ puros recesivos).<br>$\\bullet$ <b>Heterocigoto:</b> Alelos diferentes ($Aa$, mezcla).</div>"
+  },
+  {
+    "id": "bio-gen-05",
+    "nivel": "avanzado",
+    "tema": "Dominancia",
+    "pregunta": "El alelo para ojos cafés ($B$) es dominante sobre el azul ($b$). Si una persona tiene el genotipo $Bb$, ¿de qué color serán sus ojos?",
+    "opciones": [
+      "Azules",
+      "Cafés",
+      "Una mezcla (Verdes)",
+      "Un ojo café y uno azul"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-practice'><b style='color:#F39C12;'>El Dominante Manda:</b><br>El heterocigoto ($Bb$) tiene ambas instrucciones, pero el alelo Dominante ($B$, Café) 'apaga' o esconde al Recesivo ($b$, Azul).<br>Por fuera, se ve Café.</div>"
+  }
+]

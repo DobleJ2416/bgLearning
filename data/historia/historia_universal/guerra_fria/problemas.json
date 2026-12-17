@@ -1,0 +1,198 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "hist-historia-uni-guerra-fria",
+  "preguntas": [
+    {
+      "id": "hist-historia-uni-guerra-fria-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Concepto",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Por qué se le llamó \"Guerra Fría\" al conflicto entre Estados Unidos y la Unión Soviética (1945-1991)?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Porque ocurrió en zonas polares.",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Porque nunca hubo un enfrentamiento militar directo entre las dos potencias.",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Porque usaron armas que congelaban al enemigo.",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Porque duró muy poco tiempo.",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "❄️ Pista: Tensión sin disparo\nSe le dice \"Fría\" porque nunca \"se calentó\" hasta llegar a una guerra total directa. Ambas potencias tenían miedo nuclear, así que pelearon mediante espionaje, propaganda y guerras en otros países."
+      }
+    },
+    {
+      "id": "hist-historia-uni-guerra-fria-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Alianzas Militares",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cómo se llamaba la alianza militar liderada por Estados Unidos y el bloque capitalista para defenderse del comunismo?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Pacto de Varsovia",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "La OTAN (Organización del Tratado del Atlántico Norte)",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "La ONU",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "El Eje",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "🛡️ Pista: Defensa Occidental\nLa **OTAN** (NATO) fue creada en 1949. Su contraparte soviética (el bloque comunista) creó el **Pacto de Varsovia** años después."
+      }
+    },
+    {
+      "id": "hist-historia-uni-guerra-fria-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Crisis de los Misiles",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué evento de 1962 puso al mundo al borde de una guerra nuclear cuando la URSS intentó instalar bases de misiles en una isla del Caribe?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "La invasión de Bahía de Cochinos",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "La Crisis de los Misiles en Cuba",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "La Revolución Cubana",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "El bloqueo de Berlín",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "☢️ Pista: 13 Días de terror\nFue el momento más tenso. Kennedy (EE.UU.) bloqueó la isla de Cuba para que los barcos soviéticos no entraran. Al final, la URSS retiró los misiles a cambio de que EE.UU. no invadiera Cuba."
+      }
+    },
+    {
+      "id": "hist-historia-uni-guerra-fria-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Fin de la Guerra Fría",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué reformas implementadas por Mijaíl Gorbachov intentaron modernizar la URSS pero terminaron acelerando su caída en 1991?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "El New Deal y el Plan Marshall",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "La Perestroika y el Glasnost",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "El Gran Salto Adelante",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "La Doctrina Truman",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "🇷🇺 Pista: Reestructuración\nLa **Perestroika** (reforma económica) y el **Glasnost** (transparencia política) abrieron la puerta a la libertad. Los países controlados por la URSS aprovecharon para independizarse, y el sistema colapsó."
+      }
+    }
+  ]
+}

@@ -1,0 +1,471 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "soci-geografia-politica",
+  "preguntas": [
+    {
+      "id": "soci-geografia-politica-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Desintegración de la URSS",
+      "seccionTeoriaId": "cambios-en-el-mapa-finales-del-s-xx",
+      "enunciado": {
+        "texto": "¿Qué países surgieron tras la desintegración de la Unión Soviética (URSS) en 1991, transformando el mapa político de Europa y Asia?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "España, Portugal y Francia", "esFormula": false },
+        { "id": "b", "texto": "Croacia, Serbia y Bosnia", "esFormula": false },
+        { "id": "c", "texto": "Rusia, Ucrania, Kazajistán y los Países Bálticos", "esFormula": false },
+        { "id": "d", "texto": "Corea del Norte y Corea del Sur", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "La URSS se dividió en 15 repúblicas independientes repartidas entre Europa del Este, el Cáucaso y Asia Central.",
+      "explicacion": {
+        "texto": "En diciembre de 1991 la **URSS** se disolvió en **15 repúblicas independientes**, entre ellas **Rusia**, **Ucrania**, Bielorrusia, los Países Bálticos (Estonia, Letonia y Lituania) y las repúblicas de Asia Central como **Kazajistán**."
+      }
+    },
+    {
+      "id": "soci-geografia-politica-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Frontera Norte de México",
+      "seccionTeoriaId": "fronteras-de-mexico",
+      "enunciado": {
+        "texto": "¿Cuál es el límite natural principal que separa a México de Estados Unidos a lo largo de gran parte de la frontera norte?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Río Usumacinta", "esFormula": false },
+        { "id": "b", "texto": "Río Bravo", "esFormula": false },
+        { "id": "c", "texto": "Río Suchiate", "esFormula": false },
+        { "id": "d", "texto": "Río Hondo", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "En Estados Unidos se le conoce como 'Rio Grande' y corre desde Ciudad Juárez hasta su desembocadura en el Golfo de México.",
+      "explicacion": {
+        "texto": "El **Río Bravo** (Rio Grande) constituye el principal límite fluvial de la frontera norte entre México y Estados Unidos, mientras que los ríos Suchiate, Usumacinta y Hondo forman parte de la frontera sur."
+      }
+    },
+    {
+      "id": "soci-geografia-politica-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Conflictos en Medio Oriente",
+      "seccionTeoriaId": "conflictos-actuales",
+      "enunciado": {
+        "texto": "¿Cuál ha sido uno de los factores geopolíticos decisivos en diversos conflictos armados en el Golfo Pérsico (como la Guerra del Golfo en Irak y Kuwait)?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "La explotación de bosques boreales de madera.", "esFormula": false },
+        { "id": "b", "texto": "La fabricación de microprocesadores de consumo.", "esFormula": false },
+        { "id": "c", "texto": "El control de las grandes reservas de petróleo e hidrocarburos.", "esFormula": false },
+        { "id": "d", "texto": "La pesca comercial en el océano Ártico.", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "Medio Oriente concentra algunas de las mayores reservas mundiales de energía fósil.",
+      "explicacion": {
+        "texto": "La región del Golfo Pérsico concentra enormes yacimientos de **petróleo y gas natural**; el control de estos recursos energéticos y de sus rutas de exportación ha motivado intervenciones y conflictos como la Guerra del Golfo."
+      }
+    },
+    {
+      "id": "soci-geografia-politica-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Soberanía del Estado",
+      "seccionTeoriaId": "el-estado-nacion-y-sus-elementos",
+      "enunciado": {
+        "texto": "¿Cuál de los siguientes atributos es indispensable para que exista un **Estado independiente**, refiriéndose a la autoridad suprema para tomar decisiones propias sin subordinación extranjera?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Un idioma único obligatorio", "esFormula": false },
+        { "id": "b", "texto": "Soberanía", "esFormula": false },
+        { "id": "c", "texto": "Recursos petroleros abundantes", "esFormula": false },
+        { "id": "d", "texto": "Clima templado en todo el país", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "Es la facultad suprema de autogobierno que distingue a un país independiente frente a una colonia.",
+      "explicacion": {
+        "texto": "La **soberanía** es el poder supremo e independiente del Estado para dictar sus leyes y gobernarse dentro de su territorio sin intervención extranjera; sin soberanía (como ocurre en una colonia) no existe un Estado independiente."
+      }
+    },
+    {
+      "id": "soci-geografia-politica-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Elementos del Estado",
+      "seccionTeoriaId": "el-estado-nacion-y-sus-elementos",
+      "enunciado": {
+        "texto": "Desde la geografía política, ¿cuáles son los **tres elementos básicos** indispensables para la existencia de un Estado?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Territorio, población y gobierno (con soberanía)", "esFormula": false },
+        { "id": "b", "texto": "Religión oficial, moneda extranjera y puertos marítimos", "esFormula": false },
+        { "id": "c", "texto": "Cordilleras, selvas tropicales y aeropuertos", "esFormula": false },
+        { "id": "d", "texto": "Partidos políticos, bancos privados y televisión pública", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Todo Estado requiere un espacio geográfico delimitado, habitantes y una autoridad organizada con leyes.",
+      "explicacion": {
+        "texto": "Los tres pilares constitutivos de un Estado son: **territorio** (espacio geográfico delimitado), **población** (comunidad humana que lo habita) y **gobierno** (instituciones que ejercen el poder público soberano)."
+      }
+    },
+    {
+      "id": "soci-geografia-politica-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "División de Checoslovaquia",
+      "seccionTeoriaId": "cambios-en-el-mapa-finales-del-s-xx",
+      "enunciado": {
+        "texto": "En 1993, mediante el llamado **'Divorcio de Terciopelo'**, Checoslovaquia se separó de manera pacífica en dos Estados independientes. ¿Cuáles son?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Austria y Hungría", "esFormula": false },
+        { "id": "b", "texto": "Serbia y Montenegro", "esFormula": false },
+        { "id": "c", "texto": "Polonia y Lituania", "esFormula": false },
+        { "id": "d", "texto": "República Checa y Eslovaquia", "esFormula": false }
+      ],
+      "correcta": "d",
+      "pista": "El propio nombre del antiguo país reúne las dos naciones que acordaron separarse sin guerra.",
+      "explicacion": {
+        "texto": "A diferencia del conflicto violento en Yugoslavia, la disolución de **Checoslovaquia** en 1993 fue acordada pacíficamente por vía política, dando origen a la **República Checa** y **Eslovaquia**."
+      }
+    },
+    {
+      "id": "soci-geografia-politica-007",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Conflicto Israel-Palestina",
+      "seccionTeoriaId": "conflictos-actuales",
+      "enunciado": {
+        "texto": "¿Qué prolongado conflicto geopolítico en Medio Oriente involucra disputas territoriales, soberanía, fronteras y el estatus histórico-religioso de la ciudad de **Jerusalén**?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "El conflicto entre Israel y Palestina", "esFormula": false },
+        { "id": "b", "texto": "La separación de Checoslovaquia", "esFormula": false },
+        { "id": "c", "texto": "El tratado comercial T-MEC", "esFormula": false },
+        { "id": "d", "texto": "La integración monetaria de la Unión Europea", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Se desarrolla en el Levante mediterráneo y gira en torno a territorios como Cisjordania, Gaza y Jerusalén.",
+      "explicacion": {
+        "texto": "El **conflicto israelí-palestino** es una disputa de larga data por el control del territorio, el reconocimiento de derechos nacionales, los asentamientos y el estatus político y religioso de **Jerusalén**."
+      }
+    },
+    {
+      "id": "soci-geografia-politica-008",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Frontera Sur de México",
+      "seccionTeoriaId": "fronteras-de-mexico",
+      "enunciado": {
+        "texto": "¿Qué ríos forman parte de los límites naturales de la **frontera sur** de México con Guatemala y Belice?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Río Bravo y Río Colorado", "esFormula": false },
+        { "id": "b", "texto": "Río Lerma y Río Pánuco", "esFormula": false },
+        { "id": "c", "texto": "Río Suchiate, Río Usumacinta y Río Hondo", "esFormula": false },
+        { "id": "d", "texto": "Río Balsas y Río Nazas", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "Los dos primeros delimitan tramos con Guatemala (Chiapas y Tabasco) y el tercero separa a Quintana Roo de Belice.",
+      "explicacion": {
+        "texto": "En la frontera sur, los ríos **Suchiate** y **Usumacinta** sirven como límites naturales con **Guatemala**, mientras que el **Río Hondo** marca gran parte de la frontera natural con **Belice**."
+      }
+    },
+    {
+      "id": "soci-geografia-politica-009",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Diferencia entre Estado y Nación",
+      "seccionTeoriaId": "el-estado-nacion-y-sus-elementos",
+      "enunciado": {
+        "texto": "En geografía política, ¿cuál es la diferencia esencial entre **Estado** y **Nación**?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "El Estado es una organización político-jurídica soberana con territorio y gobierno, mientras que la Nación es una comunidad humana unida por lazos históricos, culturales o lingüísticos.", "esFormula": false },
+        { "id": "b", "texto": "La Nación tiene siempre un ejército propio y el Estado carece de leyes.", "esFormula": false },
+        { "id": "c", "texto": "El Estado solo existe en Europa y la Nación únicamente en América.", "esFormula": false },
+        { "id": "d", "texto": "Son sinónimos absolutos, por lo que nunca pueden convivir varias naciones dentro de un mismo Estado.", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Uno es un concepto jurídico-político (instituciones y fronteras) y el otro es un concepto identitario y cultural (pueblo).",
+      "explicacion": {
+        "texto": "El **Estado** es la estructura político-jurídica soberana; la **Nación** es el grupo humano con identidad, historia y cultura compartidas. Por ello existen **Estados plurinacionales** (como España, Canadá o Bolivia) y **naciones sin Estado propio** (como el pueblo kurdo)."
+      }
+    },
+    {
+      "id": "soci-geografia-politica-010",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Alcance del Territorio Estatal",
+      "seccionTeoriaId": "el-estado-nacion-y-sus-elementos",
+      "enunciado": {
+        "texto": "Desde el punto de vista geográfico y del derecho internacional, ¿qué espacios comprende el **territorio** sobre el cual un Estado ejerce jurisdicción?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Exclusivamente la superficie de tierra firme donde se ubican las ciudades.", "esFormula": false },
+        { "id": "b", "texto": "Únicamente los ríos navegables y las embajadas en el extranjero.", "esFormula": false },
+        { "id": "c", "texto": "Solo el suelo agrícola, excluyendo el espacio aéreo y los minerales del subsuelo.", "esFormula": false },
+        { "id": "d", "texto": "El suelo continental e insular, el subsuelo, el espacio aéreo suprayacente y las aguas interiores y mar territorial.", "esFormula": false }
+      ],
+      "correcta": "d",
+      "pista": "El territorio de un país es tridimensional: abarca tierra firme, lo que está debajo, lo que está arriba y sus franjas marítimas.",
+      "explicacion": {
+        "texto": "El **territorio estatal** tiene carácter tridimensional: incluye la superficie continental e insular, el **subsuelo** (recursos minerales y energéticos), el **espacio aéreo** y las aguas nacionales y **mar territorial**."
+      }
+    },
+    {
+      "id": "soci-geografia-politica-011",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Yugoslavia y Balcanización",
+      "seccionTeoriaId": "cambios-en-el-mapa-finales-del-s-xx",
+      "enunciado": {
+        "texto": "En la década de 1990, la desintegración violenta de **Yugoslavia** dio origen a países como Eslovenia, Croacia, Bosnia y Herzegovina y Serbia. ¿Cómo se denomina en geopolítica al proceso de fragmentación de un Estado en varias unidades menores frecuentemente enfrentadas por tensiones étnicas o nacionalistas?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Integración aduanera", "esFormula": false },
+        { "id": "b", "texto": "Balcanización", "esFormula": false },
+        { "id": "c", "texto": "Conurbación", "esFormula": false },
+        { "id": "d", "texto": "Centralización", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "El término deriva directamente de la península europea donde se situaba Yugoslavia.",
+      "explicacion": {
+        "texto": "La **balcanización** —término originado en la península de los Balcanes— designa la fragmentación política de un territorio o Estado multinacional en entidades más pequeñas, a menudo en medio de conflictos étnicos, religiosos o territoriales."
+      }
+    },
+    {
+      "id": "soci-geografia-politica-012",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Tensiones Geopolíticas por el Agua",
+      "seccionTeoriaId": "conflictos-actuales",
+      "enunciado": {
+        "texto": "Además de los hidrocarburos, ¿qué otro recurso natural genera crecientes tensiones geopolíticas entre países vecinos que comparten cuencas fluviales en zonas áridas (como el Nilo, el Jordán o el Tigris y Éufrates)?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "El control y reparto del agua dulce (estrés hídrico en ríos transfronterizos).", "esFormula": false },
+        { "id": "b", "texto": "La explotación de hielo glaciar en el Ártico.", "esFormula": false },
+        { "id": "c", "texto": "La producción de madera tropical para exportación.", "esFormula": false },
+        { "id": "d", "texto": "La pesca de ballenas en aguas internacionales.", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Cuando un país río arriba construye grandes presas en una región seca, reduce el caudal disponible para los países río abajo.",
+      "explicacion": {
+        "texto": "El **agua dulce** es un recurso estratégico vital: en regiones con alto **estrés hídrico**, la construcción de presas o el desvío de **ríos transfronterizos** (como el Nilo o el Tigris-Éufrates) provoca fuertes disputas diplomáticas y geopolíticas."
+      }
+    },
+    {
+      "id": "soci-geografia-politica-013",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Nuevo Orden Mundial (Bipolar a Multipolar)",
+      "seccionTeoriaId": "cambios-en-el-mapa-finales-del-s-xx",
+      "enunciado": {
+        "texto": "La caída del Muro de Berlín (1989), la reunificación de Alemania (1990) y la disolución de la URSS (1991) pusieron fin al orden mundial **bipolar** de la Guerra Fría. ¿Cómo evolucionó el equilibrio geopolítico global a partir de entonces?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Se restauró el sistema colonial europeo del siglo XIX en África y Asia.", "esFormula": false },
+        { "id": "b", "texto": "Desaparecieron todos los Estados nacionales para formar un solo gobierno mundial.", "esFormula": false },
+        { "id": "c", "texto": "Se pasó a una breve hegemonía unipolar estadounidense seguida por un escenario multipolar con nuevos polos de poder como China y la Unión Europea.", "esFormula": false },
+        { "id": "d", "texto": "La URSS amplió su bloque socialista hacia América del Norte y Europa Occidental.", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "Primero quedó una sola superpotencia dominante en los años noventa y en el siglo XXI surgieron múltiples centros de influencia económica y política.",
+      "explicacion": {
+        "texto": "El fin de la Guerra Fría cerró la etapa **bipolar** (EE.UU. vs. URSS), abrió una fase de predominio **unipolar** estadounidense en los años noventa y dio paso en el siglo XXI a un orden **multipolar** con varios polos de poder (EE.UU., China, Unión Europea, Rusia y economías emergentes)."
+      }
+    },
+    {
+      "id": "soci-geografia-politica-014",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Estrechos y Rutas Estratégicas",
+      "seccionTeoriaId": "conflictos-actuales",
+      "enunciado": {
+        "texto": "En geopolítica internacional, ¿por qué pasos marítimos angostos como el **Estrecho de Ormuz**, el **Canal de Suez** o el **Estrecho de Malaca** son considerados puntos críticos de tensión global?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Porque carecen de profundidad para el paso de barcos mercantes y solo se usan para turismo.", "esFormula": false },
+        { "id": "b", "texto": "Porque funcionan como 'cuellos de botella' vitales por donde circula un enorme volumen del comercio mundial y del petróleo, de modo que su bloqueo altera precios y cadenas de suministro globales.", "esFormula": false },
+        { "id": "c", "texto": "Porque son zonas deshabitadas donde no existe ningún interés comercial ni militar.", "esFormula": false },
+        { "id": "d", "texto": "Porque son las únicas regiones del planeta donde se produce agua dulce potable.", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "Piensa en el impacto inmediato sobre los precios de combustibles y mercancías si se interrumpe el paso de buques por esas rutas clave.",
+      "explicacion": {
+        "texto": "Los **pasos estratégicos** ('chokepoints') concentran rutas marítimas insustituibles para el comercio y la energía (como el petróleo del Golfo Pérsico a través del **Estrecho de Ormuz**); cualquier conflicto o bloqueo en ellos repercute de inmediato en la economía mundial."
+      }
+    },
+    {
+      "id": "soci-geografia-politica-015",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Fronteras Artificiales y Mar Patrimonial de México",
+      "seccionTeoriaId": "fronteras-de-mexico",
+      "enunciado": {
+        "texto": "Además de sus fronteras terrestres naturales (ríos) y artificiales (monumentos y líneas geodésicas), México posee derechos marítimos reconocidos por el Derecho Internacional del Mar. ¿Qué distingue al **Mar Territorial** de la **Zona Económica Exclusiva (ZEE)**?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "En el Mar Territorial solo pescan países extranjeros y en la ZEE no se permite navegar.", "esFormula": false },
+        { "id": "b", "texto": "El Mar Territorial mide 200 millas náuticas y la ZEE apenas 12 millas náuticas.", "esFormula": false },
+        { "id": "c", "texto": "Ambos conceptos aplican únicamente a los ríos fronterizos como el Río Bravo y el Suchiate.", "esFormula": false },
+        { "id": "d", "texto": "El Mar Territorial abarca 12 millas náuticas con soberanía plena del Estado, mientras que la ZEE se extiende hasta las 200 millas náuticas con derechos exclusivos para explorar y aprovechar recursos marinos y energéticos.", "esFormula": false }
+      ],
+      "correcta": "d",
+      "pista": "Compara la franja más cercana a la costa (soberanía plena, 12 millas) con el amplio 'mar patrimonial' de explotación económica (200 millas).",
+      "explicacion": {
+        "texto": "Conforme al Artículo 27 constitucional y la Convención de la ONU sobre el Derecho del Mar (CONVEMAR), México ejerce soberanía plena en su **Mar Territorial (12 millas náuticas)** y derechos soberanos de exploración y aprovechamiento de recursos (pesca, petróleo) en su **Zona Económica Exclusiva (hasta 200 millas náuticas)**."
+      }
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+[
+  {
+    "id": "hist-rev-01",
+    "nivel": "básico",
+    "tema": "Inicio de la Revolución",
+    "pregunta": "¿Con qué documento Francisco I. Madero convocó al levantamiento armado para el 20 de noviembre de 1910 bajo el lema \"Sufragio Efectivo, No Reelección\"?",
+    "opciones": [
+      "Plan de Ayala",
+      "Plan de Guadalupe",
+      "Plan de San Luis",
+      "Plan de Tuxtepec"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #3498DB; padding-left:10px; background:rgba(52, 152, 219, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#2980B9; font-weight:bold; margin-bottom:5px;'>🗳️ Pista: El Llamado a las Armas</div><div style='font-size:0.9em;'>Madero redactó el <b>Plan de San Luis</b> desde el exilio (San Antonio, Texas). En él declaraba nulas las elecciones de Porfirio Díaz y convocaba al pueblo a levantarse a las 6 de la tarde.</div></div></div>"
+  },
+  {
+    "id": "hist-rev-02",
+    "nivel": "básico",
+    "tema": "Ideología Zapatista",
+    "pregunta": "¿Qué caudillo del sur proclamó el <b>Plan de Ayala</b> desconociendo a Madero por no cumplir con la restitución de tierras a los campesinos?",
+    "opciones": [
+      "Pancho Villa",
+      "Emiliano Zapata",
+      "Venustiano Carranza",
+      "Álvaro Obregón"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #27AE60; padding-left:10px; background:rgba(39, 174, 96, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#27AE60; font-weight:bold; margin-bottom:5px;'>🌾 Pista: Tierra y Libertad</div><div style='font-size:0.9em;'><b>Emiliano Zapata</b> se sintió traicionado porque Madero le pidió que \"esperara\" para la reforma agraria. Con el Plan de Ayala exigió la devolución inmediata de las tierras robadas por los hacendados.</div></div></div>"
+  },
+  {
+    "id": "hist-rev-03",
+    "nivel": "intermedio",
+    "tema": "La Traición de Huerta",
+    "pregunta": "¿A qué personaje histórico se le conoce como \"El Usurpador\" por traicionar y ordenar el asesinato de Francisco I. Madero durante la Decena Trágica?",
+    "opciones": [
+      "Porfirio Díaz",
+      "Félix Díaz",
+      "Victoriano Huerta",
+      "Bernardo Reyes"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #7F8C8D; padding-left:10px; background:rgba(127, 140, 141, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#7F8C8D; font-weight:bold; margin-bottom:5px;'>💀 Pista: El Traidor</div><div style='font-size:0.9em;'><b>Victoriano Huerta</b> era el jefe del ejército de Madero. Se alió con los rebeldes y el embajador de EE.UU. para dar un golpe de estado, apresar al presidente y usurpar el poder en 1913.</div></div></div>"
+  },
+  {
+    "id": "hist-rev-04",
+    "nivel": "intermedio",
+    "tema": "Constitución de 1917",
+    "pregunta": "¿Qué artículo de la Constitución de 1917 establece que la educación impartida por el Estado debe ser laica, gratuita y obligatoria?",
+    "opciones": [
+      "Artículo 27",
+      "Artículo 123",
+      "Artículo 3",
+      "Artículo 130"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #8E44AD; padding-left:10px; background:rgba(142, 68, 173, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#8E44AD; font-weight:bold; margin-bottom:5px;'>📚 Pista: Educación</div><div style='font-size:0.9em;'>El <b>Artículo 3º</b> es fundamental. <br>$\\bullet$ Art. 27: Tierras y Petróleo.<br>$\\bullet$ Art. 123: Trabajo y Salarios.<br>$\\bullet$ Art. 130: Iglesia y Estado.</div></div></div>"
+  },
+  {
+    "id": "hist-rev-05",
+    "nivel": "avanzado",
+    "tema": "Facciones Revolucionarias",
+    "pregunta": "¿Quién fue el líder del Ejército Constitucionalista que convocó al Congreso Constituyente y promulgó la Constitución de 1917?",
+    "opciones": [
+      "Álvaro Obregón",
+      "Venustiano Carranza",
+      "Plutarco Elías Calles",
+      "Adolfo de la Huerta"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-practice'><div style='border-left:4px solid #F1C40F; padding-left:10px; background:rgba(241, 196, 15, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#D35400; font-weight:bold; margin-bottom:5px;'>⚖️ Pista: El Barón de Cuatro Ciénegas</div><div style='font-size:0.9em;'><b>Venustiano Carranza</b>. Tras derrotar a Huerta y luego a Villa/Zapata, su objetivo principal fue regresar al orden legal mediante una nueva Constitución, convirtiéndose en el primer presidente de la nueva etapa.</div></div></div>"
+  }
+]

@@ -1,0 +1,165 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "ingl-vocabulary-cognates",
+    "materia": "Inglés",
+    "bloque": "Vocabulary & Reading",
+    "tema": "False Cognates (Falsos Amigos)",
+    "niveles": [
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": [
+      "false-cognates",
+      "false-friends",
+      "vocabulary"
+    ]
+  },
+  "secciones": [
+    {
+      "id": "que-son-los-falsos-cognados",
+      "titulo": "¿Qué son los Falsos Cognados?",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Un **falso cognado** (o 'false friend' / falso amigo) es una palabra en inglés que se parece mucho en escritura o sonido a una palabra en español, pero tiene un **significado completamente distinto**."
+        },
+        {
+          "tipo": "comparacion",
+          "titulo": "Las 4 trampas más evaluadas en exámenes",
+          "items": [
+            {
+              "titulo": "Actually ≠ Actualmente",
+              "descripcion": "**Actually** significa **en realidad / de hecho**. Para decir 'actualmente' se usa **currently**.",
+              "ejemplo": "I am **currently** working. · People think he is shy, but **actually** he loves speaking.",
+              "tono": "alerta"
+            },
+            {
+              "titulo": "Library ≠ Librería",
+              "descripcion": "**Library** significa **biblioteca** (préstamo). Donde compras libros se llama **bookstore**.",
+              "ejemplo": "I need to buy a book, so I'm going to the **bookstore**.",
+              "tono": "alerta"
+            },
+            {
+              "titulo": "Embarrassed ≠ Embarazada",
+              "descripcion": "**Embarrassed** significa **avergonzado/a**. Para decir 'embarazada' se usa **pregnant**.",
+              "ejemplo": "She felt **embarrassed** when she fell in front of everyone.",
+              "tono": "alerta"
+            },
+            {
+              "titulo": "Support ≠ Soportar (aguantar)",
+              "descripcion": "**Support** significa **apoyar / respaldar**. Para decir 'aguantar / soportar' se usa **can't stand** o **put up with**.",
+              "ejemplo": "My family always **supports** my decision to study engineering.",
+              "tono": "definicion"
+            }
+          ]
+        },
+        {
+          "tipo": "destacado",
+          "variante": "truco",
+          "titulo": "Cómo detectar un falso amigo en contexto",
+          "texto": "No traduzcas por parecido visual; revisa los verbos y el contexto que rodean la palabra:\n• Si dice **buy a book**, necesitas **bookstore** (no 'library').\n• Si corrige una idea previa ('People think..., **but actually**...'), significa **en realidad** (no 'actualmente')."
+        }
+      ],
+      "puntosClave": [
+        "Un falso cognado se parece a una palabra del español, pero su significado real en inglés es distinto.",
+        "Memoriza el cuarteto clásico: **actually** (en realidad) vs. **currently** (actualmente), **library** (biblioteca) vs. **bookstore** (librería), **embarrassed** (avergonzado) vs. **pregnant** (embarazada) y **support** (apoyar).",
+        "Confirma siempre el sentido lógico dentro de toda la oración antes de elegir."
+      ]
+    },
+    {
+      "id": "otros-falsos-amigos-comunes",
+      "titulo": "Otros Falsos Amigos Comunes",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Además de los cuatro clásicos, en exámenes de bachillerato y admisión universitaria aparecen con mucha frecuencia estos falsos cognados:"
+        },
+        {
+          "tipo": "tabla",
+          "titulo": "Guía rápida de falsos amigos y su equivalente real",
+          "columnas": [
+            "Falso amigo",
+            "Significado real en español",
+            "Palabra correcta para lo que parece"
+          ],
+          "filas": [
+            [
+              "**Exit**",
+              "**Salida** (letrero sobre puertas)",
+              "Éxito = **success**"
+            ],
+            [
+              "**Carpet**",
+              "**Alfombra** (va en el piso)",
+              "Carpeta = **folder**"
+            ],
+            [
+              "**Fabric**",
+              "**Tela / tejido**",
+              "Fábrica = **factory**"
+            ],
+            [
+              "**Rope**",
+              "**Cuerda / soga**",
+              "Ropa = **clothes**"
+            ],
+            [
+              "**Assist**",
+              "**Ayudar / auxiliar**",
+              "Asistir a un evento = **attend**"
+            ],
+            [
+              "**Realize**",
+              "**Darse cuenta** de algo",
+              "Realizar una tarea = **do / make / carry out**"
+            ],
+            [
+              "**Sensible**",
+              "**Sensato / prudente**",
+              "Sensible = **sensitive**"
+            ],
+            [
+              "**Pretend**",
+              "**Fingir**",
+              "Pretender / planear = **intend**"
+            ]
+          ],
+          "notaPie": "Ojo con los pares cruzados: **sensible** es sensato y **sensitive** es sensible; **pretend** es fingir e **intend** es tener la intención."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "titulo": "Ejemplos en contexto real",
+          "texto": "• 'More than 200 students will **attend** the conference.' (asistir)\n• 'I suddenly **realized** I left my keys in the car.' (me di cuenta)\n• 'The child **pretended** to be asleep, while we **intend** to finish early.' (fingió / planeamos)"
+        }
+      ],
+      "puntosClave": [
+        "Distingue objetos cotidianos: **exit** (salida) vs. **success**, **carpet** (alfombra) vs. **folder**, **fabric** (tela) vs. **factory**, y **rope** (cuerda) vs. **clothes**.",
+        "Distingue verbos clave: **attend** (asistir) vs. **assist** (ayudar), **realize** (darse cuenta) y **pretend** (fingir) vs. **intend** (tener intención).",
+        "Recuerda el cruce de adjetivos: **sensible** = sensato, **sensitive** = sensible."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+[
+  {
+    "id": "gra-comp-01",
+    "nivel": "básico",
+    "tema": "Simple vs Compuesta",
+    "pregunta": "¿Cuál de las siguientes es una Oración Compuesta?",
+    "opciones": [
+      "El perro ladra fuerte en el jardín.",
+      "Juan y María fueron al cine ayer.",
+      "Llegué a casa y me dormí inmediatamente.",
+      "Los estudiantes inteligentes aprueban."
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-theory'><b>Cuenta los verbos:</b><br>Una oración compuesta necesita tener <b>dos o más verbos conjugados</b>.<br>$\\bullet$ Opción C: Tiene 'Llegué' y 'Dormí'. <span style='color:#2ECC71;'>✔ Compuesta</span>.<br>$\\bullet$ Opción B: Solo tiene 'Fueron'. (Juan y María es un sujeto compuesto, no una oración compuesta).</div>"
+  },
+  {
+    "id": "gra-comp-02",
+    "nivel": "básico",
+    "tema": "Coordinada Adversativa",
+    "pregunta": "Identifica el tipo de relación en: 'Quería ir a la fiesta, <b>pero</b> no tenía dinero'.",
+    "opciones": [
+      "Subordinada Sustantiva",
+      "Coordinada Copulativa (Suma)",
+      "Coordinada Adversativa (Oposición)",
+      "Coordinada Disyuntiva (Opción)"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-practice'><b>El choque de ideas:</b><br>El nexo <b style='background:#34495E; color:white; padding:1px 6px; border-radius:4px;'>pero</b> indica una contradicción u oposición entre dos ideas independientes.<br>Es la marca clásica de las <b>Adversativas</b>.</div>"
+  },
+  {
+    "id": "gra-comp-03",
+    "nivel": "intermedio",
+    "tema": "Subordinada Sustantiva",
+    "pregunta": "En la oración 'Me dijo <b>que llegaría tarde</b>', la parte en negrita es una subordinada sustantiva porque:",
+    "opciones": [
+      "Se puede sustituir por 'ESO' (Me dijo ESO).",
+      "Indica tiempo (¿Cuándo me dijo?).",
+      "Califica al sujeto (¿Cómo es él?).",
+      "Es independiente de la primera parte."
+    ],
+    "correcta": 0,
+    "explicacion": "<div class='example-card is-theory'><b>El Truco de 'ESO':</b><br>Si puedes cambiar toda la frase subordinada por la palabra <b>ESO</b> y sigue teniendo sentido, es Sustantiva.<br>\"Me dijo <i>que llegaría tarde</i>\" $\\to$ \"Me dijo <b style='color:#F39C12;'>ESO</b>\". ¡Funciona!</div>"
+  },
+  {
+    "id": "gra-comp-04",
+    "nivel": "intermedio",
+    "tema": "Subordinada Adjetiva",
+    "pregunta": "¿Qué función cumple la parte resaltada en: 'El coche <b>que compramos ayer</b> es muy rápido'?",
+    "opciones": [
+      "Funciona como un Verbo extra.",
+      "Funciona como un Adjetivo (Califica a 'Coche').",
+      "Funciona como un Sustantivo (Es una cosa).",
+      "Es una oración coordinada."
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-practice'><b>El Adjetivo Largo:</b><br>La frase 'que compramos ayer' nos dice <b>cuál</b> coche es. Podríamos cambiarla por un adjetivo simple como 'El coche <b style='color:#2ECC71;'>nuevo</b>' o 'El coche <b style='color:#2ECC71;'>rojo</b>'.<br>Por lo tanto, es una Subordinada Adjetiva.</div>"
+  },
+  {
+    "id": "gra-comp-05",
+    "nivel": "avanzado",
+    "tema": "Distinción General",
+    "pregunta": "¿Cuál es la diferencia principal entre una oración Coordinada y una Subordinada?",
+    "opciones": [
+      "Las coordinadas son más largas.",
+      "Las subordinadas no tienen verbo.",
+      "En las coordinadas hay jerarquía (Jefe-Empleado).",
+      "En las coordinadas hay igualdad, en las subordinadas hay dependencia."
+    ],
+    "correcta": 3,
+    "explicacion": "<div class='example-card is-theory'><b>Democracia vs Dictadura:</b><br>$\\bullet$ <b>Coordinadas:</b> Son independientes y del mismo nivel (50/50).<br>$\\bullet$ <b>Subordinadas:</b> Una depende de la otra para tener sentido completo (Jerarquía).</div>"
+  }
+]

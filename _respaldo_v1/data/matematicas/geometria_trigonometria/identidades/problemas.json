@@ -1,0 +1,184 @@
+[
+  {
+    "id": "geo-139-01",
+    "nivel": "básico",
+    "tema": "Identidad de Cociente (Tangente)",
+    "pregunta": "¿A qué es igual la tangente de un ángulo ($\\tan x$) en términos de seno y coseno?",
+    "opciones": [
+      "$\\frac{\\text{sen}(x)}{\\text{cos}(x)}$",
+      "$\\frac{\\text{cos}(x)}{\\text{sen}(x)}$",
+      "$\\frac{1}{\\text{sen}(x)}$",
+      "$\\text{sen}(x) \\cdot \\text{cos}(x)$"
+    ],
+    "correcta": 0,
+    "explicacion": "Identidad fundamental: Tangente tiene al Seno arriba. $$ \\tan(x) = \\frac{\\mathbf{\\textcolor{#E74C3C}{\\text{sen}(x)}}}{\\mathbf{\\textcolor{#4A90E2}{\\text{cos}(x)}}} $$"
+  },
+  {
+    "id": "geo-139-02",
+    "nivel": "básico",
+    "tema": "Identidad Pitagórica",
+    "pregunta": "¿Cuál es la Identidad Pitagórica fundamental?",
+    "opciones": [
+      "$\\text{sen}^2(x) + \\text{cos}^2(x) = 1$",
+      "$\\text{sen}(x) + \\text{cos}(x) = 1$",
+      "$\\tan^2(x) + 1 = \\text{sen}^2(x)$",
+      "$\\text{sen}^2(x) - \\text{cos}^2(x) = 1$"
+    ],
+    "correcta": 0,
+    "explicacion": "Viene de Pitágoras ($a^2+b^2=c^2$) en un círculo de radio 1. La suma de los cuadrados SIEMPRE es 1."
+  },
+  {
+    "id": "geo-139-03",
+    "nivel": "intermedio",
+    "tema": "Despeje Pitagórico",
+    "pregunta": "Según la identidad pitagórica, ¿a qué es igual $1 - \\text{cos}^2(x)$?",
+    "opciones": [
+      "$\\text{sen}^2(x)$",
+      "$\\text{cos}^2(x)$",
+      "$-\\text{sen}^2(x)$",
+      "$\\tan^2(x)$"
+    ],
+    "correcta": 0,
+    "explicacion": "Si despejamos $\\text{sen}^2$ de la original ($S^2 + C^2 = 1$), pasamos el coseno restando: $$ \\mathbf{\\textcolor{#E74C3C}{\\text{sen}^2(x)}} = 1 - \\mathbf{\\textcolor{#4A90E2}{\\text{cos}^2(x)}} $$"
+  },
+  {
+    "id": "geo-139-04",
+    "nivel": "intermedio",
+    "tema": "Simplificación Básica",
+    "pregunta": "Simplifica la expresión: $\\tan(x) \\cdot \\text{cos}(x)$",
+    "opciones": [
+      "$\\text{sen}(x)$",
+      "$\\text{cos}(x)$",
+      "$1$",
+      "$\\sec(x)$"
+    ],
+    "correcta": 0,
+    "explicacion": "Sustituimos $\\tan$ por $\\frac{\\text{sen}}{\\text{cos}}$. $$ \\frac{\\mathbf{\\textcolor{#E74C3C}{\\text{sen}}}}{\\mathbf{\\textcolor{#4A90E2}{\\text{cos}}}} \\cdot \\mathbf{\\textcolor{#4A90E2}{\\text{cos}}} = \\mathbf{\\textcolor{#E74C3C}{\\text{sen}(x)}} $$ (Los cosenos se cancelan)."
+  },
+  {
+    "id": "geo-139-05",
+    "nivel": "básico",
+    "tema": "Identidad Recíproca",
+    "pregunta": "¿A qué es igual $\\frac{1}{\\sec(x)}$?",
+    "opciones": [
+      "$\\text{cos}(x)$",
+      "$\\text{sen}(x)$",
+      "$\\csc(x)$",
+      "$\\tan(x)$"
+    ],
+    "correcta": 0,
+    "explicacion": "La secante y el coseno son recíprocos (parejas inversas). $$ \\text{cos}(x) = \\frac{1}{\\sec(x)} $$"
+  },
+  {
+    "id": "geo-139-06",
+    "nivel": "avanzado",
+    "tema": "Simplificación Fraccionaria",
+    "pregunta": "Simplifica: $\\frac{\\text{sen}(x)}{\\tan(x)}$",
+    "opciones": [
+      "$\\text{cos}(x)$",
+      "$\\text{sen}^2(x)$",
+      "$\\cot(x)$",
+      "$\\sec(x)$"
+    ],
+    "correcta": 0,
+    "explicacion": "Sustituimos $\\tan$ y aplicamos 'Ley del Sándwich': $$ \\frac{\\text{sen}}{\\frac{\\text{sen}}{\\text{cos}}} = \\frac{\\text{sen} \\cdot \\text{cos}}{\\text{sen}} = \\mathbf{\\textcolor{#4A90E2}{\\text{cos}(x)}} $$"
+  },
+  {
+    "id": "geo-139-07",
+    "nivel": "avanzado",
+    "tema": "Identidad Pitagórica Secundaria",
+    "pregunta": "¿Cuál es la identidad correcta que involucra a la tangente cuadrada?",
+    "opciones": [
+      "$1 + \\tan^2(x) = \\sec^2(x)$",
+      "$1 - \\tan^2(x) = \\sec^2(x)$",
+      "$\\tan^2(x) - 1 = \\csc^2(x)$",
+      "$\\tan^2(x) + \\text{sen}^2(x) = 1$"
+    ],
+    "correcta": 0,
+    "explicacion": "Esta identidad nace al dividir toda la pitagórica original entre $\\text{cos}^2$. Es muy usada en cálculo integral."
+  },
+  {
+    "id": "geo-139-08",
+    "nivel": "intermedio",
+    "tema": "Identidad Cotangente",
+    "pregunta": "La cotangente ($\\cot x$) es recíproca de la tangente, por lo tanto equivale a:",
+    "opciones": [
+      "$\\frac{\\text{cos}(x)}{\\text{sen}(x)}$",
+      "$\\frac{\\text{sen}(x)}{\\text{cos}(x)}$",
+      "$\\frac{1}{\\text{cos}(x)}$",
+      "$\\text{sen}(x) \\cdot \\tan(x)$"
+    ],
+    "correcta": 0,
+    "explicacion": "Si tangente es $\\frac{\\text{sen}}{\\text{cos}}$, la cotangente es al revés: $$ \\cot(x) = \\frac{\\mathbf{\\textcolor{#4A90E2}{\\text{cos}(x)}}}{\\mathbf{\\textcolor{#E74C3C}{\\text{sen}(x)}}} $$"
+  },
+  {
+    "id": "geo-139-09",
+    "nivel": "intermedio",
+    "tema": "Simplificación Producto Inverso",
+    "pregunta": "¿Quanto es $\\text{sen}(x) \\cdot \\csc(x)$?",
+    "opciones": [
+      "1",
+      "0",
+      "$\\tan(x)$",
+      "$\\text{sen}^2(x)$"
+    ],
+    "correcta": 0,
+    "explicacion": "Son funciones inversas. Al multiplicarlas se cancelan: $$ \\text{sen}(x) \\cdot \\frac{1}{\\text{sen}(x)} = \\mathbf{\\textcolor{#2ECC71}{1}} $$"
+  },
+  {
+    "id": "geo-139-10",
+    "nivel": "básico",
+    "tema": "Error Común",
+    "pregunta": "¿Es cierto que $\\text{sen}(x) + \\text{cos}(x) = 1$ para cualquier ángulo?",
+    "opciones": [
+      "No, solo es cierto si están al cuadrado",
+      "Sí, es la ley fundamental",
+      "Sí, pero solo para ángulos negativos",
+      "Depende del triángulo"
+    ],
+    "correcta": 0,
+    "explicacion": "¡Trampa! La igualdad solo cumple si están elevados al **CUADRADO**: $\\text{sen}^2 + \\text{cos}^2 = 1$."
+  },
+  {
+    "id": "geo-139-11",
+    "nivel": "avanzado",
+    "tema": "Ángulo Doble (Seno)",
+    "pregunta": "¿A qué es igual el seno del ángulo doble: $\\text{sen}(2x)$?",
+    "opciones": [
+      "$2 \\cdot \\text{sen}(x) \\cdot \\text{cos}(x)$",
+      "$\\text{sen}^2(x) - \\text{cos}^2(x)$",
+      "$2 \\cdot \\text{sen}(x)$",
+      "$\\text{sen}(x) + \\text{cos}(x)$"
+    ],
+    "correcta": 0,
+    "explicacion": "Es una identidad famosa. El 2 sale del argumento y multiplica a la pareja: $$ \\text{sen}(2x) = 2 \\cdot \\text{sen}(x) \\cdot \\text{cos}(x) $$"
+  },
+  {
+    "id": "geo-139-12",
+    "nivel": "avanzado",
+    "tema": "Binomio al Cuadrado Trigonométrico",
+    "pregunta": "Desarrolla y simplifica la expresión: $(\\text{sen}(x) + \\text{cos}(x))^2$",
+    "opciones": [
+      "$1 + 2\\text{sen}(x)\\text{cos}(x)$",
+      "1",
+      "$\\text{sen}^2(x) + \\text{cos}^2(x)$",
+      "$2\\text{sen}(x)\\text{cos}(x)$"
+    ],
+    "correcta": 0,
+    "explicacion": "Al desarrollar queda: $\\mathbf{\\textcolor{#2ECC71}{(\\text{sen}^2 + \\text{cos}^2)}} + 2\\text{sen}\\text{cos}$. Como el paréntesis vale 1, el resultado es: $1 + 2\\text{sen}(x)\\text{cos}(x)$."
+  },
+  {
+    "id": "geo-139-13",
+    "nivel": "intermedio",
+    "tema": "Cálculo Numérico (Identidad)",
+    "pregunta": "Si $\\text{sen}(x) = 0.6$, ¿cuánto vale $\\text{cos}(x)$? (Primer cuadrante).",
+    "opciones": [
+      "0.8",
+      "0.4",
+      "0.5",
+      "1.6"
+    ],
+    "correcta": 0,
+    "explicacion": "Usamos Pitágoras: $0.6^2 + \\text{cos}^2 = 1 \\to 0.36 + \\text{cos}^2 = 1$. Restamos: $\\text{cos}^2 = 0.64$. La raíz es $\\mathbf{\\textcolor{#4A90E2}{0.8}}$."
+  }
+]

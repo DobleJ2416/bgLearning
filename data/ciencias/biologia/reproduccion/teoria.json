@@ -1,0 +1,188 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "cien-biologia-reproduccion",
+    "materia": "Ciencias Experimentales",
+    "bloque": "Biología",
+    "tema": "Ciclo Celular, Mitosis y Meiosis",
+    "niveles": [
+      "secundaria",
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": []
+  },
+  "secciones": [
+    {
+      "id": "el-ciclo-celular",
+      "titulo": "El Ciclo Celular",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La célula tiene un 'reloj biológico' con dos grandes etapas: Preparación y División."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Interfase (90% del tiempo)",
+              "descripcion": "La célula crece y duplica su ADN. Se divide en G1 (Crecimiento), **S (Síntesis de ADN)** y G2 (Preparación final).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Fase M (División)",
+              "descripcion": "Es la Mitosis. Aquí la célula reparte el material genético y se parte en dos (Citocinesis).",
+              "tono": "alerta"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mitosis-vs-meiosis",
+      "titulo": "Mitosis vs Meiosis",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "¿Para qué nos dividimos? Depende de si queremos crecer o tener hijos."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Característica",
+            "🧬 Mitosis (Cuerpo)",
+            "🐣 Meiosis (Sexo)"
+          ],
+          "filas": [
+            [
+              "Ocurre en...",
+              "Células Somáticas (Piel, hígado, huesos)",
+              "Células Germinales (Ovarios, testículos)"
+            ],
+            [
+              "Resultado",
+              "**2 Células Idénticas** (Diploides $2n$)",
+              "**4 Células Únicas** (Haploides $n$)"
+            ],
+            [
+              "Función",
+              "Crecimiento y Reparación",
+              "Reproducción Sexual"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fases-de-la-mitosis-pmat",
+      "titulo": "Fases de la Mitosis (PMAT)",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Recuerda la mnemotecnia: 'Promete Ana Tejer'."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "1. Profase (Prepara)",
+              "descripcion": "El ADN se condensa en cromosomas visibles. Desaparece el núcleo.",
+              "tono": "definicion"
+            },
+            {
+              "titulo": "2. Metafase (Mitad)",
+              "descripcion": "Los cromosomas se alinean perfectamente en el **centro** (ecuador) de la célula.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "3. Anafase (Alejar)",
+              "descripcion": "Los cromosomas se rompen y las mitades viajan a polos opuestos.",
+              "tono": "alerta"
+            },
+            {
+              "titulo": "4. Telofase (Terminar)",
+              "descripcion": "Se forman dos nuevos núcleos y la célula se estrangula para separarse.",
+              "tono": "exito"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "desarrollo-embrionario",
+      "titulo": "Desarrollo Embrionario",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Desde que somos una sola célula hasta que tenemos forma."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Cigoto",
+              "descripcion": "La primera célula (Fecundación).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Mórula",
+              "descripcion": "Una bola sólida de células (parece una mora).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Blástula",
+              "descripcion": "La bola se ahueca (pelota hueca).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Gástrula",
+              "descripcion": "Se forman las 3 capas de tejido (Piel, Músculos, Órganos).",
+              "tono": "principal"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

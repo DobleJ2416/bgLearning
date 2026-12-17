@@ -1,0 +1,198 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "hist-historia-uni-ww2",
+  "preguntas": [
+    {
+      "id": "hist-historia-uni-ww2-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Inicio del Conflicto",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué acción militar alemana el 1 de septiembre de 1939 provocó que Inglaterra y Francia declararan la guerra, iniciando la Segunda Guerra Mundial?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "El bombardeo a Londres",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "La invasión de Polonia",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "La anexión de Austria",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "La invasión de la URSS",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "⚔️ Pista: Blitzkrieg\nHitler invadió **Polonia** usando la táctica de \"Guerra Relámpago\". Esto rompió los acuerdos previos y obligó a las potencias democráticas a reaccionar."
+      }
+    },
+    {
+      "id": "hist-historia-uni-ww2-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Bloques",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué países conformaban las potencias del **Eje** durante la Segunda Guerra Mundial?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Alemania, Italia y Japón",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Inglaterra, Francia y Rusia",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Alemania, Austria y Turquía",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Estados Unidos, Inglaterra y China",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "😈 Pista: RO-BER-TO\nEl Eje Berlín-Roma-Tokio unió a los regímenes totalitarios de **Alemania (Nazismo), Italia (Fascismo) y Japón (Militarismo)** en su intento por dominar el mundo."
+      }
+    },
+    {
+      "id": "hist-historia-uni-ww2-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Ingreso de EE.UU.",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué ataque sorpresa japonés el 7 de diciembre de 1941 provocó la entrada de Estados Unidos a la guerra?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "La invasión de Manchuria",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "El bombardeo de Pearl Harbor",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "La Batalla de Midway",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "La toma de Filipinas",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "🚢 Pista: Hawái\nJapón intentó destruir la flota del Pacífico de EE.UU. en **Pearl Harbor**. Esto despertó al gigante industrial americano, inclinando la balanza a favor de los Aliados."
+      }
+    },
+    {
+      "id": "hist-historia-uni-ww2-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Consecuencias Políticas",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué organismo internacional se fundó en 1945 al finalizar la guerra, con el objetivo principal de mantener la paz y la seguridad mundial?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "La Sociedad de Naciones",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "La Organización de las Naciones Unidas (ONU)",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "La OTAN",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "El Pacto de Varsovia",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "🌍 Pista: Sucesora de la Sociedad de Naciones\nLa **ONU** fue creada en la Conferencia de San Francisco para corregir los fallos de la antigua Sociedad de Naciones y evitar una Tercera Guerra Mundial."
+      }
+    }
+  ]
+}

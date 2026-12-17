@@ -1,0 +1,189 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "mate-probabilidad-conteo",
+    "materia": "Matemáticas",
+    "bloque": "Probabilidad",
+    "tema": "Técnicas de Conteo (Paso a Paso)",
+    "niveles": [
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": []
+  },
+  "secciones": [
+    {
+      "id": "principio-multiplicativo-teoria",
+      "titulo": "Principio Multiplicativo: Teoría",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La base de todo. Si un evento A tiene $m$ opciones y el B tiene $n$ opciones, el total es la multiplicación."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "titulo": "Clave",
+          "texto": "Ocurre uno **Y** luego el otro.\n$Total = m \\times n \\times ...$"
+        }
+      ]
+    },
+    {
+      "id": "principio-multiplicativo-practica",
+      "titulo": "Principio Multiplicativo: Práctica",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Armar un outfit con: 3 pantalones, 2 camisas y 2 pares de zapatos."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "titulo": "Solución",
+          "texto": "Multiplicamos las opciones de cada etapa:\n$3 \\times 2 \\times 2 = \\mathbf{12 \\text{ combinaciones}}$"
+        }
+      ]
+    },
+    {
+      "id": "el-factorial-herramienta-base",
+      "titulo": "El Factorial: Herramienta Base",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Antes de seguir, necesitamos el operador $n!$. Significa multiplicar en cuenta regresiva hasta el 1."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "titulo": "Definición",
+          "texto": "$n! = n \\times (n-1) \\times ... \\times 1$\n(Nota: $0! = 1$ por definición)."
+        }
+      ]
+    },
+    {
+      "id": "permutacion-definicion",
+      "titulo": "Permutación: Definición",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Se usa cuando **SÍ IMPORTA EL ORDEN**. (Ej: Claves, Podios de carrera, Puestos de presidente)."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "titulo": "Fórmula $P(n,r)$",
+          "texto": "$P = \\frac{n!}{(n-r)!}$\n($n$=Total, $r$=Selección)."
+        }
+      ]
+    },
+    {
+      "id": "permutacion-practica",
+      "titulo": "Permutación: Práctica",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "En una carrera de 5 personas, ¿de cuántas formas se puede ganar Oro y Plata (2 lugares)?"
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "titulo": "Solución ($n=5, r=2$)",
+          "texto": "$\\frac{5!}{(5-2)!} = \\frac{120}{6} = \\mathbf{20 \\text{ formas}}$\n(Importa quién llega 1º y 2º)."
+        }
+      ]
+    },
+    {
+      "id": "combinacion-definicion",
+      "titulo": "Combinación: Definición",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Se usa cuando **NO IMPORTA EL ORDEN**. (Ej: Ensalada de frutas, Equipos de trabajo, Mano de cartas)."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "titulo": "Fórmula $C(n,r)$",
+          "texto": "$C = \\frac{n!}{r!(n-r)!}$\n(Dividimos extra para eliminar repetidos)."
+        }
+      ]
+    },
+    {
+      "id": "combinacion-practica",
+      "titulo": "Combinación: Práctica",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "De un grupo de 5 amigos, quieres invitar a 2 al cine. ¿Cuántas parejas posibles hay?"
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "titulo": "Solución ($n=5, r=2$)",
+          "texto": "$\\frac{5!}{2!(3!)} = \\frac{120}{2 \\times 6} = \\mathbf{10 \\text{ parejas}}$\n(Juan y Pedro es lo mismo que Pedro y Juan)."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,490 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "mate-geometria-an-plano-cartesiano",
+  "preguntas": [
+    {
+      "id": "mate-geometria-an-plano-cartesiano-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Ubicación de Puntos",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "El punto P(-3, 5) se encuentra en el cuadrante:",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "II (Segundo)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "I (Primero)",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "III (Tercero)",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "IV (Cuarto)",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Analiza los signos: $\\mathbf{X}$ es negativa (Izquierda) y $\\mathbf{Y}$ es positiva (Arriba). Esa combinación $(-, +)$ pertenece al $\\mathbf{\\text{Cuadrante II}}$."
+      }
+    },
+    {
+      "id": "mate-geometria-an-plano-cartesiano-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Ejes Coordenados",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cómo se llama al eje horizontal (X)?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Abscisas",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Ordenadas",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Cotas",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Origen",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Memoriza: El eje $\\mathbf{X}$ (Horizontal) son las **Abscisas**. El eje $\\mathbf{Y}$ (Vertical) son las Ordenadas."
+      }
+    },
+    {
+      "id": "mate-geometria-an-plano-cartesiano-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Distancia entre Puntos",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Calcula la distancia entre el origen (0,0) y el punto (3, 4).",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "5",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "7",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "25",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "12",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Aplicamos Pitágoras directo:",
+        "formula": "d = \\sqrt{\\mathbf{3}^2 + \\mathbf{4}^2} = \\sqrt{9 + 16} = \\sqrt{25} = \\mathbf{5}"
+      }
+    },
+    {
+      "id": "mate-geometria-an-plano-cartesiano-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Punto Medio",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál es el punto medio entre A(2, 4) y B(6, 10)?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "(4, 7)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "(3, 5)",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "(8, 14)",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "(4, 6)",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Es el promedio de cada color:",
+        "formula": "x = \\frac{\\mathbf{2+6}}{2} = 4, \\quad y = \\frac{\\mathbf{4+10}}{2} = 7"
+      }
+    },
+    {
+      "id": "mate-geometria-an-plano-cartesiano-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Distancia Negativa",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Calcula la distancia entre A(-2, 1) y B(4, 9).",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "10",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "8",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "6",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "14",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Calculamos las diferencias:\nPitágoras: $\\sqrt{6^2 + 8^2} = \\sqrt{100} = \\mathbf{10}$.",
+        "formula": "\\Delta x = 4 - (\\mathbf{-2}) = 6 \\\\ \\Delta y = 9 - \\mathbf{1} = 8"
+      }
+    },
+    {
+      "id": "mate-geometria-an-plano-cartesiano-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Puntos sobre Ejes",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si un punto tiene coordenadas (0, -5), ¿dónde está ubicado?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Sobre el eje Y",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Sobre el eje X",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "En el origen",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "En el tercer cuadrante",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Como $x=\\mathbf{0}$, no se mueve ni a derecha ni izquierda. Solo baja 5 unidades en el eje $\\mathbf{Y}$."
+      }
+    },
+    {
+      "id": "mate-geometria-an-plano-cartesiano-007",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Punto Medio con Negativos",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Encuentra el punto medio entre (-8, 2) y (2, -6).",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "(-3, -2)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "(-5, -4)",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "(-6, -4)",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "(3, 2)",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Promedios con signo:",
+        "formula": "X: \\frac{-8 + 2}{2} = \\mathbf{-3} \\\\[0.9em] Y: \\frac{2 + (-6)}{2} = \\mathbf{-2}"
+      }
+    },
+    {
+      "id": "mate-geometria-an-plano-cartesiano-008",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Origen",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuáles son las coordenadas del origen?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "(0, 0)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "(1, 1)",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "(x, y)",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "(0, 1)",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "El $\\mathbf{\\text{Origen}}$ es el punto especial de partida donde tanto $\\mathbf{X}$ como $\\mathbf{Y}$ valen cero."
+      }
+    },
+    {
+      "id": "mate-geometria-an-plano-cartesiano-009",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Perímetro de Triángulo",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si los vértices son (0,0), (3,0) y (0,4), ¿cuál es el perímetro?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "12",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "7",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "10",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "14",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Es un triángulo visual: Base $\\mathbf{3}$, Altura $\\mathbf{4}$. La diagonal (hipotenusa) es $\\mathbf{5}$. Suma: $3+4+5=12$."
+      }
+    },
+    {
+      "id": "mate-geometria-an-plano-cartesiano-010",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Identificación Visual",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si te mueves 3 unidades a la derecha y 2 hacia abajo desde el origen, llegas a:",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "(3, -2)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "(-3, 2)",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "(3, 2)",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "(-2, 3)",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Derecha es $\\mathbf{X}$ positivo $(+3)$. Abajo es $\\mathbf{Y}$ negativo $(-2)$. Resultado: $(3, -2)$."
+      }
+    }
+  ]
+}

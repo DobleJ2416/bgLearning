@@ -1,0 +1,58 @@
+[
+  {
+    "id": "univ-act-01",
+    "nivel": "básico",
+    "tema": "Globalización",
+    "pregunta": "¿Qué fenómeno económico y cultural define al mundo actual por la interconexión de mercados, la eliminación de barreras comerciales y la inmediatez de la información?",
+    "opciones": [
+      "Imperialismo",
+      "Globalización",
+      "Totalitarismo",
+      "Proteccionismo"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #3498DB; padding-left:10px; background:rgba(52, 152, 219, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#2980B9; font-weight:bold; margin-bottom:5px;'>🌐 Pista: Aldea Global</div><div style='font-size:0.9em;'>La <b>Globalización</b> es el proceso de integración mundial en los ámbitos económico, político, tecnológico, social y cultural, que ha convertido al mundo en un lugar cada vez más interconectado.</div></div></div>"
+  },
+  {
+    "id": "univ-act-02",
+    "nivel": "intermedio",
+    "tema": "Neoliberalismo",
+    "pregunta": "¿Cuál es una característica fundamental del modelo económico <b>Neoliberal</b> que predomina en el mundo desde finales del siglo XX?",
+    "opciones": [
+      "El control total de la economía por parte del Estado.",
+      "La privatización de empresas públicas y el libre comercio.",
+      "La prohibición de las importaciones.",
+      "La eliminación de la propiedad privada."
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #2ECC71; padding-left:10px; background:rgba(46, 204, 113, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#27AE60; font-weight:bold; margin-bottom:5px;'>💸 Pista: Menos Estado, Más Mercado</div><div style='font-size:0.9em;'>El Neoliberalismo propone reducir la intervención del Estado en la economía, vendiendo empresas gubernamentales a particulares y abriendo las fronteras al comercio internacional.</div></div></div>"
+  },
+  {
+    "id": "univ-act-03",
+    "nivel": "intermedio",
+    "tema": "Caída del Bloque Socialista",
+    "pregunta": "¿Qué suceso histórico simboliza el fin de la Guerra Fría y el inicio de la hegemonía de Estados Unidos?",
+    "opciones": [
+      "La caída del Muro de Berlín y la disolución de la URSS",
+      "La llegada del hombre a la Luna",
+      "El ataque a Pearl Harbor",
+      "La creación de la ONU"
+    ],
+    "correcta": 0,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #F1C40F; padding-left:10px; background:rgba(241, 196, 15, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#D35400; font-weight:bold; margin-bottom:5px;'>🧱 Pista: 1989-1991</div><div style='font-size:0.9em;'>La caída del Muro (1989) y la desintegración oficial de la Unión Soviética (1991) marcaron el fin del mundo bipolar, dejando al capitalismo como el sistema dominante.</div></div></div>"
+  },
+  {
+    "id": "univ-act-04",
+    "nivel": "avanzado",
+    "tema": "Bloques Económicos",
+    "pregunta": "¿Qué organización internacional, consolidada en 1993, es el mayor ejemplo de integración económica y política, contando con una moneda única (el Euro)?",
+    "opciones": [
+      "La OTAN",
+      "El Mercosur",
+      "La Unión Europea",
+      "La OPEP"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #9B59B6; padding-left:10px; background:rgba(155, 89, 182, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#8E44AD; font-weight:bold; margin-bottom:5px;'>🇪🇺 Pista: Viejo Continente</div><div style='font-size:0.9em;'>La <b>Unión Europea (UE)</b> es el bloque más avanzado. No solo eliminaron aranceles, sino que crearon una ciudadanía común y una moneda única para competir con gigantes como EE.UU. y China.</div></div></div>"
+  }
+]

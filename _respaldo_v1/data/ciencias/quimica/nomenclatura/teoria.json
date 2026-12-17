@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "materia": "Química",
+    "bloque": "Nomenclatura Inorgánica",
+    "tema": "Reglas para nombrar compuestos"
+  },
+  "contenido": [
+    {
+      "titulo": "1.1.1 Números de Oxidación",
+      "texto": "Es la carga eléctrica que usa un átomo al formar un compuesto. La suma total de cargas siempre debe ser **CERO**.",
+      "formula": "<div class='example-card is-theory'><b style='color:#3498DB;'>Reglas de Oro:</b><br>1. <b style='color:#E74C3C;'>Oxígeno:</b> Siempre vale **-2** (excepto en peróxidos).<br>2. <b style='color:#2ECC71;'>Hidrógeno:</b> Vale **+1** (con No Metales) o **-1** (con Metales).<br>3. <b>Elementos Libres:</b> Valen **0** ($O_2, Fe, N_2$).<br>4. <b>Grupos IA y IIA:</b> Valen +1 y +2 respectivamente.<br><br><i>Ejemplo $H_2SO_4$:</i> Como O es -8 y H es +2, el Azufre (S) debe ser **+6**.</div>"
+    },
+    {
+      "titulo": "1.2.1 Los 3 Sistemas de Nombres",
+      "texto": "Hay tres 'idiomas' para nombrar. En el examen suelen mezclarlos.",
+      "formula": "<div class='example-card is-theory'>1. <b style='color:#3498DB;'>Stock (El más usado):</b> Usa números romanos entre paréntesis para la valencia. <br>$\\to$ *Óxido de Hierro (III)*.<br>2. <b style='color:#E74C3C;'>Tradicional (El difícil):</b> Usa prefijos y sufijos según la valencia (Hipo-oso, -oso, -ico, Per-ico). <br>$\\to$ *Óxido Férrico*.<br>3. <b style='color:#2ECC71;'>IUPAC/Sistemática:</b> Cuenta átomos (Mono, Di, Tri). <br>$\\to$ *Trióxido de dihierro*.</div>"
+    },
+    {
+      "titulo": "1.2.2 Tabla de Sufijos (Tradicional)",
+      "texto": "Para el sistema tradicional, depende de **cuántas valencias** tiene el elemento.",
+      "formula": "<div class='example-card is-theory'><table style='width:100%; font-size:0.9em;'><tr><th>Valencias</th><th>Prefijo - Sufijo</th><th>Ejemplo (Cloro)</th></tr><tr><td>Mínima</td><td>Hipo ... oso</td><td>Ácido Hipocloroso (+1)</td></tr><tr><td>Menor</td><td>... oso</td><td>Ácido Cloroso (+3)</td></tr><tr><td>Mayor</td><td>... ico</td><td>Ácido Clórico (+5)</td></tr><tr><td>Máxima</td><td>Per ... ico</td><td>Ácido Perclórico (+7)</td></tr></table></div>"
+    },
+    {
+      "titulo": "2.1.1 Óxidos (Oxígeno + Alguien)",
+      "texto": "Son compuestos binarios donde el Oxígeno (-2) es el protagonista.",
+      "formula": "<div class='example-card is-theory'>$\\bullet$ <b style='color:#3498DB;'>Óxidos Básicos (Metal + O):</b> Al mojarse forman bases.<br>Ej: $Na_2O$ (Óxido de Sodio).<br><br>$\\bullet$ <b style='color:#E74C3C;'>Óxidos Ácidos o Anhídridos (No Metal + O):</b> Al mojarse forman ácidos (Lluvia ácida).<br>Ej: $SO_3$ (Anhídrido Sulfúrico).</div>"
+    },
+    {
+      "titulo": "2.2.1 Hidróxidos o Bases (El grupo OH)",
+      "texto": "Fáciles de identificar: Siempre tienen un Metal unido a un **(OH)**.",
+      "formula": "<div class='example-card is-theory'><div style='text-align:center;'><b>Metal + $(OH)^{-1}$</b></div>Se nombran como 'Hidróxido de [Metal]'.<br>Son jabonosos y azules en papel tornasol.<br>Ej: $NaOH$ (Sosa Cáustica), $Mg(OH)_2$ (Leche de Magnesia).</div>"
+    },
+    {
+      "titulo": "3.1.1 Ácidos (Empiezan con H)",
+      "texto": "El Hidrógeno (+1) está al principio. Son agrios y rojos en papel tornasol.",
+      "formula": "<div class='example-card is-theory'>1. <b style='color:#E74C3C;'>Hidrácidos (H + No Metal):</b> Sin oxígeno. Terminan en **-hídrico**.<br>Ej: $HCl$ (Ácido Clorhídrico).<br><br>2. <b style='color:#3498DB;'>Oxiácidos (H + No Metal + O):</b> Con oxígeno.<br>Ej: $H_2SO_4$ (Ácido Sulfúrico).</div>"
+    },
+    {
+      "titulo": "4.1.1 Sales (Metal + No Metal)",
+      "texto": "El resultado de una pelea entre un Ácido y una Base (Neutralización).",
+      "formula": "<div class='example-card is-theory'><b style='color:#2ECC71;'>Cambio de Sufijos:</b><br>Cuando el ácido se vuelve sal, cambia su apellido:<br>$\\bullet$ Oso $\\to$ <b style='color:#E74C3C;'>ito</b> (Pico de Pato).<br>$\\bullet$ Ico $\\to$ <b style='color:#3498DB;'>ato</b> (Plato rico).<br>$\\bullet$ Hídrico $\\to$ <b style='color:#F1C40F;'>uro</b>.<br><br>Ej: Ácido Sulfúr<b>ico</b> $\\to$ Sulf<b>ato</b> de Sodio.</div>"
+    }
+  ]
+}

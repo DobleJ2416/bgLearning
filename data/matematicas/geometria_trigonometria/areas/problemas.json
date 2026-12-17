@@ -1,0 +1,642 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "mate-geometria-tr-areas",
+  "preguntas": [
+    {
+      "id": "mate-geometria-tr-areas-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Unidades de Medida",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si te piden calcular la capacidad de una alberca, ¿en qué unidades debe estar el resultado?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Metros cúbicos (m³)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Metros cuadrados (m²)",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Metros lineales (m)",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Grados",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Regla de dimensiones:\n1. Distancia (1D) = Metros.\n2. Área (2D) = Metros Cuadrados.\n3. **Volumen (3D) = Metros Cúbicos (**$m^3$**).**"
+      }
+    },
+    {
+      "id": "mate-geometria-tr-areas-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Volumen del Cubo",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Calcula el volumen de un cubo cuya arista (lado) mide 4 cm.",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "64 cm³",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "16 cm³",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "12 cm³",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "96 cm³",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Fórmula: $V = L^3$.",
+        "formula": "V = 4^3 = 4 \\times 4 \\times 4 = \\mathbf{64}"
+      }
+    },
+    {
+      "id": "mate-geometria-tr-areas-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Área Superficial (Cubo)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál es el área TOTAL de las caras de un cubo de lado 3?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "54",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "27",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "36",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "9",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Un cubo tiene $\\mathbf{6}$ caras cuadradas idénticas.",
+        "formula": "\\text{Total} = 6 \\times (3^2) = 6 \\times 9 = \\mathbf{54}"
+      }
+    },
+    {
+      "id": "mate-geometria-tr-areas-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Volumen Prisma Rectangular",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Una caja mide 10 cm de largo, 5 cm de ancho y 2 cm de alto. ¿Cuál es su volumen?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "100 cm³",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "17 cm³",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "50 cm³",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "200 cm³",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Multiplicamos las tres dimensiones:",
+        "formula": "V = 10 \\times 5 \\times 2 = \\mathbf{100}"
+      }
+    },
+    {
+      "id": "mate-geometria-tr-areas-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Volumen del Cilindro",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Calcula el volumen de un cilindro con radio base r=2 y altura h=5.",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "20π",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "10π",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "40π",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "4π",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Multiplicamos Área de Base por Altura:",
+        "formula": "V = (\\pi \\cdot \\mathbf{2^2}) \\cdot \\mathbf{5} = (4\\pi) \\cdot 5 = \\mathbf{20\\pi}"
+      }
+    },
+    {
+      "id": "mate-geometria-tr-areas-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Relación Cono-Cilindro",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Un cilindro y un cono tienen la misma base y la misma altura. Si el cilindro tiene un volumen de 300, ¿cuál es el volumen del cono?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "100",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "150",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "900",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "600",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Regla de oro: El cono vale exactamente **un tercio** del cilindro.",
+        "formula": "\\text{Cono} = \\frac{300}{\\mathbf{3}} = \\mathbf{100}"
+      }
+    },
+    {
+      "id": "mate-geometria-tr-areas-007",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Volumen Esfera",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál es la fórmula para calcular el volumen de una esfera?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "(4/3)πr³",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "4πr²",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "πr²h",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "(1/3)πr²h",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Memorízala: 'Cuatro tercios de pi por radio al cubo'.\n($4\\pi r^2$ es solo la cáscara/área).",
+        "formula": "V = \\frac{4}{3}\\pi r^{\\mathbf{3}}"
+      }
+    },
+    {
+      "id": "mate-geometria-tr-areas-008",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Volumen Pirámide",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "El volumen de una pirámide es igual a:",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "(Área de la base × Altura) / 3",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Área de la base × Altura",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Lado al cubo",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Base por altura sobre 2",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Al igual que el cono, las pirámides (que terminan en punta) ocupan la tercera parte de un prisma:",
+        "formula": "V = \\frac{A_{base} \\cdot h}{\\mathbf{3}}"
+      }
+    },
+    {
+      "id": "mate-geometria-tr-areas-009",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Escala (Trampa)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si duplicas la medida de los lados de un cubo (L pasa a 2L), ¿qué pasa con su volumen?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Se multiplica por 8",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Se duplica (x2)",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Se cuadruplica (x4)",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Se queda igual",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Si el factor de escala es $k=2$, el volumen crece al cubo ($k^3$).",
+        "formula": "2^3 = 8 \\to \\text{Crece } \\mathbf{8 \\text{ veces}}"
+      }
+    },
+    {
+      "id": "mate-geometria-tr-areas-010",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Área Lateral Cilindro",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si desdoblas la etiqueta de una lata (cilindro), obtienes un rectángulo. ¿Cuál es su área lateral si el radio es r y la altura h?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "2πrh",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "πr²h",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "πrh",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "2πr²",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "La base del rectángulo es el perímetro del círculo ($2\\pi r$) y la altura es $h$.",
+        "formula": "A = \\text{Base} \\cdot \\text{Altura} = \\mathbf{2\\pi rh}"
+      }
+    },
+    {
+      "id": "mate-geometria-tr-areas-011",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Diagonal de un Prisma (Pitágoras 3D)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Calcula la diagonal espacial (la distancia más larga entre esquinas opuestas) de una caja de 3x4x12 cm.",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "13 cm",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "19 cm",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "12 cm",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "15 cm",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Usamos Pitágoras 3D ($d = \\sqrt{x^2 + y^2 + z^2}$):",
+        "formula": "\\sqrt{3^2 + 4^2 + 12^2} = \\sqrt{9 + 16 + 144} = \\sqrt{169} = \\mathbf{13}"
+      }
+    },
+    {
+      "id": "mate-geometria-tr-areas-012",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Superficie de la Esfera",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál es la fórmula para calcular el Área Superficial (la cáscara) de una esfera?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "4πr²",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "(4/3)πr³",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "πr²",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "2πrh",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "El área de la esfera equivale a 4 círculos pegados:\n(No confundir con el volumen que lleva tercios).",
+        "formula": "A = 4\\pi r^{\\mathbf{2}}"
+      }
+    },
+    {
+      "id": "mate-geometria-tr-areas-013",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Conversión Volumen-Capacidad",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Una cisterna tiene un volumen de 2 metros cúbicos. ¿Cuántos litros de agua le caben?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "2000 Litros",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "200 Litros",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "20 Litros",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "20000 Litros",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Conversión clave:\nPor lo tanto, $2 \\text{ m}^3 = 2000 \\text{ L}$.",
+        "formula": "\\mathbf{1 \\text{ m}^3} = \\mathbf{1000 \\text{ Litros}}"
+      }
+    }
+  ]
+}

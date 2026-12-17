@@ -1,0 +1,250 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "cien-quimica-organica",
+  "preguntas": [
+    {
+      "id": "cien-quimica-organica-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Hibridación del Carbono",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "El Etino (o Acetileno) tiene un triple enlace entre carbonos ($H-C\\equiv C-H$). ¿Qué hibridación presentan estos carbonos?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "sp³",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "sp²",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "sp",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "s²p²",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Geometría de Enlaces:**\nAl ser lineal ($180^\\circ$), la hibridación es $sp$.",
+        "pasos": [
+          "Enlace Simple: $sp^3$ (Tetraédrico).",
+          "Enlace Doble: $sp^2$ (Plano).",
+          "**Enlace Triple:sp** (Lineal)."
+        ]
+      }
+    },
+    {
+      "id": "cien-quimica-organica-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Identificación de Grupos Funcionales",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué familia de compuestos se caracteriza por tener el grupo Carbonilo ($C=O$) en un carbono **secundario** (en medio de la cadena)?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Aldehídos",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Éteres",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Cetonas",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Ácidos Carboxílicos",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Diferencia Clave:**\nAmbos tienen $C=O$, pero:",
+        "pasos": [
+          "**Aldehído:** Está en la orilla (Carbono primario). Truco: 'Alde-huido' a la orilla.",
+          "**Cetona:** Está en el centro (Carbono secundario). Truco: 'C-entrona'."
+        ]
+      }
+    },
+    {
+      "id": "cien-quimica-organica-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Hidrocarburos Saturados",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Los alcanos siguen la fórmula general $C_nH_{2n+2}$. ¿Cuál de las siguientes fórmulas corresponde al Pentano?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "C_5H_{10}",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "C_5H_{12}",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "C_5H_5",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "C_{10}H_{22}",
+          "esFormula": true
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Sustitución Matemática:**\nPentano significa 5 carbonos ($n=5$).\nHidrógenos = $2(5) + 2 = 10 + 2 = 12$.\nFórmula: $C_5H_{12}$ .\n(Si fuera $C_5H_{10}$ sería un Alqueno, le faltarían 2 hidrógenos por el doble enlace)."
+      }
+    },
+    {
+      "id": "cien-quimica-organica-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Nomenclatura (Alcoholes)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál es el nombre IUPAC del siguiente compuesto: $CH_3-CH(OH)-CH_3$?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Propanal",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "1-Propanol",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "2-Propanol",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Etil-Metil Éter",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Reglas IUPAC:**\n1. Cadena de 3 carbonos $\\to$ Propano.\n2. Tiene grupo $-OH$ $\\to$ Termina en 'ol'.\n3. Ubicación: El OH está en el carbono 2.\nNombre: **2-Propanol** (o Isopropanol)."
+      }
+    },
+    {
+      "id": "cien-quimica-organica-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Isomería",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "El Etanol ($CH_3CH_2OH$) y el Dimetil Éter ($CH_3OCH_3$) tienen la misma fórmula ($C_2H_6O$) pero propiedades totalmente distintas. ¿Cómo se llaman estos compuestos entre sí?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Isótopos",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Alótropos",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Isómeros de Función",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Polímeros",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Isomería Funcional:**\nTienen los mismos átomos pero organizados en **Grupos Funcionales diferentes**.\nUno es un Alcohol (líquido reactivo) y el otro es un Éter (gas inerte).\nNota: Isótopos es para átomos, no moléculas."
+      }
+    }
+  ]
+}

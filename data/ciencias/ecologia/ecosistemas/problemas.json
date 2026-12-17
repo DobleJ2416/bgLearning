@@ -1,0 +1,250 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "cien-ecologia-ecosistemas",
+  "preguntas": [
+    {
+      "id": "cien-ecologia-ecosistemas-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Niveles de Organización",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Un grupo de lobos grises que viven en el mismo bosque y se reproducen entre sí constituye una:",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Comunidad",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Población",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Biosfera",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Especie solitaria",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**La Regla del Grupo:**\nComo solo hablamos de lobos, es población.",
+        "pasos": [
+          "**Población:** Misma especie, mismo lugar (Manada de lobos).",
+          "**Comunidad:** Varias especies juntas (Lobos + Pinos + Conejos)."
+        ]
+      }
+    },
+    {
+      "id": "cien-ecologia-ecosistemas-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Factores Abióticos",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál de los siguientes NO es un factor biótico (vivo) del ecosistema?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Hongos descomponedores",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Bacterias del suelo",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Temperatura del agua",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Árboles de roble",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Bio = Vida:**\nHongos, bacterias y árboles están vivos (Bióticos).\nLa **Temperatura** es un factor físico (Abiótico), igual que la luz o la lluvia."
+      }
+    },
+    {
+      "id": "cien-ecologia-ecosistemas-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Relaciones Ecológicas",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "El pez payaso vive entre los tentáculos de la anémona de mar. El pez obtiene protección y la anémona obtiene limpieza y comida. Ambos se benefician. ¿Qué relación es?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Parasitismo (+/-)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Comensalismo (+/0)",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Mutualismo (+/+)",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Competencia (-/-)",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Ganar-Ganar:**\nSi **ambos** salen ganando, es Mutualismo.\nEn el comensalismo uno gana y al otro le da igual.\nEn el parasitismo uno gana y el otro sufre."
+      }
+    },
+    {
+      "id": "cien-ecologia-ecosistemas-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Cadena Trófica",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "En una cadena alimenticia, ¿qué papel juegan los organismos autótrofos (como las plantas) que transforman la energía solar en química?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Consumidores Primarios",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Descomponedores",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Productores",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Consumidores Terciarios",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "**La Base de la Pirámide:**\nNadie come luz solar excepto las plantas y algas.\nEllas **producen** la comida para todos los demás. Por eso son los Productores."
+      }
+    },
+    {
+      "id": "cien-ecologia-ecosistemas-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Biomas",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Identifica el bioma: Suelo permanentemente congelado (Permafrost), sin árboles, temperaturas bajo cero la mayor parte del año y vegetación de musgos y líquenes.",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Taiga (Bosque Boreal)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Tundra",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Desierto",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Estepa",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**El desierto de hielo:**\nLa clave es el **Permafrost** y la **ausencia de árboles**.\nLa Taiga es fría pero tiene pinos. La Tundra es demasiado extrema para que crezcan raíces profundas."
+      }
+    }
+  ]
+}

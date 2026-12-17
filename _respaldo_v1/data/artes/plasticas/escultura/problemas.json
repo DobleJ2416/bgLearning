@@ -1,0 +1,58 @@
+[
+  {
+    "id": "art-esc-01",
+    "nivel": "básico",
+    "tema": "Concepto de Escultura",
+    "pregunta": "¿Qué característica fundamental diferencia a la escultura de la pintura?",
+    "opciones": [
+      "El uso de colores brillantes.",
+      "La tridimensionalidad (volumen real: alto, ancho y profundo).",
+      "Que siempre representa figuras religiosas.",
+      "Que se hace sobre papel."
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #3498DB; padding-left:10px; background:rgba(52, 152, 219, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#2980B9; font-weight:bold; margin-bottom:5px;'>📦 Pista: 3D</div><div style='font-size:0.9em;'>Mientras la pintura simula profundidad en una superficie plana (2D), la <b>Escultura</b> ocupa un espacio real en el mundo físico. Tiene volumen y se puede tocar desde distintos ángulos.</div></div></div>"
+  },
+  {
+    "id": "art-esc-02",
+    "nivel": "intermedio",
+    "tema": "Técnica de Tallado",
+    "pregunta": "¿En qué consiste la técnica escultórica del <b>Tallado</b> (usada en piedra o madera)?",
+    "opciones": [
+      "Agregar material blando poco a poco hasta formar la figura.",
+      "Derretir metal y vaciarlo en un molde.",
+      "Sustraer (quitar) el material sobrante de un bloque duro golpeándolo o cortándolo.",
+      "Pegar diferentes objetos encontrados (collage)."
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #C0392B; padding-left:10px; background:rgba(192, 57, 43, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#C0392B; font-weight:bold; margin-bottom:5px;'>🔨 Pista: Restar</div><div style='font-size:0.9em;'>Es un proceso <b>sustractivo</b>. Miguel Ángel decía que la estatua ya estaba adentro de la piedra y su trabajo era solo \"quitar lo que sobraba\" para liberarla.</div></div></div>"
+  },
+  {
+    "id": "art-esc-03",
+    "nivel": "intermedio",
+    "tema": "Relieve",
+    "pregunta": "¿Cómo se llama el tipo de escultura que no es independiente, sino que sobresale de una superficie plana de fondo (como el diseño en una moneda)?",
+    "opciones": [
+      "Bulto redondo",
+      "Relieve",
+      "Instalación",
+      "Ensamblaje"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #F1C40F; padding-left:10px; background:rgba(241, 196, 15, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#D35400; font-weight:bold; margin-bottom:5px;'>🪙 Pista: Pegado al muro</div><div style='font-size:0.9em;'>El <b>Relieve</b> está adherido a un plano. Si sobresale menos de la mitad del volumen real, es \"Bajo Relieve\" (monedas). Si sobresale mucho, es \"Alto Relieve\".</div></div></div>"
+  },
+  {
+    "id": "art-esc-04",
+    "nivel": "avanzado",
+    "tema": "Modelado",
+    "pregunta": "¿Qué ventaja principal ofrece la técnica del <b>Modelado</b> (con arcilla o cera) frente al tallado en piedra?",
+    "opciones": [
+      "Es más caro.",
+      "Es un proceso aditivo que permite corregir, agregar y quitar material libremente.",
+      "El resultado final es indestructible.",
+      "Solo sirve para hacer vasijas."
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-practice'><div style='border-left:4px solid #27AE60; padding-left:10px; background:rgba(46, 204, 113, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#27AE60; font-weight:bold; margin-bottom:5px;'>👐 Pista: Flexibilidad</div><div style='font-size:0.9em;'>Al usar materiales blandos y ser un proceso <b>aditivo</b> (sumar), el artista tiene control total para cambiar de opinión. Si no le gusta la nariz, la aplasta y la hace de nuevo, algo imposible en el mármol.</div></div></div>"
+  }
+]

@@ -1,0 +1,72 @@
+[
+  {
+    "id": "ort-gra-01",
+    "nivel": "básico",
+    "tema": "Uso de B vs V",
+    "pregunta": "Completa la palabra: 'Ayer estu__imos en el parque'.",
+    "opciones": [
+      "estubimos",
+      "estuvimos",
+      "estugimos",
+      "estuhimos"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><b>Pretéritos Irregulares:</b><br>Los pasados de estar, andar y tener <b>siempre</b> van con <b>V</b>.<br>Estu<b>v</b>e, Andu<b>v</b>e, Tu<b>v</b>e.<br>Nunca escribas 'estube' (eso duele a la vista 😖).</div>"
+  },
+  {
+    "id": "ort-gra-02",
+    "nivel": "básico",
+    "tema": "Uso de G vs J",
+    "pregunta": "¿Cómo se escribe correctamente el lugar donde guardas el coche?",
+    "opciones": [
+      "Garage",
+      "Garaje",
+      "Garaue",
+      "Garagje"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-practice'><b>Terminación -AJE:</b><br>En español, las palabras que terminan en <b>-aje</b> siempre se escriben con <b>J</b>.<br>Ejemplos: Gara<b>j</b>e, Equipa<b>j</b>e, Via<b>j</b>e.<br>(Garage con G es inglés o francés).</div>"
+  },
+  {
+    "id": "ort-gra-03",
+    "nivel": "intermedio",
+    "tema": "Uso de H (Ha vs A)",
+    "pregunta": "Selecciona la opción correcta para completar: 'Juan se ___ ido a casa'.",
+    "opciones": [
+      "a",
+      "ha",
+      "ah",
+      "eh"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><b>¿Verbo o Preposición?</b><br>Aquí funciona como auxiliar del verbo 'ido' (participio).<br>Truco: Si puedes cambiarlo por 'han' (Ellos <b>han</b> ido), entonces lleva H.<br>Respuesta: 'Juan <b>ha</b> ido'.</div>"
+  },
+  {
+    "id": "ort-gra-04",
+    "nivel": "intermedio",
+    "tema": "Uso de C/S/Z (Plurales)",
+    "pregunta": "¿Cuál es el plural correcto de la palabra 'Lápiz'?",
+    "opciones": [
+      "Lápizes",
+      "Lápices",
+      "Lápises",
+      "Lápicez"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-practice'><b>La Z se transforma:</b><br>Regla de oro: Cuando una palabra termina en <b>Z</b>, su plural cambia la Z por <b>C</b>.<br>Lápi<b>z</b> $\\to$ Lápi<b>c</b>es.<br>Vez $\\to$ Veces.</div>"
+  },
+  {
+    "id": "ort-gra-05",
+    "nivel": "avanzado",
+    "tema": "Uso de C/S/Z (-ción vs -sión)",
+    "pregunta": "La palabra 'Invasión' se escribe con S porque proviene de:",
+    "opciones": [
+      "Invadir (termina en -dir)",
+      "Invasor (termina en -sor)",
+      "Invado (termina en -do)",
+      "Invento (termina en -to)"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><b>La Familia de la Palabra:</b><br>Escribimos <b>-sión</b> cuando la palabra deriva de otra terminada en <b>-so, -sor, -sivo</b>.<br>Inva<b>sor</b> $\\to$ Inva<b>sión</b>.<br>(Si viniera de -to o -do, como 'Canto', sería 'Canción' con C).</div>"
+  }
+]

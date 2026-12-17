@@ -1,0 +1,92 @@
+[
+  {
+    "id": "prop-01",
+    "nivel": "básico",
+    "tema": "Identificación Directa",
+    "pregunta": "¿Qué tipo de relación existe aquí?<br><br><b>Cantidad de gasolina vs Distancia recorrida</b>",
+    "opciones": ["Directamente Proporcional", "Inversamente Proporcional", "No tienen relación", "Mixta"],
+    "correcta": 0,
+    "explicacion": "Si tienes <b>más</b> gasolina, recorres <b>más</b> distancia. Ambas suben juntas:<br>$$ \\text{Gasolina } \\uparrow \\quad \\implies \\quad \\text{Distancia } \\uparrow $$"
+  },
+  {
+    "id": "prop-02",
+    "nivel": "básico",
+    "tema": "Identificación Inversa",
+    "pregunta": "¿Qué tipo de relación existe aquí?<br><br><b>Velocidad del auto vs Tiempo en llegar</b>",
+    "opciones": ["Directa", "Inversa", "Exponencial", "Ninguna"],
+    "correcta": 1,
+    "explicacion": "Si vas a <b>mayor</b> velocidad, tardas <b>menos</b> tiempo. Van en sentidos opuestos:<br>$$ \\text{Velocidad } \\uparrow \\quad \\implies \\quad \\text{Tiempo } \\downarrow $$"
+  },
+  {
+    "id": "prop-03",
+    "nivel": "intermedio",
+    "tema": "Regla de Tres Directa",
+    "pregunta": "Si <b>3 kilos</b> de naranjas cuestan <b>$45</b>, ¿cuánto cuestan <b>5 kilos</b>?",
+    "opciones": ["$\\$75$", "$\\$60$", "$\\$80$", "$\\$55$"],
+    "correcta": 0,
+    "explicacion": "Es <b>Directa</b>. Multiplicamos cruzado:<br>$$ \\begin{aligned} 3 \\text{ kg} &\\rightarrow \\$45 \\\\ 5 \\text{ kg} &\\rightarrow x \\end{aligned} $$<br>$$ x = \\frac{5 \\times 45}{3} = \\textcolor{#2ECC71}{\\mathbf{\\$75}} $$"
+  },
+  {
+    "id": "prop-04",
+    "nivel": "intermedio",
+    "tema": "Regla de Tres Directa",
+    "pregunta": "Un coche recorre <b>120 km</b> en <b>2 horas</b>. A esa velocidad, ¿cuánto recorrerá en <b>5 horas</b>?",
+    "opciones": ["$300 \\text{ km}$", "$240 \\text{ km}$", "$350 \\text{ km}$", "$600 \\text{ km}$"],
+    "correcta": 0,
+    "explicacion": "Es <b>Directa</b> (más horas, más distancia):<br>$$ x = \\frac{5 \\times 120}{2} = \\frac{600}{2} = \\textcolor{#2ECC71}{\\mathbf{300 \\text{ km}}} $$"
+  },
+  {
+    "id": "prop-05",
+    "nivel": "avanzado",
+    "tema": "Regla de Tres Inversa",
+    "pregunta": "<b>2 pintores</b> terminan un muro en <b>6 días</b>. ¿Cuánto tardarían <b>3 pintores</b>?",
+    "opciones": ["$4 \\text{ días}$", "$9 \\text{ días}$", "$3 \\text{ días}$", "$5 \\text{ días}$"],
+    "correcta": 0,
+    "explicacion": "Es <b>Inversa</b> (más gente, menos tiempo). Multiplicamos lineal:<br>$$ \\begin{aligned} 2 \\cdot 6 &= 12 \\text{ (días totales de trabajo)} \\\\ 12 \\div 3 &= \\textcolor{#2ECC71}{\\mathbf{4 \\text{ días}}} \\end{aligned} $$"
+  },
+  {
+    "id": "prop-06",
+    "nivel": "avanzado",
+    "tema": "Regla de Tres Inversa",
+    "pregunta": "A <b>100 km/h</b> llegas en <b>4 horas</b>. Si reduces tu velocidad a <b>50 km/h</b>, ¿cuánto tardarás?",
+    "opciones": ["$8 \\text{ h}$", "$2 \\text{ h}$", "$6 \\text{ h}$", "$10 \\text{ h}$"],
+    "correcta": 0,
+    "explicacion": "Es <b>Inversa</b>. Si vas a la mitad de velocidad, tardas el doble:<br>$$ \\begin{aligned} 100 \\cdot 4 &= 400 \\text{ (distancia)} \\\\ 400 \\div 50 &= \\textcolor{#2ECC71}{\\mathbf{8 \\text{ horas}}} \\end{aligned} $$"
+  },
+  {
+    "id": "prop-07",
+    "nivel": "básico",
+    "tema": "Concepto de Razón",
+    "pregunta": "En un salón hay <b>2 niños</b> por cada <b>3 niñas</b>. Si hay <b>10 niños</b>, ¿cuántas niñas hay?",
+    "opciones": ["$15$", "$12$", "$20$", "$9$"],
+    "correcta": 0,
+    "explicacion": "Los niños aumentaron 5 veces ($2 \\times 5 = 10$). Las niñas deben aumentar igual:<br>$$ 3 \\times 5 = \\textcolor{#2ECC71}{\\mathbf{15 \\text{ niñas}}} $$"
+  },
+  {
+    "id": "prop-08",
+    "nivel": "intermedio",
+    "tema": "Escalas (Mapas)",
+    "pregunta": "Escala: <b>1 cm = 50 km</b>. <br>Si dos ciudades están a <b>4 cm</b>, ¿cuál es la distancia real?",
+    "opciones": ["$200 \\text{ km}$", "$150 \\text{ km}$", "$100 \\text{ km}$", "$54 \\text{ km}$"],
+    "correcta": 0,
+    "explicacion": "Proporción directa simple:<br>$$ 4 \\text{ cm} \\times 50 \\frac{\\text{km}}{\\text{cm}} = \\textcolor{#2ECC71}{\\mathbf{200 \\text{ km}}} $$"
+  },
+  {
+    "id": "prop-09",
+    "nivel": "avanzado",
+    "tema": "Problema de Comida (Inversa)",
+    "pregunta": "Alimento para <b>4 perros</b> dura <b>12 días</b>. Si adoptas 2 más (total <b>6 perros</b>), ¿cuánto durará?",
+    "opciones": ["$8 \\text{ días}$", "$18 \\text{ días}$", "$6 \\text{ días}$", "$10 \\text{ días}$"],
+    "correcta": 0,
+    "explicacion": "Es <b>Inversa</b> (más bocas, se acaba antes).<br>$$ \\begin{aligned} \\text{Raciones:} &\\quad 4 \\times 12 = 48 \\\\ \\text{Duración:} &\\quad 48 \\div 6 = \\textcolor{#2ECC71}{\\mathbf{8 \\text{ días}}} \\end{aligned} $$"
+  },
+  {
+    "id": "prop-10",
+    "nivel": "intermedio",
+    "tema": "Recetas",
+    "pregunta": "Receta para <b>4 personas</b> usa <b>200g</b> de harina. ¿Cuánta harina para <b>10 personas</b>?",
+    "opciones": ["$500\\text{g}$", "$400\\text{g}$", "$600\\text{g}$", "$800\\text{g}$"],
+    "correcta": 0,
+    "explicacion": "Es <b>Directa</b>. Calculamos la porción por persona o cruzado:<br>$$ x = \\frac{10 \\times 200}{4} = \\frac{2000}{4} = \\textcolor{#2ECC71}{\\mathbf{500\\text{g}}} $$"
+  }
+]

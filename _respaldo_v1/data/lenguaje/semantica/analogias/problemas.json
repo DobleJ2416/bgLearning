@@ -1,0 +1,72 @@
+[
+  {
+    "id": "sem-ana-01",
+    "nivel": "básico",
+    "tema": "Parte - Todo",
+    "pregunta": "Identifica la pareja análoga a: <b>PÁGINA : LIBRO</b>",
+    "opciones": [
+      "Pájaro : Vuelo",
+      "Tecla : Piano",
+      "Madera : Mueble",
+      "Hijo : Padre"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><b>Técnica de la Frase:</b><br>\"La página es una <b>parte física</b> integrante del libro.\"<br>$\\bullet$ ¿El pájaro es parte del vuelo? No (Agente/Acción).<br>$\\bullet$ ¿La madera es parte del mueble? No (Es material).<br>$\\bullet$ ¿La tecla es parte del piano? <b>Sí</b>.<br>Respuesta: <b style='color:#2ECC71;'>Tecla : Piano</b>.</div>"
+  },
+  {
+    "id": "sem-ana-02",
+    "nivel": "básico",
+    "tema": "Causa - Efecto",
+    "pregunta": "Identifica la pareja análoga a: <b>VIRUS : ENFERMEDAD</b>",
+    "opciones": [
+      "Inundación : Lluvia",
+      "Vela : Luz",
+      "Terremoto : Destrucción",
+      "Médico : Curación"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-practice'><b>Relación Lógica:</b><br>\"El virus <b>provoca</b> la enfermedad.\" (Causa $\\to$ Efecto negativo).<br>$\\bullet$ Inundación : Lluvia (Efecto $\\to$ Causa). ¡Orden inverso! ❌<br>$\\bullet$ Terremoto : Destrucción (Causa $\\to$ Efecto negativo). ✅<br>Respuesta: <b style='color:#2ECC71;'>Terremoto : Destrucción</b>.</div>"
+  },
+  {
+    "id": "sem-ana-03",
+    "nivel": "intermedio",
+    "tema": "La Trampa del Orden (ROC)",
+    "pregunta": "Identifica la pareja análoga a: <b>GUANTE : MANO</b>",
+    "opciones": [
+      "Cabeza : Sombrero",
+      "Zapato : Pie",
+      "Reloj : Muñeca",
+      "Bufanda : Cuello"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><b>Ojo con el Orden (O del ROC):</b><br>Relación: Prenda $\\to$ Lugar del cuerpo.<br>A) Cabeza : Sombrero (Lugar $\\to$ Prenda). ❌ ¡Al revés!<br>B) Zapato : Pie (Prenda $\\to$ Lugar). ✅ Correcto.<br>C) Reloj : Muñeca (Accesorio, no prenda de vestir estricta).<br>Respuesta: <b style='color:#2ECC71;'>Zapato : Pie</b>.</div>"
+  },
+  {
+    "id": "sem-ana-04",
+    "nivel": "intermedio",
+    "tema": "Intensidad",
+    "pregunta": "Identifica la pareja análoga a: <b>LLOVIZNA : TORMENTA</b>",
+    "opciones": [
+      "Terremoto : Temblor",
+      "Risa : Carcajada",
+      "Viento : Huracán",
+      "Correr : Trotar"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-practice'><b>Grados de Intensidad:</b><br>Relación: Fenómeno suave $\\to$ Fenómeno intenso.<br>$\\bullet$ Terremoto : Temblor (Intenso $\\to$ Suave). ❌ Orden inverso.<br>$\\bullet$ Viento : Huracán (Podría ser, pero Viento es genérico).<br>$\\bullet$ Risa : Carcajada (Suave $\\to$ Intenso). ✅ Es la más precisa.<br>Respuesta: <b style='color:#2ECC71;'>Risa : Carcajada</b>.</div>"
+  },
+  {
+    "id": "sem-ana-05",
+    "nivel": "avanzado",
+    "tema": "Analogía Abstracta",
+    "pregunta": "Identifica la pareja análoga a: <b>EPÍLOGO : NOVELA</b>",
+    "opciones": [
+      "Inauguración : Festival",
+      "Postre : Almuerzo",
+      "Título : Cuento",
+      "Firma : Carta"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><b>Parte Final:</b><br>\"El epílogo es la <b>última parte</b> que cierra una novela.\"<br>$\\bullet$ Inauguración (Parte inicial). ❌<br>$\\bullet$ Postre (Última parte que cierra un almuerzo). ✅<br>La relación es de finalización o cierre de un proceso/obra.</div>"
+  }
+]

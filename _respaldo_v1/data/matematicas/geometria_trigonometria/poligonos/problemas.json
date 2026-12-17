@@ -1,0 +1,170 @@
+[
+  {
+    "id": "geo-134-01",
+    "nivel": "básico",
+    "tema": "Nombres de Polígonos",
+    "pregunta": "¿Cómo se llama el polígono de 7 lados?",
+    "opciones": [
+      "Heptágono",
+      "Hexágono",
+      "Eneágono",
+      "Decágono"
+    ],
+    "correcta": 0,
+    "explicacion": "Truco de los prefijos griegos: <br>• <b>Hexa</b> = 6. <br>• <b>Hepta</b> = $\\mathbf{\\textcolor{#2ECC71}{7}}$ (La correcta). <br>• <b>Octa</b> = 8 (como <i>Octopus</i>). <br>• <b>Deca</b> = 10 (como <i>Década</i>)."
+  },
+  {
+    "id": "geo-134-02",
+    "nivel": "intermedio",
+    "tema": "Suma de Ángulos Internos",
+    "pregunta": "¿Cuál es la suma de los ángulos internos de un Pentágono?",
+    "opciones": [
+      "540°",
+      "360°",
+      "720°",
+      "180°"
+    ],
+    "correcta": 0,
+    "explicacion": "Fórmula: $180(n - 2)$. Para $n=5$: $$ 180(5 - 2) = 180(3) = \\mathbf{\\textcolor{#4A90E2}{540^\\circ}} $$"
+  },
+  {
+    "id": "geo-134-03",
+    "nivel": "avanzado",
+    "tema": "Ángulo Interior Regular",
+    "pregunta": "¿Cuánto mide cada ángulo interno de un Hexágono Regular?",
+    "opciones": [
+      "120°",
+      "60°",
+      "108°",
+      "135°"
+    ],
+    "correcta": 0,
+    "explicacion": "Suma total para $n=6$: $180(4) = 720^\\circ$. Como es regular, repartimos entre 6: $$ \\frac{720}{6} = \\mathbf{\\textcolor{#2ECC71}{120^\\circ}} $$"
+  },
+  {
+    "id": "geo-134-04",
+    "nivel": "avanzado",
+    "tema": "Número de Diagonales",
+    "pregunta": "¿Cuántas diagonales totales tiene un cuadrado?",
+    "opciones": [
+      "2",
+      "4",
+      "1",
+      "0"
+    ],
+    "correcta": 0,
+    "explicacion": "Fórmula: $D = \\frac{n(n-3)}{2}$. Para $n=4$: $$ \\frac{4(4-3)}{2} = \\frac{4(1)}{2} = \\mathbf{\\textcolor{#E74C3C}{2}} $$ (Forman la X interna)."
+  },
+  {
+    "id": "geo-134-05",
+    "nivel": "intermedio",
+    "tema": "Suma de Ángulos Externos",
+    "pregunta": "¿Cuánto suman los ángulos exteriores de cualquier polígono convexo (sea triángulo, cuadrado o decágono)?",
+    "opciones": [
+      "360°",
+      "180°",
+      "Depende de los lados",
+      "720°"
+    ],
+    "correcta": 0,
+    "explicacion": "Es una propiedad universal: La suma externa de <b>CUALQUIER</b> polígono convexo SIEMPRE es $\\mathbf{\\textcolor{#2ECC71}{360^\\circ}}$."
+  },
+  {
+    "id": "geo-134-06",
+    "nivel": "intermedio",
+    "tema": "Clasificación de Cuadriláteros",
+    "pregunta": "Es un paralelogramo que tiene 4 lados iguales pero NO tiene ángulos de 90°:",
+    "opciones": [
+      "Rombo",
+      "Cuadrado",
+      "Rectángulo",
+      "Trapecio"
+    ],
+    "correcta": 0,
+    "explicacion": "El <b>Rombo</b> es como un cuadrado 'aplastado': tiene lados iguales, pero sus ángulos son oblicuos (no rectos)."
+  },
+  {
+    "id": "geo-134-07",
+    "nivel": "intermedio",
+    "tema": "Propiedades de Diagonales",
+    "pregunta": "¿En qué cuadrilátero las diagonales son perpendiculares (se cruzan formando 90°) pero de diferente tamaño?",
+    "opciones": [
+      "Rombo",
+      "Cuadrado",
+      "Rectángulo",
+      "Romboide"
+    ],
+    "correcta": 0,
+    "explicacion": "En el <b>Rombo</b> las diagonales forman una cruz perfecta ($\\mathbf{\\textcolor{#4A90E2}{90^\\circ}}$) pero una es Mayor ($D$) y otra menor ($d$)."
+  },
+  {
+    "id": "geo-134-08",
+    "nivel": "básico",
+    "tema": "Trapecios",
+    "pregunta": "¿Qué define a un Trapecio?",
+    "opciones": [
+      "Tiene exactamente un par de lados paralelos",
+      "Tiene dos pares de lados paralelos",
+      "No tiene lados paralelos",
+      "Sus lados suman 180"
+    ],
+    "correcta": 0,
+    "explicacion": "El <b>Trapecio</b> tiene solo $\\mathbf{\\textcolor{#E74C3C}{1}}$ par de lados paralelos (las bases). Si tuviera dos pares paralelos, sería un Paralelogramo."
+  },
+  {
+    "id": "geo-134-09",
+    "nivel": "avanzado",
+    "tema": "Cálculo Inverso (Lados)",
+    "pregunta": "La suma de los ángulos internos de un polígono es $1800^\\circ$. ¿Cuántos lados tiene?",
+    "opciones": [
+      "12 lados (Dodecágono)",
+      "10 lados (Decágono)",
+      "20 lados (Icoságono)",
+      "15 lados"
+    ],
+    "correcta": 0,
+    "explicacion": "Despejamos $n$: $$ \\begin{aligned} 180(n - 2) &= 1800 \\\\ n - 2 &= 10 \\\\ n &= \\mathbf{\\textcolor{#2ECC71}{12}} \\end{aligned} $$"
+  },
+  {
+    "id": "geo-134-10",
+    "nivel": "intermedio",
+    "tema": "Ángulo Exterior Regular",
+    "pregunta": "¿Cuánto mide cada ángulo exterior de un Octágono regular?",
+    "opciones": [
+      "45°",
+      "135°",
+      "60°",
+      "90°"
+    ],
+    "correcta": 0,
+    "explicacion": "Como la suma externa total SIEMPRE es $360^\\circ$, dividimos entre los 8 lados: $$ \\frac{360}{8} = \\mathbf{\\textcolor{#2ECC71}{45^\\circ}} $$"
+  },
+  {
+    "id": "geo-134-11",
+    "nivel": "básico",
+    "tema": "Área de Polígono Regular",
+    "pregunta": "¿Cuál es la fórmula para calcular el área de un polígono regular (pentágono, hexágono, etc.)?",
+    "opciones": [
+      "(Perímetro × Apotema) / 2",
+      "Lado × Lado",
+      "Base × Altura",
+      "Perímetro × Lado"
+    ],
+    "correcta": 0,
+    "explicacion": "La fórmula estándar es: $$ A = \\frac{\\text{Perímetro} \\cdot \\text{Apotema}}{2} $$ Donde la 'apotema' es la distancia del centro al lado."
+  },
+  {
+    "id": "geo-134-12",
+    "nivel": "intermedio",
+    "tema": "Área de Trapecio",
+    "pregunta": "Calcula el área de un trapecio con Base mayor $B=10$, base menor $b=6$ y altura $h=4$.",
+    "opciones": [
+      "32",
+      "64",
+      "16",
+      "24"
+    ],
+    "correcta": 0,
+    "explicacion": "Promedio de bases por altura: $$ A = \\frac{10 + 6}{2} \\cdot 4 = \\frac{16}{2} \\cdot 4 = 8 \\cdot 4 = \\mathbf{\\textcolor{#2ECC71}{32}} $$"
+  }
+]

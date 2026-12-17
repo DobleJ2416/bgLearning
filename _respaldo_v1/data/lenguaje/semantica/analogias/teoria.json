@@ -1,0 +1,24 @@
+{
+  "meta": {
+    "materia": "Lenguaje",
+    "bloque": "Semántica",
+    "tema": "Analogías Verbales"
+  },
+  "contenido": [
+    {
+      "titulo": "1. El Secreto: La Frase Puente",
+      "texto": "No adivines. Construye una oración lógica que una las dos palabras y úsala como molde.",
+      "formula": "<div class='example-card is-theory'><div style='text-align:center; font-size:1.1em; margin-bottom:10px;'>Caso: <b style='color:#F1C40F;'>PILOTO : AVIÓN</b></div><div style='display:flex; flex-direction:column; gap:8px;'><div style='background:rgba(52, 152, 219, 0.1); border-left:4px solid #3498DB; padding:10px; border-radius:4px;'><div style='font-weight:bold; color:#3498DB; font-size:0.9em;'>Paso 1: Crea la frase (Relación)</div><div style='font-size:0.95em;'>\"El piloto <b style='color:#F39C12;'>conduce</b> el avión.\"</div></div><div style='text-align:center; font-size:1.2em;'>⬇️</div><div style='background:rgba(46, 204, 113, 0.1); border-left:4px solid #2ECC71; padding:10px; border-radius:4px;'><div style='font-weight:bold; color:#2ECC71; font-size:0.9em;'>Paso 2: Prueba la frase en las opciones</div><div style='font-size:0.95em; margin-bottom:4px;'>A) Maestro : Escuela $\\to$ \"¿El maestro <b>conduce</b> la escuela?\" <span style='color:#E74C3C;'>❌ No</span></div><div style='font-size:0.95em;'>B) Maquinista : Tren $\\to$ \"¿El maquinista <b>conduce</b> el tren?\" <span style='color:#2ECC71;'>✅ Sí</span></div></div></div></div>"
+    },
+    {
+      "titulo": "2. Estrategia ROC (Los 3 Filtros)",
+      "texto": "Para asegurar tu respuesta, verifica siempre estos tres puntos en orden.",
+      "formula": "<div class='example-card is-theory'><div style='display:grid; grid-template-columns: 1fr 1fr 1fr; gap:8px;'><div style='background:rgba(231, 76, 60, 0.1); border:1px solid #E74C3C; padding:8px; border-radius:6px; text-align:center;'><div style='color:#E74C3C; font-weight:bold; font-size:1.5em;'>R</div><div style='font-size:0.85em; font-weight:bold; margin-bottom:2px;'>Relación</div><div style='font-size:0.75em; opacity:0.8;'>¿Qué tienen que ver? (Causa, Parte...)</div></div><div style='background:rgba(52, 152, 219, 0.1); border:1px solid #3498DB; padding:8px; border-radius:6px; text-align:center;'><div style='color:#3498DB; font-weight:bold; font-size:1.5em;'>O</div><div style='font-size:0.85em; font-weight:bold; margin-bottom:2px;'>Orden</div><div style='font-size:0.75em; opacity:0.8;'>Si es A $\\to$ B, la respuesta debe ser A $\\to$ B.</div></div><div style='background:rgba(155, 89, 182, 0.1); border:1px solid #9B59B6; padding:8px; border-radius:6px; text-align:center;'><div style='color:#9B59B6; font-weight:bold; font-size:1.5em;'>C</div><div style='font-size:0.85em; font-weight:bold; margin-bottom:2px;'>Carácter</div><div style='font-size:0.75em; opacity:0.8;'>Naturaleza. (Líquidos, Personas...)</div></div></div></div>"
+    },
+    {
+      "titulo": "3. Tipos Clásicos de Analogías",
+      "texto": "Estas son las 6 relaciones que aparecen en el 90% de los exámenes.",
+      "formula": "<div class='example-card is-theory'><table style='width:100%; border-collapse:collapse; font-size:0.9em;'><tr style='background:#2C3E50; color:white;'><th style='padding:8px; border:1px solid #444;'>Tipo</th><th style='padding:8px; border:1px solid #444;'>Ejemplo Base</th><th style='padding:8px; border:1px solid #444;'>Lógica</th></tr><tr><td style='padding:8px; border:1px solid #444; font-weight:bold;'>Sinonimia</td><td style='padding:8px; border:1px solid #444;'>Apretar : Oprimir</td><td style='padding:8px; border:1px solid #444;'>Significan lo mismo. (=)</td></tr><tr><td style='padding:8px; border:1px solid #444; font-weight:bold;'>Antonimia</td><td style='padding:8px; border:1px solid #444;'>Albo : Azabache</td><td style='padding:8px; border:1px solid #444;'>Opuestos (Blanco : Negro). (≠)</td></tr><tr><td style='padding:8px; border:1px solid #444; font-weight:bold;'>Parte - Todo</td><td style='padding:8px; border:1px solid #444;'>Página : Libro</td><td style='padding:8px; border:1px solid #444;'>Uno integra al otro. (⊂)</td></tr><tr><td style='padding:8px; border:1px solid #444; font-weight:bold;'>Causa - Efecto</td><td style='padding:8px; border:1px solid #444;'>Virus : Enfermedad</td><td style='padding:8px; border:1px solid #444;'>Uno provoca al otro. ($\\to$)</td></tr><tr><td style='padding:8px; border:1px solid #444; font-weight:bold;'>Agente - Lugar</td><td style='padding:8px; border:1px solid #444;'>Juez : Juzgado</td><td style='padding:8px; border:1px solid #444;'>Donde trabaja o está. (📍)</td></tr><tr><td style='padding:8px; border:1px solid #444; font-weight:bold;'>Herramienta</td><td style='padding:8px; border:1px solid #444;'>Pintor : Pincel</td><td style='padding:8px; border:1px solid #444;'>Lo que usa para trabajar. (🛠️)</td></tr></table></div>"
+    }
+  ]
+}

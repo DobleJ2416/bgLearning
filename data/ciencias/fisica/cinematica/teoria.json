@@ -1,0 +1,240 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "cien-fisica-cinematica",
+    "materia": "Ciencias Experimentales",
+    "bloque": "Física",
+    "tema": "Cinemática Completa (MRU, MRUA, Caída Libre)",
+    "niveles": [
+      "secundaria",
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": []
+  },
+  "secciones": [
+    {
+      "id": "conceptos-basicos-teoria",
+      "titulo": "Conceptos Básicos: Teoría",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La cinemática estudia el movimiento sin preguntar 'por qué'. Distinguimos dos bases:"
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "**Distancia (**$d$**):** Escalar. Total recorrido.\n**Desplazamiento (**$\\Delta x$**):** Vector. Linea recta Inicio $\\to$ Fin."
+        }
+      ]
+    },
+    {
+      "id": "mru-velocidad-constante-teoria",
+      "titulo": "MRU (Velocidad Constante): Teoría",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "El objeto avanza en línea recta y su velocidad NUNCA cambia. Aceleración = 0."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "titulo": "Fórmula Única",
+          "texto": "$v = \\frac{d}{t}$\nRecorre distancias iguales en tiempos iguales."
+        }
+      ]
+    },
+    {
+      "id": "mru-practica",
+      "titulo": "MRU: Práctica",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Un tren viaja a $20 m/s$. ¿Cuánto recorre en 1 minuto?"
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "titulo": "Ojo con las unidades",
+          "texto": "$t = 1 \\text{ min} = 60 \\text{ s}$\n$d = v \\cdot t = 20 \\cdot 60 = \\mathbf{1200 \\text{ metros}}$"
+        }
+      ]
+    },
+    {
+      "id": "mrua-aceleracion-teoria",
+      "titulo": "MRUA (Aceleración): Teoría",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Aquí la velocidad SÍ cambia. Aparece la **Aceleración (**$a$**)**, que nos dice qué tan rápido aumenta o disminuye la velocidad."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "titulo": "Definición",
+          "texto": "$a = \\frac{v_f - v_i}{t}$\n($v_f$: Vel. Final, $v_i$: Vel. Inicial)."
+        }
+      ]
+    },
+    {
+      "id": "las-3-formulas-sagradas-del-mrua",
+      "titulo": "Las 3 Fórmulas Sagradas del MRUA",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Dependiendo de qué dato te falte, usas una u otra:"
+        },
+        {
+          "tipo": "pasos",
+          "lista": [
+            {
+              "titulo": "Sin Distancia",
+              "tono": "principal",
+              "detalle": "$v_f = v_i + a t$"
+            },
+            {
+              "titulo": "Sin Aceleración",
+              "tono": "principal",
+              "detalle": "$d = (\\frac{v_i + v_f}{2})t$"
+            },
+            {
+              "titulo": "Sin Tiempo",
+              "tono": "principal",
+              "detalle": "$v_f^2 = v_i^2 + 2ad$"
+            },
+            {
+              "titulo": "La Clásica",
+              "tono": "principal",
+              "detalle": "$d = v_i t + \\frac{1}{2} a t^2$"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mrua-practica",
+      "titulo": "MRUA: Práctica",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Un auto parte del reposo ($v_i=0$) y acelera a $3 m/s^2$ durante $5 s$. ¿Qué distancia recorrió?"
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "titulo": "Usamos la Clásica",
+          "texto": "$d = (0)(5) + \\frac{1}{2}(3)(5)^2$\n$d = 0 + 0.5(3)(25) = \\mathbf{37.5 \\text{ m}}$"
+        }
+      ]
+    },
+    {
+      "id": "caida-libre-teoria",
+      "titulo": "Caída Libre: Teoría",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Es un MRUA vertical donde la aceleración siempre es la gravedad ($g$)."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "titulo": "**Gravedad (**$g$**):**",
+          "texto": "$\\approx 9.81 m/s^2$ (Hacia abajo).\n**Truco:** Si 'se deja caer', $v_i = 0$."
+        }
+      ]
+    },
+    {
+      "id": "caida-libre-practica",
+      "titulo": "Caída Libre: Práctica",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Dejas caer una piedra desde un puente y tarda $3s$ en tocar el agua. ¿Altura del puente?"
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "titulo": "**Fórmula de Altura (**$h$**):**",
+          "texto": "$h = \\frac{1}{2} g t^2$\n$h = 0.5(9.8)(3^2) = 0.5(9.8)(9)$\n$h = \\mathbf{44.1 \\text{ metros}}$"
+        }
+      ]
+    }
+  ]
+}

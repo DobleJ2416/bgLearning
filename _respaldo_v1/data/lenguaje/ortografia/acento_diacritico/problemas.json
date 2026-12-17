@@ -1,0 +1,72 @@
+[
+  {
+    "id": "ort-dia-01",
+    "nivel": "básico",
+    "tema": "Tú vs Tu",
+    "pregunta": "Selecciona la oración correctamente escrita:",
+    "opciones": [
+      "Tú casa es muy bonita.",
+      "Tu eres mi mejor amigo.",
+      "Tú debes estudiar más.",
+      "Tu no sabes nada."
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-theory'><b>Pronombre vs Posesivo:</b><br>$\\bullet$ <b>Tú</b> (con tilde) reemplaza a la persona: \"<b>Tú</b> debes...\".<br>$\\bullet$ <b>Tu</b> (sin tilde) indica posesión: \"<b>Tu</b> casa...\".<br>La opción C es la única correcta porque se refiere a la persona.</div>"
+  },
+  {
+    "id": "ort-dia-02",
+    "nivel": "básico",
+    "tema": "Él vs El",
+    "pregunta": "¿En qué caso 'El' debe llevar tilde ('Él')?",
+    "opciones": [
+      "Cuando acompaña a un sustantivo (El coche).",
+      "Cuando se refiere a una persona (Pronombre).",
+      "Nunca lleva tilde, es un monosílabo.",
+      "Cuando empieza la oración."
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-practice'><b>La Persona lleva la tilde:</b><br>Escribimos <b style='color:#3498DB;'>Él</b> cuando hablamos de 'He' (él hizo, para él).<br>Escribimos <b>El</b> cuando es artículo (el perro, el sol).</div>"
+  },
+  {
+    "id": "ort-dia-03",
+    "nivel": "intermedio",
+    "tema": "Acento Enfático (Pregunta Indirecta)",
+    "pregunta": "Analiza la frase: 'No sé <b>cuándo</b> volverá'. ¿Por qué 'cuándo' lleva tilde?",
+    "opciones": [
+      "Está mal escrita, no debería llevarla.",
+      "Porque es una palabra esdrújula.",
+      "Porque tiene valor interrogativo (Pregunta Indirecta).",
+      "Porque termina en vocal."
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-theory'><b>La Pregunta Escondida:</b><br>Aunque no veas los signos (¿?), la intención es preguntar por el tiempo.<br>Las palabras <i>Qué, Cómo, Cuándo, Dónde</i> siempre llevan tilde si hay <b>fuerza interrogativa</b> o exclamativa.</div>"
+  },
+  {
+    "id": "ort-dia-04",
+    "nivel": "intermedio",
+    "tema": "Más vs Mas",
+    "pregunta": "Completa la frase: 'Quise comprarlo, ___ no tenía dinero'.",
+    "opciones": [
+      "más",
+      "mas",
+      "máz",
+      "ma's"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-practice'><b>El falso amigo:</b><br>$\\bullet$ <b style='color:#E74C3C;'>Más</b> (con tilde) = Cantidad (+).<br>$\\bullet$ <b style='color:#95A5A6;'>Mas</b> (sin tilde) = Pero.<br>En este caso, puedes sustituirlo por 'pero': \"Quise... <b>pero</b> no tenía dinero\". Por tanto, es 'mas' sin tilde.</div>"
+  },
+  {
+    "id": "ort-dia-05",
+    "nivel": "avanzado",
+    "tema": "Sí vs Si",
+    "pregunta": "¿En cuál de las siguientes opciones 'Si/Sí' está usado INCORRECTAMENTE?",
+    "opciones": [
+      "Él volvió en sí después del desmayo.",
+      "Si estudias, aprobarás.",
+      "Dijo que si quería ir.",
+      "Si, acepto casarme contigo."
+    ],
+    "correcta": 3,
+    "explicacion": "<div class='example-card is-theory'><b>Afirmación vs Condición:</b><br>$\\bullet$ <b>Sí</b> (tilde): Afirmación (\"Sí quiero\") o Pronombre reflexivo (\"Volvió en sí\").<br>$\\bullet$ <b>Si</b> (sin tilde): Condición (\"Si llueve\") o Nota musical.<br>La opción D es una afirmación, por lo que debería ser: \"<b>Sí</b>, acepto\".</div>"
+  }
+]

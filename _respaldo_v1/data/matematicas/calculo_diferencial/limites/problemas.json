@@ -1,0 +1,142 @@
+[
+  {
+    "id": "calc-161-01",
+    "nivel": "básico",
+    "tema": "Concepto de Límite",
+    "pregunta": "¿Qué describe realmente un Límite en matemáticas?",
+    "opciones": [
+      "La TENDENCIA: A qué altura se acerca la función, sin importar si llega a tocar el punto",
+      "El valor exacto de la función en ese punto (f(x))",
+      "El valor máximo que alcanza la gráfica",
+      "Una asíntota vertical obligatoria"
+    ],
+    "correcta": 0,
+    "explicacion": "El límite estudia la <b>proximidad</b>. Nos interesa qué pasa 'cerquita' del punto (el camino), no necesariamente lo que pasa en el destino final."
+  },
+  {
+    "id": "lim-01",
+    "nivel": "básico",
+    "tema": "Evaluación Directa",
+    "pregunta": "Calcula el límite: $\\lim_{x \\to 2} (3x^2 - 5)$",
+    "opciones": [
+      "7",
+      "1",
+      "6",
+      "0"
+    ],
+    "correcta": 0,
+    "explicacion": "No hay peligros (divisiones por cero). Sustitución directa:<br>$$ 3(\\mathbf{\\textcolor{#4A90E2}{2}})^2 - 5 = 3(4) - 5 = \\mathbf{\\textcolor{#2ECC71}{7}} $$"
+  },
+  {
+    "id": "calc-161-02",
+    "nivel": "intermedio",
+    "tema": "Límite Indeterminado (0/0)",
+    "pregunta": "Calcula el límite: $\\lim_{x \\to 2} \\frac{x^2 - 4}{x - 2}$",
+    "opciones": [
+      "4",
+      "0",
+      "Indefinido",
+      "2"
+    ],
+    "correcta": 0,
+    "explicacion": "Factorizamos la diferencia de cuadrados y cancelamos el problema $\\mathbf{\\textcolor{#E74C3C}{(x-2)}}$:<br>$$ \\begin{aligned} \\lim_{x \\to 2} \\frac{\\mathbf{\\textcolor{#E74C3C}{(x-2)}}(x+2)}{\\mathbf{\\textcolor{#E74C3C}{(x-2)}}} &= \\mathbf{\\textcolor{#4A90E2}{2}} + 2 \\\\[0.5em] \\lim_{x \\to 2} (x+2) &= \\mathbf{\\textcolor{#2ECC71}{4}} \\end{aligned} $$"
+  },
+  {
+    "id": "calc-161-03",
+    "nivel": "intermedio",
+    "tema": "Límite al Infinito (Grados Iguales)",
+    "pregunta": "Calcula el límite: $\\lim_{x \\to \\infty} \\frac{3x^2 + 1}{x^2 - 5}$",
+    "opciones": [
+      "3",
+      "0",
+      "Infinito",
+      "1"
+    ],
+    "correcta": 0,
+    "explicacion": "Guerra de Grados: El exponente arriba ($x^2$) es igual al de abajo ($x^2$). Es un <b>Empate</b>.<br>El resultado es la división de sus coeficientes:<br>$$ \\frac{\\mathbf{\\textcolor{#2ECC71}{3}}}{1} = \\mathbf{\\textcolor{#2ECC71}{3}} $$"
+  },
+  {
+    "id": "calc-161-04",
+    "nivel": "intermedio",
+    "tema": "Límite al Infinito (Gana Abajo)",
+    "pregunta": "¿Cuál es el límite cuando $x \\to \\infty$ de $f(x) = \\frac{x + 1}{x^2}$?",
+    "opciones": [
+      "0",
+      "1",
+      "Infinito",
+      "Indefinido"
+    ],
+    "correcta": 0,
+    "explicacion": "Guerra de Grados: El grado de abajo ($x^2$) es mayor que el de arriba ($x^1$).<br><b>Gana Abajo:</b> Dividir entre un número gigante hace que el resultado tienda a $\\mathbf{\\textcolor{#2ECC71}{0}}$."
+  },
+  {
+    "id": "calc-161-05",
+    "nivel": "avanzado",
+    "tema": "Límites Laterales",
+    "pregunta": "Si $\\lim_{x \\to 3^-} f(x) = 5$ y $\\lim_{x \\to 3^+} f(x) = 8$, ¿cuánto vale el límite global en $x=3$?",
+    "opciones": [
+      "No existe",
+      "5",
+      "8",
+      "13"
+    ],
+    "correcta": 0,
+    "explicacion": "Para que el límite exista, los dos caminos deben encontrarse.<br>$$ \\text{Izq } (\\mathbf{\\textcolor{#E74C3C}{5}}) \\neq \\text{Der } (\\mathbf{\\textcolor{#4A90E2}{8}}) $$<br>El puente está roto. El límite <b>No Existe</b>."
+  },
+  {
+    "id": "calc-161-06",
+    "nivel": "avanzado",
+    "tema": "Racionalización",
+    "pregunta": "Calcula el límite: $\\lim_{x \\to 0} \\frac{\\sqrt{x+1} - 1}{x}$",
+    "opciones": [
+      "1/2",
+      "0",
+      "1",
+      "Indefinido"
+    ],
+    "correcta": 0,
+    "explicacion": "Al multiplicar por el conjugado $\\frac{\\sqrt{x+1}+1}{\\sqrt{x+1}+1}$, el problema $x$ se cancela y queda:<br>$$ \\lim_{x \\to 0} \\frac{1}{\\sqrt{x+1}+1} = \\frac{1}{\\sqrt{1}+1} = \\mathbf{\\textcolor{#2ECC71}{\\frac{1}{2}}} $$"
+  },
+  {
+    "id": "calc-161-08",
+    "nivel": "intermedio",
+    "tema": "Continuidad",
+    "pregunta": "¿Qué condiciones se requieren para que $f(x)$ sea continua en $x=c$?",
+    "opciones": [
+      "1. f(c) existe. 2. El límite existe. 3. Límite = f(c)",
+      "f(c) existe y el límite es infinito",
+      "La función es derivable en todo punto",
+      "Que no tenga números negativos"
+    ],
+    "correcta": 0,
+    "explicacion": "Es la 'Trinidad de la Continuidad':<br>1. El punto existe (está pintado).<br>2. El camino llega ahí (límite).<br>3. <b>Punto = Límite</b> (no hay salto)."
+  },
+  {
+    "id": "calc-161-07",
+    "nivel": "avanzado",
+    "tema": "Límite Trigonométrico Especial",
+    "pregunta": "Calcula el límite: $\\lim_{x \\to 0} \\frac{\\sin(5x)}{x}$",
+    "opciones": [
+      "5",
+      "1",
+      "0",
+      "Indefinido"
+    ],
+    "correcta": 0,
+    "explicacion": "Usamos la propiedad reina de trigonometría: $\\lim_{x \\to 0} \\frac{\\sin(\\mathbf{k}x)}{x} = \\mathbf{k}$.<br>Aquí $\\mathbf{k=5}$, por lo tanto el límite es $\\mathbf{\\textcolor{#2ECC71}{5}}$."
+  },
+  {
+    "id": "calc-161-09",
+    "nivel": "avanzado",
+    "tema": "Límite Valor Absoluto",
+    "pregunta": "Calcula $\\lim_{x \\to 0} \\frac{|x|}{x}$",
+    "opciones": [
+      "No existe",
+      "1",
+      "-1",
+      "0"
+    ],
+    "correcta": 0,
+    "explicacion": "Analiza los laterales:<br>$\\bullet$ Derecha ($x>0$): $x/x = \\mathbf{\\textcolor{#4A90E2}{1}}$<br>$\\bullet$ Izquierda ($x<0$): $-x/x = \\mathbf{\\textcolor{#E74C3C}{-1}}$<br>Son distintos, por lo tanto <b>No Existe</b>."
+  }
+]

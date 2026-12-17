@@ -1,0 +1,20 @@
+[
+  {
+    "id": "ing-art-01",
+    "nivel": "básico",
+    "tema": "A vs An",
+    "pregunta": "Choose the correct article: 'She wants to buy ______ orange.'",
+    "opciones": ["a", "an", "the", "two"],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #E67E22; padding-left:10px; background:rgba(230, 126, 34, 0.05); padding:8px;'><div style='color:#D35400; font-weight:bold;'>🍎 Pista: Vocal</div>La palabra 'orange' comienza con sonido de vocal (o). Por lo tanto, debemos usar <b>an</b> para que suene bien ('An orange').</div></div>"
+  },
+  {
+    "id": "ing-art-02",
+    "nivel": "intermedio",
+    "tema": "Irregular Plurals",
+    "pregunta": "What is the plural form of 'Child'?",
+    "opciones": ["Childs", "Children", "Childrens", "Childes"],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #8E44AD; padding-left:10px; background:rgba(142, 68, 173, 0.05); padding:8px;'><div style='color:#8E44AD; font-weight:bold;'>👶 Pista: Irregular</div>'Child' es un sustantivo irregular. No sigue la regla de la 's'. Su plural correcto es <b>Children</b>. (Ojo: 'Childrens' es incorrecto porque ya es plural).</div></div>"
+  }
+]

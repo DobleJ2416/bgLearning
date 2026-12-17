@@ -1,0 +1,640 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "mate-algebra-lenguaje",
+  "preguntas": [
+    {
+      "id": "mate-algebra-lenguaje-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Traducción (Diferencia)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Traduce al lenguaje algebraico:",
+        "formula": "\\text{El cuadrado de la diferencia de dos números}",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "x^2 - y^2",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "(x - y)^2",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "x - y^2",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "2(x - y)",
+          "esFormula": true
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "Primero agrupamos la resta en paréntesis y luego elevamos:",
+        "formula": "(x - y) \\xrightarrow{\\text{al cuadrado}} \\mathbf{(x - y)^2}"
+      }
+    },
+    {
+      "id": "mate-algebra-lenguaje-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Traducción (Fracciones)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cómo se escribe algebraicamente?",
+        "formula": "\\text{La tercera parte de un número más su consecutivo}",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "\\frac{x}{3} + (x+1)",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "3x + x",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "\\frac{x}{3} + x",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "\\frac{x + x+1}{3}",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Dividimos entre 3 y sumamos el siguiente:",
+        "formula": "\\frac{x}{3} \\xrightarrow{+ (x+1)} \\mathbf{\\frac{x}{3} + (x+1)}"
+      }
+    },
+    {
+      "id": "mate-algebra-lenguaje-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Valor Numérico",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Evalúa la expresión si $a = 3$ y $b = -2$:",
+        "formula": "2a^2 - 3b",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "12",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "24",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "0",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "18",
+          "esFormula": true
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "Sustituimos y operamos por partes:",
+        "formula": "2(9) - 3(-2) \\xrightarrow{\\text{Operar}} 18 - (-6) \\xrightarrow{Sumar} \\mathbf{24}"
+      }
+    },
+    {
+      "id": "mate-algebra-lenguaje-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Traducción (Doble/Mitad)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Traduce el siguiente enunciado:",
+        "formula": "\\text{El doble de un número menos su mitad}",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "2x - \\frac{x}{2}",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "x^2 - \\frac{x}{2}",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "2x - 2",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "\\frac{x}{2} - 2x",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "El doble ($2x$) se resta con la mitad ($\\frac{x}{2}$):",
+        "formula": "2x \\xrightarrow{- \\frac{x}{2}} \\mathbf{2x - \\frac{x}{2}}"
+      }
+    },
+    {
+      "id": "mate-algebra-lenguaje-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Número Par",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál expresión representa algebraicamente a un **número par** cualquiera?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "x + 2",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "2x",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "x^2",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "2x + 1",
+          "esFormula": true
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "Para asegurar que sea par, multiplicamos por 2:",
+        "formula": "x \\xrightarrow{\\times 2} \\mathbf{2x}"
+      }
+    },
+    {
+      "id": "mate-algebra-lenguaje-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Número Impar",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si $2n$ es un número par, ¿cómo se representa un **número impar**?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "3n",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "2n + 1",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "n + 1",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "\\frac{n}{2}",
+          "esFormula": true
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "A un par le sumamos 1 para hacerlo impar:",
+        "formula": "2n \\xrightarrow{+1} \\mathbf{2n + 1}"
+      }
+    },
+    {
+      "id": "mate-algebra-lenguaje-007",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Traducción Compleja",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Selecciona la traducción correcta:",
+        "formula": "\\text{La raíz cuadrada de la suma de los cuadrados}",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "\\sqrt{x^2 + y^2}",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "\\sqrt{(x + y)^2}",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "x + y",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "\\sqrt{x} + \\sqrt{y}",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Construimos paso a paso:",
+        "formula": "(x^2 + y^2) \\xrightarrow{\\text{Raíz Global}} \\mathbf{\\sqrt{x^2 + y^2}}"
+      }
+    },
+    {
+      "id": "mate-algebra-lenguaje-008",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Valor Numérico (Negativos)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "⚠️ Cuidado con el signo. Encuentra el valor si $x = 4$:",
+        "formula": "-x^2",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "16",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "-16",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "8",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "-8",
+          "esFormula": true
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "El signo está *fuera* de la potencia:",
+        "formula": "4^2 = 16 \\xrightarrow{\\text{Agregar } -} \\mathbf{-16}"
+      }
+    },
+    {
+      "id": "mate-algebra-lenguaje-009",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Producto",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cómo se escribe algebraicamente?",
+        "formula": "\\text{El producto de dos números}",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "x + y",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "\\frac{x}{y}",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "xy",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "x - y",
+          "esFormula": true
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "La unión de variables indica multiplicación:",
+        "formula": "x \\times y \\xrightarrow{\\text{Simplificar}} \\mathbf{xy}"
+      }
+    },
+    {
+      "id": "mate-algebra-lenguaje-010",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Edades",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si Juan tiene $x$ años, ¿qué edad tendrá **dentro de 10 años**?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "x - 10",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "10x",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "x + 10",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "\\frac{x}{10}",
+          "esFormula": true
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "El tiempo futuro suma edad:",
+        "formula": "x \\xrightarrow{+10 \\text{ años}} \\mathbf{x + 10}"
+      }
+    },
+    {
+      "id": "mate-algebra-lenguaje-r-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Lenguaje Algebraico",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Traduce al lenguaje algebraico: 'El cuadrado de la diferencia de dos números'.",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "x² - y²",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "(x - y)²",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "x - y²",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "2(x - y)",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "Primero se expresa la diferencia (resta) dentro de un paréntesis (x-y) y luego se eleva todo al cuadrado."
+      }
+    },
+    {
+      "id": "mate-algebra-lenguaje-r-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Lenguaje Algebraico",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cómo se escribe 'La tercera parte de un número más su consecutivo'?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "x/3 + (x+1)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "3x + x",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "x/3 + x",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "(x + x+1)/3",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "La tercera parte es división entre 3 (x/3). El consecutivo de un número cualquiera 'x' es 'x+1'."
+      }
+    },
+    {
+      "id": "mate-algebra-lenguaje-r-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Valor Numérico",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Evalúa la expresión 2a² - 3b si a = 3 y b = -2.",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "12",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "24",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "0",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "18",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "Sustituimos: 2(3)² - 3(-2). Primero potencia: 2(9) = 18. Luego resta con negativo: -3(-2) = +6. Total: 18 + 6 = 24."
+      }
+    }
+  ]
+}

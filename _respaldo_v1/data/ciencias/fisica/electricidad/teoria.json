@@ -1,0 +1,49 @@
+{
+  "meta": {
+    "materia": "Física",
+    "bloque": "Electricidad y Circuitos",
+    "tema": "Electrostática y Electrodinámica"
+  },
+  "contenido": [
+    {
+      "titulo": "1.1.1 Carga Eléctrica y Ley de Coulomb",
+      "texto": "Cargas iguales se repelen, opuestas se atraen. La Ley de Coulomb calcula esa fuerza.",
+      "formula": "<div class='example-card is-theory'><div style='text-align:center; margin-bottom:8px;'>$$ F = k \\frac{q_1 \\cdot q_2}{r^2} $$</div>$\\bullet$ <b style='color:#3498DB;'>$F$:</b> Fuerza ($N$).<br>$\\bullet$ <b style='color:#2ECC71;'>$k$:</b> Constante ($9 \\times 10^9$).<br>$\\bullet$ <b style='color:#E74C3C;'>$r$:</b> Distancia. Si se duplica, la fuerza cae 4 veces.</div>"
+    },
+    {
+      "titulo": "1.2.1 Campo Eléctrico ($E$)",
+      "texto": "Es el 'aura' invisible alrededor de una carga. Define hacia dónde se movería una carga positiva si la soltamos ahí.",
+      "formula": "<div class='example-card is-theory'><div style='text-align:center; margin-bottom:8px;'>$$ E = \\frac{F}{q} $$</div><b>Las Flechas del Campo:</b><br>$\\bullet$ <b style='color:#E74C3C;'>SALEN</b> de las Cargas Positivas (+).<br>$\\bullet$ <b style='color:#3498DB;'>ENTRAN</b> a las Cargas Negativas (-).</div>"
+    },
+    {
+      "titulo": "2.1.1 Corriente Eléctrica ($I$)",
+      "texto": "Es el flujo de electrones por un conductor. Imagínalo como el agua corriendo por una tubería.",
+      "formula": "<div class='example-card is-theory'><div style='text-align:center; margin-bottom:8px;'>$$ I = \\frac{q}{t} $$</div>Cantidad de carga ($q$) por segundo ($t$).<br><div style='border-top:1px solid rgba(150,150,150,0.3); padding-top:5px; margin-top:5px;'> Unidad: <b style='color:#2ECC71;'>Amperio ($A$)</b></div></div>"
+    },
+    {
+      "titulo": "2.1.2 Resistividad (La Constitución del Cable)",
+      "texto": "No todos los cables son iguales. La resistencia depende de su forma y material.",
+      "formula": "<div class='example-card is-theory'><div style='text-align:center; margin-bottom:8px;'>$$ R = \\rho \\frac{L}{A} $$</div>$\\bullet$ <b style='color:#E74C3C;'>Más Largo ($L$):</b> Más resistencia (cuesta más pasar).<br>$\\bullet$ <b style='color:#2ECC71;'>Más Grueso ($A$):</b> Menos resistencia (pasan fácil).<br>$\\bullet$ <b style='color:#3498DB;'>$\\rho$ (Rho):</b> Material (Cobre, Oro, etc.).</div>"
+    },
+    {
+      "titulo": "2.2.1 Ley de Ohm (La Sagrada)",
+      "texto": "La fórmula reina. Relaciona Voltaje, Corriente y Resistencia.",
+      "formula": "<div class='example-card is-theory'><div style='text-align:center; margin-bottom:8px;'><b style='color:#3498DB; font-size:1.2em;'>$$ V = I \\cdot R $$</b></div><b style='color:#E74C3C;'>Mnemotecnia:</b> Victoria = Reina de Inglaterra.<br>$\\bullet$ <b style='color:#3498DB;'>$V$:</b> Voltaje (Presión).<br>$\\bullet$ <b style='color:#3498DB;'>$I$:</b> Corriente (Flujo).<br>$\\bullet$ <b style='color:#3498DB;'>$R$:</b> Resistencia (Oposición).</div>"
+    },
+    {
+      "titulo": "3.1.1 Circuitos en Serie",
+      "texto": "Un solo camino. Si un foco se funde, se apagan todos.",
+      "formula": "<div class='example-card is-theory'><ul style='padding-left:15px; margin:0;'><li><b>Corriente ($I$):</b> La <b style='color:#2ECC71;'>MISMA</b> en todo el circuito.</li><li><b>Voltaje ($V$):</b> Se reparte ($V_T = V_1 + V_2$).</li><li><b>Resistencia ($R_T$):</b> Se suma ($R_T = R_1 + R_2$).</li></ul></div>"
+    },
+    {
+      "titulo": "3.1.2 Circuitos en Paralelo",
+      "texto": "Varios caminos independientes. Si uno falla, los otros siguen funcionando.",
+      "formula": "<div class='example-card is-theory'><ul style='padding-left:15px; margin:0;'><li><b>Voltaje ($V$):</b> El <b style='color:#2ECC71;'>MISMO</b> en cada rama.</li><li><b>Corriente ($I$):</b> Se reparte por los caminos.</li><li><b>Resistencia ($R_T$):</b> Disminuye. ($1/R_T = 1/R_1 + 1/R_2$).</li></ul></div>"
+    },
+    {
+      "titulo": "4.1.1 Potencia Eléctrica ($P$)",
+      "texto": "¿Cuánto gasta tu aparato? Es la velocidad de consumo de energía.",
+      "formula": "<div class='example-card is-theory'><div style='text-align:center; margin-bottom:8px;'>$$ P = V \\cdot I $$</div><div style='border-top:1px solid rgba(150,150,150,0.3); padding-top:5px; margin-top:5px;'> Unidad: <b style='color:#2ECC71;'>Watt ($W$)</b></div></div>"
+    }
+  ]
+}

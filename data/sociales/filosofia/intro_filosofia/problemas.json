@@ -1,0 +1,471 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "soci-filosofia-intro-filosofia",
+  "preguntas": [
+    {
+      "id": "soci-filosofia-intro-filosofia-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Definición Etimológica",
+      "seccionTeoriaId": "el-origen-del-mito-al-logos",
+      "enunciado": {
+        "texto": "¿Cuál es el significado etimológico de la palabra **Filosofía**, proveniente de los vocablos griegos 'philos' y 'sophia'?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Amor por la ciencia", "esFormula": false },
+        { "id": "b", "texto": "Estudio de la mente", "esFormula": false },
+        { "id": "c", "texto": "Amor por la sabiduría", "esFormula": false },
+        { "id": "d", "texto": "Búsqueda de Dios", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "Combina el significado de 'philos' (amor o amistad) y 'sophia' (sabiduría).",
+      "explicacion": {
+        "texto": "La tradición atribuye a Pitágoras el término 'filósofo': no se consideraba dueño absoluto de la sabiduría, sino un buscador o **amante de la sabiduría** ('philos' = amor/amistad, 'sophia' = sabiduría)."
+      }
+    },
+    {
+      "id": "soci-filosofia-intro-filosofia-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Mito vs Logos",
+      "seccionTeoriaId": "el-origen-del-mito-al-logos",
+      "enunciado": {
+        "texto": "¿Cómo se le llama al paso histórico en la Antigua Grecia donde se abandonaron las explicaciones basadas en dioses y leyendas para buscar explicaciones racionales sobre el origen del universo?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Paso del Caos al Cosmos", "esFormula": false },
+        { "id": "b", "texto": "Paso del Mito al Logos", "esFormula": false },
+        { "id": "c", "texto": "Paso de la Fe a la Ciencia", "esFormula": false },
+        { "id": "d", "texto": "Paso del Politeísmo al Monoteísmo", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "En griego, 'logos' significa palabra, discurso lógico o razón.",
+      "explicacion": {
+        "texto": "El **paso del Mito al Logos** (siglo VI a.C.) marca el nacimiento de la filosofía occidental: el pensamiento abandona los relatos fantásticos y comienza a explicar la realidad mediante la razón, la observación y el argumento."
+      }
+    },
+    {
+      "id": "soci-filosofia-intro-filosofia-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Ramas de la Filosofía",
+      "seccionTeoriaId": "las-ramas-de-la-filosofia-el-mapa",
+      "enunciado": {
+        "texto": "¿Qué rama de la filosofía se encarga de estudiar la naturaleza, el origen y la validez del **conocimiento** humano?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Ontología", "esFormula": false },
+        { "id": "b", "texto": "Ética", "esFormula": false },
+        { "id": "c", "texto": "Epistemología", "esFormula": false },
+        { "id": "d", "texto": "Estética", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "Proviene del griego 'episteme', que significa conocimiento riguroso o ciencia.",
+      "explicacion": {
+        "texto": "La **Epistemología** (o Teoría del Conocimiento) analiza cómo conocemos, qué distingue el saber fundado de la mera opinión y qué criterios permiten validar la verdad científica."
+      }
+    },
+    {
+      "id": "soci-filosofia-intro-filosofia-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Pensamiento de Platón",
+      "seccionTeoriaId": "los-tres-grandes-s-p-a",
+      "enunciado": {
+        "texto": "En la Alegoría de la Caverna, Platón explica que lo que vemos con nuestros ojos son solo 'sombras' y que la verdadera realidad se encuentra en:",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "El Mundo de las Ideas (Inteligible)", "esFormula": false },
+        { "id": "b", "texto": "El Mundo Sensible", "esFormula": false },
+        { "id": "c", "texto": "El átomo material", "esFormula": false },
+        { "id": "d", "texto": "La costumbre social", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Para Platón, las esencias eternas e inmutables no se captan con los sentidos, sino con el intelecto.",
+      "explicacion": {
+        "texto": "Platón distingue dos niveles de realidad: el **Mundo Sensible** (cambiante e imperfecto, percibido por los sentidos) y el **Mundo de las Ideas o Inteligible**, donde residen las formas perfectas y eternas accesibles mediante la razón."
+      }
+    },
+    {
+      "id": "soci-filosofia-intro-filosofia-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Estética",
+      "seccionTeoriaId": "las-ramas-de-la-filosofia-el-mapa",
+      "enunciado": {
+        "texto": "¿Qué rama de la filosofía reflexiona sobre la **belleza**, la sensibilidad y el valor de las obras de arte?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Estética", "esFormula": false },
+        { "id": "b", "texto": "Lógica", "esFormula": false },
+        { "id": "c", "texto": "Ontología", "esFormula": false },
+        { "id": "d", "texto": "Epistemología", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Su raíz griega ('aisthesis') se relaciona con la percepción sensible y la apreciación artística.",
+      "explicacion": {
+        "texto": "La **Estética** es la disciplina filosófica que estudia la esencia de lo bello, la experiencia artística y los criterios con los que valoramos una obra de arte."
+      }
+    },
+    {
+      "id": "soci-filosofia-intro-filosofia-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Ramas de la Filosofía",
+      "seccionTeoriaId": "las-ramas-de-la-filosofia-el-mapa",
+      "enunciado": {
+        "texto": "¿Qué rama de la filosofía estudia el **bien y el mal**, así como los principios que orientan las acciones humanas hacia lo correcto?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Estética", "esFormula": false },
+        { "id": "b", "texto": "Ontología", "esFormula": false },
+        { "id": "c", "texto": "Lógica", "esFormula": false },
+        { "id": "d", "texto": "Ética", "esFormula": false }
+      ],
+      "correcta": "d",
+      "pista": "Es la rama práctica que se pregunta '¿cómo debemos actuar?'.",
+      "explicacion": {
+        "texto": "La **Ética** examina racionalmente los conceptos de bien, mal, virtud y deber para fundamentar cómo debemos comportarnos."
+      }
+    },
+    {
+      "id": "soci-filosofia-intro-filosofia-007",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Escuelas Filosóficas Griegas",
+      "seccionTeoriaId": "los-tres-grandes-s-p-a",
+      "enunciado": {
+        "texto": "¿Qué filósofos fundaron respectivamente **La Academia** y **El Liceo** en la Antigua Atenas?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Sócrates y Tales de Mileto", "esFormula": false },
+        { "id": "b", "texto": "Platón y Aristóteles", "esFormula": false },
+        { "id": "c", "texto": "Aristóteles y Sócrates", "esFormula": false },
+        { "id": "d", "texto": "Pitágoras y Heráclito", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "Recuerda la línea maestro-alumno: el primero fue discípulo de Sócrates y el segundo fue alumno del primero.",
+      "explicacion": {
+        "texto": "**Platón** fundó **La Academia** (primera institución de enseñanza superior de Occidente) y su discípulo **Aristóteles** fundó posteriormente **El Liceo**."
+      }
+    },
+    {
+      "id": "soci-filosofia-intro-filosofia-008",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Método Socrático",
+      "seccionTeoriaId": "los-tres-grandes-s-p-a",
+      "enunciado": {
+        "texto": "¿Cómo se llama el método dialógico de **Sócrates** que consiste en formular preguntas sucesivas para ayudar al interlocutor a descubrir la verdad por sí mismo?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Mayéutica", "esFormula": false },
+        { "id": "b", "texto": "Empirismo", "esFormula": false },
+        { "id": "c", "texto": "Dogmatismo", "esFormula": false },
+        { "id": "d", "texto": "Retórica sofista", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Su nombre alude metafóricamente al arte de las parteras: ayudar a 'dar a luz' las ideas.",
+      "explicacion": {
+        "texto": "La **mayéutica** es el método socrático que, mediante preguntas y diálogos críticos, lleva al interlocutor a cuestionar sus prejuicios y 'dar a luz' el conocimiento verdadero."
+      }
+    },
+    {
+      "id": "soci-filosofia-intro-filosofia-009",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Presocráticos y el Arché",
+      "seccionTeoriaId": "el-origen-del-mito-al-logos",
+      "enunciado": {
+        "texto": "Los filósofos presocráticos (como Tales de Mileto, quien propuso el agua) centraron su investigación en encontrar el **arché**. ¿Qué significa este concepto?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "La forma ideal de organizar una democracia ateniense.", "esFormula": false },
+        { "id": "b", "texto": "El arte de persuadir en los tribunales sin importar la verdad.", "esFormula": false },
+        { "id": "c", "texto": "Un conjunto de mitos sobre los dioses del Olimpo.", "esFormula": false },
+        { "id": "d", "texto": "El principio, origen o elemento fundamental del que proviene toda la naturaleza.", "esFormula": false }
+      ],
+      "correcta": "d",
+      "pista": "Los primeros filósofos de la naturaleza ('physis') buscaban la sustancia primordial que explica el cosmos.",
+      "explicacion": {
+        "texto": "El **arché** (o arjé) es el principio originario y fundamento racional de todas las cosas. Para Tales de Mileto —considerado el primer filósofo— el arché era el agua; para otros presocráticos fue el aire, el fuego o los átomos."
+      }
+    },
+    {
+      "id": "soci-filosofia-intro-filosofia-010",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Ontología y Lógica",
+      "seccionTeoriaId": "las-ramas-de-la-filosofia-el-mapa",
+      "enunciado": {
+        "texto": "¿Qué par de ramas filosóficas estudia, respectivamente, el **ser y la realidad en cuanto existen** y las **reglas del razonamiento válido**?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Ontología y Lógica", "esFormula": false },
+        { "id": "b", "texto": "Ética y Estética", "esFormula": false },
+        { "id": "c", "texto": "Lógica y Epistemología", "esFormula": false },
+        { "id": "d", "texto": "Estética y Ontología", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Una deriva de 'ontos' (el ser) y la otra de 'logos' (razonamiento estructurado).",
+      "explicacion": {
+        "texto": "La **Ontología** (parte central de la Metafísica) investiga qué es el ser y qué existe realmente, mientras que la **Lógica** analiza la estructura formal de los argumentos para distinguir razonamientos válidos de inválidos."
+      }
+    },
+    {
+      "id": "soci-filosofia-intro-filosofia-011",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Ironía Socrática y Docta Ignorancia",
+      "seccionTeoriaId": "los-tres-grandes-s-p-a",
+      "enunciado": {
+        "texto": "¿Cuál es el sentido filosófico de la célebre frase atribuida a Sócrates: 'Yo solo sé que no sé nada'?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Que el ser humano es incapaz de aprender cualquier cosa y debe rendirse.", "esFormula": false },
+        { "id": "b", "texto": "Que la lectura de libros es más importante que el diálogo.", "esFormula": false },
+        { "id": "c", "texto": "Que reconocer la propia ignorancia es el punto de partida indispensable para buscar el verdadero conocimiento.", "esFormula": false },
+        { "id": "d", "texto": "Que todas las opiniones valen exactamente lo mismo y no existe la verdad.", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "Quien cree saberlo todo deja de hacerse preguntas; quien reconoce lo que ignora está listo para investigar.",
+      "explicacion": {
+        "texto": "Reconocer los límites del propio saber (**humildad intelectual** o docta ignorancia) libera a la persona de falsas certezas y la impulsa a examinar críticamente sus ideas mediante el diálogo."
+      }
+    },
+    {
+      "id": "soci-filosofia-intro-filosofia-012",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Mito vs Logos en Contexto",
+      "seccionTeoriaId": "el-origen-del-mito-al-logos",
+      "enunciado": {
+        "texto": "¿Qué rasgo distingue esencialmente una explicación basada en el **logos** frente a una explicación basada en el **mito**?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "El logos atribuye los fenómenos naturales a la voluntad caprichosa de los dioses.", "esFormula": false },
+        { "id": "b", "texto": "El logos se acepta por tradición sagrada sin admitir cuestionamientos.", "esFormula": false },
+        { "id": "c", "texto": "El mito utiliza experimentos matemáticos y el logos utiliza poemas épicos.", "esFormula": false },
+        { "id": "d", "texto": "El logos busca causas naturales, leyes regulares y argumentos racionales abiertos a la crítica.", "esFormula": false }
+      ],
+      "correcta": "d",
+      "pista": "Piensa en la diferencia entre explicar un terremoto como ira de Poseidón y explicarlo por fuerzas naturales analizables.",
+      "explicacion": {
+        "texto": "Mientras el **mito** recurre a fuerzas sobrenaturales e incuestionables, el **logos** busca causas naturales, regularidad en los fenómenos y razones verificables susceptibles de debate racional."
+      }
+    },
+    {
+      "id": "soci-filosofia-intro-filosofia-013",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Platón vs Aristóteles",
+      "seccionTeoriaId": "los-tres-grandes-s-p-a",
+      "enunciado": {
+        "texto": "¿Cuál es la discrepancia filosófica central entre el **idealismo de Platón** y el **realismo de Aristóteles** respecto a la esencia de las cosas?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Platón negaba el uso de la razón y Aristóteles rechazaba observar la naturaleza.", "esFormula": false },
+        { "id": "b", "texto": "Para Platón las Ideas existen en un mundo separado del físico; para Aristóteles la forma o esencia existe unida a la materia en este mismo mundo.", "esFormula": false },
+        { "id": "c", "texto": "Platón defendía que solo existe el cuerpo y Aristóteles afirmó que los sentidos siempre engañan.", "esFormula": false },
+        { "id": "d", "texto": "Ambos sostuvieron exactamente la misma teoría de los dos mundos sin diferencias.", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "Recuerda la crítica de Aristóteles a su maestro: no hace falta duplicar la realidad en otro mundo aparte.",
+      "explicacion": {
+        "texto": "Aristóteles rechazó la separación entre dos mundos propuesta por Platón: mediante su **hilemorfismo** (materia y forma) sostuvo que la esencia está presente en los objetos concretos de este mundo, cuyo conocimiento inicia por los sentidos y culmina en la razón."
+      }
+    },
+    {
+      "id": "soci-filosofia-intro-filosofia-014",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Heráclito vs Parménides",
+      "seccionTeoriaId": "el-origen-del-mito-al-logos",
+      "enunciado": {
+        "texto": "En el debate presocrático sobre el cambio y la permanencia, ¿qué filósofo afirmó que toda la realidad está en flujo constante ('nadie se baña dos veces en el mismo río') y quién defendió que el Ser verdadero es uno e inmutable?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Tales de Mileto y Anaxímenes", "esFormula": false },
+        { "id": "b", "texto": "Sócrates y Epicuro", "esFormula": false },
+        { "id": "c", "texto": "Heráclito y Parménides", "esFormula": false },
+        { "id": "d", "texto": "Demócrito y Pitágoras", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "Uno representó el devenir continuo con el fuego y el río; el otro inauguró la ontología afirmando que 'el ser es y el no ser no es'.",
+      "explicacion": {
+        "texto": "**Heráclito de Éfeso** defendió que todo fluye y cambia continuamente bajo una tensión de opuestos; en contraste, **Parménides de Elea** sostuvo que el cambio es una ilusión de los sentidos y que el verdadero Ser es eterno, único e inmutable."
+      }
+    },
+    {
+      "id": "soci-filosofia-intro-filosofia-015",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Aplicación de las Ramas Filosóficas",
+      "seccionTeoriaId": "las-ramas-de-la-filosofia-el-mapa",
+      "enunciado": {
+        "texto": "Un investigador se pregunta: '¿Podemos confiar en que una teoría científica describe la realidad tal como es, o solo construye modelos útiles?'. ¿A qué rama de la filosofía pertenece principalmente esta cuestión?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Estética", "esFormula": false },
+        { "id": "b", "texto": "Ética aplicada", "esFormula": false },
+        { "id": "c", "texto": "Filosofía del deporte", "esFormula": false },
+        { "id": "d", "texto": "Epistemología", "esFormula": false }
+      ],
+      "correcta": "d",
+      "pista": "La pregunta examina los límites, alcances y validez del conocimiento científico.",
+      "explicacion": {
+        "texto": "Evaluar si una teoría científica alcanza la verdad objetiva o funciona como un modelo aproximado es un problema central de la **Epistemología** (teoría del conocimiento y filosofía de la ciencia)."
+      }
+    }
+  ]
+}

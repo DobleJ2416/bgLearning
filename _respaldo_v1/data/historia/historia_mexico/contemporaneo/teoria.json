@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "materia": "Historia de México",
+    "bloque": "México Contemporáneo",
+    "tema": "Siglo XX y XXI: Del Caudillismo a la Alternancia"
+  },
+  "contenido": [
+    {
+      "titulo": "1. El Maximato (1928-1934): El Poder detrás del Trono",
+      "texto": "Tras el asesinato de Obregón, Plutarco Elías Calles controla el país sin ser presidente.",
+      "formula": "<div class='example-card is-theory'><div style='border-left:4px solid #34495E; padding-left:10px;'><div style='font-weight:bold; color:#2C3E50;'>👴🏻 El Jefe Máximo</div><div style='font-size:0.9em; margin-bottom:10px;'>Calles fundó el <b>PNR</b> (abuelo del PRI) en 1929 para acabar con los caudillos y pasar a un \"país de instituciones\". Puso y quitó a 3 presidentes títeres (Pascual Ortiz Rubio, Emilio Portes Gil, Abelardo L. Rodríguez). A este periodo se le llama <b>Maximato</b>.</div></div></div>"
+    },
+    {
+      "titulo": "2. Cardenismo (1934-1940): El Tata Lázaro",
+      "texto": "Lázaro Cárdenas rompe con Calles y transforma a México con una política socialista y nacionalista.",
+      "formula": "<div class='example-card is-theory'><div style='border-left:4px solid #E67E22; padding-left:10px;'><div style='font-weight:bold; color:#D35400;'>⛽ Hechos Clave</div><ul style='padding-left:20px; margin:0; font-size:0.9em;'><li><b>Expropiación Petrolera (18 Marzo 1938):</b> Quita el petróleo a empresas extranjeras y crea <b>PEMEX</b>.</li><li><b>Reparto Agrario:</b> Crea el <b>Ejido</b> (tierra colectiva para campesinos).</li><li><b>Educación:</b> Funda el <b>IPN</b> (Politécnico) para crear técnicos nacionales.</li><li><b>Política:</b> Transforma el PNR en <b>PRM</b> (Sectorial: obreros, campesinos, militares).</li></ul></div></div>"
+    },
+    {
+      "titulo": "3. El Milagro Mexicano (1940-1970): Años Dorados",
+      "texto": "30 años de crecimiento económico sostenido (6% anual) y estabilidad política.",
+      "formula": "<div class='example-card is-theory'><div style='display:grid; grid-template-columns: 1fr 1fr; gap:10px;'><div style='background:rgba(46, 204, 113, 0.1); border-top:4px solid #2ECC71; padding:8px;'><div style='color:#27AE60; font-weight:bold;'>🏭 Modelo ISI</div><div style='font-size:0.9em;'>\"Sustitución de Importaciones\". México deja de comprar fuera y produce sus propias cosas. La Segunda Guerra Mundial ayudó mucho a nuestra industria.</div></div><div style='background:rgba(52, 152, 219, 0.1); border-top:4px solid #3498DB; padding:8px;'><div style='color:#2980B9; font-weight:bold;'>🏙️ Urbanización</div><div style='font-size:0.9em;'>México deja de ser rural. Crecen la CDMX, Guadalajara y Monterrey. Se crea el IMSS y la UNAM (CU).</div></div></div></div>"
+    },
+    {
+      "titulo": "4. El Fin del Sueño: Movimiento del 68",
+      "texto": "El autoritarismo del PRI choca con una juventud que quería libertad.",
+      "formula": "<div class='example-card is-theory'><div style='border:1px solid #C0392B; background:rgba(192, 57, 43, 0.05); padding:10px; border-radius:6px;'><div style='font-weight:bold; color:#C0392B; text-align:center;'>🚫 2 de Octubre de 1968</div><div style='font-size:0.9em; margin-top:5px;'>En la <b>Plaza de las Tres Culturas (Tlatelolco)</b>, el gobierno de <b>Gustavo Díaz Ordaz</b> reprime brutalmente una manifestación estudiantil días antes de las Olimpiadas. Es el inicio del fin de la hegemonía del PRI.</div></div></div>"
+    },
+    {
+      "titulo": "5. La Docena Trágica (1970-1982): Populismo y Crisis",
+      "texto": "Echeverría y López Portillo. Mucho gasto, mucha deuda y el boom petrolero que acabó mal.",
+      "formula": "<div class='example-card is-theory'><div style='border-left:4px solid #F1C40F; padding-left:10px;'><div style='font-weight:bold; color:#D35400;'>📉 De la Abundancia a la Bancarrota</div><div style='font-size:0.9em;'>Descubrieron yacimientos gigantes de petróleo (Cantarell). López Portillo dijo: <i>\"Vamos a administrar la abundancia\"</i>. Se endeudó y gastó a lo loco. El precio del petróleo cayó y México quebró en 1982. Nacionalizó la banca llorando en su informe.</div></div></div>"
+    },
+    {
+      "titulo": "6. Neoliberalismo y Tecnocracia (1982-2000)",
+      "texto": "El cambio de rumbo. Venta de empresas estatales y apertura al mundo.",
+      "formula": "<div class='example-card is-theory'><div style='display:flex; flex-direction:column; gap:8px;'><div style='background:rgba(142, 68, 173, 0.1); border-left:4px solid #9B59B6; padding:8px;'><div style='font-weight:bold; color:#8E44AD;'>💸 Carlos Salinas de Gortari (1988-1994)</div><div style='font-size:0.9em;'>Privatizó Telmex y los bancos. Firmó el <b>TLCAN</b> (Tratado de Libre Comercio) con EE.UU. y Canadá.<br><b>1994 (Año horrible):</b> Levantamiento zapatista (EZLN), asesinato de Colosio y crisis económica (\"Error de Diciembre\").</div></div><div style='background:rgba(44, 62, 80, 0.1); border-left:4px solid #34495E; padding:8px;'><div style='font-weight:bold; color:#2C3E50;'>🗳️ La Alternancia (2000)</div><div style='font-size:0.9em;'>Tras 71 años del PRI, gana <b>Vicente Fox</b> (PAN). Se consolida la democracia electoral con el IFE (hoy INE).</div></div></div></div>"
+    }
+  ]
+}

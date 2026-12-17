@@ -1,0 +1,246 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "hist-historia-mex-prehispanico",
+  "preguntas": [
+    {
+      "id": "hist-historia-mex-prehispanico-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Cultura Madre",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál es considerada la \"Cultura Madre\" de Mesoamérica por ser la primera en desarrollar un sistema de escritura, calendario y centros ceremoniales como La Venta?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Mayas",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Olmecas",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Teotihuacanos",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Mexicas",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "🗿 Pista: Preclásico\nLos **Olmecas** (1200 a.C.) fueron los pioneros. Se establecieron en el Golfo (Veracruz/Tabasco) y sentaron las bases para todas las demás culturas (jaguar, jade, pirámides de tierra)."
+      }
+    },
+    {
+      "id": "hist-historia-mex-prehispanico-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Fundación de Tenochtitlan",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Según la leyenda, ¿qué señal buscaron los mexicas para fundar su ciudad en el Lago de Texcoco?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Un jaguar rugiendo sobre una montaña.",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Un águila devorando una serpiente sobre un nopal.",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Un cometa cruzando el cielo nocturno.",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "La llegada de un hombre blanco y barbado.",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "🦅 Pista: Escudo Nacional\nSu dios Huitzilopochtli les ordenó buscar esta señal. La encontraron en 1325 en un islote, fundando así **México-Tenochtitlan**. Hoy es el símbolo de la bandera mexicana."
+      }
+    },
+    {
+      "id": "hist-historia-mex-prehispanico-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Aportaciones Mayas",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál fue una de las mayores aportaciones científicas de la cultura **Maya** al mundo?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "La invención de la pólvora.",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "El uso del concepto del Cero y la numeración vigesimal.",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "La creación de los acueductos subterráneos.",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "El desarrollo de la metalurgia del hierro.",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "🔢 Pista: Matemáticas Avanzadas\nLos mayas fueron genios matemáticos. Inventaron el concepto del **Cero** (representado como una concha) siglos antes que los europeos, lo que les permitió hacer cálculos astronómicos precisos."
+      }
+    },
+    {
+      "id": "hist-historia-mex-prehispanico-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Distinción Teotihuacán vs. Tenochtitlan",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué cultura construyó las Pirámides del Sol y la Luna y desarrolló el estilo arquitectónico talud-tablero en el Altiplano Central durante el periodo Clásico?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Mexica (Azteca)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Tolteca",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Teotihuacana",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Zapoteca",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "🌞 Pista: Ciudad de los Dioses\nNo confundir con los Aztecas (que llegaron mil años después). **Teotihuacán** fue la gran metrópoli del Clásico (200-650 d.C.), famosa por su urbanismo y las grandes pirámides que hoy visitamos en el EdoMex."
+      }
+    },
+    {
+      "id": "hist-historia-mex-prehispanico-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Características del Posclásico",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué característica define principalmente al horizonte **Posclásico** (900-1521 d.C.) a diferencia del Clásico?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "La paz y el desarrollo exclusivo de las artes.",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "El inicio de la agricultura y la cerámica.",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "El militarismo, los estados tributarios y el sacrificio masivo.",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "La desaparición total de las religiones politeístas.",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "⚔️ Pista: Época de Guerra\nTras la caída de Teotihuacán y los Mayas clásicos, surgió un periodo de inestabilidad. Las culturas del Posclásico (Toltecas, Mexicas) se centraron en la **guerra**, la conquista de vecinos para cobrar tributo y el uso de metales con fines bélicos."
+      }
+    }
+  ]
+}

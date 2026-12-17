@@ -1,0 +1,58 @@
+[
+  {
+    "id": "art-col-01",
+    "nivel": "básico",
+    "tema": "Colores Primarios",
+    "pregunta": "En la teoría del color tradicional (RYB) utilizada en pintura, ¿cuáles son los tres colores <b>Primarios</b> que no pueden obtenerse mediante mezcla?",
+    "opciones": [
+      "Verde, Naranja y Violeta",
+      "Cian, Magenta y Amarillo",
+      "Rojo, Amarillo y Azul",
+      "Blanco, Negro y Gris"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #C0392B; padding-left:10px; background:rgba(192, 57, 43, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#C0392B; font-weight:bold; margin-bottom:5px;'>🔴 Pista: La base de todo</div><div style='font-size:0.9em;'>El <b>Rojo, Amarillo y Azul</b> son los padres de todos los demás colores en la mezcla de pigmentos. Si los tienes, puedes crear (casi) cualquier otro color.</div></div></div>"
+  },
+  {
+    "id": "art-col-02",
+    "nivel": "básico",
+    "tema": "Colores Secundarios",
+    "pregunta": "¿Qué color secundario se obtiene al mezclar cantidades iguales de <b>Azul</b> y <b>Amarillo</b>?",
+    "opciones": [
+      "Naranja",
+      "Verde",
+      "Violeta",
+      "Café"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #27AE60; padding-left:10px; background:rgba(46, 204, 113, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#27AE60; font-weight:bold; margin-bottom:5px;'>🟢 Pista: Vegetación</div><div style='font-size:0.9em;'>La unión del color del sol (Amarillo) y el color del mar (Azul) crea el <b>Verde</b>. Es uno de los tres colores secundarios junto con el Naranja y el Violeta.</div></div></div>"
+  },
+  {
+    "id": "art-col-03",
+    "nivel": "intermedio",
+    "tema": "Temperatura del Color",
+    "pregunta": "¿Cuál de los siguientes grupos de colores se clasifica como <b>Cálidos</b>, generando sensación de cercanía, energía y calor?",
+    "opciones": [
+      "Azul, Verde y Violeta",
+      "Negro, Blanco y Gris",
+      "Rojo, Naranja y Amarillo",
+      "Rosa, Celeste y Lima"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #E67E22; padding-left:10px; background:rgba(230, 126, 34, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#D35400; font-weight:bold; margin-bottom:5px;'>🔥 Pista: Fuego</div><div style='font-size:0.9em;'>Los colores <b>Cálidos</b> recuerdan al fuego y al atardecer. Son estimulantes y captan la atención rápidamente (por eso las señales de peligro son rojas o amarillas).</div></div></div>"
+  },
+  {
+    "id": "art-col-04",
+    "nivel": "intermedio",
+    "tema": "Colores Complementarios",
+    "pregunta": "¿Qué nombre reciben los pares de colores que se encuentran opuestos en el círculo cromático y que, al colocarse juntos, generan el máximo contraste visual (ej. Rojo y Verde)?",
+    "opciones": [
+      "Colores Análogos",
+      "Colores Complementarios",
+      "Colores Terciarios",
+      "Colores Monocromáticos"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #8E44AD; padding-left:10px; background:rgba(142, 68, 173, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#8E44AD; font-weight:bold; margin-bottom:5px;'>☯️ Pista: Opuestos que se atraen</div><div style='font-size:0.9em;'>Los <b>Complementarios</b> se \"completan\" entre sí. El ojo humano descansa cuando ve ambos juntos. Son usados en publicidad para resaltar productos.</div></div></div>"
+  }
+]

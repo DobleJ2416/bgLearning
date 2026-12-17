@@ -1,0 +1,72 @@
+[
+  {
+    "id": "hist-ind-01",
+    "nivel": "básico",
+    "tema": "Inicio de la Independencia",
+    "pregunta": "¿Qué personaje inició el movimiento de Independencia la madrugada del 16 de septiembre de 1810 con el \"Grito de Dolores\"?",
+    "opciones": [
+      "José María Morelos",
+      "Ignacio Allende",
+      "Miguel Hidalgo y Costilla",
+      "Agustín de Iturbide"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #2ECC71; padding-left:10px; background:rgba(46, 204, 113, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#27AE60; font-weight:bold; margin-bottom:5px;'>🔔 Pista: El Padre de la Patria</div><div style='font-size:0.9em;'>Fue el cura <b>Miguel Hidalgo</b> quien, al ser descubierta la conspiración de Querétaro, llamó al pueblo a levantarse en armas contra el mal gobierno virreinal.</div></div></div>"
+  },
+  {
+    "id": "hist-ind-02",
+    "nivel": "intermedio",
+    "tema": "Pensamiento de Morelos",
+    "pregunta": "¿Cómo se llama el documento presentado por José María Morelos en 1813, donde declara la independencia absoluta y que la soberanía dimana del pueblo?",
+    "opciones": [
+      "El Plan de Iguala",
+      "Los Sentimientos de la Nación",
+      "Los Tratados de Córdoba",
+      "El Plan de Ayutla"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #F1C40F; padding-left:10px; background:rgba(241, 196, 15, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#D35400; font-weight:bold; margin-bottom:5px;'>📝 Pista: Ideología Insurgente</div><div style='font-size:0.9em;'>Morelos presentó los <b>Sentimientos de la Nación</b> en el Congreso de Chilpancingo. Es el documento político más importante porque define por primera vez a México como nación libre, aboliendo la esclavitud y las castas.</div></div></div>"
+  },
+  {
+    "id": "hist-ind-03",
+    "nivel": "avanzado",
+    "tema": "Causa Externa de la Consumación",
+    "pregunta": "¿Qué suceso en España (1820) obligó a los ricos de la Nueva España (clero y comerciantes) a apoyar la Independencia para proteger sus privilegios?",
+    "opciones": [
+      "La invasión de Napoleón Bonaparte.",
+      "La muerte del rey Fernando VII.",
+      "El restablecimiento de la Constitución de Cádiz (Liberal).",
+      "La expulsión de los moros de Granada."
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #3498DB; padding-left:10px; background:rgba(52, 152, 219, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#2980B9; font-weight:bold; margin-bottom:5px;'>🇪🇸 Pista: Liberalismo Español</div><div style='font-size:0.9em;'>Paradoja histórica: Los conservadores en México se independizaron porque en España se volvieron <b>Liberales</b> (Constitución de Cádiz). Temían perder sus fueros y riquezas ante las nuevas leyes españolas, así que pactaron con Iturbide.</div></div></div>"
+  },
+  {
+    "id": "hist-ind-04",
+    "nivel": "intermedio",
+    "tema": "Consumación",
+    "pregunta": "¿Con qué plan político Agustín de Iturbide y Vicente Guerrero sellaron su alianza y formaron el Ejército Trigarante?",
+    "opciones": [
+      "Plan de Iguala",
+      "Plan de Casa Mata",
+      "Plan de San Luis",
+      "Tratados de Guadalupe Hidalgo"
+    ],
+    "correcta": 0,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #27AE60; padding-left:10px; background:rgba(39, 174, 96, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#27AE60; font-weight:bold; margin-bottom:5px;'>🤝 Pista: Las Tres Garantías</div><div style='font-size:0.9em;'>El <b>Plan de Iguala</b> (febrero 1821) unió a realistas e insurgentes bajo tres principios: Religión (Católica), Unión (de todos los grupos) e Independencia. De aquí nacen los colores de la bandera.</div></div></div>"
+  },
+  {
+    "id": "hist-ind-05",
+    "nivel": "avanzado",
+    "tema": "Personajes de la Resistencia",
+    "pregunta": "¿Quién fue el militar español que viajó a México para luchar A FAVOR de la independencia y en contra del absolutismo de Fernando VII?",
+    "opciones": [
+      "Félix María Calleja",
+      "Juan O'Donojú",
+      "Francisco Javier Mina",
+      "Mariano Matamoros"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-practice'><div style='border-left:4px solid #E74C3C; padding-left:10px; background:rgba(231, 76, 60, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#C0392B; font-weight:bold; margin-bottom:5px;'>⚔️ Pista: El Español Rebelde</div><div style='font-size:0.9em;'><b>Francisco Javier Mina</b>. Aunque era español, era liberal y creía que luchar contra el Rey en América era la mejor forma de combatirlo. Su campaña en la etapa de Resistencia fue breve pero heroica.</div></div></div>"
+  }
+]

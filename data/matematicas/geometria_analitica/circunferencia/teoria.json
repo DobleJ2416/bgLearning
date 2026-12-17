@@ -1,0 +1,183 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "mate-geometria-an-circunferencia",
+    "materia": "Matemáticas",
+    "bloque": "Geom. Analítica",
+    "tema": "La Circunferencia (Visual Pro)",
+    "niveles": [
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": [
+      "centro",
+      "radio",
+      "ecuacion-ordinaria",
+      "ecuacion-general",
+      "completar-cuadrado"
+    ]
+  },
+  "secciones": [
+    {
+      "id": "definicion-analitica",
+      "titulo": "Definición Analítica",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Es el conjunto de puntos que siempre están a la misma distancia de un punto fijo. Imagina un compás anclado en un papel:"
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "🎯",
+              "descripcion": "El Centro",
+              "tono": "principal",
+              "ejemplo": "Punto de anclaje fijo"
+            },
+            {
+              "titulo": "📏",
+              "descripcion": "El Radio",
+              "tono": "exito",
+              "ejemplo": "Distancia constante al borde"
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "El Centro se denota con las coordenadas especiales $(h, k)$ para no confundirlas con los puntos de la orilla $(x, y)$.",
+        "El Radio es esa distancia intocable que define qué tan grande es la figura."
+      ]
+    },
+    {
+      "id": "ecuacion-canonica-ordinaria",
+      "titulo": "Ecuación Canónica (Ordinaria)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La forma favorita en los exámenes. Muestra el centro y el radio directamente, pero **¡OJO con la trampa mortal de los signos!**:"
+        },
+        {
+          "tipo": "formula",
+          "latex": "(x - \\mathbf{h})^2 + (y - \\mathbf{k})^2 = \\mathbf{r}^2",
+          "tono": "principal",
+          "etiqueta": "Ecuación Ordinaria"
+        },
+        {
+          "tipo": "formula",
+          "latex": "(x \\mathbf{- 3})^2",
+          "tono": "principal",
+          "etiqueta": "⚠️ Regla del Signo Contrario",
+          "nota": "El centro en X está en **+3** El centro en Y está en **-5**"
+        }
+      ],
+      "puntosClave": [
+        "Para sacar las coordenadas del centro desde la fórmula, **siempre** cambia los signos.",
+        "Al final de la fórmula, el radio está **al cuadrado**. Si la fórmula termina en $= 25$, significa que el radio real vale $5$."
+      ]
+    },
+    {
+      "id": "ecuacion-general",
+      "titulo": "Ecuación General",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Es lo que obtienes cuando desarrollas los binomios al cuadrado e igualas todo a cero. ¿Cómo sabes que es una circunferencia y no una elipse o parábola?"
+        },
+        {
+          "tipo": "formula",
+          "latex": "\\mathbf{A}x^2 + \\mathbf{C}y^2 + Dx + Ey + F = 0",
+          "tono": "principal"
+        },
+        {
+          "tipo": "formula",
+          "latex": "\\mathbf{A = C}",
+          "tono": "principal",
+          "etiqueta": "La Clave de Oro",
+          "nota": "Los números que acompañan a y DEBEN ser absolutamente idénticos (mismo número y mismo signo)."
+        }
+      ],
+      "puntosClave": [
+        "Si ves $3x^2 + 3y^2 ... = 0$, ¡es una circunferencia!",
+        "Si los números son diferentes (ej. $3x^2 + 4y^2$), es una Elipse.",
+        "Si falta alguna de las letras al cuadrado (ej. solo hay $x^2$ pero no $y^2$), es una Parábola."
+      ]
+    },
+    {
+      "id": "conversiones-ida-y-vuelta",
+      "titulo": "Conversiones (Ida y Vuelta)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Compara lado a lado cómo 'empacar' la ecuación para hallar el centro, y cómo 'desempacarla' para igualar a cero."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "A Ordinaria (Completar Cuadrado)",
+            "A General (Desarrollar)"
+          ],
+          "filas": [
+            [
+              "1. Tienes la General: $x^2+y^2-6x+8y-11=0$",
+              "1. Tienes la Ordinaria: $(x-3)^2+(y+4)^2=36$"
+            ],
+            [
+              "2. Agrupa y mueve el número: $(x^2-6x) + (y^2+8y) = 11$",
+              "2. Desarrolla los binomios: $(x^2-6x+9) + (y^2+8y+16) = 36$"
+            ],
+            [
+              "3. Completa sumando la (mitad)2: $(x^2-6x\\mathbf{+9}) + (y^2+8y\\mathbf{+16}) = 11\\mathbf{+9+16}$",
+              "3. Iguala a cero y ordena: $x^2+y^2-6x+8y+25-36=0$"
+            ],
+            [
+              "4. Factoriza: $(x-3)^2+(y+4)^2=36$",
+              "4. Simplifica: $x^2+y^2-6x+8y-11=0$"
+            ]
+          ]
+        }
+      ],
+      "puntosClave": [
+        "Hacia Ordinaria: ¡Regla de oro! Lo que sumas del lado izquierdo para completar el cuadrado, **DEBES** sumarlo del lado derecho para mantener el equilibrio de la balanza.",
+        "Hacia General: Recuerda que un binomio al cuadrado $(a \\pm b)^2$ siempre genera tres términos: $a^2 \\pm 2ab + b^2$."
+      ]
+    }
+  ]
+}

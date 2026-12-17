@@ -1,0 +1,486 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "soci-geografia-fisica",
+  "preguntas": [
+    {
+      "id": "soci-geografia-fisica-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Tectónica de Placas",
+      "seccionTeoriaId": "tectonica-de-placas-por-que-tiembla",
+      "enunciado": {
+        "texto": "¿Qué tipo de movimiento de placas tectónicas ocurre cuando dos placas chocan de frente y una se hunde debajo de la otra (subducción), originando sismos fuertes y volcanes?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Divergente", "esFormula": false },
+        { "id": "b", "texto": "Transformante", "esFormula": false },
+        { "id": "c", "texto": "Convergente", "esFormula": false },
+        { "id": "d", "texto": "Lateral", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "Piensa en el término que significa 'dirigirse hacia un mismo punto' o chocar entre sí.",
+      "explicacion": {
+        "texto": "En los límites **convergentes** las placas chocan frontalmente. Cuando una placa oceánica se hunde bajo otra (**subducción**), el magma asciende formando volcanes y la fricción acumulada libera fuertes sismos."
+      }
+    },
+    {
+      "id": "soci-geografia-fisica-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Sismicidad en México",
+      "seccionTeoriaId": "sismicidad-en-mexico",
+      "enunciado": {
+        "texto": "¿Cuál es la placa tectónica oceánica que, al subducirse bajo la Placa Norteamericana, provoca la mayor actividad sísmica y volcánica en el centro y sur de México?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Placa del Caribe", "esFormula": false },
+        { "id": "b", "texto": "Placa de Cocos", "esFormula": false },
+        { "id": "c", "texto": "Placa de Nazca", "esFormula": false },
+        { "id": "d", "texto": "Placa Sudamericana", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "Se ubica frente a las costas del Pacífico sur mexicano (Michoacán, Guerrero, Oaxaca y Chiapas).",
+      "explicacion": {
+        "texto": "La **Placa de Cocos** se desliza y hunde por debajo de la **Placa Norteamericana** a lo largo de la Trinchera Mesoamericana, generando los sismos de mayor magnitud y alimentando el vulcanismo del centro y sur de México."
+      }
+    },
+    {
+      "id": "soci-geografia-fisica-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Capas de la Tierra",
+      "seccionTeoriaId": "capas-de-la-tierra-el-huevo-duro",
+      "enunciado": {
+        "texto": "¿Cuál es la capa más superficial y rígida de la Tierra, que se encuentra fragmentada en placas tectónicas?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Núcleo interno", "esFormula": false },
+        { "id": "b", "texto": "Astenósfera", "esFormula": false },
+        { "id": "c", "texto": "Litósfera (Corteza)", "esFormula": false },
+        { "id": "d", "texto": "Manto inferior", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "Su raíz griega ('lithos') significa piedra o roca sólida.",
+      "explicacion": {
+        "texto": "La **litósfera** comprende la corteza terrestre y la porción más externa y rígida del manto superior; está dividida en bloques sólidos llamados **placas tectónicas**."
+      }
+    },
+    {
+      "id": "soci-geografia-fisica-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Clima vs Estado del Tiempo",
+      "seccionTeoriaId": "clima-vs-estado-del-tiempo",
+      "enunciado": {
+        "texto": "Si decimos: 'El promedio de temperatura en Tabasco en los últimos 40 años es de 30°C', ¿a qué concepto geográfico nos referimos?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Estado del tiempo", "esFormula": false },
+        { "id": "b", "texto": "Clima", "esFormula": false },
+        { "id": "c", "texto": "Frente frío momentáneo", "esFormula": false },
+        { "id": "d", "texto": "Pronóstico horario", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "Fíjate en la escala temporal: se trata de un promedio estadístico de más de 30 años.",
+      "explicacion": {
+        "texto": "El **clima** es el conjunto promedio de condiciones atmosféricas de una región registradas durante un periodo prolongado (al menos **30 años**), mientras que el estado del tiempo describe las condiciones momentáneas."
+      }
+    },
+    {
+      "id": "soci-geografia-fisica-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Núcleo Terrestre",
+      "seccionTeoriaId": "capas-de-la-tierra-el-huevo-duro",
+      "enunciado": {
+        "texto": "¿Cuáles son los dos metales predominantes que componen el **núcleo** de la Tierra?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Hierro y níquel", "esFormula": false },
+        { "id": "b", "texto": "Silicio y oxígeno", "esFormula": false },
+        { "id": "c", "texto": "Cobre y aluminio", "esFormula": false },
+        { "id": "d", "texto": "Calcio y carbono", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Por sus símbolos químicos (Ni y Fe), tradicionalmente se le conoce también como capa 'Nife'.",
+      "explicacion": {
+        "texto": "El **núcleo terrestre** es la capa más interna y densa del planeta; está compuesto principalmente por una aleación metálica de **hierro y níquel** a altísimas temperaturas y presiones."
+      }
+    },
+    {
+      "id": "soci-geografia-fisica-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Movimiento Divergente",
+      "seccionTeoriaId": "tectonica-de-placas-por-que-tiembla",
+      "enunciado": {
+        "texto": "¿Qué ocurre en un límite de placas **divergente**?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Dos placas chocan frontalmente y destruyen corteza oceánica.", "esFormula": false },
+        { "id": "b", "texto": "Las placas permanecen completamente inmóviles sin liberar magma.", "esFormula": false },
+        { "id": "c", "texto": "Las placas se deslizan lateralmente sin separarse ni hundirse.", "esFormula": false },
+        { "id": "d", "texto": "Las placas se separan entre sí, permitiendo que ascienda magma y se forme nueva corteza (dorsales oceánicas).", "esFormula": false }
+      ],
+      "correcta": "d",
+      "pista": "Divergir significa separarse o alejarse en direcciones opuestas.",
+      "explicacion": {
+        "texto": "En los límites **divergentes** (constructivos), las placas se separan y el magma del manto asciende para solidificarse, creando nueva corteza oceánica y cordilleras submarinas llamadas **dorsales oceánicas**."
+      }
+    },
+    {
+      "id": "soci-geografia-fisica-007",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Estado del Tiempo",
+      "seccionTeoriaId": "clima-vs-estado-del-tiempo",
+      "enunciado": {
+        "texto": "¿Cuál de las siguientes frases describe correctamente el **estado del tiempo** y NO el clima?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Hoy por la tarde se esperan lluvias intensas y ráfagas de viento en la ciudad.", "esFormula": false },
+        { "id": "b", "texto": "El desierto de Sonora se caracteriza por ser seco y extremoso durante décadas.", "esFormula": false },
+        { "id": "c", "texto": "La selva amazónica mantiene temperaturas cálidas y lluvias abundantes todo el año.", "esFormula": false },
+        { "id": "d", "texto": "Las regiones polares registran temperaturas bajo cero en promedio anual.", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Busca la descripción de condiciones atmosféricas pasajeras de hoy o de las próximas horas.",
+      "explicacion": {
+        "texto": "El **estado del tiempo** (tiempo atmosférico) refleja las condiciones momentáneas de la atmósfera en un lugar y día concretos (lluvia hoy por la tarde), por lo que puede cambiar en cuestión de horas."
+      }
+    },
+    {
+      "id": "soci-geografia-fisica-008",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Corrientes de Convección y Astenósfera",
+      "seccionTeoriaId": "capas-de-la-tierra-el-huevo-duro",
+      "enunciado": {
+        "texto": "¿Qué fenómeno interno del **manto** terrestre actúa como motor principal del desplazamiento de las placas tectónicas?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "El movimiento de las mareas provocadas por la Luna.", "esFormula": false },
+        { "id": "b", "texto": "Las corrientes de convección térmica del material plástico del manto (astenósfera).", "esFormula": false },
+        { "id": "c", "texto": "Los vientos alisios de la tropósfera.", "esFormula": false },
+        { "id": "d", "texto": "La erosión provocada por los ríos continentales.", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "El calor interno hace ascender material caliente menos denso y descender material más frío, arrastrando las placas que flotan encima.",
+      "explicacion": {
+        "texto": "Las **corrientes de convección** en el manto (donde la **astenósfera** tiene comportamiento plástico) transfieren el calor interno del planeta, generando un flujo lento que arrastra las placas de la litósfera."
+      }
+    },
+    {
+      "id": "soci-geografia-fisica-009",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Movimiento Transformante",
+      "seccionTeoriaId": "tectonica-de-placas-por-que-tiembla",
+      "enunciado": {
+        "texto": "La **Falla de San Andrés** (entre California y Baja California), donde la Placa del Pacífico y la Norteamericana se rozan lateralmente sin crear ni destruir corteza, es el ejemplo clásico de límite:",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Divergente", "esFormula": false },
+        { "id": "b", "texto": "Subductivo", "esFormula": false },
+        { "id": "c", "texto": "Orogénico", "esFormula": false },
+        { "id": "d", "texto": "Transformante", "esFormula": false }
+      ],
+      "correcta": "d",
+      "pista": "Es el borde conservativo caracterizado por el desplazamiento horizontal paralelo y fuerte fricción sísmica.",
+      "explicacion": {
+        "texto": "En los límites **transformantes** las placas se deslizan lateralmente en sentidos opuestos. No generan grandes cadenas volcánicas ni destruyen corteza, pero acumulan tensión que produce sismos intensos, como en la **Falla de San Andrés**."
+      }
+    },
+    {
+      "id": "soci-geografia-fisica-010",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Placas Tectónicas de México",
+      "seccionTeoriaId": "sismicidad-en-mexico",
+      "enunciado": {
+        "texto": "El territorio mexicano interactúa con **cinco placas tectónicas**, lo que lo integra al Cinturón de Fuego del Pacífico. ¿Cuál de las siguientes listas menciona correctamente esas cinco placas?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Norteamericana, del Pacífico, de Cocos, de Rivera y del Caribe", "esFormula": false },
+        { "id": "b", "texto": "Norteamericana, Euroasiática, Africana, de Nazca y Antártica", "esFormula": false },
+        { "id": "c", "texto": "Sudamericana, del Pacífico, Indoaustraliana, Arábiga y Filipina", "esFormula": false },
+        { "id": "d", "texto": "Norteamericana, de Nazca, Antártica, Africana y del Caribe", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Descarta las opciones que incluyen placas lejanas como la Euroasiática, Africana, Indoaustraliana o de Nazca (Sudamérica).",
+      "explicacion": {
+        "texto": "México se asienta sobre la interacción de las placas **Norteamericana, del Pacífico, de Cocos, de Rivera y del Caribe**, lo que explica su alta sismicidad y su Faja Volcánica Transmexicana."
+      }
+    },
+    {
+      "id": "soci-geografia-fisica-011",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Hipocentro vs Epicentro",
+      "seccionTeoriaId": "sismicidad-en-mexico",
+      "enunciado": {
+        "texto": "Cuando ocurre un sismo, ¿cuál es la diferencia entre el **hipocentro** (foco) y el **epicentro**?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "El hipocentro está en la atmósfera y el epicentro en el núcleo interno.", "esFormula": false },
+        { "id": "b", "texto": "El hipocentro mide los daños en edificios y el epicentro mide la temperatura del magma.", "esFormula": false },
+        { "id": "c", "texto": "El hipocentro es el punto profundo en el interior de la Tierra donde ocurre la ruptura, y el epicentro es su proyección vertical en la superficie.", "esFormula": false },
+        { "id": "d", "texto": "Son sinónimos exactos para referirse a la falla más cercana a una ciudad.", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "En griego, 'hypo' significa debajo y 'epi' significa sobre o encima.",
+      "explicacion": {
+        "texto": "El **hipocentro** (foco) es el punto subterráneo donde se libera la energía sísmica, mientras que el **epicentro** es el punto ubicado directamente sobre la superficie terrestre encima del hipocentro."
+      }
+    },
+    {
+      "id": "soci-geografia-fisica-012",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Elementos y Factores del Clima",
+      "seccionTeoriaId": "clima-vs-estado-del-tiempo",
+      "enunciado": {
+        "texto": "En climatología se distinguen los **elementos** del clima (lo que se mide en la atmósfera) de los **factores** que lo modifican. ¿Cuál de las siguientes opciones agrupa únicamente **factores modificadores** del clima?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Temperatura, precipitación y humedad atmosférica", "esFormula": false },
+        { "id": "b", "texto": "Latitud, altitud, relieve y corrientes marinas", "esFormula": false },
+        { "id": "c", "texto": "Presión atmosférica, nubosidad y dirección del viento", "esFormula": false },
+        { "id": "d", "texto": "Granizo, lluvia y radiación solar diaria", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "Los elementos son variables atmosféricas medibles (como temperatura o lluvia); los factores son rasgos geográficos que las alteran.",
+      "explicacion": {
+        "texto": "Los **elementos** del clima son temperatura, precipitación, presión, humedad y viento; en cambio, **latitud, altitud, relieve, continentalidad y corrientes marinas** son los **factores** geográficos que los modifican."
+      }
+    },
+    {
+      "id": "soci-geografia-fisica-013",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Núcleo Interno y Externo",
+      "seccionTeoriaId": "capas-de-la-tierra-el-huevo-duro",
+      "enunciado": {
+        "texto": "¿Por qué el **núcleo interno** de la Tierra permanece en estado **sólido** a pesar de registrar temperaturas superiores a 5,000 °C, mientras que el **núcleo externo** es **líquido**?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Porque el núcleo interno es mucho más frío que la corteza oceánica.", "esFormula": false },
+        { "id": "b", "texto": "Porque en el núcleo interno no existe hierro sino agua congelada.", "esFormula": false },
+        { "id": "c", "texto": "Porque las altísimas presiones en el centro del planeta impiden la fusión del núcleo interno, mientras el núcleo externo líquido en movimiento genera el campo magnético terrestre.", "esFormula": false },
+        { "id": "d", "texto": "Porque el manto bloquea la gravedad e impide que el núcleo externo se solidifique.", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "La presión extrema eleva el punto de fusión de los metales, y las corrientes en el hierro líquido externo actúan como una geodinamo.",
+      "explicacion": {
+        "texto": "En el **núcleo interno**, la inmensa presión litostática mantiene al hierro y níquel en estado **sólido** pese a la temperatura extrema; en el **núcleo externo**, la presión menor permite que permanezca **líquido**, generando por convección y rotación el **campo magnético terrestre**."
+      }
+    },
+    {
+      "id": "soci-geografia-fisica-014",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Escalas Sísmicas (Magnitud vs Intensidad)",
+      "seccionTeoriaId": "tectonica-de-placas-por-que-tiembla",
+      "enunciado": {
+        "texto": "Un mismo sismo de magnitud 7.1 se sintió con daños severos en la Ciudad de México y apenas se percibió en Monterrey. ¿Qué escala mide la **energía liberada** (un solo valor por sismo) y cuál evalúa los **daños y efectos locales** (distintos en cada ciudad)?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Magnitud: Escala de Richter o de Momento (Mw) · Intensidad: Escala de Mercalli Modificada", "esFormula": false },
+        { "id": "b", "texto": "Magnitud: Escala de Mercalli · Intensidad: Escala de Beaufort", "esFormula": false },
+        { "id": "c", "texto": "Magnitud: Escala de Mohs · Intensidad: Escala de Köppen", "esFormula": false },
+        { "id": "d", "texto": "Magnitud: Escala de Fujita · Intensidad: Escala de Richter", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Recuerda que la magnitud es una medición instrumental objetiva y única, mientras que la intensidad (en números romanos del I al XII) depende del suelo y las construcciones.",
+      "explicacion": {
+        "texto": "La **magnitud** (Richter o Magnitud de Momento Mw) mide la energía liberada en el foco y es única para cada sismo; la **intensidad** (**Mercalli Modificada**, grados I a XII) clasifica la percepción humana y los daños locales, que varían según la distancia y el tipo de suelo."
+      }
+    },
+    {
+      "id": "soci-geografia-fisica-015",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Factores del Clima y Sombra Orográfica",
+      "seccionTeoriaId": "clima-vs-estado-del-tiempo",
+      "enunciado": {
+        "texto": "Cuando vientos húmedos provenientes del mar chocan contra una sierra alta (como la Sierra Madre Oriental), ascienden, se enfrían y descargan lluvias abundantes en la ladera orientada al viento, dejando el lado opuesto mucho más seco. ¿Cómo se llama este fenómeno climático?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Efecto Coriolis", "esFormula": false },
+        { "id": "b", "texto": "Subducción atmosférica", "esFormula": false },
+        { "id": "c", "texto": "Inversión magnética", "esFormula": false },
+        { "id": "d", "texto": "Efecto de sombra orográfica (efecto Foehn: barlovento húmedo y sotavento seco)", "esFormula": false }
+      ],
+      "correcta": "d",
+      "pista": "El relieve montañoso actúa como barrera que retiene la humedad de un lado y genera regiones semiáridas detrás de la sierra.",
+      "explicacion": {
+        "texto": "La **sombra orográfica** (o efecto Foehn) ocurre cuando una cordillera obliga al aire húmedo a ascender y precipitar en la ladera de **barlovento**; al cruzar hacia **sotavento**, el aire desciende seco y cálido, explicando zonas áridas como el Altiplano Mexicano."
+      }
+    }
+  ]
+}

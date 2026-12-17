@@ -1,0 +1,288 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "mate-funciones-transformaciones",
+  "preguntas": [
+    {
+      "id": "mate-funciones-transformaciones-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Desplazamiento Horizontal",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si conoces la gráfica de $f(x) = x^2$, ¿hacia dónde se mueve la gráfica de $g(x) = (x \\mathbf{- 3})^2$?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "3 unidades a la DERECHA",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "3 unidades a la IZQUIERDA",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "3 unidades hacia ABAJO",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "3 unidades hacia ARRIBA",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "¡Cuidado, es la zona roja (Adentro)! Funciona al revés de lo que piensas. Si restas ($\\mathbf{-}$), vas hacia los positivos (Derecha $\\rightarrow$)."
+      }
+    },
+    {
+      "id": "mate-funciones-transformaciones-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Desplazamiento Vertical",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cómo se transforma la gráfica de $f(x)$ si escribimos $y = f(x) \\mathbf{+ 5}$?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Sube 5 unidades",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Baja 5 unidades",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Se mueve a la derecha 5 unidades",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Se hace 5 veces más grande",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Cuando sumas un número **FUERA** (Verde), la lógica es directa: Positivo es Arriba ($\\uparrow$). La gráfica sube 5 pisos."
+      }
+    },
+    {
+      "id": "mate-funciones-transformaciones-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Reflexión Eje X",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué le pasa a la gráfica de $f(x) = x^2$ si le ponemos un menos enfrente: $g(x) = \\mathbf{-}x^2$?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Se voltea hacia abajo (Reflexión en eje X)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Se mueve a la izquierda",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Se voltea hacia la izquierda (Reflexión en eje Y)",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Desaparece",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "El signo negativo está **AFUERA**. Afecta a la altura ($y$), volviendo todo negativo. La parábola se voltea de cabeza (Abre hacia abajo)."
+      }
+    },
+    {
+      "id": "mate-funciones-transformaciones-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Combinación de Movimientos",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Describe la transformación de $y = (x \\mathbf{+ 2})^2 \\mathbf{- 4}$",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Izquierda 2, Abajo 4",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Derecha 2, Abajo 4",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Izquierda 2, Arriba 4",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Derecha 2, Arriba 4",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Analízalo por colores:\n1. Adentro ($\\mathbf{+2}$): Al revés $\\to$ **Izquierda 2**.\n2. Afuera ($\\mathbf{-4}$): Directo $\\to$ **Abajo 4**."
+      }
+    },
+    {
+      "id": "mate-funciones-transformaciones-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Estiramiento",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cómo se compara la gráfica de $g(x) = \\mathbf{3}x^2$ con la original $f(x) = x^2$?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "g(x) es más estrecha (estirada verticalmente)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "g(x) es más ancha (comprimida)",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "g(x) está movida a la derecha",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Son iguales",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Al multiplicar por $\\mathbf{3}$ (un número mayor a 1), aceleras el crecimiento. La gráfica se estira hacia arriba como una liga, viéndose más delgada."
+      }
+    },
+    {
+      "id": "mate-funciones-transformaciones-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Reflexión Eje Y",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Para la función raíz cuadrada, ¿cómo se ve $g(x) = \\sqrt{\\mathbf{-}x}$?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Abre hacia la izquierda (Reflexión en eje Y)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Abre hacia abajo",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "No existe",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Es igual a √(x)",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "El signo menos está **ADENTRO**. Afecta a la $x$ (Izquierda/Derecha). Funciona como un espejo lateral: la curva ahora mira hacia la izquierda (negativos)."
+      }
+    }
+  ]
+}

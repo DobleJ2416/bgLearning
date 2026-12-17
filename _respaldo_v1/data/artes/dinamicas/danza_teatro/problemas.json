@@ -1,0 +1,58 @@
+[
+  {
+    "id": "art-esc-01",
+    "nivel": "básico",
+    "tema": "Géneros Teatrales",
+    "pregunta": "¿Qué género teatral de origen griego se caracteriza por tener personajes heroicos que luchan contra un destino fatal, terminando siempre en desgracia o muerte para generar una 'catarsis' en el público?",
+    "opciones": [
+      "Comedia",
+      "Farsa",
+      "Tragedia",
+      "Musical"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #2C3E50; padding-left:10px; background:rgba(44, 62, 80, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#2C3E50; font-weight:bold; margin-bottom:5px;'>😭 Pista: Final triste</div><div style='font-size:0.9em;'>La <b>Tragedia</b> (como Edipo Rey o Romeo y Julieta) busca purificar las emociones del espectador a través de la compasión y el terror. Si termina bien, no es tragedia.</div></div></div>"
+  },
+  {
+    "id": "art-esc-02",
+    "nivel": "básico",
+    "tema": "Danza Folklórica",
+    "pregunta": "¿Qué tipo de danza tiene como objetivo principal preservar y transmitir las tradiciones, vestimenta y música de una región o país específico?",
+    "opciones": [
+      "Danza Contemporánea",
+      "Ballet Clásico",
+      "Danza Folklórica",
+      "Breakdance"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #27AE60; padding-left:10px; background:rgba(46, 204, 113, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#27AE60; font-weight:bold; margin-bottom:5px;'>💃 Pista: Identidad</div><div style='font-size:0.9em;'>La <b>Danza Folklórica</b> es la danza del pueblo (Folk). No busca innovar, sino celebrar la identidad cultural (como la Guelaguetza en México).</div></div></div>"
+  },
+  {
+    "id": "art-esc-03",
+    "nivel": "intermedio",
+    "tema": "Elementos de la Danza",
+    "pregunta": "Además del cuerpo y el tiempo, ¿cuál es el tercer elemento fundamental de la danza que se refiere al lugar y las direcciones (niveles, trayectorias) donde se realiza el movimiento?",
+    "opciones": [
+      "El Espacio",
+      "El Guion",
+      "La Escenografía",
+      "El Maquillaje"
+    ],
+    "correcta": 0,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #3498DB; padding-left:10px; background:rgba(52, 152, 219, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#2980B9; font-weight:bold; margin-bottom:5px;'>🌌 Pista: El lienzo del bailarín</div><div style='font-size:0.9em;'>El <b>Espacio</b> es donde ocurre la danza. El bailarín dibuja formas en el aire y se desplaza por el escenario usando niveles (piso, medio, salto).</div></div></div>"
+  },
+  {
+    "id": "art-esc-04",
+    "nivel": "avanzado",
+    "tema": "Origen del Teatro",
+    "pregunta": "¿A qué dios griego se le dedicaban las primeras representaciones teatrales (ditirambos) relacionadas con el vino, la fertilidad y la máscara?",
+    "opciones": [
+      "Zeus",
+      "Apolo",
+      "Dionisio",
+      "Ares"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-practice'><div style='border-left:4px solid #8E44AD; padding-left:10px; background:rgba(142, 68, 173, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#8E44AD; font-weight:bold; margin-bottom:5px;'>🍷 Pista: Fiesta y Máscaras</div><div style='font-size:0.9em;'><b>Dionisio</b> (Baco para los romanos) es el dios del teatro. Sus rituales eran pura emoción y transformación, lo que dio origen al uso de máscaras y la actuación.</div></div></div>"
+  }
+]

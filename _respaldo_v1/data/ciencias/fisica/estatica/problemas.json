@@ -1,0 +1,86 @@
+[
+  {
+    "id": "fis-est-01",
+    "nivel": "básico",
+    "tema": "Concepto de Equilibrio",
+    "pregunta": "¿Cuál de las siguientes situaciones describe a un cuerpo en equilibrio traslacional?",
+    "opciones": [
+      "Un auto frenando en un semáforo",
+      "Una piedra en caída libre",
+      "Un libro quieto sobre una mesa o un auto a velocidad constante",
+      "Un cohete despegando"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-theory'><div style='margin-bottom:8px;'><b style='color:#3498DB;'>Condición de Equilibrio ($\\sum F = 0$):</b></div>Significa que la aceleración es CERO. Esto ocurre en dos casos:<br>1. Estar quieto (Reposio).<br>2. Moverse en línea recta a <b>Velocidad Constante</b> (MRU).<br><br><div style='background:rgba(245, 166, 35, 0.1); padding:5px; border-radius:4px; border-left:3px solid #F5A623;'><b style='color:#F5A623;'>⚠ Trampa:</b><br>Mucha gente olvida que 'velocidad constante' también es equilibrio.</div></div>"
+  },
+  {
+    "id": "fis-est-02",
+    "nivel": "básico",
+    "tema": "Concepto de Torque",
+    "pregunta": "Quieres aflojar una tuerca muy apretada con una llave inglesa. ¿Qué te conviene más?",
+    "opciones": [
+      "Usar una llave muy corta",
+      "Empujar cerca del tornillo",
+      "Usar una llave larga y empujar desde el extremo",
+      "Empujar con un ángulo de 0 grados"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-theory'><div style='text-align:center; margin-bottom:8px;'><b>Fórmula:</b> $$ \\tau = F \\cdot d $$</div>Para tener más fuerza de giro (Torque), necesitas maximizar la distancia ($d$).<br><br><b style='color:#3498DB;'>Lógica:</b><br>Mientras más largo sea el mango (mayor $d$), menos fuerza ($F$) tienes que hacer tú. ¡Es el principio de la palanca!</div>"
+  },
+  {
+    "id": "fis-est-03",
+    "nivel": "intermedio",
+    "tema": "Cálculo de Torque",
+    "pregunta": "Aplicas una fuerza de $50 \\text{ N}$ perpendicularmente al extremo de una llave de $0.2 \\text{ m}$ de largo. ¿Cuánto vale el torque?",
+    "opciones": [
+      "10 Nm",
+      "250 Nm",
+      "50.2 Nm",
+      "100 Nm"
+    ],
+    "correcta": 0,
+    "explicacion": "<div class='example-card is-practice'><b>Datos:</b><br>$\\bullet$ $F = 50 \\text{ N}$<br>$\\bullet$ $d = 0.2 \\text{ m}$<br><br><b>Cálculo:</b><br>$$ \\tau = 50 \\cdot 0.2 $$<br><div style='border-top:1px solid rgba(150,150,150,0.3); padding-top:5px; margin-top:5px;'> Resultado: <b style='color:#2ECC71; font-size:1.1em;'>10 N·m</b></div></div>"
+  },
+  {
+    "id": "fis-est-04",
+    "nivel": "intermedio",
+    "tema": "Signos del Torque",
+    "pregunta": "Si empujas una barra y esta gira en el sentido de las manecillas del reloj (Horario), ¿qué signo tiene el torque?",
+    "opciones": [
+      "Positivo (+)",
+      "Negativo (-)",
+      "Neutro",
+      "Imaginario"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><b style='color:#3498DB;'>Convención Universal:</b><br>$\\bullet$ Anti-horario (↺) $\\to$ Positivo (+)<br>$\\bullet$ Horario (↻) $\\to$ Negativo (-)<br><br><div style='background:rgba(231, 76, 60, 0.1); padding:5px; border-radius:4px; border-left:3px solid #E74C3C;'><b style='color:#E74C3C;'>Regla de memoria:</b><br>El reloj 'resta' tiempo de vida (Negativo).</div></div>"
+  },
+  {
+    "id": "fis-est-05",
+    "nivel": "avanzado",
+    "tema": "Ley de la Palanca (Subibaja)",
+    "pregunta": "En un subibaja, un niño de $40 \\text{ kg}$ se sienta a $2 \\text{ m}$ del centro. ¿A qué distancia debe sentarse un adulto de $80 \\text{ kg}$ para equilibrarlo?",
+    "opciones": [
+      "1 metro",
+      "2 metros",
+      "4 metros",
+      "0.5 metros"
+    ],
+    "correcta": 0,
+    "explicacion": "<div class='example-card is-practice'><div style='text-align:center; margin-bottom:8px;'>$$ F_1 \\cdot d_1 = F_2 \\cdot d_2 $$</div>(Aquí podemos usar masa en vez de peso porque la $g$ se cancela).<br>$$ 40 \\cdot 2 = 80 \\cdot d_2 $$<br>$$ 80 = 80 \\cdot d_2 $$<br><div style='border-top:1px solid rgba(150,150,150,0.3); padding-top:5px; margin-top:5px;'> Despeje: <b style='color:#2ECC71; font-size:1.1em;'>d = 1 metro</b></div></div> "
+  },
+  {
+    "id": "fis-est-06",
+    "nivel": "avanzado",
+    "tema": "Estrategia de Pivote",
+    "pregunta": "Al resolver un problema de una viga, ¿dónde te conviene poner el punto de giro (pivote)?",
+    "opciones": [
+      "Justo en el centro siempre",
+      "Donde tengas una fuerza desconocida que quieras eliminar",
+      "En el extremo derecho siempre",
+      "Fuera de la viga"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><b style='color:#3498DB;'>El Truco del Pivote:</b><br>El torque es $F \\cdot d$. Si pones el pivote justo donde actúa una fuerza molesta (como la reacción de una bisagra), su distancia será cero ($d=0$).<br><br>$$ \\tau = F \\cdot 0 = 0 $$<br>¡Eliminas esa incógnita y el problema se vuelve fácil!</div>"
+  }
+]

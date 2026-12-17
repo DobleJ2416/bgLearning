@@ -1,0 +1,133 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "leng-gramatica-categorias-gramaticales",
+    "materia": "Lenguaje y Comunicación",
+    "bloque": "Gramática",
+    "tema": "Categorías Gramaticales",
+    "niveles": [
+      "secundaria",
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": []
+  },
+  "secciones": [
+    {
+      "id": "el-mapa-de-las-palabras",
+      "titulo": "El Mapa de las Palabras",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Todas las palabras del español se clasifican en 9 categorías. La primera gran división es si la palabra puede cambiar o si siempre se queda igual."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Variables 🔀",
+              "descripcion": "SustantivoAdjetivoVerboPronombreArtículo",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Invariables 🔒",
+              "descripcion": "AdverbioPreposiciónConjunciónInterjección",
+              "tono": "alerta"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sustantivo-y-adjetivo",
+      "titulo": "Sustantivo y Adjetivo",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Los protagonistas y sus disfraces. El sustantivo nombra y el adjetivo califica."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [],
+          "filas": [
+            [
+              "Sustantivo (Nombre) Es la palabra que nombra personas, animales o cosas. CasaAmorMéxico",
+              "Adjetivo Dice **cómo es** el sustantivo (Cualidad, defecto, origen). GrandeAzulMexicano"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "el-verbo-la-accion",
+      "titulo": "El Verbo (La Acción)",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Es el núcleo de la oración. Indica acción, estado o proceso. Es la palabra que más cambia (tiempo, modo, persona)."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "Sin verbo, no hay oración.\n🏃\nCorrer\n(Infinitivo)\n➡\n😰\nCorrimos\n(Pasado, Plural)"
+        }
+      ]
+    },
+    {
+      "id": "adverbio-vs-preposicion",
+      "titulo": "Adverbio vs. Preposición",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Uno modifica y el otro une."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "Adverbio (El modificador)\nModifica al verbo, adjetivo u otro adverbio. Dice **cuándo, dónde o cómo**.\nAyer (Tiempo)Aquí (Lugar)Rápido (Modo)\n\nPreposición (El pegamento)\nPalabras pequeñas que unen ideas. Son una lista cerrada que debes memorizar.\na, ante, bajo, cabe, con, contra, de, desde, durante, en, entre, hacia, hasta, mediante, para, por..."
+        }
+      ]
+    }
+  ]
+}

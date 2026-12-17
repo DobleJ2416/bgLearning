@@ -1,0 +1,24 @@
+{
+  "meta": {
+    "materia": "Geografía",
+    "bloque": "Fundamentos Geográficos",
+    "tema": "Coordenadas, Escalas y Husos Horarios"
+  },
+  "contenido": [
+    {
+      "titulo": "1. Coordenadas Geográficas: El GPS del papel",
+      "texto": "Para ubicar cualquier punto en la Tierra, usamos una red imaginaria de líneas.",
+      "formula": "<div class='example-card is-theory'><div style='display:grid; grid-template-columns: 1fr 1fr; gap:10px;'><div style='background:rgba(52, 152, 219, 0.1); border-top:4px solid #3498DB; padding:8px;'><div style='color:#2980B9; font-weight:bold;'>🌐 Latitud (Paralelos)</div><div style='font-size:0.9em;'>Distancia hacia el <b>Norte o Sur</b> desde el Ecuador (0°).<br>Determina el <b>Clima</b> (más lejos del Ecuador = más frío).<br>Va de 0° a 90°.</div></div><div style='background:rgba(231, 76, 60, 0.1); border-top:4px solid #C0392B; padding:8px;'><div style='color:#C0392B; font-weight:bold;'>🍊 Longitud (Meridianos)</div><div style='font-size:0.9em;'>Distancia hacia el <b>Este u Oeste</b> desde el Meridiano de Greenwich (0°).<br>Determina la <b>Hora</b>.<br>Va de 0° a 180°.</div></div><div style='grid-column: span 2; background:rgba(46, 204, 113, 0.1); border-left:4px solid #27AE60; padding:8px;'><div style='font-weight:bold; color:#27AE60;'>⛰️ Altitud</div><div style='font-size:0.9em;'>Altura vertical sobre el nivel del mar (msnm). A mayor altura, menos oxígeno y temperatura más baja.</div></div></div></div>"
+    },
+    {
+      "titulo": "2. Los Mapas y la Escala",
+      "texto": "Un mapa es una mentira: es tratar de poner una esfera (Tierra) en un plano. Siempre hay distorsión.",
+      "formula": "<div class='example-card is-theory'><div style='border-left:4px solid #F39C12; padding-left:10px;'><div style='font-weight:bold; color:#D35400;'>¿Qué es la Escala?</div><div style='font-size:0.9em; margin-bottom:5px;'>Es la proporción entre el mapa y la realidad. (Ej: 1:50,000).</div><div style='background:rgba(241, 196, 15, 0.1); padding:8px; border-radius:4px;'><ul style='padding-left:20px; margin:0; font-size:0.9em;'><li><b>Escala Grande (Ej: 1:1,000):</b> Muestra <b>mucho detalle</b> (calles, casas). Poca zona.</li><li><b>Escala Pequeña (Ej: 1:10,000,000):</b> Muestra <b>poco detalle</b> (países enteros). Mucha zona.</li></ul></div></div></div>"
+    },
+    {
+      "titulo": "3. Husos Horarios: Viajando en el tiempo",
+      "texto": "La Tierra gira 360° en 24 horas. Por tanto, cada hora avanza 15° de longitud.",
+      "formula": "<div class='example-card is-theory'><div style='display:flex; flex-direction:column; gap:10px;'><div style='background:rgba(142, 68, 173, 0.1); border:1px solid #9B59B6; padding:10px; border-radius:6px;'><div style='font-weight:bold; color:#8E44AD; text-align:center;'>La Regla de Oro</div><div style='font-size:0.9em; margin-top:5px;'>Si viajas al <b>ESTE (Derecha) ➡️</b>: SUMAS horas (es más tarde).<br>Si viajas al <b>OESTE (Izquierda) ⬅️</b>: RESTAS horas (es más temprano).</div></div><div style='background:rgba(0,0,0,0.05); padding:8px; border-radius:4px;'><div style='font-weight:bold; font-size:0.9em;'>Ejemplo:</div><div style='font-size:0.85em;'>Si en Londres (0°) son las 12:00, en México (Oeste) es más temprano (06:00 AM).</div></div></div></div>"
+    }
+  ]
+}

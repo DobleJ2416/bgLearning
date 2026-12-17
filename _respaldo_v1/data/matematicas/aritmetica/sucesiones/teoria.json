@@ -1,0 +1,67 @@
+{
+  "meta": {
+    "uuid": "arit-sucesiones-001",
+    "bloque": "Aritmética",
+    "tema": "Sucesiones y Patrones",
+    "video_info": {
+      "url": "https://youtu.be/FGoSqeFl5zg",
+      "id_youtube": "FGoSqeFl5zg",
+      "duracion": "7 min"
+    },
+    "tags": ["patrones", "series", "logica"]
+  },
+  "contenido": [
+    {
+      "id": "suc-01",
+      "orden": 1,
+      "tipo_visual": "html_custom",
+      "titulo": "1. ¿Qué es una Sucesión?",
+      "texto": "Es una lista ordenada de números que siguen una <b>regla secreta</b>. Tu misión de detective es descubrir esa regla.",
+      "niveles": ["secundaria", "prepa"],
+      "contenido_html": "<div class='example-card is-theory' style='padding:0;'><div class='hero-math-box' style='margin:0; border:none; border-bottom:1px solid var(--border-color); border-radius:16px 16px 0 0;'><div class='hero-formula'>$$ \\textcolor{#4A90E2}{2, \\ 5, \\ 8, \\ 11}, \\ \\textbf{\\textcolor{#E74C3C}{?}} $$</div><div style='font-size:0.9rem; opacity:0.7;'>¿Cuál sigue?</div></div><div style='padding:20px;'><div class='concept-grid'><div class='concept-card-mini'><span class='concept-title' style='color:var(--text-light);'>Término</span><div style='font-size:0.85rem;'>Posición en la lista</div><div style='margin-top:5px; font-weight:bold; opacity:0.5;'>\\( a_1, a_2, a_3... \\)</div></div><div class='concept-card-mini'><span class='concept-title' style='color:var(--primary);'>Patrón</span><div style='font-size:0.85rem;'>La Regla</div><div style='margin-top:5px; font-weight:bold; color:var(--success);'>\\( +3 \\)</div></div></div></div></div>",
+      "puntos_clave": [
+        "El subíndice indica la posición: \\( a_1 \\) es el primero, \\( a_{10} \\) es el décimo.",
+        "La regla debe cumplirse siempre, no solo en los primeros números."
+      ]
+    },
+    {
+      "id": "suc-02",
+      "orden": 2,
+      "tipo_visual": "html_custom",
+      "titulo": "2. Sucesión Aritmética (La Escalera)",
+      "texto": "Es cuando subes o bajas escalones del mismo tamaño. La diferencia es constante (siempre sumas o restas lo mismo).",
+      "niveles": ["secundaria", "prepa", "uni"],
+      "contenido_html": "<div class='example-card is-definition' style='padding:20px;'><div class='custom-grid-row'><div class='box-result' style='border-color:var(--primary); background:rgba(74, 144, 226, 0.05);'><div style='font-weight:900; color:var(--primary); margin-bottom:10px;'>SUMA (\\( +d \\))</div><div style='font-family:monospace; font-size:1.2rem;'>$$ \\textcolor{#4A90E2}{2} \\xrightarrow{\\textcolor{#2ECC71}{+2}} \\textcolor{#4A90E2}{4} \\xrightarrow{\\textcolor{#2ECC71}{+2}} \\textcolor{#4A90E2}{6} $$</div><div style='margin-top:10px; font-size:0.8rem;'>Crece constante</div></div><div class='box-result' style='border-color:var(--wrong); background:rgba(231, 76, 60, 0.05);'><div style='font-weight:900; color:var(--wrong); margin-bottom:10px;'>RESTA (\\( -d \\))</div><div style='font-family:monospace; font-size:1.2rem;'>$$ \\textcolor{#4A90E2}{50} \\xrightarrow{\\textcolor{#E74C3C}{-5}} \\textcolor{#4A90E2}{45} \\xrightarrow{\\textcolor{#E74C3C}{-5}} \\textcolor{#4A90E2}{40} $$</div><div style='margin-top:10px; font-size:0.8rem;'>Decrece constante</div></div></div></div>",
+      "puntos_clave": [
+        "A esa cantidad constante se le llama Diferencia (\\( d \\)).",
+        "Ejemplo: En 2, 4, 6... la diferencia es \\( d = 2 \\)."
+      ]
+    },
+    {
+      "id": "suc-03",
+      "orden": 3,
+      "tipo_visual": "html_custom",
+      "titulo": "3. Sucesión Geométrica (El Virus)",
+      "texto": "Es explosiva. Pasas de un número a otro <b>MULTIPLICANDO</b>. Crecen mucho más rápido que las aritméticas.",
+      "niveles": ["secundaria", "prepa", "uni"],
+      "contenido_html": "<div class='example-card is-engineering' style='padding:25px; text-align:center;'><div style='margin-bottom:15px; text-transform:uppercase; font-size:0.85rem; letter-spacing:1px; font-weight:bold; color:var(--accent);'>Multiplicación (\\( \\times r \\))</div><div style='font-size:1.4rem; font-family:monospace; font-weight:bold;'>$$ \\textcolor{#F39C12}{3} \\rightarrow \\textcolor{#F39C12}{6} \\rightarrow \\textcolor{#F39C12}{12} \\rightarrow \\textcolor{#F39C12}{24} \\rightarrow \\textcolor{#2ECC71}{48} $$</div><div style='margin-top:20px; font-size:0.9rem; padding:10px; background:rgba(241, 196, 15, 0.1); border-radius:8px; color:var(--text);'>A este factor se le llama <strong>Razón (\\( r \\))</strong></div></div>",
+      "puntos_clave": [
+        "Si multiplicas por un número menor a 1 (ej: \\( \\times 0.5 \\)), la sucesión se hace pequeña.",
+        "Ejemplo: Células dividiéndose, interés compuesto, virus propagándose."
+      ]
+    },
+    {
+      "id": "suc-04",
+      "orden": 4,
+      "tipo_visual": "html_custom",
+      "titulo": "4. El Truco del Término General (Aritmética)",
+      "texto": "¿Qué pasa si te piden el término número 100? No vas a sumar 100 veces. Usamos una fórmula maestra.",
+      "niveles": ["prepa", "uni"],
+      "contenido_html": "<div class='example-card is-theory' style='padding:0;'><div class='hero-math-box' style='margin:0; background:var(--background); border:none; border-bottom:1px dashed var(--border-color);'><div class='hero-formula'>$$ \\textcolor{#4A90E2}{a_n} = \\textcolor{#2ECC71}{a_1} + (n-1)\\textcolor{#F39C12}{d} $$</div></div><div style='padding:15px;'><div class='modern-table-wrapper'><table class='modern-table'><tbody><tr><td><strong style='color:var(--primary)'>\\( a_n \\)</strong></td><td>El número que buscas (Meta)</td></tr><tr><td><strong style='color:var(--success)'>\\( a_1 \\)</strong></td><td>El primer número (Inicio)</td></tr><tr><td><strong>\\( n \\)</strong></td><td>La posición deseada (Pasos)</td></tr><tr><td><strong style='color:var(--accent)'>\\( d \\)</strong></td><td>La diferencia (El salto)</td></tr></tbody></table></div></div></div>",
+      "puntos_clave": [
+        "Esta fórmula es solo para sucesiones Aritméticas (suma/resta).",
+        "El (n-1) es porque para llegar al escalón 10, solo das 9 saltos desde el primero."
+      ]
+    }
+  ]
+}

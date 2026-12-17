@@ -1,0 +1,168 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "mate-funciones-inversa",
+    "materia": "Matemáticas",
+    "bloque": "Funciones",
+    "tema": "Función Inversa (Visual Pro)",
+    "niveles": [
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": [
+      "inversa",
+      "despeje",
+      "simetria",
+      "graficas",
+      "intercambio"
+    ]
+  },
+  "secciones": [
+    {
+      "id": "que-es-la-inversa-f-1",
+      "titulo": "¿Qué es la Inversa ($f^{-1}$)?",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Es la máquina que hace exactamente lo contrario (como el botón 'Deshacer'). Si la función original transforma un 2 en un 8, la inversa toma el 8 y te devuelve el 2."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "El Gran Intercambio\n🔵\nFunción Original $f(x)$\nDominio = Las $x$\nRango = Las $y$\n\n⇄\n🟠\nFunción Inversa $f^{-1}(x)$\nDominio = Eran las $y$\nRango = Eran las $x$"
+        }
+      ],
+      "puntosClave": [
+        "El símbolo $f^{-1}$ NO significa elevar a la potencia $-1$ (no es una fracción). Es solo una etiqueta matemática para decir 'Inversa'.",
+        "Solo las funciones **Biyectivas** (las que pasan la prueba de la línea horizontal) pueden tener inversa."
+      ]
+    },
+    {
+      "id": "metodo-algebraico-la-receta",
+      "titulo": "Método Algebraico (La Receta)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Para encontrar la ecuación de la función inversa, el secreto está en forzar algebraicamente 'El Gran Intercambio'. Sigue estos 3 pasos sagrados:"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Paso",
+            "Acción"
+          ],
+          "filas": [
+            [
+              "**1. Preparar**",
+              "Cambia la etiqueta $f(x)$ por una simple $\\mathbf{y}$."
+            ],
+            [
+              "**2. Intercambiar**",
+              "**(La Magia)** Donde veas una $y$, pon una $x$. Donde veas una $x$, pon una $y$. $\\mathbf{x} \\leftrightarrow \\mathbf{y}$"
+            ],
+            [
+              "**3. Despejar**",
+              "Despeja completamente la nueva $\\mathbf{y}$. Ese resultado es tu $f^{-1}(x)$."
+            ]
+          ]
+        }
+      ],
+      "puntosClave": [
+        "El paso 2 es el momento exacto donde la función deja de ser la original y se convierte en la inversa."
+      ]
+    },
+    {
+      "id": "ejemplo-practico-despeje",
+      "titulo": "Ejemplo Práctico (Despeje)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Apliquemos la receta a una función lineal típica de examen:"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Encuentra la inversa de: $f(x) = 3x - 6$"
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "1. Preparar e Intercambiar",
+              "descripcion": "Cambiamos a $y$:",
+              "tono": "principal",
+              "ejemplo": "$\\mathbf{y} = 3\\mathbf{x} - 6$"
+            },
+            {
+              "titulo": "2. Despejar la nueva \"y\"",
+              "descripcion": "Pasa el 6 sumando:",
+              "tono": "exito",
+              "ejemplo": "$x + 6 = 3y$"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "la-grafica-el-espejo",
+      "titulo": "La Gráfica (El Espejo)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Visualmente, una función y su inversa son un reflejo perfecto una de la otra. El espejo siempre es una línea diagonal exacta."
+        },
+        {
+          "tipo": "formula",
+          "latex": "y = x",
+          "tono": "principal",
+          "etiqueta": "Eje de Simetría:"
+        },
+        {
+          "tipo": "formula",
+          "latex": "f(x)",
+          "tono": "principal",
+          "etiqueta": "Si dibujas la gráfica de y la gráfica de en el mismo plano, y luego doblas la hoja de papel por la línea diagonal , **ambas curvas coincidirán perfectamente**."
+        }
+      ],
+      "puntosClave": [
+        "Si la original pasa por el punto $(2, 5)$, la gráfica inversa obligatoriamente pasará por el punto $(5, 2)$."
+      ]
+    }
+  ]
+}

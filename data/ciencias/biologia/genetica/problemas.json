@@ -1,0 +1,250 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "cien-biologia-genetica",
+  "preguntas": [
+    {
+      "id": "cien-biologia-genetica-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "ADN vs ARN",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál es la base nitrogenada que es EXCLUSIVA del ARN y sustituye a la Timina?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Adenina (A)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Guanina (G)",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Citosina (C)",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Uracilo (U)",
+          "esFormula": false
+        }
+      ],
+      "correcta": "d",
+      "pista": null,
+      "explicacion": {
+        "texto": "**La Marca del ARN:**\nEl ADN usa Timina (T) para emparejarse con la Adenina.\nEl ARN, al ser una copia simple, cambia la Timina por **Uracilo (U)**.\nRegla: Si ves una 'U', es ARN."
+      }
+    },
+    {
+      "id": "cien-biologia-genetica-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Genotipo vs Fenotipo",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si decimos que una planta tiene 'flores moradas', ¿a qué nos estamos refiriendo?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "A su Genotipo",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "A su Cariotipo",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "A su Fenotipo",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "A su Código Genético",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Fenotipo = Foto:**\nEs lo que puedes ver o medir (color, altura, tipo de sangre).\nEl Genotipo ($Aa$, $AA$) es la información interna que causa ese color, pero no se ve a simple vista."
+      }
+    },
+    {
+      "id": "cien-biologia-genetica-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Leyes de Mendel (Segregación)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si cruzas dos organismos heterocigotos ($Aa \\times Aa$), ¿qué probabilidad hay de obtener un descendiente con el rasgo recesivo ($aa$)?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "100% (Todos)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "50% (La mitad)",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "25% (Uno de cada cuatro)",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "0% (Ninguno)",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "**El Cuadro de Punnett:**\nCruza: $Aa \\times Aa$\nHijos posibles: $AA$, $Aa$, $Aa$, $aa$.\nSolo 1 de 4 es $aa$.\nResultado: **25% Recesivo**."
+      }
+    },
+    {
+      "id": "cien-biologia-genetica-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Terminología Genética",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cómo se le llama a un organismo que tiene dos alelos IGUALES para un rasgo (ejemplo: $AA$ o $aa$)?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Heterocigoto",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Homocigoto",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Híbrido",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Mutante",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Homo = Igual:**",
+        "pasos": [
+          "**Homocigoto:** Alelos idénticos ($AA$ puros dominantes o $aa$ puros recesivos).",
+          "**Heterocigoto:** Alelos diferentes ($Aa$, mezcla)."
+        ]
+      }
+    },
+    {
+      "id": "cien-biologia-genetica-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Dominancia",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "El alelo para ojos cafés ($B$) es dominante sobre el azul ($b$). Si una persona tiene el genotipo $Bb$, ¿de qué color serán sus ojos?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Azules",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Cafés",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Una mezcla (Verdes)",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Un ojo café y uno azul",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**El Dominante Manda:**\nEl heterocigoto ($Bb$) tiene ambas instrucciones, pero el alelo Dominante ($B$, Café) 'apaga' o esconde al Recesivo ($b$, Azul).\nPor fuera, se ve Café."
+      }
+    }
+  ]
+}

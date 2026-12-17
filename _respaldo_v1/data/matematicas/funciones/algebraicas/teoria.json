@@ -1,0 +1,51 @@
+{
+  "meta": {
+    "uuid": "fun-algebraicas-001",
+    "bloque": "Funciones",
+    "tema": "Polinomiales y Racionales (Visual Pro)",
+    "video_info": {
+      "url": "https://youtu.be/dummy",
+      "id_youtube": "dummy",
+      "duracion": "14 min"
+    },
+    "tags": ["polinomios", "raices", "racionales", "asintotas", "grados"]
+  },
+  "contenido": [
+    {
+      "id": "fun-alg-01",
+      "orden": 1,
+      "tipo_visual": "html_custom",
+      "titulo": "1. Funciones Polinomiales",
+      "texto": "Son las curvas más amigables: suaves, continuas y sin cortes. Su comportamiento depende totalmente de su término más poderoso (el líder).",
+      "niveles": ["prepa", "uni"],
+      "contenido_html": "<div class='example-card is-theory' style='padding:15px;'><div class='custom-grid-row'><div class='box-result' style='border-color:var(--primary); background:rgba(74, 144, 226, 0.05);'><div style='font-size:1.5rem; margin-bottom:5px;'>👑</div><div style='font-weight:900; color:var(--primary); margin-bottom:5px;'>Grado (n)</div><div style='font-size:0.8rem;'>El exponente mayor. Define la forma general de la curva.</div></div><div class='box-result' style='border-color:var(--accent); background:rgba(230, 126, 34, 0.05);'><div style='font-size:1.5rem; margin-bottom:5px;'>🔢</div><div style='font-weight:900; color:var(--accent); margin-bottom:5px;'>Coef. Principal</div><div style='font-size:0.8rem;'>El número pegado a la \\( x \\) mayor. Dicta si abre hacia arriba o abajo.</div></div><div class='box-result' style='border-color:var(--success); background:rgba(46, 204, 113, 0.05);'><div style='font-size:1.5rem; margin-bottom:5px;'>🎯</div><div style='font-weight:900; color:var(--success); margin-bottom:5px;'>Raíces (Ceros)</div><div style='font-size:0.8rem;'>Los puntos exactos donde choca con el Eje X (\\( y=0 \\)).</div></div></div></div>",
+      "puntos_clave": [
+        "Un polinomio de grado \\( n \\) puede tener, como máximo, \\( n-1 \\) curvas (vueltas) y \\( n \\) raíces cruzando el eje X."
+      ]
+    },
+    {
+      "id": "fun-alg-02",
+      "orden": 2,
+      "tipo_visual": "html_custom",
+      "titulo": "2. Funciones Racionales",
+      "texto": "Son funciones creadas al dividir dos polinomios. Su característica principal es que tienen fracturas y 'zonas prohibidas' llamadas Asíntotas.",
+      "niveles": ["prepa", "uni"],
+      "contenido_html": "<div class='example-card is-definition' style='padding:0;'><div class='hero-math-box' style='margin:0; border:none; border-bottom:1px solid var(--border-color); border-radius:16px 16px 0 0;'><div class='hero-formula'>$$ f(x) = \\frac{\\mathbf{\\textcolor{#4A90E2}{P(x)}}}{\\mathbf{\\textcolor{#E74C3C}{Q(x)}}} $$</div><div style='font-size:0.9rem; opacity:0.7;'>Polinomio arriba, Polinomio abajo</div></div><div style='padding:20px;'><div style='text-align:center; font-size:0.95rem;'>Las <b>Asíntotas</b> son líneas invisibles (como muros de contención) a las que la gráfica se acerca infinitamente, pero que <strong>jamás</strong> logra tocar o cruzar.</div></div></div>",
+      "puntos_clave": [
+        "El dominio de estas funciones se rompe justo en las asíntotas verticales (donde el denominador se vuelve cero)."
+      ]
+    },
+    {
+      "id": "fun-alg-03",
+      "orden": 3,
+      "tipo_visual": "html_custom",
+      "titulo": "3. Reglas de las Asíntotas",
+      "texto": "¡El truco maestro para los exámenes! Para encontrar los 'muros invisibles' rápido, solo necesitas analizar los denominadores y los grados:",
+      "niveles": ["prepa", "uni"],
+      "contenido_html": "<div class='example-card is-engineering' style='padding:15px;'><div style='margin-bottom:15px; border-left:4px solid var(--wrong); background:rgba(231, 76, 60, 0.05); padding:15px; border-radius:0 8px 8px 0;'><div style='font-weight:900; color:var(--wrong); margin-bottom:5px;'>1. Verticales (Peligro Abajo ⚠️)</div><div style='font-size:0.85rem; margin-bottom:10px;'>Busca qué números 'rompen' la fracción. Toma todo lo de abajo e iguálalo a cero.</div><div class='hero-formula' style='font-size:1.2rem; border:none; padding:0; background:transparent;'>$$ \\mathbf{\\textcolor{#E74C3C}{Q(x) = 0}} $$</div></div><div style='border-left:4px solid var(--success); background:rgba(46, 204, 113, 0.05); padding:15px; border-radius:0 8px 8px 0;'><div style='font-weight:900; color:var(--success); margin-bottom:10px;'>2. Horizontales (Guerra de Grados ⚔️)</div><div style='font-size:0.85rem; margin-bottom:10px;'>Compara el grado mayor de Arriba (\\( n \\)) contra el grado mayor de Abajo (\\( m \\)):</div><div class='modern-table-wrapper'><table class='modern-table'><thead><tr><th>Condición</th><th>¿Quién gana?</th><th>Asíntota Horizontal</th></tr></thead><tbody><tr><td><strong style='font-size:1.1rem;'>\\( n < m \\)</strong></td><td>Gana Abajo</td><td><strong style='color:var(--primary); font-size:1.1rem;'>\\( y = 0 \\)</strong> (El Eje X)</td></tr><tr><td><strong style='font-size:1.1rem;'>\\( n = m \\)</strong></td><td>Empate</td><td><strong style='color:var(--success); font-size:1.1rem;'>\\( y = \\frac{a}{b} \\)</strong> (Divides sus coeficientes)</td></tr><tr><td><strong style='font-size:1.1rem;'>\\( n > m \\)</strong></td><td>Gana Arriba</td><td><strong style='color:var(--wrong); font-size:1.1rem;'>No hay</strong> (Hay asíntota oblicua)</td></tr></tbody></table></div></div></div>",
+      "puntos_clave": [
+        "En el 'Empate', si tienes \\( \\frac{6x^2}{3x^2} \\), la asíntota horizontal está exactamente en \\( y = 2 \\) (porque \\( 6/3 = 2 \\))."
+      ]
+    }
+  ]
+}

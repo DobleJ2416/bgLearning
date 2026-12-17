@@ -1,0 +1,72 @@
+[
+  {
+    "id": "len-int-01",
+    "nivel": "básico",
+    "tema": "Intención Informativa",
+    "pregunta": "Lee el siguiente fragmento: 'El corazón humano late aproximadamente 100,000 veces al día, bombeando unos 7,570 litros de sangre'. ¿Cuál es la intención comunicativa principal?",
+    "opciones": [
+      "Persuadir al lector para que cuide su corazón",
+      "Expresar emoción por la vida",
+      "Transmitir datos objetivos sobre el funcionamiento cardíaco",
+      "Crear una metáfora literaria"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-theory'><b style='color:#3498DB;'>Hechos puros:</b><br>El texto ofrece cifras y datos verificables sin opiniones ni adornos.<br>Su única meta es que tú <b>sepas</b> algo nuevo, por lo tanto es <span style='background:rgba(52, 152, 219, 0.2); color:#5DADE2; border:1px solid #5DADE2; padding:0 4px; border-radius:4px;'>📰 Informativa</span>.</div>"
+  },
+  {
+    "id": "len-int-02",
+    "nivel": "básico",
+    "tema": "Intención Persuasiva",
+    "pregunta": "¿Cuál de los siguientes textos tiene una intención claramente PERSUASIVA?",
+    "opciones": [
+      "El cielo es azul debido a la dispersión de Rayleigh.",
+      "¡No dejes pasar esta oportunidad única! Suscríbete hoy y ahorra el 50%.",
+      "Ayer fui al parque y me sentí muy relajado.",
+      "Las rosas son rojas, las violetas son azules."
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-practice'><b style='color:#E74C3C;'>Quiere tu dinero (o tu voto):</b><br>El texto busca <b>cambiar tu conducta</b> inmediata (que te suscribas).<br>Usa imperativos ('No dejes', 'Suscríbete') típicos de la publicidad.</div>"
+  },
+  {
+    "id": "len-int-03",
+    "nivel": "intermedio",
+    "tema": "Intención Prescriptiva",
+    "pregunta": "En un manual de ensamblaje de muebles se lee: 'Paso 1: Inserte el tornillo A en la ranura B y gire a la derecha'. ¿Qué tipo de intención tiene este texto?",
+    "opciones": [
+      "Estética (Entretener)",
+      "Prescriptiva (Guiar acciones)",
+      "Persuasiva (Convencer)",
+      "Emotiva (Expresar sentimientos)"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><b style='color:#27AE60;'>Paso a paso:</b><br>Cuando el texto te da instrucciones precisas para lograr una meta (una receta, un manual, un reglamento), su intención es <b>Prescriptiva</b> (ordenar o guiar).</div>"
+  },
+  {
+    "id": "len-int-04",
+    "nivel": "intermedio",
+    "tema": "Explícito vs Implícito",
+    "pregunta": "Estás en una habitación con la ventana abierta y alguien dice: 'Uy, qué frío está entrando, ¿no?'. ¿Cuál es la intención IMPLÍCITA de este mensaje?",
+    "opciones": [
+      "Informar sobre la temperatura actual",
+      "Preguntar si tú también tienes frío",
+      "Pedir indirectamente que cierres la ventana",
+      "Iniciar una charla sobre el clima"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-practice'><b style='color:#34495E;'>Leer entre líneas:</b><br>Aunque la frase parece una pregunta o información (Explícito), el contexto revela que la persona quiere que soluciones el problema.<br>Es una petición disfrazada de comentario.</div>"
+  },
+  {
+    "id": "len-int-05",
+    "nivel": "avanzado",
+    "tema": "Intención Estética",
+    "pregunta": "¿Por qué decimos que una novela o un cuento tienen intención Estética, aunque nos narren hechos tristes o feos?",
+    "opciones": [
+      "Porque siempre tienen un final feliz",
+      "Porque buscan informar sobre la historia real",
+      "Porque su objetivo principal es crear una experiencia artística y entretener a través del lenguaje",
+      "Porque usan palabras muy complicadas"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-theory'><b style='color:#9B59B6;'>El arte por el arte:</b><br>La literatura no busca ser 'útil' (como un manual) ni 'verdadera' (como una noticia).<br>Busca provocar emociones, reflexión y placer estético en el lector, sin importar si el tema es bonito o trágico.</div>"
+  }
+]

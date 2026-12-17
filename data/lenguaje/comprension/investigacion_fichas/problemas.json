@@ -1,0 +1,249 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "leng-comprension-investigacion-fichas",
+  "preguntas": [
+    {
+      "id": "leng-comprension-investigacion-fichas-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Ficha Hemerográfica",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si estás realizando una investigación y necesitas registrar los datos de un artículo encontrado en la revista 'National Geographic', ¿qué tipo de ficha debes usar?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Ficha Bibliográfica",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Ficha Hemerográfica",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Ficha de Trabajo",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Ficha de Resumen",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "📰 Pista: El Tipo de Fuente\nLa distinción es simple:\nAl ser una revista, corresponde la segunda opción.",
+        "pasos": [
+          "Libros $\\to$ Bibliográfica.",
+          "Publicaciones periódicas (Revistas, Periódicos) $\\to$ **Hemerográfica**."
+        ]
+      }
+    },
+    {
+      "id": "leng-comprension-investigacion-fichas-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Cita Textual",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Identifica cuál de los siguientes fragmentos corresponde a una **Cita Textual** directa:",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Según el autor, la vida es bella.",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "El texto menciona que debemos disfrutar la existencia.",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "\"La vida es aquello que te va sucediendo mientras te empeñas en hacer otros planes\" (Lennon, 1980).",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Lennon pensaba que planear mucho arruina la vida.",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "💬 Pista: Las Comillas\nUna cita textual copia **exactamente** las palabras del autor.\nLa marca ortográfica obligatoria para esto son las **comillas (\"\")**. Las otras opciones son paráfrasis (explicaciones con otras palabras)."
+      }
+    },
+    {
+      "id": "leng-comprension-investigacion-fichas-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Formato APA (Citas Cortas)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Según las normas APA, ¿cómo debe formatearse una cita textual de **menos de 40 palabras**?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "En un párrafo aparte, sin comillas y con sangría.",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Integrada en el texto, entre comillas y con el número de página.",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "En letra cursiva y negrita para resaltarla.",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Al final del documento en la bibliografía.",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "📏 Pista: La Regla del 40\nLa opción correcta describe el caso de citas cortas.",
+        "pasos": [
+          "**< 40 palabras:** Van \"dentro\" del renglón y usan comillas.",
+          "**> 40 palabras:** Se sacan a un bloque aparte (sangría) y NO usan comillas."
+        ]
+      }
+    },
+    {
+      "id": "leng-comprension-investigacion-fichas-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Fichas de Trabajo (Paráfrasis)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿En qué consiste la técnica de la **Paráfrasis** en una ficha de trabajo?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Copiar el texto tal cual aparece en el libro.",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Escribir solo las ideas principales en forma de lista.",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Explicar o interpretar el texto del autor usando tus propias palabras.",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Criticar negativamente la obra del autor.",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "🗣️ Pista: Traducción Propia\nParafrasear es decir lo mismo pero \"a tu manera\".\nNo es copiar (Cita Textual) ni resumir (Síntesis), es **reescribir** la idea para demostrar que la entendiste."
+      }
+    },
+    {
+      "id": "leng-comprension-investigacion-fichas-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Referencias Bibliográficas (Orden)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Elige la referencia bibliográfica ordenada correctamente según APA:",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Cien años de soledad. Gabriel García Márquez. 1967. Editorial Sudamericana.",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "García Márquez, G. (1967). Cien años de soledad. Editorial Sudamericana.",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "1967. García Márquez, G. Cien años de soledad.",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Editorial Sudamericana. (1967). Cien años de soledad. García Márquez.",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "🧩 Pista: La Fórmula Sagrada\nEl orden APA es estricto:\n1. **Autor** (Apellido, Inicial.) $\\to$ 2. **(Año)** $\\to$ 3. **Título** (Cursiva) $\\to$ 4. **Editorial**.\nSolo la opción B sigue esta secuencia lógica."
+      }
+    }
+  ]
+}

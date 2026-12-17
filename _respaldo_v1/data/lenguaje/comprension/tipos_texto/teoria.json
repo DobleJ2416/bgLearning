@@ -1,0 +1,29 @@
+{
+  "meta": {
+    "materia": "Lenguaje",
+    "bloque": "Comprensión",
+    "tema": "Tipos de Texto (Científico, Periodístico, Funcional y Literario)"
+  },
+  "contenido": [
+    {
+      "titulo": "1. Textos Científicos (La Verdad)",
+      "texto": "Su objetivo es comunicar conocimientos. Son objetivos, verificables y usan lenguaje técnico. Se dividen en tres:",
+      "formula": "<div class='example-card is-theory'><div style='display:flex; flex-direction:column; gap:8px;'><div style='background:rgba(52, 152, 219, 0.1); border-left:4px solid #3498DB; padding:8px; border-radius:4px;'><div style='font-weight:bold; color:#3498DB;'>🔬 Científicos Especializados</div><div style='font-size:0.9em;'>De experto a experto. Lenguaje muy difícil.<br><i>Ej: Tesis doctoral sobre física cuántica.</i></div></div><div style='background:rgba(46, 204, 113, 0.1); border-left:4px solid #2ECC71; padding:8px; border-radius:4px;'><div style='font-weight:bold; color:#2ECC71;'>📢 De Divulgación</div><div style='font-size:0.9em;'>De experto a público general. Lenguaje accesible.<br><i>Ej: Revista 'Muy Interesante', artículos de Wikipedia.</i></div></div><div style='background:rgba(155, 89, 182, 0.1); border-left:4px solid #9B59B6; padding:8px; border-radius:4px;'><div style='font-weight:bold; color:#9B59B6;'>📚 De Consulta / Didácticos</div><div style='font-size:0.9em;'>Para enseñar o buscar datos rápidos.<br><i>Ej: Libros de texto escolar, diccionarios, enciclopedias.</i></div></div></div></div>"
+    },
+    {
+      "titulo": "2. Textos Periodísticos (La Actualidad)",
+      "texto": "Se clasifican según qué tanto opina el autor. Mira esta escala de subjetividad:",
+      "formula": "<div class='example-card is-theory'><table style='width:100%; border-collapse:separate; border-spacing:0 8px; font-size:0.9em;'><tbody><tr><td style='background:rgba(52, 152, 219, 0.15); border-left:4px solid #3498DB; padding:10px; border-radius:4px 0 0 4px; width:30%; vertical-align:middle;'><div style='color:#3498DB; font-weight:bold;'>🔵 Informativos</div><div style='font-size:0.8em; opacity:0.8;'>Objetivos</div></td><td style='background:rgba(52, 152, 219, 0.05); padding:10px; border-radius:0 4px 4px 0; vertical-align:middle;'><b>La Noticia / El Reportaje</b><br>Hechos puros. El autor se borra.<br><i>\"Ayer hubo un sismo de 7.5 grados.\"</i></td></tr><tr><td style='background:rgba(231, 76, 60, 0.15); border-left:4px solid #E74C3C; padding:10px; border-radius:4px 0 0 4px; vertical-align:middle;'><div style='color:#E74C3C; font-weight:bold;'>🔴 De Opinión</div><div style='font-size:0.8em; opacity:0.8;'>Subjetivos</div></td><td style='background:rgba(231, 76, 60, 0.05); padding:10px; border-radius:0 4px 4px 0; vertical-align:middle;'><b>Editorial / Artículo / Columna</b><br>El autor juzga y firma con su nombre.<br><i>\"Es indignante la falta de prevención.\"</i></td></tr><tr><td style='background:rgba(243, 156, 18, 0.15); border-left:4px solid #F39C12; padding:10px; border-radius:4px 0 0 4px; vertical-align:middle;'><div style='color:#F39C12; font-weight:bold;'>🟠 Híbridos</div><div style='font-size:0.8em; opacity:0.8;'>Mezcla</div></td><td style='background:rgba(243, 156, 18, 0.05); padding:10px; border-radius:0 4px 4px 0; vertical-align:middle;'><b>La Crónica / La Entrevista</b><br>Informa hechos (tiempo) pero permite interpretaciones del ambiente.</td></tr></tbody></table></div>"
+    },
+    {
+      "titulo": "3. Diferencias Clave: Científico vs Periodístico",
+      "texto": "Para no confundirlos en el examen, fíjate en la vigencia de la información.",
+      "formula": "<div class='example-card is-theory'><div style='display:grid; grid-template-columns: 1fr 1fr; gap:10px;'><div style='border:1px solid #3498DB; border-radius:8px; padding:10px; text-align:center;'><div style='font-size:1.5em;'>🧪</div><div style='color:#3498DB; font-weight:bold; margin-bottom:5px;'>Científico</div><div style='font-size:0.85em;'><b>Atemporal</b><br>La fórmula del agua (H2O) es la misma hoy que hace 100 años.</div></div><div style='border:1px solid #7F8C8D; border-radius:8px; padding:10px; text-align:center;'><div style='font-size:1.5em;'>📰</div><div style='color:#7F8C8D; font-weight:bold; margin-bottom:5px;'>Periodístico</div><div style='font-size:0.85em;'><b>Temporal</b><br>Una noticia de hace 10 años ya no sirve (\"Periódico de ayer\").</div></div></div></div>"
+    },
+    {
+      "titulo": "4. Otros Tipos Importantes (Funcional y Literario)",
+      "texto": "Además de informar, escribimos para hacer trámites o crear arte.",
+      "formula": "<div class='example-card is-theory'><div style='display:grid; grid-template-columns: 1fr 1fr; gap:10px;'><div style='background:rgba(46, 204, 113, 0.1); border-top:4px solid #2ECC71; padding:8px; border-radius:4px; text-align:center;'><div style='font-size:1.5em;'>📋</div><div style='color:#2ECC71; font-weight:bold; margin-bottom:4px;'>Funcionales</div><div style='font-size:0.85em;'><b>Utilidad Práctica</b><br>Sirven para un trámite o gestión.<br><i>Ej: Currículum, Carta Petición, Oficio, Receta.</i></div></div><div style='background:rgba(155, 89, 182, 0.1); border-top:4px solid #9B59B6; padding:8px; border-radius:4px; text-align:center;'><div style='font-size:1.5em;'>🎭</div><div style='color:#9B59B6; font-weight:bold; margin-bottom:4px;'>Literarios</div><div style='font-size:0.85em;'><b>Estética</b><br>Buscan la belleza del lenguaje.<br><i>Ej: Novela, Poema, Cuento.</i></div></div></div></div>"
+    }
+  ]
+}

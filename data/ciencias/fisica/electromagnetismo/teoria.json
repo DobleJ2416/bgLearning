@@ -1,0 +1,236 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "cien-fisica-electromagnetismo",
+    "materia": "Ciencias Experimentales",
+    "bloque": "Física",
+    "tema": "Inducción y Leyes de Maxwell",
+    "niveles": [
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": []
+  },
+  "secciones": [
+    {
+      "id": "el-experimento-de-oersted-1820",
+      "titulo": "El Experimento de Oersted (1820)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "El inicio de todo. Hans Christian Oersted descubrió que una brújula se volvía loca cerca de un cable con corriente."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "titulo": "Conclusión",
+          "texto": "La electricidad en movimiento (Corriente) **CREA** un Campo Magnético alrededor del cable.\n¡Ya no son fuerzas separadas!"
+        }
+      ]
+    },
+    {
+      "id": "regla-de-la-mano-derecha",
+      "titulo": "Regla de la Mano Derecha",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Un truco visual para saber hacia dónde gira el campo magnético creado por un cable."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Cierra el puño con el **Pulgar** estirado.",
+              "descripcion": "",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Pulgar",
+              "descripcion": "Apunta en dirección de la Corriente ($I$).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Dedos curvos",
+              "descripcion": "Indican hacia dónde giran las líneas de Campo Magnético ($B$).",
+              "tono": "principal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ley-de-faraday-induccion",
+      "titulo": "Ley de Faraday (Inducción)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Faraday se preguntó: 'Si la electricidad crea magnetismo, ¿el magnetismo puede crear electricidad?'."
+        },
+        {
+          "tipo": "formula",
+          "latex": "\\varepsilon = -N \\frac{\\Delta \\Phi}{\\Delta t}",
+          "tono": "principal"
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "titulo": "El Secreto",
+          "texto": "Un imán quieto NO hace nada. Para generar voltaje ($\\varepsilon$), el campo magnético debe **MOVERSE o CAMBIAR** ($\\Delta \\Phi$).\n(Así funcionan las presas hidroeléctricas)."
+        }
+      ]
+    },
+    {
+      "id": "ley-de-lenz-el-signo-menos",
+      "titulo": "Ley de Lenz (El Signo Menos)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Explica el signo negativo ($-$) en la fórmula de Faraday. Es la ley de la 'Oposición'."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "advertencia",
+          "titulo": "La Regla:",
+          "texto": "**OPONE**"
+        }
+      ]
+    },
+    {
+      "id": "el-transformador",
+      "titulo": "El Transformador",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Dispositivo capaz de subir o bajar el voltaje usando inducción electromagnética (sin partes móviles)."
+        },
+        {
+          "tipo": "formula",
+          "latex": "\\frac{V_p}{V_s} = \\frac{N_p}{N_s}",
+          "tono": "principal"
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "$V$",
+              "descripcion": "Voltaje.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "$N$",
+              "descripcion": "Número de vueltas de alambre.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "$p$",
+              "descripcion": "Primario (Entrada) / $s$**:** Secundario (Salida).",
+              "tono": "principal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tipos-de-transformador",
+      "titulo": "Tipos de Transformador",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Dependiendo de las vueltas de alambre ($N$), el voltaje cambia."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Elevador",
+              "descripcion": "Más vueltas en la salida ($N_s > N_p$) $\\to$ Sube el voltaje.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Reductor",
+              "descripcion": "Menos vueltas en la salida ($N_s < N_p$) $\\to$ Baja el voltaje (Cargador de celular).",
+              "tono": "principal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "las-ecuaciones-de-maxwell",
+      "titulo": "Las Ecuaciones de Maxwell",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "James Clerk Maxwell unificó todo lo anterior en 4 ecuaciones elegantes."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "titulo": "La Gran Conclusión",
+          "texto": "La electricidad y el magnetismo son dos caras de la misma moneda: el **Campo Electromagnético**.\nY descubrió que la **LUZ** es una onda electromagnética."
+        }
+      ]
+    }
+  ]
+}

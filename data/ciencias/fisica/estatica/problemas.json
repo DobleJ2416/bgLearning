@@ -1,0 +1,300 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "cien-fisica-estatica",
+  "preguntas": [
+    {
+      "id": "cien-fisica-estatica-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Concepto de Equilibrio",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál de las siguientes situaciones describe a un cuerpo en equilibrio traslacional?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Un auto frenando en un semáforo",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Una piedra en caída libre",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Un libro quieto sobre una mesa o un auto a velocidad constante",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Un cohete despegando",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Condición de Equilibrio (**$\\sum F = 0$**):**\nSignifica que la aceleración es CERO. Esto ocurre en dos casos:\n1. Estar quieto (Reposio).\n2. Moverse en línea recta a **Velocidad Constante** (MRU).\n**⚠ Trampa:**\nMucha gente olvida que 'velocidad constante' también es equilibrio."
+      }
+    },
+    {
+      "id": "cien-fisica-estatica-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Concepto de Torque",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Quieres aflojar una tuerca muy apretada con una llave inglesa. ¿Qué te conviene más?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Usar una llave muy corta",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Empujar cerca del tornillo",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Usar una llave larga y empujar desde el extremo",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Empujar con un ángulo de 0 grados",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Fórmula:**\nPara tener más fuerza de giro (Torque), necesitas maximizar la distancia ($d$).\n**Lógica:**\nMientras más largo sea el mango (mayor $d$), menos fuerza ($F$) tienes que hacer tú. ¡Es el principio de la palanca!",
+        "formula": "\\tau = F \\cdot d"
+      }
+    },
+    {
+      "id": "cien-fisica-estatica-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Cálculo de Torque",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Aplicas una fuerza de $50 \\text{ N}$ perpendicularmente al extremo de una llave de $0.2 \\text{ m}$ de largo. ¿Cuánto vale el torque?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "10 Nm",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "250 Nm",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "50.2 Nm",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "100 Nm",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Datos:**\n**Cálculo:**\nResultado: **10 N·m**",
+        "pasos": [
+          "$F = 50 \\text{ N}$",
+          "$d = 0.2 \\text{ m}$"
+        ],
+        "formula": "\\tau = 50 \\cdot 0.2"
+      }
+    },
+    {
+      "id": "cien-fisica-estatica-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Signos del Torque",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si empujas una barra y esta gira en el sentido de las manecillas del reloj (Horario), ¿qué signo tiene el torque?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Positivo (+)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Negativo (-)",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Neutro",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Imaginario",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Convención Universal:**\n**Regla de memoria:**\nEl reloj 'resta' tiempo de vida (Negativo).",
+        "pasos": [
+          "Anti-horario (↺) $\\to$ Positivo (+)",
+          "Horario (↻) $\\to$ Negativo (-)"
+        ]
+      }
+    },
+    {
+      "id": "cien-fisica-estatica-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Ley de la Palanca (Subibaja)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "En un subibaja, un niño de $40 \\text{ kg}$ se sienta a $2 \\text{ m}$ del centro. ¿A qué distancia debe sentarse un adulto de $80 \\text{ kg}$ para equilibrarlo?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "1 metro",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "2 metros",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "4 metros",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "0.5 metros",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "$F_1 \\cdot d_1 = F_2 \\cdot d_2$\n(Aquí podemos usar masa en vez de peso porque la $g$ se cancela).\n$40 \\cdot 2 = 80 \\cdot d_2$\nDespeje: **d = 1 metro**",
+        "formula": "80 = 80 \\cdot d_2"
+      }
+    },
+    {
+      "id": "cien-fisica-estatica-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Estrategia de Pivote",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Al resolver un problema de una viga, ¿dónde te conviene poner el punto de giro (pivote)?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Justo en el centro siempre",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Donde tengas una fuerza desconocida que quieras eliminar",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "En el extremo derecho siempre",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Fuera de la viga",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**El Truco del Pivote:**\nEl torque es $F \\cdot d$. Si pones el pivote justo donde actúa una fuerza molesta (como la reacción de una bisagra), su distancia será cero ($d=0$).\n¡Eliminas esa incógnita y el problema se vuelve fácil!",
+        "formula": "\\tau = F \\cdot 0 = 0"
+      }
+    }
+  ]
+}

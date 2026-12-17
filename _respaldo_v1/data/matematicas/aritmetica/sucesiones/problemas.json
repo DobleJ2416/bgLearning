@@ -1,0 +1,92 @@
+[
+  {
+    "id": "suc-01",
+    "nivel": "básico",
+    "tema": "Patrón Aritmético",
+    "pregunta": "¿Qué número sigue en la sucesión?<br><br>$$ 5, 10, 15, 20, \\dots $$",
+    "opciones": ["$25$", "$30$", "$22$", "$21$"],
+    "correcta": 0,
+    "explicacion": "La regla es <b>sumar 5</b> al número anterior:<br>$$ 20 \\xrightarrow{\\textcolor{#4A90E2}{+5}} \\textcolor{#2ECC71}{\\mathbf{25}} $$"
+  },
+  {
+    "id": "suc-02",
+    "nivel": "básico",
+    "tema": "Patrón Descendente",
+    "pregunta": "Encuentra el siguiente término:<br><br>$$ 100, 90, 80, 70, \\dots $$",
+    "opciones": ["$50$", "$60$", "$65$", "$55$"],
+    "correcta": 1,
+    "explicacion": "La regla es <b>restar 10</b> cada vez:<br>$$ 70 \\xrightarrow{\\textcolor{#E74C3C}{-10}} \\textcolor{#2ECC71}{\\mathbf{60}} $$"
+  },
+  {
+    "id": "suc-03",
+    "nivel": "intermedio",
+    "tema": "Sucesión Geométrica",
+    "pregunta": "¿Qué número falta en el espacio?<br><br>$$ 2, 4, 8, \\mathbf{\\underline{\\quad}}, 32 $$",
+    "opciones": ["$12$", "$16$", "$10$", "$24$"],
+    "correcta": 1,
+    "explicacion": "Cada número se <b>duplica</b> (multiplica por 2):<br>$$ 8 \\xrightarrow{\\textcolor{#2ECC71}{\\times 2}} \\textcolor{#2ECC71}{\\mathbf{16}} \\xrightarrow{\\textcolor{#2ECC71}{\\times 2}} 32 $$"
+  },
+  {
+    "id": "suc-04",
+    "nivel": "intermedio",
+    "tema": "Patrón Alterno",
+    "pregunta": "Analiza esta lista:<br><br>$$ 1, 3, 5, 7, \\dots $$<br>¿Qué tipo de números son?",
+    "opciones": ["Pares", "Impares", "Primos", "Negativos"],
+    "correcta": 1,
+    "explicacion": "Son los números que no tienen mitad exacta. Matemáticamente es la sucesión de <b>Impares</b> ($2n-1$)."
+  },
+  {
+    "id": "suc-05",
+    "nivel": "avanzado",
+    "tema": "Reconocimiento de Regla",
+    "pregunta": "En la serie $3, 9, 27, 81...$ ¿Cuál es la regla?",
+    "opciones": ["Sumar $6$", "Multiplicar por $3$", "Elevar al cuadrado", "Sumar $3$"],
+    "correcta": 1,
+    "explicacion": "El crecimiento es muy rápido, es una <b>Multiplicación</b>:<br>$$ 3 \\xrightarrow{\\times 3} 9 \\xrightarrow{\\times 3} 27 \\xrightarrow{\\times 3} 81 $$"
+  },
+  {
+    "id": "suc-06",
+    "nivel": "avanzado",
+    "tema": "Sucesión de Fibonacci",
+    "pregunta": "En esta famosa serie, se suman los dos anteriores:<br><br>$$ 1, 1, 2, 3, 5, 8, \\dots $$<br>¿Cuál sigue?",
+    "opciones": ["$10$", "$13$", "$12$", "$15$"],
+    "correcta": 1,
+    "explicacion": "Sumamos los dos últimos números para obtener el nuevo:<br>$$ \\underbrace{5 + 8}_{\\text{Sumar}} = \\textcolor{#2ECC71}{\\mathbf{13}} $$"
+  },
+  {
+    "id": "suc-07",
+    "nivel": "intermedio",
+    "tema": "Decimales",
+    "pregunta": "¿Qué sigue?<br><br>$$ 0.2, \\ 0.4, \\ 0.6, \\ 0.8, \\dots $$",
+    "opciones": ["$0.10$", "$1.0$", "$0.9$", "$1.2$"],
+    "correcta": 1,
+    "explicacion": "Se suma $0.2$ en cada paso:<br>$$ 0.8 \\xrightarrow{\\textcolor{#4A90E2}{+0.2}} \\textcolor{#2ECC71}{\\mathbf{1.0}} $$"
+  },
+  {
+    "id": "suc-08",
+    "nivel": "avanzado",
+    "tema": "Doble Operación",
+    "pregunta": "Descubre el patrón mixto:<br><br>$$ 5, 10, 8, 16, 14, 28, \\dots $$<br>¿Qué sigue?",
+    "opciones": ["$26$", "$30$", "$56$", "$24$"],
+    "correcta": 0,
+    "explicacion": "Hay dos reglas alternadas: Multiplicar por 2, luego Restar 2.<br>$$ 14 \\xrightarrow{\\times 2} 28 \\xrightarrow{\\textcolor{#E74C3C}{-2}} \\textcolor{#2ECC71}{\\mathbf{26}} $$"
+  },
+  {
+    "id": "suc-09",
+    "nivel": "básico",
+    "tema": "Figuras",
+    "pregunta": "Observa cómo crece la secuencia de bolitas:<br><br>$$ \\begin{aligned} \\textbf{Fig 1:} &\\quad \\textcolor{#4A90E2}{\\bullet} \\\\ \\textbf{Fig 2:} &\\quad \\textcolor{#4A90E2}{\\bullet \\bullet \\bullet} \\\\ \\textbf{Fig 3:} &\\quad \\textcolor{#4A90E2}{\\bullet \\bullet \\bullet \\bullet \\bullet} \\end{aligned} $$<br>¿Cuántas bolitas tendrá la <b>Fig 4</b>?",
+    "opciones": ["$7$", "$6$", "$8$", "$9$"],
+    "correcta": 0,
+    "explicacion": "Visualmente, a cada figura se le agregan <b>2 bolitas más</b> que a la anterior.<br>$$ 5 \\xrightarrow{\\textcolor{#4A90E2}{+2 \\text{ bolitas}}} \\textcolor{#2ECC71}{\\mathbf{7}} $$"
+  },
+  {
+    "id": "suc-10",
+    "nivel": "intermedio",
+    "tema": "Mitades",
+    "pregunta": "¿Qué número sigue?<br><br>$$ 100, 50, 25, \\dots $$",
+    "opciones": ["$10$", "$12.5$", "$15$", "$5$"],
+    "correcta": 1,
+    "explicacion": "Se divide entre 2 (la mitad) cada vez:<br>$$ 25 \\xrightarrow{\\div 2} \\textcolor{#2ECC71}{\\mathbf{12.5}} $$"
+  }
+]

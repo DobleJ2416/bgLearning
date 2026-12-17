@@ -1,0 +1,58 @@
+[
+  {
+    "id": "ing-tobe-01",
+    "nivel": "básico",
+    "tema": "Verb To Be Conjugation",
+    "pregunta": "Complete the sentence with the correct form of the verb To Be: \n'My brother and I ______ students.'",
+    "opciones": [
+      "am",
+      "is",
+      "are",
+      "be"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #27AE60; padding-left:10px; background:rgba(46, 204, 113, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#27AE60; font-weight:bold; margin-bottom:5px;'>👥 Pista: Sustitución</div><div style='font-size:0.9em;'>El sujeto es 'My brother and I' (Mi hermano y yo). Si lo sustituyes por un pronombre, sería <b>We</b> (Nosotros). La conjugación para 'We' es <b>ARE</b>. (No caigas en la trampa de ver 'I' y poner 'am').</div></div></div>"
+  },
+  {
+    "id": "ing-tobe-02",
+    "nivel": "básico",
+    "tema": "Pronoun 'It'",
+    "pregunta": "Which pronoun should be used to replace 'The big table' in a sentence?",
+    "opciones": [
+      "He",
+      "She",
+      "It",
+      "They"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #E67E22; padding-left:10px; background:rgba(230, 126, 34, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#D35400; font-weight:bold; margin-bottom:5px;'>🐶 Pista: Objetos</div><div style='font-size:0.9em;'>En inglés, las cosas singulares (una mesa, un perro, un coche) se reemplazan con <b>It</b>. 'He' y 'She' son solo para personas (o mascotas con nombre propio).</div></div></div>"
+  },
+  {
+    "id": "ing-tobe-03",
+    "nivel": "intermedio",
+    "tema": "Interrogative Structure",
+    "pregunta": "Choose the correct question structure:",
+    "opciones": [
+      "You are from Mexico?",
+      "Are you from Mexico?",
+      "You from Mexico are?",
+      "Is you from Mexico?"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #8E44AD; padding-left:10px; background:rgba(142, 68, 173, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#8E44AD; font-weight:bold; margin-bottom:5px;'>❓ Pista: El salto del verbo</div><div style='font-size:0.9em;'>Para hacer preguntas con el verbo To Be, el verbo debe ir <b>antes</b> del sujeto. La estructura es: <i>Are (Verbo) + you (Sujeto) + ...?</i></div></div></div>"
+  },
+  {
+    "id": "ing-tobe-04",
+    "nivel": "básico",
+    "tema": "Contractions",
+    "pregunta": "Select the correct contraction for: 'She is not my teacher.'",
+    "opciones": [
+      "She not's my teacher.",
+      "She isn't my teacher.",
+      "She amn't my teacher.",
+      "She aren't my teacher."
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #3498DB; padding-left:10px; background:rgba(52, 152, 219, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#2980B9; font-weight:bold; margin-bottom:5px;'>✂️ Pista: Is + Not</div><div style='font-size:0.9em;'>La negación de 'is' es 'is not', y su contracción es <b>isn't</b>. También podría ser 'She's not', pero esa opción no está listada correctamente.</div></div></div>"
+  }
+]

@@ -1,0 +1,171 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "mate-probabilidad-distribuciones",
+    "materia": "Matemáticas",
+    "bloque": "Probabilidad",
+    "tema": "Distribuciones de Probabilidad (Modular)",
+    "niveles": [
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": []
+  },
+  "secciones": [
+    {
+      "id": "variables-aleatorias-teoria",
+      "titulo": "Variables Aleatorias: Teoría",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Es una función que asigna un valor numérico a un resultado aleatorio. Se dividen en dos tipos según qué miden."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "titulo": "Discreta (Saltos)",
+          "texto": "Cuenta cosas enteras (0, 1, 2...).\nEj: Hijos, goles, defectuosos.\n**Continua (Flujo):**\nMide magnitudes con decimales.\nEj: Peso, tiempo, estatura."
+        }
+      ]
+    },
+    {
+      "id": "binomial-discreta-concepto",
+      "titulo": "Binomial (Discreta): Concepto",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Se usa cuando solo hay dos resultados posibles: **Éxito (**$p$**)** o **Fracaso (**$q$**)** en $n$ intentos repetidos."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "$n$",
+              "descripcion": "Número de ensayos.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "$p$",
+              "descripcion": "Probabilidad de éxito.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "$q$",
+              "descripcion": "Probabilidad de fracaso ($1-p$).",
+              "tono": "principal"
+            }
+          ],
+          "titulo": "Parámetros"
+        }
+      ]
+    },
+    {
+      "id": "dist-normal-gauss-teoria",
+      "titulo": "Dist. Normal (Gauss): Teoría",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La famosa 'Campana'. Es simétrica respecto al promedio ($\\mu$). La mayoría de los datos están en el centro."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "68% de datos",
+              "descripcion": "$\\mu \\pm 1\\sigma$",
+              "tono": "principal"
+            },
+            {
+              "titulo": "95% de datos",
+              "descripcion": "$\\mu \\pm 2\\sigma$",
+              "tono": "principal"
+            },
+            {
+              "titulo": "99.7% de datos",
+              "descripcion": "$\\mu \\pm 3\\sigma$",
+              "tono": "principal"
+            }
+          ],
+          "titulo": "Regla Empírica 68-95-99"
+        }
+      ]
+    },
+    {
+      "id": "estandarizacion-z-teoria",
+      "titulo": "Estandarización ($Z$): Teoría",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Para calcular probabilidades en cualquier campana, convertimos los datos reales ($x$) a una medida estándar ($Z$)."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "titulo": "Fórmula Z",
+          "texto": "$Z = \\frac{x - \\mu}{\\sigma}$\nMide cuántas desviaciones estándar nos alejamos del centro."
+        }
+      ]
+    },
+    {
+      "id": "estandarizacion-z-practica",
+      "titulo": "Estandarización ($Z$): Práctica",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Un examen tiene media $\\mu=70$ y desviación $\\sigma=5$. ¿Cuál es el valor $Z$ para un alumno que sacó $80$?"
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "titulo": "Solución",
+          "texto": "1. Distancia al centro: $80 - 70 = 10$\n2. Dividir por la desviación ($5$):\n$Z = \\frac{10}{5} = \\mathbf{2}$\n(El alumno está 2 desviaciones por encima del promedio)."
+        }
+      ]
+    }
+  ]
+}

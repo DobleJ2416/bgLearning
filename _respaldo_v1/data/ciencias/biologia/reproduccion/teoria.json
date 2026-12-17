@@ -1,0 +1,29 @@
+{
+  "meta": {
+    "materia": "Biología",
+    "bloque": "Reproducción y Desarrollo",
+    "tema": "Ciclo Celular, Mitosis y Meiosis"
+  },
+  "contenido": [
+    {
+      "titulo": "4.1.1 El Ciclo Celular",
+      "texto": "La célula tiene un 'reloj biológico' con dos grandes etapas: Preparación y División.",
+      "formula": "<div class='example-card is-theory'><div style='margin-bottom:12px;'><div style='text-align:right; font-weight:bold; color:#F39C12; margin-bottom:4px;'>Interfase (90% del tiempo)</div><div style='text-align:left; border-right:3px solid #F39C12; padding-right:8px;'>La célula crece y duplica su ADN. Se divide en G1 (Crecimiento), <b>S (Síntesis de ADN)</b> y G2 (Preparación final).</div></div><div><div style='text-align:right; font-weight:bold; color:#E74C3C; margin-bottom:4px;'>Fase M (División)</div><div style='text-align:left; border-right:3px solid #E74C3C; padding-right:8px;'>Es la Mitosis. Aquí la célula reparte el material genético y se parte en dos (Citocinesis).</div></div></div>"
+    },
+    {
+      "titulo": "4.2.1 Mitosis vs Meiosis",
+      "texto": "¿Para qué nos dividimos? Depende de si queremos crecer o tener hijos.",
+      "formula": "<div class='example-card is-theory'><table style='width:100%; border-collapse:collapse; font-size:0.9em; text-align:center;'><tr style='border-bottom:2px solid #BDC3C7;'><th style='padding:8px; border-right:1px solid #eee;'>Característica</th><th style='padding:8px; color:#3498DB; border-right:1px solid #eee;'>🧬 Mitosis<br><small>(Cuerpo)</small></th><th style='padding:8px; color:#E91E63;'>🐣 Meiosis<br><small>(Sexo)</small></th></tr><tr style='border-bottom:1px solid #eee;'><td style='padding:8px; font-weight:bold; border-right:1px solid #eee;'>Ocurre en...</td><td style='padding:8px; border-right:1px solid #eee;'>Células Somáticas<br><small>(Piel, hígado, huesos)</small></td><td style='padding:8px;'>Células Germinales<br><small>(Ovarios, testículos)</small></td></tr><tr style='border-bottom:1px solid #eee;'><td style='padding:8px; font-weight:bold; border-right:1px solid #eee;'>Resultado</td><td style='padding:8px; color:#3498DB; border-right:1px solid #eee;'><b>2 Células Idénticas</b><br><small>(Diploides $2n$)</small></td><td style='padding:8px; color:#E91E63;'><b>4 Células Únicas</b><br><small>(Haploides $n$)</small></td></tr><tr><td style='padding:8px; font-weight:bold; border-right:1px solid #eee;'>Función</td><td style='padding:8px; border-right:1px solid #eee;'>Crecimiento y Reparación</td><td style='padding:8px;'>Reproducción Sexual</td></tr></table></div>"
+    },
+    {
+      "titulo": "4.3.1 Fases de la Mitosis (PMAT)",
+      "texto": "Recuerda la mnemotecnia: 'Promete Ana Tejer'.",
+      "formula": "<div class='example-card is-theory'><div style='margin-bottom:10px;'><div style='text-align:right; font-weight:bold; color:#9B59B6; margin-bottom:4px;'>1. Profase (Prepara)</div><div style='text-align:left; border-right:3px solid #9B59B6; padding-right:8px;'>El ADN se condensa en cromosomas visibles. Desaparece el núcleo.</div></div><div style='margin-bottom:10px;'><div style='text-align:right; font-weight:bold; color:#2980B9; margin-bottom:4px;'>2. Metafase (Mitad)</div><div style='text-align:left; border-right:3px solid #2980B9; padding-right:8px;'>Los cromosomas se alinean perfectamente en el <b>centro</b> (ecuador) de la célula.</div></div><div style='margin-bottom:10px;'><div style='text-align:right; font-weight:bold; color:#E67E22; margin-bottom:4px;'>3. Anafase (Alejar)</div><div style='text-align:left; border-right:3px solid #E67E22; padding-right:8px;'>Los cromosomas se rompen y las mitades viajan a polos opuestos.</div></div><div><div style='text-align:right; font-weight:bold; color:#27AE60; margin-bottom:4px;'>4. Telofase (Terminar)</div><div style='text-align:left; border-right:3px solid #27AE60; padding-right:8px;'>Se forman dos nuevos núcleos y la célula se estrangula para separarse.</div></div></div>"
+    },
+    {
+      "titulo": "4.4.1 Desarrollo Embrionario",
+      "texto": "Desde que somos una sola célula hasta que tenemos forma.",
+      "formula": "<div class='example-card is-theory'><div style='text-align:left;'>$\\bullet$ <b>Cigoto:</b> La primera célula (Fecundación).<br>$\\bullet$ <b>Mórula:</b> Una bola sólida de células (parece una mora).<br>$\\bullet$ <b>Blástula:</b> La bola se ahueca (pelota hueca).<br>$\\bullet$ <b>Gástrula:</b> Se forman las 3 capas de tejido (Piel, Músculos, Órganos).</div></div>"
+    }
+  ]
+}

@@ -1,0 +1,280 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "mate-probabilidad-probabilidad-clasica",
+    "materia": "Matemáticas",
+    "bloque": "Probabilidad",
+    "tema": "Probabilidad Clásica (Corregido y Estilizado)",
+    "niveles": [
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": []
+  },
+  "secciones": [
+    {
+      "id": "regla-de-laplace-teoria",
+      "titulo": "Regla de Laplace: Teoría",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Es la base de la probabilidad para eventos equiprobables (misma chance)."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "titulo": "Definición",
+          "texto": "$P(A) = \\frac{\\text{Casos Favorables}}{\\text{Casos Totales}}$"
+        }
+      ]
+    },
+    {
+      "id": "regla-de-laplace-practica",
+      "titulo": "Regla de Laplace: Práctica",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "¿Probabilidad de obtener un par al lanzar un dado?"
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "titulo": "Solución",
+          "texto": "1. Totales: $\\{1,2,3,4,5,6\\}$ ($n=6$)\n2. Favorables: $\\{2,4,6\\}$ ($n=3$)\n$\\frac{3}{6} = \\mathbf{0.5}$"
+        }
+      ]
+    },
+    {
+      "id": "regla-del-complemento-teoria",
+      "titulo": "Regla del Complemento: Teoría",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Calculamos lo que **NO** queremos y se lo restamos al 100%."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "titulo": "Fórmula",
+          "texto": "$P(A) = 1 - P(A^c)$"
+        }
+      ]
+    },
+    {
+      "id": "regla-del-complemento-practica",
+      "titulo": "Regla del Complemento: Práctica",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Lanzas un dado. ¿Probabilidad de que **NO** salga el 5?"
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "titulo": "Solución",
+          "texto": "1. Probabilidad de que salga 5: $1/6$\n2. Restamos del total:\n$1 - \\frac{1}{6} = \\mathbf{\\frac{5}{6}}$"
+        }
+      ]
+    },
+    {
+      "id": "regla-de-la-suma-o-teoria",
+      "titulo": "Regla de la Suma (O): Teoría",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Evento A **O** Evento B. Si se pueden empalmar, restamos la intersección."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "titulo": "Fórmula",
+          "texto": "$P(A \\cup B) = P(A) + P(B) - P(A \\cap B)$"
+        }
+      ]
+    },
+    {
+      "id": "regla-de-la-suma-practica",
+      "titulo": "Regla de la Suma: Práctica",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "De una baraja (52 cartas): ¿Probabilidad de sacar **Roja** O un **Rey**?"
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "P(Roja)",
+              "descripcion": "$\\frac{26}{52}$",
+              "tono": "principal"
+            },
+            {
+              "titulo": "P(Rey)",
+              "descripcion": "$\\frac{4}{52}$",
+              "tono": "principal"
+            },
+            {
+              "titulo": "P(Rey Rojo)",
+              "descripcion": "$\\frac{2}{52}$ (Intersección)",
+              "tono": "principal"
+            }
+          ],
+          "titulo": "Datos"
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "**Cálculo (Restar intersección):**\n$\\frac{26+4-2}{52} = \\frac{28}{52} = \\mathbf{\\frac{7}{13}}$"
+        }
+      ]
+    },
+    {
+      "id": "regla-del-producto-y-teoria",
+      "titulo": "Regla del Producto (Y): Teoría",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Evento A **Y** luego Evento B. La fórmula depende de si se afectan entre sí."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "**Independientes:** $P(A) \\times P(B)$\n**Dependientes:** $P(A) \\times P(B|A)$"
+        }
+      ]
+    },
+    {
+      "id": "producto-independientes-practica",
+      "titulo": "Producto (Independientes): Práctica",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Lanzas una moneda y un dado. ¿Probabilidad de **Águila** Y **un 6**?"
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "titulo": "Solución",
+          "texto": "No se afectan entre sí.\n$\\frac{1}{2} \\times \\frac{1}{6} = \\mathbf{\\frac{1}{12}}$"
+        }
+      ]
+    },
+    {
+      "id": "producto-dependientes-practica",
+      "titulo": "Producto (Dependientes): Práctica",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Urna con 3 rojas y 2 azules. Sacas 2 bolas **sin devolverlas**. ¿Probabilidad de dos rojas?"
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "titulo": "Solución",
+          "texto": "1. Primera roja: $\\frac{3}{5}$\n2. Segunda roja (quedan menos): $\\frac{2}{4}$\n$\\frac{3}{5} \\times \\frac{2}{4} = \\frac{6}{20} = \\mathbf{0.3}$"
+        }
+      ]
+    },
+    {
+      "id": "teorema-de-bayes-teoria",
+      "titulo": "Teorema de Bayes: Teoría",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Probabilidad Inversa. Calcular la causa dado el efecto."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "titulo": "Fórmula",
+          "texto": "$P(A|B) = \\frac{P(B|A)P(A)}{P(B)}$"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,241 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "leng-ortografia-mayusculas",
+  "preguntas": [
+    {
+      "id": "leng-ortografia-mayusculas-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Días y Meses",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál de las siguientes oraciones está escrita correctamente según la norma del español?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Nos vemos el próximo Martes.",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Mi cumpleaños es en Octubre.",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "El examen es el viernes 12 de marzo.",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Odiamos los Lunes.",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Calendario en minúscula:**\nA diferencia del inglés, en español los días de la semana y los meses del año son **sustantivos comunes**.\nSiempre se escriben en minúscula: \"viernes\", \"marzo\".\n(Solo van en mayúscula si empiezan la frase)."
+      }
+    },
+    {
+      "id": "leng-ortografia-mayusculas-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Cargos y Títulos",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Identifica la frase con el uso correcto de mayúsculas para cargos:",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "El Presidente de la República dará un discurso.",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "El presidente anunció nuevas medidas.",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "La Reina Isabel viajó ayer.",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "El Papa Francisco visitará México.",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**El cargo es común:**\nLa RAE establece que los cargos (presidente, rey, papa, director) se escriben en **minúscula**, vayan acompañados del nombre propio o no.\nCorrecto: \"El **p**residente anunció...\""
+      }
+    },
+    {
+      "id": "leng-ortografia-mayusculas-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Títulos de Obras",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cómo se debe escribir el título de esta famosa novela?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Crónica De Una Muerte Anunciada",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Crónica de una Muerte Anunciada",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Crónica de una muerte anunciada",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "crónica de una muerte anunciada",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Solo la primera:**\nEn los títulos creativos (libros, películas, canciones), solo se pone mayúscula en la **primera palabra** (y en los nombres propios si los hubiera).\nEl resto va en minúscula: \"**C**rónica de una muerte anunciada\"."
+      }
+    },
+    {
+      "id": "leng-ortografia-mayusculas-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Geografía (Común vs Propio)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Selecciona la opción correcta:",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Visitamos el Río Nilo.",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Visitamos el río Nilo.",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Visitamos el Río nilo.",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Visitamos el río nilo.",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**El accidente vs el nombre:**\nEl sustantivo genérico (río, mar, monte, ciudad) va en minúscula.\nEl nombre propio específico va en mayúscula.\nCorrecto: \"el **r**ío **N**ilo\"."
+      }
+    },
+    {
+      "id": "leng-ortografia-mayusculas-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Instituciones vs Cargos",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Por qué 'Gobierno' lleva mayúscula en: 'El Gobierno aprobó la ley'?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Porque es una palabra muy importante.",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Porque se refiere a la Institución como entidad.",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Está mal escrito, debería ir en minúscula.",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Porque funciona como sujeto.",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**La excepción institucional:**\nCuando nos referimos a la **entidad** o institución (Estado, Gobierno, Iglesia, Ejército) usamos mayúscula.\nPero si hablamos del edificio o de la acción general, va en minúscula (\"el gobierno de ese país fue malo\")."
+      }
+    }
+  ]
+}

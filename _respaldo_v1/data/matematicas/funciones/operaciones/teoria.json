@@ -1,0 +1,52 @@
+{
+  "meta": {
+    "uuid": "fun-operaciones-001",
+    "bloque": "Funciones",
+    "tema": "Operaciones y Composición (Visual Pro)",
+    "video_info": {
+      "url": "https://youtu.be/dummy",
+      "id_youtube": "dummy",
+      "duracion": "14 min"
+    },
+    "tags": ["suma", "multiplicacion", "composicion", "dominio-interseccion"]
+  },
+  "contenido": [
+    {
+      "id": "fun-op-01",
+      "orden": 1,
+      "tipo_visual": "html_custom",
+      "titulo": "1. Operaciones Aritméticas",
+      "texto": "Las funciones se pueden operar exactamente igual que los números. La regla de oro aquí es el Dominio: el resultado solo existirá donde <b>AMBAS</b> funciones originales existan al mismo tiempo.",
+      "niveles": ["prepa", "uni"],
+      "contenido_html": "<div class='example-card is-theory' style='padding:15px;'><div style='text-align:center; font-weight:bold; margin-bottom:15px; background:rgba(46, 204, 113, 0.1); padding:10px; border-radius:8px; color:var(--success); border:1px solid var(--success);'>Dominio Final = $D_f \\cap D_g$ (La Intersección)</div><div class='modern-table-wrapper'><table class='modern-table'><thead><tr><th>Operación</th><th>Notación</th><th>Significado</th></tr></thead><tbody><tr><td><strong style='color:var(--primary);'>Suma</strong></td><td>$(f+g)(x)$</td><td>$$f(x) \\mathbf{\\textcolor{#2ECC71}{+}} g(x)$$</td></tr><tr><td><strong style='color:var(--wrong);'>Resta</strong></td><td>$(f-g)(x)$</td><td>$$f(x) \\mathbf{\\textcolor{#2ECC71}{-}} g(x)$$</td></tr><tr><td><strong style='color:var(--accent);'>Producto</strong></td><td>$(f \\cdot g)(x)$</td><td>$$f(x) \\mathbf{\\textcolor{#2ECC71}{\\cdot}} g(x)$$</td></tr><tr><td><strong style='color:var(--text);'>División</strong></td><td>$\\left(\\frac{f}{g}\\right)(x)$</td><td>$$\\frac{f(x)}{g(x)} \\quad \\small{(\\text{Si } g(x) \\neq 0)}$$</td></tr></tbody></table></div></div>",
+      "puntos_clave": [
+        "Para dividir, debes agregar una restricción extra: asegurarte de que la función de abajo ($g(x)$) jamás valga cero."
+      ]
+    },
+    {
+      "id": "fun-op-02",
+      "orden": 2,
+      "tipo_visual": "html_custom",
+      "titulo": "2. Composición de Funciones ($f \\circ g$)",
+      "texto": "<b>¡NO es multiplicar!</b> Es evaluar una función completamente <b>DENTRO</b> de la otra. Imagina unas muñecas rusas o conectar la salida de una máquina directamente a la entrada de la siguiente.",
+      "niveles": ["prepa", "uni"],
+      "contenido_html": "<div class='example-card is-definition' style='padding:20px;'><div style='display:flex; align-items:center; justify-content:center; flex-wrap:nowrap; gap:15px;'><div class='box-result' style='flex:1; border-color:var(--text); background:var(--surface);'><div style='font-size:1.5rem; margin-bottom:5px;'>⚙️</div><div style='font-weight:900; color:var(--text); margin-bottom:5px;'>Notación</div><div style='font-family:monospace; font-size:1.3rem; margin-top:5px;'>$$ (\\mathbf{\\textcolor{#4A90E2}{f}} \\circ \\mathbf{\\textcolor{#E74C3C}{g}})(x) $$</div></div><div style='font-size:2rem; color:var(--text-light); font-weight:bold;'>=</div><div class='box-result' style='flex:1; border-color:var(--primary); background:rgba(74, 144, 226, 0.05);'><div style='font-size:1.5rem; margin-bottom:5px;'>🪆</div><div style='font-weight:900; color:var(--primary); margin-bottom:5px;'>Significado Real</div><div style='font-family:monospace; font-size:1.3rem; margin-top:5px;'>$$ \\mathbf{\\textcolor{#4A90E2}{f}}(\\mathbf{\\textcolor{#E74C3C}{g}}(x)) $$</div></div></div><div style='margin-top:15px; padding-top:10px; border-top:1px dashed var(--border-color); font-size:0.9rem;'><strong>El orden importa muchísimo:</strong> La función que está más cerca de la $x$ (la de la derecha, $g$) es la que se calcula primero y se \"mete\" dentro de la otra ($f$).</div></div>",
+      "puntos_clave": [
+        "Se lee: 'f compuesta con g'.",
+        "Por lo general, $(f \\circ g)$ arroja un resultado completamente distinto a $(g \\circ f)$."
+      ]
+    },
+    {
+      "id": "fun-op-03",
+      "orden": 3,
+      "tipo_visual": "html_custom",
+      "titulo": "3. Ejemplo Práctico (La Inserción)",
+      "texto": "Veamos cómo se sustituye algebraicamente una función dentro de la otra usando paréntesis gigantes:",
+      "niveles": ["prepa", "uni"],
+      "contenido_html": "<div class='example-card is-engineering' style='padding:15px;'><div style='display:flex; justify-content:space-around; align-items:center; margin-bottom:15px; font-family:monospace; font-size:1.1rem; background:var(--surface); padding:10px; border-radius:8px;'><div style='color:var(--primary);'>$$ \\mathbf{\\textcolor{#4A90E2}{f(x)}} = x^2 + 3 $$</div><div style='color:var(--wrong);'>$$ \\mathbf{\\textcolor{#E74C3C}{g(x)}} = 2x $$</div></div><div class='custom-grid-row'><div class='box-result' style='border-color:var(--primary); background:rgba(74, 144, 226, 0.05); text-align:left;'><div style='font-weight:900; color:var(--primary); margin-bottom:10px; text-align:center;'>$$ f(g(x)) $$</div><div style='font-size:0.8rem; color:var(--text-light); margin-bottom:5px;'>1. Toma la $f$ y deja huecos vacíos:</div><div style='font-family:monospace; font-size:1rem; text-align:center; margin-bottom:10px;'>$$ (\\quad)^2 + 3 $$</div><div style='font-size:0.8rem; color:var(--text-light); margin-bottom:5px;'>2. Rellena los huecos con la $g$:</div><div style='font-family:monospace; font-size:1rem; text-align:center; margin-bottom:10px;'>$$ (\\mathbf{\\textcolor{#E74C3C}{2x}})^2 + 3 $$</div><div style='font-size:0.8rem; color:var(--text-light); margin-bottom:5px;'>3. Resuelve:</div><div style='font-family:monospace; font-size:1.1rem; text-align:center; font-weight:bold; color:var(--text);'>$$ 4x^2 + 3 $$</div></div><div class='box-result' style='border-color:var(--wrong); background:rgba(231, 76, 60, 0.05); text-align:left;'><div style='font-weight:900; color:var(--wrong); margin-bottom:10px; text-align:center;'>$$ g(f(x)) $$</div><div style='font-size:0.8rem; color:var(--text-light); margin-bottom:5px;'>1. Toma la $g$ y deja huecos vacíos:</div><div style='font-family:monospace; font-size:1rem; text-align:center; margin-bottom:10px;'>$$ 2(\\quad) $$</div><div style='font-size:0.8rem; color:var(--text-light); margin-bottom:5px;'>2. Rellena los huecos con la $f$:</div><div style='font-family:monospace; font-size:1rem; text-align:center; margin-bottom:10px;'>$$ 2(\\mathbf{\\textcolor{#4A90E2}{x^2 + 3}}) $$</div><div style='font-size:0.8rem; color:var(--text-light); margin-bottom:5px;'>3. Resuelve:</div><div style='font-family:monospace; font-size:1.1rem; text-align:center; font-weight:bold; color:var(--text);'>$$ 2x^2 + 6 $$</div></div></div></div>",
+      "puntos_clave": [
+        "Como puedes ver en el ejemplo, meter $g$ adentro de $f$ dio $4x^2+3$, pero meter $f$ adentro de $g$ dio $2x^2+6$. ¡Son cosas distintas!"
+      ]
+    }
+  ]
+}

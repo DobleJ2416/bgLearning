@@ -1,0 +1,20 @@
+[
+  {
+    "id": "ing-fut-01",
+    "nivel": "intermedio",
+    "tema": "Will vs Going To",
+    "pregunta": "Oh no! I forgot my wallet. Don't worry, I ______ pay for you.",
+    "opciones": ["am going to", "will", "go to", "am willing"],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #9B59B6; padding-left:10px;'><div style='color:#8E44AD; font-weight:bold;'>⚡ Pista: Decisión al momento</div>Es una decisión espontánea para ayudar a alguien. No estaba planeado. Por eso usamos <b>will</b>.</div></div>"
+  },
+  {
+    "id": "ing-fut-02",
+    "nivel": "intermedio",
+    "tema": "Predictions with Evidence",
+    "pregunta": "Look at the baby! He ______ fall.",
+    "opciones": ["is going to", "will", "goes to", "is will"],
+    "correcta": 0,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #27AE60; padding-left:10px;'><div style='color:#27AE60; font-weight:bold;'>👀 Pista: Evidencia</div>Estás viendo que va a pasar ('Look!'). Hay evidencia visual. Usamos <b>is going to</b>.</div></div>"
+  }
+]

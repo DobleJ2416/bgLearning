@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "uuid": "fun-trascendentes-001",
+    "bloque": "Funciones",
+    "tema": "Func. Trascendentes (Exp y Log)",
+    "video_info": {
+      "url": "https://youtu.be/dummy",
+      "id_youtube": "dummy",
+      "duracion": "15 min"
+    },
+    "tags": ["exponencial", "logaritmo", "leyes-logaritmos", "crecimiento"]
+  },
+  "contenido": [
+    {
+      "id": "fun-exp-01",
+      "orden": 1,
+      "tipo_visual": "html_custom",
+      "titulo": "1. Función Exponencial",
+      "texto": "A diferencia de un polinomio, aquí la variable está 'en el cielo' (es el exponente). Esto hace que los valores crezcan o decrezcan a una velocidad vertiginosa.",
+      "niveles": ["prepa", "uni"],
+      "contenido_html": "<div class='example-card is-theory' style='padding:0;'><div class='hero-math-box' style='margin:0; border:none; border-bottom:1px solid var(--border-color); border-radius:16px 16px 0 0;'><div class='hero-formula'>$$ f(x) = \\mathbf{\\textcolor{#E67E22}{b}}^{\\mathbf{\\textcolor{#E74C3C}{x}}} $$</div><div style='font-size:0.9rem; opacity:0.7;'>Base Constante, Exponente Variable</div></div><div style='padding:20px;'><div class='custom-grid-row'><div class='box-result' style='border-color:var(--success); background:rgba(46, 204, 113, 0.05);'><div style='font-weight:900; color:var(--success); margin-bottom:5px;'>Base b > 1</div><div style='font-size:0.85rem;'>Crecimiento Explosivo 📈<br>(Ej. Bacterias, Inversiones)</div></div><div class='box-result' style='border-color:var(--wrong); background:rgba(231, 76, 60, 0.05);'><div style='font-weight:900; color:var(--wrong); margin-bottom:5px;'>Base 0 < b < 1</div><div style='font-size:0.85rem;'>Decaimiento 📉<br>(Ej. Enfriamiento, Radiación)</div></div></div></div></div>",
+      "puntos_clave": [
+        "La base \\( b \\) siempre debe ser positiva y diferente de 1.",
+        "La gráfica siempre cruza por el punto \\( (0, 1) \\), porque cualquier número elevado a la potencia cero da como resultado 1."
+      ]
+    },
+    {
+      "id": "fun-exp-02",
+      "orden": 2,
+      "tipo_visual": "html_custom",
+      "titulo": "2. Función Logarítmica (La Inversa)",
+      "texto": "Es el espejo de la función exponencial. Para perderle el miedo, solo debes aprenderte la 'Pregunta Clave' para traducir de un idioma a otro:",
+      "niveles": ["prepa", "uni"],
+      "contenido_html": "<div class='example-card is-definition' style='padding:20px;'><div style='text-align:center; margin-bottom:15px; font-size:0.95rem;'>La pregunta clave del logaritmo es:<br><b>\"¿A qué exponente <span style='color:var(--wrong);'>ROJO</span> elevo la base <span style='color:var(--accent);'>NARANJA</span> para que me dé el resultado <span style='color:var(--primary);'>AZUL</span>?\"</b></div><div style='background:var(--surface); border:2px dashed var(--primary); padding:15px; border-radius:10px; display:flex; justify-content:space-around; align-items:center; flex-wrap:wrap; gap:10px;'><div style='font-family:monospace; font-size:1.3rem; text-align:center;'>$$ \\mathbf{\\textcolor{#E74C3C}{y}} = \\log_{\\mathbf{\\textcolor{#E67E22}{b}}}(\\mathbf{\\textcolor{#4A90E2}{x}}) $$</div><div style='font-size:2rem; color:var(--text-light);'>⇔</div><div style='font-family:monospace; font-size:1.3rem; text-align:center;'>$$ \\mathbf{\\textcolor{#E67E22}{b}}^{\\mathbf{\\textcolor{#E74C3C}{y}}} = \\mathbf{\\textcolor{#4A90E2}{x}} $$</div></div></div>",
+      "puntos_clave": [
+        "El logaritmo y la exponencial son 'enemigos naturales' (funciones inversas). Si los aplicas al mismo tiempo, se cancelan mutuamente.",
+        "<b>Restricción de Dominio:</b> La máquina del logaritmo <b>SOLO</b> acepta números positivos (\\( x > 0 \\)). ¡No existen logaritmos de negativos ni de cero!"
+      ]
+    },
+    {
+      "id": "fun-exp-03",
+      "orden": 3,
+      "tipo_visual": "html_custom",
+      "titulo": "3. Leyes de los Logaritmos",
+      "texto": "Son herramientas mágicas diseñadas para 'bajarle la dificultad' a las operaciones algebraicas:",
+      "niveles": ["prepa", "uni"],
+      "contenido_html": "<div class='example-card is-engineering' style='padding:15px;'><div class='modern-table-wrapper'><table class='modern-table'><thead><tr><th>Operación Difícil</th><th>Se transforma en...</th><th>Operación Fácil</th></tr></thead><tbody><tr><td>Logaritmo de una <b>Multiplicación</b><br>\\( \\log(\\mathbf{\\textcolor{#4A90E2}{A}} \\cdot \\mathbf{\\textcolor{#E74C3C}{B}}) \\)</td><td><strong style='color:var(--success); font-size:1.5rem;'>+</strong></td><td><b>Suma</b> de logaritmos<br>\\( \\log \\mathbf{\\textcolor{#4A90E2}{A}} + \\log \\mathbf{\\textcolor{#E74C3C}{B}} \\)</td></tr><tr><td>Logaritmo de una <b>División</b><br>\\( \\log\\left(\\frac{\\mathbf{\\textcolor{#4A90E2}{A}}}{\\mathbf{\\textcolor{#E74C3C}{B}}}\\right) \\)</td><td><strong style='color:var(--success); font-size:1.5rem;'>-</strong></td><td><b>Resta</b> de logaritmos<br>\\( \\log \\mathbf{\\textcolor{#4A90E2}{A}} - \\log \\mathbf{\\textcolor{#E74C3C}{B}} \\)</td></tr><tr><td>Logaritmo de una <b>Potencia</b><br>\\( \\log(\\mathbf{\\textcolor{#4A90E2}{A}}^n) \\)</td><td><strong style='color:var(--success); font-size:1.5rem;'>×</strong></td><td>Bajas el exponente a <b>Multiplicar</b><br>\\( n \\cdot \\log \\mathbf{\\textcolor{#4A90E2}{A}} \\)</td></tr></tbody></table></div></div>",
+      "puntos_clave": [
+        "Si ves \\( \\ln(x) \\), es exactamente lo mismo, solo significa que la base es el número de Euler (\\( e \\approx 2.718 \\)). ¡Las reglas aplican igual!"
+      ]
+    }
+  ]
+}

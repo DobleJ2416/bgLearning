@@ -1,0 +1,194 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "arte-historia-art-renacimiento",
+  "preguntas": [
+    {
+      "id": "arte-historia-art-renacimiento-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Innovación Renacentista",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué técnica artística perfeccionada durante el Renacimiento permite crear la ilusión de profundidad y tercera dimensión en una superficie plana utilizando un punto de fuga?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "El Tenebrismo",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "La Perspectiva Lineal",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "El Impresionismo",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "El Collage",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "📐 Pista: Matemáticas en el arte\nLa **Perspectiva Lineal** fue la gran revolución del Renacimiento. Brunelleschi y otros artistas usaron geometría para que los objetos se vieran más pequeños a medida que se 'alejan', imitando la visión humana."
+      }
+    },
+    {
+      "id": "arte-historia-art-renacimiento-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Estilo Barroco",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál es una característica distintiva del arte **Barroco**, visible en obras de Caravaggio o Rembrandt?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "La serenidad y el equilibrio total.",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "El uso exclusivo de figuras geométricas.",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "El uso dramático del claroscuro (fuerte contraste entre luz y sombra) y el movimiento exagerado.",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "La ausencia total de color.",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "🎭 Pista: Drama Teatral\nEl Barroco quería emocionar e impactar. El **Claroscuro** (o Tenebrismo) ponía el foco de luz en los protagonistas y dejaba el fondo en oscuridad total para crear misterio y drama."
+      }
+    },
+    {
+      "id": "arte-historia-art-renacimiento-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Artistas del Renacimiento",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Quién es el autor de los frescos de la Capilla Sixtina y de la escultura del David, considerado uno de los máximos genios del Renacimiento?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Leonardo da Vinci",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Miguel Ángel Buonarroti",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Rafael Sanzio",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Donatello",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "💪 Pista: El Escultor de Dios\n**Miguel Ángel** se consideraba ante todo escultor (por eso sus pinturas tienen cuerpos muy musculosos y voluminosos). Pintó el techo de la Capilla Sixtina él solo durante 4 años."
+      }
+    },
+    {
+      "id": "arte-historia-art-renacimiento-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Neoclásico",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Por qué el estilo Neoclásico rechazó al Barroco y volvió a las formas simples de Grecia y Roma a finales del siglo XVIII?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Porque se les acabó la pintura negra.",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Porque buscaban representar la Razón, el orden y el patriotismo de la Ilustración frente a los excesos decorativos del pasado.",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Porque querían hacer arte más religioso.",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Porque no sabían dibujar movimiento.",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "🏛️ Pista: Orden y Progreso\nEl **Neoclásico** es el arte de la Razón. Coincidió con la Revolución Francesa. Consideraban que el Barroco era exagerado y frívolo, así que volvieron a la sobriedad y la moral cívica de los antiguos romanos."
+      }
+    }
+  ]
+}

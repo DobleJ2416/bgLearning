@@ -1,0 +1,81 @@
+{
+  "meta": {
+    "uuid": "geo-analitica-hiperbola-001",
+    "bloque": "Geometría Analítica",
+    "tema": "La Hipérbola (Visual Pro)",
+    "video_info": {
+      "url": "https://youtu.be/dummy",
+      "id_youtube": "dummy",
+      "duracion": "16 min"
+    },
+    "tags": ["focos", "asintotas", "ecuacion-canonica", "ecuacion-general", "conicas"]
+  },
+  "contenido": [
+    {
+      "id": "hip-01",
+      "orden": 1,
+      "tipo_visual": "html_custom",
+      "titulo": "1. Definición y Elementos",
+      "texto": "Es el lugar geométrico donde la <b>RESTA</b> de distancias a los focos es constante. Visualmente son dos ramas abiertas dándose la espalda.",
+      "niveles": ["prepa", "uni"],
+      "contenido_html": "<div class='example-card is-theory' style='padding:15px;'><div class='custom-grid-row'><div class='box-result' style='border-color:var(--success); background:rgba(46, 204, 113, 0.05);'><div style='font-weight:900; color:var(--success); margin-bottom:5px;'>Eje Real (a)</div><div style='font-size:0.8rem;'>Distancia entre Vértices.<br>Es el eje que 'corta' la gráfica.</div></div><div class='box-result' style='border-color:var(--primary); background:rgba(74, 144, 226, 0.05);'><div style='font-weight:900; color:var(--primary); margin-bottom:5px;'>Eje Imag. (b)</div><div style='font-size:0.8rem;'>Ancho de la 'caja' central.<br>Define las asíntotas.</div></div><div class='box-result' style='border-color:var(--accent); background:rgba(230, 126, 34, 0.05);'><div style='font-weight:900; color:var(--accent); margin-bottom:5px;'>Focal (c)</div><div style='font-size:0.8rem;'>Dist. al Foco.<br>¡Es el más lejano!</div></div></div><div style='margin-top:15px; padding-top:10px; border-top:1px dashed var(--border-color); text-align:center;'><div style='font-size:0.9rem; font-weight:bold; color:var(--text); margin-bottom:5px;'>El Pitágoras Real</div><div class='hero-formula' style='font-size:1.2rem; padding:0; border:none; background:transparent;'>$$ \\mathbf{\\textcolor{#E67E22}{c}}^2 = \\mathbf{\\textcolor{#2ECC71}{a}}^2 + b^2 $$</div><div style='font-size:0.8rem; color:var(--text-light);'>A diferencia de la elipse, aquí <strong>c</strong> (el Foco) SÍ es la hipotenusa.</div></div></div>",
+      "puntos_clave": [
+        "Los Focos siempre están 'dentro' de la cuchara (más lejos del centro que los vértices).",
+        "Aquí $\\mathbf{\\textcolor{#2ECC71}{a}}$ NO tiene que ser el mayor. Puede ser más chico que $b$."
+      ]
+    },
+    {
+      "id": "hip-02",
+      "orden": 2,
+      "tipo_visual": "html_custom",
+      "titulo": "2. Ecuación Canónica (Manda el Positivo)",
+      "texto": "¡Olvida quién es más grande! Aquí manda el término <b>POSITIVO</b>. El que tenga el signo más ($+$) es el eje donde se abre la hipérbola.",
+      "niveles": ["prepa", "uni"],
+      "contenido_html": "<div class='example-card is-definition' style='padding:15px;'><div class='modern-table-wrapper'><table class='modern-table'><thead><tr><th>Apertura</th><th>¿Quién es Positivo?</th><th>Ecuación Ordinaria</th></tr></thead><tbody><tr><td><strong style='color:var(--primary); font-size:1.1rem;'>Horizontal ↔️</strong></td><td>La \\( \\mathbf{\\textcolor{#4A90E2}{X}} \\)</td><td><div style='font-family:monospace; font-size:1.1rem;'>$$ \\frac{\\mathbf{\\textcolor{#4A90E2}{x}}^2}{\\mathbf{\\textcolor{#2ECC71}{a^2}}} - \\frac{y^2}{b^2} = 1 $$</div></td></tr><tr><td><strong style='color:var(--wrong); font-size:1.1rem;'>Vertical ↕️</strong></td><td>La \\( \\mathbf{\\textcolor{#E74C3C}{Y}} \\)</td><td><div style='font-family:monospace; font-size:1.1rem;'>$$ \\frac{\\mathbf{\\textcolor{#E74C3C}{y}}^2}{\\mathbf{\\textcolor{#2ECC71}{a^2}}} - \\frac{x^2}{b^2} = 1 $$</div></td></tr></tbody></table></div></div>",
+      "puntos_clave": [
+        "Regla de Oro: $\\mathbf{\\textcolor{#2ECC71}{a^2}}$ <b>SIEMPRE</b> está debajo del término positivo (el primero).",
+        "El término negativo siempre lleva a $b^2$ debajo."
+      ]
+    },
+    {
+      "id": "hip-03",
+      "orden": 3,
+      "tipo_visual": "html_custom",
+      "titulo": "3. Las Asíntotas",
+      "texto": "Son las rectas cruzadas (guías en forma de X) que la curva intenta tocar pero nunca logra. Pasan por el centro.",
+      "niveles": ["prepa", "uni"],
+      "contenido_html": "<div class='example-card is-engineering' style='padding:20px;'><div class='custom-grid-row'><div class='box-result' style='border-color:var(--text); background:rgba(100, 100, 100, 0.05);'><div style='font-weight:900; color:var(--text); margin-bottom:5px;'>Horizontal</div><div style='font-size:0.8rem; margin-bottom:5px;'>Sube $b$, Avanza $a$</div><div style='font-family:monospace; font-size:1.1rem;'>$$ y = \\pm \\frac{b}{\\mathbf{\\textcolor{#2ECC71}{a}}}x $$</div></div><div class='box-result' style='border-color:var(--text); background:rgba(100, 100, 100, 0.05);'><div style='font-weight:900; color:var(--text); margin-bottom:5px;'>Vertical</div><div style='font-size:0.8rem; margin-bottom:5px;'>Sube $a$, Avanza $b$</div><div style='font-family:monospace; font-size:1.1rem;'>$$ y = \\pm \\frac{\\mathbf{\\textcolor{#2ECC71}{a}}}{b}x $$</div></div></div></div>",
+      "puntos_clave": [
+        "La pendiente siempre es 'lo que subo (Y) entre lo que avanzo (X)'.",
+        "En la horizontal subes $b$ (eje imaginario). En la vertical subes $a$ (eje real)."
+      ]
+    },
+    {
+      "id": "hip-04",
+      "orden": 4,
+      "tipo_visual": "html_custom",
+      "titulo": "4. Ecuación General",
+      "texto": "La forma desarrollada igualada a cero. ¿Cómo distinguirla de una elipse? ¡Por el signo de guerra!",
+      "niveles": ["prepa", "uni"],
+      "contenido_html": "<div class='example-card is-theory' style='padding:20px;'><div class='hero-math-box' style='background:var(--surface); border:1px solid var(--border-color); padding:15px; margin-bottom:15px;'><div class='hero-formula' style='font-size:1.3rem;'>$$ \\mathbf{\\textcolor{#E67E22}{A}}x^2 - \\mathbf{\\textcolor{#E67E22}{C}}y^2 + Dx + Ey + F = 0 $$</div></div><div style='text-align:center; background:rgba(230, 126, 34, 0.1); border:2px solid var(--accent); padding:15px; border-radius:10px;'><div style='font-weight:900; color:var(--accent); text-transform:uppercase; margin-bottom:5px;'>La Clave de Oro</div><div style='font-family:monospace; font-size:1.5rem; font-weight:bold; color:var(--accent);'>$$ \\text{Signos Opuestos} $$</div><div style='font-size:0.9rem; margin-top:5px; color:var(--text);'>Una cuadrada es positiva y la otra es negativa. (Ej: $4x^2 - 9y^2 ...$).</div></div></div>",
+      "puntos_clave": [
+        "Si $A$ y $C$ tienen el mismo signo (+ y +), es Elipse.",
+        "Si $A$ y $C$ tienen signos contrarios (+ y -), es Hipérbola.",
+        "Si falta alguna cuadrada, es Parábola."
+      ]
+    },
+    {
+      "id": "hip-05",
+      "orden": 5,
+      "tipo_visual": "html_custom",
+      "titulo": "5. Conversiones (Cuidado con el Menos)",
+      "texto": "El proceso es idéntico a la elipse (doble cuadrado), pero factorizar el signo negativo es donde el 90% reprueba. Mira el paso 2:",
+      "niveles": ["prepa", "uni"],
+      "contenido_html": "<div class='example-card is-definition' style='padding:15px;'><div class='modern-table-wrapper'><table class='modern-table'><thead><tr><th style='width:50%;'>A Ordinaria (Factorizar Signo)</th><th style='width:50%;'>A General (Desarrollar)</th></tr></thead><tbody><tr><td><div style='font-size:0.8rem; color:var(--text-light); margin-bottom:5px;'>1. Tienes la General:</div><div style='font-family:monospace; font-size:1rem;'>$$ 4x^2 - 9y^2 - 16x + 18y - 29 = 0 $$</div></td><td><div style='font-size:0.8rem; color:var(--text-light); margin-bottom:5px;'>1. Tienes la Ordinaria:</div><div style='font-family:monospace; font-size:1.1rem;'>$$ \\frac{(x-2)^2}{9} - \\frac{(y-1)^2}{4} = 1 $$</div></td></tr><tr><td><div style='font-size:0.8rem; color:var(--text-light); margin-bottom:5px;'>2. Factoriza (¡El signo cambia!):</div><div style='font-family:monospace; font-size:1rem;'>$$ 4(x^2-4x) \\mathbf{\\textcolor{#E74C3C}{- 9}}(y^2 \\mathbf{\\textcolor{#E74C3C}{- 2y}}) = 29 $$</div></td><td><div style='font-size:0.8rem; color:var(--text-light); margin-bottom:5px;'>2. Multiplica por el MCM (36):</div><div style='font-family:monospace; font-size:1.1rem;'>$$ 4(x-2)^2 - 9(y-1)^2 = 36 $$</div></td></tr><tr><td><div style='font-size:0.8rem; color:var(--text-light); margin-bottom:5px;'>3. Completa y balancea (Ojo):</div><div style='font-family:monospace; font-size:0.85rem;'>$$ 4(x^2-4x+4) - 9(y^2-2y\\mathbf{\\textcolor{#E74C3C}{+1}}) = 29 \\mathbf{+16} \\mathbf{\\textcolor{#E74C3C}{-9}} $$</div></td><td><div style='font-size:0.8rem; color:var(--text-light); margin-bottom:5px;'>3. Desarrolla binomios:</div><div style='font-family:monospace; font-size:1.1rem;'>$$ 4(x^2-4x+4) - 9(y^2-2y+1) = 36 $$</div></td></tr><tr><td><div style='font-size:0.8rem; color:var(--text-light); margin-bottom:5px;'>4. Factoriza y Divide:</div><div style='color:var(--primary); font-family:monospace; font-size:1rem; font-weight:bold;'>$$ \\frac{(x-2)^2}{9} - \\frac{(y-1)^2}{4} = 1 $$</div></td><td><div style='font-size:0.8rem; color:var(--text-light); margin-bottom:5px;'>4. Simplifica e iguala a 0:</div><div style='color:var(--wrong); font-family:monospace; font-size:1rem; font-weight:bold;'>$$ 4x^2-9y^2-16x+18y-29=0 $$</div></td></tr></tbody></table></div></div>",
+      "puntos_clave": [
+        "<b>Trampa mortal en el Paso 2:</b> Al sacar el $-9$, el $+18y$ se convierte en $-2y$ adentro del paréntesis. ¡No olvides cambiar ese signo!",
+        "<b>Balanceo en el Paso 3:</b> Al agregar el $+1$ adentro, en realidad estás restando 9 (porque $-9 \\times 1 = -9$). Por eso restas 9 del otro lado."
+      ]
+    }
+  ]
+}

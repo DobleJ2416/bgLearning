@@ -1,0 +1,92 @@
+[
+  {
+    "id": "rad-01",
+    "nivel": "básico",
+    "tema": "Concepto",
+    "pregunta": "¿Cuál es el resultado de la raíz cuadrada?<br><br>$$ \\sqrt{81} $$",
+    "opciones": ["$9$", "$8$", "$18$", "$9.5$"],
+    "correcta": 0,
+    "explicacion": "Buscamos un número que multiplicado por sí mismo de $81$:<br>$$ 9 \\times 9 = 81 \\implies \\sqrt{81} = \\textcolor{#2ECC71}{\\mathbf{9}} $$"
+  },
+  {
+    "id": "rad-02",
+    "nivel": "básico",
+    "tema": "Raíz Cúbica",
+    "pregunta": "Calcula la raíz cúbica:<br><br>$$ \\sqrt[3]{27} $$",
+    "opciones": ["$3$", "$9$", "$27$", "$6$"],
+    "correcta": 0,
+    "explicacion": "Buscamos un número que multiplicado <b>3 veces</b> por sí mismo de $27$:<br>$$ 3 \\times 3 \\times 3 = 27 \\implies \\sqrt[3]{27} = \\textcolor{#2ECC71}{\\mathbf{3}} $$"
+  },
+  {
+    "id": "rad-03",
+    "nivel": "intermedio",
+    "tema": "Raíces no Exactas (Estimación)",
+    "pregunta": "La raíz cuadrada de <b>50</b> ($\\sqrt{50}$) está entre qué enteros:",
+    "opciones": ["$7 \\text{ y } 8$", "$6 \\text{ y } 7$", "$5 \\text{ y } 6$", "$49 \\text{ y } 51$"],
+    "correcta": 0,
+    "explicacion": "Buscamos las raíces exactas vecinas:<br>$$ \\sqrt{49} = 7 \\quad \\text{y} \\quad \\sqrt{64} = 8 $$<br>Como $50$ está en medio, su raíz es $7.something$."
+  },
+  {
+    "id": "rad-04",
+    "nivel": "avanzado",
+    "tema": "Simplificación (Extracción)",
+    "pregunta": "Simplifica extrayendo factores:<br><br>$$ \\sqrt{12} $$",
+    "opciones": ["$2\\sqrt{3}$", "$3\\sqrt{2}$", "$4\\sqrt{3}$", "$6$"],
+    "correcta": 0,
+    "explicacion": "Descomponemos el $12$ en un número con raíz exacta ($4$) y otro que no ($3$):<br>$$ \\sqrt{\\textcolor{#4A90E2}{4} \\cdot 3} = \\sqrt{4} \\cdot \\sqrt{3} = \\textcolor{#2ECC71}{\\mathbf{2\\sqrt{3}}} $$"
+  },
+  {
+    "id": "rad-05",
+    "nivel": "avanzado",
+    "tema": "Suma de Radicales Semejantes",
+    "pregunta": "Resuelve la suma:<br><br>$$ \\sqrt{8} + \\sqrt{18} $$",
+    "opciones": ["$5\\sqrt{2}$", "$\\sqrt{26}$", "$7\\sqrt{2}$", "$2\\sqrt{13}$"],
+    "correcta": 0,
+    "explicacion": "Primero simplificamos cada una:<br>$$ \\begin{aligned} \\sqrt{8} &= \\sqrt{4 \\cdot 2} = 2\\sqrt{2} \\\\ \\sqrt{18} &= \\sqrt{9 \\cdot 2} = 3\\sqrt{2} \\\\ \\text{Suma:} &\\quad 2\\sqrt{2} + 3\\sqrt{2} = \\textcolor{#2ECC71}{\\mathbf{5\\sqrt{2}}} \\end{aligned} $$"
+  },
+  {
+    "id": "rad-06",
+    "nivel": "intermedio",
+    "tema": "Propiedad de Multiplicación",
+    "pregunta": "Calcula:<br><br>$$ \\sqrt{2} \\times \\sqrt{8} $$",
+    "opciones": ["$4$", "$16$", "$\\sqrt{10}$", "$8$"],
+    "correcta": 0,
+    "explicacion": "Podemos juntarlos en una sola raíz:<br>$$ \\sqrt{2 \\cdot 8} = \\sqrt{16} = \\textcolor{#2ECC71}{\\mathbf{4}} $$"
+  },
+  {
+    "id": "rad-07",
+    "nivel": "intermedio",
+    "tema": "Raíz de Fracción",
+    "pregunta": "Resuelve:<br><br>$$ \\sqrt{\\frac{100}{4}} $$",
+    "opciones": ["$5$", "$25$", "$10$", "$50$"],
+    "correcta": 0,
+    "explicacion": "Opción A: Sacar raíz arriba y abajo.<br>$$ \\frac{\\sqrt{100}}{\\sqrt{4}} = \\frac{10}{2} = \\textcolor{#2ECC71}{\\mathbf{5}} $$"
+  },
+  {
+    "id": "rad-08",
+    "nivel": "básico",
+    "tema": "Exponente Fraccionario",
+    "pregunta": "¿Cómo se escribe $\\sqrt{x}$ como potencia?",
+    "opciones": ["$x^{1/2}$", "$x^2$", "$x^{1/3}$", "$2x$"],
+    "correcta": 0,
+    "explicacion": "Una raíz cuadrada equivale a elevar a la un medio:<br>$$ \\sqrt[n]{x} = x^{\\frac{1}{n}} \\implies \\sqrt{x} = \\textcolor{#2ECC71}{\\mathbf{x^{1/2}}} $$"
+  },
+  {
+    "id": "rad-09",
+    "nivel": "avanzado",
+    "tema": "Raíz de Raíz",
+    "pregunta": "¿Cuánto es la raíz de la raíz?<br><br>$$ \\sqrt{\\sqrt{16}} $$",
+    "opciones": ["$2$", "$4$", "$8$", "$1$"],
+    "correcta": 0,
+    "explicacion": "Vamos de adentro hacia afuera:<br>1. Raíz interior: $\\sqrt{16} = 4$<br>2. Raíz exterior: $\\sqrt{4} = \\textcolor{#2ECC71}{\\mathbf{2}}$"
+  },
+  {
+    "id": "rad-10",
+    "nivel": "intermedio",
+    "tema": "Jerarquía con Raíz",
+    "pregunta": "Respeta el orden de operaciones:<br><br>$$ 2 + 3\\sqrt{9} $$",
+    "opciones": ["$11$", "$15$", "$9$", "$5\\sqrt{9}$"],
+    "correcta": 0,
+    "explicacion": "Orden PEMDAS:<br>1. Raíz: $\\sqrt{9}=3$<br>2. Multiplicación: $3 \\times 3 = 9$<br>3. Suma: $2 + 9 = \\textcolor{#2ECC71}{\\mathbf{11}}$"
+  }
+]

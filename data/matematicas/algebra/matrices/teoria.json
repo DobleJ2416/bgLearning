@@ -1,0 +1,131 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "mate-algebra-matrices",
+    "materia": "Matemáticas",
+    "bloque": "Álgebra",
+    "tema": "Matrices y Determinantes",
+    "niveles": [
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": {
+      "youtubeId": "yD8BvY_-Gxs",
+      "duracionMin": 10,
+      "titulo": "Matrices y Determinantes"
+    },
+    "tags": [
+      "arreglos",
+      "algebra-lineal",
+      "cramer"
+    ]
+  },
+  "secciones": [
+    {
+      "id": "que-es-una-matriz",
+      "titulo": "¿Qué es una Matriz?",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Es una 'caja' de números ordenados. Su tamaño (Dimensión) se escribe siempre como: Filas $\\times$ Columnas."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Matriz 2x3\n$A = \\begin{bmatrix} a_{11} & a_{12} & a_{13} \\\\ a_{21} & a_{22} & a_{23} \\end{bmatrix}$"
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Filas (F)",
+              "descripcion": "Horizontales (Acostadas)",
+              "tono": "principal",
+              "ejemplo": "→"
+            },
+            {
+              "titulo": "Columnas (C)",
+              "descripcion": "Verticales (Paradas)",
+              "tono": "principal",
+              "ejemplo": "↓"
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "Mnemotecnia: **RC** (primero **R**englón, luego **C**olumna).",
+        "El orden importa: Una matriz $2 \\times 3$ no es igual a una $3 \\times 2$."
+      ]
+    },
+    {
+      "id": "suma-gemelo-con-gemelo",
+      "titulo": "Suma (Gemelo con Gemelo)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Para sumar matrices, deben tener el MISMO tamaño. Simplemente sumas el número de una posición con su gemelo en la otra."
+        },
+        {
+          "tipo": "formula",
+          "latex": "\\begin{bmatrix} 1 & 2 \\\\ 3 & 4 \\end{bmatrix} + \\begin{bmatrix} 5 & 6 \\\\ 7 & 8 \\end{bmatrix}",
+          "tono": "principal"
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "=\nPosición (1,1)\n$1 + 5 = \\mathbf{6}$\n\nResultado Final:\n$\\begin{bmatrix} 6 & 8 \\\\ 10 & 12 \\end{bmatrix}$"
+        }
+      ],
+      "puntosClave": [
+        "Si tienen tamaños distintos (ej: $2 \\times 2$ y $2 \\times 3$), **NO** se pueden sumar.",
+        "La resta funciona exactamente igual, solo restas los números."
+      ]
+    },
+    {
+      "id": "el-determinante-el-cruce",
+      "titulo": "El Determinante (El Cruce)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Es un número especial de la matriz. Se calcula multiplicando cruzado. ¡OJO! La subida siempre paga peaje (signo menos)."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "Baja (+): Principal\n$(3)(5) = 15$\n\n−\nSube (-): Secundaria\n$(2)(1) = 2$\n\n$\\det = 15 - 2 = \\mathbf{13}$"
+        }
+      ],
+      "puntosClave": [
+        "Fórmula: $(a \\cdot d) - (b \\cdot c)$.",
+        "El error más común es olvidar el menos de la segunda diagonal."
+      ]
+    }
+  ]
+}

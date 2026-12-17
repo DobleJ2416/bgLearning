@@ -1,0 +1,184 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "leng-semantica-homonimos-paronimos",
+    "materia": "Lenguaje y Comunicación",
+    "bloque": "Semántica",
+    "tema": "Homónimos, Homófonos y Parónimos",
+    "niveles": [
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": []
+  },
+  "secciones": [
+    {
+      "id": "el-gran-mapa-homonimos",
+      "titulo": "El Gran Mapa: Homónimos",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La palabra 'Homónimo' es el término general. Se divide en dos grupos según si lo igual es el sonido o la escritura."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "HOMÓFONOS",
+              "descripcion": "Suenan Igual\nEscritura Distinta\nHola / Ola",
+              "tono": "alerta"
+            },
+            {
+              "titulo": "Punto clave",
+              "descripcion": "+",
+              "tono": "principal"
+            },
+            {
+              "titulo": "HOMÓGRAFOS",
+              "descripcion": "Suenan Igual\nEscritura Igual\nVino / Vino",
+              "tono": "definicion"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homofonos-sonido",
+      "titulo": "Homófonos (Sonido)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Del griego 'Homo' (Igual) + 'Fono' (Sonido). Son las trampas de ortografía (B/V, H, S/C/Z)."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Palabra 1",
+            "vs",
+            "Palabra 2"
+          ],
+          "filas": [
+            [
+              "**Vota** (Elecciones)",
+              "🔊",
+              "**Bota** (Zapato/Tirar)"
+            ],
+            [
+              "**Casa** (Hogar)",
+              "🔊",
+              "**Caza** (Animales) (En Latam)"
+            ],
+            [
+              "**Ay** (Dolor)",
+              "🔊",
+              "**Hay** (Haber)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homografos-escritura",
+      "titulo": "Homógrafos (Escritura)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Del griego 'Homo' (Igual) + 'Grafo' (Escritura). Se escriben IDÉNTICO. El contexto decide cuál de sus significados usas."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Palabra",
+            "Significados Posibles"
+          ],
+          "filas": [
+            [
+              "**VINO**",
+              "1. Bebida alcohólica (Uva). 🍷 2. Del verbo Venir (Él vino ayer). 🚶‍♂️"
+            ],
+            [
+              "**BANCO**",
+              "1. Entidad financiera (Dinero). 💰 2. Asiento para sentarse. 🪑 3. Grupo de peces. 🐟"
+            ],
+            [
+              "**TRAJE**",
+              "1. Ropa elegante. 👔 2. Del verbo Traer (Te traje esto). 🎁"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "paronimos-los-falsos-amigos",
+      "titulo": "Parónimos (Los Falsos Amigos)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "CUIDADO: Estos NO suenan igual, solo **parecido**. Confundirlos es un error grave de vocabulario."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Palabra A",
+            "Diferencia",
+            "Palabra B"
+          ],
+          "filas": [
+            [
+              "**Aptitud** (Talento/Capacidad)",
+              "P vs C",
+              "**Actitud** (Conducta/Carácter)"
+            ],
+            [
+              "**Absorber** (Chupar líquido)",
+              "R vs L",
+              "**Absolver** (Perdonar culpa)"
+            ],
+            [
+              "**Abeja** (Insecto)",
+              "A vs O",
+              "**Oveja** (Animal)"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

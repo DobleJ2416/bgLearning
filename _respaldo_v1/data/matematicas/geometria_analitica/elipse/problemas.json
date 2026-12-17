@@ -1,0 +1,114 @@
+[
+  {
+    "id": "elip-01",
+    "nivel": "básico",
+    "tema": "Identificación de Ejes",
+    "pregunta": "En la ecuación $\\frac{x^2}{25} + \\frac{y^2}{16} = 1$, ¿cuánto valen $a^2$ y $b^2$?",
+    "opciones": [
+      "$a^2=25, \\; b^2=16$",
+      "$a^2=16, \\; b^2=25$",
+      "$a=25, \\; b=16$",
+      "Son iguales"
+    ],
+    "correcta": 0,
+    "explicacion": "En la elipse, $\\mathbf{\\textcolor{#2ECC71}{a^2}}$ SIEMPRE es el número mayor. Como $25 > 16$, el jefe es $\\mathbf{\\textcolor{#2ECC71}{25}}$."
+  },
+  {
+    "id": "elip-02",
+    "nivel": "básico",
+    "tema": "Orientación",
+    "pregunta": "¿La elipse $\\frac{x^2}{9} + \\frac{y^2}{36} = 1$ es horizontal o vertical?",
+    "opciones": [
+      "Vertical",
+      "Horizontal",
+      "Inclinada",
+      "Circular"
+    ],
+    "correcta": 0,
+    "explicacion": "Busca al mayor ($\\mathbf{\\textcolor{#2ECC71}{36}}$). Como está debajo de la $\\mathbf{\\textcolor{#E74C3C}{y}}$, la elipse se estira verticalmente."
+  },
+  {
+    "id": "elip-03",
+    "nivel": "intermedio",
+    "tema": "Cálculo de Foco (c)",
+    "pregunta": "Si $a = 5$ y $b = 3$, ¿cuánto vale la distancia del centro al foco ($c$)?",
+    "opciones": [
+      "4",
+      "2",
+      "8",
+      "$\\sqrt{34}$"
+    ],
+    "correcta": 0,
+    "explicacion": "Usamos Pitágoras modificado ($a$ es la hipotenusa): $$ c^2 = \\mathbf{\\textcolor{#2ECC71}{5}}^2 - 3^2 \\to c = \\sqrt{25 - 9} = \\sqrt{16} = \\mathbf{\\textcolor{#E67E22}{4}} $$"
+  },
+  {
+    "id": "elip-04",
+    "nivel": "intermedio",
+    "tema": "Longitud Eje Mayor",
+    "pregunta": "Dada la ecuación $\\frac{x^2}{100} + \\frac{y^2}{36} = 1$, ¿cuánto mide el Eje Mayor completo?",
+    "opciones": [
+      "20",
+      "10",
+      "100",
+      "200"
+    ],
+    "correcta": 0,
+    "explicacion": "El mayor es $a^2 = 100$, así que $a = 10$. El Eje Mayor completo es $2a$: $$ 2(10) = \\mathbf{\\textcolor{#2ECC71}{20}} $$"
+  },
+  {
+    "id": "elip-05",
+    "nivel": "avanzado",
+    "tema": "Excentricidad",
+    "pregunta": "Calcula la excentricidad de una elipse si $a=10$ y $c=8$.",
+    "opciones": [
+      "0.8",
+      "1.25",
+      "0.2",
+      "80"
+    ],
+    "correcta": 0,
+    "explicacion": "Fórmula: $e = \\frac{c}{a}$. $$ e = \\frac{\\mathbf{\\textcolor{#E67E22}{8}}}{\\mathbf{\\textcolor{#2ECC71}{10}}} = 0.8 $$"
+  },
+  {
+    "id": "elip-06",
+    "nivel": "avanzado",
+    "tema": "Coordenadas del Vértice",
+    "pregunta": "Para la elipse $\\frac{x^2}{16} + \\frac{y^2}{4} = 1$, ¿cuáles son las coordenadas de los vértices del eje mayor?",
+    "opciones": [
+      "$(4, 0)$ y $(-4, 0)$",
+      "$(0, 2)$ y $(0, -2)$",
+      "$(16, 0)$ y $(-16, 0)$",
+      "$(2, 0)$ y $(-2, 0)$"
+    ],
+    "correcta": 0,
+    "explicacion": "El mayor ($\\mathbf{\\textcolor{#2ECC71}{16}}$) está en $\\mathbf{\\textcolor{#4A90E2}{x}}$. Sacamos raíz: $a=4$. Los vértices se mueven en horizontal: $$ (\\mathbf{\\textcolor{#4A90E2}{\\pm 4}}, 0) $$"
+  },
+  {
+    "id": "elip-07",
+    "nivel": "básico",
+    "tema": "Definición Geométrica",
+    "pregunta": "La suma de las distancias de un punto cualquiera a los dos focos es igual a:",
+    "opciones": [
+      "La longitud del Eje Mayor ($2a$)",
+      "La longitud del Eje Menor ($2b$)",
+      "La distancia focal ($2c$)",
+      "Cero"
+    ],
+    "correcta": 0,
+    "explicacion": "Es la definición misma de la elipse. Si sumas los hilos tensados a los focos, obtienes el largo total de la elipse ($\\mathbf{\\textcolor{#2ECC71}{2a}}$)."
+  },
+  {
+    "id": "elip-08",
+    "nivel": "avanzado",
+    "tema": "Lado Recto",
+    "pregunta": "¿Cuál es la fórmula para calcular el Lado Recto de una elipse?",
+    "opciones": [
+      "$\\frac{2b^2}{a}$",
+      "$\\frac{2a^2}{b}$",
+      "$4p$",
+      "$\\frac{b}{a}$"
+    ],
+    "correcta": 0,
+    "explicacion": "Fórmula específica para la elipse (que involucra el ancho y el largo): $$ LR = \\frac{2b^2}{\\mathbf{\\textcolor{#2ECC71}{a}}} $$"
+  }
+]

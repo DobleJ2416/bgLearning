@@ -1,0 +1,283 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "mate-funciones-dominio-rango",
+    "materia": "Matemáticas",
+    "bloque": "Funciones",
+    "tema": "Dominio, Rango y Mapeos (Visual Pro)",
+    "niveles": [
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": [
+      "dominio",
+      "rango",
+      "codominio",
+      "inyectiva",
+      "biyectiva",
+      "ejemplos"
+    ]
+  },
+  "secciones": [
+    {
+      "id": "definiciones-clave-la-fiesta",
+      "titulo": "Definiciones Clave (La Fiesta)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Imagina la función como una fiesta exclusiva. Hay que diferenciar a quién invitaste, cuántas sillas pusiste y cuántas sillas realmente se usaron."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "🎟️",
+              "descripcion": "Dominio (x)",
+              "tono": "principal",
+              "ejemplo": "Conjunto de Salida.\nLos invitados permitidos en la lista."
+            },
+            {
+              "titulo": "🪑",
+              "descripcion": "Codominio (y)",
+              "tono": "principal",
+              "ejemplo": "Conjunto de Llegada.\nTodas las sillas que pusiste en el salón."
+            },
+            {
+              "titulo": "🕺",
+              "descripcion": "Rango o Imagen",
+              "tono": "alerta",
+              "ejemplo": "Salidas Reales.\nLas sillas que SÍ fueron ocupadas."
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "El **Rango** siempre es un subconjunto (está adentro) del **Codominio**.",
+        "Para leer el Dominio escanea el Eje X (Izquierda a Derecha). Para el Rango escanea el Eje Y (Abajo hacia Arriba)."
+      ]
+    },
+    {
+      "id": "las-reglas-de-oro-restricciones",
+      "titulo": "Las Reglas de Oro (Restricciones)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Por defecto, el Dominio de casi cualquier función son todos los números reales ($-\\infty, \\infty$), **SALVO** cuando rompes una de estas dos reglas matemáticas sagradas:"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Trampa",
+            "¿Por qué es Error?",
+            "Regla de Salvación"
+          ],
+          "filas": [
+            [
+              "**Fracción**",
+              "No se puede dividir entre Cero.",
+              "Denominador $\\neq 0$"
+            ],
+            [
+              "**Raíz Par (**$\\sqrt{x}$**)**",
+              "No hay raíz cuadrada de negativos.",
+              "Lo de adentro $\\geq 0$"
+            ]
+          ]
+        }
+      ],
+      "puntosClave": [
+        "Si ves una fracción, toma lo de abajo y ponle $\\neq 0$ para saber qué número expulsar de la fiesta (asíntota vertical).",
+        "Si ves una raíz cuadrada (o cuarta), toma lo de adentro y resuélvelo como una desigualdad $\\geq 0$."
+      ]
+    },
+    {
+      "id": "intervalos-de-crecimiento",
+      "titulo": "Intervalos de Crecimiento",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Para saber qué hace la función, analizamos la gráfica siempre viajando de **Izquierda a Derecha** (exactamente igual que como lees un libro en español):"
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "📈",
+              "descripcion": "Creciente",
+              "tono": "exito",
+              "ejemplo": "La gráfica **sube**.\n(Escalar la montaña)"
+            },
+            {
+              "titulo": "📉",
+              "descripcion": "Decreciente",
+              "tono": "alerta",
+              "ejemplo": "La gráfica **baja**.\n(La resbaladilla)"
+            },
+            {
+              "titulo": "➡️",
+              "descripcion": "Constante",
+              "tono": "principal",
+              "ejemplo": "Se mantiene **plana**.\n(Caminar en el piso)"
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "**¡Súper Importante!** Los intervalos de crecimiento SIEMPRE se escriben usando los números del Eje X (el Dominio), jamás uses los valores del Eje Y.",
+        "Usa siempre paréntesis (intervalos abiertos) para describir el crecimiento, porque en los picos la función ni sube ni baja."
+      ]
+    },
+    {
+      "id": "clasificacion-de-funciones-mapeos",
+      "titulo": "Clasificación de Funciones (Mapeos)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Dependiendo de cómo se conectan los elementos del Dominio (x) con los del Codominio (y), las funciones reciben nombres especiales:"
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "1️⃣",
+              "descripcion": "Inyectiva",
+              "tono": "principal",
+              "ejemplo": "**(Uno a Uno)**\nNadie comparte 'y'. Pasa la prueba de la Línea Horizontal."
+            },
+            {
+              "titulo": "🫂",
+              "descripcion": "Suprayectiva",
+              "tono": "exito",
+              "ejemplo": "**(Sobre)**\nNo sobran elementos en 'y'. El Rango es exactamente igual al Codominio."
+            },
+            {
+              "titulo": "✨",
+              "descripcion": "Biyectiva",
+              "tono": "principal",
+              "ejemplo": "**(Perfecta)**\nEs Inyectiva Y Suprayectiva al mismo tiempo. ¡Tiene función Inversa!"
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "**Prueba de la Línea Horizontal:** Si trazas líneas horizontales y tocan la gráfica **solo 1 vez**, la función es Inyectiva (ej. una línea recta diagonal).",
+        "Si una función no es Biyectiva, matemáticamente no se le puede calcular una 'Función Inversa' ($f^{-1}$) a menos que recortes su dominio."
+      ]
+    },
+    {
+      "id": "ejemplo-practico-calculo-de-dominio",
+      "titulo": "Ejemplo Práctico (Cálculo de Dominio)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Veamos cómo se aplican las 'Reglas de Oro'. Tu único objetivo es encontrar qué números en la $x$ 'rompen' la máquina:"
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Ejemplo 1: Fracción",
+              "descripcion": "$f(x) = \\frac{5}{x - 3}$",
+              "tono": "principal",
+              "ejemplo": "1. Aplica regla (Denom. ≠ 0):"
+            },
+            {
+              "titulo": "Ejemplo 2: Raíz Cuadrada",
+              "descripcion": "$g(x) = \\sqrt{x - 4}$",
+              "tono": "exito",
+              "ejemplo": "1. Aplica regla (Interior ≥ 0):"
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "En la fracción usamos paréntesis $( )$ en el 3 porque el número NO se puede tocar (ahí vive una asíntota).",
+        "En la raíz usamos corchete $[$ en el 4 porque SÍ se puede tocar."
+      ]
+    },
+    {
+      "id": "ejemplo-practico-calculo-de-rango",
+      "titulo": "Ejemplo Práctico (Cálculo de Rango)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Para el Rango (las $y$), podemos usar la lógica del vértice en funciones cuadráticas, o despejar la $x$ en funciones con fracciones:"
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Método 1: Lógica (Cuadráticas)",
+              "descripcion": "$y = x^2 + 2$",
+              "tono": "principal",
+              "ejemplo": "1. Sabemos que $x^2$ nunca es negativo. Lo mínimo que puede valer es Cero."
+            },
+            {
+              "titulo": "Método 2: Despejar X (Fracciones)",
+              "descripcion": "$y = \\frac{1}{x}$",
+              "tono": "alerta",
+              "ejemplo": "1. Despejamos la $x$ (las intercambiamos):"
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "En polinomios de grado par (como $x^2$), el rango casi siempre está restringido por el vértice de la curva.",
+        "Despejar la $x$ es la técnica más segura para funciones racionales (fracciones). Lo que te quede prohibido para la $y$, ese es el hueco en tu Rango."
+      ]
+    }
+  ]
+}

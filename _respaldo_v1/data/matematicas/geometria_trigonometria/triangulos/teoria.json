@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "uuid": "geo-triangulos-001",
+    "bloque": "Geometría",
+    "tema": "Triángulos y Pitágoras",
+    "video_info": {
+      "url": "https://youtu.be/2yfkEAt2ew0",
+      "id_youtube": "2yfkEAt2ew0",
+      "duracion": "9 min"
+    },
+    "tags": ["pitagoras", "hipotenusa", "catetos", "puntos-notables"]
+  },
+  "contenido": [
+    {
+      "id": "tri-01",
+      "orden": 1,
+      "tipo_visual": "html_custom",
+      "titulo": "1. La Regla de Oro (180°)",
+      "texto": "No importa la forma o tamaño: la suma de los tres ángulos internos de <b>CUALQUIER</b> triángulo siempre es \\( 180^\\circ \\).",
+      "niveles": ["secundaria", "prepa"],
+      "contenido_html": "<div class='example-card is-theory' style='padding:20px;'><div style='text-align:center; font-size:1.5rem; font-weight:bold; margin-bottom:15px;'>Suma Interna = <span style='color:var(--wrong);'>\\( 180^\\circ \\)</span></div><div class='modern-table-wrapper'><table class='modern-table'><thead><tr><th>Tipo</th><th>Lados Iguales</th><th>Ángulos</th></tr></thead><tbody><tr><td><strong style='color:var(--success);'>Equilátero</strong></td><td><span class='pill-tag pill-green'>3</span></td><td>\\( 60^\\circ \\) c/u</td></tr><tr><td><strong style='color:var(--primary);'>Isósceles</strong></td><td><span class='pill-tag pill-blue'>2</span></td><td>2 iguales (gemelos)</td></tr><tr><td><strong style='color:var(--wrong);'>Escaleno</strong></td><td><span class='pill-tag pill-red'>0</span></td><td>Todos distintos</td></tr></tbody></table></div></div>",
+      "puntos_clave": [
+        "Si conoces dos ángulos, el tercero sale restando a 180.",
+        "A lados iguales se oponen ángulos iguales (regla del isósceles)."
+      ]
+    },
+    {
+      "id": "tri-02",
+      "orden": 2,
+      "tipo_visual": "html_custom",
+      "titulo": "2. Líneas y Puntos Notables",
+      "texto": "El triángulo tiene líneas internas especiales. Cada familia de líneas se cruza en un punto con un nombre único:",
+      "niveles": ["secundaria", "prepa"],
+      "contenido_html": "<div class='example-card is-definition' style='padding:15px;'><div class='modern-table-wrapper'><table class='modern-table'><thead><tr><th>Línea Notable</th><th>¿Qué hace?</th><th>Punto de Cruce</th></tr></thead><tbody><tr><td><strong>Altura</strong></td><td>Cae a \\( 90^\\circ \\) (perpendicular)</td><td><span style='color:var(--primary); font-weight:bold;'>Ortocentro</span></td></tr><tr><td><strong>Mediana</strong></td><td>Va al punto medio del lado opuesto</td><td><span style='color:var(--primary); font-weight:bold;'>Baricentro</span></td></tr><tr><td><strong>Bisectriz</strong></td><td>Corta el ángulo a la mitad exacta</td><td><span style='color:var(--primary); font-weight:bold;'>Incentro</span></td></tr><tr><td><strong>Mediatriz</strong></td><td>A \\( 90^\\circ \\) desde el punto medio</td><td><span style='color:var(--primary); font-weight:bold;'>Circuncentro</span></td></tr></tbody></table></div></div>",
+      "puntos_clave": [
+        "El <b style='color:var(--primary)'>Baricentro</b> es el centro de gravedad (punto de equilibrio físico).",
+        "El <b style='color:var(--primary)'>Incentro</b> es el centro de un círculo que cabe justo adentro del triángulo."
+      ]
+    },
+    {
+      "id": "tri-03",
+      "orden": 3,
+      "tipo_visual": "html_custom",
+      "titulo": "3. Teorema de Pitágoras",
+      "texto": "Solo funciona en <b>Triángulos Rectángulos</b> (con un ángulo de 90°). Relaciona los catetos con la hipotenusa.",
+      "niveles": ["secundaria", "prepa"],
+      "contenido_html": "<div class='example-card is-engineering' style='padding:0;'><div class='hero-math-box' style='margin:0; border:none; border-bottom:1px solid var(--border-color); border-radius:16px 16px 0 0;'><div class='hero-formula'>$$ \\textcolor{#4A90E2}{c}^2 = \\textcolor{#E74C3C}{a}^2 + \\textcolor{#E74C3C}{b}^2 $$</div><div style='font-size:0.9rem; opacity:0.7;'>Fórmula Maestra</div></div><div style='padding:20px;'><div class='custom-grid-row'><div class='box-result' style='border-color:var(--primary); background:rgba(74, 144, 226, 0.05);'><div style='font-weight:900; color:var(--primary); margin-bottom:5px;'>Buscar Hipotenusa</div><div style='font-size:0.8rem; margin-bottom:10px;'>Se SUMAN los cuadrados</div><div style='font-family:monospace; font-size:1.1rem;'>$$ c = \\sqrt{\\textcolor{#E74C3C}{a}^2 + \\textcolor{#E74C3C}{b}^2} $$</div></div><div class='box-result' style='border-color:var(--wrong); background:rgba(231, 76, 60, 0.05);'><div style='font-weight:900; color:var(--wrong); margin-bottom:5px;'>Buscar Cateto</div><div style='font-size:0.8rem; margin-bottom:10px;'>Se RESTAN (Mayor - Menor)</div><div style='font-family:monospace; font-size:1.1rem;'>$$ a = \\sqrt{\\textcolor{#4A90E2}{c}^2 - \\textcolor{#E74C3C}{b}^2} $$</div></div></div></div></div>",
+      "puntos_clave": [
+        "La Hipotenusa (\\( \\textcolor{#4A90E2}{c} \\)) es el lado más largo y siempre está frente al ángulo de \\( 90^\\circ \\)."
+      ]
+    }
+  ]
+}

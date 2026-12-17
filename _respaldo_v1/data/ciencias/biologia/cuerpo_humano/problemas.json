@@ -1,0 +1,72 @@
+[
+  {
+    "id": "bio-fis-01",
+    "nivel": "básico",
+    "tema": "Sistema Respiratorio",
+    "pregunta": "¿Cuál es la unidad funcional del pulmón donde ocurre el intercambio de gases (entra oxígeno, sale dióxido de carbono)?",
+    "opciones": [
+      "Bronquios",
+      "Tráquea",
+      "Alvéolos",
+      "Diafragma"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-theory'><b style='color:#3498DB;'>El sitio del cambio:</b><br>El aire viaja por muchos tubos, pero la <b>Hematosis</b> (intercambio) solo ocurre al final, en los <b>Alvéolos</b> (pequeños sacos rodeados de sangre).</div>"
+  },
+  {
+    "id": "bio-fis-02",
+    "nivel": "básico",
+    "tema": "Sistema Endócrino",
+    "pregunta": "¿Qué glándula produce la Insulina para bajar los niveles de azúcar en la sangre?",
+    "opciones": [
+      "Hígado",
+      "Páncreas",
+      "Tiroides",
+      "Riñón"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-practice'><b style='color:#F1C40F;'>Control de Azúcar:</b><br>El <b>Páncreas</b> es el encargado.<br>Si hay mucha azúcar, libera <b>Insulina</b> (para guardarla).<br>Si hay poca, libera <b>Glucagón</b> (para sacarla).</div>"
+  },
+  {
+    "id": "bio-fis-03",
+    "nivel": "intermedio",
+    "tema": "Sistema Digestivo",
+    "pregunta": "La mayor parte de la absorción de nutrientes hacia la sangre NO ocurre en el estómago, sino en:",
+    "opciones": [
+      "El Esófago",
+      "El Intestino Grueso",
+      "El Intestino Delgado",
+      "El Páncreas"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-theory'><b style='color:#F39C12;'>Vellosidades Intestinales:</b><br>El estómago solo bate la comida.<br>La absorción real ocurre en el <b>Intestino Delgado</b>, gracias a sus millones de vellosidades que actúan como esponjas.</div>"
+  },
+  {
+    "id": "bio-fis-04",
+    "nivel": "intermedio",
+    "tema": "Reproducción Humana",
+    "pregunta": "¿En qué estructura del aparato reproductor femenino ocurre normalmente la fecundación (unión del óvulo y el espermatozoide)?",
+    "opciones": [
+      "En el Útero",
+      "En los Ovarios",
+      "En la Vagina",
+      "En las Trompas de Falopio"
+    ],
+    "correcta": 3,
+    "explicacion": "<div class='example-card is-practice'><b style='color:#E91E63;'>El punto de encuentro:</b><br>¡Ojo! El bebé crece en el útero, pero la fecundación ocurre en el camino, en el tercio externo de las <b>Trompas de Falopio</b>.</div>"
+  },
+  {
+    "id": "bio-fis-05",
+    "nivel": "avanzado",
+    "tema": "Sistema Nervioso",
+    "pregunta": "Las neuronas no se tocan físicamente. ¿Cómo se llama el espacio entre ellas donde se transmiten los mensajes usando neurotransmisores?",
+    "opciones": [
+      "Axón",
+      "Sinapsis",
+      "Dendrita",
+      "Mielina"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><b style='color:#8E44AD;'>El salto químico:</b><br>La <b>Sinapsis</b> es la conexión funcional.<br>La señal eléctrica se convierte en química (neurotransmisores) para saltar de una neurona a otra.</div>"
+  }
+]

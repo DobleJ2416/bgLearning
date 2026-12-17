@@ -1,0 +1,213 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "cien-biologia-genetica",
+    "materia": "Ciencias Experimentales",
+    "bloque": "Biología",
+    "tema": "ADN, Mendel y Herencia",
+    "niveles": [
+      "secundaria",
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": []
+  },
+  "secciones": [
+    {
+      "id": "acidos-nucleicos-adn-vs-arn",
+      "titulo": "Ácidos Nucleicos (ADN vs ARN)",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Las moléculas que guardan y ejecutan la información genética."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Característica",
+            "🧬 ADN (Ácido Desoxirribonucleico)",
+            "💊 ARN (Ácido Ribonucleico)"
+          ],
+          "filas": [
+            [
+              "Forma",
+              "Doble Hélice (Dos cadenas)",
+              "Cadena Simple (Una cadena)"
+            ],
+            [
+              "Azúcar",
+              "Desoxirribosa",
+              "Ribosa"
+            ],
+            [
+              "Bases Nitrogenadas",
+              "A, G, C, **Timina (T)**",
+              "A, G, C, **Uracilo (U)**"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "conceptos-basicos",
+      "titulo": "Conceptos Básicos",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "El vocabulario esencial para entender genética."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Gen",
+              "descripcion": "Es un fragmento de ADN que contiene la instrucción para una característica específica (ej. color de ojos).",
+              "tono": "definicion"
+            },
+            {
+              "titulo": "Alelo",
+              "descripcion": "Es cada una de las formas que puede tener un gen. (Ej. Alelo 'A' para ojos cafés, Alelo 'a' para ojos azules).",
+              "tono": "exito"
+            },
+            {
+              "titulo": "Cromosoma",
+              "descripcion": "Es el ADN enrollado y compactado, listo para la división celular. Los humanos tenemos 46 (23 pares).",
+              "tono": "alerta"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "genotipo-vs-fenotipo",
+      "titulo": "Genotipo vs Fenotipo",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "¿Lo que eres por dentro vs lo que se ve por fuera?"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "🔠 Genotipo (Información)",
+            "👀 Fenotipo (Apariencia)"
+          ],
+          "filas": [
+            [
+              "Son los genes que tienes. No se ven a simple vista. (Ej: $AA$, $Aa$, $aa$).",
+              "Es la manifestación física. Lo que vemos. (Ej: Ojos cafés, altura, piel)."
+            ],
+            [
+              "Fórmula: Fenotipo = Genotipo + Ambiente"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tipos-de-herencia",
+      "titulo": "Tipos de Herencia",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "¿Cómo se combinan los alelos?"
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Homocigoto (Puro)",
+              "descripcion": "Tiene dos alelos iguales ($AA$ o $aa$).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Heterocigoto (Híbrido)",
+              "descripcion": "Tiene dos alelos diferentes ($Aa$). El alelo **Dominante** ($A$) opaca al **Recesivo** ($a$).",
+              "tono": "principal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "leyes-de-mendel",
+      "titulo": "Leyes de Mendel",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Gregor Mendel, el padre de la genética, estableció 3 reglas usando chícharos."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "1. Ley de la Uniformidad",
+              "descripcion": "Al cruzar dos razas puras ($AA \\times aa$), todos los hijos son iguales ($Aa$).",
+              "tono": "exito"
+            },
+            {
+              "titulo": "2. Ley de la Segregación",
+              "descripcion": "Al cruzar los hijos ($Aa \\times Aa$), reaparece el rasgo recesivo en un 25% (Proporción 3:1).",
+              "tono": "alerta"
+            },
+            {
+              "titulo": "3. Ley de Transmisión Independiente",
+              "descripcion": "Los rasgos (color, textura) se heredan por separado, no están ligados entre sí.",
+              "tono": "definicion"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,389 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "mate-funciones-algebraicas",
+  "preguntas": [
+    {
+      "id": "mate-funciones-algebraicas-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Grado del Polinomio",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál es el grado de la función $f(x) = 3x^5 - 2x^2 + 7x - 1$?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "5",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "3",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "1",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "7",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "El grado es simplemente el **exponente más alto** que veas en la ecuación. Aquí el jefe es el 5:",
+        "formula": "f(x) = 3x^{\\mathbf{5}} - ..."
+      }
+    },
+    {
+      "id": "mate-funciones-algebraicas-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Ceros (Raíces)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuáles son las raíces de $f(x) = (x - 3)(x + 2)$?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "3 y -2",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "-3 y 2",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "3 y 2",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "-3 y -2",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Para que la multiplicación dé cero, cambiamos el signo de los paréntesis:",
+        "formula": "(x \\mathbf{-3}) \\to x = \\mathbf{3} \\\\ (x \\mathbf{+2}) \\to x = \\mathbf{-2}"
+      }
+    },
+    {
+      "id": "mate-funciones-algebraicas-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Definición Racional",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué es una función racional?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "El cociente (división) de dos polinomios",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Una función con raíces cuadradas",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Una línea recta",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Una función trigonométrica",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Racional viene de 'razón' (división). Es una fracción de polinomios:",
+        "formula": "f(x) = \\frac{\\mathbf{P(x)}}{\\mathbf{Q(x)}}"
+      }
+    },
+    {
+      "id": "mate-funciones-algebraicas-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Asíntota Vertical",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Encuentra la asíntota vertical de $f(x) = \\frac{1}{x - 5}$.",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "x = 5",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "x = -5",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "y = 0",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "y = 5",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Igualamos el denominador (Rojo) a cero porque es el valor prohibido:",
+        "formula": "x - 5 = \\mathbf{0} \\to x = \\mathbf{5}"
+      }
+    },
+    {
+      "id": "mate-funciones-algebraicas-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Asíntota Horizontal (Grados Iguales)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál es la asíntota horizontal de $f(x) = \\frac{4x^2 + 1}{2x^2 - 3}$?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "y = 2",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "y = 4",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "y = 0",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "No tiene",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Guerra de Grados: Arriba $x^2$ vs Abajo $x^2$. ¡Es un **Empate**! Dividimos los coeficientes principales:",
+        "formula": "y = \\frac{\\mathbf{4}}{\\mathbf{2}} = \\mathbf{2}"
+      }
+    },
+    {
+      "id": "mate-funciones-algebraicas-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Asíntota Horizontal (Grado Menor)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál es la asíntota horizontal de $f(x) = \\frac{x + 1}{x^2 - 4}$?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "y = 0",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "y = 1",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "x = 2",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "No tiene",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "El grado de arriba ($1$) es **MENOR** que el de abajo ($2$). Cuando gana el de abajo, la asíntota colapsa al piso:",
+        "formula": "n < m \\to \\mathbf{y = 0}"
+      }
+    },
+    {
+      "id": "mate-funciones-algebraicas-007",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Comportamiento Extremo",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "En un polinomio de grado par (como $x^2$ o $x^4$) con coeficiente positivo, ¿hacia dónde apuntan los extremos de la gráfica?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Ambos hacia arriba",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Ambos hacia abajo",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Uno arriba y otro abajo",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Hacia el centro",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Al ser Par y Positivo, es como una cara feliz o brazos levantados:",
+        "formula": "\\nwarrow \\dots \\nearrow \\quad \\text{(Ambos hacia } +\\infty)"
+      }
+    },
+    {
+      "id": "mate-funciones-algebraicas-008",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Multiplicidad de Raíces",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si $f(x) = (x - 2)^2$, ¿qué hace la gráfica en $x = 2$?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Toca el eje X y rebota (como parábola)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Cruza el eje X",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Tiene una asíntota",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Se rompe",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Cuando la raíz tiene multiplicidad **PAR** (potencia $\\mathbf{2}, 4...$), la gráfica no atraviesa el suelo, solo lo toca y 'rebota'."
+      }
+    }
+  ]
+}

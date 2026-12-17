@@ -1,0 +1,241 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "leng-literatura-corrientes-literarias",
+  "preguntas": [
+    {
+      "id": "leng-literatura-corrientes-literarias-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "El Barroco Mexicano",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Quién es la máxima representante del **Barroco** en la literatura hispanoamericana, conocida como \"La Décima Musa\"?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Gabriela Mistral",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Sor Juana Inés de la Cruz",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Frida Kahlo",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Rosario Castellanos",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "⛪ Pista: La Décima Musa\n**Sor Juana Inés de la Cruz** es la figura cumbre del Barroco novohispano (S. XVII).\nSu obra se caracteriza por el uso complejo del lenguaje (hipérbaton), la inteligencia y el adorno excesivo típico de esta corriente."
+      }
+    },
+    {
+      "id": "leng-literatura-corrientes-literarias-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Romanticismo",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál es la característica fundamental del **Romanticismo**?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "La descripción científica y objetiva de la sociedad.",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "El predominio de la Razón y las reglas clásicas.",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "La exaltación del sentimiento (\"Yo\") y la libertad individual.",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "El uso de temas mitológicos griegos exclusivamente.",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "💔 Pista: Sentimiento sobre Razón\nEl Romántico se rebela contra las reglas.\nSu lema es sentir. Buscan la libertad, la pasión, lo trágico y el culto al \"Yo\" individual, oponiéndose a la frialdad del Neoclasicismo."
+      }
+    },
+    {
+      "id": "leng-literatura-corrientes-literarias-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Modernismo",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué movimiento literario nació en América Latina a finales del siglo XIX, impulsado por **Rubén Darío** y su obra \"Azul\"?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Realismo Mágico",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Modernismo",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Vanguardismo",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Barroco",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "🦢 Pista: El Cisne Azul\nEl **Modernismo** fue el primer movimiento nacido en América que influyó a España.\nBusca la belleza estética pura, el exotismo, el refinamiento y usa el cisne como símbolo. Rubén Darío es su padre."
+      }
+    },
+    {
+      "id": "leng-literatura-corrientes-literarias-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Realismo",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si un autor decide escribir una novela describiendo minuciosamente la pobreza de una ciudad, sin opinar ni exagerar, ¿a qué corriente pertenece?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Romanticismo",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Realismo",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Surrealismo",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Futurismo",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "📷 Pista: Espejo de la Realidad\nEl **Realismo** funciona como una cámara fotográfica.\nSu objetivo es retratar la sociedad fielmente, con sus problemas y vicios, usando un tono objetivo y rechazando la fantasía."
+      }
+    },
+    {
+      "id": "leng-literatura-corrientes-literarias-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "El Boom Latinoamericano",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Con qué obra y autor se asocia la cumbre del **Realismo Mágico** y el Boom Latinoamericano?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "\"Don Quijote\" de Miguel de Cervantes.",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "\"Pedro Páramo\" de Juan Rulfo.",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "\"Cien años de soledad\" de Gabriel García Márquez.",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "\"Rayuela\" de Julio Cortázar.",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "🦋 Pista: Macondo\nAunque Rulfo es precursor, la obra que definió mundialmente el **Realismo Mágico** (donde lo fantástico se trata como cotidiano) es **\"Cien años de soledad\"** del colombiano Gabriel García Márquez."
+      }
+    }
+  ]
+}

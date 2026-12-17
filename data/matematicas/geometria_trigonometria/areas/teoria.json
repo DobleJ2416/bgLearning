@@ -1,0 +1,145 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "mate-geometria-tr-areas",
+    "materia": "Matemáticas",
+    "bloque": "Geom. y Trigonometría",
+    "tema": "Áreas y Volúmenes 3D (Visual)",
+    "niveles": [
+      "secundaria",
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": [
+      "prismas",
+      "conos",
+      "esferas",
+      "3d"
+    ]
+  },
+  "secciones": [
+    {
+      "id": "la-regla-de-los-prismas",
+      "titulo": "La Regla de los Prismas",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Para cualquier figura que tenga 'tapa y fondo' idénticos (Cajas, Cilindros, Prismas), el volumen es muy simple: solo levanta el piso."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "$V = \\mathbf{A_{base}} \\times \\mathbf{h}$\nFórmula General (Figuras Rectas)"
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Cilindro",
+              "descripcion": "Base = Círculo",
+              "tono": "principal",
+              "ejemplo": "$(\\pi r^2) \\cdot h$"
+            },
+            {
+              "titulo": "Caja Rectangular",
+              "descripcion": "Base = Rectángulo",
+              "tono": "principal",
+              "ejemplo": "$(b \\cdot a) \\cdot h$"
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "Calculas el área del piso ($\\mathbf{A_{base}}$) y la multiplicas por la altura ($\\mathbf{h}$).",
+        "Aplica para absolutamente cualquier figura que no termine en punta."
+      ]
+    },
+    {
+      "id": "la-regla-de-las-puntas",
+      "titulo": "La Regla de las Puntas",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Si la figura termina en punta (Conos, Pirámides), caben exactamente **3 veces menos** volumen que en su versión recta."
+        },
+        {
+          "tipo": "formula",
+          "latex": "\\frac{1}{3}",
+          "tono": "principal",
+          "etiqueta": "Misma base y altura = del volumen."
+        },
+        {
+          "tipo": "formula",
+          "latex": "V = \\frac{\\mathbf{A_{base}} \\times \\mathbf{h}}{\\mathbf{3}}",
+          "tono": "alerta"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Aplica para Pirámides de cualquier base y Conos."
+        }
+      ],
+      "puntosClave": [
+        "¡No olvides dividir entre $\\mathbf{3}$! Es el error más común en todos los exámenes."
+      ]
+    },
+    {
+      "id": "la-esfera",
+      "titulo": "La Esfera",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La reina de las figuras. Al ser perfectamente redonda, no tiene base ni altura, solo necesitas el radio ($r$). Fíjate bien en los exponentes:"
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Volumen (Relleno)",
+              "descripcion": "Espacio 3D (Adentro)",
+              "tono": "alerta",
+              "ejemplo": "$V = \\frac{4}{3}\\pi \\mathbf{r^3}$"
+            },
+            {
+              "titulo": "Superficie (Cáscara)",
+              "descripcion": "Área 2D (Afuera)",
+              "tono": "exito",
+              "ejemplo": "$A = 4\\pi \\mathbf{r^2}$"
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "El Volumen va al **Cubo** ($r^3$) porque representa 3 dimensiones.",
+        "El Área va al **Cuadrado** ($r^2$) porque representa solo una superficie de 2 dimensiones."
+      ]
+    }
+  ]
+}

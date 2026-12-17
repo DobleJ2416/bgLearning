@@ -1,0 +1,297 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "cien-fisica-cinematica",
+  "preguntas": [
+    {
+      "id": "cien-fisica-cinematica-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "MRU: Cálculo de Distancia",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Un auto viaja a velocidad constante de $20 \\text{ m/s}$ durante $10 \\text{ s}$. ¿Qué distancia recorrió?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "200 metros",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "2 metros",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "50 metros",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "100 metros",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Fórmula MRU:**\n$d = v \\cdot t$",
+        "formula": "d = 20 \\cdot 10 = \\mathbf{200 \\text{ m}}"
+      }
+    },
+    {
+      "id": "cien-fisica-cinematica-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "MRU: Conceptos",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "En el Movimiento Rectilíneo Uniforme (MRU), ¿cuánto vale la aceleración?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Es Variable",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Es Positiva",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Es Cero (Nula)",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Es Negativa",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Lógica:**\nAceleración significa 'cambio de velocidad'.\nComo en el MRU la velocidad es **constante** (nunca cambia), la aceleración no existe ($0$)."
+      }
+    },
+    {
+      "id": "cien-fisica-cinematica-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "MRUA: Cálculo de Velocidad",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Un auto parte del reposo ($v_i=0$) y acelera a $3 \\text{ m/s}^2$ durante $4 \\text{ s}$. ¿Cuál es su velocidad final?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "7 m/s",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "12 m/s",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "0 m/s",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "1.33 m/s",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Fórmula MRUA:**\n$v_f = v_i + (a \\cdot t)$",
+        "formula": "v_f = 0 + (3 \\cdot 4) = \\mathbf{12 \\text{ m/s}}"
+      }
+    },
+    {
+      "id": "cien-fisica-cinematica-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Interpretación de Gráficas",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "En una gráfica de **Velocidad vs Tiempo**, ¿qué representa una línea horizontal?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Que el objeto está quieto",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Movimiento con Aceleración Constante",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Movimiento a Velocidad Constante (MRU)",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Caída Libre",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "Si la línea es horizontal, la velocidad no sube ni baja conforme pasa el tiempo. Se mantiene igual.\nEso es la definición de **MRU**."
+      }
+    },
+    {
+      "id": "cien-fisica-cinematica-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Caída Libre (Concepto)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si dejamos caer un martillo y una pluma en el vacío (sin aire), ¿cuál llega primero al suelo?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "El martillo (pesa más)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "La pluma (es aerodinámica)",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Llegan al mismo tiempo",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Depende de la altura",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Principio de Galileo:**\nLa gravedad ($g$) acelera a todos los objetos por igual ($9.81 m/s^2$).\nSin aire que frene a la pluma, la masa NO importa."
+      }
+    },
+    {
+      "id": "cien-fisica-cinematica-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Caída Libre (Cálculo)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Dejas caer una piedra desde un edificio. Tarda $3 \\text{ s}$ en caer. ¿Qué altura tiene el edificio? (Usa $g=10 m/s^2$)",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "30 m",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "45 m",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "90 m",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "15 m",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Fórmula de Altura:**\n$h = \\frac{1}{2} g t^2$\n$h = 0.5 \\cdot 10 \\cdot (3)^2$",
+        "formula": "h = 5 \\cdot 9 = \\mathbf{45 \\text{ m}}"
+      }
+    }
+  ]
+}

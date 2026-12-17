@@ -1,0 +1,235 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "ingl-grammar-basi-to-be",
+    "materia": "Inglés",
+    "bloque": "Grammar Basics",
+    "tema": "Personal Pronouns & Verb To Be",
+    "niveles": [
+      "secundaria",
+      "prepa"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": [
+      "pronouns",
+      "to-be",
+      "grammar"
+    ]
+  },
+  "secciones": [
+    {
+      "id": "subject-pronouns-los-sujetos",
+      "titulo": "Subject Pronouns (Los Sujetos)",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "En inglés el **sujeto es obligatorio** en casi todas las oraciones. No puedes omitirlo como en español (incluso al hablar del clima o la hora): nunca digas 'Is very cold today', sino '**It** is very cold today'."
+        },
+        {
+          "tipo": "tabla",
+          "titulo": "Los 7 pronombres personales sujeto",
+          "columnas": [
+            "Pronombre",
+            "Significado",
+            "Cuándo se usa",
+            "Ejemplo de sustitución"
+          ],
+          "filas": [
+            [
+              "**I**",
+              "Yo",
+              "Primera persona singular (siempre en mayúscula)",
+              "Siempre **I**"
+            ],
+            [
+              "**You**",
+              "Tú / Usted / Ustedes",
+              "Segunda persona (singular y plural)",
+              "You"
+            ],
+            [
+              "**He**",
+              "Él",
+              "Hombre o niño (singular)",
+              "David → **He**"
+            ],
+            [
+              "**She**",
+              "Ella",
+              "Mujer o niña (singular)",
+              "Sofia → **She**"
+            ],
+            [
+              "**It**",
+              "Eso / Ello",
+              "1 objeto, animal, lugar, clima u hora",
+              "The big table → **It**"
+            ],
+            [
+              "**We**",
+              "Nosotros / Nosotras",
+              "Otras personas + yo",
+              "My brother and I → **We**"
+            ],
+            [
+              "**They**",
+              "Ellos / Ellas",
+              "2 o más personas **y también objetos en plural**",
+              "Carlos and Diego / My keys → **They**"
+            ]
+          ],
+          "notaPie": "Atención: **It** solo sirve para un objeto en singular; cuando hablas de varios objetos ('my keys', 'the tickets'), el pronombre correcto es **They**."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "truco",
+          "titulo": "Truco de sustitución rápida",
+          "texto": "Antes de conjugar el verbo, reemplaza mentalmente el sujeto completo por un pronombre:\n• **My brother and I** → **We** (no caigas en la trampa de ver 'I' y usar 'am').\n• **Carlos and Diego** / **My keys** → **They**.\n• **The weather** (clima) → **It** ('It is very cold today')."
+        }
+      ],
+      "puntosClave": [
+        "En inglés el sujeto no se omite; para clima y tiempo usa **It** (**It is very cold today**).",
+        "**It** sustituye objetos, animales o lugares en **singular**; para objetos en **plural** se usa **They**.",
+        "Sujetos compuestos con 'I' ('My brother and I') equivalen a **We**."
+      ]
+    },
+    {
+      "id": "verb-to-be-ser-o-estar",
+      "titulo": "Verb To Be (Ser o Estar)",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "**To Be** significa 'ser' o 'estar' y cambia a tres formas en presente (**am, is, are**) según el sujeto. Además, en inglés se usa para expresar **edad** y **estados físicos** donde en español usamos 'tener'."
+        },
+        {
+          "tipo": "tabla",
+          "titulo": "Conjugación afirmativa y contracciones",
+          "columnas": [
+            "Forma",
+            "Sujetos",
+            "Contracciones",
+            "Ejemplos"
+          ],
+          "filas": [
+            [
+              "**am**",
+              "I",
+              "**I'm**",
+              "I **am** a student. · I **am** very excited."
+            ],
+            [
+              "**is**",
+              "He, She, It (y sustantivos singulares)",
+              "**He's / She's / It's**",
+              "The museum **is** near the square."
+            ],
+            [
+              "**are**",
+              "You, We, They (y sustantivos plurales)",
+              "**You're / We're / They're**",
+              "My brother and I **are** students. · Its tickets **are** affordable."
+            ]
+          ]
+        },
+        {
+          "tipo": "destacado",
+          "variante": "advertencia",
+          "titulo": "Dos trampas frecuentes en examen",
+          "texto": "• **Edad y estados físicos con To Be (nunca 'have'):** Se dice 'My cousin **is** 19 years old' y 'He **is** hungry / thirsty / cold / sleepy', jamás 'has 19 years' ni 'has hungry'.\n• **Núcleo del sujeto en frases con 'of':** En 'The color of those shoes **is** bright blue', el sujeto real es **The color** (singular → **is**), no 'shoes'."
+        }
+      ],
+      "puntosClave": [
+        "Conjuga **am** (solo con I), **is** (he/she/it y singulares) y **are** (you/we/they y plurales).",
+        "Usa **To Be** para edad y estados físicos (**is 19 years old, is hungry, is cold**), nunca 'have'.",
+        "En sujetos largos ('The color of those shoes'), identifica el **núcleo del sujeto** antes de elegir **is** o **are**."
+      ]
+    },
+    {
+      "id": "estructura-negativa-e-interrogativa",
+      "titulo": "Estructura Negativa, Preguntas y Respuestas Cortas",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "El verbo **To Be** es autosuficiente: **nunca usa 'do' ni 'does'** para negar o preguntar. Solo agregas **not** después del verbo o lo mueves al inicio de la pregunta."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "❌ Negativa (To Be + NOT)",
+              "descripcion": "Sujeto + **am / is / are + not** + complemento.\nContracciones válidas: **I'm not**, **isn't**, **aren't**.",
+              "ejemplo": "She **isn't** my teacher. · The exercises **aren't** difficult. · **I'm not** ready yet.",
+              "tono": "alerta"
+            },
+            {
+              "titulo": "❓ Interrogativa (Inversión)",
+              "descripcion": "El verbo salta antes del sujeto:\n**Am / Is / Are** + sujeto + complemento + ?",
+              "ejemplo": "**Are you** from Mexico? · **Is your laptop** new? · **Are you and Ana** tired?",
+              "tono": "definicion"
+            }
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "titulo": "Respuestas cortas (Short Answers)",
+          "columnas": [
+            "Pregunta",
+            "Afirmativa (SIN contracción)",
+            "Negativa (con contracción)"
+          ],
+          "filas": [
+            [
+              "Are you from Mexico?",
+              "Yes, **I am**. (nunca 'Yes, I'm')",
+              "No, **I'm not**."
+            ],
+            [
+              "Is your laptop new?",
+              "Yes, **it is**. (nunca 'Yes, it's')",
+              "No, **it isn't**."
+            ],
+            [
+              "Are you and Ana tired?",
+              "Yes, **we are**. (nunca 'Yes, we're')",
+              "No, **we aren't**."
+            ]
+          ],
+          "notaPie": "Regla de oro: nunca uses contracción en respuestas cortas afirmativas (**Yes, it is**), y recuerda que **'amn't' no existe** en inglés estándar (siempre **I'm not**)."
+        }
+      ],
+      "puntosClave": [
+        "Con **To Be** nunca se usa el auxiliar 'do / does' ('Are you a student?', nunca 'Do you a student?').",
+        "La única contracción negativa válida para 'I am not' es **I'm not** (nunca 'amn't' ni 'don't am').",
+        "En respuestas cortas afirmativas NO se contrae (**Yes, it is / Yes, we are**); en negativas sí (**No, we aren't**)."
+      ]
+    }
+  ]
+}

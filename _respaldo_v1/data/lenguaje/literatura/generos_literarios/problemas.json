@@ -1,0 +1,72 @@
+[
+  {
+    "id": "lit-gen-01",
+    "nivel": "básico",
+    "tema": "Género Lírico",
+    "pregunta": "Lee el fragmento e identifica el género literario:\n\n\"Volverán las oscuras golondrinas\nen tu balcón sus nidos a colgar,\ny otra vez con el ala a sus cristales\njugando llamarán...\"",
+    "opciones": [
+      "Épico",
+      "Dramático",
+      "Lírico",
+      "Didáctico"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #E74C3C; padding-left:10px; background:rgba(231, 76, 60, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#E74C3C; font-weight:bold; margin-bottom:5px;'>💖 Pista: Sentimiento y Verso</div><div style='font-size:0.9em;'>El texto está escrito en verso y expresa una emoción íntima (nostalgia/amor) desde el \"yo\".<br>No cuenta una hazaña heroica ni es un diálogo teatral. Es <b>Lírico</b> (Poesía).</div></div></div>"
+  },
+  {
+    "id": "lit-gen-02",
+    "nivel": "básico",
+    "tema": "Género Dramático",
+    "pregunta": "¿Cuál es la característica fundamental del género <b>Dramático</b>?",
+    "opciones": [
+      "La presencia de un narrador omnisciente.",
+      "El uso exclusivo de la rima y el metro.",
+      "El uso del diálogo para ser representado ante un público.",
+      "La narración de hechos históricos antiguos."
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #9B59B6; padding-left:10px; background:rgba(155, 89, 182, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#9B59B6; font-weight:bold; margin-bottom:5px;'>🎭 Pista: Teatro</div><div style='font-size:0.9em;'>Lo \"dramático\" no significa \"triste\", significa <b>acción</b>.<br>Este género elimina al narrador y deja que los personajes hablen directamente (diálogo) frente a los espectadores.</div></div></div>"
+  },
+  {
+    "id": "lit-gen-03",
+    "nivel": "intermedio",
+    "tema": "Subgéneros: Tragedia",
+    "pregunta": "En la obra 'Edipo Rey', el protagonista intenta escapar de su destino pero termina cumpliéndolo y arrancándose los ojos. ¿A qué subgénero dramático pertenece?",
+    "opciones": [
+      "Comedia",
+      "Tragedia",
+      "Entremés",
+      "Sainete"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-practice'><div style='border-left:4px solid #8E44AD; padding-left:10px; background:rgba(142, 68, 173, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#8E44AD; font-weight:bold; margin-bottom:5px;'>😭 Pista: Fatalidad</div><div style='font-size:0.9em;'>La <b>Tragedia</b> se caracteriza por personajes nobles que luchan inútilmente contra un destino fatal e inevitable.<br>El final es siempre funesto (muerte, destrucción o castigo físico).</div></div></div>"
+  },
+  {
+    "id": "lit-gen-04",
+    "nivel": "intermedio",
+    "tema": "Género Épico (Narrativo)",
+    "pregunta": "Identifica el género de este fragmento:\n\n\"En un lugar de la Mancha, de cuyo nombre no quiero acordarme, no ha mucho tiempo que vivía un hidalgo de los de lanza en astillero...\"",
+    "opciones": [
+      "Lírico",
+      "Dramático",
+      "Épico (Narrativo)",
+      "Poético"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #3498DB; padding-left:10px; background:rgba(52, 152, 219, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#3498DB; font-weight:bold; margin-bottom:5px;'>📘 Pista: El Narrador</div><div style='font-size:0.9em;'>Aquí alguien nos está \"contando\" una historia. Hay un lugar, un tiempo y un personaje.<br>Es el inicio de la novela más famosa (El Quijote), y la novela pertenece al género <b>Épico/Narrativo</b>.</div></div></div>"
+  },
+  {
+    "id": "lit-gen-05",
+    "nivel": "avanzado",
+    "tema": "Diferencia Cuento vs. Novela",
+    "pregunta": "Tanto el Cuento como la Novela son narrativos, pero ¿cuál es su principal diferencia estructural?",
+    "opciones": [
+      "El cuento está en verso y la novela en prosa.",
+      "La novela es breve y tiene pocos personajes.",
+      "El cuento busca intensidad y brevedad; la novela busca desarrollo y complejidad.",
+      "El cuento siempre es fantástico y la novela realista."
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-practice'><div style='border-left:4px solid #2ECC71; padding-left:10px; background:rgba(46, 204, 113, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#2ECC71; font-weight:bold; margin-bottom:5px;'>⚡ Pista: Intensidad vs. Extensión</div><div style='font-size:0.9em;'>$\\bullet$ El <b>Cuento</b> es como una fotografía: rápido, intenso, pocos personajes, un solo conflicto.<br>$\\bullet$ La <b>Novela</b> es como una película larga: tramas secundarias, muchos personajes y evolución psicológica.</div></div></div>"
+  }
+]

@@ -1,0 +1,246 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "cien-biologia-reproduccion",
+  "preguntas": [
+    {
+      "id": "cien-biologia-reproduccion-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Ciclo Celular",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿En qué etapa del ciclo celular la célula pasa la mayor parte de su vida creciendo y duplicando su ADN antes de dividirse?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Mitosis",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Interfase",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Citocinesis",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Profase",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**La Preparación es Clave:**\nLa célula no está dividiéndose todo el tiempo. El 90% de su vida es la **Interfase**, donde trabaja, crece y duplica su material genético (Fase S) para estar lista."
+      }
+    },
+    {
+      "id": "cien-biologia-reproduccion-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Mitosis vs Meiosis",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si te cortas la piel, tu cuerpo necesita generar células nuevas IDÉNTICAS para cerrar la herida. ¿Qué proceso utiliza?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Meiosis",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Fecundación",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Mitosis",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Gastrunlación",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Clonación para Reparar:**\nLa **Mitosis** crea copias exactas ($2n$).\nEs ideal para crecer o reparar tejidos.\n(La Meiosis es SOLO para fabricar espermatozoides u óvulos)."
+      }
+    },
+    {
+      "id": "cien-biologia-reproduccion-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Fases de la Mitosis",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿En qué fase de la Mitosis los cromosomas se alinean perfectamente en el centro (ecuador) de la célula?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Profase",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Metafase",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Anafase",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Telofase",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**M de Mitad:**\nEn la **Metafase**, los cromosomas se forman en fila india en medio de la célula, listos para ser separados.\nTruco: Meta = Mitad."
+      }
+    },
+    {
+      "id": "cien-biologia-reproduccion-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Resultado de la Meiosis",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál es el resultado final de una célula que sufre Meiosis completa?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "2 células hijas idénticas (Diploides)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "4 células hijas con la mitad de cromosomas (Haploides)",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "1 sola célula gigante",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "2 células hijas diferentes",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Reducción Genética:**\nLa Meiosis busca variedad y reducción.\nPasa de 1 célula diploide a **4 células haploides** ($n$), cada una con información genética única (Gametos)."
+      }
+    },
+    {
+      "id": "cien-biologia-reproduccion-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Desarrollo Embrionario",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Después de que el cigoto se divide muchas veces, forma una 'pelota hueca' de células. ¿Cómo se llama esta etapa?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Mórula (Mora sólida)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Blástula (Pelota hueca)",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Gástrula (Capas)",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Feto",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Arquitectura Celular:**\n1. Mórula (Sólida).\n2. **Blástula** (Se infla y queda hueca).\n3. Gástrula (Se pliega hacia adentro).\nLa etapa hueca es crucial antes de empezar a formar órganos."
+      }
+    }
+  ]
+}

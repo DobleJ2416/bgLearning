@@ -1,0 +1,232 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "cien-fisica-energia",
+    "materia": "Ciencias Experimentales",
+    "bloque": "Física",
+    "tema": "Trabajo, Energía y Potencia",
+    "niveles": [
+      "secundaria",
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": []
+  },
+  "secciones": [
+    {
+      "id": "trabajo-mecanico-w",
+      "titulo": "Trabajo Mecánico ($W$)",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "En física, 'trabajar' no es ir a la oficina. Es aplicar una fuerza para **mover** algo."
+        },
+        {
+          "tipo": "formula",
+          "latex": "W = F \\cdot d \\cdot \\cos(\\theta)",
+          "tono": "principal"
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "Para que haya trabajo, deben cumplirse 2 reglas:\n1. Debe haber fuerza ($F$).\n2. El objeto debe moverse ($d$).\n\n**🛑 Mito Físico:**\nSi empujas una pared por 3 horas y no se mueve, te cansas, pero hiciste **CERO Trabajo** ($d=0$)."
+        }
+      ]
+    },
+    {
+      "id": "signos-del-trabajo",
+      "titulo": "Signos del Trabajo",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "¿La fuerza ayuda o estorba? El ángulo ($\\theta$) lo decide todo."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Positivo (+)",
+              "descripcion": "Empujas a favor del movimiento ($0^{\\circ}$).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Negativo (-)",
+              "descripcion": "Fuerza de Fricción (frena, $180^{\\circ}$).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Nulo (0)",
+              "descripcion": "Fuerzas perpendiculares ($90^{\\circ}$).",
+              "tono": "principal"
+            }
+          ]
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "Ej: Cargar una mochila y caminar horizontalmente."
+        }
+      ]
+    },
+    {
+      "id": "energia-cinetica-e-c",
+      "titulo": "Energía Cinética ($E_c$)",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Es la energía del **Movimiento**. Si algo tiene velocidad, tiene capacidad de golpear o deformar cosas."
+        },
+        {
+          "tipo": "formula",
+          "latex": "E_c = \\frac{1}{2} m \\cdot v^2",
+          "tono": "principal"
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "titulo": "Análisis",
+          "texto": "La velocidad está al cuadrado. Si duplicas tu velocidad, tu energía (y peligro) se cuadruplica.\nUnidad: **Joules (**$J$**)**"
+        }
+      ]
+    },
+    {
+      "id": "energia-potencial-e-p",
+      "titulo": "Energía Potencial ($E_p$)",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Es energía **Almacenada**. Depende de la posición (altura) del objeto."
+        },
+        {
+          "tipo": "formula",
+          "latex": "E_p = m \\cdot g \\cdot h",
+          "tono": "principal"
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "Mientras más alto subas algo, más fuerte será el golpe cuando caiga.\n($h$: Altura en metros)."
+        }
+      ]
+    },
+    {
+      "id": "conservacion-de-la-energia",
+      "titulo": "Conservación de la Energía",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La ley suprema del universo: La energía no se crea ni se destruye, solo se transforma."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "titulo": "La Montaña Rusa",
+          "texto": "En la cima, tienes pura Potencial ($h$ máxima). Al bajar, esa altura se convierte en Velocidad ($E_c$).\n$E_{\\text{mecánica}} = E_c + E_p = \\text{Constante}$"
+        }
+      ]
+    },
+    {
+      "id": "potencia-mecanica-p",
+      "titulo": "Potencia Mecánica ($P$)",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "No es lo mismo subir una montaña caminando que corriendo. El trabajo es el mismo, pero el **Tiempo** cambia."
+        },
+        {
+          "tipo": "formula",
+          "latex": "P = \\frac{W}{t}",
+          "tono": "principal"
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "La Potencia mide qué tan **rápido** haces el trabajo.\n\nUnidad: **Watt (**$W$**)**\n($1 W = 1 Joule/segundo$)"
+        }
+      ]
+    },
+    {
+      "id": "potencia-y-velocidad",
+      "titulo": "Potencia y Velocidad",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Para motores (autos), hay una fórmula alternativa muy útil."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "Si sabes la fuerza del motor y la velocidad del auto:\n\n$P = F \\cdot v$\n\n**⚠ Nota:**\nA veces te dan la potencia en **Caballos de Fuerza (hp)**.\n$1 \\text{ hp} = 746 \\text{ Watts}$."
+        }
+      ]
+    }
+  ]
+}

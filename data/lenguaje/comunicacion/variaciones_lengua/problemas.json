@@ -1,0 +1,241 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "leng-comunicacion-variaciones-lengua",
+  "preguntas": [
+    {
+      "id": "leng-comunicacion-variaciones-lengua-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Dialecto (Geográfico)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "En España se dice 'Coche', en México 'Carro' y en algunas partes del Caribe 'Máquina'. ¿A qué tipo de variación de la lengua corresponde este fenómeno?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Jerga",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Dialecto",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Idiolecto",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Caló",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Cuestión de mapas:**\nCuando el cambio de palabras depende de la **región geográfica** donde se habla, se llama **Dialecto** o Regionalismo.\nEj: 🇪🇸 Coche vs 🇲🇽 Carro."
+      }
+    },
+    {
+      "id": "leng-comunicacion-variaciones-lengua-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Jerga Profesional",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Escuchas a dos ingenieros hablando: 'Necesitamos recalibrar el servomotor porque la impedancia es alta'. ¿Qué variación de la lengua están usando?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Caló",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Norma Culta",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Jerga (Argot)",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Dialecto",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Lenguaje Técnico:**\nEs un vocabulario especializado y exclusivo de una **profesión**. Para alguien fuera del gremio, puede ser difícil de entender.\nEj: ⚙️ Impedancia es jerga de ingeniería."
+      }
+    },
+    {
+      "id": "leng-comunicacion-variaciones-lengua-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Caló (Social)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál de las siguientes frases es un ejemplo de Caló?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "El paciente presenta cuadro febril.",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Simón, ese vato me cae chido.",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "La computadora se reinició sola.",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Vos sabés que te quiero, che.",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Lenguaje de Barrio:**\nEl uso de palabras codificadas para identidad de grupo se conoce como **Caló**.\nAquí vemos: Simón (Sí), Vato (Hombre) y Chido (Bien)."
+      }
+    },
+    {
+      "id": "leng-comunicacion-variaciones-lengua-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Idiolecto (Individual)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si reconoces a un amigo por teléfono solo por sus muletillas, su tono de voz y sus frases típicas, estás identificando su:",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Dialecto",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Jerga",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Idiolecto",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Norma",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Huella digital verbal:**\nEl **Idiolecto** es la forma única, personal e irrepetible que tiene cada individuo de usar el lenguaje.\nIncluye tu tono, tus muletillas ('O sea', 'Este...') y vocabulario personal."
+      }
+    },
+    {
+      "id": "leng-comunicacion-variaciones-lengua-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Norma vs Habla",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué es la 'Norma' en el contexto lingüístico?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "La forma vulgar de hablar",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "El conjunto de reglas aceptadas socialmente como correctas",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "El lenguaje de los médicos",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "El idioma hablado en una región pequeña",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Lo 'Correcto':**\nLa Norma es el modelo ideal de lengua (regido por instituciones como la RAE) que se usa en la educación y documentos oficiales para mantener la unidad del idioma y evitar que los dialectos se vuelvan idiomas distintos."
+      }
+    }
+  ]
+}

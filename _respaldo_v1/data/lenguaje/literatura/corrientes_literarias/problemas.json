@@ -1,0 +1,72 @@
+[
+  {
+    "id": "lit-corr-01",
+    "nivel": "básico",
+    "tema": "El Barroco Mexicano",
+    "pregunta": "¿Quién es la máxima representante del <b>Barroco</b> en la literatura hispanoamericana, conocida como \"La Décima Musa\"?",
+    "opciones": [
+      "Gabriela Mistral",
+      "Sor Juana Inés de la Cruz",
+      "Frida Kahlo",
+      "Rosario Castellanos"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #9B59B6; padding-left:10px; background:rgba(155, 89, 182, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#9B59B6; font-weight:bold; margin-bottom:5px;'>⛪ Pista: La Décima Musa</div><div style='font-size:0.9em;'><b>Sor Juana Inés de la Cruz</b> es la figura cumbre del Barroco novohispano (S. XVII).<br>Su obra se caracteriza por el uso complejo del lenguaje (hipérbaton), la inteligencia y el adorno excesivo típico de esta corriente.</div></div></div>"
+  },
+  {
+    "id": "lit-corr-02",
+    "nivel": "básico",
+    "tema": "Romanticismo",
+    "pregunta": "¿Cuál es la característica fundamental del <b>Romanticismo</b>?",
+    "opciones": [
+      "La descripción científica y objetiva de la sociedad.",
+      "El predominio de la Razón y las reglas clásicas.",
+      "La exaltación del sentimiento (\"Yo\") y la libertad individual.",
+      "El uso de temas mitológicos griegos exclusivamente."
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #E74C3C; padding-left:10px; background:rgba(231, 76, 60, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#E74C3C; font-weight:bold; margin-bottom:5px;'>💔 Pista: Sentimiento sobre Razón</div><div style='font-size:0.9em;'>El Romántico se rebela contra las reglas.<br>Su lema es sentir. Buscan la libertad, la pasión, lo trágico y el culto al \"Yo\" individual, oponiéndose a la frialdad del Neoclasicismo.</div></div></div>"
+  },
+  {
+    "id": "lit-corr-03",
+    "nivel": "intermedio",
+    "tema": "Modernismo",
+    "pregunta": "¿Qué movimiento literario nació en América Latina a finales del siglo XIX, impulsado por <b>Rubén Darío</b> y su obra \"Azul\"?",
+    "opciones": [
+      "Realismo Mágico",
+      "Modernismo",
+      "Vanguardismo",
+      "Barroco"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #F1C40F; padding-left:10px; background:rgba(241, 196, 15, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#D35400; font-weight:bold; margin-bottom:5px;'>🦢 Pista: El Cisne Azul</div><div style='font-size:0.9em;'>El <b>Modernismo</b> fue el primer movimiento nacido en América que influyó a España.<br>Busca la belleza estética pura, el exotismo, el refinamiento y usa el cisne como símbolo. Rubén Darío es su padre.</div></div></div>"
+  },
+  {
+    "id": "lit-corr-04",
+    "nivel": "intermedio",
+    "tema": "Realismo",
+    "pregunta": "Si un autor decide escribir una novela describiendo minuciosamente la pobreza de una ciudad, sin opinar ni exagerar, ¿a qué corriente pertenece?",
+    "opciones": [
+      "Romanticismo",
+      "Realismo",
+      "Surrealismo",
+      "Futurismo"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #7F8C8D; padding-left:10px; background:rgba(127, 140, 141, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#7F8C8D; font-weight:bold; margin-bottom:5px;'>📷 Pista: Espejo de la Realidad</div><div style='font-size:0.9em;'>El <b>Realismo</b> funciona como una cámara fotográfica.<br>Su objetivo es retratar la sociedad fielmente, con sus problemas y vicios, usando un tono objetivo y rechazando la fantasía.</div></div></div>"
+  },
+  {
+    "id": "lit-corr-05",
+    "nivel": "avanzado",
+    "tema": "El Boom Latinoamericano",
+    "pregunta": "¿Con qué obra y autor se asocia la cumbre del <b>Realismo Mágico</b> y el Boom Latinoamericano?",
+    "opciones": [
+      "\"Don Quijote\" de Miguel de Cervantes.",
+      "\"Pedro Páramo\" de Juan Rulfo.",
+      "\"Cien años de soledad\" de Gabriel García Márquez.",
+      "\"Rayuela\" de Julio Cortázar."
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-practice'><div style='border-left:4px solid #2ECC71; padding-left:10px; background:rgba(46, 204, 113, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#27AE60; font-weight:bold; margin-bottom:5px;'>🦋 Pista: Macondo</div><div style='font-size:0.9em;'>Aunque Rulfo es precursor, la obra que definió mundialmente el <b>Realismo Mágico</b> (donde lo fantástico se trata como cotidiano) es <b>\"Cien años de soledad\"</b> del colombiano Gabriel García Márquez.</div></div></div>"
+  }
+]

@@ -1,0 +1,72 @@
+[
+  {
+    "id": "sem-den-01",
+    "nivel": "básico",
+    "tema": "Identificación Básica",
+    "pregunta": "¿Cuál de las siguientes frases utiliza el lenguaje <b>Denotativo</b>?",
+    "opciones": [
+      "Eres la luz de mis ojos.",
+      "La lámpara ilumina la habitación.",
+      "Se me prendió el foco con esa idea.",
+      "Su futuro es brillante."
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><b>Prueba de Realidad:</b><br>$\\bullet$ ¿Puedes ser literalmente una luz? No.<br>$\\bullet$ ¿Se te puede prender un foco en la cabeza? No.<br>$\\bullet$ ¿Una lámpara ilumina? <b>Sí</b>. Es un hecho físico verificable.<br>Por eso, la opción 2 es <b>Denotativa</b> (Objetiva).</div>"
+  },
+  {
+    "id": "sem-den-02",
+    "nivel": "básico",
+    "tema": "Significado Connotativo",
+    "pregunta": "Si alguien dice: 'Pedro es una tumba', ¿qué significado <b>connotativo</b> tiene?",
+    "opciones": [
+      "Que Pedro está muerto.",
+      "Que Pedro es muy frío y duro.",
+      "Que Pedro sabe guardar secretos.",
+      "Que Pedro trabaja en un cementerio."
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-practice'><b>Interpretación Figurada:</b><br>Literalmente (denotativamente), nadie puede ser una tumba.<br>Connotativamente, asociamos las tumbas al silencio eterno. Por tanto, significa que <b>no dirá nada</b> (guarda secretos).</div>"
+  },
+  {
+    "id": "sem-den-03",
+    "nivel": "intermedio",
+    "tema": "Publicidad y Lemas",
+    "pregunta": "En el eslogan 'La chispa de la vida', la palabra 'chispa' se usa con valor:",
+    "opciones": [
+      "Denotativo (Partícula encendida)",
+      "Científico (Reacción química)",
+      "Connotativo (Alegría/Energía)",
+      "Literal (Fuego real)"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-theory'><b>Lenguaje Publicitario:</b><br>La publicidad vive de la <b>Connotación</b>.<br>No venden una chispa de fuego real (eso quemaría), venden la sensación de energía y felicidad asociada a la palabra.</div>"
+  },
+  {
+    "id": "sem-den-04",
+    "nivel": "intermedio",
+    "tema": "Doble Sentido",
+    "pregunta": "Elige la oración donde la palabra <b>'estrella'</b> tenga valor denotativo:",
+    "opciones": [
+      "Shakira es una estrella mundial.",
+      "Tienes buena estrella para los negocios.",
+      "El Sol es la estrella más cercana.",
+      "Se estrelló contra la realidad."
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-practice'><b>Busca la definición de diccionario:</b><br>$\\bullet$ Opción 1 (Famosa) $\\to$ Connotativo.<br>$\\bullet$ Opción 2 (Suerte) $\\to$ Connotativo.<br>$\\bullet$ Opción 3 (Cuerpo celeste) $\\to$ <b>Denotativo</b> (Es la definición astronómica real).</div>"
+  },
+  {
+    "id": "sem-den-05",
+    "nivel": "avanzado",
+    "tema": "Análisis Literario",
+    "pregunta": "En el verso: 'Las perlas de tu boca', ¿qué figura retórica justifica el uso connotativo?",
+    "opciones": [
+      "No es connotativo, es literal.",
+      "Es una Metáfora (Dientes = Perlas).",
+      "Es una Hipérbole (Exageración).",
+      "Es una Onomatopeya."
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><b>La base de la Metáfora:</b><br>La literatura usa la connotación para embellecer.<br>Sustituimos 'dientes' por 'perlas' debido a una semejanza (blancura, brillo, valor). Es el uso más clásico del lenguaje figurado.</div>"
+  }
+]

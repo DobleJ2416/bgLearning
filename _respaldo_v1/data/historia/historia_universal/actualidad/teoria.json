@@ -1,0 +1,29 @@
+{
+  "meta": {
+    "materia": "Historia Universal",
+    "bloque": "Mundo Actual",
+    "tema": "Globalización, Neoliberalismo y Siglo XXI"
+  },
+  "contenido": [
+    {
+      "titulo": "1. El Nuevo Orden Mundial (Unipolaridad)",
+      "texto": "Al caer la URSS (1991), Estados Unidos quedó como la única superpotencia del mundo. Se acabó el empate.",
+      "formula": "<div class='example-card is-theory'><div style='border-left:4px solid #3498DB; padding-left:10px;'><div style='font-weight:bold; color:#2980B9;'>👮‍♂️ El Policía del Mundo</div><div style='font-size:0.9em;'>EE.UU. impuso su modelo: <b>Democracia Liberal</b> y <b>Capitalismo</b>. Intervino en conflictos internacionales (Guerra del Golfo) para asegurar recursos como el petróleo.</div></div></div>"
+    },
+    {
+      "titulo": "2. Globalización y Neoliberalismo",
+      "texto": "Las fronteras económicas se borraron. Tu teléfono es diseñado en California, armado en China y vendido en México.",
+      "formula": "<div class='example-card is-theory'><div style='display:grid; grid-template-columns: 1fr 1fr; gap:10px;'><div style='background:rgba(46, 204, 113, 0.1); border-top:4px solid #2ECC71; padding:8px;'><div style='color:#27AE60; font-weight:bold;'>💸 Neoliberalismo</div><div style='font-size:0.9em;'>Teoría económica: El Estado debe intervenir poco. Se privatizan empresas públicas y se fomenta el libre comercio.</div></div><div style='background:rgba(241, 196, 15, 0.1); border-top:4px solid #F1C40F; padding:8px;'><div style='color:#D35400; font-weight:bold;'>🤝 Bloques Económicos</div><div style='font-size:0.9em;'>Los países se agrupan para comerciar:<br>$\\bullet$ <b>Unión Europea (UE):</b> Moneda única (Euro).<br>$\\bullet$ <b>TLCAN/T-MEC:</b> América del Norte.<br>$\\bullet$ <b>Mercosur:</b> Sudamérica.</div></div></div></div>"
+    },
+    {
+      "titulo": "3. La Revolución Digital",
+      "texto": "El invento que cambió la humanidad más que el fuego: Internet.",
+      "formula": "<div class='example-card is-theory'><div style='display:flex; align-items:center; gap:10px; border:1px solid #9B59B6; padding:10px; border-radius:6px;'><div style='font-size:2em;'>💻</div><div><div style='font-weight:bold; color:#8E44AD;'>La Era de la Información</div><div style='font-size:0.9em;'>El conocimiento se democratizó. Pasamos de la sociedad industrial (fábricas) a la <b>Sociedad del Conocimiento</b> (datos). El mundo se convirtió en una \"Aldea Global\".</div></div></div></div>"
+    },
+    {
+      "titulo": "4. El Terrorismo y el 11 de Septiembre",
+      "texto": "El enemigo ya no es un país con uniforme, sino grupos extremistas invisibles.",
+      "formula": "<div class='example-card is-theory'><div style='border-left:4px solid #C0392B; padding-left:10px;'><div style='font-weight:bold; color:#C0392B;'>✈️ 9/11 (2001)</div><div style='font-size:0.9em;'>El grupo Al-Qaeda (Osama Bin Laden) derriba las <b>Torres Gemelas</b> en Nueva York.<br><b>Consecuencia:</b> EE.UU. inicia la \"Guerra contra el Terror\", invadiendo Afganistán e Irak. Aumentan los controles de seguridad en todo el mundo.</div></div></div>"
+    }
+  ]
+}

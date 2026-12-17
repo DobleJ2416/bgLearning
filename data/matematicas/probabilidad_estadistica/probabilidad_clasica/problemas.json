@@ -1,0 +1,338 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "mate-probabilidad-probabilidad-clasica",
+  "preguntas": [
+    {
+      "id": "mate-probabilidad-probabilidad-clasica-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Regla de Laplace",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "En una urna hay 3 bolas rojas y 2 azules. ¿Cuál es la probabilidad de sacar Azul?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "$\\frac{2}{5}$ (40%)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "$\\frac{3}{5}$ (60%)",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "$\\frac{1}{2}$ (50%)",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "\\frac{2}{3}",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Análisis:**\n1. Casos Favorables (Azules): $\\mathbf{2}$\n2. Casos Totales (3 rojas + 2 azules): $\\mathbf{5}$",
+        "formula": "P(Azul) = \\frac{\\mathbf{2}}{\\mathbf{5}} = 0.4"
+      }
+    },
+    {
+      "id": "mate-probabilidad-probabilidad-clasica-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Diagrama de Venn (Unión)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "En un diagrama de Venn, ¿qué representa $A \\cup B$ (A Unión B)?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Todo lo que está en A, en B, o en ambos (Todo coloreado)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Solo lo que comparten A y B (el centro)",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Solo A",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Todo menos A y B",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "La Unión es la suma lógica (O).\nEs como vaciar dos bolsas en una sola caja: incluyes lo de A, lo de B y lo que ambos compartían."
+      }
+    },
+    {
+      "id": "mate-probabilidad-probabilidad-clasica-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Eventos Independientes",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Lanzas una moneda y un dado. ¿Probabilidad de que salga Águila **Y** un 6?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "\\frac{1}{12}",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "\\frac{1}{2}",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "\\frac{1}{6}",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "\\frac{2}{8}",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Son eventos independientes (el dado no sabe qué hizo la moneda). Se multiplican:",
+        "formula": "P(A) \\times P(6) = \\frac{1}{2} \\times \\frac{1}{6} = \\mathbf{\\frac{1}{12}}"
+      }
+    },
+    {
+      "id": "mate-probabilidad-probabilidad-clasica-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Probabilidad Condicional",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Se lanza un dado. Sabemos que **salió par** $\\{2,4,6\\}$. ¿Cuál es la probabilidad de que sea un 2?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "\\frac{1}{3}",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "\\frac{1}{6}",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "\\frac{1}{2}",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "\\frac{1}{4}",
+          "esFormula": true
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "El 'Universo' se redujo. Ya no son 6 caras, ahora solo existen 3 opciones posibles (los pares).\nEl 2 es **una** opción de esas **tres**.",
+        "formula": "P = \\mathbf{\\frac{1}{3}}"
+      }
+    },
+    {
+      "id": "mate-probabilidad-probabilidad-clasica-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Teorema de Bayes (Intuición)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Una prueba médica tiene 99% de precisión. Si la enfermedad es muy rara (1%), ¿es seguro que estás enfermo si das positivo?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "No, es aprox 50% (Muchos falsos positivos)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Sí, es 99% seguro",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "No, es 1%",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Sí, es 90%",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Paradoja de Bayes: Al haber tanta gente sana, el 1% de error de los sanos (falsos positivos) inunda a los pocos enfermos reales."
+      }
+    },
+    {
+      "id": "mate-probabilidad-probabilidad-clasica-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Probabilidad Total",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si tenemos 3 urnas distintas, la probabilidad total de sacar roja es:",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "La suma ponderada: $P(R|U_1)P(U_1) + ...$",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "La multiplicación simple de probabilidades",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "El promedio simple",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "La resta de probabilidades",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Imagina un árbol de decisiones. Debes sumar las ramas:\n(Prob de elegir Urna 1 $\\times$ Roja en U1) + (Urna 2 $\\times$ Roja en U2)..."
+      }
+    },
+    {
+      "id": "mate-probabilidad-probabilidad-clasica-007",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Regla del Complemento",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "La probabilidad de sacar 'Al menos un sol' en 2 monedas es $1 - P(...)$",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "1 - P(\\text{Ningún sol / Dos águilas})",
+          "esFormula": true
+        },
+        {
+          "id": "b",
+          "texto": "1 - P(\\text{Un sol})",
+          "esFormula": true
+        },
+        {
+          "id": "c",
+          "texto": "1 - P(\\text{Dos soles})",
+          "esFormula": true
+        },
+        {
+          "id": "d",
+          "texto": "0",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "A veces es más fácil calcular lo contrario y restárselo al 100%.\nLo contrario de 'al menos uno' es 'absolutamente ninguno'."
+      }
+    }
+  ]
+}

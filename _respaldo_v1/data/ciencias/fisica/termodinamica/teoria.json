@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "materia": "Física",
+    "bloque": "Termodinámica",
+    "tema": "Calor y Temperatura"
+  },
+  "contenido": [
+    {
+      "titulo": "1.1.1 Calor vs Temperatura (No son lo mismo)",
+      "texto": "En el habla cotidiana son sinónimos, pero en física son conceptos distintos.",
+      "formula": "<div class='example-card is-theory'><div style='margin-bottom:8px;'>$\\bullet$ <b style='color:#3498DB;'>Temperatura:</b> Mide qué tan rápido vibran las moléculas (Energía Cinética promedio).<br>$\\bullet$ <b style='color:#3498DB;'>Calor ($Q$):</b> Es la <b>Energía en tránsito</b> que pasa de un cuerpo caliente a uno frío.</div><br><div style='background:rgba(231, 76, 60, 0.1); padding:5px; border-radius:4px; border-left:3px solid #E74C3C;'><b style='color:#E74C3C;'>⚠ Regla de Oro:</b><br>El frío NO existe en física. Solo es 'ausencia de calor'.</div></div>"
+    },
+    {
+      "titulo": "1.2.1 Escalas de Temperatura",
+      "texto": "Para medir la temperatura usamos 3 escalas principales. ¡Apréndete las conversiones!",
+      "formula": "<div class='example-card is-theory'><ul style='padding-left:15px; margin:0;'><li><b style='color:#3498DB;'>Celsius ($^{\\circ}C$):</b> La más común. (Agua congela a 0°, hierve a 100°).</li><li><b style='color:#3498DB;'>Fahrenheit ($^{\\circ}F$):</b> Usada en EE.UU.</li><li><b style='color:#2ECC71;'>Kelvin ($K$):</b> La escala científica (SI). No tiene grados negativos. El 0 K es el cero absoluto.</li></ul></div>"
+    },
+    {
+      "titulo": "1.2.2 Fórmulas de Conversión",
+      "texto": "El pan de cada día en los exámenes. Tenlas a la mano.",
+      "formula": "<div class='example-card is-theory'><div style='text-align:center; margin-bottom:8px;'><b>De Celsius a Kelvin:</b><br>$$ K = ^{\\circ}C + 273 $$</div><div style='text-align:center; margin-bottom:8px;'><b>De Celsius a Fahrenheit:</b><br>$$ ^{\\circ}F = (1.8 \\times ^{\\circ}C) + 32 $$</div><div style='text-align:center;'><b>De Fahrenheit a Celsius:</b><br>$$ ^{\\circ}C = \\frac{^{\\circ}F - 32}{1.8} $$</div></div>"
+    },
+    {
+      "titulo": "2.1.1 Dilatación Térmica",
+      "texto": "Cuando las cosas se calientan, se hinchan (sus moléculas se separan).",
+      "formula": "<div class='example-card is-theory'><b style='color:#3498DB;'>Tipos:</b><br>1. <b>Lineal ($L$):</b> Cables o varillas que se alargan.<br>2. <b>Superficial ($A$):</b> Placas que se agrandan.<br>3. <b>Volumétrica ($V$):</b> Líquidos o gases que se expanden.<br><br>$$ \\Delta L = L_0 \\cdot \\alpha \\cdot \\Delta T $$<br><small>($\\alpha$: Coeficiente de dilatación del material).</small></div>"
+    },
+    {
+      "titulo": "3.1.1 Calor Específico ($c_e$)",
+      "texto": "¿Por qué la arena quema y el mar está frío, si les da el mismo sol? Porque el agua es 'difícil' de calentar.",
+      "formula": "<div class='example-card is-theory'><div style='text-align:center; margin-bottom:8px;'>$$ Q = m \\cdot c_e \\cdot \\Delta T $$</div>$\\bullet$ <b style='color:#3498DB;'>$Q$:</b> Calor transferido ($Calorías$ o $Joules$).<br>$\\bullet$ <b style='color:#3498DB;'>$c_e$:</b> Calor específico (Inercia térmica).<br>$\\bullet$ <b style='color:#3498DB;'>$\\Delta T$:</b> Cambio de temperatura ($T_f - T_i$).</div>"
+    },
+    {
+      "titulo": "3.2.1 Transmisión del Calor",
+      "texto": "El calor siempre viaja del Caliente al Frío. Hay 3 formas de viajar:",
+      "formula": "<div class='example-card is-theory'><ol style='padding-left:20px; margin:0;'><li><b style='color:#3498DB;'>Conducción:</b> Contacto directo (tocar una olla). Sólidos.</li><li><b style='color:#3498DB;'>Convección:</b> Movimiento de fluidos (el aire caliente sube). Líquidos y gases.</li><li><b style='color:#3498DB;'>Radiación:</b> Ondas invisibles (el Sol, microondas). Vacío.</li></ol></div>"
+    }
+  ]
+}

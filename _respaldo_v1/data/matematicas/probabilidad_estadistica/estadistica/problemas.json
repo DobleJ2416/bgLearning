@@ -1,0 +1,100 @@
+[
+  {
+    "id": "prob-181-01",
+    "nivel": "básico",
+    "tema": "Medidas de Tendencia Central",
+    "pregunta": "¿Cuál es la medida que representa el valor que más se repite en un conjunto de datos?",
+    "opciones": [
+      "Moda",
+      "Media (Promedio)",
+      "Mediana",
+      "Rango"
+    ],
+    "correcta": 0,
+    "explicacion": "<b>Concepto:</b><br>La Moda ($Mo$) es la reina de la popularidad. Es el valor con mayor <b>frecuencia absoluta</b> (el que más veces aparece)."
+  },
+  {
+    "id": "prob-181-02",
+    "nivel": "básico",
+    "tema": "Cálculo de Mediana",
+    "pregunta": "Calcula la mediana de los datos: $\\{2, 5, 1, 9, 6\\}$.",
+    "opciones": [
+      "5",
+      "4.6",
+      "6",
+      "1"
+    ],
+    "correcta": 0,
+    "explicacion": "<b>Paso a Paso:</b><br>1. <b>ORDENAR</b> (¡Vital!): $\\{1, 2, \\mathbf{\\textcolor{#E67E22}{5}}, 6, 9\\}$<br>2. El centro exacto es el 5.<br>$$ \\tilde{x} = \\mathbf{\\textcolor{#2ECC71}{5}} $$"
+  },
+  {
+    "id": "prob-181-09",
+    "nivel": "avanzado",
+    "tema": "Varianza y Desviación",
+    "pregunta": "¿Cuál es la relación matemática entre Varianza ($\\sigma^2$) y Desviación Estándar ($\\sigma$)?",
+    "opciones": [
+      "La Desviación es la raíz cuadrada de la Varianza",
+      "La Varianza es la raíz de la Desviación",
+      "Son lo mismo",
+      "La Varianza es el doble"
+    ],
+    "correcta": 0,
+    "explicacion": "<b>Relación:</b><br>La Varianza queda en 'unidades cuadradas' (difícil de leer).<br>$$ \\sigma = \\sqrt{\\text{Varianza}} $$<br>La desviación nos devuelve a la unidad original."
+  },
+  {
+    "id": "prob-181-12",
+    "nivel": "avanzado",
+    "tema": "Media Ponderada",
+    "pregunta": "Si sacas $10$ en tareas (valen $20\\%$) y $5$ en examen (vale $80\\%$), ¿cuál es tu promedio real?",
+    "opciones": [
+      "6.0",
+      "7.5",
+      "5.0",
+      "8.0"
+    ],
+    "correcta": 0,
+    "explicacion": "<b>Cálculo por Pesos:</b><br>$(10 \\cdot 0.20) + (5 \\cdot 0.80)$<br>$= 2 + 4 = \\mathbf{\\textcolor{#2ECC71}{6.0}}$<br>Nota: El examen tiene más peso, por eso 'jala' la nota hacia abajo."
+  },
+  {
+    "id": "prob-185-02",
+    "nivel": "intermedio",
+    "tema": "Tipos de Muestreo",
+    "pregunta": "Si eliges a cada $10^a$ persona que entra a un supermercado siguiendo un orden, ¿qué tipo de muestreo es?",
+    "opciones": [
+      "Sistemático",
+      "Aleatorio Simple",
+      "Estratificado",
+      "Por Conglomerados"
+    ],
+    "correcta": 0,
+    "explicacion": "<b>Clave:</b> Hay una regla fija o intervalo ($k$).<br>No es al azar puro, sino que sigue un <b>sistema</b> (ej: 'uno sí, diez no')."
+  },
+  {
+    "id": "prob-185-12",
+    "nivel": "intermedio",
+    "tema": "Muestreo Estratificado",
+    "pregunta": "Si divides la población en grupos (ej. Hombre/Mujer) y sacas muestra proporcional de cada uno, es muestreo...",
+    "opciones": [
+      "Estratificado",
+      "Aleatorio Simple",
+      "Por conveniencia",
+      "Sistemático"
+    ],
+    "correcta": 0,
+    "explicacion": "<b>Clave:</b> Creas capas o 'Estratos'.<br>Garantiza que todos los subgrupos importantes estén representados justamente."
+  },
+  {
+    "id": "est-01",
+    "nivel": "básico",
+    "tema": "Población vs Muestra",
+    "pregunta": "¿Cuál es la diferencia técnica entre Población y Muestra?",
+    "opciones": [
+      "Población es el total, Muestra es una parte representativa",
+      "Son lo mismo",
+      "Población es pequeña, Muestra es grande",
+      "Muestra son los humanos, Población los objetos"
+    ],
+    "correcta": 0,
+    "explicacion": "<b>Definición:</b><br>$\\bullet$ <b>Población ($N$):</b> El Universo completo (Todos).<br>$\\bullet$ <b>Muestra ($n$):</b> Un subconjunto seleccionado para estudiarlo."
+  }
+]

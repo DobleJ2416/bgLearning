@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "materia": "Historia de México",
+    "bloque": "México Independiente",
+    "tema": "El Siglo XIX: Imperios, Intervenciones y Reforma"
+  },
+  "contenido": [
+    {
+      "titulo": "1. El Primer Imperio (Iturbide): Un Sueño Breve",
+      "texto": "México nació como un Imperio, no como República. Duró menos de un año.",
+      "formula": "<div class='example-card is-theory'><div style='border-left:4px solid #F1C40F; padding-left:10px;'><div style='font-weight:bold; color:#D35400;'>👑 Agustín de Iturbide (Agustín I)</div><div style='font-size:0.9em; margin-bottom:10px;'>Se coronó emperador en 1822. Disolvió el Congreso porque lo criticaban.</div><ul style='padding-left:20px; margin:0; font-size:0.9em;'><li><b>Plan de Casa Mata (1823):</b> Santa Anna y antiguos insurgentes se rebelan para derrocarlo.</li><li><b>Desenlace:</b> Iturbide abdica y se va a Europa. Al regresar es fusilado.</li><li><b>Constitución de 1824:</b> México se convierte en una <b>República Federal</b>. Primer Presidente: <b>Guadalupe Victoria</b>.</li></ul></div></div>"
+    },
+    {
+      "titulo": "2. El Gran Debate: Liberales vs. Conservadores",
+      "texto": "México se partió en dos. No se ponían de acuerdo en nada. Aquí tienes la guía para distinguirlos:",
+      "formula": "<div class='example-card is-theory'><div style='display:grid; grid-template-columns: 1fr 1fr; gap:10px;'><div style='background:rgba(39, 174, 96, 0.1); border-top:4px solid #27AE60; padding:10px; border-radius:4px;'><div style='color:#27AE60; font-weight:bold; text-align:center; margin-bottom:10px;'>🟢 LIBERALES<br>(Izquierda)</div><div style='font-size:0.85em;'><b>Modelo:</b> República Federal (Copia de EE.UU.).<br><b>Iglesia:</b> Estado Laico (Separación total).<br><b>Clase:</b> Mestizos y clase media profesionista.<br><b>Logia Masónica:</b> Yorkina.<br><b>Héroes:</b> Benito Juárez, Vicente Guerrero, Melchor Ocampo.</div></div><div style='background:rgba(41, 128, 185, 0.1); border-top:4px solid #2980B9; padding:10px; border-radius:4px;'><div style='color:#2980B9; font-weight:bold; text-align:center; margin-bottom:10px;'>🔵 CONSERVADORES<br>(Derecha)</div><div style='font-size:0.85em;'><b>Modelo:</b> República Centralista o Monarquía.<br><b>Iglesia:</b> Religión única con privilegios (Fueros).<br><b>Clase:</b> Terratenientes, Militares y Clero.<br><b>Logia Masónica:</b> Escocesa.<br><b>Líderes:</b> Lucas Alamán, Miramón, Santa Anna.</div></div></div></div>"
+    },
+    {
+      "titulo": "3. El Trauma Nacional: La Pérdida de Territorio (1836-1848)",
+      "texto": "Bajo la sombra de Antonio López de Santa Anna (presidente 11 veces), México se desmoronó.",
+      "formula": "<div class='example-card is-theory'><div style='display:flex; flex-direction:column; gap:10px;'><div style='background:rgba(231, 76, 60, 0.1); border-left:4px solid #E74C3C; padding:10px;'><div style='font-weight:bold; color:#C0392B;'>1. Independencia de Texas (1836)</div><div style='font-size:0.9em;'>Texas quería esclavitud y federalismo. Santa Anna centralizó el poder y Texas se rebeló. Santa Anna pierde en <b>San Jacinto</b> y firma el <b>Tratado de Velasco</b> reconociendo la independencia texana.</div></div><div style='background:rgba(44, 62, 80, 0.1); border-left:4px solid #2C3E50; padding:10px;'><div style='font-weight:bold; color:#2C3E50;'>2. Guerra contra EE.UU. (1846-1848)</div><div style='font-size:0.9em;'>EE.UU. anexa Texas y busca expandirse. Invaden por el norte y por Veracruz.<br><b>Hecho clave:</b> Batalla de Chapultepec (Niños Héroes, Sept 1847). La bandera de EE.UU. ondeó en el Zócalo.<br><b>Fin: Tratado de Guadalupe Hidalgo (1848).</b> México pierde más de la mitad de su territorio (California, Arizona, Nuevo México, etc.) a cambio de 15 millones de pesos.</div></div></div></div>"
+    },
+    {
+      "titulo": "4. La Revolución de Ayutla y las Leyes de Reforma",
+      "texto": "El regreso de los Liberales. Hartos de Santa Anna, lo derrocan y cambian el país para siempre.",
+      "formula": "<div class='example-card is-theory'><div style='border-left:4px solid #8E44AD; padding-left:10px;'><div style='font-weight:bold; color:#8E44AD;'>📜 Constitución de 1857</div><div style='font-size:0.9em; margin-bottom:10px;'>Documento liberal que daba derechos individuales pero atacaba a la Iglesia. Causó la Guerra de Reforma.</div><div style='background:rgba(142, 68, 173, 0.1); padding:8px; border-radius:4px;'><div style='font-weight:bold; font-size:0.9em;'>Las Leyes de Reforma (Juárez):</div><ul style='padding-left:20px; margin:0; font-size:0.85em;'><li><b>Ley Juárez:</b> Quita fueros (privilegios) a militares y sacerdotes.</li><li><b>Ley Lerdo:</b> Obliga a la Iglesia a vender sus tierras (desamortización).</li><li><b>Ley Iglesias:</b> Prohíbe cobros parroquiales obligatorios.</li><li><b>Registro Civil:</b> Nacimientos y matrimonios pasan al Estado, no a la Iglesia.</li></ul></div></div></div>"
+    },
+    {
+      "titulo": "5. La Guerra de Reforma (1858-1861)",
+      "texto": "Guerra de los Tres Años. Mexicanos contra Mexicanos.",
+      "formula": "<div class='example-card is-theory'><div style='border-left:4px solid #34495E; padding-left:10px;'><div style='font-weight:bold; color:#34495E;'>Dos Presidentes al mismo tiempo</div><div style='font-size:0.9em;'><b>Benito Juárez</b> (Liberal, itinerante en Veracruz) vs. <b>Félix Zuloaga/Miramón</b> (Conservador, en CDMX).<br><br>Ganan los Liberales. Pero México queda en bancarrota total. Juárez decide suspender el pago de la deuda externa. Esto provoca la ira de España, Inglaterra y Francia.</div></div></div>"
+    },
+    {
+      "titulo": "6. Segunda Intervención Francesa y Segundo Imperio (1862-1867)",
+      "texto": "Los conservadores traen a un príncipe europeo para que nos gobierne.",
+      "formula": "<div class='example-card is-theory'><div style='display:flex; flex-direction:column; gap:10px;'><div style='background:rgba(46, 204, 113, 0.1); border-left:4px solid #27AE60; padding:10px;'><div style='font-weight:bold; color:#27AE60;'>⚔️ Batalla de Puebla (5 de Mayo 1862)</div><div style='font-size:0.9em;'>El Gral. <b>Ignacio Zaragoza</b> derrota al \"mejor ejército del mundo\" (Francia). Retrasó la invasión un año, pero Francia eventualmente tomó la capital.</div></div><div style='background:rgba(155, 89, 182, 0.1); border-left:4px solid #9B59B6; padding:10px;'><div style='font-weight:bold; color:#8E44AD;'>👑 Maximiliano de Habsburgo</div><div style='font-size:0.9em;'>Llega con su esposa Carlota (Tratados de Miramar).<br><b>La sorpresa:</b> Maximiliano resultó ser <b>Liberal</b>. Ratificó las leyes de Juárez, lo que enfureció a los Conservadores que lo trajeron.<br><b>El Fin:</b> Francia retira sus tropas (por guerra con Prusia). Maximiliano queda solo y es fusilado en el <b>Cerro de las Campanas</b> (Querétaro, 1867).</div></div></div></div>"
+    },
+    {
+      "titulo": "7. El Ascenso de Porfirio Díaz (1867-1876)",
+      "texto": "Tras derrotar a los franceses, Juárez se queda en el poder. Pero un joven general no estaba de acuerdo. Así nació la dictadura.",
+      "formula": "<div class='example-card is-theory'><div style='display:flex; flex-direction:column; gap:8px;'><div style='display:flex; align-items:center; gap:10px;'><div style='font-size:1.2em;'>👴🏻</div><div style='background:rgba(0,0,0,0.05); padding:8px; border-radius:4px; flex:1; font-size:0.9em;'><b>Juárez se reestrena (1867-1872):</b> Gobierna la \"República Restaurada\".<br>Porfirio Díaz se levanta con el <b>PLAN DE LA NORIA</b> (<i>\"No Reelección\"</i>). Fracasa. Juárez muere en el poder.</div></div><div style='display:flex; justify-content:center;'><div style='width:2px; height:15px; background:#ccc;'></div></div><div style='display:flex; align-items:center; gap:10px;'><div style='font-size:1.2em;'>👔</div><div style='background:rgba(0,0,0,0.05); padding:8px; border-radius:4px; flex:1; font-size:0.9em;'><b>Sebastián Lerdo de Tejada (1872-1876):</b> Sube al poder tras la muerte de Juárez. Quiere reelegirse.</div></div><div style='display:flex; justify-content:center;'><div style='width:2px; height:15px; background:#ccc;'></div></div><div style='display:flex; align-items:center; gap:10px;'><div style='font-size:1.2em;'>👮🏻‍♂️</div><div style='border:1px solid #C0392B; background:rgba(192, 57, 43, 0.1); padding:8px; border-radius:4px; flex:1; font-size:0.9em; color:#C0392B;'><b>Porfirio Díaz Gana (1876):</b> Se levanta con el <b>PLAN DE TUXTEPEC</b> (<i>\"Sufragio Efectivo, No Reelección\"</i>). Derroca a Lerdo y toma el poder. Irónicamente, se quedaría 30 años.</div></div></div></div>"
+    }
+  ]
+}

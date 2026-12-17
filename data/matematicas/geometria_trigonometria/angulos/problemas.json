@@ -1,0 +1,586 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "mate-geometria-tr-angulos",
+  "preguntas": [
+    {
+      "id": "mate-geometria-tr-angulos-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Conceptos Básicos",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué elemento geométrico tiene un punto de inicio y un punto final, y se puede medir?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Recta",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Semirrecta",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Segmento",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Plano",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "Definiciones clave:\n1. **Recta:** Infinita en ambos lados.\n2. **Semirrecta:** Tiene inicio pero no fin.\n3. **Segmento:** Es la porción limitada por dos puntos (se puede medir)."
+      }
+    },
+    {
+      "id": "mate-geometria-tr-angulos-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Clasificación de Ángulos",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cómo se clasifica un ángulo que mide $135^\\circ$?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Agudo",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Recto",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Obtuso",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Llano",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "Analizamos el rango:\nComo es mayor que un recto pero menor que un llano, es **Obtuso**.",
+        "formula": "\\mathbf{90^\\circ} < 135^\\circ < \\mathbf{180^\\circ}"
+      }
+    },
+    {
+      "id": "mate-geometria-tr-angulos-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Ángulos Complementarios",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Dos ángulos son complementarios si la suma de sus medidas es:",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "180°",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "90°",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "360°",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "45°",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Complementarios** suman $\\mathbf{90^\\circ}$ (forman una esquina recta). No confundir con **Suplementarios** que suman $\\mathbf{180^\\circ}$."
+      }
+    },
+    {
+      "id": "mate-geometria-tr-angulos-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Cálculo de Suplementarios",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si un ángulo mide $120^\\circ$, ¿cuánto mide su suplemento?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "60°",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "30°",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "240°",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "90°",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Deben sumar $\\mathbf{180^\\circ}$. Hacemos la resta:",
+        "formula": "180^\\circ - 120^\\circ = \\mathbf{60^\\circ}"
+      }
+    },
+    {
+      "id": "mate-geometria-tr-angulos-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Opuestos por el Vértice",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si dos rectas se cruzan (tijeras) y uno de los ángulos mide $50^\\circ$, ¿cuánto mide su opuesto?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "130°",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "40°",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "50°",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "100°",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "Propiedad fundamental: Los ángulos opuestos por el vértice son $\\mathbf{IGUALES}$. Si uno es $50^\\circ$, el otro también."
+      }
+    },
+    {
+      "id": "mate-geometria-tr-angulos-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Álgebra en Geometría",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Dos ángulos son suplementarios. Uno mide $x$ y el otro $4x$. ¿Cuánto vale $x$?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "36°",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "45°",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "30°",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "18°",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Como son suplementarios, suman $\\mathbf{180^\\circ}$. Planteamos la ecuación:",
+        "formula": "\\begin{aligned} x + 4x &= 180 \\\\ 5x &= 180 \\\\ x &= \\frac{180}{5} \\to \\mathbf{36^\\circ} \\end{aligned}"
+      }
+    },
+    {
+      "id": "mate-geometria-tr-angulos-007",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Paralelas (Alternos Internos)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "En dos rectas paralelas cortadas por una secante, ¿cómo son los ángulos alternos internos?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Iguales (Congruentes)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Suplementarios",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Complementarios",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Diferentes",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Los alternos internos forman la figura de una **Z**. Son ángulos $\\mathbf{IGUALES}$."
+      }
+    },
+    {
+      "id": "mate-geometria-tr-angulos-008",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Paralelas (Alternos Externos)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si el ángulo $a$ mide $70^\\circ$ y es alterno externo con el ángulo $b$, ¿cuánto mide $b$?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "110°",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "70°",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "20°",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "140°",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "Al igual que los internos, los alternos externos (los que están 'afuera' de las paralelas en lados contrarios) también son $\\mathbf{IGUALES}$."
+      }
+    },
+    {
+      "id": "mate-geometria-tr-angulos-009",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Conjugados Internos",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "En paralelas, dos ángulos internos del **MISMO** lado de la transversal (Forma de C) suman:",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "180°",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "90°",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Son iguales",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "360°",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Se llaman **Conjugados** o Colaterales (Forman una C). No son iguales, son **Suplementarios** (suman $\\mathbf{180^\\circ}$)."
+      }
+    },
+    {
+      "id": "mate-geometria-tr-angulos-010",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Bisectriz",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si una bisectriz corta un ángulo de $80^\\circ$ por la mitad, ¿cuánto mide cada parte?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "40°",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "20°",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "160°",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "80°",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "La **Bisectriz** es una recta que divide el ángulo en dos partes idénticas:",
+        "formula": "\\frac{80^\\circ}{2} = \\mathbf{40^\\circ}"
+      }
+    },
+    {
+      "id": "mate-geometria-tr-angulos-011",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Aplicación Reloj",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué tipo de ángulo forman las manecillas del reloj a las 3:00 en punto?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Recto",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Agudo",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Llano",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Obtuso",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "A las 3:00, las manecillas forman una **L** perfecta, que corresponde a $\\mathbf{90^\\circ}$ (ángulo **Recto**)."
+      }
+    },
+    {
+      "id": "mate-geometria-tr-angulos-012",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Vuelta Completa",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "La suma de los ángulos alrededor de un punto (una vuelta completa) es:",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "360°",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "180°",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "90°",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "270°",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Una circunferencia completa tiene siempre **360 grados**."
+      }
+    }
+  ]
+}

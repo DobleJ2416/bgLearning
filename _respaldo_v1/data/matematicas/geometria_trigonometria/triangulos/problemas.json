@@ -1,0 +1,310 @@
+[
+  {
+    "id": "geo-132-01",
+    "nivel": "básico",
+    "tema": "Clasificación por Lados",
+    "pregunta": "¿Cómo se llama el triángulo que tiene dos lados iguales y uno diferente?",
+    "opciones": [
+      "Isósceles",
+      "Equilátero",
+      "Escaleno",
+      "Rectángulo"
+    ],
+    "correcta": 0,
+    "explicacion": "Regla de lados: <br>1. <b>Equilátero:</b> $\\mathbf{\\textcolor{#2ECC71}{3}}$ lados iguales. <br>2. <b>Isósceles:</b> $\\mathbf{\\textcolor{#2ECC71}{2}}$ iguales. <br>3. <b>Escaleno:</b> $\\mathbf{\\textcolor{#E74C3C}{0}}$ iguales (todos distintos)."
+  },
+  {
+    "id": "geo-132-02",
+    "nivel": "básico",
+    "tema": "Suma de Ángulos Internos",
+    "pregunta": "En un triángulo, dos de sus ángulos miden $50^\\circ$ y $60^\\circ$. ¿Cuánto mide el tercero?",
+    "opciones": [
+      "70°",
+      "110°",
+      "90°",
+      "180°"
+    ],
+    "correcta": 0,
+    "explicacion": "La suma interna <b>SIEMPRE</b> es $\\mathbf{\\textcolor{#E74C3C}{180^\\circ}}$. $$ 180 - (50 + 60) = 180 - 110 = \\mathbf{\\textcolor{#2ECC71}{70^\\circ}} $$"
+  },
+  {
+    "id": "geo-132-03",
+    "nivel": "intermedio",
+    "tema": "Propiedad del Isósceles",
+    "pregunta": "En un triángulo isósceles, el ángulo diferente mide $40^\\circ$. ¿Cuánto miden los otros dos?",
+    "opciones": [
+      "70° y 70°",
+      "40° y 100°",
+      "60° y 80°",
+      "140° y 140°"
+    ],
+    "correcta": 0,
+    "explicacion": "Primero vemos cuánto sobra: $180 - 40 = 140$. Como es <b>Isósceles</b>, los dos ángulos restantes son idénticos, así que repartimos: $$ \\frac{140}{2} = \\mathbf{\\textcolor{#2ECC71}{70^\\circ}} \\text{ cada uno.} $$"
+  },
+  {
+    "id": "geo-132-04",
+    "nivel": "básico",
+    "tema": "Clasificación por Ángulos",
+    "pregunta": "Si un triángulo tiene un ángulo de $90^\\circ$, se clasifica como:",
+    "opciones": [
+      "Rectángulo",
+      "Acutángulo",
+      "Obtusángulo",
+      "Equiángulo"
+    ],
+    "correcta": 0,
+    "explicacion": "La presencia de un solo ángulo recto ($\\mathbf{\\textcolor{#4A90E2}{90^\\circ}}$) define automáticamente al triángulo como <b>Rectángulo</b>."
+  },
+  {
+    "id": "geo-132-05",
+    "nivel": "avanzado",
+    "tema": "Ángulo Exterior",
+    "pregunta": "El ángulo exterior de un triángulo es igual a:",
+    "opciones": [
+      "La suma de los dos ángulos internos no adyacentes",
+      "180 menos el interno adyacente",
+      "360 grados",
+      "La suma de todos los internos"
+    ],
+    "correcta": 0,
+    "explicacion": "<b>Teorema del Ángulo Exterior:</b> Mide lo mismo que sumar los dos de adentro que están 'al frente'. $$ \\text{Ext} = \\mathbf{\\textcolor{#E74C3C}{\\alpha}} + \\mathbf{\\textcolor{#E74C3C}{\\beta}} $$"
+  },
+  {
+    "id": "geo-132-06",
+    "nivel": "intermedio",
+    "tema": "Líneas Notables (Altura)",
+    "pregunta": "¿Qué línea notable va desde un vértice y corta al lado opuesto formando un ángulo de $90^\\circ$?",
+    "opciones": [
+      "Altura",
+      "Mediana",
+      "Bisectriz",
+      "Mediatriz"
+    ],
+    "correcta": 0,
+    "explicacion": "La <b>Altura</b> es la distancia perpendicular ($\\mathbf{\\textcolor{#4A90E2}{90^\\circ}}$) desde el vértice a la base opuesta (o su prolongación)."
+  },
+  {
+    "id": "geo-132-07",
+    "nivel": "avanzado",
+    "tema": "Puntos Notables",
+    "pregunta": "El punto donde se cruzan las tres medianas (y que es el centro de gravedad del triángulo) se llama:",
+    "opciones": [
+      "Baricentro",
+      "Ortocentro",
+      "Incentro",
+      "Circuncentro"
+    ],
+    "correcta": 0,
+    "explicacion": "Es el <b style='color:#4A90E2'>Baricentro</b> (centro de masa). <br>Recuerda: <br>- Ortocentro (Alturas) <br>- Incentro (Bisectrices) <br>- Circuncentro (Mediatrices)."
+  },
+  {
+    "id": "geo-132-08",
+    "nivel": "avanzado",
+    "tema": "Desigualdad Triangular",
+    "pregunta": "¿Cuál de estos grupos de medidas <b>NO</b> puede formar un triángulo?",
+    "opciones": [
+      "2, 3, 10",
+      "3, 4, 5",
+      "5, 5, 5",
+      "6, 8, 10"
+    ],
+    "correcta": 0,
+    "explicacion": "Regla: La suma de los dos lados pequeños (<b>Rojos</b>) DEBE ser mayor al lado grande (<b>Azul</b>). $$ \\mathbf{\\textcolor{#E74C3C}{2}} + \\mathbf{\\textcolor{#E74C3C}{3}} = 5 $$ Como $5$ no es mayor que $\\mathbf{\\textcolor{#4A90E2}{10}}$, el triángulo no cierra."
+  },
+  {
+    "id": "geo-132-09",
+    "nivel": "avanzado",
+    "tema": "Álgebra en Triángulos",
+    "pregunta": "Los ángulos internos de un triángulo son $x$, $2x$ y $3x$. ¿Cuál es el valor del ángulo mayor?",
+    "opciones": [
+      "90°",
+      "30°",
+      "60°",
+      "120°"
+    ],
+    "correcta": 0,
+    "explicacion": "Sumamos todo e igualamos a 180: $$ \\begin{aligned} x + 2x + 3x &= \\mathbf{\\textcolor{#E74C3C}{180}} \\\\ 6x &= 180 \\\\ x &= 30 \\end{aligned} $$ El mayor es $3x$, o sea: $3(30) = \\mathbf{\\textcolor{#4A90E2}{90^\\circ}}$."
+  },
+  {
+    "id": "geo-132-10",
+    "nivel": "intermedio",
+    "tema": "Triángulo Rectángulo (Propiedad)",
+    "pregunta": "En un triángulo rectángulo, si un ángulo agudo mide $x$ y el otro $x + 20$, ¿cuánto mide el menor?",
+    "opciones": [
+      "35°",
+      "45°",
+      "55°",
+      "20°"
+    ],
+    "correcta": 0,
+    "explicacion": "En un triángulo rectángulo, los dos agudos suman $\\mathbf{\\textcolor{#4A90E2}{90^\\circ}}$ (son complementarios): $$ \\begin{aligned} x + (x + 20) &= 90 \\\\ 2x &= 70 \\\\ x &= \\mathbf{\\textcolor{#2ECC71}{35^\\circ}} \\end{aligned} $$"
+  },
+  {
+    "id": "geo-132-11",
+    "nivel": "avanzado",
+    "tema": "Proporciones",
+    "pregunta": "Si los ángulos de un triángulo están en razón $2:3:5$, ¿qué tipo de triángulo es?",
+    "opciones": [
+      "Rectángulo",
+      "Acutángulo",
+      "Obtusángulo",
+      "Isósceles"
+    ],
+    "correcta": 0,
+    "explicacion": "Usamos una constante $k$ y sumamos a $\\mathbf{\\textcolor{#E74C3C}{180}}$: $$ 10k = 180 \\to k=18 $$ El ángulo mayor es $5(18) = \\mathbf{\\textcolor{#4A90E2}{90^\\circ}}$. Al tener un recto, es <b>Rectángulo</b>."
+  },
+  {
+    "id": "geo-132-12",
+    "nivel": "avanzado",
+    "tema": "Ortocentro (Concepto)",
+    "pregunta": "¿Dónde se encuentra el Ortocentro (cruce de alturas) en un triángulo Obtusángulo?",
+    "opciones": [
+      "Fuera del triángulo",
+      "Dentro del triángulo",
+      "En uno de los vértices",
+      "En el punto medio del lado mayor"
+    ],
+    "correcta": 0,
+    "explicacion": "En los triángulos obtusángulos (con un ángulo $>\\mathbf{\\textcolor{#4A90E2}{90^\\circ}}$), las alturas se proyectan <b>fuera</b> de la figura, por lo que se cruzan en el exterior."
+  },
+  {
+    "id": "geo-132-13",
+    "nivel": "básico",
+    "tema": "Clasificación (Obtusángulo)",
+    "pregunta": "Un triángulo tiene ángulos internos de $30^\\circ, 40^\\circ$ y $110^\\circ$. Por sus ángulos, se clasifica como:",
+    "opciones": [
+      "Obtusángulo",
+      "Acutángulo",
+      "Rectángulo",
+      "Equiángulo"
+    ],
+    "correcta": 0,
+    "explicacion": "Basta con que tenga <b>UN</b> ángulo mayor a $90^\\circ$ (el de $\\mathbf{\\textcolor{#4A90E2}{110^\\circ}}$) para que sea <b>Obtusángulo</b>."
+  },
+  {
+    "id": "geo-132-14",
+    "nivel": "básico",
+    "tema": "Clasificación (Acutángulo)",
+    "pregunta": "Si los tres ángulos de un triángulo miden $50^\\circ, 60^\\circ$ y $70^\\circ$, ¿qué tipo de triángulo es?",
+    "opciones": [
+      "Acutángulo",
+      "Rectángulo",
+      "Obtusángulo",
+      "Llano"
+    ],
+    "correcta": 0,
+    "explicacion": "Como los <b>tres</b> ángulos son menores de $90^\\circ$ (agudos), el triángulo es <b>Acutángulo</b>."
+  },
+  {
+    "id": "geo-132-15",
+    "nivel": "intermedio",
+    "tema": "Líneas Notables (Bisectriz)",
+    "pregunta": "¿Cómo se llama la recta que divide a un ángulo interior del triángulo en dos partes iguales?",
+    "opciones": [
+      "Bisectriz",
+      "Mediana",
+      "Altura",
+      "Mediatriz"
+    ],
+    "correcta": 0,
+    "explicacion": "La <b>Bisectriz</b> corta el ángulo a la mitad. No confundir con la Mediana (que corta el lado opuesto a la mitad)."
+  },
+  {
+    "id": "geo-132-16",
+    "nivel": "avanzado",
+    "tema": "Líneas Notables (Mediatriz)",
+    "pregunta": "Es la recta perpendicular que pasa por el punto medio de un lado (no necesariamente sale del vértice opuesto):",
+    "opciones": [
+      "Mediatriz",
+      "Altura",
+      "Mediana",
+      "Bisectriz"
+    ],
+    "correcta": 0,
+    "explicacion": "La <b>Mediatriz</b> es especial porque es la única que <b>no necesita salir de un vértice</b>; solo necesita ser perpendicular ($\\mathbf{\\textcolor{#4A90E2}{90^\\circ}}$) al centro del lado."
+  },
+  {
+    "id": "geo-133-01",
+    "nivel": "básico",
+    "tema": "Teorema de Pitágoras (Hipotenusa)",
+    "pregunta": "En un triángulo rectángulo, los catetos miden 3 cm y 4 cm. ¿Cuánto mide la hipotenusa?",
+    "opciones": [
+      "5 cm",
+      "7 cm",
+      "12 cm",
+      "25 cm"
+    ],
+    "correcta": 0,
+    "explicacion": "Buscamos la <b style='color:#4A90E2'>Hipotenusa</b> (Suma): $$ c = \\sqrt{\\mathbf{\\textcolor{#E74C3C}{3}}^2 + \\mathbf{\\textcolor{#E74C3C}{4}}^2} = \\sqrt{9 + 16} = \\mathbf{\\textcolor{#2ECC71}{5}} $$"
+  },
+  {
+    "id": "geo-133-02",
+    "nivel": "intermedio",
+    "tema": "Teorema de Pitágoras (Cateto)",
+    "pregunta": "La hipotenusa mide 13 m y uno de los catetos 5 m. ¿Cuánto mide el otro cateto?",
+    "opciones": [
+      "12 m",
+      "8 m",
+      "18 m",
+      "10 m"
+    ],
+    "correcta": 0,
+    "explicacion": "Al buscar <b style='color:#E74C3C'>Cateto</b>, usamos resta: $$ a = \\sqrt{\\mathbf{\\textcolor{#4A90E2}{13}}^2 - \\mathbf{\\textcolor{#E74C3C}{5}}^2} = \\sqrt{169 - 25} = \\mathbf{\\textcolor{#2ECC71}{12}} $$"
+  },
+  {
+    "id": "geo-133-03",
+    "nivel": "avanzado",
+    "tema": "Aplicación (Escalera)",
+    "pregunta": "Una escalera de 10 m se apoya en una pared. Si la base está a 6 m de la pared, ¿a qué altura llega la escalera?",
+    "opciones": [
+      "8 m",
+      "4 m",
+      "16 m",
+      "11.6 m"
+    ],
+    "correcta": 0,
+    "explicacion": "La escalera es la Hipotenusa ($\\mathbf{\\textcolor{#4A90E2}{10}}$) y la base un Cateto ($\\mathbf{\\textcolor{#E74C3C}{6}}$). Altura = Cateto restante: $$ h = \\sqrt{10^2 - 6^2} = \\sqrt{100 - 36} = \\mathbf{\\textcolor{#2ECC71}{8 \\text{ m}}} $$"
+  },
+  {
+    "id": "geo-133-04",
+    "nivel": "intermedio",
+    "tema": "Ternas Pitagóricas",
+    "pregunta": "¿Cuál de los siguientes conjuntos de lados forma un triángulo rectángulo?",
+    "opciones": [
+      "6, 8, 10",
+      "5, 5, 5",
+      "3, 4, 6",
+      "1, 2, 3"
+    ],
+    "correcta": 0,
+    "explicacion": "Verificamos si $\\mathbf{\\textcolor{#E74C3C}{a}}^2 + \\mathbf{\\textcolor{#E74C3C}{b}}^2 = \\mathbf{\\textcolor{#4A90E2}{c}}^2$: $$ 6^2 + 8^2 = 36 + 64 = \\mathbf{100} $$ Como $\\mathbf{\\textcolor{#4A90E2}{10}}^2$ también es 100, ¡es rectángulo!"
+  },
+  {
+    "id": "geo-133-09",
+    "nivel": "intermedio",
+    "tema": "Terna Pitagórica (5-12-13)",
+    "pregunta": "Calcula la hipotenusa de un triángulo rectángulo cuyos catetos miden 5 y 12.",
+    "opciones": [
+      "13",
+      "17",
+      "15",
+      "14"
+    ],
+    "correcta": 0,
+    "explicacion": "Es una terna pitagórica clásica (5-12-13). Si haces la cuenta: $$ \\sqrt{25 + 144} = \\sqrt{169} = \\mathbf{\\textcolor{#2ECC71}{13}} $$"
+  },
+  {
+    "id": "geo-133-11",
+    "nivel": "avanzado",
+    "tema": "Identificación Rápida",
+    "pregunta": "¿Cuál de estas combinaciones <b>NO</b> forma un triángulo rectángulo?",
+    "opciones": [
+      "4, 5, 6",
+      "6, 8, 10",
+      "8, 15, 17",
+      "9, 12, 15"
+    ],
+    "correcta": 0,
+    "explicacion": "Probamos la primera: $$ \\mathbf{\\textcolor{#E74C3C}{4}}^2 + \\mathbf{\\textcolor{#E74C3C}{5}}^2 = 16 + 25 = 41 $$ Pero $\\mathbf{\\textcolor{#4A90E2}{6}}^2 = 36$. Como $41 \\neq 36$, <b>NO</b> es rectángulo."
+  }
+]

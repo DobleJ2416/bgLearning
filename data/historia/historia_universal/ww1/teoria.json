@@ -1,0 +1,184 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "hist-historia-uni-ww1",
+    "materia": "Historia",
+    "bloque": "Historia Universal",
+    "tema": "Primera Guerra Mundial (1914-1918)",
+    "niveles": [
+      "secundaria",
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": []
+  },
+  "secciones": [
+    {
+      "id": "el-imperialismo-finales-s-xix",
+      "titulo": "El Imperialismo (Finales S. XIX)",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Las potencias europeas se repartieron África y Asia como si fuera un pastel. Necesitaban materias primas para sus fábricas."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "truco",
+          "titulo": "🌍 Conferencia de Berlín (1884)",
+          "texto": "Las potencias se reunieron para dividir África. Inglaterra y Francia se llevaron la mayor parte. Alemania llegó tarde al reparto y quería más (esto causó rencor)."
+        }
+      ]
+    },
+    {
+      "id": "la-paz-armada-y-las-alianzas",
+      "titulo": "La Paz Armada y las Alianzas",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Europa vivía en paz, pero fabricaba armas en secreto. Se formaron dos equipos rivales:"
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "🇩🇪 Triple Alianza",
+              "descripcion": "\"Potencias Centrales\"\n1. Alemania\n2. Imperio Austrohúngaro\n3. Italia (Se cambió de bando después).",
+              "tono": "alerta"
+            },
+            {
+              "titulo": "🇬🇧 Triple Entente",
+              "descripcion": "\"Los Aliados\"\n1. Inglaterra\n2. Francia\n3. Rusia (Salió en 1917).\n*(EE.UU. entró al final)*.",
+              "tono": "principal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "el-detonante-la-chispa",
+      "titulo": "El Detonante (La Chispa)",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Todo explotó en los Balcanes, el \"polvorín de Europa\"."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Punto clave",
+              "descripcion": "🔫",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Asesinato en Sarajevo (28 Junio 1914)",
+              "descripcion": "El Archiduque **Francisco Fernando** (heredero de Austria) fue asesinado por un nacionalista serbio. Austria le declara la guerra a Serbia, y las alianzas se activan en cadena.",
+              "tono": "principal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "guerra-de-trincheras-1915-1917",
+      "titulo": "Guerra de Trincheras (1915-1917)",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La guerra se estancó. Cavaron zanjas kilométricas y vivieron entre lodo, ratas y gas mostaza."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "Nuevas Tecnologías de Muerte"
+        },
+        {
+          "tipo": "pasos",
+          "lista": [
+            {
+              "titulo": "Gas Tóxico",
+              "detalle": "Obligó al uso de máscaras.",
+              "tono": "definicion"
+            },
+            {
+              "titulo": "Tanque",
+              "detalle": "Invento inglés para cruzar trincheras.",
+              "tono": "definicion"
+            },
+            {
+              "titulo": "Submarino",
+              "detalle": "Alemania hundía barcos (como el Lusitania), lo que provocó que EE.UU. entrara a la guerra.",
+              "tono": "definicion"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "el-fin-tratado-de-versalles-1919",
+      "titulo": "El Fin: Tratado de Versalles (1919)",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Alemania pierde. Los ganadores la castigan brutalmente, sembrando la semilla de la Segunda Guerra Mundial."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "titulo": "📜 El Castigo a Alemania",
+          "texto": "1. Perdió sus colonias y territorio.\n2. Se le prohibió tener ejército grande.\n3. Tuvo que pagar una **deuda impagable** a los ganadores.\nEsto humilló a los alemanes y facilitó el ascenso de Hitler años después."
+        }
+      ]
+    }
+  ]
+}

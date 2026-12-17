@@ -1,0 +1,166 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "id": "leng-gramatica-complementos-oracion",
+    "materia": "Lenguaje y Comunicación",
+    "bloque": "Gramática",
+    "tema": "Objetos Directo, Indirecto y Circunstancial",
+    "niveles": [
+      "prepa",
+      "uni"
+    ],
+    "modos": [
+      "escolar",
+      "admision"
+    ],
+    "video": null,
+    "tags": []
+  },
+  "secciones": [
+    {
+      "id": "objeto-directo-od",
+      "titulo": "Objeto Directo (OD)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Recibe la acción directamente. Sin él, el verbo está incompleto."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "Paso 1: Pregunta\n¿Qué + Verbo?\n\nPaso 2: Sustitución\nCambiar por **LO, LA, LOS, LAS**\n\nEjemplo: \"Juan compró **unas flores**.\"\nPrueba:Juan LAS compró. ✔ (Suena bien)"
+        }
+      ]
+    },
+    {
+      "id": "objeto-indirecto-oi",
+      "titulo": "Objeto Indirecto (OI)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Es el destinatario final. Quien se beneficia o perjudica con la acción."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "Paso 1: Pregunta\n¿A quién? / ¿Para quién?\n\nPaso 2: Sustitución\nCambiar por **LE, LES**\n\nEjemplo: \"Di un regalo **a mi madre**.\"\nPrueba:LE di un regalo. ✔ (Suena bien)"
+        }
+      ]
+    },
+    {
+      "id": "diferencia-clave-od-vs-oi",
+      "titulo": "Diferencia Clave (OD vs OI)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Muchos verbos usan la preposición 'A' para personas. No te confundas: usa siempre la sustitución."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "\"Vi a Juan\"",
+              "descripcion": "¿Le vi? ❌ No.\n**LO** vi. $\\to$ Es **OD**",
+              "tono": "principal"
+            },
+            {
+              "titulo": "\"Hablé a Juan\"",
+              "descripcion": "¿Lo hablé? ❌ No.\n**LE** hablé. $\\to$ Es **OI**",
+              "tono": "principal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "complementos-circunstanciales-cc",
+      "titulo": "Complementos Circunstanciales (CC)",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Añaden contexto a la acción (tiempo, lugar, modo, cantidad). Responden a preguntas específicas."
+        },
+        {
+          "tipo": "comparacion",
+          "items": [
+            {
+              "titulo": "Tiempo (¿Cuándo?)",
+              "descripcion": "\"Llegué **ayer**.\"",
+              "tono": "alerta"
+            },
+            {
+              "titulo": "Lugar (¿Dónde?)",
+              "descripcion": "\"Vivo **aquí**.\"",
+              "tono": "alerta"
+            },
+            {
+              "titulo": "Modo (¿Cómo?)",
+              "descripcion": "\"Camina **lento**.\"",
+              "tono": "alerta"
+            },
+            {
+              "titulo": "Cantidad (¿Cuánto?)",
+              "descripcion": "\"Comí **mucho**.\"",
+              "tono": "alerta"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "analisis-sintactico-visual",
+      "titulo": "Análisis Sintáctico Visual",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Desglosamos una oración completa identificando cada pieza."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "ejemplo",
+          "texto": "Ana compró rosas para Luis ayer\nSujeto\n**Ana**\nVerbo\n**compró**\nOD\n**rosas**\nOI\n**para Luis**\nCC Tiempo\n**ayer**"
+        }
+      ]
+    }
+  ]
+}

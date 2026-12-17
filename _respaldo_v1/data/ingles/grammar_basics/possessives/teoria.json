@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "materia": "Inglés",
+    "bloque": "Grammar Basics",
+    "tema": "Possessives & Demonstratives"
+  },
+  "contenido": [
+    {
+      "titulo": "1. Posesivos: Adjetivos vs Pronombres",
+      "texto": "No es lo mismo decir 'Es mi coche' que 'Es mío'.",
+      "formula": "<div class='example-card is-theory'><div style='display:grid; grid-template-columns: 1fr 1fr; gap:10px;'><div style='background:rgba(46, 204, 113, 0.1); border-top:4px solid #27AE60; padding:8px;'><div style='color:#27AE60; font-weight:bold;'>Adjetivos (Antes)</div><div style='font-size:0.9em;'>Van antes del objeto.<br><b>My</b> car<br><b>Your</b> house<br><b>Her</b> cat</div></div><div style='background:rgba(52, 152, 219, 0.1); border-top:4px solid #3498DB; padding:8px;'><div style='color:#2980B9; font-weight:bold;'>Pronombres (Final)</div><div style='font-size:0.9em;'>Van al final, sustituyen al objeto.<br>It is <b>mine</b><br>It is <b>yours</b><br>It is <b>hers</b></div></div></div></div>"
+    },
+    {
+      "titulo": "2. Demonstratives (This, That...)",
+      "texto": "Se usan para señalar cosas según la distancia y la cantidad.",
+      "formula": "<div class='example-card is-theory'><table style='width:100%; font-size:0.9em; border-collapse:collapse;'><tr><td></td><td><b>Singular (1)</b></td><td><b>Plural (+2)</b></td></tr><tr><td><b>Cerca 👇</b></td><td><b>This</b> (Este)</td><td><b>These</b> (Estos)</td></tr><tr><td><b>Lejos 👉</b></td><td><b>That</b> (Ese)</td><td><b>Those</b> (Esos)</td></tr></table></div>"
+    }
+  ]
+}

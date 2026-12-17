@@ -1,0 +1,142 @@
+[
+  {
+    "id": "alg-125-01",
+    "nivel": "básico",
+    "tema": "Simplificación Básica",
+    "pregunta": "Simplifica la fracción: $\\frac{3x^2}{6x}$",
+    "opciones": [
+      "$\\frac{x}{2}$",
+      "$2x$",
+      "$\\frac{x^2}{2}$",
+      "$3x$"
+    ],
+    "correcta": 0,
+    "explicacion": "Dividimos coeficientes y letras por separado: $$ \\frac{3}{6} = \\frac{1}{2}, \\quad \\frac{x^2}{x} = x \\quad \\to \\quad \\frac{1 \\cdot x}{2} = \\mathbf{\\frac{x}{2}} $$"
+  },
+  {
+    "id": "alg-125-02",
+    "nivel": "intermedio",
+    "tema": "Simplificación con Factorización",
+    "pregunta": "Simplifica: $\\frac{x^2 - 1}{x + 1}$",
+    "opciones": [
+      "$x - 1$",
+      "$x + 1$",
+      "$x$",
+      "$1$"
+    ],
+    "correcta": 0,
+    "explicacion": "Factorizamos el numerador (Diferencia de Cuadrados): $$ \\frac{(x+1)(x-1)}{(x+1)} $$ Cancelamos el término repetido $(x+1)$. Queda: $\\mathbf{x - 1}$."
+  },
+  {
+    "id": "alg-125-03",
+    "nivel": "avanzado",
+    "tema": "Multiplicación",
+    "pregunta": "Multiplica: $\\frac{2}{x} \\cdot \\frac{x^2}{4}$",
+    "opciones": [
+      "$\\frac{x}{2}$",
+      "$\\frac{2x}{4}$",
+      "$\\frac{x^2}{2x}$",
+      "$x$"
+    ],
+    "correcta": 0,
+    "explicacion": "Multiplicamos directo (numerador por numerador): $$ \\frac{2 \\cdot x^2}{x \\cdot 4} = \\frac{2x^2}{4x} $$ Simplificamos ($2/4=1/2$ y $x^2/x=x$): $\\mathbf{\\frac{x}{2}}$."
+  },
+  {
+    "id": "alg-125-04",
+    "nivel": "avanzado",
+    "tema": "Suma con Mismo Denominador",
+    "pregunta": "Suma: $\\frac{3x}{5} + \\frac{2x}{5}$",
+    "opciones": [
+      "$x$",
+      "$\\frac{5x}{10}$",
+      "$\\frac{x}{5}$",
+      "$5x^2$"
+    ],
+    "correcta": 0,
+    "explicacion": "Mismo denominador, se mantiene el 5. Sumamos arriba: $$ \\frac{3x + 2x}{5} = \\frac{5x}{5} $$ Los cincos se cancelan ($5/5=1$). Resultado: $\\mathbf{x}$."
+  },
+  {
+    "id": "alg-125-05",
+    "nivel": "intermedio",
+    "tema": "Valor Prohibido",
+    "pregunta": "¿Para qué valor de $x$ la fracción $\\frac{5}{x - 2}$ NO existe?",
+    "opciones": [
+      "2",
+      "-2",
+      "0",
+      "5"
+    ],
+    "correcta": 0,
+    "explicacion": "El denominador NUNCA puede ser cero. $$ x - 2 = 0 \\implies x = \\mathbf{2} $$ Si $x=2$, la división explota."
+  },
+  {
+    "id": "alg-125-06",
+    "nivel": "avanzado",
+    "tema": "División de Fracciones",
+    "pregunta": "Divide: $\\frac{x}{2} \\div \\frac{x}{3}$",
+    "opciones": [
+      "$\\frac{3}{2}$",
+      "$\\frac{2}{3}$",
+      "$\\frac{x^2}{6}$",
+      "$1$"
+    ],
+    "correcta": 0,
+    "explicacion": "Multiplicamos cruzado (sandwich): $$ \\frac{x \\cdot 3}{2 \\cdot x} = \\frac{3x}{2x} $$ Cancelamos las $x$. Resultado: $\\mathbf{\\frac{3}{2}}$."
+  },
+  {
+    "id": "alg-125-07",
+    "nivel": "intermedio",
+    "tema": "Factor Común",
+    "pregunta": "Simplifica: $\\frac{2x + 4}{2}$",
+    "opciones": [
+      "$x + 2$",
+      "$x + 4$",
+      "$2x + 2$",
+      "$x$"
+    ],
+    "correcta": 0,
+    "explicacion": "1. Factorizamos arriba: $2(x + 2)$. 2. Dividimos: $$ \\frac{2(x+2)}{2} $$ Los 2 se van. Queda $\\mathbf{x + 2}$."
+  },
+  {
+    "id": "alg-125-08",
+    "nivel": "avanzado",
+    "tema": "Resta Compleja",
+    "pregunta": "Resta: $\\frac{1}{x} - \\frac{1}{2x}$",
+    "opciones": [
+      "$\\frac{1}{2x}$",
+      "0",
+      "$\\frac{2}{x}$",
+      "$\\frac{1}{x}$"
+    ],
+    "correcta": 0,
+    "explicacion": "El común denominador es $2x$. Ajustamos la primera fracción: $$ \\frac{1(2)}{2x} - \\frac{1}{2x} = \\frac{2 - 1}{2x} = \\mathbf{\\frac{1}{2x}} $$"
+  },
+  {
+    "id": "alg-125-13",
+    "nivel": "avanzado",
+    "tema": "Simplificación con Potencias",
+    "pregunta": "Simplifica: $\\frac{x^5}{x^2}$",
+    "opciones": [
+      "$x^3$",
+      "$x^7$",
+      "$x^{2.5}$",
+      "$\\frac{1}{x^3}$"
+    ],
+    "correcta": 0,
+    "explicacion": "Regla de potencias en división: Se restan los exponentes (arriba menos abajo). $$ 5 - 2 = 3 \\quad \\to \\quad \\mathbf{x^3} $$"
+  },
+  {
+    "id": "alg-125-14",
+    "nivel": "intermedio",
+    "tema": "Error Común",
+    "pregunta": "¿Es correcto decir que $\\frac{x+5}{5}$ es igual a $x$?",
+    "opciones": [
+      "No",
+      "Sí",
+      "A veces",
+      "Depende de x"
+    ],
+    "correcta": 0,
+    "explicacion": "¡NO! El + atrapa al 5. $$ \\frac{x+5}{5} = \\frac{x}{5} + \\frac{5}{5} = \\frac{x}{5} + 1 $$ No es solo $x$."
+  }
+]

@@ -1,0 +1,194 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "arte-dinamicas-musica",
+  "preguntas": [
+    {
+      "id": "arte-dinamicas-musica-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Timbre",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué cualidad del sonido nos permite distinguir la voz de nuestra mamá de la de una extraña, o un piano de una trompeta, aunque emitan la misma nota?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Intensidad",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Altura",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Timbre",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Duración",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "🆔 Pista: Huella digital\nEl **Timbre** es el \"color\" del sonido. Depende de la forma del objeto que vibra y del material (madera, metal, cuerdas vocales). Es único en cada fuente sonora."
+      }
+    },
+    {
+      "id": "arte-dinamicas-musica-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Elementos: Melodía",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "De los tres elementos de la música, ¿cuál se define como la sucesión lineal de notas que tiene sentido y es lo que generalmente 'cantamos' o silbamos de una canción?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Ritmo",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Armonía",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Melodía",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Compás",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "🗣️ Pista: El protagonista\nLa **Melodía** es la línea principal. Imagina una fila de personas (notas) una detrás de otra. El Ritmo es cómo caminan y la Armonía es el paisaje de fondo."
+      }
+    },
+    {
+      "id": "arte-dinamicas-musica-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Familias de Instrumentos",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿A qué familia de instrumentos pertenece el **Saxofón**, considerando que el sonido se produce por la vibración de una caña (lengüeta) impulsada por aire?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Viento-Metal",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Viento-Madera",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Percusión",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Cuerda frotada",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "🎷 Pista: Engañoso\nAunque está hecho de metal (latón), el saxofón usa una caña de madera en la boquilla para sonar, igual que el clarinete. Por eso, acústicamente es familia de las **Maderas**."
+      }
+    },
+    {
+      "id": "arte-dinamicas-musica-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Armonía",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué función cumple la **Armonía** en una pieza musical?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Marcar la velocidad de la canción.",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Ser la parte que canta el vocalista.",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Acompañar a la melodía con acordes simultáneos para darle profundidad y contexto emocional.",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Hacer ruido aleatorio.",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "🎹 Pista: Vertical\nLa Armonía son las notas sonando **al mismo tiempo** (acordes). Un acorde mayor suena feliz, uno menor suena triste. Sin armonía, la melodía se sentiría \"desnuda\"."
+      }
+    }
+  ]
+}

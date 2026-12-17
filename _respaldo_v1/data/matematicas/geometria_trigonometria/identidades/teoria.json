@@ -1,0 +1,78 @@
+{
+  "meta": {
+    "uuid": "trig-identidades-002",
+    "bloque": "Trigonometría",
+    "tema": "Identidades Trigonométricas (Visual)",
+    "video_info": {
+      "url": "https://youtu.be/dummy",
+      "id_youtube": "dummy",
+      "duracion": "12 min"
+    },
+    "tags": ["identidades", "pitagoricas", "reciprocas", "angulo-doble", "paridad"]
+  },
+  "contenido": [
+    {
+      "id": "trig-id-01",
+      "orden": 1,
+      "tipo_visual": "html_custom",
+      "titulo": "1. Identidades de Cociente",
+      "texto": "La tangente y la cotangente son en realidad disfraces de seno y coseno. Memoriza quién va arriba mirando los colores:",
+      "niveles": ["prepa", "uni"],
+      "contenido_html": "<div class='example-card is-theory' style='padding:20px;'><div class='custom-grid-row'><div class='box-result' style='border-color:var(--wrong); background:rgba(231, 76, 60, 0.05);'><div style='font-weight:900; color:var(--wrong); margin-bottom:5px;'>Tangente</div><div style='font-size:0.8rem; margin-bottom:10px;'>Seno arriba</div><div class='hero-formula' style='font-size:1.2rem; border:none; padding:0; background:transparent;'>$$ \\tan \\theta = \\frac{\\mathbf{\\textcolor{#E74C3C}{\\sin \\theta}}}{\\mathbf{\\textcolor{#4A90E2}{\\cos \\theta}}} $$</div></div><div class='box-result' style='border-color:var(--primary); background:rgba(74, 144, 226, 0.05);'><div style='font-weight:900; color:var(--primary); margin-bottom:5px;'>Cotangente</div><div style='font-size:0.8rem; margin-bottom:10px;'>Coseno arriba</div><div class='hero-formula' style='font-size:1.2rem; border:none; padding:0; background:transparent;'>$$ \\cot \\theta = \\frac{\\mathbf{\\textcolor{#4A90E2}{\\cos \\theta}}}{\\mathbf{\\textcolor{#E74C3C}{\\sin \\theta}}} $$</div></div></div></div>",
+      "puntos_clave": [
+        "Tangente tiene al Seno (Rojo) arriba.",
+        "Cotangente es la inversa exacta: Coseno (Azul) arriba."
+      ]
+    },
+    {
+      "id": "trig-id-02",
+      "orden": 2,
+      "tipo_visual": "html_custom",
+      "titulo": "2. La Identidad Pitagórica",
+      "texto": "Es la ley suprema de la trigonometría. Nace de aplicar el Teorema de Pitágoras (\\( a^2 + b^2 = c^2 \\)) en un círculo unitario (radio 1):",
+      "niveles": ["prepa", "uni"],
+      "contenido_html": "<div class='example-card is-definition' style='padding:0;'><div class='hero-math-box' style='margin:0; border:none; border-bottom:1px solid var(--border-color); border-radius:16px 16px 0 0;'><div class='hero-formula'>$$ \\mathbf{\\textcolor{#E74C3C}{\\sin}}^2 \\theta + \\mathbf{\\textcolor{#4A90E2}{\\cos}}^2 \\theta = \\mathbf{\\textcolor{#2ECC71}{1}} $$</div><div style='font-size:0.9rem; opacity:0.7;'>La Identidad Maestra</div></div><div style='padding:15px; text-align:center;'><div style='font-size:0.9rem;'>Si en un ejercicio ves senos y cosenos al cuadrado sumándose, cámbialos inmediatamente por un <strong style='color:var(--success); font-size:1.2rem;'>1</strong>.</div></div></div>",
+      "puntos_clave": [
+        "No importa de qué tamaño sea el ángulo: si elevas su seno y coseno al cuadrado y los sumas, <b>SIEMPRE</b> dará 1."
+      ]
+    },
+    {
+      "id": "trig-id-03",
+      "orden": 3,
+      "tipo_visual": "html_custom",
+      "titulo": "3. Identidades Recíprocas",
+      "texto": "Multiplicar una función por su 'pareja inversa' cancela todo y deja la unidad. Es como multiplicar \\( 2 \\times (1/2) = 1 \\).",
+      "niveles": ["prepa", "uni"],
+      "contenido_html": "<div class='example-card is-engineering' style='padding:15px;'><div class='modern-table-wrapper'><table class='modern-table'><thead><tr><th>Multiplicación</th><th>Resultado</th><th>Despeje Útil</th></tr></thead><tbody><tr><td>\\( \\sin \\theta \\cdot \\csc \\theta \\)</td><td><strong style='color:var(--success); font-size:1.2rem;'>= 1</strong></td><td>\\( \\csc \\theta = \\frac{1}{\\sin \\theta} \\)</td></tr><tr><td>\\( \\cos \\theta \\cdot \\sec \\theta \\)</td><td><strong style='color:var(--success); font-size:1.2rem;'>= 1</strong></td><td>\\( \\sec \\theta = \\frac{1}{\\cos \\theta} \\)</td></tr><tr><td>\\( \\tan \\theta \\cdot \\cot \\theta \\)</td><td><strong style='color:var(--success); font-size:1.2rem;'>= 1</strong></td><td>\\( \\cot \\theta = \\frac{1}{\\tan \\theta} \\)</td></tr></tbody></table></div></div>",
+      "puntos_clave": [
+        "En los ejercicios de demostración, el truco #1 es convertir las Secantes y Cosecantes a su versión de fracción (despeje útil) para poder simplificar."
+      ]
+    },
+    {
+      "id": "trig-id-04",
+      "orden": 4,
+      "tipo_visual": "html_custom",
+      "titulo": "4. Ángulo Doble (El Clon)",
+      "texto": "Cuando tienes un ángulo multiplicado por dos (ej. \\( 2\\theta \\)), estas fórmulas te permiten 'partirlo' a la mitad para trabajar con ángulos simples.",
+      "niveles": ["prepa", "uni"],
+      "contenido_html": "<div class='example-card is-theory' style='padding:20px;'><div style='display:flex; flex-direction:column; gap:15px;'><div style='background:var(--surface); border:1px dashed var(--wrong); padding:15px; border-radius:10px; text-align:center;'><div style='font-size:0.85rem; color:var(--wrong); font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Seno Doble</div><div class='hero-formula' style='font-size:1.2rem; border:none; padding:0; background:transparent;'>$$ \\sin(2\\theta) = 2 \\sin(\\theta) \\cos(\\theta) $$</div></div><div style='background:var(--surface); border:1px dashed var(--primary); padding:15px; border-radius:10px; text-align:center;'><div style='font-size:0.85rem; color:var(--primary); font-weight:bold; margin-bottom:5px; text-transform:uppercase;'>Coseno Doble</div><div class='hero-formula' style='font-size:1.2rem; border:none; padding:0; background:transparent;'>$$ \\cos(2\\theta) = \\cos^2(\\theta) - \\sin^2(\\theta) $$</div></div></div></div>",
+      "puntos_clave": [
+        "Cuidado: \\( \\sin(2\\theta) \\) <b>NO</b> es lo mismo que \\( 2\\sin(\\theta) \\). Tienes que usar la fórmula.",
+        "El Coseno Doble se parece mucho a la identidad Pitagórica, ¡pero con un signo de <b>resta</b>!"
+      ]
+    },
+    {
+      "id": "trig-id-05",
+      "orden": 5,
+      "tipo_visual": "html_custom",
+      "titulo": "5. Ángulos Negativos (Paridad)",
+      "texto": "¿Qué pasa si el ángulo tiene un signo menos adentro? El Coseno se lo 'come', pero el Seno y la Tangente lo 'escupen' hacia afuera.",
+      "niveles": ["prepa", "uni"],
+      "contenido_html": "<div class='example-card is-definition' style='padding:15px;'><div class='modern-table-wrapper'><table class='modern-table'><thead><tr><th>Función</th><th>Comportamiento</th><th>Fórmula</th></tr></thead><tbody><tr><td><strong style='color:var(--primary);'>Coseno</strong></td><td><span class='pill-tag pill-blue'>Par (Se lo come)</span></td><td>\\( \\cos(-\\theta) = \\mathbf{\\cos(\\theta)} \\)</td></tr><tr><td><strong style='color:var(--wrong);'>Seno</strong></td><td><span class='pill-tag pill-red'>Impar (Lo escupe)</span></td><td>\\( \\sin(-\\theta) = \\mathbf{-\\sin(\\theta)} \\)</td></tr><tr><td><strong style='color:var(--accent);'>Tangente</strong></td><td><span class='pill-tag pill-yellow'>Impar (Lo escupe)</span></td><td>\\( \\tan(-\\theta) = \\mathbf{-\\tan(\\theta)} \\)</td></tr></tbody></table></div></div>",
+      "puntos_clave": [
+        "El Coseno es una función <b>PAR</b> (como \\( x^2 \\)), los signos negativos desaparecen.",
+        "El Seno y la Tangente son <b>IMPARES</b>, el signo negativo sale volando al frente de la función."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+[
+  {
+    "id": "calc-171-01",
+    "nivel": "básico",
+    "tema": "Concepto de Antiderivada",
+    "pregunta": "¿Qué es la antiderivada de una función $f(x)$?",
+    "opciones": [
+      "Una función $F(x)$ tal que $F'(x) = f(x)$",
+      "La derivada inversa",
+      "El área exacta bajo la curva",
+      "Una ecuación diferencial"
+    ],
+    "correcta": 0,
+    "explicacion": "Es la operación inversa a derivar (la 'madre' de la función).<br>Buscamos una función $\\mathbf{\\textcolor{#2ECC71}{F(x)}}$ tal que, si la derivas, recuperas la original $\\mathbf{\\textcolor{#4A90E2}{f(x)}}.$"
+  },
+  {
+    "id": "calc-171-02",
+    "nivel": "básico",
+    "tema": "Constante de Integración",
+    "pregunta": "¿Por qué es OBLIGATORIO añadir '$+ C$' al final de una integral indefinida?",
+    "opciones": [
+      "Porque la derivada de una constante es cero, y recuperarla es imposible sin más datos",
+      "Por convención estética",
+      "Para que la integral no sea cero",
+      "Para definir el área"
+    ],
+    "correcta": 0,
+    "explicacion": "El problema de la pérdida de datos:<br>Derivar $x^2 + 5$ da $2x$. Derivar $x^2 + 100$ da $2x$.<br>Al integrar $2x$, ponemos $\\mathbf{\\textcolor{#E67E22}{+C}}$ para representar ese número desconocido (5, 100, etc.) que se perdió."
+  },
+  {
+    "id": "calc-171-03",
+    "nivel": "básico",
+    "tema": "Regla de la Potencia",
+    "pregunta": "Resuelve la integral: $$ \\int x^4 \\, dx $$",
+    "opciones": [
+      "$\\frac{x^5}{5} + C$",
+      "$4x^3 + C$",
+      "$x^5 + C$",
+      "$5x^5 + C$"
+    ],
+    "correcta": 0,
+    "explicacion": "Regla inversa (Sumar y Dividir):<br>Al exponente $\\mathbf{\\textcolor{#4A90E2}{4}}$ le sumamos 1:<br>$$ \\frac{x^{\\mathbf{\\textcolor{#E74C3C}{4+1}}}}{\\mathbf{\\textcolor{#E74C3C}{5}}} = \\mathbf{\\textcolor{#2ECC71}{\\frac{x^5}{5}}} + \\mathbf{\\textcolor{#E67E22}{C}} $$"
+  },
+  {
+    "id": "calc-171-04",
+    "nivel": "básico",
+    "tema": "Integral de Constante",
+    "pregunta": "Resuelve: $$ \\int 7 \\, dx $$",
+    "opciones": [
+      "$7x + C$",
+      "$0$",
+      "$7 + C$",
+      "$x^7 + C$"
+    ],
+    "correcta": 0,
+    "explicacion": "¿Qué función al derivarla da 7?<br>La respuesta es $\\mathbf{\\textcolor{#2ECC71}{7x}}$, porque $(7x)' = 7$.<br>Resultado: $7x + \\mathbf{\\textcolor{#E67E22}{C}}$."
+  },
+  {
+    "id": "calc-171-05",
+    "nivel": "intermedio",
+    "tema": "Propiedades de Linealidad",
+    "pregunta": "Resuelve: $$ \\int (3x^2 + 2x) \\, dx $$",
+    "opciones": [
+      "$x^3 + x^2 + C$",
+      "$3x^3 + 2x^2 + C$",
+      "$x^3 + x + C$",
+      "$6x + 2 + C$"
+    ],
+    "correcta": 0,
+    "explicacion": "Integra término a término:<br>$\\bullet \\ \\int 3x^2 \\to 3(\\frac{x^3}{3}) = \\mathbf{\\textcolor{#2ECC71}{x^3}}$<br>$\\bullet \\ \\int 2x \\to 2(\\frac{x^2}{2}) = \\mathbf{\\textcolor{#2ECC71}{x^2}}$<br>Resultado: $x^3 + x^2 + \\mathbf{\\textcolor{#E67E22}{C}}$"
+  },
+  {
+    "id": "calc-171-06",
+    "nivel": "intermedio",
+    "tema": "Exponentes Negativos",
+    "pregunta": "Resuelve: $$ \\int \\frac{1}{x^3} \\, dx $$",
+    "opciones": [
+      "$\\frac{-1}{2x^2} + C$",
+      "$\\ln(x^3) + C$",
+      "$\\frac{-3}{x^4} + C$",
+      "$\\frac{1}{x^2} + C$"
+    ],
+    "correcta": 0,
+    "explicacion": "1. Reescribe como potencia negativa: $x^{-3}$<br>2. Suma 1: $-3 + 1 = \\mathbf{\\textcolor{#E74C3C}{-2}}$<br>3. Divide: $\\frac{x^{-2}}{-2} = \\mathbf{\\textcolor{#2ECC71}{-\\frac{1}{2x^2}}} + \\mathbf{\\textcolor{#E67E22}{C}}$"
+  },
+  {
+    "id": "calc-171-07",
+    "nivel": "intermedio",
+    "tema": "Integral Logarítmica",
+    "pregunta": "Resuelve el caso especial: $$ \\int \\frac{1}{x} \\, dx $$",
+    "opciones": [
+      "$\\ln|x| + C$",
+      "$\\frac{-1}{x^2} + C$",
+      "$x^0 + C$",
+      "$e^x + C$"
+    ],
+    "correcta": 0,
+    "explicacion": "Es la excepción. Si intentas la regla de potencia, daría división por cero.<br>La única función cuya derivada es $1/x$ es el <b>Logaritmo Natural</b>:<br>$$ \\mathbf{\\textcolor{#2ECC71}{\\ln|x|}} + \\mathbf{\\textcolor{#E67E22}{C}} $$"
+  },
+  {
+    "id": "calc-171-08",
+    "nivel": "intermedio",
+    "tema": "Integral Exponencial",
+    "pregunta": "Resuelve: $$ \\int e^x \\, dx $$",
+    "opciones": [
+      "$e^x + C$",
+      "$xe^{x-1} + C$",
+      "$\\ln(x) + C$",
+      "$\\frac{e^x}{x} + C$"
+    ],
+    "correcta": 0,
+    "explicacion": "La función inmortal. No cambia al derivarla, tampoco al integrarla.<br>Resultado: $\\mathbf{\\textcolor{#2ECC71}{e^x}} + \\mathbf{\\textcolor{#E67E22}{C}}$"
+  },
+  {
+    "id": "calc-171-09",
+    "nivel": "avanzado",
+    "tema": "Problema de Valor Inicial",
+    "pregunta": "Encuentra la función específica $f(x)$ si $f'(x) = 2x$ y sabemos que $f(0) = 5$.",
+    "opciones": [
+      "$x^2 + 5$",
+      "$x^2$",
+      "$x^2 - 5$",
+      "$2x + 5$"
+    ],
+    "correcta": 0,
+    "explicacion": "1. Integra: $\\int 2x dx = x^2 + \\mathbf{\\textcolor{#E67E22}{C}}$<br>2. Evalúa para hallar C: $0^2 + C = 5 \\to \\mathbf{\\textcolor{#E67E22}{C=5}}$<br>3. Solución Particular: $\\mathbf{\\textcolor{#2ECC71}{x^2 + 5}}$"
+  },
+  {
+    "id": "calc-171-10",
+    "nivel": "avanzado",
+    "tema": "Integral Trigonométrica Básica",
+    "pregunta": "Resuelve: $$ \\int \\cos(x) \\, dx $$",
+    "opciones": [
+      "$\\sin(x) + C$",
+      "$-\\sin(x) + C$",
+      "$-\\cos(x) + C$",
+      "$\\tan(x) + C$"
+    ],
+    "correcta": 0,
+    "explicacion": "Piensa en reversa: ¿Qué función al derivarla da Coseno positivo?<br>La respuesta es $\\mathbf{\\textcolor{#2ECC71}{\\sin(x)}}$ (El Seno mantiene el signo al derivarse)."
+  }
+]

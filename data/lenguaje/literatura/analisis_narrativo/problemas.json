@@ -1,0 +1,245 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "leng-literatura-analisis-narrativo",
+  "preguntas": [
+    {
+      "id": "leng-literatura-analisis-narrativo-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Narrador Omnisciente",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Identifica el tipo de narrador en el siguiente fragmento:\n\n\"Ana caminaba bajo la lluvia sintiéndose miserable. Pensaba que nadie la entendía y que su dolor duraría para siempre. Mientras tanto, a lo lejos, Luis la observaba sin saber qué hacer.\"",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Narrador Protagonista (1ª persona)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Narrador Testigo (Observador)",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Narrador Omnisciente (Dios)",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Narrador Objetivo (Cámara)",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "☁️ Pista: Acceso a la Mente\nEl narrador sabe lo que Ana **siente** (\"miserable\") y lo que **piensa**. También sabe lo que Luis hace a lo lejos simultáneamente.\nSolo un \"Dios\" (Omnisciente) puede estar en todas partes y dentro de las cabezas de los personajes."
+      }
+    },
+    {
+      "id": "leng-literatura-analisis-narrativo-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Narrador Protagonista",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué tipo de narrador predomina aquí?\n\n\"Me desperté temprano y sentí un frío extraño. Me levanté de la cama y busqué mis zapatos, pero no los encontré.\"",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Omnisciente",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Testigo",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Protagonista",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "En segunda persona",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "👁️ Pista: El \"Yo\"\nEl texto está escrito en **primera persona** (\"Me desperté\", \"sentí\").\nEl narrador es el personaje principal de la acción. Cuenta **su** propia historia."
+      }
+    },
+    {
+      "id": "leng-literatura-analisis-narrativo-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Personajes Incidentales",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "En una novela, un personaje aparece solo en el capítulo 3 para venderle un boleto de tren al protagonista y nunca más vuelve a ser mencionado. ¿Cómo se clasifica?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Personaje Secundario",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Personaje Antagonista",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Personaje Incidental (Ambiental)",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Personaje Principal",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "👻 Pista: Fugacidad",
+        "pasos": [
+          "**Secundario:** Acompaña al héroe varios tramos.",
+          "**Incidental:** Su función es momentánea (dar un boleto, abrir una puerta) y desaparece. Es como un extra en una película."
+        ]
+      }
+    },
+    {
+      "id": "leng-literatura-analisis-narrativo-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "El Tiempo: Analepsis",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Identifica el recurso temporal:\n\n\"El anciano se sentó en la banca. De repente, recordó aquel día de 1945 cuando conoció a su esposa en el baile del pueblo...\"",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Prolepsis (Salto al futuro)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Narración lineal",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Analepsis (Flashback)",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Elipsis",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "⏪ Pista: Retroceso\nLa narración se detiene en el presente para relatar un hecho del **pasado** (1945).\nEste salto hacia atrás se llama técnicamente **Analepsis** (conocido en cine como Flashback)."
+      }
+    },
+    {
+      "id": "leng-literatura-analisis-narrativo-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Narrador Testigo vs. Omnisciente",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Distingue al narrador:\n\n\"Vi cómo Holmes examinaba la lupa con atención. Frunció el ceño, lo que me hizo suponer que había encontrado algo importante, aunque no dijo nada.\"",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Omnisciente (Sabe lo que piensa Holmes)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Protagonista (Es Holmes)",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Testigo (Observa desde fuera)",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Objetivo (Cámara imparcial)",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "🕵️ Pista: La limitación del saber\nEl narrador usa \"Vi\" (1ª persona), pero NO es el protagonista (Holmes).\nLo clave: Dice \"me hizo suponer\". **No sabe** lo que Holmes piensa, solo lo observa. Si fuera Omnisciente, diría: \"Holmes pensó que era importante\". Por tanto, es **Testigo**."
+      }
+    }
+  ]
+}

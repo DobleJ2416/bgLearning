@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "materia": "Química",
+    "bloque": "Estequiometría",
+    "tema": "Cálculos Químicos y El Mol"
+  },
+  "contenido": [
+    {
+      "titulo": "1.1.1 ¿Qué es un Mol?",
+      "texto": "Es la unidad de cantidad en química. 1 Mol siempre son $6.022 \\times 10^{23}$ partículas (Número de Avogadro).",
+      "formula": "<div class='example-card is-theory'><b style='color:#3498DB;'>Comparación Visual:</b><br>Imagina que tienes 1 Mol de pelotas de tenis y 1 Mol de canicas.<br>$\\bullet$ <b>Cantidad:</b> Tienes el MISMO número de objetos ($6.022 \\times 10^{23}$).<br>$\\bullet$ <b>Masa:</b> El Mol de pelotas pesa muchísimo más.<br><i>En química es igual: 1 Mol de Oro (pesado) vs 1 Mol de Helio (ligero).</i></div>"
+    },
+    {
+      "titulo": "1.2.1 Masa Molar (MM)",
+      "texto": "Es lo que pesa 1 Mol de cualquier sustancia en gramos. Se calcula sumando la Tabla Periódica.",
+      "formula": "<div class='example-card is-theory'><b style='color:#E74C3C;'>Ejemplo: Ácido Sulfúrico ($H_2SO_4$)</b><br>$\\bullet$ H: $1 \\text{ g} \\times 2 = 2$.<br>$\\bullet$ S: $32 \\text{ g} \\times 1 = 32$.<br>$\\bullet$ O: $16 \\text{ g} \\times 4 = 64$.<br>$$ \\text{Total} = 2 + 32 + 64 = 98 \\text{ g/mol} $$<br>Si pesas 98g de ácido, tienes exactamente 1 Mol.</div>"
+    },
+    {
+      "titulo": "2.1.1 La Ecuación Química (Coeficientes)",
+      "texto": "Los números grandes a la izquierda (Coeficientes) nos dicen la proporción de MOLES.",
+      "formula": "<div class='example-card is-theory'><div style='text-align:center;'>$$ 1N_2 + 3H_2 \\to 2NH_3 $$</div><b style='color:#3498DB;'>Lectura correcta:</b><br>\"<b>1 Mol</b> de Nitrógeno reacciona con <b>3 Moles</b> de Hidrógeno para producir <b>2 Moles</b> de Amoniaco\".<br><small>No se lee en gramos, se lee en moles.</small></div>"
+    },
+    {
+      "titulo": "2.1.2 Ley de Lavoisier (Balanceo)",
+      "texto": "Lo que entra debe salir. Debemos ajustar los coeficientes para tener los mismos átomos a ambos lados.",
+      "formula": "<div class='example-card is-theory'><b>Reacción:</b> $H_2 + O_2 \\to H_2O$ (Mal)<br>Entran 2 'O' pero sale 1 'O'. ¡Imposible!<br><br><b style='color:#2ECC71;'>Balanceada:</b> $2H_2 + O_2 \\to 2H_2O$<br>$\\bullet$ Izq: 4H, 2O.<br>$\\bullet$ Der: 4H, 2O.<br>¡Ahora sí cumple la ley!</div>"
+    },
+    {
+      "titulo": "3.1.1 Reactivo Limitante",
+      "texto": "El ingrediente que se acaba primero y detiene la reacción.",
+      "formula": "<div class='example-card is-theory'><b style='color:#F5A623;'>Ejemplo Químico:</b><br>Receta: $2H_2 + 1O_2 \\to 2H_2O$.<br>Tienes: <b>10 moles de $H_2$</b> y <b>1 mol de $O_2$</b>.<br><br>Aunque tengas muchísimo Hidrógeno, solo tienes Oxígeno para 1 reacción.<br>$\\bullet$ <b>Limitante:</b> $O_2$ (Se acaba).<br>$\\bullet$ <b>Exceso:</b> $H_2$ (Sobran 8 moles).</div>"
+    }
+  ]
+}

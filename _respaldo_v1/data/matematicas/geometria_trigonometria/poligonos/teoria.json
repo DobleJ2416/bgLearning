@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "uuid": "geo-poligonos-001",
+    "bloque": "Geometría",
+    "tema": "Polígonos y Cuadriláteros",
+    "video_info": {
+      "url": "https://youtu.be/M_q6X9eB6eU",
+      "id_youtube": "M_q6X9eB6eU",
+      "duracion": "9 min"
+    },
+    "tags": ["pentagono", "angulos-internos", "diagonales"]
+  },
+  "contenido": [
+    {
+      "id": "pol-01",
+      "orden": 1,
+      "tipo_visual": "html_custom",
+      "titulo": "1. Clasificación por Lados",
+      "texto": "El nombre del polígono depende de su número de lados (\\( n \\)). Memoriza los prefijos clave:",
+      "niveles": ["secundaria", "prepa"],
+      "contenido_html": "<div class='example-card is-theory' style='padding:15px;'><div class='modern-table-wrapper'><table class='modern-table'><thead><tr><th>Lados (\\( n \\))</th><th>Nombre</th></tr></thead><tbody><tr><td><strong style='color:var(--primary); font-size:1.2rem;'>5</strong></td><td><span class='pill-tag pill-blue'>Pentágono</span></td></tr><tr><td><strong style='color:var(--success); font-size:1.2rem;'>6</strong></td><td><span class='pill-tag pill-green'>Hexágono</span></td></tr><tr><td><strong style='color:var(--accent); font-size:1.2rem;'>8</strong></td><td><span class='pill-tag pill-yellow'>Octágono</span></td></tr><tr><td><strong style='color:var(--wrong); font-size:1.2rem;'>10</strong></td><td><span class='pill-tag pill-red'>Decágono</span></td></tr><tr><td><strong style='color:var(--text); font-size:1.2rem;'>12</strong></td><td><span style='font-weight:bold;'>Dodecágono</span></td></tr></tbody></table></div></div>",
+      "puntos_clave": [
+        "Un polígono es **Regular** si absolutamente todos sus lados miden lo mismo y sus ángulos internos son iguales.",
+        "Si sus lados miden distinto, se le llama Irregular."
+      ]
+    },
+    {
+      "id": "pol-02",
+      "orden": 2,
+      "tipo_visual": "html_custom",
+      "titulo": "2. Suma de Ángulos Internos",
+      "texto": "Para saber cuánto suman los ángulos de adentro de <b>CUALQUIER</b> polígono, usa esta fórmula. La lógica es simple: calcular cuántos triángulos caben adentro.",
+      "niveles": ["secundaria", "prepa"],
+      "contenido_html": "<div class='example-card is-definition' style='padding:0;'><div class='hero-math-box' style='margin:0; border:none; border-bottom:1px solid var(--border-color); border-radius:16px 16px 0 0;'><div class='hero-formula'>$$ \\text{Suma} = \\textcolor{#E74C3C}{180^\\circ}(\\textcolor{#4A90E2}{n} - 2) $$</div><div style='font-size:0.9rem; opacity:0.7;'>Fórmula Maestra (donde \\( n \\) = Lados)</div></div><div style='padding:20px;'><div style='text-align:center; font-size:0.9rem; margin-bottom:10px; font-weight:bold;'>Ejemplo: Un Cuadrado (\\( n=4 \\))</div><div style='background:var(--surface); padding:10px; border-radius:8px; text-align:center; font-family:monospace; font-size:1.1rem;'>$$ 180^\\circ(4 - 2) = 180^\\circ(2) = \\mathbf{360^\\circ} $$</div></div></div>",
+      "puntos_clave": [
+        "El \\( -2 \\) en la fórmula representa que siempre caben 'dos triángulos menos' que el número de lados.",
+        "Si el polígono es Regular, puedes dividir esa suma total entre \\( n \\) para saber cuánto mide cada esquina individual."
+      ]
+    },
+    {
+      "id": "pol-03",
+      "orden": 3,
+      "tipo_visual": "html_custom",
+      "titulo": "3. Diagonales y Ángulos Exteriores",
+      "texto": "Dos reglas de oro y fórmulas que salvan vidas en los exámenes de admisión:",
+      "niveles": ["secundaria", "prepa"],
+      "contenido_html": "<div class='example-card is-engineering' style='padding:20px;'><div class='custom-grid-row'><div class='box-result' style='border-color:var(--accent); background:rgba(241, 196, 15, 0.05);'><div style='font-weight:900; color:var(--accent); margin-bottom:5px;'>Ángulos Exteriores</div><div style='font-size:0.8rem; margin-bottom:10px;'>Giro completo</div><div style='font-family:monospace; font-size:1.2rem; color:var(--accent); font-weight:bold;'>$$ \\text{Suman } 360^\\circ $$</div></div><div class='box-result' style='border-color:var(--primary); background:rgba(74, 144, 226, 0.05);'><div style='font-weight:900; color:var(--primary); margin-bottom:5px;'>Diagonales Totales</div><div style='font-size:0.8rem; margin-bottom:10px;'>Desde todos los vértices</div><div style='font-family:monospace; font-size:1.2rem;'>$$ D = \\frac{n(n-3)}{2} $$</div></div></div></div>",
+      "puntos_clave": [
+        "¡Magia! No importa si es un triángulo o un decágono de 100 lados, la suma de todos sus ángulos exteriores <b>SIEMPRE</b> es \\( 360^\\circ \\).",
+        "Una diagonal es una línea recta que une dos esquinas que no están juntas."
+      ]
+    }
+  ]
+}

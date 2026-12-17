@@ -1,0 +1,346 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "mate-geometria-tr-semejanza",
+  "preguntas": [
+    {
+      "id": "mate-geometria-tr-semejanza-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Semejanza vs Congruencia",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Dos triángulos tienen exactamente la misma forma y los mismos ángulos, pero diferente tamaño. Son:",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Semejantes",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Congruentes",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Iguales",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Equivalentes",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Diferencia clave:\n1. **Congruentes:** Copia exacta (mismo tamaño).\n2. **Semejantes:** Misma forma, diferente escala (como hacer zoom)."
+      }
+    },
+    {
+      "id": "mate-geometria-tr-semejanza-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Criterios de Congruencia",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Cuál de las siguientes siglas **NO** es un criterio de congruencia de triángulos?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "AAA (Ángulo-Ángulo-Ángulo)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "LLL (Lado-Lado-Lado)",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "LAL (Lado-Ángulo-Lado)",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "ALA (Ángulo-Lado-Ángulo)",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "**AAA** asegura que sean **Semejantes** (misma forma), pero NO Congruentes, porque uno puede ser gigante y el otro diminuto teniendo los mismos ángulos."
+      }
+    },
+    {
+      "id": "mate-geometria-tr-semejanza-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Teorema de Tales (Concepto)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si un triángulo se corta con una línea paralela a su base, se forma un triángulo pequeño que es ________ al original.",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Semejante",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Congruente",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Igual",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Opuesto",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Es el principio fundamental de Tales: los triángulos encajados con bases paralelas siempre son proporcionales, es decir, **Semejantes**."
+      }
+    },
+    {
+      "id": "mate-geometria-tr-semejanza-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Aplicación Tales (Sombras)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Un poste de 2 m proyecta una sombra de 3 m. A la misma hora, un edificio proyecta una sombra de 30 m. ¿Cuál es la altura del edificio?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "20 m",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "45 m",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "15 m",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "60 m",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Usamos proporción (Altura en **Azul** / Sombra en **Gris**): $\\frac{\\mathbf{h}}{30} = \\frac{\\mathbf{2}}{3}$ Despejamos la altura:",
+        "formula": "h = \\frac{2 \\cdot 30}{3} = \\frac{60}{3} = \\mathbf{20 \\text{ m}}"
+      }
+    },
+    {
+      "id": "mate-geometria-tr-semejanza-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Ternas Escaladas (Múltiplos)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si (3, 4, 5) es una terna pitagórica, ¿cuál de las siguientes opciones TAMBIÉN es válida (por semejanza)?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "30, 40, 50",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "30, 40, 60",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "6, 8, 12",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "9, 12, 20",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Si multiplicas una terna por cualquier número (escala), sigue cumpliendo Pitágoras. Aquí se multiplicó todo por **10**:",
+        "formula": "(3\\cdot\\mathbf{10}, \\; 4\\cdot\\mathbf{10}, \\; 5\\cdot\\mathbf{10}) \\to \\mathbf{30, 40, 50}"
+      }
+    },
+    {
+      "id": "mate-geometria-tr-semejanza-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Semejanza y Áreas (Trampa)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Dos triángulos son semejantes. Los lados del triángulo 'B' son el triple (3x) que los del triángulo 'A'. ¿Cuántas veces es mayor el área de 'B'?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "9 veces",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "3 veces",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "6 veces",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "27 veces",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Regla de oro: Si la razón de lados es $k$, la razón de ÁREAS es $\\mathbf{k^2}$.",
+        "formula": "k=3 \\to \\text{Área} = 3^{\\mathbf{2}} = \\mathbf{9 \\text{ veces mayor}}"
+      }
+    },
+    {
+      "id": "mate-geometria-tr-semejanza-007",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Tales Cruzado (Reloj de Arena)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Dos paralelas son cortadas por dos transversales que se cruzan en un punto O (forma de X). Si las bases paralelas miden 4 y 8, ¿cuál es la razón de semejanza?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "1:2",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "1:4",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "1:1",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "No son semejantes",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "Comparamos la base menor (**Roja**) entre la mayor (**Azul**):",
+        "formula": "\\text{Razón} = \\frac{\\text{Base Menor}}{\\text{Base Mayor}} = \\frac{\\mathbf{4}}{\\mathbf{8}} = \\mathbf{\\frac{1}{2}}"
+      }
+    }
+  ]
+}

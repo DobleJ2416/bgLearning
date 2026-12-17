@@ -1,0 +1,44 @@
+[
+  {
+    "id": "ing-pres-01",
+    "nivel": "básico",
+    "tema": "Simple Present (3rd Person)",
+    "pregunta": "Complete the sentence: 'She usually ______ pizza on Fridays.'",
+    "opciones": [
+      "eat",
+      "eats",
+      "eating",
+      "is eating"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #3498DB; padding-left:10px; background:rgba(52, 152, 219, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#2980B9; font-weight:bold; margin-bottom:5px;'>🍔 Pista: Tercera Persona</div><div style='font-size:0.9em;'>Como el sujeto es 'She' y hablamos de una rutina ('usually'), debemos aplicar la regla de la 'S' al verbo en presente simple: <b>eats</b>.</div></div></div>"
+  },
+  {
+    "id": "ing-pres-02",
+    "nivel": "intermedio",
+    "tema": "Present Continuous",
+    "pregunta": "Look! It ______ outside.",
+    "opciones": [
+      "rains",
+      "is raining",
+      "rain",
+      "raining"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #E67E22; padding-left:10px; background:rgba(230, 126, 34, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#D35400; font-weight:bold; margin-bottom:5px;'>🌧️ Pista: ¡Mira!</div><div style='font-size:0.9em;'>La palabra 'Look!' indica que la acción está pasando <b>ahora mismo</b>. Por lo tanto, usamos el Presente Continuo: To be (is) + Verbo-ing (raining).</div></div></div>"
+  },
+  {
+    "id": "ing-pres-03",
+    "nivel": "intermedio",
+    "tema": "Auxiliary Do/Does",
+    "pregunta": "______ your brother live in Mexico?",
+    "opciones": [
+      "Do",
+      "Is",
+      "Does",
+      "Are"
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-theory'><div style='border-left:4px solid #9B59B6; padding-left:10px; background:rgba(155, 89, 182, 0.05); padding:8px; border-radius:0 4px 4px 0;'><div style='color:#8E44AD; font-weight:bold; margin-bottom:5px;'>❓ Pista: Él</div><div style='font-size:0.9em;'>El sujeto es 'Your brother' (He). Para preguntar en presente simple con 'He', el auxiliar correcto es <b>Does</b>. (Usamos 'Is' solo si no hubiera otro verbo, pero aquí tenemos 'live').</div></div></div>"
+  }
+]

@@ -1,0 +1,72 @@
+[
+  {
+    "id": "sem-hom-01",
+    "nivel": "básico",
+    "tema": "Homófonos (B vs V)",
+    "pregunta": "Selecciona la palabra correcta: '¡___ a lavar los platos inmediatamente!'",
+    "opciones": [
+      "Vaya",
+      "Valla",
+      "Baya",
+      "Balla"
+    ],
+    "correcta": 0,
+    "explicacion": "<div class='example-card is-theory'><b>Distinción Clave:</b><br>$\\bullet$ <b>Vaya:</b> Del verbo ir (¡Vaya usted!).<br>$\\bullet$ <b>Valla:</b> Cerca o obstáculo (Saltar la valla).<br>$\\bullet$ <b>Baya:</b> Fruto silvestre.<br>En este caso es una orden de ir $\\to$ <b>Vaya</b>.</div>"
+  },
+  {
+    "id": "sem-hom-02",
+    "nivel": "básico",
+    "tema": "Homógrafos (Polisemia)",
+    "pregunta": "En la frase 'El soldado se sentó en el <b>banco</b> a esperar', la palabra 'banco' se refiere a:",
+    "opciones": [
+      "Una entidad financiera.",
+      "Un conjunto de peces.",
+      "Un asiento o mueble.",
+      "Una mesa de trabajo."
+    ],
+    "correcta": 2,
+    "explicacion": "<div class='example-card is-practice'><b>El contexto decide:</b><br>Aunque 'Banco' se escribe igual para dinero o peces (Homógrafos), el verbo 'sentarse' nos indica que se refiere al <b>asiento</b>.</div>"
+  },
+  {
+    "id": "sem-hom-03",
+    "nivel": "intermedio",
+    "tema": "Parónimos (Los Tramposos)",
+    "pregunta": "¿Qué palabra completa mejor la frase?: 'Su mala decisión le causó un grave ___ económico'.",
+    "opciones": [
+      "Prejuicio",
+      "Perjuicio",
+      "Presagio",
+      "Privilegio"
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><b>Prejuicio vs Perjuicio:</b><br>$\\bullet$ <b>Prejuicio:</b> Juzgar antes de conocer (Tener prejuicios raciales).<br>$\\bullet$ <b>Perjuicio:</b> Daño o pérdida (Causar un perjuicio).<br>Aquí hablamos de un daño económico, así que es <b style='color:#E74C3C;'>Perjuicio</b>.</div>"
+  },
+  {
+    "id": "sem-hom-04",
+    "nivel": "intermedio",
+    "tema": "El Trío Peligroso (Ahí/Hay/Ay)",
+    "pregunta": "Elige la oración correctamente escrita:",
+    "opciones": [
+      "Ay un libro sobre la mesa.",
+      "Hay un libro sobre la mesa.",
+      "Ahí un libro sobre la mesa.",
+      "Ahy un libro sobre la mesa."
+    ],
+    "correcta": 1,
+    "explicacion": "<div class='example-card is-theory'><b>Regla de Oro:</b><br>$\\bullet$ <b>Ahí:</b> Lugar (Está ahí).<br>$\\bullet$ <b>Hay:</b> Haber (Hay comida).<br>$\\bullet$ <b>Ay:</b> Dolor (¡Ay, me duele!).<br>La frase indica existencia $\\to$ <b>Hay</b>.</div>"
+  },
+  {
+    "id": "sem-hom-05",
+    "nivel": "avanzado",
+    "tema": "Parónimos Sutiles",
+    "pregunta": "La herida se infectó porque la zona estaba ___ de bacterias.",
+    "opciones": [
+      "Infestada",
+      "Infectada",
+      "Afectada",
+      "Efectuada"
+    ],
+    "correcta": 0,
+    "explicacion": "<div class='example-card is-theory'><b>Infectar vs Infestar:</b><br>$\\bullet$ <b>Infectar:</b> Invasión de microorganismos en un ser vivo (La herida se infectó).<br>$\\bullet$ <b>Infestar:</b> Invasión masiva en un lugar o espacio (La zona estaba <b>infestada</b> de ratas/bacterias).<br>Al hablar del <i>lugar</i> ('la zona'), lo correcto es 'infestada'.</div>"
+  }
+]

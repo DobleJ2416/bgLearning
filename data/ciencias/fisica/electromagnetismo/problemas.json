@@ -1,0 +1,290 @@
+{
+  "schemaVersion": "2.0",
+  "temaId": "cien-fisica-electromagnetismo",
+  "preguntas": [
+    {
+      "id": "cien-fisica-electromagnetismo-001",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Descubrimiento de Oersted",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "¿Qué demuestra el experimento de Oersted con la brújula y el cable?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Que los cables atraen a las brújulas por gravedad",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Que una corriente eléctrica crea un campo magnético",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Que el magnetismo crea electricidad",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Que las brújulas se descomponen con la electricidad",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Relación Causa-Efecto:**\nAntes de Oersted, se creía que electricidad y magnetismo eran cosas separadas.\nÉl demostró que **Electricidad en Movimiento = Magnetismo**."
+      }
+    },
+    {
+      "id": "cien-fisica-electromagnetismo-002",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Inducción (Faraday)",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Tienes una bobina de alambre y colocas un imán potente justo en el centro, dejándolo totalmente quieto. ¿Cuánto voltaje se genera?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Muchísimo voltaje (porque el imán es potente)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Cero volts",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Depende del número de vueltas",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Voltaje infinito",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Ley de Faraday:¡Trampa!**\nLa fórmula pide CAMBIO ($\\Delta$). Si el imán está **QUIETO**, no hay cambio en el flujo magnético.\nSin movimiento, el voltaje es **CERO**.",
+        "formula": "\\varepsilon = -N \\frac{\\Delta \\Phi}{\\Delta t}"
+      }
+    },
+    {
+      "id": "cien-fisica-electromagnetismo-003",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Cálculo de Transformador",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Un transformador tiene 100 vueltas en la entrada y 500 vueltas en la salida. Si entran 12 Volts, ¿cuántos salen?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "60 Volts",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "2.4 Volts",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "12 Volts",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "1200 Volts",
+          "esFormula": false
+        }
+      ],
+      "correcta": "a",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Regla de Proporción:**\nLas vueltas se multiplicaron por 5 ($100 \\to 500$).\nPor tanto, el voltaje también se multiplica por 5.",
+        "formula": "12 \\text{ V} \\times 5 = \\mathbf{60 \\text{ V}}"
+      }
+    },
+    {
+      "id": "cien-fisica-electromagnetismo-004",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Ley de Lenz",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Si acercas rápidamente el polo Norte de un imán a una bobina, la corriente inducida creará un campo magnético que...",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Atraerá al imán (Polo Sur)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Repelerá al imán (Polo Norte)",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "No hará nada",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Calentará el imán",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Oposición al Cambio:**\nLa naturaleza odia los cambios bruscos. Si intentas meter un Norte a la fuerza, la bobina creará su propio Norte para **empujarte hacia afuera** (Repulsión)."
+      }
+    },
+    {
+      "id": "cien-fisica-electromagnetismo-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Tipos de Transformador",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "El cargador de tu celular se conecta a $120 \\text{ V}$ (pared) y entrega $5 \\text{ V}$ al teléfono. ¿Qué tipo de transformador tiene adentro?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Elevador (Step-up)",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Reductor (Step-down)",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Igualador",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "No tiene transformador",
+          "esFormula": false
+        }
+      ],
+      "correcta": "b",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Análisis:**\nComo el voltaje de salida ($5\\text{V}$) es **MENOR** que la entrada ($120\\text{V}$), es un transformador **Reductor**.\nFísicamente, esto significa que la bobina de salida tiene muchas menos vueltas de alambre."
+      }
+    },
+    {
+      "id": "cien-fisica-electromagnetismo-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Leyes de Maxwell",
+      "seccionTeoriaId": null,
+      "enunciado": {
+        "texto": "Según Maxwell, la luz visible (como la del Sol) es en realidad...",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Un flujo de electrones puros",
+          "esFormula": false
+        },
+        {
+          "id": "b",
+          "texto": "Una onda de sonido",
+          "esFormula": false
+        },
+        {
+          "id": "c",
+          "texto": "Una Onda Electromagnética",
+          "esFormula": false
+        },
+        {
+          "id": "d",
+          "texto": "Calor puro sin forma",
+          "esFormula": false
+        }
+      ],
+      "correcta": "c",
+      "pista": null,
+      "explicacion": {
+        "texto": "**Unificación:**\nMaxwell calculó la velocidad de las ondas electromagnéticas y le dio $300,000 \\text{ km/s}$.\n¡Exactamente la velocidad de la luz! Así descubrió que la luz es electricidad y magnetismo vibrando juntos."
+      }
+    }
+  ]
+}
