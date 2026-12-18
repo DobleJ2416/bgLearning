@@ -14,12 +14,19 @@
       "admision"
     ],
     "video": null,
-    "tags": []
+    "tags": [
+      "periodo-entreguerras",
+      "revolucion-rusa",
+      "urss",
+      "crack-del-29",
+      "new-deal",
+      "totalitarismos"
+    ]
   },
   "secciones": [
     {
       "id": "la-revolucion-rusa-y-la-urss-1917-1922",
-      "titulo": "La Revolución Rusa y la URSS (1917-1922)",
+      "titulo": "La Revolución Rusa, la URSS y el Estalinismo (1917-1939)",
       "niveles": [
         "prepa",
         "uni"
@@ -31,19 +38,45 @@
       "bloques": [
         {
           "tipo": "parrafo",
-          "texto": "Mientras el mundo peleaba la 1ª Guerra Mundial, Rusia se rompió por dentro. Fue la primera revolución socialista de la historia."
+          "texto": "A principios del siglo XX, el Imperio Ruso combinaba atraso semifeudal, autocracia del **zar Nicolás II** y miseria campesina y obrera. Las catastróficas pérdidas militares y hambrunas de la Primera Guerra Mundial precipitaron el estallido revolucionario de **1917**, que dio origen al primer Estado socialista de la historia."
+        },
+        {
+          "tipo": "pasos",
+          "titulo": "Etapas clave: de los Zares a la URSS",
+          "lista": [
+            {
+              "titulo": "1. Revolución de Febrero de 1917 (Caída del Zar)",
+              "detalle": "Las protestas obreras y militares obligaron a abdicar al **zar Nicolás II** e instauraron un **Gobierno Provisional** moderado (encabezado luego por Kérenski), que decidió mantener a Rusia dentro de la Primera Guerra Mundial.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "2. Revolución de Octubre de 1917 (Triunfo Bolchevique)",
+              "detalle": "Bajo la consigna 'Paz, pan y tierra', **Vladímir Lenin** y los **bolcheviques** derrocaron al Gobierno Provisional, retiraron a Rusia de la guerra (Tratado de Brest-Litovsk) y nacionalizaron tierras, bancos y fábricas.",
+              "tono": "exito"
+            },
+            {
+              "titulo": "3. Creación de la URSS (1922) y modelo socialista",
+              "detalle": "Tras la Guerra Civil Rusa se fundó la **URSS** (Unión de Repúblicas Socialistas Soviéticas), consolidando el **socialismo de Estado**: abolición de la gran propiedad privada, planificación centralizada y gobierno de partido único (Partido Comunista).",
+              "tono": "definicion"
+            }
+          ]
         },
         {
           "tipo": "destacado",
           "variante": "advertencia",
-          "titulo": "☭ De Zares a Camaradas",
-          "texto": "El pueblo moría de hambre y frío. **Vladimir Lenin** y los **Bolcheviques** derrocaron al Zar Nicolás II.\n**Resultado:** Nace la **URSS** (Unión de Repúblicas Socialistas Soviéticas).\n**Modelo:** Socialismo (No hay propiedad privada, todo es del Estado). Esto aterrorizó a los países capitalistas."
+          "titulo": "☭ El Estalinismo (1924-1953)",
+          "texto": "Tras la muerte de Lenin en 1924, **Iósif Stalin** concentró el poder absoluto en la URSS. Impulsó la industrialización pesada acelerada mediante **Planes Quinquenales** y la **colectivización forzada del campo**, a un altísimo costo humano y bajo un régimen totalitario marcado por censura, culto a la personalidad y las **Grandes Purgas** (persecución política y campos de trabajo **Gulag**)."
         }
+      ],
+      "puntosClave": [
+        "La **Revolución de Febrero (1917)** derrocó al zar Nicolás II; la **Revolución de Octubre (1917)** llevó al poder a **Vladímir Lenin** y los **bolcheviques**.",
+        "En **1922** se fundó la **URSS**, primer Estado socialista basado en propiedad estatal, economía planificada y partido único.",
+        "**Iósif Stalin** consolidó un régimen totalitario con **Planes Quinquenales**, colectivización agraria forzada y las **Grandes Purgas** (Gulag)."
       ]
     },
     {
       "id": "los-felices-anos-20-y-el-crack-del-29",
-      "titulo": "Los \"Felices Años 20\" y el Crack del 29",
+      "titulo": "Los Felices Años 20, el Crack del 29 y el New Deal",
       "niveles": [
         "prepa",
         "uni"
@@ -55,33 +88,40 @@
       "bloques": [
         {
           "tipo": "parrafo",
-          "texto": "Estados Unidos salió rico de la guerra. Todo era fiesta, jazz y gastos... hasta que la burbuja explotó."
+          "texto": "Al salir enriquecido como principal acreedor tras la Primera Guerra Mundial, Estados Unidos vivió los **'Felices Años 20'** (Roaring Twenties): auge industrial, consumo masivo financiado a crédito (autos, radios, cine, jazz) y una euforia especulativa en la bolsa que ocultaba una peligrosa **sobreproducción** agrícola e industrial frente a salarios rezagados."
         },
         {
           "tipo": "comparacion",
+          "titulo": "Colapso financiero y propagación mundial",
           "items": [
             {
-              "titulo": "📉 Jueves Negro (Octubre 1929)",
-              "descripcion": "La Bolsa de Valores de Nueva York (Wall Street) se desplomó. Millones perdieron sus ahorros en horas.",
-              "tono": "principal"
+              "titulo": "📉 Jueves Negro (Octubre de 1929)",
+              "descripcion": "La burbuja especulativa estalló en la **Bolsa de Valores de Nueva York (Wall Street)**, provocando quiebras bancarias en cadena y la pérdida inmediata de millones de ahorros e inversiones.",
+              "tono": "alerta"
             },
             {
-              "titulo": "La Gran Depresión",
-              "descripcion": "Desempleo mundial. La gente no tenía para comer. Esta crisis hizo que la gente dejara de creer en la democracia y buscara líderes \"fuertes\" (dictadores) que prometieran salvarlos.",
+              "titulo": "🌍 La Gran Depresión y el contagio global",
+              "descripcion": "Al colapsar, los bancos estadounidenses **repatriaron sus créditos de Europa** (arruinando especialmente a Alemania) y redujeron sus compras de materias primas, hundiendo las economías de **América Latina**. El desempleo masivo debilitó la confianza en las democracias liberales.",
               "tono": "principal"
-            },
-            {
-              "titulo": "La Solución: New Deal",
-              "descripcion": "El presidente **F.D. Roosevelt** creó empleos públicos (construir presas, carreteras) para reactivar la economía.",
-              "tono": "exito"
             }
           ]
+        },
+        {
+          "tipo": "destacado",
+          "variante": "truco",
+          "titulo": "🏗️ Respuesta a la crisis: New Deal y Keynesianismo",
+          "texto": "A partir de 1933, el presidente estadounidense **Franklin D. Roosevelt** lanzó el **New Deal ('Nuevo Trato')**, rompiendo con el liberalismo clásico de no intervención. Mediante **grandes obras públicas** (presas, carreteras), regulación bancaria y seguridad social, el Estado buscó generar empleo y reactivar el consumo.\nSu sustento teórico provino del economista británico **John Maynard Keynes** (**keynesianismo**), quien sostuvo que en una depresión profunda el mercado no se corrige solo y el **Estado debe incrementar el gasto público** para estimular la demanda agregada."
         }
+      ],
+      "puntosClave": [
+        "Los **Felices Años 20** combinaron auge del consumo a crédito con **sobreproducción** y especulación bursátil.",
+        "El **Crack de Wall Street (Jueves Negro, octubre de 1929)** desató la **Gran Depresión**, contagiando a Europa por la retirada de créditos y a América Latina por la caída de exportaciones.",
+        "El **New Deal** de **Franklin D. Roosevelt** y el **keynesianismo** (**John Maynard Keynes**) defendieron la intervención estatal y el gasto público para reactivar la economía."
       ]
     },
     {
       "id": "el-ascenso-de-los-totalitarismos",
-      "titulo": "El Ascenso de los Totalitarismos",
+      "titulo": "El Ascenso de los Totalitarismos y el Camino a 1939",
       "niveles": [
         "prepa",
         "uni"
@@ -93,28 +133,45 @@
       "bloques": [
         {
           "tipo": "parrafo",
-          "texto": "Ante el miedo al comunismo y la pobreza de la crisis, surgieron regímenes de ultra-derecha."
+          "texto": "La pobreza de la Gran Depresión, el miedo al comunismo soviético y el resentimiento nacionalista debilitaron las democracias europeas y favorecieron regímenes **totalitarios**. Aunque tuvieron ideologías distintas (fascismo, nazismo y estalinismo), compartieron rasgos comunes: **partido único**, **culto al líder supremo**, monopolio de la **propaganda y educación**, policía política y supresión total de las libertades individuales."
         },
         {
-          "tipo": "comparacion",
-          "items": [
-            {
-              "titulo": "🇮🇹 Fascismo (Italia)",
-              "descripcion": "**Benito Mussolini** (\"Il Duce\").\nNacionalismo extremo, violencia militar y control total del Estado.",
-              "tono": "principal"
-            },
-            {
-              "titulo": "🇩🇪 Nazismo (Alemania)",
-              "descripcion": "**Adolf Hitler** (\"Führer\").\nCulpó a los judíos de la crisis. Prometió recuperar el orgullo alemán perdido en el Tratado de Versalles.",
-              "tono": "alerta"
-            },
-            {
-              "titulo": "Guerra Civil Española (1936-1939):",
-              "descripcion": "**Francisco Franco**",
-              "tono": "principal"
-            }
+          "tipo": "tabla",
+          "titulo": "Regímenes autoritarios y totalitarios de entreguerras en Europa",
+          "columnas": [
+            "Régimen / Conflicto",
+            "Líder y fecha clave",
+            "Características e impacto histórico"
+          ],
+          "filas": [
+            [
+              "**Fascismo (Italia)**",
+              "**Benito Mussolini** ('Il Duce') · Marcha sobre Roma (1922)",
+              "Ultranacionalismo, escuadras paramilitares ('Camisas Negras'), partido único, censura y control corporativo del Estado."
+            ],
+            [
+              "**Nazismo (Alemania)**",
+              "**Adolf Hitler** ('Führer') · Canciller en **1933**",
+              "Capitalizó el resentimiento por el **Tratado de Versalles** y el desempleo de 1929. Se distinguió por colocar en su centro el **racismo biológico antisemita** (base del Holocausto) y la doctrina expansionista del **'espacio vital' (Lebensraum)**."
+            ],
+            [
+              "**Guerra Civil Española (1936-1939)**",
+              "**Francisco Franco** (Bando sublevado)",
+              "Considerada el **'ensayo general'** de la Segunda Guerra Mundial: **Alemania** (Legión Cóndor, bombardeo de **Guernica**) e **Italia** probaron armamento y aviación apoyando a Franco, mientras la **URSS** y las Brigadas Internacionales respaldaron a la República."
+            ]
           ]
+        },
+        {
+          "tipo": "destacado",
+          "variante": "advertencia",
+          "titulo": "⚠️ Los Acuerdos de Múnich (1938) y la Política de Apaciguamiento",
+          "texto": "Con la esperanza de evitar otra guerra mundial, Gran Bretaña y Francia aplicaron la **política de apaciguamiento** en los **Acuerdos de Múnich (1938)**, cediendo a Hitler la región checoslovaca de los Sudetes sin consultar a Checoslovaquia. Lejos de frenar al nazismo, esta concesión envalentonó el expansionismo alemán hacia Polonia al año siguiente."
         }
+      ],
+      "puntosClave": [
+        "Todo régimen **totalitario** se caracteriza por **partido único, culto al líder, propaganda monopólica, policía política** y supresión de libertades.",
+        "**Mussolini** instauró el fascismo en Italia (1922) y **Hitler** el nazismo en Alemania (1933), centrado en el **antisemitismo biológico** y el **Lebensraum**.",
+        "La **Guerra Civil Española (1936-1939)** fue el ensayo militar de 1939, y la **política de apaciguamiento** en **Múnich (1938)** fracasó en detener a Hitler."
       ]
     }
   ]

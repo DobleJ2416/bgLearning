@@ -15,12 +15,20 @@
       "admision"
     ],
     "video": null,
-    "tags": []
+    "tags": [
+      "conquista-de-mexico",
+      "virreinato",
+      "nueva-espana",
+      "sistema-de-castas",
+      "mineria",
+      "iglesia-novohispana",
+      "reformas-borbonicas"
+    ]
   },
   "secciones": [
     {
       "id": "la-ruta-de-cortes-1519-el-camino-a-la-guer",
-      "titulo": "La Ruta de Cortés (1519): El Camino a la Guerra",
+      "titulo": "La Ruta de Cortés (1519): Traductores, Legalidad y Alianzas",
       "niveles": [
         "secundaria",
         "prepa",
@@ -33,34 +41,44 @@
       "bloques": [
         {
           "tipo": "parrafo",
-          "texto": "Hernán Cortés desobedeció al gobernador de Cuba (Diego Velázquez) e inició una expedición no autorizada. Estos fueron sus pasos clave:"
+          "texto": "En 1519, **Hernán Cortés** zarpó desde Cuba desobedeciendo las órdenes del gobernador **Diego Velázquez**. Antes de llegar al Altiplano Central, su éxito dependió de tejer una cadena de interpretación lingüística, construir un respaldo jurídico propio y sellar alianzas con pueblos mesoamericanos enemigos de los mexicas."
         },
         {
           "tipo": "pasos",
+          "titulo": "Etapas decisivas del avance hacia Tenochtitlan",
           "lista": [
             {
-              "titulo": "**Cozumel:** Encuentra a Jerónimo de Aguilar (náufrago que hablaba maya). Primer traductor.",
+              "titulo": "Cozumel: Jerónimo de Aguilar",
+              "detalle": "Cortés rescata al náufrago español **Jerónimo de Aguilar**, quien hablaba lengua maya y se convierte en su primer intérprete (español-maya).",
               "tono": "principal"
             },
             {
-              "titulo": "**Centla (Tabasco):** Le regalan a **La Malinche** (Malintzin). Ella hablaba maya y náhuatl. Pieza clave de inteligencia.",
+              "titulo": "Centla (Tabasco): Malintzin (La Malinche)",
+              "detalle": "Tras la batalla de Centla le es entregada **Malintzin (La Malinche)**, quien dominaba tanto el maya como el náhuatl y conocía la política mesoamericana. Junto con Aguilar formó una cadena de traducción (español-maya-náhuatl) e inteligencia estratégica clave para las negociaciones.",
               "tono": "definicion"
             },
             {
-              "titulo": "**Villa Rica de la Veracruz:** Funda el primer Ayuntamiento para independizarse legalmente de Cuba.",
+              "titulo": "Villa Rica de la Veracruz (abril de 1519)",
+              "detalle": "Cortés funda el **primer Ayuntamiento** español en tierra firme como maniobra jurídica: el nuevo cabildo lo nombra Capitán General y Justicia Mayor, permitiéndole desconocer legalmente la autoridad de **Diego Velázquez** y subordinarse directamente al **Rey Carlos I**.",
               "tono": "alerta"
             },
             {
-              "titulo": "**Tlaxcala:** Logra la alianza militar más importante. Los Tlaxcaltecas eran enemigos mortales de los Aztecas.",
-              "tono": "alerta"
+              "titulo": "Tlaxcala y Cempoala: alianzas militares",
+              "detalle": "Aprovechando el odio acumulado por el cobro de tributos mexicas, Cortés logra alianzas decisivas con **totonacas** y, sobre todo, con los **tlaxcaltecas**, enemigos históricos de Tenochtitlan.",
+              "tono": "exito"
             }
           ]
         }
+      ],
+      "puntosClave": [
+        "**Jerónimo de Aguilar** (español-maya) y **Malintzin / La Malinche** (maya-náhuatl) conformaron la cadena de traducción e inteligencia diplomática de Cortés.",
+        "La fundación de la **Villa Rica de la Veracruz** (primer Ayuntamiento) permitió a Cortés romper legalmente con **Diego Velázquez** y responder directo al Rey.",
+        "La alianza con **tlaxcaltecas** y **totonacas** fue esencial para enfrentar el poderío militar de la Triple Alianza."
       ]
     },
     {
       "id": "la-caida-de-tenochtitlan-13-agosto-1521",
-      "titulo": "La Caída de Tenochtitlan (13 Agosto 1521)",
+      "titulo": "La Caída de Tenochtitlan (13 de Agosto de 1521)",
       "niveles": [
         "secundaria",
         "prepa",
@@ -73,38 +91,44 @@
       "bloques": [
         {
           "tipo": "parrafo",
-          "texto": "No fue solo una guerra de armas, fue una guerra biológica y política. El fin de una era."
+          "texto": "La derrota del Imperio Mexica no se explica únicamente por las armas de acero, la pólvora y los caballos: fue el resultado conjunto de una guerra política mesoamericana, una catástrofe epidemiológica y un prolongado asedio sobre la ciudad lacustre."
         },
         {
           "tipo": "comparacion",
+          "titulo": "Factores determinantes del colapso mexica",
           "items": [
             {
-              "titulo": "🔥 EL SITIO FINAL (90 días)",
-              "descripcion": "Cortés bloqueó los acueductos y suministros. La ciudad murió de sed y hambre.",
+              "titulo": "🤝 Alianzas militares indígenas",
+              "descripcion": "Las fuerzas de Cortés se multiplicaron gracias a decenas de miles de guerreros aliados (**tlaxcaltecas, totonacas** y otros pueblos) decididos a liberarse del dominio tributario de Tenochtitlan.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "🦠 Epidemia de viruela",
+              "descripcion": "Enfermedad desconocida en América que diezmó a la población indígena sin inmunidad, cobrando la vida de gran parte de los defensores y del Tlatoani **Cuitláhuac** antes del asalto final.",
               "tono": "alerta"
             },
             {
-              "titulo": "🦠 El Arma Secreta",
-              "descripcion": "La **Viruela**. Traída por un esclavo negro, mató al Tlatoani Cuitláhuac y a la mitad de la población indígena antes del ataque final.",
-              "tono": "principal"
+              "titulo": "🔥 Sitio final de 90 días",
+              "descripcion": "Mediante bergantines sobre el Lago de Texcoco y el bloqueo de las calzadas, Cortés cortó los acueductos de agua potable y el paso de víveres, sometiendo a la ciudad al hambre y la sed.",
+              "tono": "alerta"
             },
             {
-              "titulo": "🤝 Los Aliados",
-              "descripcion": "Por cada español había 100 indígenas aliados (Tlaxcaltecas, Totonacas) que querían vengarse de los tributos aztecas.",
-              "tono": "principal"
-            },
-            {
-              "titulo": "Cuauhtémoc",
-              "descripcion": "",
-              "tono": "principal"
+              "titulo": "🦅 Resistencia y captura de Cuauhtémoc",
+              "descripcion": "El último Tlatoani mexica, **Cuauhtémoc**, encabezó la defensa final de la ciudad hasta ser capturado el **13 de agosto de 1521**, fecha que marca el fin del imperio mexica y el inicio del dominio español en la Nueva España.",
+              "tono": "definicion"
             }
           ]
         }
+      ],
+      "puntosClave": [
+        "Además de la ventaja armamentística, fueron decisivas las **alianzas indígenas** (tlaxcaltecas y totonacas), la **epidemia de viruela** (que mató a **Cuitláhuac**) y el **sitio de 90 días**.",
+        "El último Tlatoani, **Cuauhtémoc**, fue capturado el **13 de agosto de 1521**.",
+        "La caída de **México-Tenochtitlan** dio paso a la conformación de la Nueva España."
       ]
     },
     {
       "id": "estructura-politica-obedezco-pero-no-cumpl",
-      "titulo": "Estructura Política: \"Obedezco pero no cumplo\"",
+      "titulo": "Estructura Política: 'Obedezco pero no cumplo'",
       "niveles": [
         "secundaria",
         "prepa",
@@ -117,36 +141,59 @@
       "bloques": [
         {
           "tipo": "parrafo",
-          "texto": "Una burocracia compleja dividida por el Océano Atlántico. El Rey mandaba, pero el Virrey gobernaba."
+          "texto": "Para gobernar un territorio vasto y distante al otro lado del Atlántico, la Corona diseñó un sistema de pesos y contrapesos institucionales dividido entre órganos radicados en **España** y autoridades establecidas en la **Nueva España**."
         },
         {
           "tipo": "tabla",
-          "columnas": [],
+          "titulo": "Instituciones de gobierno del Imperio Español y la Nueva España",
+          "columnas": [
+            "Ámbito",
+            "Institución / Cargo",
+            "Función principal"
+          ],
           "filas": [
             [
-              "ESPAÑA",
-              "**👑 El Rey:** Poder absoluto y divino (Dinastías: Habsburgo y luego Borbones)."
+              "**España**",
+              "**El Rey**",
+              "Autoridad suprema de origen absoluto (gobernaron primero los **Habsburgo** en los siglos XVI-XVII y después los **Borbones** en el siglo XVIII)."
             ],
             [
-              "**📜 Real Consejo de Indias:** El \"cerebro\". Hacía leyes y nombraba virreyes. **⚓ Casa de Contratación de Sevilla:** Controlaba TODO el comercio (Aduana)."
+              "**España**",
+              "**Real Consejo de Indias**",
+              "Máximo órgano asesor y legislativo para América: redactaba las Leyes de Indias y proponía al Rey el nombramiento de virreyes y altos funcionarios."
             ],
             [
-              "NUEVA ESPAÑA",
-              "**🤴 El Virrey:** \"El otro yo del Rey\". Jefe civil y militar. (El primero fue Antonio de Mendoza)."
+              "**España**",
+              "**Casa de Contratación de Sevilla** (1503)",
+              "Regulaba el monopolio comercial, las flotas, las aduanas y la migración oficial entre España y América."
             ],
             [
-              "**⚖️ Real Audiencia:** Tribunal Supremo de Justicia. Frenaba los abusos del Virrey."
+              "**Nueva España**",
+              "**El Virrey**",
+              "Representante personal del monarca ('el otro yo del Rey') y máxima autoridad civil, militar y hacendaria. El primero fue **Antonio de Mendoza (1535)**."
             ],
             [
-              "**🏛️ Ayuntamientos (Cabildos):** Gobiernos locales de las ciudades. Único puesto donde los Criollos tenían voz."
+              "**Nueva España**",
+              "**Real Audiencia**",
+              "Tribunal supremo de justicia dentro de la colonia que además vigilaba y frenaba los posibles abusos del Virrey."
+            ],
+            [
+              "**Nueva España**",
+              "**Ayuntamientos (Cabildos)**",
+              "Gobiernos locales de las ciudades y villas; representaron el principal espacio político accesible a los **criollos** (crucial en la crisis de 1808)."
             ]
           ]
         }
+      ],
+      "puntosClave": [
+        "En España radicaban el **Real Consejo de Indias** (leyes y nombramientos) y la **Casa de Contratación de Sevilla** (monopolio comercial).",
+        "En Nueva España gobernaban el **Virrey** (inaugurado por **Antonio de Mendoza** en 1535) y la **Real Audiencia** como tribunal superior y contrapeso.",
+        "Los **Ayuntamientos o Cabildos** administraban las ciudades y fueron el espacio político clave con participación de los **criollos**."
       ]
     },
     {
       "id": "economia-plata-y-monopolio",
-      "titulo": "Economía: Plata y Monopolio",
+      "titulo": "Economía Novohispana: Plata, Rutas Comerciales y Tenencia de la Tierra",
       "niveles": [
         "secundaria",
         "prepa",
@@ -159,33 +206,39 @@
       "bloques": [
         {
           "tipo": "parrafo",
-          "texto": "La colonia existía para enriquecer a la metrópoli. Se basaba en el extraccionismo y el comercio restringido."
+          "texto": "Bajo el modelo económico **mercantilista**, la Nueva España existía para fortalecer la riqueza de la metrópoli mediante la extracción de metales preciosos y el comercio estrictamente monopolizado por la Corona española."
         },
         {
           "tipo": "comparacion",
+          "titulo": "Ejes productivos y comerciales del Virreinato",
           "items": [
             {
-              "titulo": "⛏️ La Minería",
-              "descripcion": "El motor económico. La plata de **Zacatecas, Guanajuato y Taxco** financió guerras en Europa.",
+              "titulo": "⛏️ La Minería de Plata",
+              "descripcion": "Motor principal de la economía novohispana. El auge de reales de minas como **Zacatecas, Guanajuato y Taxco** impulsó la colonización del norte, articuló el **Camino Real de Tierra Adentro**, financió las guerras europeas de España y convirtió al peso de plata en moneda global.",
               "tono": "principal"
             },
             {
-              "titulo": "🚢 El Galeón de Manila",
-              "descripcion": "La \"Nao de China\". Conectaba Acapulco con Filipinas. Traía seda, porcelana y especias. (Comercio Asia-América-Europa).",
-              "tono": "principal"
+              "titulo": "🚢 El Galeón de Manila (Nao de China)",
+              "descripcion": "Ruta transpacífica que conectaba **Acapulco con Filipinas**, convirtiendo a Nueva España en puente entre Asia y Europa (Acapulco-Veracruz): intercambiaba plata americana por **seda, porcelana y especias** asiáticas.",
+              "tono": "exito"
             },
             {
-              "titulo": "🌾 La Propiedad de la Tierra",
-              "descripcion": "**Encomienda:** Indígenas \"regalados\" a un español para trabajar.\n**Mercedes Reales:** Tierras regaladas por el Rey.\n**Hacienda:** Grandes latifundios agrícolas/ganaderos autosuficientes.",
-              "tono": "principal"
+              "titulo": "🌾 De la Encomienda a la Hacienda",
+              "descripcion": "La **encomienda** (asignación de tributo y trabajo indígena a un español a cambio de evangelización) y las **mercedes reales** (tierras otorgadas por el Rey) dieron paso con el tiempo a la **hacienda**, gran latifundio agrícola y ganadero autosuficiente que dominó el campo novohispano.",
+              "tono": "definicion"
             }
           ]
         }
+      ],
+      "puntosClave": [
+        "La **minería de plata** (**Zacatecas, Guanajuato y Taxco**) fue el motor económico novohispano e impulsó el **Camino Real de Tierra Adentro**.",
+        "El **Galeón de Manila (Nao de China)** enlazó **Acapulco con Filipinas**, intercambiando plata por seda, porcelana y especias.",
+        "En la tenencia de la tierra, el declive de la **encomienda** y el reparto de **mercedes reales** consolidaron a la **hacienda** como gran latifundio rural."
       ]
     },
     {
       "id": "sociedad-de-castas-limpieza-de-sangre",
-      "titulo": "Sociedad de Castas: \"Limpieza de Sangre\"",
+      "titulo": "Sociedad de Castas: Jerarquía y 'Limpieza de Sangre'",
       "niveles": [
         "secundaria",
         "prepa",
@@ -198,132 +251,150 @@
       "bloques": [
         {
           "tipo": "parrafo",
-          "texto": "No eras juzgado por tu talento, sino por tu color de piel. Un sistema racista piramidal."
+          "texto": "La sociedad novohispana era estamental y profundamente desigual: el origen étnico, el lugar de nacimiento y la llamada **'limpieza de sangre'** determinaban los derechos políticos, las obligaciones tributarias y el acceso a los empleos públicos."
         },
         {
-          "tipo": "comparacion",
-          "items": [
-            {
-              "titulo": "Punto clave",
-              "descripcion": "🇪🇸 Peninsulares (Españoles)",
-              "tono": "principal"
-            },
-            {
-              "titulo": "Punto clave",
-              "descripcion": "🇲🇽 Criollos (Hijos de españoles nacidos aquí)",
-              "tono": "exito"
-            },
-            {
-              "titulo": "Punto clave",
-              "descripcion": "🤝 Mestizos (Español + Indígena)",
-              "tono": "principal"
-            },
-            {
-              "titulo": "Punto clave",
-              "descripcion": "🪶 Indígenas (Protegidos pero explotados)",
-              "tono": "alerta"
-            },
-            {
-              "titulo": "Punto clave",
-              "descripcion": "⛓️ Esclavos Africanos",
-              "tono": "principal"
-            },
-            {
-              "titulo": "Punto clave",
-              "descripcion": "*Nota: Los Criollos tenían el dinero (Haciendas/Minas) pero NO el poder político. Eso causó la guerra.",
-              "tono": "principal"
-            }
+          "tipo": "tabla",
+          "titulo": "Pirámide social de la Nueva España",
+          "columnas": [
+            "Grupo social",
+            "Origen",
+            "Posición política y económica"
+          ],
+          "filas": [
+            [
+              "**Peninsulares**",
+              "Españoles nacidos en España",
+              "Cúspide del poder: monopolizaban los cargos más altos (Virrey, oidores de la Audiencia, obispos y altos mandos)."
+            ],
+            [
+              "**Criollos**",
+              "Hijos de españoles nacidos en América",
+              "Poseían minas, haciendas y formación universitaria, pero eran relegados de los puestos políticos supremos."
+            ],
+            [
+              "**Mestizos y castas**",
+              "Mezcla de españoles, indígenas y africanos (mestizos, mulatos, etc.)",
+              "Artesanos, pequeños comerciantes, peones y trabajadores urbanos con derechos limitados."
+            ],
+            [
+              "**Indígenas**",
+              "Pueblos originarios (República de Indios)",
+              "Sujetos a leyes protectoras propias en teoría, pero obligados a pagar tributo y explotados en minas y haciendas."
+            ],
+            [
+              "**Esclavos africanos**",
+              "Personas afrodescendientes traídas forzadamente",
+              "Base de la pirámide; carecían de libertad y trabajaban en minas, plantaciones azucareras y servicio doméstico."
+            ]
           ]
-        }
-      ]
-    },
-    {
-      "id": "conquista-espiritual-la-iglesia",
-      "titulo": "Conquista Espiritual: La Iglesia",
-      "niveles": [
-        "secundaria",
-        "prepa",
-        "uni"
-      ],
-      "modos": [
-        "escolar",
-        "admision"
-      ],
-      "bloques": [
-        {
-          "tipo": "parrafo",
-          "texto": "La 'otra' conquista. La Iglesia tenía el control de la educación, los hospitales y los bancos."
-        },
-        {
-          "tipo": "comparacion",
-          "items": [
-            {
-              "titulo": "Clero Regular (Frailes)",
-              "descripcion": "Vivían en comunidad bajo reglas estrictas. Llegaron primero a evangelizar.\nOrden: **Franciscanos** (1524), Dominicos, Agustinos, Jesuitas.",
-              "tono": "definicion"
-            },
-            {
-              "titulo": "Clero Secular (Sacerdotes)",
-              "descripcion": "Vivían con la gente. Obispos y párrocos. Cobraban diezmos y acumulaban riquezas.",
-              "tono": "definicion"
-            },
-            {
-              "titulo": "🔥 La Santa Inquisición (1571)",
-              "descripcion": "Tribunal para castigar herejía, brujería y judaísmo. **OJO:** No tenía jurisdicción sobre los indígenas.",
-              "tono": "principal"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "reformas-borbonicas-finales-s-xviii",
-      "titulo": "Reformas Borbónicas (Finales S. XVIII)",
-      "niveles": [
-        "secundaria",
-        "prepa",
-        "uni"
-      ],
-      "modos": [
-        "escolar",
-        "admision"
-      ],
-      "bloques": [
-        {
-          "tipo": "parrafo",
-          "texto": "El cambio de reglas que rompió todo. La familia Borbón (Reyes) quiso modernizar y centralizar el poder."
         },
         {
           "tipo": "destacado",
           "variante": "advertencia",
-          "texto": "Carlos III implementó estas medidas para sacar más dinero de la colonia, lo que enfureció a la élite local:",
-          "titulo": "El Golpe a los Criollos"
+          "titulo": "🔥 La fractura entre Criollos y Peninsulares",
+          "texto": "Los **criollos** acumulaban riqueza económica y educación, pero sufrían el desplazamiento político frente a los **peninsulares**. Este resentimiento, sumado a un creciente orgullo por su tierra americana, se convirtió en uno de los motores internos de la Independencia."
+        }
+      ],
+      "puntosClave": [
+        "La jerarquía novohispana se rigió por el origen étnico y la **'limpieza de sangre'**: peninsulares, criollos, mestizos y castas, indígenas y esclavos africanos.",
+        "Los **criollos** eran hijos de españoles nacidos en América: tenían poder económico y educación, pero estaban excluidos de los cargos políticos más altos.",
+        "La rivalidad entre **criollos y peninsulares** fue una causa interna decisiva del movimiento de Independencia."
+      ]
+    },
+    {
+      "id": "conquista-espiritual-la-iglesia",
+      "titulo": "Conquista Espiritual: Clero Regular, Secular e Inquisición",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Paralela a la conquista militar se desarrolló la **'Conquista Espiritual'**, destinada a evangelizar a la población indígena y consolidar el orden cultural católico. Además de su labor religiosa, la Iglesia concentró el control de la educación, los hospitales y gran parte del sistema de crédito virreinal."
         },
         {
-          "tipo": "pasos",
-          "lista": [
+          "tipo": "comparacion",
+          "titulo": "Ramas eclesiásticas y control ideológico",
+          "items": [
             {
-              "titulo": "Intendencias",
-              "detalle": "Dividieron el territorio para restar poder al Virrey.",
-              "tono": "alerta"
+              "titulo": "⛪ Clero Regular (Frailes)",
+              "descripcion": "Miembros de órdenes religiosas sujetos a reglas y votos conventuales que encabezaron la evangelización, el estudio de lenguas indígenas y la fundación de escuelas. Los primeros en llegar formalmente fueron los **franciscanos (1524)**, seguidos por **dominicos (1526)**, **agustinos (1533)** y **jesuitas (1572)**.",
+              "tono": "definicion"
             },
             {
-              "titulo": "Expulsión de los Jesuitas (1767)",
-              "detalle": "Golpe durísimo a la educación criolla.",
-              "tono": "alerta"
+              "titulo": "🏛️ Clero Secular (Obispos y párrocos)",
+              "descripcion": "Sacerdotes diocesanos que no pertenecían a órdenes monásticas; administraban parroquias urbanas y rurales, cobraban el **diezmo** y acumularon enorme poder político, inmobiliario y financiero.",
+              "tono": "principal"
             },
             {
-              "titulo": "Vales Reales",
-              "detalle": "La Corona confiscó dinero de la Iglesia (bancos).",
-              "tono": "alerta"
-            },
-            {
-              "titulo": "Ejército",
-              "detalle": "Se creó el primer ejército profesional (donde se enlistaría Allende).",
+              "titulo": "🔥 Tribunal del Santo Oficio (Santa Inquisición, 1571)",
+              "descripcion": "Encargado de vigilar la ortodoxia católica y perseguir herejías, brujería, judaísmo y libros prohibidos. **Dato clave:** al considerarse a los indígenas neófitos en la fe, la Inquisición **no tenía jurisdicción sobre ellos**.",
               "tono": "alerta"
             }
           ]
         }
+      ],
+      "puntosClave": [
+        "El **clero regular** (frailes sujetos a reglas) encabezó la evangelización y educación, iniciada formalmente por los **franciscanos en 1524**.",
+        "El **clero secular** (obispos y párrocos) administraba parroquias, cobraba el **diezmo** y acumuló gran poder económico y crediticio.",
+        "La **Santa Inquisición (1571)** perseguía delitos contra la fe católica, pero **no tenía jurisdicción sobre los indígenas**."
+      ]
+    },
+    {
+      "id": "reformas-borbonicas-finales-s-xviii",
+      "titulo": "Reformas Borbónicas (Finales del S. XVIII): El Detonante del Descontento",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Ante las crisis fiscales provocadas por las guerras europeas, la dinastía de los **Borbones** —especialmente bajo el rey **Carlos III**— impulsó las **Reformas Borbónicas**. Su objetivo central fue **centralizar el control político-administrativo**, modernizar la colonia y **aumentar la recaudación económica** para la Corona, restando autonomía al virrey, a la Iglesia y a las élites criollas."
+        },
+        {
+          "tipo": "pasos",
+          "titulo": "Cuatro medidas clave que aceleraron el camino a la Independencia",
+          "lista": [
+            {
+              "titulo": "Sistema de Intendencias (1786)",
+              "detalle": "Dividió la Nueva España en 12 intendencias encabezadas por funcionarios peninsulares que restaron poder al Virrey y desplazaron a los criollos de cargos administrativos.",
+              "tono": "alerta"
+            },
+            {
+              "titulo": "Expulsión de los Jesuitas (1767)",
+              "detalle": "La Corona expulsó a la Compañía de Jesús de todos sus dominios, asestando un golpe durísimo a los colegios donde se educaba la élite criolla y alimentando el sentimiento nacionalista.",
+              "tono": "alerta"
+            },
+            {
+              "titulo": "Real Cédula de Consolidación de Vales Reales (1804)",
+              "detalle": "La Corona confiscó y exigió el pago inmediato de capitales eclesiásticos que la Iglesia prestaba como banco, descapitalizando gravemente a hacendados, mineros y comerciantes criollos.",
+              "tono": "alerta"
+            },
+            {
+              "titulo": "Creación del Ejército Virreinal Profesional",
+              "detalle": "Establecido para defender la colonia de potencias rivales como Gran Bretaña; paradójicamente dio formación militar a oficiales criollos que años después liderarían la insurgencia (como **Ignacio Allende**).",
+              "tono": "principal"
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "Las **Reformas Borbónicas** (impulsadas por **Carlos III**) buscaron **centralizar el poder** y **aumentar la recaudación fiscal** para la Corona española.",
+        "Las **Intendencias**, la **expulsión de los jesuitas (1767)** y la **Consolidación de Vales Reales (1804)** afectaron directamente los cargos, la educación y el patrimonio de los criollos.",
+        "La creación del **ejército profesional** formó militarmente a oficiales criollos que posteriormente participarían en la lucha de Independencia."
       ]
     }
   ]

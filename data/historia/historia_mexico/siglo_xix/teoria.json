@@ -15,12 +15,21 @@
       "admision"
     ],
     "video": null,
-    "tags": []
+    "tags": [
+      "siglo-xix-mexico",
+      "liberales-conservadores",
+      "guadalupe-hidalgo",
+      "leyes-de-reforma",
+      "guerra-de-reforma",
+      "segundo-imperio",
+      "republica-restaurada",
+      "plan-de-tuxtepec"
+    ]
   },
   "secciones": [
     {
       "id": "el-primer-imperio-iturbide-un-sueno-breve",
-      "titulo": "El Primer Imperio (Iturbide): Un Sueño Breve",
+      "titulo": "El Primer Imperio (Iturbide) y la República Federal (1822-1824)",
       "niveles": [
         "secundaria",
         "prepa",
@@ -33,39 +42,39 @@
       "bloques": [
         {
           "tipo": "parrafo",
-          "texto": "México nació como un Imperio, no como República. Duró menos de un año."
-        },
-        {
-          "tipo": "destacado",
-          "variante": "truco",
-          "texto": "Se coronó emperador en 1822. Disolvió el Congreso porque lo criticaban.",
-          "titulo": "👑 Agustín de Iturbide (Agustín I)"
+          "texto": "Al consumarse la Independencia, México nació como una monarquía constitucional (el **Primer Imperio Mexicano**) y no como república. Sin embargo, la crisis económica heredada de la guerra y el autoritarismo de **Agustín de Iturbide** —coronado emperador como **Agustín I** en 1822— provocaron que el proyecto durara menos de un año."
         },
         {
           "tipo": "pasos",
+          "titulo": "De la caída del Imperio al nacimiento de la República Federal",
           "lista": [
             {
-              "titulo": "Plan de Casa Mata (1823)",
-              "detalle": "Santa Anna y antiguos insurgentes se rebelan para derrocarlo.",
+              "titulo": "Disolución del Congreso y Plan de Casa Mata (1823)",
+              "detalle": "Al enfrentarse con los diputados opositores, Iturbide disolvió el Congreso. En respuesta, **Antonio López de Santa Anna** y antiguos líderes insurgentes proclamaron el **Plan de Casa Mata (1823)** exigiendo la reinstalación del Congreso y el fin del Imperio.",
+              "tono": "alerta"
+            },
+            {
+              "titulo": "Abdicación y muerte de Iturbide",
+              "detalle": "Sin respaldo militar ni político, Iturbide abdicó en marzo de 1823 y partió al exilio en Europa; al regresar sin saber que había sido declarado traidor, fue capturado y fusilado en Padilla (Tamaulipas) en 1824.",
               "tono": "principal"
             },
             {
-              "titulo": "Desenlace",
-              "detalle": "Iturbide abdica y se va a Europa. Al regresar es fusilado.",
-              "tono": "principal"
-            },
-            {
-              "titulo": "Constitución de 1824",
-              "detalle": "México se convierte en una **República Federal**. Primer Presidente: **Guadalupe Victoria**.",
-              "tono": "principal"
+              "titulo": "Constitución de 1824 y primer presidente",
+              "detalle": "El Congreso promulgó la **Constitución Federal de 1824**, que instauró una **República Representativa, Popular y Federal** (Estados Unidos Mexicanos) con división de poderes y llevó al antiguo insurgente **Guadalupe Victoria** a ser electo primer presidente constitucional de México.",
+              "tono": "exito"
             }
           ]
         }
+      ],
+      "puntosClave": [
+        "**Agustín de Iturbide** encabezó el efímero Primer Imperio (1822-1823) hasta ser derrocado por el **Plan de Casa Mata (1823)**.",
+        "La **Constitución de 1824** estableció la primera **República Federal** con división de poderes.",
+        "**Guadalupe Victoria** fue el primer presidente constitucional de México."
       ]
     },
     {
       "id": "el-gran-debate-liberales-vs-conservadores",
-      "titulo": "El Gran Debate: Liberales vs. Conservadores",
+      "titulo": "El Gran Debate: Liberales vs. Conservadores y las Logias Masónicas",
       "niveles": [
         "secundaria",
         "prepa",
@@ -78,28 +87,34 @@
       "bloques": [
         {
           "tipo": "parrafo",
-          "texto": "México se partió en dos. No se ponían de acuerdo en nada. Aquí tienes la guía para distinguirlos:"
+          "texto": "Durante gran parte del siglo XIX, México vivió una intensa inestabilidad política debido al choque entre dos proyectos de nación irreconciliables. Antes de consolidarse los partidos políticos formales, las **logias masónicas** funcionaron como centros de organización ideológica de ambos bandos."
         },
         {
           "tipo": "comparacion",
+          "titulo": "Los dos proyectos de nación del siglo XIX",
           "items": [
             {
-              "titulo": "🟢 LIBERALES (Izquierda)",
-              "descripcion": "**Modelo:** República Federal (Copia de EE.UU.).\n**Iglesia:** Estado Laico (Separación total).\n**Clase:** Mestizos y clase media profesionista.\n**Logia Masónica:** Yorkina.\n**Héroes:** Benito Juárez, Vicente Guerrero, Melchor Ocampo.",
+              "titulo": "🟢 Liberales (Federalistas)",
+              "descripcion": "**Modelo político:** **República Federal** (estados autónomos) y división de poderes.\n**Religión y Estado:** **Estado laico** (separación Iglesia-Estado), libertades individuales y supresión de fueros.\n**Base social:** Clases medias urbanas, profesionistas, mestizos y antiguos insurgentes.\n**Logia masónica:** **Logia Yorkina** (influencia federalista estadounidense).\n**Figuras clave:** **Vicente Guerrero**, **Benito Juárez** y **Melchor Ocampo**.",
               "tono": "exito"
             },
             {
-              "titulo": "🔵 CONSERVADORES (Derecha)",
-              "descripcion": "**Modelo:** República Centralista o Monarquía.\n**Iglesia:** Religión única con privilegios (Fueros).\n**Clase:** Terratenientes, Militares y Clero.\n**Logia Masónica:** Escocesa.\n**Líderes:** Lucas Alamán, Miramón, Santa Anna.",
+              "titulo": "🔵 Conservadores (Centralistas / Monarquistas)",
+              "descripcion": "**Modelo político:** Gobierno fuerte bajo una **República Centralista** o una **monarquía**.\n**Religión y Estado:** Religión católica única y defensa de los **fueros** (privilegios jurídicos) y bienes del clero y el ejército.\n**Base social:** Terratenientes, alto clero, comerciantes tradicionales y altos mandos militares.\n**Logia masónica:** **Logia Escocesa** (influencia tradicional europea).\n**Figuras clave:** **Lucas Alamán**, **Miguel Miramón** y, en distintas etapas, **Antonio López de Santa Anna**.",
               "tono": "principal"
             }
           ]
         }
+      ],
+      "puntosClave": [
+        "Los **liberales** defendían la **República Federal**, las libertades individuales y el **Estado laico**, articulándose inicialmente en la **logia yorkina**.",
+        "Los **conservadores** promovían el **centralismo o la monarquía** y la preservación de los **fueros** de la Iglesia y el ejército, vinculados originalmente a la **logia escocesa**.",
+        "Entre sus referentes destacan **Vicente Guerrero, Benito Juárez y Melchor Ocampo** (liberales) frente a **Lucas Alamán y Miguel Miramón** (conservadores)."
       ]
     },
     {
       "id": "el-trauma-nacional-la-perdida-de-territori",
-      "titulo": "El Trauma Nacional: La Pérdida de Territorio (1836-1848)",
+      "titulo": "El Trauma Nacional: Pérdida de Texas y Guerra contra Estados Unidos (1836-1848)",
       "niveles": [
         "secundaria",
         "prepa",
@@ -112,28 +127,34 @@
       "bloques": [
         {
           "tipo": "parrafo",
-          "texto": "Bajo la sombra de Antonio López de Santa Anna (presidente 11 veces), México se desmoronó."
+          "texto": "Dividido por guerras civiles, arruinado financieramente y bajo la constante influencia de **Antonio López de Santa Anna** (quien ocupó la presidencia en once ocasiones), México quedó vulnerable ante el expansionismo de Estados Unidos (doctrina del 'Destino Manifiesto')."
         },
         {
           "tipo": "comparacion",
+          "titulo": "Los dos episodios del desmembramiento territorial",
           "items": [
             {
-              "titulo": "1. Independencia de Texas (1836)",
-              "descripcion": "Texas quería esclavitud y federalismo. Santa Anna centralizó el poder y Texas se rebeló. Santa Anna pierde en **San Jacinto** y firma el **Tratado de Velasco** reconociendo la independencia texana.",
+              "titulo": "⭐ 1. Independencia de Texas (1836)",
+              "descripcion": "Los colonos anglosajones en Texas se oponían a la abolición mexicana de la esclavitud y aprovecharon como pretexto la instauración del **régimen centralista (Siete Leyes)** que anuló la Constitución federal de 1824. Aunque Santa Anna venció inicialmente en El Álamo, fue derrotado y capturado en la **Batalla de San Jacinto**, firmando el **Tratado de Velasco (1836)** que reconoció la separación texana.",
               "tono": "alerta"
             },
             {
-              "titulo": "2. Guerra contra EE.UU. (1846-1848)",
-              "descripcion": "EE.UU. anexa Texas y busca expandirse. Invaden por el norte y por Veracruz.\n**Hecho clave:** Batalla de Chapultepec (Niños Héroes, Sept 1847). La bandera de EE.UU. ondeó en el Zócalo.\n**Fin: Tratado de Guadalupe Hidalgo (1848).** México pierde más de la mitad de su territorio (California, Arizona, Nuevo México, etc.) a cambio de 15 millones de pesos.",
-              "tono": "principal"
+              "titulo": "🗺️ 2. Guerra contra Estados Unidos (1846-1848)",
+              "descripcion": "La anexión de Texas a Estados Unidos y disputas fronterizas detonaron la invasión estadounidense por el norte y por el puerto de Veracruz. Tras la heroica defensa del Castillo de **Chapultepec** (**Niños Héroes**, septiembre de 1847), el ejército invasor ocupó la capital.\nCon el **Tratado de Guadalupe Hidalgo (2 de febrero de 1848)**, México cedió alrededor del **55% de su territorio** (Alta California, Nuevo México, Arizona, entre otros) a cambio de **15 millones de pesos**, fijando el **río Bravo** como frontera.",
+              "tono": "alerta"
             }
           ]
         }
+      ],
+      "puntosClave": [
+        "El giro **centralista (Siete Leyes)** y la defensa de la esclavitud llevaron a la separación de **Texas (1836)**, reconocida tras **San Jacinto** en el **Tratado de Velasco**.",
+        "La guerra contra **Estados Unidos (1846-1848)** incluyó la Batalla de Chapultepec (1847) y la ocupación de la Ciudad de México.",
+        "Mediante el **Tratado de Guadalupe Hidalgo (1848)**, México perdió más de la mitad de su territorio a cambio de 15 millones de pesos."
       ]
     },
     {
       "id": "la-revolucion-de-ayutla-y-las-leyes-de-ref",
-      "titulo": "La Revolución de Ayutla y las Leyes de Reforma",
+      "titulo": "Revolución de Ayutla, Constitución de 1857 y Leyes de Reforma",
       "niveles": [
         "secundaria",
         "prepa",
@@ -146,44 +167,50 @@
       "bloques": [
         {
           "tipo": "parrafo",
-          "texto": "El regreso de los Liberales. Hartos de Santa Anna, lo derrocan y cambian el país para siempre."
+          "texto": "Harto de los excesos autoritarios de la última dictadura de **Santa Anna** ('Su Alteza Serenísima') y de la venta de **La Mesilla** (1853), el bando liberal —encabezado por **Juan Álvarez** e **Ignacio Comonfort**— lanzó la **Revolución de Ayutla (1854-1855)**, derrocando definitivamente al caudillo y abriendo paso a la transformación liberal del Estado mexicano."
         },
         {
           "tipo": "destacado",
-          "variante": "ejemplo",
-          "texto": "Documento liberal que daba derechos individuales pero atacaba a la Iglesia. Causó la Guerra de Reforma.\nLas Leyes de Reforma (Juárez):",
-          "titulo": "📜 Constitución de 1857"
+          "variante": "definicion",
+          "titulo": "📜 Constitución de 1857 y objetivo de la Reforma",
+          "texto": "La **Constitución liberal de 1857** consagró los derechos individuales, el federalismo y la división de poderes, e incorporó las primeras leyes reformistas. En conjunto, las **Leyes de Reforma** (impulsadas entre 1855 y 1860 por **Benito Juárez** y su generación) tuvieron como meta fundar un **Estado laico**, separar a la Iglesia del Estado, eliminar los fueros corporativos y poner en circulación económica las propiedades eclesiásticas."
         },
         {
           "tipo": "pasos",
+          "titulo": "Principales Leyes de Reforma",
           "lista": [
             {
-              "titulo": "Ley Juárez",
-              "detalle": "Quita fueros (privilegios) a militares y sacerdotes.",
+              "titulo": "Ley Juárez (1855)",
+              "detalle": "Suprimió los tribunales especiales (**fueros**) del clero y del ejército en asuntos civiles, estableciendo la igualdad legal ante la justicia.",
               "tono": "definicion"
             },
             {
-              "titulo": "Ley Lerdo",
-              "detalle": "Obliga a la Iglesia a vender sus tierras (desamortización).",
+              "titulo": "Ley Lerdo (1856)",
+              "detalle": "Ordenó la **desamortización** (venta obligatoria) de bienes raíces en manos de corporaciones civiles y eclesiásticas para reactivar la economía (afectando tanto a la Iglesia como a tierras comunales indígenas).",
               "tono": "definicion"
             },
             {
-              "titulo": "Ley Iglesias",
-              "detalle": "Prohíbe cobros parroquiales obligatorios.",
+              "titulo": "Ley Iglesias (1857)",
+              "detalle": "Reguló y prohibió el cobro obligatorio de aranceles y derechos parroquiales excesivos a personas de escasos recursos.",
               "tono": "definicion"
             },
             {
-              "titulo": "Registro Civil",
-              "detalle": "Nacimientos y matrimonios pasan al Estado, no a la Iglesia.",
-              "tono": "definicion"
+              "titulo": "Leyes radicales de 1859-1860 (Veracruz)",
+              "detalle": "Durante la guerra civil, Juárez expidió la nacionalización de bienes eclesiásticos, el matrimonio civil, la secularización de panteones, la creación del **Registro Civil** (nacimientos, bodas y defunciones a cargo del Estado) y la **libertad de cultos**.",
+              "tono": "exito"
             }
           ]
         }
+      ],
+      "puntosClave": [
+        "La **Revolución de Ayutla (1854-1855)** derrocó definitivamente a Santa Anna y dio paso a la **Constitución de 1857**.",
+        "Las **Leyes de Reforma** consolidaron el **Estado laico** separando a la Iglesia del Estado y transfiriendo funciones civiles como el **Registro Civil** al gobierno.",
+        "**Ley Juárez** = supresión de fueros; **Ley Lerdo** = desamortización de bienes; **Ley Iglesias** = prohibición de cobros parroquiales a pobres."
       ]
     },
     {
       "id": "la-guerra-de-reforma-1858-1861",
-      "titulo": "La Guerra de Reforma (1858-1861)",
+      "titulo": "La Guerra de Reforma (1858-1861) y la Moratoria de la Deuda",
       "niveles": [
         "secundaria",
         "prepa",
@@ -196,14 +223,25 @@
       "bloques": [
         {
           "tipo": "parrafo",
-          "texto": "Guerra de los Tres Años. Mexicanos contra Mexicanos."
+          "texto": "La promulgación de la Constitución de 1857 desató el rechazo frontal de los conservadores y el alto clero. Mediante el **Plan de Tacubaya**, desconocieron la Carta Magna (con el autogolpe del propio presidente Comonfort), iniciando la **Guerra de Reforma o de los Tres Años (1858-1861)**."
         },
         {
           "tipo": "destacado",
           "variante": "ejemplo",
-          "titulo": "Dos Presidentes al mismo tiempo",
-          "texto": "**Benito Juárez** (Liberal, itinerante en Veracruz) vs. **Félix Zuloaga/Miramón** (Conservador, en CDMX).\n\nGanan los Liberales. Pero México queda en bancarrota total. Juárez decide suspender el pago de la deuda externa. Esto provoca la ira de España, Inglaterra y Francia."
+          "titulo": "⚖️ Dos gobiernos simultáneos en México",
+          "texto": "Al quedar vacante la presidencia constitucional, **Benito Juárez** asumió el cargo como presidente de la Suprema Corte y encabezó el **gobierno liberal itinerante** (asentado en **Veracruz**, donde promulgó las Leyes de Reforma de 1859). Paralelamente, en la Ciudad de México operó el **gobierno conservador** encabezado por **Félix Zuloaga** y luego por **Miguel Miramón**."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "advertencia",
+          "titulo": "💸 Victoria liberal, bancarrota y Convención de Londres (1861-1862)",
+          "texto": "Los liberales triunfaron en 1861, pero el país quedó en bancarrota total. Juárez decretó la **suspensión temporal del pago de la deuda externa** por dos años. En respuesta, **España, Gran Bretaña y Francia** firmaron la **Convención de Londres** y enviaron tropas a Veracruz.\nGracias a los **Tratados de La Soledad (1862)** negociados por el ministro Manuel Doblado, España y Gran Bretaña se retiraron por vía diplomática; sin embargo, **Francia** (bajo **Napoleón III**) violó el acuerdo y avanzó hacia el interior para instaurar un imperio aliado en América."
         }
+      ],
+      "puntosClave": [
+        "El **Plan de Tacubaya** contra la Constitución de 1857 detonó la **Guerra de Reforma (1858-1861)**, con dos presidentes simultáneos: **Juárez** (Veracruz) y **Zuloaga/Miramón** (CDMX).",
+        "Al ganar los liberales con el erario en quiebra, Juárez decretó la **suspensión temporal de la deuda externa (1861)**.",
+        "España, Gran Bretaña y Francia pactaron la **Convención de Londres**; tras los **Tratados de La Soledad**, solo **Francia** rompió el acuerdo e invadió México."
       ]
     },
     {
@@ -221,28 +259,39 @@
       "bloques": [
         {
           "tipo": "parrafo",
-          "texto": "Los conservadores traen a un príncipe europeo para que nos gobierne."
+          "texto": "Respaldado por conservadores mexicanos que buscaban restablecer la monarquía y por las ambiciones geopolíticas de Napoleón III, el ejército francés invadió México en 1862 e impuso a un príncipe europeo en el trono."
         },
         {
-          "tipo": "comparacion",
-          "items": [
+          "tipo": "pasos",
+          "titulo": "Auge y derrumbe del Segundo Imperio",
+          "lista": [
             {
-              "titulo": "⚔️ Batalla de Puebla (5 de Mayo 1862)",
-              "descripcion": "El Gral. **Ignacio Zaragoza** derrota al \"mejor ejército del mundo\" (Francia). Retrasó la invasión un año, pero Francia eventualmente tomó la capital.",
+              "titulo": "Batalla de Puebla (5 de mayo de 1862)",
+              "detalle": "El general **Ignacio Zaragoza** (al mando del Ejército de Oriente, donde también destacó Porfirio Díaz) derrotó al ejército francés en los fuertes de Loreto y Guadalupe, enviando a Juárez el célebre mensaje 'Las armas nacionales se han cubierto de gloria'. Aunque retrasó un año el avance, refuerzos franceses tomaron la capital en 1863.",
               "tono": "exito"
             },
             {
-              "titulo": "👑 Maximiliano de Habsburgo",
-              "descripcion": "Llega con su esposa Carlota (Tratados de Miramar).\n**La sorpresa:** Maximiliano resultó ser **Liberal**. Ratificó las leyes de Juárez, lo que enfureció a los Conservadores que lo trajeron.\n**El Fin:** Francia retira sus tropas (por guerra con Prusia). Maximiliano queda solo y es fusilado en el **Cerro de las Campanas** (Querétaro, 1867).",
+              "titulo": "Maximiliano de Habsburgo y la ruptura conservadora (1864)",
+              "detalle": "Tras los **Tratados de Miramar**, **Maximiliano de Habsburgo** y su esposa Carlota asumieron el trono del Segundo Imperio. Para sorpresa de los conservadores y la Iglesia que lo habían traído, Maximiliano gobernó con ideas **liberales moderadas**, ratificando la libertad de cultos, el Registro Civil y la desamortización de bienes de las **Leyes de Reforma**, lo que le hizo perder a sus aliados internos mientras los liberales lo combatían como invasor.",
               "tono": "definicion"
+            },
+            {
+              "titulo": "Factores internacionales del colapso y Cerro de las Campanas (1867)",
+              "detalle": "Dos giros internacionales sellaron el fin del Imperio: al terminar su Guerra de Secesión (1865), **Estados Unidos** exigió la salida francesa (Doctrina Monroe) y apoyó a los republicanos; simultáneamente, **Napoleón III** retiró sus tropas para enfrentar la amenaza militar de **Prusia** en Europa. Aislado, Maximiliano (junto con Miramón y Mejía) fue capturado y fusilado en el **Cerro de las Campanas (Querétaro)** en junio de 1867.",
+              "tono": "alerta"
             }
           ]
         }
+      ],
+      "puntosClave": [
+        "El **5 de mayo de 1862**, el general **Ignacio Zaragoza** venció a los franceses en la **Batalla de Puebla**.",
+        "**Maximiliano de Habsburgo** perdió el apoyo de los conservadores y la Iglesia porque aplicó ideas **liberales** y ratificó las **Leyes de Reforma**.",
+        "La resistencia juarista, el retiro francés ante la amenaza de **Prusia** y la presión de **Estados Unidos** (tras 1865) culminaron con el fusilamiento de Maximiliano en el **Cerro de las Campanas (1867)**."
       ]
     },
     {
       "id": "el-ascenso-de-porfirio-diaz-1867-1876",
-      "titulo": "El Ascenso de Porfirio Díaz (1867-1876)",
+      "titulo": "La República Restaurada y el Ascenso de Porfirio Díaz (1867-1876)",
       "niveles": [
         "secundaria",
         "prepa",
@@ -255,38 +304,34 @@
       "bloques": [
         {
           "tipo": "parrafo",
-          "texto": "Tras derrotar a los franceses, Juárez se queda en el poder. Pero un joven general no estaba de acuerdo. Así nació la dictadura."
+          "texto": "Con el triunfo definitivo sobre el Segundo Imperio comenzó la **República Restaurada (1867-1876)**, etapa de reconstrucción institucional liberal en la que se impulsó la educación laica (fundación de la Escuela Nacional Preparatoria) y se inauguró el ferrocarril México-Veracruz. Sin embargo, las reelecciones presidenciales dividieron al propio bando liberal y abrieron el camino a **Porfirio Díaz**."
         },
         {
-          "tipo": "comparacion",
-          "items": [
+          "tipo": "pasos",
+          "titulo": "Tres momentos clave hacia el Porfiriato",
+          "lista": [
             {
-              "titulo": "Punto clave",
-              "descripcion": "👴🏻\n**Juárez se reestrena (1867-1872):** Gobierna la \"República Restaurada\".\nPorfirio Díaz se levanta con el **PLAN DE LA NORIA** (\"No Reelección\"). Fracasa. Juárez muere en el poder.",
+              "titulo": "1. Presidencia de Benito Juárez y Plan de la Noria (1867-1872)",
+              "detalle": "Juárez gobernó la primera etapa de la República Restaurada y volvió a reelegirse en 1871. En respuesta, **Porfirio Díaz** se levantó en armas con el **Plan de la Noria** bajo la bandera de la No Reelección, pero su rebelión fracasó militarmente. Juárez permaneció en el poder hasta su muerte en julio de 1872.",
               "tono": "principal"
             },
             {
-              "titulo": "Punto clave",
-              "descripcion": "",
-              "tono": "principal"
+              "titulo": "2. Presidencia de Sebastián Lerdo de Tejada (1872-1876)",
+              "detalle": "Tras la muerte de Juárez asumió **Sebastián Lerdo de Tejada**, quien elevó las Leyes de Reforma a rango constitucional e inauguró el ferrocarril México-Veracruz, pero generó fuerte oposición al buscar su propia reelección en 1876.",
+              "tono": "definicion"
             },
             {
-              "titulo": "Punto clave",
-              "descripcion": "👔\n**Sebastián Lerdo de Tejada (1872-1876):** Sube al poder tras la muerte de Juárez. Quiere reelegirse.",
-              "tono": "principal"
-            },
-            {
-              "titulo": "Punto clave",
-              "descripcion": "",
-              "tono": "principal"
-            },
-            {
-              "titulo": "Punto clave",
-              "descripcion": "👮🏻‍♂️\n**Porfirio Díaz Gana (1876):** Se levanta con el **PLAN DE TUXTEPEC** (\"Sufragio Efectivo, No Reelección\"). Derroca a Lerdo y toma el poder. Irónicamente, se quedaría 30 años.",
-              "tono": "principal"
+              "titulo": "3. Plan de Tuxtepec y triunfo de Porfirio Díaz (1876)",
+              "detalle": "En 1876, Porfirio Díaz volvió a levantarse en armas con el **Plan de Tuxtepec** bajo el lema **'Sufragio Efectivo, No Reelección'**, logrando derrocar a Lerdo de Tejada y asumir la presidencia. Paradójicamente, tras conquistar el poder contra la reelección, Díaz terminaría reeligiéndose y gobernando más de **30 años** (el Porfiriato).",
+              "tono": "alerta"
             }
           ]
         }
+      ],
+      "puntosClave": [
+        "La **República Restaurada (1867-1876)** fue gobernada por **Benito Juárez** y **Sebastián Lerdo de Tejada**.",
+        "El **Plan de la Noria (1871)** de Porfirio Díaz contra la reelección de Juárez fracasó.",
+        "En **1876**, Díaz triunfó con el **Plan de Tuxtepec** ('Sufragio Efectivo, No Reelección') derrocando a Lerdo de Tejada e iniciando su largo régimen."
       ]
     }
   ]

@@ -15,39 +15,23 @@
         "escolar",
         "admision"
       ],
-      "subtema": "Pérdida de Territorio",
-      "seccionTeoriaId": null,
+      "subtema": "Pérdida de Territorio (1848)",
+      "seccionTeoriaId": "el-trauma-nacional-la-perdida-de-territori",
       "enunciado": {
-        "texto": "¿Con qué tratado firmado en 1848 finalizó la guerra con Estados Unidos, cediendo más de la mitad del territorio nacional (Alta California, Nuevo México, etc.)?",
+        "texto": "¿Con qué tratado firmado en **1848** finalizó la guerra entre México y Estados Unidos, cediendo más de la mitad del territorio nacional (Alta California, Nuevo México, Arizona, entre otros)?",
         "formula": null,
         "imagen": null
       },
       "opciones": [
-        {
-          "id": "a",
-          "texto": "Tratado de Velasco",
-          "esFormula": false
-        },
-        {
-          "id": "b",
-          "texto": "Tratado de Guadalupe Hidalgo",
-          "esFormula": false
-        },
-        {
-          "id": "c",
-          "texto": "Tratado de Córdoba",
-          "esFormula": false
-        },
-        {
-          "id": "d",
-          "texto": "Tratado McLane-Ocampo",
-          "esFormula": false
-        }
+        { "id": "a", "texto": "Tratado de Velasco", "esFormula": false },
+        { "id": "b", "texto": "Tratado de Guadalupe Hidalgo", "esFormula": false },
+        { "id": "c", "texto": "Tratados de Córdoba", "esFormula": false },
+        { "id": "d", "texto": "Tratado McLane-Ocampo", "esFormula": false }
       ],
       "correcta": "b",
-      "pista": null,
+      "pista": "Se firmó en la Villa de Guadalupe al norte de la Ciudad de México tras la ocupación estadounidense.",
       "explicacion": {
-        "texto": "🗺️ Pista: El Gran Despojo\nEl **Tratado de Guadalupe Hidalgo** puso fin a la invasión estadounidense. México perdió el 55% de su territorio a cambio de 15 millones de pesos. (El de Velasco fue el de Texas, años antes)."
+        "texto": "El **Tratado de Guadalupe Hidalgo** (2 de febrero de 1848) puso fin a la intervención estadounidense: México perdió alrededor del 55% de su territorio original a cambio de una indemnización de 15 millones de pesos y se fijó el río Bravo como frontera."
       }
     },
     {
@@ -64,38 +48,22 @@
         "admision"
       ],
       "subtema": "Leyes de Reforma",
-      "seccionTeoriaId": null,
+      "seccionTeoriaId": "la-revolucion-de-ayutla-y-las-leyes-de-ref",
       "enunciado": {
-        "texto": "¿Cuál fue el objetivo principal de las **Leyes de Reforma** promulgadas por Benito Juárez y los liberales?",
+        "texto": "¿Cuál fue el objetivo principal de las **Leyes de Reforma** impulsadas por Benito Juárez y los liberales mexicanos a mediados del siglo XIX?",
         "formula": null,
         "imagen": null
       },
       "opciones": [
-        {
-          "id": "a",
-          "texto": "Establecer una monarquía constitucional.",
-          "esFormula": false
-        },
-        {
-          "id": "b",
-          "texto": "Separar a la Iglesia del Estado y quitarle sus bienes (desamortización).",
-          "esFormula": false
-        },
-        {
-          "id": "c",
-          "texto": "Prohibir la religión católica en todo el país.",
-          "esFormula": false
-        },
-        {
-          "id": "d",
-          "texto": "Declarar la guerra a Francia.",
-          "esFormula": false
-        }
+        { "id": "a", "texto": "Establecer una monarquía constitucional encabezada por un príncipe europeo.", "esFormula": false },
+        { "id": "b", "texto": "Consolidar un Estado laico separando a la Iglesia del Estado, eliminando fueros y desamortizando o nacionalizando los bienes eclesiásticos.", "esFormula": false },
+        { "id": "c", "texto": "Prohibir la práctica privada de la religión católica en todo el territorio nacional.", "esFormula": false },
+        { "id": "d", "texto": "Restaurar el sistema de castas y los privilegios fiscales de la época virreinal.", "esFormula": false }
       ],
       "correcta": "b",
-      "pista": null,
+      "pista": "Buscaban modernizar el Estado y la economía trasladando funciones civiles (como el registro de nacimientos y matrimonios) de la Iglesia al gobierno.",
       "explicacion": {
-        "texto": "⚖️ Pista: Estado Laico\nJuárez buscaba un Estado moderno. Las leyes (Ley Juárez, Ley Lerdo) quitaron fueros y propiedades a la Iglesia para que el gobierno controlara el registro civil (nacimientos, bodas, muertes) y la economía."
+        "texto": "Las **Leyes de Reforma** fundaron el **Estado laico** mexicano: suprimieron los fueros eclesiástico y militar, pusieron en circulación las propiedades corporativas, crearon el Registro Civil y establecieron la libertad de cultos."
       }
     },
     {
@@ -111,39 +79,23 @@
         "escolar",
         "admision"
       ],
-      "subtema": "Segunda Intervención Francesa",
-      "seccionTeoriaId": null,
+      "subtema": "Batalla de Puebla (1862)",
+      "seccionTeoriaId": "segunda-intervencion-francesa-y-segundo-im",
       "enunciado": {
-        "texto": "¿Qué general mexicano lideró la victoria contra el ejército francés en la Batalla de Puebla el 5 de mayo de 1862?",
+        "texto": "¿Qué general mexicano encabezó la victoria del Ejército de Oriente contra las tropas invasoras francesas en la **Batalla de Puebla** el **5 de mayo de 1862**?",
         "formula": null,
         "imagen": null
       },
       "opciones": [
-        {
-          "id": "a",
-          "texto": "Porfirio Díaz",
-          "esFormula": false
-        },
-        {
-          "id": "b",
-          "texto": "Ignacio Zaragoza",
-          "esFormula": false
-        },
-        {
-          "id": "c",
-          "texto": "Benito Juárez",
-          "esFormula": false
-        },
-        {
-          "id": "d",
-          "texto": "Mariano Escobedo",
-          "esFormula": false
-        }
+        { "id": "a", "texto": "Porfirio Díaz", "esFormula": false },
+        { "id": "b", "texto": "Ignacio Zaragoza", "esFormula": false },
+        { "id": "c", "texto": "Benito Juárez", "esFormula": false },
+        { "id": "d", "texto": "Mariano Escobedo", "esFormula": false }
       ],
       "correcta": "b",
-      "pista": null,
+      "pista": "Enviaría al presidente Juárez el célebre telegrama: 'Las armas nacionales se han cubierto de gloria'.",
       "explicacion": {
-        "texto": "⚔️ Pista: \"Las armas nacionales se han cubierto de gloria\"\nFue el General **Ignacio Zaragoza**. Aunque Porfirio Díaz también peleó ahí destacadamente, el estratega y líder que envió el famoso telegrama de victoria a Juárez fue Zaragoza."
+        "texto": "El general **Ignacio Zaragoza** comandó la defensa de los fuertes de Loreto y Guadalupe el **5 de mayo de 1862**, derrotando al ejército francés y retrasando un año su avance hacia la capital."
       }
     },
     {
@@ -159,39 +111,23 @@
         "escolar",
         "admision"
       ],
-      "subtema": "Segundo Imperio",
-      "seccionTeoriaId": null,
+      "subtema": "Segundo Imperio Mexicano",
+      "seccionTeoriaId": "segunda-intervencion-francesa-y-segundo-im",
       "enunciado": {
-        "texto": "¿Por qué los conservadores mexicanos le retiraron su apoyo a Maximiliano de Habsburgo poco después de que llegó a gobernar?",
+        "texto": "¿Por qué los **conservadores mexicanos** y la Iglesia retiraron su apoyo a **Maximiliano de Habsburgo** poco después de iniciado el Segundo Imperio (1864-1867)?",
         "formula": null,
         "imagen": null
       },
       "opciones": [
-        {
-          "id": "a",
-          "texto": "Porque era protestante.",
-          "esFormula": false
-        },
-        {
-          "id": "b",
-          "texto": "Porque resultó ser de ideas liberales y ratificó las leyes de Juárez.",
-          "esFormula": false
-        },
-        {
-          "id": "c",
-          "texto": "Porque quería regresar Texas a México.",
-          "esFormula": false
-        },
-        {
-          "id": "d",
-          "texto": "Porque no hablaba español.",
-          "esFormula": false
-        }
+        { "id": "a", "texto": "Porque profesaba el protestantismo y cerró las catedrales mexicanas.", "esFormula": false },
+        { "id": "b", "texto": "Porque gobernó con ideas liberales moderadas, ratificando la libertad de cultos, el Registro Civil y la desamortización de bienes de las Leyes de Reforma.", "esFormula": false },
+        { "id": "c", "texto": "Porque intentó vender la Península de Yucatán a Estados Unidos.", "esFormula": false },
+        { "id": "d", "texto": "Porque se negó a aceptar el respaldo militar de Napoleón III desde el inicio.", "esFormula": false }
       ],
       "correcta": "b",
-      "pista": null,
+      "pista": "Quienes lo trajeron esperaban que anulara las reformas de Juárez y les devolviera sus privilegios, pero el emperador adoptó medidas de corte ilustrado.",
       "explicacion": {
-        "texto": "👑 Pista: La Traición Ideológica\nLos conservadores querían que Maximiliano les devolviera sus privilegios y tierras. Para su sorpresa, Maximiliano tenía ideas ilustradas y decidió mantener muchas de las **Leyes de Reforma** de Juárez, quedándose sin aliados."
+        "texto": "Para sorpresa de los conservadores que lo habían postulado, **Maximiliano de Habsburgo** mantuvo vigentes varias **Leyes de Reforma** (libertad de cultos, Registro Civil y desamortización), lo que provocó su ruptura con la Iglesia y los conservadores mientras los liberales lo seguían combatiendo como invasor."
       }
     },
     {
@@ -207,39 +143,343 @@
         "escolar",
         "admision"
       ],
-      "subtema": "Ascenso de Porfirio Díaz",
-      "seccionTeoriaId": null,
+      "subtema": "Plan de Tuxtepec (1876)",
+      "seccionTeoriaId": "el-ascenso-de-porfirio-diaz-1867-1876",
       "enunciado": {
-        "texto": "¿Con qué plan político Porfirio Díaz se levantó en armas en 1876 bajo el lema \"Sufragio Efectivo, No Reelección\", logrando derrocar a Sebastián Lerdo de Tejada?",
+        "texto": "¿Con qué plan político se levantó en armas **Porfirio Díaz** en **1876** bajo la bandera de la **No Reelección**, logrando derrocar al presidente **Sebastián Lerdo de Tejada**?",
         "formula": null,
         "imagen": null
       },
       "opciones": [
-        {
-          "id": "a",
-          "texto": "Plan de Ayala",
-          "esFormula": false
-        },
-        {
-          "id": "b",
-          "texto": "Plan de San Luis",
-          "esFormula": false
-        },
-        {
-          "id": "c",
-          "texto": "Plan de Tuxtepec",
-          "esFormula": false
-        },
-        {
-          "id": "d",
-          "texto": "Plan de la Noria",
-          "esFormula": false
-        }
+        { "id": "a", "texto": "Plan de Ayala", "esFormula": false },
+        { "id": "b", "texto": "Plan de San Luis", "esFormula": false },
+        { "id": "c", "texto": "Plan de Tuxtepec", "esFormula": false },
+        { "id": "d", "texto": "Plan de la Noria", "esFormula": false }
       ],
       "correcta": "c",
-      "pista": null,
+      "pista": "No lo confundas con el Plan de la Noria (1871), que lanzó años antes contra Juárez y fracasó.",
       "explicacion": {
-        "texto": "📜 Pista: El Triunfo de Díaz\nEl Plan de la Noria (1871) fue contra Juárez y fracasó. El **Plan de Tuxtepec** (1876) fue contra Lerdo de Tejada y triunfó, llevando a Díaz a la presidencia. Irónicamente, usó la bandera de la \"No Reelección\" para luego reelegirse 30 años."
+        "texto": "El **Plan de Tuxtepec (1876)** desconoció la reelección de **Sebastián Lerdo de Tejada** bajo la bandera de la No Reelección y llevó a **Porfirio Díaz** a la presidencia, iniciando paradójicamente un régimen que se prolongaría más de treinta años."
+      }
+    },
+    {
+      "id": "hist-historia-mex-siglo-xix-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Primer Imperio y República Federal (1824)",
+      "seccionTeoriaId": "el-primer-imperio-iturbide-un-sueno-breve",
+      "enunciado": {
+        "texto": "Tras la caída del efímero Primer Imperio de Agustín de Iturbide mediante el **Plan de Casa Mata (1823)**, ¿qué forma de gobierno estableció la **Constitución de 1824** y quién fue electo primer presidente de México?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Una República Federal; primer presidente: Guadalupe Victoria.", "esFormula": false },
+        { "id": "b", "texto": "Una monarquía parlamentaria; primer presidente: Lucas Alamán.", "esFormula": false },
+        { "id": "c", "texto": "Una República Centralista vitalicia; primer presidente: Benito Juárez.", "esFormula": false },
+        { "id": "d", "texto": "Un virreinato autónomo; primer presidente: Vicente Guerrero.", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "El nuevo país adoptó el nombre oficial de Estados Unidos Mexicanos y eligió a un antiguo líder insurgente cuyo nombre real era José Miguel Ramón Adaucto Fernández y Félix.",
+      "explicacion": {
+        "texto": "Al abdicar Iturbide tras el **Plan de Casa Mata (1823)**, el Congreso promulgó la **Constitución de 1824**, que instauró una **República Representativa, Popular y Federal** con división de poderes y llevó a **Guadalupe Victoria** a ser el primer presidente constitucional de México."
+      }
+    },
+    {
+      "id": "hist-historia-mex-siglo-xix-007",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Liberales vs. Conservadores",
+      "seccionTeoriaId": "el-gran-debate-liberales-vs-conservadores",
+      "enunciado": {
+        "texto": "Durante el siglo XIX mexicano se enfrentaron dos proyectos de nación: **liberales** y **conservadores**. ¿Qué postura política y religiosa defendía cada bando?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Liberales: monarquía absoluta y privilegios eclesiásticos · Conservadores: república federal y Estado laico.", "esFormula": false },
+        { "id": "b", "texto": "Ambos bandos defendían la República Federal y la separación total entre la Iglesia y el Estado.", "esFormula": false },
+        { "id": "c", "texto": "Liberales: República Federal, división de poderes y Estado laico · Conservadores: República Centralista (o monarquía) y preservación de los fueros y privilegios de la Iglesia y el ejército.", "esFormula": false },
+        { "id": "d", "texto": "Liberales: regreso al dominio español · Conservadores: anexión inmediata de México a Estados Unidos.", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "Asocia a los liberales con el federalismo y la modernización laica, y a los conservadores con el centralismo y el respeto al orden tradicional colonial.",
+      "explicacion": {
+        "texto": "Los **liberales** promovían la **República Federal**, las libertades individuales y el **Estado laico**; los **conservadores** defendían un gobierno fuerte —**República Centralista o monarquía**— y la conservación de la religión católica única con los **fueros** del clero y el ejército."
+      }
+    },
+    {
+      "id": "hist-historia-mex-siglo-xix-008",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Revolución de Ayutla y Constitución de 1857",
+      "seccionTeoriaId": "la-revolucion-de-ayutla-y-las-leyes-de-ref",
+      "enunciado": {
+        "texto": "¿Qué movimiento liberal iniciado en **1854** (encabezado por Juan Álvarez e Ignacio Comonfort) logró derrocar definitivamente la última dictadura de **Antonio López de Santa Anna** y abrió paso a la **Constitución de 1857**?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "La Guerra de los Pasteles", "esFormula": false },
+        { "id": "b", "texto": "La Revolución de Tuxtepec", "esFormula": false },
+        { "id": "c", "texto": "El Plan de Tacubaya", "esFormula": false },
+        { "id": "d", "texto": "La Revolución de Ayutla (Plan de Ayutla)", "esFormula": false }
+      ],
+      "correcta": "d",
+      "pista": "Lleva el nombre de la localidad de Guerrero donde se proclamó el plan para acabar con el gobierno de 'Su Alteza Serenísima'.",
+      "explicacion": {
+        "texto": "La **Revolución de Ayutla (1854-1855)** expulsó definitivamente del poder a **Santa Anna** (tras la venta de La Mesilla y sus excesos autoritarios), llevando al gobierno a la generación liberal que redactó las primeras leyes reformistas y la **Constitución de 1857**."
+      }
+    },
+    {
+      "id": "hist-historia-mex-siglo-xix-009",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Independencia de Texas (1836)",
+      "seccionTeoriaId": "el-trauma-nacional-la-perdida-de-territori",
+      "enunciado": {
+        "texto": "¿Qué cambio político en México sirvió de pretexto a los colonos anglosajones de **Texas** para proclamar su separación en **1836**, y mediante qué tratado firmado tras la derrota de **San Jacinto** reconoció Santa Anna la independencia texana?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "La instauración del régimen centralista (Siete Leyes) que anuló la Constitución federal de 1824; tratado firmado: Tratado de Velasco.", "esFormula": false },
+        { "id": "b", "texto": "La promulgación de las Leyes de Reforma; tratado firmado: Tratado de Guadalupe Hidalgo.", "esFormula": false },
+        { "id": "c", "texto": "La caída del Segundo Imperio de Maximiliano; tratado firmado: Tratados de Miramar.", "esFormula": false },
+        { "id": "d", "texto": "La firma del Plan de Casa Mata; tratado firmado: Tratados de Córdoba.", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Los colonos texanos defendían la esclavitud y el federalismo frente al giro centralista; Santa Anna fue capturado tras el triunfo inicial en El Álamo.",
+      "explicacion": {
+        "texto": "Cuando México sustituyó el federalismo por el **centralismo** (Siete Leyes), los colonos texanos —que además se oponían a la abolición mexicana de la esclavitud— se rebelaron. Capturado en la **Batalla de San Jacinto**, Santa Anna firmó el **Tratado de Velasco (1836)** reconociendo la separación texana."
+      }
+    },
+    {
+      "id": "hist-historia-mex-siglo-xix-010",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Ley Juárez, Ley Lerdo y Ley Iglesias",
+      "seccionTeoriaId": "la-revolucion-de-ayutla-y-las-leyes-de-ref",
+      "enunciado": {
+        "texto": "¿Qué disposición central estableció respectivamente cada una de las tres leyes precursoras de la Reforma: **Ley Juárez (1855)**, **Ley Lerdo (1856)** y **Ley Iglesias (1857)**?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Ley Juárez: vendió La Mesilla · Ley Lerdo: creó el Ejército Trigarante · Ley Iglesias: prohibió los partidos políticos.", "esFormula": false },
+        { "id": "b", "texto": "Ley Juárez: instauró la reelección indefinida · Ley Lerdo: otorgó tierras gratuitas al clero · Ley Iglesias: restableció el diezmo obligatorio.", "esFormula": false },
+        { "id": "c", "texto": "Ley Juárez: suprimió los fueros militar y eclesiástico en asuntos civiles · Ley Lerdo: obligó a desamortizar (vender) las propiedades de corporaciones civiles y eclesiásticas · Ley Iglesias: reguló y prohibió cobros parroquiales excesivos a personas de escasos recursos.", "esFormula": false },
+        { "id": "d", "texto": "Las tres leyes únicamente crearon el Registro Civil y los panteones públicos en 1859.", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "Recuerda las palabras clave de cada una: Juárez = fueros (justicia), Lerdo = desamortización (tierras), Iglesias = aranceles y cobros parroquiales.",
+      "explicacion": {
+        "texto": "La **Ley Juárez** eliminó los tribunales especiales (**fueros**) del clero y militares en asuntos civiles; la **Ley Lerdo** ordenó la **desamortización** de bienes inmuebles de corporaciones (afectando tanto a la Iglesia como a tierras comunales indígenas); y la **Ley Iglesias** prohibió cobros parroquiales obligatorios a los pobres."
+      }
+    },
+    {
+      "id": "hist-historia-mex-siglo-xix-011",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Guerra de Reforma (1858-1861)",
+      "seccionTeoriaId": "la-guerra-de-reforma-1858-1861",
+      "enunciado": {
+        "texto": "¿Qué suceso detonó la **Guerra de Reforma o de los Tres Años (1858-1861)** y qué situación política inédita vivió México durante ese conflicto?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "La invasión estadounidense por Veracruz; México quedó sin presidente durante tres años.", "esFormula": false },
+        { "id": "b", "texto": "El Plan de Tuxtepec; Porfirio Díaz y Vicente Guerrero se disputaron la presidencia.", "esFormula": false },
+        { "id": "c", "texto": "La coronación de Agustín de Iturbide; lucharon únicamente tropas francesas contra tropas españolas.", "esFormula": false },
+        { "id": "d", "texto": "El levantamiento conservador del Plan de Tacubaya contra la Constitución liberal de 1857; coexistieron dos gobiernos simultáneos: el liberal de Benito Juárez (desde Veracruz) y el conservador de Félix Zuloaga y Miguel Miramón (en la Ciudad de México).", "esFormula": false }
+      ],
+      "correcta": "d",
+      "pista": "Al quedar vacante la presidencia tras el autogolpe de Comonfort, Juárez asumió constitucionalmente el cargo como presidente de la Suprema Corte frente al gobierno conservador de la capital.",
+      "explicacion": {
+        "texto": "El **Plan de Tacubaya** desconoció la Constitución de 1857 y desató la **Guerra de Reforma (1858-1861)**, con dos presidentes a la vez: **Benito Juárez** (liberal, establecido en Veracruz, donde expidió las Leyes de Reforma radicales de 1859) frente a los conservadores **Félix Zuloaga y Miguel Miramón** en la capital."
+      }
+    },
+    {
+      "id": "hist-historia-mex-siglo-xix-012",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "República Restaurada y Plan de la Noria",
+      "seccionTeoriaId": "el-ascenso-de-porfirio-diaz-1867-1876",
+      "enunciado": {
+        "texto": "Al periodo comprendido entre **1867 y 1876** —gobernado por **Benito Juárez** (1867-1872) y **Sebastián Lerdo de Tejada** (1872-1876) tras vencer al Segundo Imperio— se le conoce como la **República Restaurada**. ¿Qué ocurrió cuando Porfirio Díaz se opuso por primera vez a la reelección de Juárez en 1871?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Proclamó el Plan de la Noria bajo la bandera antirreeleccionista, pero su rebelión fracasó militarmente y Juárez permaneció en la presidencia hasta su muerte en 1872.", "esFormula": false },
+        { "id": "b", "texto": "Triunfó de inmediato en 1871 y expulsó a Juárez y a Lerdo de Tejada hacia Europa.", "esFormula": false },
+        { "id": "c", "texto": "Se alió con Maximiliano de Habsburgo para restaurar el Imperio en Querétaro.", "esFormula": false },
+        { "id": "d", "texto": "Proclamó el Plan de San Luis y convocó a la Revolución Mexicana de 1910.", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Díaz se rebeló en dos ocasiones contra la reelección durante la República Restaurada: la primera en 1871 fracasó y la segunda en 1876 triunfó.",
+      "explicacion": {
+        "texto": "Durante la **República Restaurada** (que impulsó la educación laica y la Escuela Nacional Preparatoria, además del ferrocarril México-Veracruz), Díaz se rebeló en 1871 contra la reelección de Juárez mediante el **Plan de la Noria**, que fracasó; tras morir Juárez en 1872 asumió **Sebastián Lerdo de Tejada**."
+      }
+    },
+    {
+      "id": "hist-historia-mex-siglo-xix-013",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Logias Masónicas y Proyectos del Siglo XIX",
+      "seccionTeoriaId": "el-gran-debate-liberales-vs-conservadores",
+      "enunciado": {
+        "texto": "Antes de consolidarse los partidos políticos formales en el México independiente, las **logias masónicas** funcionaron como centros de organización ideológica. ¿Cuál es la correspondencia correcta entre logia, tendencia política y figuras representativas?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Logia Escocesa: federalistas y liberales radicales (Vicente Guerrero) · Logia Yorkina: centralistas y monarquistas (Lucas Alamán).", "esFormula": false },
+        { "id": "b", "texto": "Ambas logias se fusionaron en 1824 para apoyar exclusivamente el Imperio de Maximiliano.", "esFormula": false },
+        { "id": "c", "texto": "Logia Yorkina: liberales federalistas (identificados con figuras como Vicente Guerrero y luego la tradición de Juárez y Melchor Ocampo) · Logia Escocesa: conservadores centralistas o monarquistas (identificados con Lucas Alamán y élites tradicionales).", "esFormula": false },
+        { "id": "d", "texto": "Logia Yorkina: clero católico peninsular · Logia Escocesa: campesinos zapatistas de Morelos.", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "Recuerda que el rito de York (influencia estadounidense) se vinculó con el federalismo liberal, mientras el rito Escocés (influencia europea) agrupó a sectores centralistas y conservadores.",
+      "explicacion": {
+        "texto": "En los primeros años de vida independiente, la **logia yorkina** articuló a los **liberales federalistas** (clases medias, profesionistas y antiguos insurgentes), mientras la **logia escocesa** agrupó a **conservadores centralistas** (terratenientes, alto clero y militares ligados a ideólogos como **Lucas Alamán**)."
+      }
+    },
+    {
+      "id": "hist-historia-mex-siglo-xix-014",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Suspensión de la Deuda y Convención de Londres",
+      "seccionTeoriaId": "la-guerra-de-reforma-1858-1861",
+      "enunciado": {
+        "texto": "Al terminar la Guerra de Reforma en 1861 con el país en bancarrota, el presidente **Benito Juárez** decretó la **suspensión temporal del pago de la deuda externa** por dos años. ¿Qué cadena diplomática y militar desencadenó esta medida?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "España, Inglaterra y Francia firmaron la Convención de Londres y enviaron tropas a Veracruz; tras los Tratados de La Soledad, España e Inglaterra se retiraron por vía diplomática, pero Francia violó el acuerdo e inició la Segunda Intervención Francesa.", "esFormula": false },
+        { "id": "b", "texto": "Las tres potencias europeas perdonaron de inmediato la deuda mexicana y financiaron el gobierno de Juárez.", "esFormula": false },
+        { "id": "c", "texto": "Estados Unidos declaró la guerra a México por segunda vez y anexó Sonora y Chihuahua en 1862.", "esFormula": false },
+        { "id": "d", "texto": "España conquistó la Ciudad de México en 1862 y reinstaló un virrey borbónico.", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Tres potencias acreedoras llegaron a Veracruz en 1861-1862, pero dos aceptaron negociar con el ministro Manuel Doblado y solo el imperio de Napoleón III decidió invadir.",
+      "explicacion": {
+        "texto": "Ante la moratoria de 1861, **España, Gran Bretaña y Francia** pactaron la **Convención de Londres** para cobrar por la fuerza. Aunque los **Tratados de La Soledad (1862)** lograron el retiro pacífico de españoles y británicos, **Napoleón III** aprovechó el pretexto para buscar un imperio aliado en América, iniciando la **Segunda Intervención Francesa**."
+      }
+    },
+    {
+      "id": "hist-historia-mex-siglo-xix-015",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Colapso del Segundo Imperio (1867)",
+      "seccionTeoriaId": "segunda-intervencion-francesa-y-segundo-im",
+      "enunciado": {
+        "texto": "Además de la tenaz resistencia republicana encabezada por Benito Juárez y la pérdida del respaldo conservador, ¿qué dos factores internacionales precipitaron el derrumbe del **Segundo Imperio** y el fusilamiento de Maximiliano en el **Cerro de las Campanas (Querétaro, 1867)**?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "La derrota de Francia en la Primera Guerra Mundial y la intervención de la ONU en Querétaro.", "esFormula": false },
+        { "id": "b", "texto": "La venta de los Tratados de Miramar a Inglaterra y la alianza militar de Maximiliano con Porfirio Díaz.", "esFormula": false },
+        { "id": "c", "texto": "La invasión española a París en 1866 y la renuncia de Benito Juárez a la presidencia.", "esFormula": false },
+        { "id": "d", "texto": "La retirada de las tropas francesas ordenada por Napoleón III ante la creciente amenaza militar de Prusia en Europa, y la presión diplomática y apoyo de Estados Unidos al concluir su Guerra de Secesión (1865).", "esFormula": false }
+      ],
+      "correcta": "d",
+      "pista": "Maximiliano dependía militarmente del ejército de Napoleón III; cuando Europa se tensó con Prusia y terminó la guerra civil estadounidense, el emperador quedó aislado.",
+      "explicacion": {
+        "texto": "Al terminar su Guerra Civil (1865), **Estados Unidos** exigió la salida francesa invocando la Doctrina Monroe y apoyó a los republicanos; simultáneamente, **Napoleón III** retiró sus tropas de México para enfrentar el ascenso militar de **Prusia** en Europa. Aislado, **Maximiliano** (junto con Miramón y Mejía) fue derrotado y fusilado en el **Cerro de las Campanas** en junio de 1867."
       }
     }
   ]

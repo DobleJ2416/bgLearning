@@ -14,12 +14,19 @@
       "admision"
     ],
     "video": null,
-    "tags": []
+    "tags": [
+      "globalizacion",
+      "neoliberalismo",
+      "nuevo-orden-mundial",
+      "revolucion-digital",
+      "siglo-xxi",
+      "terrorismo"
+    ]
   },
   "secciones": [
     {
       "id": "el-nuevo-orden-mundial-unipolaridad",
-      "titulo": "El Nuevo Orden Mundial (Unipolaridad)",
+      "titulo": "El Nuevo Orden Mundial: De la Unipolaridad a la Multipolaridad",
       "niveles": [
         "prepa",
         "uni"
@@ -31,19 +38,34 @@
       "bloques": [
         {
           "tipo": "parrafo",
-          "texto": "Al caer la URSS (1991), Estados Unidos quedó como la única superpotencia del mundo. Se acabó el empate."
+          "texto": "La **caída del Muro de Berlín (1989)** y la **disolución oficial de la Unión Soviética (1991)** pusieron fin al mundo bipolar de la Guerra Fría. Durante la década de 1990, **Estados Unidos** emergió como la única superpotencia global (**unipolaridad**), promoviendo la expansión de la **democracia liberal** y el **capitalismo**."
         },
         {
-          "tipo": "destacado",
-          "variante": "ejemplo",
-          "titulo": "👮‍♂️ El Policía del Mundo",
-          "texto": "EE.UU. impuso su modelo: **Democracia Liberal** y **Capitalismo**. Intervino en conflictos internacionales (Guerra del Golfo) para asegurar recursos como el petróleo."
+          "tipo": "pasos",
+          "titulo": "Evolución geopolítica tras la Guerra Fría",
+          "lista": [
+            {
+              "titulo": "1. Guerra del Golfo Pérsico (1990-1991)",
+              "detalle": "Inauguró el protagonismo militar estadounidense del Nuevo Orden Mundial. Tras la invasión iraquí de **Kuwait** ordenada por **Saddam Hussein**, Estados Unidos encabezó una coalición internacional respaldada por la ONU (**Operación Tormenta del Desierto**) para expulsar a Irak y asegurar la estabilidad del suministro mundial de **petróleo**.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "2. Transición hacia un mundo multipolar (Siglo XXI)",
+              "detalle": "El desgaste de las guerras en Medio Oriente, la crisis financiera global de 2008 y el rápido ascenso económico y tecnológico de **China**, junto con la consolidación de la **Unión Europea**, el reposicionamiento de **Rusia** y el peso creciente de potencias emergentes (como el grupo **BRICS**: Brasil, Rusia, India, China y Sudáfrica, entre otros), transformaron el escenario unipolar en un equilibrio **multipolar**.",
+              "tono": "exito"
+            }
+          ]
         }
+      ],
+      "puntosClave": [
+        "La **caída del Muro de Berlín (1989)** y la **disolución de la URSS (1991)** inauguraron la hegemonía **unipolar** de **Estados Unidos** en los años noventa.",
+        "La **Guerra del Golfo (1990-1991)** expulsó a Irak de **Kuwait** bajo liderazgo de EE.UU. y respaldo de la ONU para proteger el suministro petrolero.",
+        "En el siglo XXI el orden mundial transitó hacia la **multipolaridad** con el ascenso de **China**, la **Unión Europea**, Rusia y los **BRICS**."
       ]
     },
     {
       "id": "globalizacion-y-neoliberalismo",
-      "titulo": "Globalización y Neoliberalismo",
+      "titulo": "Globalización, Neoliberalismo y Bloques Económicos",
       "niveles": [
         "prepa",
         "uni"
@@ -55,28 +77,50 @@
       "bloques": [
         {
           "tipo": "parrafo",
-          "texto": "Las fronteras económicas se borraron. Tu teléfono es diseñado en California, armado en China y vendido en México."
+          "texto": "La **globalización** es el proceso contemporáneo de creciente interconexión económica, financiera, tecnológica y cultural a escala planetaria: reduce barreras comerciales, fragmenta la producción en cadenas globales (un dispositivo puede diseñarse en Estados Unidos, ensamblarse en Asia y venderse en América Latina) y permite la circulación inmediata de información."
         },
         {
-          "tipo": "comparacion",
-          "items": [
-            {
-              "titulo": "💸 Neoliberalismo",
-              "descripcion": "Teoría económica: El Estado debe intervenir poco. Se privatizan empresas públicas y se fomenta el libre comercio.",
-              "tono": "exito"
-            },
-            {
-              "titulo": "🤝 Bloques Económicos",
-              "descripcion": "Los países se agrupan para comerciar:\n$\\bullet$ **Unión Europea (UE):** Moneda única (Euro).\n$\\bullet$ **TLCAN/T-MEC:** América del Norte.\n$\\bullet$ **Mercosur:** Sudamérica.",
-              "tono": "principal"
-            }
+          "tipo": "destacado",
+          "variante": "definicion",
+          "titulo": "💸 El Modelo Neoliberal",
+          "texto": "Consolidado desde finales del siglo XX frente al Estado interventor keynesiano, el **neoliberalismo** propone reducir la participación del Estado en la economía mediante la **privatización de empresas públicas**, la desregulación financiera, la disciplina fiscal y la apertura al **libre comercio** internacional."
+        },
+        {
+          "tipo": "tabla",
+          "titulo": "Principales bloques económicos regionales",
+          "columnas": [
+            "Bloque económico",
+            "Región e integrantes clave",
+            "Nivel de integración"
+          ],
+          "filas": [
+            [
+              "**Unión Europea (UE)**",
+              "Europa (consolidada con el **Tratado de Maastricht** en **1993**)",
+              "El bloque más avanzado del mundo: mercado único, instituciones políticas comunes, libre tránsito ciudadano y moneda única (**el euro** en la Eurozona)."
+            ],
+            [
+              "**TLCAN / T-MEC**",
+              "América del Norte (**México, Estados Unidos y Canadá**)",
+              "Zona de libre comercio vigente desde 1994 (actualizada como **T-MEC** en 2020) que reduce aranceles a bienes y servicios."
+            ],
+            [
+              "**Mercosur**",
+              "Sudamérica (**Brasil, Argentina, Uruguay y Paraguay**, entre otros)",
+              "Mercado Común del Sur (creado en 1991) orientado a la integración comercial y aduanera regional."
+            ]
           ]
         }
+      ],
+      "puntosClave": [
+        "La **globalización** integra mercados, cadenas productivas y flujos de información a escala planetaria.",
+        "El **neoliberalismo** promueve menor intervención estatal, **privatización de empresas públicas** y **libre comercio**.",
+        "La **Unión Europea (1993)** es el bloque más integrado (libre tránsito y **euro**), junto a acuerdos americanos como el **TLCAN/T-MEC** y el **Mercosur**."
       ]
     },
     {
       "id": "la-revolucion-digital",
-      "titulo": "La Revolución Digital",
+      "titulo": "La Revolución Digital y la Sociedad del Conocimiento",
       "niveles": [
         "prepa",
         "uni"
@@ -88,28 +132,34 @@
       "bloques": [
         {
           "tipo": "parrafo",
-          "texto": "El invento que cambió la humanidad más que el fuego: Internet."
+          "texto": "La masificación de **Internet y la World Wide Web** desde los años noventa —junto con la computación personal y la telefonía móvil— detonó la **Revolución Digital**, convirtiendo al planeta en una 'Aldea Global' hiperconectada. A diferencia de la sociedad industrial del siglo XIX centrada en fábricas y carbón, hoy predomina la **Sociedad del Conocimiento** (Era de la Información), cuyo motor principal es la generación, procesamiento y difusión de **datos, ciencia, software e innovación tecnológica**."
         },
         {
           "tipo": "comparacion",
+          "titulo": "Oportunidades y retos críticos de la era digital",
           "items": [
             {
-              "titulo": "Punto clave",
-              "descripcion": "💻",
+              "titulo": "🌐 Brecha digital",
+              "descripcion": "Aunque la tecnología amplió el acceso al saber y al comercio electrónico, profundizó una nueva desigualdad: la **brecha digital**, que separa a países y grupos sociales con conectividad, dispositivos y competencias tecnológicas de quienes quedan excluidos de oportunidades educativas y laborales.",
               "tono": "principal"
             },
             {
-              "titulo": "La Era de la Información",
-              "descripcion": "El conocimiento se democratizó. Pasamos de la sociedad industrial (fábricas) a la **Sociedad del Conocimiento** (datos). El mundo se convirtió en una \"Aldea Global\".",
-              "tono": "principal"
+              "titulo": "🤖 Automatización, IA y riesgos informativos",
+              "descripcion": "El auge de las redes sociales y la **inteligencia artificial** transforma el mercado laboral mediante la **automatización**, pero también plantea desafíos inéditos en **privacidad de datos personales**, **ciberseguridad**, polarización algorítmica y propagación viral de **desinformación**.",
+              "tono": "alerta"
             }
           ]
         }
+      ],
+      "puntosClave": [
+        "**Internet** y las telecomunicaciones digitales impulsaron la **Revolución Digital** y la transición hacia la **Sociedad del Conocimiento** (datos, ciencia y software).",
+        "La **brecha digital** refleja la desigualdad en el acceso a conectividad, dispositivos y competencias tecnológicas.",
+        "Las redes sociales y la **inteligencia artificial** conllevan retos en **automatización laboral, privacidad de datos, ciberseguridad y desinformación**."
       ]
     },
     {
       "id": "el-terrorismo-y-el-11-de-septiembre",
-      "titulo": "El Terrorismo y el 11 de Septiembre",
+      "titulo": "El Terrorismo Internacional y el 11 de Septiembre de 2001",
       "niveles": [
         "prepa",
         "uni"
@@ -121,14 +171,29 @@
       "bloques": [
         {
           "tipo": "parrafo",
-          "texto": "El enemigo ya no es un país con uniforme, sino grupos extremistas invisibles."
+          "texto": "El siglo XXI inauguró conflictos asimétricos protagonizados ya no solo por Estados regulares, sino por redes extremistas transnacionales. El punto de quiebre ocurrió el **11 de septiembre de 2001 (9/11)**, cuando la organización terrorista **Al-Qaeda** —dirigida entonces por **Osama bin Laden**— secuestró cuatro aviones comerciales para atacar las **Torres Gemelas** de Nueva York y el Pentágono."
         },
         {
-          "tipo": "destacado",
-          "variante": "advertencia",
-          "titulo": "✈️ 9/11 (2001)",
-          "texto": "El grupo Al-Qaeda (Osama Bin Laden) derriba las **Torres Gemelas** en Nueva York.\n**Consecuencia:** EE.UU. inicia la \"Guerra contra el Terror\", invadiendo Afganistán e Irak. Aumentan los controles de seguridad en todo el mundo."
+          "tipo": "pasos",
+          "titulo": "Consecuencias geopolíticas, militares y sociales del 11-S",
+          "lista": [
+            {
+              "titulo": "La 'Guerra contra el Terror': Afganistán (2001) e Irak (2003)",
+              "detalle": "En respuesta a los atentados, el gobierno de **George W. Bush** invadió **Afganistán (2001)** para combatir a Al-Qaeda y derrocar al régimen talibán que la albergaba. En **2003**, Estados Unidos encabezó la invasión de **Irak**, derrocando a **Saddam Hussein** bajo el argumento —posteriormente desmentido— de que poseía armas de destrucción masiva.",
+              "tono": "alerta"
+            },
+            {
+              "titulo": "Seguridad global frente a libertades civiles",
+              "detalle": "El 11-S endureció los controles aeroportuarios y migratorios en todo el mundo e impulsó leyes de vigilancia estatal ampliada (como la **Ley Patriota** o 'Patriot Act' en Estados Unidos), abriendo un debate permanente sobre el equilibrio entre **seguridad nacional** y **privacidad o libertades civiles**.",
+              "tono": "principal"
+            }
+          ]
         }
+      ],
+      "puntosClave": [
+        "El **11 de septiembre de 2001**, la red extremista **Al-Qaeda** (Osama bin Laden) perpetró los atentados contra las Torres Gemelas y el Pentágono.",
+        "En la **'Guerra contra el Terror'**, Estados Unidos invadió **Afganistán (2001)** e **Irak (2003)**.",
+        "El 11-S endureció controles aeroportuarios y migratorios e impulsó legislaciones de vigilancia (como la **Patriot Act**), tensionando seguridad y **libertades civiles**."
       ]
     }
   ]

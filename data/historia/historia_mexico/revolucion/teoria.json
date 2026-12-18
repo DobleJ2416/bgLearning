@@ -15,12 +15,21 @@
       "admision"
     ],
     "video": null,
-    "tags": []
+    "tags": [
+      "revolucion-mexicana",
+      "porfiriato",
+      "plan-de-san-luis",
+      "plan-de-ayala",
+      "decena-tragica",
+      "guerra-de-facciones",
+      "constitucion-de-1917",
+      "plan-de-agua-prieta"
+    ]
   },
   "secciones": [
     {
       "id": "antecedentes-el-porfiriato-el-villano",
-      "titulo": "Antecedentes: El Porfiriato (El Villano)",
+      "titulo": "Antecedentes: Contrastes del Porfiriato y Precursores (1876-1910)",
       "niveles": [
         "secundaria",
         "prepa",
@@ -33,33 +42,50 @@
       "bloques": [
         {
           "tipo": "parrafo",
-          "texto": "Porfirio Díaz gobernó 30 años con \"Orden y Progreso\". Hubo mucho crecimiento, pero a un costo terrible."
+          "texto": "Bajo el lema **'Orden y Progreso'**, **Porfirio Díaz** gobernó más de treinta años (1876-1911). Su régimen modernizó la infraestructura del país y trajo estabilidad financiera ('Paz Porfiriana'), pero a costa de una desigualdad extrema, represión social y cancelación de la democracia."
         },
         {
           "tipo": "comparacion",
+          "titulo": "Las dos caras del Porfiriato",
           "items": [
             {
-              "titulo": "📈 Lo Bueno (Progreso)",
-              "descripcion": "• Construcción de 20,000 km de vías férreas.\n• Inversión extranjera (petróleo, minería).\n• Estabilidad económica y paz (Paz Porfiriana).",
+              "titulo": "📈 Crecimiento económico e infraestructura",
+              "descripcion": "• Expansión de más de **20,000 km de vías férreas**, telégrafos y puertos.\n• Fuerte impulso a la **inversión extranjera** (minería, petróleo, bancos e industria textil).\n• Estabilidad económica y pacificación interna tras décadas de guerras civiles.",
               "tono": "exito"
             },
             {
-              "titulo": "📉 Lo Malo (Desigualdad)",
-              "descripcion": "• Latifundios: El 1% tenía el 97% de la tierra.\n• Tiendas de Raya (esclavitud por deudas).\n• Cero democracia (Díaz se reelegía siempre).",
+              "titulo": "📉 Desigualdad social y autoritarismo",
+              "descripcion": "• **Latifundios extremos:** la tierra se concentró en pocas manos (haciendas) despojando a comunidades campesinas e indígenas.\n• **Tiendas de raya:** sistema de endeudamiento perpetuo que sometía a los peones.\n• **Cero democracia:** reelecciones continuas, control de la prensa y represión política.",
+              "tono": "alerta"
+            }
+          ]
+        },
+        {
+          "tipo": "pasos",
+          "titulo": "Precursores obreros e ideológicos y la chispa de 1908",
+          "lista": [
+            {
+              "titulo": "Partido Liberal Mexicano (PLM) y huelgas de Cananea (1906) y Río Blanco (1907)",
+              "detalle": "Antes de 1910, los hermanos **Ricardo y Enrique Flores Magón** difundieron desde el periódico **'Regeneración'** el programa del **Partido Liberal Mexicano (1906)**, que exigía jornada de 8 horas, salario justo y reforma agraria (anticipando la Constitución de 1917). Ese descontento laboral estalló en las huelgas mineras de **Cananea (Sonora, 1906)** y textiles de **Río Blanco (Veracruz, 1907)**, ambas reprimidas violentamente por el régimen.",
               "tono": "alerta"
             },
             {
-              "titulo": "🔥 La Chispa: Entrevista Díaz-Creelman (1908)",
-              "descripcion": "Díaz dijo a un periodista gringo: \"México ya está listo para la democracia, no me reelegiré\". Madero le creyó, pero Díaz mintió y lo encarceló.",
+              "titulo": "Entrevista Díaz-Creelman (1908)",
+              "detalle": "Díaz declaró ante el periodista estadounidense James Creelman que México ya estaba maduro para la democracia y que se retiraría en 1910. Esto detonó la organización opositora y la candidatura de **Francisco I. Madero** (autor de 'La sucesión presidencial en 1910'); al incumplir Díaz su palabra, volver a reelegirse y encarcelar a Madero en San Luis Potosí, quedó cerrada la vía electoral.",
               "tono": "principal"
             }
           ]
         }
+      ],
+      "puntosClave": [
+        "El **Porfiriato** combinó modernización (**ferrocarriles** e inversión extranjera) con **latifundios**, **tiendas de raya**, represión y reelección indefinida.",
+        "Las huelgas de **Cananea (1906)** y **Río Blanco (1907)** y el **Partido Liberal Mexicano** de los **Flores Magón** fueron los grandes precursores sociales de la Revolución.",
+        "La **Entrevista Díaz-Creelman (1908)** abrió expectativas democráticas que Díaz rompió al reelegirse y encarcelar a Madero en 1910."
       ]
     },
     {
       "id": "etapa-maderista-el-inicio-1910-1913",
-      "titulo": "Etapa Maderista: El Inicio (1910-1913)",
+      "titulo": "Etapa Maderista: Plan de San Luis, Triunfo y Plan de Ayala (1910-1913)",
       "niveles": [
         "secundaria",
         "prepa",
@@ -72,19 +98,39 @@
       "bloques": [
         {
           "tipo": "parrafo",
-          "texto": "Francisco I. Madero, un hacendado rico pero demócrata, inicia la lucha. Su lema: \"Sufragio Efectivo, No Reelección\"."
+          "texto": "**Francisco I. Madero**, hacendado coahuilense de convicción democrática, encabezó el inicio de la Revolución bajo el lema **'Sufragio Efectivo, No Reelección'**."
         },
         {
-          "tipo": "destacado",
-          "variante": "ejemplo",
-          "titulo": "📜 Plan de San Luis (5 de Octubre 1910)",
-          "texto": "Madero convoca al pueblo a levantarse en armas el **20 de Noviembre de 1910** a las 6 de la tarde.\nEl desenlace rápido:\n• Pascual Orozco y Pancho Villa toman Ciudad Juárez.\n• Díaz renuncia (Tratados de Ciudad Juárez) y se va a Francia.\n• **Madero gana la presidencia (1911).**\n⚠️ **El Error:** Madero dejó al ejército de Díaz intacto y le dijo a Zapata: \"Espera para tus tierras\". Zapata se enojó y lanzó el **Plan de Ayala** (\"Tierra y Libertad\") contra Madero."
+          "tipo": "pasos",
+          "titulo": "Del llamado a las armas a la ruptura con el zapatismo",
+          "lista": [
+            {
+              "titulo": "Plan de San Luis (5 de octubre de 1910)",
+              "detalle": "Tras escapar de su prisión en San Luis Potosí hacia San Antonio, Texas, Madero redactó el **Plan de San Luis**, declarando nulas las elecciones de 1910 y convocando al pueblo a levantarse en armas el **20 de noviembre de 1910** a las 6 de la tarde.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Toma de Ciudad Juárez y Tratados de Ciudad Juárez (mayo de 1911)",
+              "detalle": "Las fuerzas norteñas de **Pascual Orozco** y **Francisco 'Pancho' Villa** tomaron Ciudad Juárez. Porfirio Díaz firmó los **Tratados de Ciudad Juárez**, renunció a la presidencia y partió al exilio en Francia; meses después, Madero ganó democráticamente la presidencia (1911).",
+              "tono": "exito"
+            },
+            {
+              "titulo": "Debilidad del maderismo y Plan de Ayala (noviembre de 1911)",
+              "detalle": "Al aceptar los Tratados de Ciudad Juárez, Madero licenció a las tropas revolucionarias pero **mantuvo intactos al ejército federal y a gran parte de la burocracia porfirista**, además de postergar el reparto agrario. Sintiéndose traicionado, **Emiliano Zapata** (Ejército Libertador del Sur) proclamó el **Plan de Ayala** bajo el lema **'Tierra y Libertad'**, desconociendo a Madero y exigiendo la restitución inmediata de tierras a los pueblos campesinos.",
+              "tono": "alerta"
+            }
+          ]
         }
+      ],
+      "puntosClave": [
+        "Con el **Plan de San Luis**, **Francisco I. Madero** convocó a la Revolución el **20 de noviembre de 1910** ('Sufragio Efectivo, No Reelección').",
+        "Los **Tratados de Ciudad Juárez (1911)** pusieron fin al Porfiriato, pero dejaron intacto al **ejército federal porfirista**.",
+        "**Emiliano Zapata** proclamó el **Plan de Ayala (1911)** ('Tierra y Libertad') desconociendo a Madero por aplazar la restitución de tierras."
       ]
     },
     {
       "id": "la-decena-tragica-y-huerta-el-usurpador",
-      "titulo": "La Decena Trágica y Huerta (El Usurpador)",
+      "titulo": "La Decena Trágica, Victoriano Huerta y el Plan de Guadalupe (1913-1914)",
       "niveles": [
         "secundaria",
         "prepa",
@@ -97,19 +143,34 @@
       "bloques": [
         {
           "tipo": "parrafo",
-          "texto": "La traición más vil de la historia. Febrero de 1913."
+          "texto": "En **febrero de 1913**, el gobierno democrático de Madero fue derrocado por un golpe de Estado militar conocido como la **Decena Trágica** (diez días de combates en la Ciudad de México) que desencadenó la etapa más sangrienta de la Revolución."
         },
         {
-          "tipo": "destacado",
-          "variante": "ejemplo",
-          "titulo": "💀 Golpe de Estado",
-          "texto": "El general **Victoriano Huerta** (jefe del ejército de Madero) lo traiciona, lo arresta y ordena asesinarlo junto al vicepresidente Pino Suárez.\n\nHuerta toma el poder. Todos los revolucionarios (Villa, Zapata, Carranza, Obregón) se unen para derrocar al \"Usurpador\"."
+          "tipo": "pasos",
+          "titulo": "De la traición de Huerta a la respuesta constitucionalista",
+          "lista": [
+            {
+              "titulo": "Pacto de la Embajada y golpe de Estado (febrero de 1913)",
+              "detalle": "El general **Victoriano Huerta** —a quien Madero había confiado la defensa del gobierno— traicionó al presidente al pactar con los rebeldes porfiristas (**Félix Díaz**) y el embajador estadounidense **Henry Lane Wilson** en el **Pacto de la Embajada (o de la Ciudadela)**. Huerta apresó y ordenó el asesinato de **Francisco I. Madero** y del vicepresidente **José María Pino Suárez**, usurpando la presidencia.",
+              "tono": "alerta"
+            },
+            {
+              "titulo": "Plan de Guadalupe (26 de marzo de 1913) y caída de Huerta (1914)",
+              "detalle": "En respuesta al usurpador, el gobernador de Coahuila, **Venustiano Carranza**, proclamó el **Plan de Guadalupe**, desconociendo a Huerta y creando el **Ejército Constitucionalista**. Todos los grandes frentes revolucionarios (**Carranza, Álvaro Obregón, Pancho Villa y Emiliano Zapata**) combatieron a Huerta hasta obligarlo a renunciar y huir del país en julio de 1914.",
+              "tono": "principal"
+            }
+          ]
         }
+      ],
+      "puntosClave": [
+        "En la **Decena Trágica (febrero de 1913)**, **Victoriano Huerta** ('El Usurpador') firmó el **Pacto de la Embajada** con Félix Díaz y **Henry Lane Wilson** y ordenó asesinar a Madero y Pino Suárez.",
+        "**Venustiano Carranza** respondió con el **Plan de Guadalupe (marzo de 1913)** creando el **Ejército Constitucionalista**.",
+        "La lucha conjunta de Carranza, Obregón, Villa y Zapata derrocó al régimen huertista en **1914**."
       ]
     },
     {
       "id": "la-guerra-de-facciones-todos-contra-todos-",
-      "titulo": "La Guerra de Facciones: Todos contra Todos (1914-1915)",
+      "titulo": "La Convención de Aguascalientes y la Guerra de Facciones (1914-1915)",
       "niveles": [
         "secundaria",
         "prepa",
@@ -122,18 +183,40 @@
       "bloques": [
         {
           "tipo": "parrafo",
-          "texto": "Ya no está Díaz, ya no está Huerta. Ahora los ganadores se pelean por la silla."
+          "texto": "Derrotado Victoriano Huerta, estalló la división interna entre los propios ganadores al debatirse el rumbo político y social del país en la **Soberana Convención de Aguascalientes (octubre de 1914)**."
+        },
+        {
+          "tipo": "comparacion",
+          "titulo": "Los dos bandos revolucionarios enfrentados",
+          "items": [
+            {
+              "titulo": "🚜 Convencionalistas (Villa y Zapata)",
+              "descripcion": "**Líderes:** **Emiliano Zapata** (Ejército Libertador del Sur) y **Francisco 'Pancho' Villa** (División del Norte).\n**Proyecto:** Exigían reformas sociales y agrarias inmediatas basadas en el **Plan de Ayala**. La Convención desconoció a Carranza y nombró presidente provisional a Eulalio Gutiérrez.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "⚖️ Constitucionalistas (Carranza y Obregón)",
+              "descripcion": "**Líderes:** **Venustiano Carranza** y el estratega militar **Álvaro Obregón**.\n**Proyecto:** Priorizaban restablecer primero el orden jurídico estatal y una nueva Constitución bajo el liderazgo de Carranza, quien desconoció a la Convención y se replegó a Veracruz.",
+              "tono": "exito"
+            }
+          ]
         },
         {
           "tipo": "destacado",
-          "variante": "ejemplo",
-          "texto": "🚜 Convencionalistas\n**Líderes:** Zapata (Sur) y Villa (Norte).\n**Buscan:** Reforma agraria inmediata y justicia social.\n**Sede:** Convención de Aguascalientes.\n\n⚖️ Constitucionalistas\n**Líderes:** Carranza y Álvaro Obregón.\n**Buscan:** Legalidad, una Constitución y orden.\n**Ejército:** Mejor organizado.\n\n**Resultado:** Obregón (Constitucionalista) destroza a Villa en la **Batalla de Celaya** (1915). Carranza gana."
+          "variante": "truco",
+          "titulo": "⚔️ El punto de quiebre: Batalla de Celaya (abril de 1915)",
+          "texto": "En los combates del Bajío en Guanajuato, **Álvaro Obregón** empleó tácticas defensivas modernas inspiradas en la Primera Guerra Mundial (trincheras, alambre de púas y ametralladoras) que destrozaron las cargas de caballería de la **División del Norte** de Pancho Villa. Esta derrota inclinó definitivamente la guerra a favor de los **Constitucionalistas** de Carranza."
         }
+      ],
+      "puntosClave": [
+        "En la **Convención de Aguascalientes (1914)** chocaron los **Convencionalistas** (Villa y Zapata, reforma agraria inmediata) contra los **Constitucionalistas** (Carranza y Obregón, orden jurídico estatal).",
+        "En la **Batalla de Celaya (abril de 1915)**, **Álvaro Obregón** derrotó decisivamente a Pancho Villa usando trincheras y ametralladoras.",
+        "El triunfo constitucionalista permitió a **Carranza** convocar al Congreso Constituyente."
       ]
     },
     {
       "id": "la-constitucion-de-1917-el-triunfo",
-      "titulo": "La Constitución de 1917 (El Triunfo)",
+      "titulo": "La Constitución Política de 1917: Pionera en Derechos Sociales",
       "niveles": [
         "secundaria",
         "prepa",
@@ -146,44 +229,44 @@
       "bloques": [
         {
           "tipo": "parrafo",
-          "texto": "Venustiano Carranza promulga la ley suprema que nos rige hoy. Fue la primera en el mundo con derechos sociales."
-        },
-        {
-          "tipo": "destacado",
-          "variante": "ejemplo",
-          "texto": "Artículos Clave (Pregunta de Examen):",
-          "titulo": "📅 5 de Febrero de 1917 (Querétaro)"
+          "texto": "Tras consolidar su triunfo militar, **Venustiano Carranza** convocó al Congreso Constituyente en **Querétaro**, donde el **5 de febrero de 1917** se promulgó la nueva Carta Magna que aún rige a México. Aunque Carranza provenía del bando moderado, los diputados más radicales lograron incorporar muchas demandas sociales de obreros y campesinos, convirtiéndola en la **primera constitución del mundo en consagrar derechos sociales**."
         },
         {
           "tipo": "pasos",
+          "titulo": "Los cuatro artículos fundamentales de 1917 (clave en admisión)",
           "lista": [
             {
-              "titulo": "Art. 3º",
-              "detalle": "Educación Laica, Gratuita y Obligatoria.",
+              "titulo": "Artículo 3° — Educación",
+              "detalle": "Establece que la educación impartida por el Estado debe ser **laica, gratuita y obligatoria**.",
               "tono": "definicion"
             },
             {
-              "titulo": "Art. 27º",
-              "detalle": "La tierra y recursos (petróleo) son de la Nación. (Base del reparto agrario).",
-              "tono": "definicion"
+              "titulo": "Artículo 27 — Tierra y recursos naturales",
+              "detalle": "Consagra la propiedad originaria de la **Nación** sobre tierras, aguas y recursos del subsuelo (**petróleo** y minerales), sentando la base jurídica del **reparto agrario** y la posterior expropiación petrolera.",
+              "tono": "exito"
             },
             {
-              "titulo": "Art. 123º",
-              "detalle": "Derechos laborales (8 horas, huelga, salario mínimo).",
-              "tono": "definicion"
+              "titulo": "Artículo 123 — Derechos laborales",
+              "detalle": "Reconoce garantías históricas para los trabajadores: **jornada máxima de 8 horas**, salario mínimo, descanso semanal, protección a mujeres y menores, derecho de sindicación y **derecho de huelga**.",
+              "tono": "principal"
             },
             {
-              "titulo": "Art. 130º",
-              "detalle": "Separación Iglesia-Estado (limitaciones a sacerdotes).",
-              "tono": "definicion"
+              "titulo": "Artículo 130 — Separación Iglesia-Estado",
+              "detalle": "Reafirma el carácter laico del Estado y establece regulaciones y límites estrictos a la participación política de las asociaciones religiosas y el clero.",
+              "tono": "alerta"
             }
           ]
         }
+      ],
+      "puntosClave": [
+        "**Venustiano Carranza** promulgó la **Constitución de 1917** el **5 de febrero** en Querétaro, primera en el mundo con garantías sociales.",
+        "**Art. 3°** = educación laica, gratuita y obligatoria · **Art. 27** = propiedad nacional de tierras, aguas y petróleo (reparto agrario).",
+        "**Art. 123** = derechos laborales (8 horas, salario mínimo, huelga) · **Art. 130** = separación Iglesia-Estado."
       ]
     },
     {
       "id": "el-juego-de-tronos-mexicano-final",
-      "titulo": "El Juego de Tronos Mexicano (Final)",
+      "titulo": "El Plan de Agua Prieta y el Fin de los Caudillos (1919-1928)",
       "niveles": [
         "secundaria",
         "prepa",
@@ -196,33 +279,50 @@
       "bloques": [
         {
           "tipo": "parrafo",
-          "texto": "La revolución se comió a sus hijos. Todos los grandes líderes murieron asesinados."
+          "texto": "La promulgación de la Constitución no detuvo de inmediato las disputas por el poder. Entre **1919 y 1928**, las rivalidades políticas derivaron en el asesinato de todos los grandes líderes revolucionarios, cerrando la era del caudillismo armado para dar paso al México institucional."
         },
         {
-          "tipo": "comparacion",
-          "items": [
-            {
-              "titulo": "Zapata (1919):",
-              "descripcion": "",
-              "tono": "principal"
-            },
-            {
-              "titulo": "Carranza (1920):",
-              "descripcion": "",
-              "tono": "principal"
-            },
-            {
-              "titulo": "Villa (1923):",
-              "descripcion": "",
-              "tono": "principal"
-            },
-            {
-              "titulo": "Obregón (1928):",
-              "descripcion": "",
-              "tono": "principal"
-            }
+          "tipo": "destacado",
+          "variante": "advertencia",
+          "titulo": "📜 El Plan de Agua Prieta (abril de 1920) y el Grupo Sonora",
+          "texto": "Cuando Venustiano Carranza intentó imponer a un sucesor civil (Ignacio Bonillas) bloqueando la candidatura de Álvaro Obregón, los generales sonorenses (**Álvaro Obregón, Plutarco Elías Calles y Adolfo de la Huerta**) proclamaron el **Plan de Agua Prieta**, desconociendo a Carranza. Fue el último levantamiento armado exitoso contra un presidente en México y dio inicio a la hegemonía política del **grupo Sonora**."
+        },
+        {
+          "tipo": "tabla",
+          "titulo": "Cronología del trágico desenlace de los caudillos revolucionarios",
+          "columnas": [
+            "Caudillo",
+            "Año y lugar del asesinato",
+            "Contexto histórico"
+          ],
+          "filas": [
+            [
+              "**Emiliano Zapata**",
+              "10 de abril de **1919** · **Hacienda de Chinameca, Morelos**",
+              "Emboscado a traición por el coronel carrancista Jesús Guajardo."
+            ],
+            [
+              "**Venustiano Carranza**",
+              "21 de mayo de **1920** · **Tlaxcalantongo, Puebla**",
+              "Asesinado mientras huía hacia Veracruz tras el levantamiento del **Plan de Agua Prieta**."
+            ],
+            [
+              "**Francisco 'Pancho' Villa**",
+              "20 de julio de **1923** · **Hidalgo del Parral, Chihuahua**",
+              "Emboscado en su automóvil años después de haber pactado su retiro a la hacienda de Canutillo."
+            ],
+            [
+              "**Álvaro Obregón**",
+              "17 de julio de **1928** · **Restaurante La Bombilla, CDMX**",
+              "Asesinado como presidente electo (tras reformar la ley para reelegirse) por el fanático religioso José de León Toral en plena Guerra Cristera, abriendo paso al Maximato."
+            ]
           ]
         }
+      ],
+      "puntosClave": [
+        "El **Plan de Agua Prieta (1920)** derrocó a Carranza y consolidó el predominio político del **grupo Sonora** (De la Huerta, Obregón y Calles).",
+        "Los cuatro grandes caudillos fueron asesinados: **Zapata** (Chinameca, 1919), **Carranza** (Tlaxcalantongo, 1920), **Villa** (Parral, 1923) y **Obregón** (La Bombilla, 1928).",
+        "El asesinato de **Obregón** en **1928** cerró la etapa caudillista y dio paso al **Maximato** y la creación del PNR."
       ]
     }
   ]

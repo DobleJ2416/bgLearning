@@ -15,7 +15,13 @@
       "admision"
     ],
     "video": null,
-    "tags": []
+    "tags": [
+      "ilustracion",
+      "13-colonias",
+      "revolucion-francesa",
+      "napoleon",
+      "revolucion-industrial"
+    ]
   },
   "secciones": [
     {
@@ -33,23 +39,34 @@
       "bloques": [
         {
           "tipo": "parrafo",
-          "texto": "Un movimiento intelectual (S. XVIII) que decía que la Razón (luz) debía acabar con la ignorancia y tiranía (oscuridad)."
+          "texto": "La **Ilustración** fue un movimiento intelectual del siglo XVIII que defendió el uso de la **razón** ('la luz') para combatir la ignorancia, el fanatismo religioso y el absolutismo monárquico. Su principal vehículo de difusión fue **La Enciclopedia**, dirigida por **Denis Diderot** y **Jean le Rond d'Alembert**, que recopiló el conocimiento científico, técnico y filosófico de la época bajo un espíritu crítico."
         },
         {
-          "tipo": "comparacion",
-          "items": [
+          "tipo": "pasos",
+          "titulo": "Los tres grandes pensadores políticos ilustrados",
+          "lista": [
             {
-              "titulo": "💡 La Enciclopedia",
-              "descripcion": "Diderot y D'Alembert recopilaron todo el conocimiento humano en libros para educar al pueblo. \"Saber es poder\".",
+              "titulo": "Barón de Montesquieu ('El espíritu de las leyes', 1748)",
+              "detalle": "Propuso la **división de poderes** (**Ejecutivo, Legislativo y Judicial**) para impedir que un solo gobernante concentrara toda la autoridad y establecer frenos y contrapesos.",
               "tono": "principal"
             },
             {
-              "titulo": "🧠 Los Pensadores",
-              "descripcion": "• **Montesquieu:** División de Poderes (Ejecutivo, Legislativo, Judicial).\n• **Rousseau:** Contrato Social (El pueblo tiene la soberanía, no el rey).\n• **Voltaire:** Libertad de expresión y tolerancia.",
-              "tono": "principal"
+              "titulo": "Jean-Jacques Rousseau ('El contrato social')",
+              "detalle": "Sostuvo que la **soberanía reside en el pueblo** (voluntad general) y no en el derecho divino del rey; el gobierno solo es legítimo si representa el acuerdo ciudadano.",
+              "tono": "exito"
+            },
+            {
+              "titulo": "Voltaire",
+              "detalle": "Combatió la censura y la intolerancia, defendiendo firmemente la **libertad de pensamiento, la libertad de expresión y la tolerancia religiosa**.",
+              "tono": "definicion"
             }
           ]
         }
+      ],
+      "puntosClave": [
+        "**La Enciclopedia** (Diderot y d'Alembert) recopiló y difundió el saber racional contra la ignorancia y el absolutismo.",
+        "**Montesquieu** propuso la **división de poderes** (Ejecutivo, Legislativo y Judicial).",
+        "**Rousseau** fundamentó la **soberanía popular** ('El contrato social') y **Voltaire** defendió la **libertad de expresión y la tolerancia**."
       ]
     },
     {
@@ -67,19 +84,40 @@
       "bloques": [
         {
           "tipo": "parrafo",
-          "texto": "El primer lugar donde pusieron en práctica las ideas de la Ilustración. Nacimiento de EE.UU."
+          "texto": "Las **13 Colonias** británicas de Norteamérica fueron el primer territorio donde las ideas ilustradas pasaron de los libros a la realidad política. Tras costear guerras europeas, la Corona británica (Jorge III) impuso nuevos **impuestos** (como el papel timbrado, el azúcar y el té) sin conceder a los colonos representación en el Parlamento británico, desatando protestas como el Motín del Té de Boston bajo la consigna 'Ningún impuesto sin representación'."
+        },
+        {
+          "tipo": "comparacion",
+          "titulo": "Protagonistas y documentos fundacionales",
+          "items": [
+            {
+              "titulo": "📜 4 de julio de 1776: Declaración de Independencia",
+              "descripcion": "Redactada principalmente por **Thomas Jefferson** (con el apoyo de Benjamin Franklin y otros líderes), proclamó los derechos naturales a la vida, la libertad y la búsqueda de la felicidad.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "🇺🇸 George Washington y la Constitución de 1787",
+              "descripcion": "**George Washington** comandó el Ejército Continental hasta la victoria y se convirtió en el **primer presidente**. La **Constitución de 1787** consolidó la primera república federal moderna con constitución escrita y división de poderes.",
+              "tono": "exito"
+            }
+          ]
         },
         {
           "tipo": "destacado",
-          "variante": "advertencia",
-          "titulo": "🇺🇸 4 de Julio de 1776",
-          "texto": "Los colonos ingleses se rebelaron contra el Rey Jorge III porque les cobraba impuestos (té, timbre) sin dejarles votar.\n**Líderes:** George Washington, Thomas Jefferson, Benjamin Franklin.\n**Importancia:** Fue la primera democracia moderna y ejemplo para la Revolución Francesa."
+          "variante": "truco",
+          "titulo": "Impacto global en Francia e Hispanoamérica",
+          "texto": "La independencia de Estados Unidos demostró que era posible derribar el dominio monárquico y gobernarse mediante una constitución ilustrada. Además, el enorme gasto militar que asumió **Francia** al apoyar a los colonos agravó su crisis fiscal y aceleró el estallido de la Revolución Francesa en 1789, sirviendo después de ejemplo para las independencias hispanoamericanas."
         }
+      ],
+      "puntosClave": [
+        "El detonante fue el cobro de **impuestos (timbre, té) sin representación parlamentaria** impuestos por Gran Bretaña.",
+        "**Thomas Jefferson** redactó la Declaración de Independencia (4 de julio de 1776) y **George Washington** lideró el ejército y fue el primer presidente.",
+        "Con la **Constitución de 1787**, Estados Unidos aplicó por primera vez en un Estado real la república federal y la división de poderes ilustrada."
       ]
     },
     {
       "id": "revolucion-francesa-1789-el-gran-cambio",
-      "titulo": "Revolución Francesa (1789): El Gran Cambio",
+      "titulo": "Revolución Francesa (1789): Fin del Antiguo Régimen",
       "niveles": [
         "secundaria",
         "prepa",
@@ -92,28 +130,34 @@
       "bloques": [
         {
           "tipo": "parrafo",
-          "texto": "El evento político más importante de la historia moderna. Acabó con el Antiguo Régimen."
+          "texto": "La **Revolución Francesa** derrumbó la monarquía absoluta y la sociedad estamental del Antiguo Régimen bajo el lema **'Libertad, Igualdad y Fraternidad'**, transformando la política contemporánea."
         },
         {
-          "tipo": "comparacion",
-          "items": [
+          "tipo": "pasos",
+          "titulo": "Momentos decisivos de la Revolución",
+          "lista": [
             {
-              "titulo": "🇫🇷 Libertad, Igualdad, Fraternidad",
-              "descripcion": "El pueblo de París, hambriento, toma la prisión de **La Bastilla (14 Julio 1789)**. El Rey Luis XVI y María Antonieta terminan en la guillotina.",
+              "titulo": "Toma de la Bastilla (14 de julio de 1789)",
+              "detalle": "El pueblo de París, golpeado por el hambre y los impuestos desiguales, asaltó la fortaleza y prisión real de **La Bastilla**, símbolo del absolutismo. El hecho marca el inicio simbólico de la revolución y la fiesta nacional francesa.",
               "tono": "principal"
             },
             {
-              "titulo": "📄 Declaración de los Derechos del Hombre",
-              "descripcion": "Documento base: Todos los hombres nacen libres e iguales ante la ley.",
-              "tono": "principal"
+              "titulo": "Declaración de los Derechos del Hombre y del Ciudadano (agosto de 1789)",
+              "detalle": "Abolió los privilegios feudales de nacimiento y estableció que **todos los seres humanos nacen libres e iguales en derechos ante la ley**, consagrando la soberanía nacional y la libertad de expresión.",
+              "tono": "exito"
             },
             {
-              "titulo": "🩸 El Terror",
-              "descripcion": "Robespierre toma el poder y guillotina a miles de \"enemigos\". Al final, él también fue guillotinado.",
-              "tono": "principal"
+              "titulo": "El Terror y la radicalización jacobina (1793-1794)",
+              "detalle": "Tras la abolición de la monarquía y la ejecución en la guillotina de **Luis XVI y María Antonieta**, la Convención dominada por los **jacobinos** de **Maximilien Robespierre** (Comité de Salvación Pública) suspendió garantías y persiguió en la guillotina a miles de sospechosos de contrarrevolución en medio de guerras externas y crisis interna, hasta que la reacción termidoriana depuso y guillotinó al propio Robespierre.",
+              "tono": "alerta"
             }
           ]
         }
+      ],
+      "puntosClave": [
+        "La **Toma de la Bastilla (14 de julio de 1789)** simboliza el inicio de la Revolución Francesa y la caída del Antiguo Régimen.",
+        "La **Declaración de 1789** consagró la igualdad jurídica ante la ley y eliminó los privilegios feudales de nacimiento.",
+        "**El Terror (1793-1794)** fue la etapa más radical encabezada por **Robespierre y los jacobinos**, marcada por la persecución masiva en la guillotina."
       ]
     },
     {
@@ -131,19 +175,40 @@
       "bloques": [
         {
           "tipo": "parrafo",
-          "texto": "Napoleón Bonaparte pone orden en el caos, se corona Emperador y conquista casi toda Europa."
+          "texto": "Tras años de inestabilidad interna, el general **Napoleón Bonaparte** tomó el poder mediante un golpe de Estado (1799) y se coronó emperador (1804). Aunque gobernó de forma autoritaria, expandió por gran parte de Europa varias reformas modernas heredadas de la Revolución."
+        },
+        {
+          "tipo": "comparacion",
+          "titulo": "Legado jurídico e impacto internacional",
+          "items": [
+            {
+              "titulo": "⚖️ Código Civil Napoleónico (1804)",
+              "descripcion": "Sistematizó principios liberales duraderos —**igualdad ante la ley**, protección a la **propiedad privada**, libertad de contratación y **Estado laico**— que sirvieron de modelo jurídico a numerosos países de Europa y América Latina.",
+              "tono": "exito"
+            },
+            {
+              "titulo": "🇪🇸 Invasión a España (1808) e Independencias Americanas",
+              "descripcion": "Al invadir España y forzar las abdicaciones de Bayona para imponer a su hermano **José Bonaparte**, Napoleón creó un **vacío de poder y crisis de legitimidad** en la monarquía española que detonó la formación de juntas autónomas y las **independencias de México e Hispanoamérica (1810)**.",
+              "tono": "alerta"
+            }
+          ]
         },
         {
           "tipo": "destacado",
-          "variante": "ejemplo",
-          "titulo": "🐎 La Expansión",
-          "texto": "Napoleón expandió las ideas liberales (Código Civil) a la fuerza.\nInvadió España en 1808 (lo que provocó la Independencia de México).\n**El Fin:** Fue derrotado definitivamente en la **Batalla de Waterloo (1815)**."
+          "variante": "advertencia",
+          "titulo": "🐎 El fin del Imperio: Batalla de Waterloo (1815)",
+          "texto": "Tras fracasar su campaña en Rusia y regresar brevemente en los Cien Días, Napoleón fue derrotado definitivamente el **18 de junio de 1815** en la **Batalla de Waterloo** (actual Bélgica) por una coalición británico-prusiana, siendo exiliado a la isla de Santa Elena."
         }
+      ],
+      "puntosClave": [
+        "El **Código Civil (1804)** consolidó la igualdad ante la ley, la propiedad privada y el Estado laico.",
+        "La **invasión napoleónica a España (1808)** impuso a José Bonaparte y generó un vacío de poder que detonó las independencias de México y América Latina.",
+        "Napoleón fue derrotado definitivamente en la **Batalla de Waterloo (1815)** y exiliado a Santa Elena."
       ]
     },
     {
       "id": "revolucion-industrial-s-xviii-xix",
-      "titulo": "Revolución Industrial (S. XVIII - XIX)",
+      "titulo": "La Revolución Industrial (Siglos XVIII - XIX)",
       "niveles": [
         "secundaria",
         "prepa",
@@ -156,23 +221,55 @@
       "bloques": [
         {
           "tipo": "parrafo",
-          "texto": "Mientras Francia cambiaba leyes, Inglaterra cambiaba herramientas. Dejamos de usar las manos y empezamos a usar máquinas."
+          "texto": "Nacida en **Gran Bretaña (Inglaterra)** a mediados del siglo XVIII, la **Revolución Industrial** sustituyó el trabajo manual artesanal por la producción mecanizada en fábricas. Su motor inicial fue la **máquina de vapor**, perfeccionada por **James Watt (1769)**, que empleaba carbón para mover telares mecánicos, barcos de vapor y locomotoras ferroviarias."
         },
         {
           "tipo": "comparacion",
+          "titulo": "Las dos nuevas clases sociales del capitalismo industrial",
           "items": [
             {
-              "titulo": "🏭 Máquina de Vapor",
-              "descripcion": "Perfeccionada por **James Watt**. Usaba carbón para mover telares y trenes.",
+              "titulo": "🏭 Burguesía industrial",
+              "descripcion": "Propietaria de los medios de producción (fábricas, maquinaria, ferrocarriles y capital financiero); acumuló poder económico y político.",
               "tono": "principal"
             },
             {
-              "titulo": "👥 Clases Sociales",
-              "descripcion": "Surgen dos nuevas clases rivales:\n**Burguesía:** Dueños de las fábricas (Ricos).\n**Proletariado:** Obreros que venden su trabajo (Pobres).",
-              "tono": "exito"
+              "titulo": "🛠️ Proletariado (Obreros asalariados)",
+              "descripcion": "Trabajadores urbanos que migraron del campo y vendían su fuerza de trabajo a cambio de un salario, inicialmente en jornadas extenuantes y sin derechos laborales.",
+              "tono": "alerta"
             }
           ]
+        },
+        {
+          "tipo": "tabla",
+          "titulo": "Primera vs. Segunda Revolución Industrial",
+          "columnas": [
+            "Aspecto",
+            "Primera Revolución Industrial (S. XVIII - inicios XIX)",
+            "Segunda Revolución Industrial (Finales S. XIX)"
+          ],
+          "filas": [
+            [
+              "**Países líderes**",
+              "**Gran Bretaña** (Inglaterra)",
+              "**Alemania, Estados Unidos** y Japón (además de Gran Bretaña)"
+            ],
+            [
+              "**Fuentes de energía**",
+              "**Carbón** y energía de **vapor**",
+              "**Electricidad** y **petróleo**"
+            ],
+            [
+              "**Materiales e innovaciones**",
+              "**Hierro**, máquina de vapor (James Watt), industria textil y ferrocarril",
+              "**Acero**, **motor de combustión interna**, industria química, telégrafo/teléfono y **producción en serie**"
+            ]
+          ]
         }
+      ],
+      "puntosClave": [
+        "La **Primera Revolución Industrial** nació en **Gran Bretaña**, impulsada por el carbón y la **máquina de vapor** de **James Watt**.",
+        "Consolidó dos clases sociales fundamentales: la **burguesía industrial** (dueña de fábricas y capital) y el **proletariado** (obreros asalariados).",
+        "La **Segunda Revolución Industrial** introdujo la **electricidad**, el **petróleo**, el **acero**, el motor de combustión interna y la **producción en serie**."
       ]
     }
   ]

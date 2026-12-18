@@ -15,12 +15,18 @@
       "admision"
     ],
     "video": null,
-    "tags": []
+    "tags": [
+      "primera-guerra-mundial",
+      "imperialismo",
+      "paz-armada",
+      "trincheras",
+      "tratado-de-versalles"
+    ]
   },
   "secciones": [
     {
       "id": "el-imperialismo-finales-s-xix",
-      "titulo": "El Imperialismo (Finales S. XIX)",
+      "titulo": "El Imperialismo y las Rivalidades Europeas (Finales del S. XIX)",
       "niveles": [
         "secundaria",
         "prepa",
@@ -33,19 +39,40 @@
       "bloques": [
         {
           "tipo": "parrafo",
-          "texto": "Las potencias europeas se repartieron África y Asia como si fuera un pastel. Necesitaban materias primas para sus fábricas."
+          "texto": "A finales del siglo XIX, el auge de la Segunda Revolución Industrial impulsó a las potencias europeas a expandirse sobre África y Asia (**imperialismo**). Su motivación económica principal fue asegurar **materias primas baratas**, mano de obra y **mercados exclusivos** donde colocar su producción industrial e invertir capitales."
         },
         {
           "tipo": "destacado",
           "variante": "truco",
-          "titulo": "🌍 Conferencia de Berlín (1884)",
-          "texto": "Las potencias se reunieron para dividir África. Inglaterra y Francia se llevaron la mayor parte. Alemania llegó tarde al reparto y quería más (esto causó rencor)."
+          "titulo": "🌍 Conferencia de Berlín (1884-1885)",
+          "texto": "Convocada con el canciller alemán **Otto von Bismarck** como anfitrión, reunió a las potencias europeas para fijar reglas y fronteras artificiales en el **reparto colonial de África**. Gran Bretaña y Francia obtuvieron los mayores imperios, mientras **Alemania**, llegada tarde al reparto, exigió mayor protagonismo colonial, agravando las fricciones."
+        },
+        {
+          "tipo": "comparacion",
+          "titulo": "Dos rivalidades europeas profundas previas a 1914",
+          "items": [
+            {
+              "titulo": "⚓ Pugna naval y comercial anglo-alemana",
+              "descripcion": "El rápido crecimiento industrial y la construcción de una poderosa flota alemana desafiaron la supremacía marítima y comercial de **Gran Bretaña**.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "🇫🇷 Revanchismo francés por Alsacia y Lorena",
+              "descripcion": "**Francia** mantenía un fuerte resentimiento hacia Alemania tras perder las estratégicas regiones fronterizas de **Alsacia y Lorena** en la guerra franco-prusiana (1871).",
+              "tono": "alerta"
+            }
+          ]
         }
+      ],
+      "puntosClave": [
+        "El **imperialismo** buscó garantizar **materias primas, mano de obra y mercados** para las potencias industriales europeas.",
+        "La **Conferencia de Berlín (1884-1885)** repartió África entre Europa y acentuó la tensión colonial con Alemania.",
+        "La **rivalidad naval anglo-alemana** y el **revanchismo francés por Alsacia y Lorena (1871)** prepararon el terreno del conflicto."
       ]
     },
     {
       "id": "la-paz-armada-y-las-alianzas",
-      "titulo": "La Paz Armada y las Alianzas",
+      "titulo": "La Paz Armada (1871-1914) y los Bloques de Alianzas",
       "niveles": [
         "secundaria",
         "prepa",
@@ -58,28 +85,34 @@
       "bloques": [
         {
           "tipo": "parrafo",
-          "texto": "Europa vivía en paz, pero fabricaba armas en secreto. Se formaron dos equipos rivales:"
+          "texto": "Entre 1871 y 1914 Europa vivió la llamada **Paz Armada**: aunque no estalló una guerra directa entre las grandes potencias occidentales, cada país impulsó una intensa **carrera armamentista**, exaltó el nacionalismo y tejió pactos militares defensivos que dividieron al continente en dos bloques rivales."
         },
         {
           "tipo": "comparacion",
+          "titulo": "Los dos bloques militares al estallar la guerra (1914)",
           "items": [
             {
-              "titulo": "🇩🇪 Triple Alianza",
-              "descripcion": "\"Potencias Centrales\"\n1. Alemania\n2. Imperio Austrohúngaro\n3. Italia (Se cambió de bando después).",
+              "titulo": "🇩🇪 Triple Alianza / Potencias Centrales",
+              "descripcion": "Integrada originalmente por **Alemania**, el **Imperio Austrohúngaro** e **Italia**.\nAl iniciar la guerra en 1914, **Italia** se declaró neutral alegando que el pacto era defensivo y en **1915 cambió de bando** hacia la Entente (Tratado de Londres). En su lugar, el **Imperio Otomano** y **Bulgaria** se unieron a Alemania y Austria-Hungría como **Potencias Centrales**.",
               "tono": "alerta"
             },
             {
-              "titulo": "🇬🇧 Triple Entente",
-              "descripcion": "\"Los Aliados\"\n1. Inglaterra\n2. Francia\n3. Rusia (Salió en 1917).\n*(EE.UU. entró al final)*.",
+              "titulo": "🇬🇧 Triple Entente / Los Aliados",
+              "descripcion": "Conformada en 1914 por **Francia**, **Gran Bretaña (Inglaterra)** y el **Imperio Ruso**.\nA lo largo del conflicto se sumaron Japón, Italia (1915) y **Estados Unidos (1917)**, el mismo año en que Rusia comenzó su salida debido a su revolución interna.",
               "tono": "principal"
             }
           ]
         }
+      ],
+      "puntosClave": [
+        "La **Paz Armada (1871-1914)** combinó ausencia de guerras directas entre potencias con **rearme masivo** y pactos militares.",
+        "La **Triple Entente** (1914) agrupó a **Francia, Gran Bretaña y Rusia**; Estados Unidos se integró en 1917.",
+        "**Italia** dejó la **Triple Alianza** y pasó a la Entente en 1915, mientras el **Imperio Otomano** y **Bulgaria** se sumaron a las Potencias Centrales."
       ]
     },
     {
       "id": "el-detonante-la-chispa",
-      "titulo": "El Detonante (La Chispa)",
+      "titulo": "Los Balcanes, el Detonante de Sarajevo y el Plan Schlieffen",
       "niveles": [
         "secundaria",
         "prepa",
@@ -92,28 +125,39 @@
       "bloques": [
         {
           "tipo": "parrafo",
-          "texto": "Todo explotó en los Balcanes, el \"polvorín de Europa\"."
+          "texto": "A inicios del siglo XX, la península de los **Balcanes** era llamada el **'polvorín de Europa'** debido al choque entre los nacionalismos locales (como el paneslavismo de **Serbia**, respaldado por Rusia) y las ambiciones territoriales de los imperios **Austrohúngaro, Ruso y Otomano**."
         },
         {
-          "tipo": "comparacion",
-          "items": [
+          "tipo": "pasos",
+          "titulo": "La cadena que encendió la guerra en el verano de 1914",
+          "lista": [
             {
-              "titulo": "Punto clave",
-              "descripcion": "🔫",
+              "titulo": "1. Asesinato en Sarajevo (28 de junio de 1914)",
+              "detalle": "El archiduque **Francisco Fernando**, heredero al trono del Imperio Austrohúngaro, fue asesinado en Sarajevo por el nacionalista serbobosnio **Gavrilo Princip**. Fue el detonante inmediato del conflicto.",
+              "tono": "alerta"
+            },
+            {
+              "titulo": "2. Activación en cadena de las alianzas (Crisis de julio)",
+              "detalle": "Austria-Hungría declaró la guerra a Serbia; Rusia movilizó su ejército en defensa de Serbia; Alemania respaldó a Austria-Hungría y declaró la guerra a Rusia y luego a Francia.",
               "tono": "principal"
             },
             {
-              "titulo": "Asesinato en Sarajevo (28 Junio 1914)",
-              "descripcion": "El Archiduque **Francisco Fernando** (heredero de Austria) fue asesinado por un nacionalista serbio. Austria le declara la guerra a Serbia, y las alianzas se activan en cadena.",
-              "tono": "principal"
+              "titulo": "3. Plan Schlieffen e invasión de Bélgica (agosto de 1914)",
+              "detalle": "Para evitar pelear simultáneamente en dos frentes (Francia y Rusia), Alemania aplicó el **Plan Schlieffen** e invadió la neutral **Bélgica** buscando rodear París con rapidez. La violación de la neutralidad belga provocó la **declaración de guerra de Gran Bretaña** el 4 de agosto de 1914.",
+              "tono": "alerta"
             }
           ]
         }
+      ],
+      "puntosClave": [
+        "Los **Balcanes** eran el 'polvorín de Europa' por el choque de nacionalismos eslavos y las ambiciones de Austria-Hungría, Rusia y el Imperio Otomano.",
+        "El **asesinato del archiduque Francisco Fernando** en Sarajevo (**28 de junio de 1914**) fue el detonante inmediato de la guerra.",
+        "Al ejecutar el **Plan Schlieffen** e invadir la neutral **Bélgica**, Alemania provocó la entrada de **Gran Bretaña** al conflicto."
       ]
     },
     {
       "id": "guerra-de-trincheras-1915-1917",
-      "titulo": "Guerra de Trincheras (1915-1917)",
+      "titulo": "Guerra de Trincheras, Tecnología Bélica y el Giro de 1917",
       "niveles": [
         "secundaria",
         "prepa",
@@ -126,38 +170,55 @@
       "bloques": [
         {
           "tipo": "parrafo",
-          "texto": "La guerra se estancó. Cavaron zanjas kilométricas y vivieron entre lodo, ratas y gas mostaza."
-        },
-        {
-          "tipo": "destacado",
-          "variante": "ejemplo",
-          "texto": "Nuevas Tecnologías de Muerte"
+          "texto": "Al fracasar la ofensiva relámpago alemana en 1914, el frente occidental se estancó durante años en una red de zanjas desde Suiza hasta el Mar del Norte. El poder defensivo de las **ametralladoras, el alambre de púas y la artillería pesada** convirtió la lucha en una brutal **guerra de desgaste** (con batallas como **Verdún** y **el Somme**, que dejaron cientos de miles de bajas por mínimos avances territoriales)."
         },
         {
           "tipo": "pasos",
+          "titulo": "Innovaciones bélicas estrenadas a gran escala",
           "lista": [
             {
-              "titulo": "Gas Tóxico",
-              "detalle": "Obligó al uso de máscaras.",
-              "tono": "definicion"
+              "titulo": "Gases tóxicos (armas químicas)",
+              "detalle": "El uso de cloro y **gas mostaza** en las trincheras obligó a equipar a los soldados con máscaras antigás.",
+              "tono": "alerta"
             },
             {
-              "titulo": "Tanque",
-              "detalle": "Invento inglés para cruzar trincheras.",
-              "tono": "definicion"
+              "titulo": "Tanques blindados y aviación de combate",
+              "detalle": "Los británicos introdujeron el **tanque** para cruzar zanjas y alambre de púas, mientras los aviones pasaron del reconocimiento a los primeros duelos aéreos.",
+              "tono": "principal"
             },
             {
-              "titulo": "Submarino",
-              "detalle": "Alemania hundía barcos (como el Lusitania), lo que provocó que EE.UU. entrara a la guerra.",
+              "titulo": "Submarinos alemanes (U-Boots)",
+              "detalle": "Alemania atacó buques mercantes y de pasajeros (como el hundimiento del **Lusitania** en 1915) para asfixiar el suministro británico, tensando al máximo su relación con Estados Unidos.",
               "tono": "definicion"
             }
           ]
+        },
+        {
+          "tipo": "comparacion",
+          "titulo": "1917: El año decisivo que inclinó la balanza",
+          "items": [
+            {
+              "titulo": "🇷🇺 Salida de Rusia (Revolución Bolchevique)",
+              "descripcion": "Tras el estallido de la Revolución Rusa en 1917, el nuevo gobierno bolchevique negoció la retirada de la guerra, formalizada mediante el **Tratado de Brest-Litovsk (1918)**.",
+              "tono": "alerta"
+            },
+            {
+              "titulo": "🇺🇸 Entrada de Estados Unidos",
+              "descripcion": "La **guerra submarina irrestricta** alemana y la intercepción del **Telegrama Zimmermann** (en el que Alemania proponía una alianza militar a México) llevaron a EE.UU. a sumarse a la Entente en abril de 1917, aportando tropas y recursos decisivos.",
+              "tono": "exito"
+            }
+          ]
         }
+      ],
+      "puntosClave": [
+        "La **guerra de trincheras (1915-1917)** estancó el frente occidental en combates de desgaste como **Verdún y el Somme**.",
+        "Se estrenaron a gran escala **gases tóxicos, tanques blindados, submarinos (U-Boots)** y **aviación de combate**.",
+        "En **1917**, Rusia se encaminó a salir (**Tratado de Brest-Litovsk**) y **Estados Unidos** entró por la guerra submarina irrestricta y el **Telegrama Zimmermann**."
       ]
     },
     {
       "id": "el-fin-tratado-de-versalles-1919",
-      "titulo": "El Fin: Tratado de Versalles (1919)",
+      "titulo": "El Fin de la Guerra, el Tratado de Versalles (1919) y sus Consecuencias",
       "niveles": [
         "secundaria",
         "prepa",
@@ -170,14 +231,45 @@
       "bloques": [
         {
           "tipo": "parrafo",
-          "texto": "Alemania pierde. Los ganadores la castigan brutalmente, sembrando la semilla de la Segunda Guerra Mundial."
+          "texto": "Agotada militar y económicamente, Alemania firmó el armisticio el 11 de noviembre de 1918. Aunque el presidente estadounidense **Woodrow Wilson** propuso sus moderados **14 Puntos** para una paz equilibrada, en la Conferencia de París prevaleció una postura punitiva que quedó plasmada en el **Tratado de Versalles (1919)**."
         },
         {
           "tipo": "destacado",
-          "variante": "ejemplo",
-          "titulo": "📜 El Castigo a Alemania",
-          "texto": "1. Perdió sus colonias y territorio.\n2. Se le prohibió tener ejército grande.\n3. Tuvo que pagar una **deuda impagable** a los ganadores.\nEsto humilló a los alemanes y facilitó el ascenso de Hitler años después."
+          "variante": "advertencia",
+          "titulo": "📜 Sanciones del Tratado de Versalles a Alemania",
+          "texto": "• **Pérdidas territoriales:** perdió todas sus colonias y devolvió **Alsacia y Lorena** a Francia, además de ceder tierras a la restaurada Polonia.\n• **Desmilitarización:** su ejército quedó restringido al mínimo y se le prohibió poseer fuerza aérea y submarinos.\n• **Cláusula de culpabilidad y reparaciones:** se la declaró responsable de la guerra y se le impusieron **reparaciones económicas asfixiantes**."
+        },
+        {
+          "tipo": "tabla",
+          "titulo": "Transformaciones geopolíticas del orden de posguerra",
+          "columnas": [
+            "Ámbito",
+            "Cambio principal tras 1919"
+          ],
+          "filas": [
+            [
+              "**Mapa de Europa y Medio Oriente**",
+              "Desaparecieron **cuatro imperios** (**Alemán, Austrohúngaro, Otomano y Ruso**) y nacieron nuevos Estados como **Polonia, Checoslovaquia y Yugoslavia**."
+            ],
+            [
+              "**Equilibrio económico global**",
+              "Europa quedó devastada y endeudada, consolidándose **Estados Unidos** como principal potencia financiera e industrial."
+            ],
+            [
+              "**Organismo internacional**",
+              "Se fundó la **Sociedad de Naciones** (antecedente de la ONU de 1945) para preservar la paz, pero nació débil porque careció de fuerza militar y el propio **EE.UU. no ingresó**."
+            ],
+            [
+              "**Semilla de un nuevo conflicto**",
+              "La humillación de Versalles y la crisis económica alimentaron el **revanchismo ultranacionalista** en Alemania, capitalizado años después por **Adolf Hitler**."
+            ]
+          ]
         }
+      ],
+      "puntosClave": [
+        "El **Tratado de Versalles (1919)** impuso a Alemania pérdida de territorios y colonias, desmilitarización, cláusula de culpabilidad y cuantiosas reparaciones.",
+        "Colapsaron los imperios **Alemán, Austrohúngaro, Otomano y Ruso**, surgieron nuevos Estados europeos y se creó la **Sociedad de Naciones**.",
+        "La dureza punitiva de Versalles y la debilidad de la **Sociedad de Naciones** (sin participación de EE.UU.) sembraron las condiciones para la Segunda Guerra Mundial."
       ]
     }
   ]

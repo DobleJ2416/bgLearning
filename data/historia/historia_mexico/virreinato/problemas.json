@@ -16,38 +16,22 @@
         "admision"
       ],
       "subtema": "Caída de Tenochtitlan",
-      "seccionTeoriaId": null,
+      "seccionTeoriaId": "la-caida-de-tenochtitlan-13-agosto-1521",
       "enunciado": {
-        "texto": "¿En qué fecha cayó la ciudad de México-Tenochtitlan ante las tropas de Hernán Cortés, marcando el fin del imperio mexica?",
+        "texto": "¿En qué fecha cayó la ciudad de **México-Tenochtitlan** ante las fuerzas de Hernán Cortés y sus aliados indígenas, marcando el fin del imperio mexica?",
         "formula": null,
         "imagen": null
       },
       "opciones": [
-        {
-          "id": "a",
-          "texto": "12 de Octubre de 1492",
-          "esFormula": false
-        },
-        {
-          "id": "b",
-          "texto": "16 de Septiembre de 1810",
-          "esFormula": false
-        },
-        {
-          "id": "c",
-          "texto": "13 de Agosto de 1521",
-          "esFormula": false
-        },
-        {
-          "id": "d",
-          "texto": "5 de Mayo de 1862",
-          "esFormula": false
-        }
+        { "id": "a", "texto": "12 de octubre de 1492", "esFormula": false },
+        { "id": "b", "texto": "16 de septiembre de 1810", "esFormula": false },
+        { "id": "c", "texto": "13 de agosto de 1521", "esFormula": false },
+        { "id": "d", "texto": "5 de mayo de 1862", "esFormula": false }
       ],
       "correcta": "c",
-      "pista": null,
+      "pista": "Ocurrió a inicios del siglo XVI, tras un sitio de casi 90 días y la captura del último Tlatoani, Cuauhtémoc.",
       "explicacion": {
-        "texto": "📅 Pista: Siglo XVI\nTras meses de sitio, hambre y viruela, el último Tlatoani, **Cuauhtémoc**, se rindió el **13 de agosto de 1521**. Esta fecha marca el nacimiento de la Nueva España."
+        "texto": "Tras meses de asedio, hambre y la epidemia de viruela, el último Tlatoani mexica, **Cuauhtémoc**, fue capturado el **13 de agosto de 1521**, fecha que simboliza la caída de Tenochtitlan y el inicio del dominio español en Nueva España."
       }
     },
     {
@@ -64,38 +48,22 @@
         "admision"
       ],
       "subtema": "Sistema de Castas",
-      "seccionTeoriaId": null,
+      "seccionTeoriaId": "sociedad-de-castas-limpieza-de-sangre",
       "enunciado": {
         "texto": "En la jerarquía social de la Nueva España, ¿cómo se les llamaba a los hijos de españoles nacidos en América?",
         "formula": null,
         "imagen": null
       },
       "opciones": [
-        {
-          "id": "a",
-          "texto": "Mestizos",
-          "esFormula": false
-        },
-        {
-          "id": "b",
-          "texto": "Criollos",
-          "esFormula": false
-        },
-        {
-          "id": "c",
-          "texto": "Peninsulares",
-          "esFormula": false
-        },
-        {
-          "id": "d",
-          "texto": "Mulatos",
-          "esFormula": false
-        }
+        { "id": "a", "texto": "Mestizos", "esFormula": false },
+        { "id": "b", "texto": "Criollos", "esFormula": false },
+        { "id": "c", "texto": "Peninsulares", "esFormula": false },
+        { "id": "d", "texto": "Mulatos", "esFormula": false }
       ],
       "correcta": "b",
-      "pista": null,
+      "pista": "Tenían ascendencia española y con frecuencia riqueza y educación, pero estaban relegados de los cargos políticos más altos.",
       "explicacion": {
-        "texto": "🎩 Pista: Ricos pero sin Poder\nLos **Criollos** eran \"españoles de segunda\". Tenían dinero y educación, pero la Corona no les dejaba ocupar los cargos más altos (Virrey, Obispo), reservados solo para los Peninsulares. Este resentimiento causó la Independencia."
+        "texto": "Los **criollos** eran hijos de españoles nacidos en territorio americano. Aunque poseían haciendas, minas y formación académica, la Corona reservaba los puestos de mayor jerarquía (Virrey, oidores, altos cargos eclesiásticos) para los **peninsulares**, generando el resentimiento que impulsó la Independencia."
       }
     },
     {
@@ -111,39 +79,23 @@
         "escolar",
         "admision"
       ],
-      "subtema": "Instituciones Coloniales",
-      "seccionTeoriaId": null,
+      "subtema": "Instituciones Coloniales en España",
+      "seccionTeoriaId": "estructura-politica-obedezco-pero-no-cumpl",
       "enunciado": {
-        "texto": "¿Qué institución, ubicada en España, se encargaba de elaborar las leyes y nombrar funcionarios para las colonias americanas?",
+        "texto": "¿Qué institución, ubicada en España, se encargaba de elaborar las leyes para América, asesorar al Rey y proponer el nombramiento de virreyes y altos funcionarios coloniales?",
         "formula": null,
         "imagen": null
       },
       "opciones": [
-        {
-          "id": "a",
-          "texto": "La Real Audiencia",
-          "esFormula": false
-        },
-        {
-          "id": "b",
-          "texto": "El Virreinato",
-          "esFormula": false
-        },
-        {
-          "id": "c",
-          "texto": "El Real Consejo de Indias",
-          "esFormula": false
-        },
-        {
-          "id": "d",
-          "texto": "La Santa Inquisición",
-          "esFormula": false
-        }
+        { "id": "a", "texto": "La Real Audiencia", "esFormula": false },
+        { "id": "b", "texto": "El Ayuntamiento o Cabildo", "esFormula": false },
+        { "id": "c", "texto": "El Real Consejo de Indias", "esFormula": false },
+        { "id": "d", "texto": "El Tribunal de la Santa Inquisición", "esFormula": false }
       ],
       "correcta": "c",
-      "pista": null,
+      "pista": "Actuaba como el 'cerebro' legislativo y administrativo de la Corona para sus posesiones americanas, a diferencia de la Real Audiencia que operaba dentro de Nueva España.",
       "explicacion": {
-        "texto": "👑 Pista: El Cerebro del Rey\nEl Rey no podía hacerlo todo solo. El **Real Consejo de Indias** era su brazo derecho administrativo y legislativo para América. La Real Audiencia, en cambio, estaba EN México y era un tribunal de justicia."
+        "texto": "El **Real Consejo de Indias** radicaba en España y era el máximo órgano asesor y legislativo del Rey para los territorios americanos (redactaba las Leyes de Indias y nombraba funcionarios), mientras que la **Real Audiencia** funcionaba en Nueva España como tribunal superior de justicia."
       }
     },
     {
@@ -160,38 +112,22 @@
         "admision"
       ],
       "subtema": "Reformas Borbónicas",
-      "seccionTeoriaId": null,
+      "seccionTeoriaId": "reformas-borbonicas-finales-s-xviii",
       "enunciado": {
-        "texto": "¿Cuál fue el objetivo principal de las **Reformas Borbónicas** implementadas por el rey Carlos III a finales del siglo XVIII?",
+        "texto": "¿Cuál fue el objetivo principal de las **Reformas Borbónicas** implementadas por la Corona española —especialmente bajo el rey **Carlos III**— a finales del siglo XVIII?",
         "formula": null,
         "imagen": null
       },
       "opciones": [
-        {
-          "id": "a",
-          "texto": "Darle la independencia a México.",
-          "esFormula": false
-        },
-        {
-          "id": "b",
-          "texto": "Centralizar el poder y aumentar la recaudación económica para la Corona.",
-          "esFormula": false
-        },
-        {
-          "id": "c",
-          "texto": "Permitir el libre culto religioso.",
-          "esFormula": false
-        },
-        {
-          "id": "d",
-          "texto": "Restituir las tierras a los indígenas.",
-          "esFormula": false
-        }
+        { "id": "a", "texto": "Conceder la independencia política gradual a la Nueva España.", "esFormula": false },
+        { "id": "b", "texto": "Centralizar el control político y administrativo, modernizar la colonia y aumentar la recaudación económica para la Corona.", "esFormula": false },
+        { "id": "c", "texto": "Establecer la libertad de culto religioso y suprimir el cobro de impuestos.", "esFormula": false },
+        { "id": "d", "texto": "Restituir la propiedad de todas las minas y haciendas a los pueblos indígenas.", "esFormula": false }
       ],
       "correcta": "b",
-      "pista": null,
+      "pista": "España buscaba recuperar recursos tras sus guerras europeas reduciendo la autonomía del virrey, de la Iglesia y de las élites locales.",
       "explicacion": {
-        "texto": "💰 Pista: Exprimir la Colonia\nEspaña estaba en crisis y necesitaba dinero. Las reformas buscaron retomar el control total, quitando poder a los criollos y a la Iglesia (expulsión de Jesuitas) y aumentando impuestos. Fueron muy impopulares."
+        "texto": "Las **Reformas Borbónicas** buscaron reforzar el control directo de la Corona, incrementar los ingresos fiscales y frenar el poder acumulado por el virrey, los criollos y la Iglesia, provocando un profundo malestar en la sociedad novohispana."
       }
     },
     {
@@ -207,39 +143,343 @@
         "escolar",
         "admision"
       ],
-      "subtema": "Economía Novohispana",
-      "seccionTeoriaId": null,
+      "subtema": "Economía Novohispana y Minería",
+      "seccionTeoriaId": "economia-plata-y-monopolio",
       "enunciado": {
-        "texto": "¿Qué actividad económica fue el motor principal de la Nueva España y la razón del surgimiento de ciudades como Guanajuato y Zacatecas?",
+        "texto": "¿Qué actividad económica fue el eje articulador del mercantilismo en la Nueva España, financió las guerras europeas de la Corona e impulsó la fundación de ciudades como **Zacatecas, Guanajuato y Taxco** junto con el **Camino Real de Tierra Adentro**?",
         "formula": null,
         "imagen": null
       },
       "opciones": [
-        {
-          "id": "a",
-          "texto": "La Agricultura (Maíz)",
-          "esFormula": false
-        },
-        {
-          "id": "b",
-          "texto": "La Ganadería",
-          "esFormula": false
-        },
-        {
-          "id": "c",
-          "texto": "La Industria Textil",
-          "esFormula": false
-        },
-        {
-          "id": "d",
-          "texto": "La Minería (Plata)",
-          "esFormula": false
-        }
+        { "id": "a", "texto": "La agricultura de subsistencia basada únicamente en el maíz.", "esFormula": false },
+        { "id": "b", "texto": "La ganadería extensiva de exportación hacia Asia.", "esFormula": false },
+        { "id": "c", "texto": "La industria manufacturera textil en obrajes urbanos.", "esFormula": false },
+        { "id": "d", "texto": "La minería de metales preciosos, principalmente la extracción de plata.", "esFormula": false }
       ],
       "correcta": "d",
-      "pista": null,
+      "pista": "La riqueza extraída de estas vetas motivó la colonización del norte y convirtió al peso de plata novohispano en moneda de circulación global.",
       "explicacion": {
-        "texto": "⛏️ Pista: Metales Preciosos\nLa Corona Española estaba obsesionada con los metales. La **Minería** de plata fue la actividad que generó más riqueza, desarrolló caminos (Camino Real de Tierra Adentro) y fundó las ciudades más ricas del norte."
+        "texto": "La **minería de plata** fue el motor económico de la Nueva España: detonó la expansión hacia el norte, articuló circuitos agrícolas y ganaderos para abastecer los reales de minas (**Zacatecas, Guanajuato, Taxco**) y sostuvo el tesoro imperial español."
+      }
+    },
+    {
+      "id": "hist-historia-mex-virreinato-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "La Ruta de Cortés y sus Traductores",
+      "seccionTeoriaId": "la-ruta-de-cortes-1519-el-camino-a-la-guer",
+      "enunciado": {
+        "texto": "Durante su avance hacia Tenochtitlan en 1519, ¿qué papel fundamental desempeñaron **Jerónimo de Aguilar** y **Malintzin (La Malinche)** para Hernán Cortés?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Fueron los intérpretes y mediadores culturales que permitieron la traducción español-maya-náhuatl y facilitaron las alianzas políticas con pueblos enemigos de los mexicas.", "esFormula": false },
+        { "id": "b", "texto": "Dirigieron la defensa militar de México-Tenochtitlan junto con Moctezuma II.", "esFormula": false },
+        { "id": "c", "texto": "Fueron nombrados respectivamente primer Virrey y primer Arzobispo de la Nueva España.", "esFormula": false },
+        { "id": "d", "texto": "Encabezaron la expedición de Diego Velázquez para arrestar a Cortés en Veracruz.", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Uno era un náufrago español que hablaba maya (hallado en Cozumel) y ella dominaba tanto el maya como el náhuatl (entregada tras la batalla de Centla).",
+      "explicacion": {
+        "texto": "**Jerónimo de Aguilar** (español-maya) y **Malintzin o La Malinche** (maya-náhuatl y conocedora de la política mesoamericana) formaron una cadena de traducción e inteligencia estratégica indispensable para negociar alianzas como la de **Tlaxcala**."
+      }
+    },
+    {
+      "id": "hist-historia-mex-virreinato-007",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "El Virrey en Nueva España",
+      "seccionTeoriaId": "estructura-politica-obedezco-pero-no-cumpl",
+      "enunciado": {
+        "texto": "¿Qué funcionario actuaba como el representante personal del Rey ('el otro yo del Rey') y máxima autoridad civil y militar dentro de la Nueva España, cargo inaugurado en 1535 por **Antonio de Mendoza**?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "El Virrey", "esFormula": false },
+        { "id": "b", "texto": "El Presidente del Consejo de Indias", "esFormula": false },
+        { "id": "c", "texto": "El Inquisidor General", "esFormula": false },
+        { "id": "d", "texto": "El Alcalde de Sevilla", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Su título literalmente significa 'en lugar del rey' y encabezaba el gobierno del Virreinato.",
+      "explicacion": {
+        "texto": "El **Virrey** —siendo **Antonio de Mendoza** el primero en 1535— representaba directamente al monarca en la Nueva España con funciones de gobernador, capitán general y superintendente de la Real Hacienda."
+      }
+    },
+    {
+      "id": "hist-historia-mex-virreinato-008",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Conquista Espiritual y Órdenes Religiosas",
+      "seccionTeoriaId": "conquista-espiritual-la-iglesia",
+      "enunciado": {
+        "texto": "La llamada **'Conquista Espiritual'** consistió en evangelizar a la población indígena y transformar su cosmovisión. ¿Cuál fue la primera orden religiosa del **clero regular** en llegar formalmente a Nueva España en **1524**?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Los jesuitas", "esFormula": false },
+        { "id": "b", "texto": "Los dominicos", "esFormula": false },
+        { "id": "c", "texto": "Los agustinos", "esFormula": false },
+        { "id": "d", "texto": "Los franciscanos", "esFormula": false }
+      ],
+      "correcta": "d",
+      "pista": "Llegaron los famosos 'Doce Apóstoles' de esta orden mendicante, seguidos después por dominicos (1526), agustinos (1533) y jesuitas (1572).",
+      "explicacion": {
+        "texto": "Los **franciscanos** fueron los primeros frailes en arribar en 1524 para iniciar la evangelización masiva, fundando conventos, escuelas para nobles indígenas y aprendiendo lenguas originarias; luego llegaron dominicos, agustinos y jesuitas."
+      }
+    },
+    {
+      "id": "hist-historia-mex-virreinato-009",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Factores de la Caída de Tenochtitlan",
+      "seccionTeoriaId": "la-caida-de-tenochtitlan-13-agosto-1521",
+      "enunciado": {
+        "texto": "Además de las armas de acero, pólvora y caballos, ¿qué combinación de factores históricos resultó decisiva para que cayera **México-Tenochtitlan** en 1521?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "La epidemia de viruela (que diezmó a la población y mató al Tlatoani Cuitláhuac), las alianzas de Cortés con decenas de miles de guerreros indígenas (tlaxcaltecas y totonacas) y el sitio de 90 días que cortó agua y víveres.", "esFormula": false },
+        { "id": "b", "texto": "La rendición voluntaria e inmediata de Moctezuma II y Cuauhtémoc sin que se librara ninguna batalla.", "esFormula": false },
+        { "id": "c", "texto": "La llegada de refuerzos militares enviados desde Francia y Portugal para combatir a los mexicas.", "esFormula": false },
+        { "id": "d", "texto": "Una erupción volcánica que destruyó completamente el Lago de Texcoco antes de la llegada de Cortés.", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "La conquista no fue obra de unos cientos de españoles solos: combinó guerra biológica involuntaria, política mesoamericana y asedio.",
+      "explicacion": {
+        "texto": "Tenochtitlan cayó por la suma de tres factores clave: las **alianzas militares indígenas** (tlaxcaltecas, totonacas y otros pueblos hartos del tributo mexica), la **epidemia de viruela** que devastó a la ciudad y mató a **Cuitláhuac**, y el **bloqueo de 90 días** que cortó acueductos y alimentos."
+      }
+    },
+    {
+      "id": "hist-historia-mex-virreinato-010",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Galeón de Manila y Tenencia de la Tierra",
+      "seccionTeoriaId": "economia-plata-y-monopolio",
+      "enunciado": {
+        "texto": "En la economía novohispana, ¿qué papel desempeñó el **Galeón de Manila (Nao de China)** y cómo se transformó la propiedad rural desde la **encomienda** hacia la **hacienda**?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "El Galeón conectaba Acapulco con Filipinas intercambiando plata americana por seda, porcelana y especias asiáticas; en el campo, la encomienda (tributo y trabajo indígena asignado) fue desplazada por la hacienda como gran latifundio autosuficiente.", "esFormula": false },
+        { "id": "b", "texto": "El Galeón comerciaba exclusivamente trigo con Inglaterra y la hacienda repartió gratuitamente tierras entre todos los esclavos africanos.", "esFormula": false },
+        { "id": "c", "texto": "El Galeón operaba entre Veracruz y Brasil, mientras la encomienda prohibía cualquier trabajo agrícola indígena.", "esFormula": false },
+        { "id": "d", "texto": "El Galeón fue suspendido en 1521 y la propiedad de la tierra quedó totalmente en manos de los ayuntamientos criollos.", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Piensa en la ruta transpacífica que unió a Asia con América a través del puerto de Acapulco y en la gran unidad productiva agrícola-ganadera del virreinato.",
+      "explicacion": {
+        "texto": "El **Galeón de Manila** convirtió a Nueva España en puente comercial entre Asia y Europa vía **Acapulco-Veracruz** (seda, porcelana y especias a cambio de plata). En el ámbito rural, las **mercedes reales** y el declive de la **encomienda** consolidaron a la **hacienda** como gran latifundio agrícola y ganadero."
+      }
+    },
+    {
+      "id": "hist-historia-mex-virreinato-011",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Jerarquía y Castas Novohispanas",
+      "seccionTeoriaId": "sociedad-de-castas-limpieza-de-sangre",
+      "enunciado": {
+        "texto": "¿Qué principio regía la **sociedad de castas** en la Nueva España y cuál era el orden general de privilegios en su pirámide social?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Igualdad legal plena sin distinción de origen étnico ni nacimiento.", "esFormula": false },
+        { "id": "b", "texto": "La 'limpieza de sangre' y el origen étnico: en la cima estaban los peninsulares, seguidos por criollos, mestizos y otras castas, indígenas (república de indios) y personas afrodescendientes esclavizadas en la base.", "esFormula": false },
+        { "id": "c", "texto": "La movilidad libre por mérito escolar: indígenas y afrodescendientes ocupaban la cúspide política junto con los criollos.", "esFormula": false },
+        { "id": "d", "texto": "La división exclusiva en dos grupos: comerciantes asiáticos y señores feudales.", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "El lugar de nacimiento y la ascendencia determinaban los derechos políticos, los impuestos y el acceso a empleos públicos.",
+      "explicacion": {
+        "texto": "La sociedad novohispana fue estamental y jerarquizada según la llamada **'limpieza de sangre'**: **peninsulares** (poder político supremo), **criollos**, **mestizos** y castas derivadas del mestizaje, **pueblos indígenas** (sujetos a tributo bajo estatus jurídico propio) y **esclavos africanos**."
+      }
+    },
+    {
+      "id": "hist-historia-mex-virreinato-012",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Fundación de la Villa Rica de la Veracruz",
+      "seccionTeoriaId": "la-ruta-de-cortes-1519-el-camino-a-la-guer",
+      "enunciado": {
+        "texto": "¿Por qué la fundación de la **Villa Rica de la Veracruz** en abril de 1519 representó una maniobra jurídica decisiva para Hernán Cortés?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Porque sirvió únicamente como puerto para regresar a Cuba y someterse a juicio ante Diego Velázquez.", "esFormula": false },
+        { "id": "b", "texto": "Porque ahí firmó un tratado de paz definitivo con Moctezuma II que puso fin a la guerra.", "esFormula": false },
+        { "id": "c", "texto": "Porque al constituir el primer Ayuntamiento español en tierra firme, el cabildo lo nombró Capitán General y Justicia Mayor, permitiéndole desconocer legalmente la autoridad del gobernador de Cuba y depender directamente del Rey Carlos I.", "esFormula": false },
+        { "id": "d", "texto": "Porque ahí estableció la sede del Real Consejo de Indias y la Casa de Contratación.", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "Cortés había zarpado desobedeciendo al gobernador Diego Velázquez y necesitaba un respaldo legal en nombre directo del monarca.",
+      "explicacion": {
+        "texto": "Al fundar el **primer Ayuntamiento** (Villa Rica de la Veracruz), Cortés recurrió al derecho castellano para que el nuevo cabildo lo designara Capitán General directamente subordinado al **Rey**, rompiendo su dependencia legal del gobernador de Cuba, **Diego Velázquez**."
+      }
+    },
+    {
+      "id": "hist-historia-mex-virreinato-013",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Contrapesos Institucionales y Cabildos",
+      "seccionTeoriaId": "estructura-politica-obedezco-pero-no-cumpl",
+      "enunciado": {
+        "texto": "En el entramado político-administrativo del Imperio Español, ¿qué funciones específicas distinguían respectivamente a la **Casa de Contratación de Sevilla**, la **Real Audiencia** y los **Ayuntamientos (Cabildos)**?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "La Casa de Contratación juzgaba herejías en México, la Real Audiencia organizaba los barcos en Sevilla y los Cabildos elegían al Rey.", "esFormula": false },
+        { "id": "b", "texto": "Las tres instituciones tenían exactamente la misma función militar bajo el mando directo de los indígenas.", "esFormula": false },
+        { "id": "c", "texto": "La Casa de Contratación regulaba el monopolio comercial y la migración desde España; la Real Audiencia fungía como tribunal supremo de justicia y contrapeso del Virrey; y los Ayuntamientos gobernaban las ciudades, siendo el principal espacio político accesible a los criollos.", "esFormula": false },
+        { "id": "d", "texto": "La Real Audiencia operaba en Sevilla, la Casa de Contratación en Acapulco y los Ayuntamientos estaban reservados exclusivamente a peninsulares.", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "Separa el control comercial en España, el tribunal superior en Nueva España y el gobierno municipal donde los criollos sí tenían voz.",
+      "explicacion": {
+        "texto": "La **Casa de Contratación de Sevilla** (1503) controlaba el monopolio comercial, flotas y aduanas con América; la **Real Audiencia** impartía justicia y vigilaba los abusos del Virrey; y los **Ayuntamientos o Cabildos** administraban las ciudades y representaron el espacio político clave de los **criollos** (especialmente en 1808)."
+      }
+    },
+    {
+      "id": "hist-historia-mex-virreinato-014",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Clero Regular, Clero Secular e Inquisición",
+      "seccionTeoriaId": "conquista-espiritual-la-iglesia",
+      "enunciado": {
+        "texto": "¿Qué diferencia existía entre el **clero regular** y el **clero secular** en la Nueva España, y qué rasgo jurídico particular tenía el **Tribunal del Santo Oficio (Santa Inquisición, 1571)**?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "El clero regular se integraba por frailes de órdenes religiosas sujetos a reglas y votos (evangelización y educación), mientras el clero secular agrupaba a obispos y párrocos que cobraban diezmos; la Santa Inquisición vigilaba la ortodoxia pero no tenía jurisdicción sobre los indígenas.", "esFormula": false },
+        { "id": "b", "texto": "El clero secular estaba formado únicamente por frailes mendicantes y la Inquisición juzgaba exclusivamente a indígenas.", "esFormula": false },
+        { "id": "c", "texto": "Ambos cleros rechazaron el diezmo y prohibieron la fundación de hospitales y colegios en la colonia.", "esFormula": false },
+        { "id": "d", "texto": "La Santa Inquisición fue el organismo encargado de cobrar impuestos mineros en Guanajuato y Zacatecas.", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Recuerda que los frailes viven bajo una 'regla' monástica y que los indígenas eran considerados neófitos en la fe fuera del tribunal inquisitorial.",
+      "explicacion": {
+        "texto": "El **clero regular** (frailes franciscanos, dominicos, agustinos y jesuitas) vivía bajo reglas conventuales y encabezó la evangelización y educación, mientras el **clero secular** (obispos y párrocos) administraba parroquias, diezmos y gran poder económico. El **Tribunal de la Santa Inquisición (1571)** perseguía herejías, brujería y libros prohibidos, pero **no tenía jurisdicción sobre los indígenas**."
+      }
+    },
+    {
+      "id": "hist-historia-mex-virreinato-015",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Impacto Político de las Reformas Borbónicas",
+      "seccionTeoriaId": "reformas-borbonicas-finales-s-xviii",
+      "enunciado": {
+        "texto": "¿Por qué medidas borbónicas como la creación de **Intendencias**, la **expulsión de los jesuitas (1767)** y la **Real Cédula de Consolidación de Vales Reales (1804)** aceleraron el camino hacia la Independencia de México?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Porque eliminaron todos los impuestos coloniales y entregaron el gobierno virreinal al clero criollo.", "esFormula": false },
+        { "id": "b", "texto": "Porque redujeron la presencia de funcionarios peninsulares y cerraron el ejército virreinal.", "esFormula": false },
+        { "id": "c", "texto": "Porque promovieron la igualdad jurídica inmediata entre españoles, castas e indígenas.", "esFormula": false },
+        { "id": "d", "texto": "Porque desplazaron a criollos de cargos públicos, golpearon la educación y el patrimonio crediticio que la Iglesia prestaba a hacendados y mineros, y fomentaron el nacionalismo y descontento criollo (además de crear un ejército profesional donde se formaron futuros insurgentes).", "esFormula": false }
+      ],
+      "correcta": "d",
+      "pista": "Analiza a quiénes afectó el cierre de colegios jesuitas, la confiscación de capitales eclesiásticos y la sustitución de autoridades locales por intendentes peninsulares.",
+      "explicacion": {
+        "texto": "Las **Intendencias** centralizaron el gobierno en funcionarios peninsulares; la **expulsión de los jesuitas (1767)** hirió profundamente la educación e identidad criolla; la **Consolidación de Vales Reales** descapitalizó a hacendados y comerciantes endeudados con la Iglesia; y el nuevo **ejército virreinal** formó militarmente a criollos como Ignacio Allende."
       }
     }
   ]

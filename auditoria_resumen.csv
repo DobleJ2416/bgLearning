@@ -205,19 +205,19 @@ ciencias,problemas,data/ciencias/quimica/nomenclatura/problemas.json,V2_OK,5,0,0
 ciencias,problemas,data/ciencias/quimica/organica/problemas.json,V2_OK,5,0,0,0,0,,
 ciencias,problemas,data/ciencias/quimica/soluciones/problemas.json,V2_OK,5,0,0,0,0,,
 ciencias,problemas,data/ciencias/quimica/tabla_periodica/problemas.json,V2_OK,5,0,0,0,0,,
-historia,problemas,data/historia/historia_mexico/contemporaneo/problemas.json,V2_OK,5,0,0,0,0,,
-historia,problemas,data/historia/historia_mexico/independencia/problemas.json,V2_OK,5,0,0,0,0,,
-historia,problemas,data/historia/historia_mexico/prehispanico/problemas.json,V2_OK,5,0,0,0,0,,
-historia,problemas,data/historia/historia_mexico/revolucion/problemas.json,V2_OK,5,0,0,0,0,,
-historia,problemas,data/historia/historia_mexico/siglo_xix/problemas.json,V2_OK,5,0,0,0,0,,
-historia,problemas,data/historia/historia_mexico/virreinato/problemas.json,V2_OK,5,0,0,0,0,,
-historia,problemas,data/historia/historia_universal/actualidad/problemas.json,V2_CON_ADVERTENCIAS,4,0,0,0,0,,Solo 4 pregunta(s) para modo admisión (mínimo 5).
-historia,problemas,data/historia/historia_universal/entreguerras/problemas.json,V2_CON_ADVERTENCIAS,4,0,0,0,0,,Solo 4 pregunta(s) para modo admisión (mínimo 5).
-historia,problemas,data/historia/historia_universal/guerra_fria/problemas.json,V2_CON_ADVERTENCIAS,4,0,0,0,0,,Solo 4 pregunta(s) para modo admisión (mínimo 5).
-historia,problemas,data/historia/historia_universal/renacimiento/problemas.json,V2_CON_ADVERTENCIAS,4,0,0,0,0,,Solo 4 pregunta(s) para modo admisión (mínimo 5).
-historia,problemas,data/historia/historia_universal/revoluciones/problemas.json,V2_CON_ADVERTENCIAS,4,0,0,0,0,,Solo 4 pregunta(s) para modo admisión (mínimo 5).
-historia,problemas,data/historia/historia_universal/ww1/problemas.json,V2_CON_ADVERTENCIAS,4,0,0,0,0,,Solo 4 pregunta(s) para modo admisión (mínimo 5).
-historia,problemas,data/historia/historia_universal/ww2/problemas.json,V2_CON_ADVERTENCIAS,4,0,0,0,0,,Solo 4 pregunta(s) para modo admisión (mínimo 5).
+historia,problemas,data/historia/historia_mexico/contemporaneo/problemas.json,V2_OK,15,0,0,0,0,,
+historia,problemas,data/historia/historia_mexico/independencia/problemas.json,V2_OK,15,0,0,0,0,,
+historia,problemas,data/historia/historia_mexico/prehispanico/problemas.json,V2_OK,15,0,0,0,0,,
+historia,problemas,data/historia/historia_mexico/revolucion/problemas.json,V2_OK,15,0,0,0,0,,
+historia,problemas,data/historia/historia_mexico/siglo_xix/problemas.json,V2_OK,15,0,0,0,0,,
+historia,problemas,data/historia/historia_mexico/virreinato/problemas.json,V2_OK,15,0,0,0,0,,
+historia,problemas,data/historia/historia_universal/actualidad/problemas.json,V2_OK,15,0,0,0,0,,
+historia,problemas,data/historia/historia_universal/entreguerras/problemas.json,V2_OK,15,0,0,0,0,,
+historia,problemas,data/historia/historia_universal/guerra_fria/problemas.json,V2_OK,15,0,0,0,0,,
+historia,problemas,data/historia/historia_universal/renacimiento/problemas.json,V2_OK,15,0,0,0,0,,
+historia,problemas,data/historia/historia_universal/revoluciones/problemas.json,V2_OK,15,0,0,0,0,,
+historia,problemas,data/historia/historia_universal/ww1/problemas.json,V2_OK,15,0,0,0,0,,
+historia,problemas,data/historia/historia_universal/ww2/problemas.json,V2_OK,15,0,0,0,0,,
 ingles,problemas,data/ingles/grammar_basics/articles_plurals/problemas.json,V2_OK,15,0,0,0,0,,
 ingles,problemas,data/ingles/grammar_basics/possessives/problemas.json,V2_OK,15,0,0,0,0,,
 ingles,problemas,data/ingles/grammar_basics/to_be/problemas.json,V2_OK,15,0,0,0,0,,

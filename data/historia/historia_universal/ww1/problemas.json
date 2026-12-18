@@ -15,39 +15,23 @@
         "escolar",
         "admision"
       ],
-      "subtema": "Causas de la Guerra",
-      "seccionTeoriaId": null,
+      "subtema": "Detonante de la Guerra",
+      "seccionTeoriaId": "el-detonante-la-chispa",
       "enunciado": {
-        "texto": "¿Qué suceso ocurrido en Sarajevo el 28 de junio de 1914 fue el detonante inmediato de la Primera Guerra Mundial?",
+        "texto": "¿Qué suceso ocurrido en Sarajevo el **28 de junio de 1914** fue el detonante inmediato de la Primera Guerra Mundial?",
         "formula": null,
         "imagen": null
       },
       "opciones": [
-        {
-          "id": "a",
-          "texto": "La invasión de Polonia",
-          "esFormula": false
-        },
-        {
-          "id": "b",
-          "texto": "El hundimiento del Lusitania",
-          "esFormula": false
-        },
-        {
-          "id": "c",
-          "texto": "El asesinato del Archiduque Francisco Fernando",
-          "esFormula": false
-        },
-        {
-          "id": "d",
-          "texto": "La Revolución Rusa",
-          "esFormula": false
-        }
+        { "id": "a", "texto": "La invasión alemana de Polonia", "esFormula": false },
+        { "id": "b", "texto": "El hundimiento del trasatlántico Lusitania", "esFormula": false },
+        { "id": "c", "texto": "El asesinato del Archiduque Francisco Fernando", "esFormula": false },
+        { "id": "d", "texto": "El estallido de la Revolución Rusa", "esFormula": false }
       ],
       "correcta": "c",
-      "pista": null,
+      "pista": "El atentado ocurrió contra el heredero al trono del Imperio Austrohúngaro en Bosnia.",
       "explicacion": {
-        "texto": "🔫 Pista: El Heredero Austriaco\nEl asesinato del archiduque **Francisco Fernando** a manos de un nacionalista serbio activó el sistema de alianzas. Austria atacó a Serbia, Rusia defendió a Serbia, Alemania a Austria, y así comenzó todo."
+        "texto": "El asesinato del archiduque **Francisco Fernando** a manos del nacionalista serbobosnio Gavrilo Princip desató la crisis de julio y activó en cadena el sistema de alianzas militares europeas."
       }
     },
     {
@@ -63,39 +47,23 @@
         "escolar",
         "admision"
       ],
-      "subtema": "Alianzas",
-      "seccionTeoriaId": null,
+      "subtema": "Triple Entente",
+      "seccionTeoriaId": "la-paz-armada-y-las-alianzas",
       "enunciado": {
-        "texto": "¿Qué países conformaban la **Triple Entente** (Los Aliados) al inicio de la guerra?",
+        "texto": "¿Qué potencias conformaban la **Triple Entente** (Los Aliados) al estallar la Primera Guerra Mundial en 1914?",
         "formula": null,
         "imagen": null
       },
       "opciones": [
-        {
-          "id": "a",
-          "texto": "Alemania, Austria-Hungría e Italia",
-          "esFormula": false
-        },
-        {
-          "id": "b",
-          "texto": "Francia, Inglaterra y Rusia",
-          "esFormula": false
-        },
-        {
-          "id": "c",
-          "texto": "Estados Unidos, Japón y Alemania",
-          "esFormula": false
-        },
-        {
-          "id": "d",
-          "texto": "España, Portugal y Suiza",
-          "esFormula": false
-        }
+        { "id": "a", "texto": "Alemania, Imperio Austrohúngaro e Italia", "esFormula": false },
+        { "id": "b", "texto": "Francia, Gran Bretaña (Inglaterra) y Rusia", "esFormula": false },
+        { "id": "c", "texto": "Estados Unidos, Japón y Alemania", "esFormula": false },
+        { "id": "d", "texto": "España, Portugal y Suiza", "esFormula": false }
       ],
       "correcta": "b",
-      "pista": null,
+      "pista": "Eran las tres potencias que se unieron para contrarrestar el ascenso militar de Alemania y Austria-Hungría.",
       "explicacion": {
-        "texto": "🇬🇧 Pista: Los enemigos de Alemania\nLa Triple Entente estaba formada por **Francia, Gran Bretaña (Inglaterra) y Rusia**. Estados Unidos se unió hasta 1917, cuando Rusia tuvo que salir por su propia revolución."
+        "texto": "La **Triple Entente** estaba integrada en 1914 por **Francia, Gran Bretaña y el Imperio Ruso**; Estados Unidos se sumó hasta 1917, el mismo año en que Rusia comenzó su salida por la revolución interna."
       }
     },
     {
@@ -111,39 +79,23 @@
         "escolar",
         "admision"
       ],
-      "subtema": "Imperialismo",
-      "seccionTeoriaId": null,
+      "subtema": "Conferencia de Berlín",
+      "seccionTeoriaId": "el-imperialismo-finales-s-xix",
       "enunciado": {
-        "texto": "¿Qué conferencia celebrada en 1884 reunió a las potencias europeas para repartirse el continente africano, antecedente clave de la guerra?",
+        "texto": "¿Qué conferencia celebrada entre **1884 y 1885** reunió a las potencias europeas para repartirse colonialmente el continente africano, antecedente clave de la guerra?",
         "formula": null,
         "imagen": null
       },
       "opciones": [
-        {
-          "id": "a",
-          "texto": "Conferencia de Yalta",
-          "esFormula": false
-        },
-        {
-          "id": "b",
-          "texto": "Conferencia de Berlín",
-          "esFormula": false
-        },
-        {
-          "id": "c",
-          "texto": "Tratado de Versalles",
-          "esFormula": false
-        },
-        {
-          "id": "d",
-          "texto": "Congreso de Viena",
-          "esFormula": false
-        }
+        { "id": "a", "texto": "Conferencia de Yalta", "esFormula": false },
+        { "id": "b", "texto": "Conferencia de Berlín", "esFormula": false },
+        { "id": "c", "texto": "Tratado de Versalles", "esFormula": false },
+        { "id": "d", "texto": "Congreso de Viena", "esFormula": false }
       ],
       "correcta": "b",
-      "pista": null,
+      "pista": "Lleva el nombre de la capital alemana, donde el canciller Otto von Bismarck fungió como anfitrión.",
       "explicacion": {
-        "texto": "🌍 Pista: El Reparto de África\nEn la **Conferencia de Berlín**, Europa trazó fronteras artificiales en África para explotar sus recursos. Alemania sintió que le tocó \"poco\", lo que generó tensiones con Inglaterra y Francia."
+        "texto": "En la **Conferencia de Berlín (1884-1885)** las potencias europeas fijaron reglas y fronteras artificiales para el reparto de África, profundizando las rivalidades coloniales entre Gran Bretaña, Francia y Alemania."
       }
     },
     {
@@ -159,39 +111,375 @@
         "escolar",
         "admision"
       ],
-      "subtema": "Consecuencias",
-      "seccionTeoriaId": null,
+      "subtema": "Tratado de Versalles",
+      "seccionTeoriaId": "el-fin-tratado-de-versalles-1919",
       "enunciado": {
-        "texto": "¿Qué tratado firmado en 1919 puso fin oficialmente a la guerra e impuso castigos severos a Alemania (pérdida de territorio y pago de indemnizaciones)?",
+        "texto": "¿Qué tratado firmado en **1919** puso fin oficialmente a la guerra con Alemania e impuso severas sanciones territoriales, militares y económicas?",
         "formula": null,
         "imagen": null
       },
       "opciones": [
-        {
-          "id": "a",
-          "texto": "Tratado de Brest-Litovsk",
-          "esFormula": false
-        },
-        {
-          "id": "b",
-          "texto": "Tratado de Versalles",
-          "esFormula": false
-        },
-        {
-          "id": "c",
-          "texto": "Tratado de Tordesillas",
-          "esFormula": false
-        },
-        {
-          "id": "d",
-          "texto": "Tratado de Roma",
-          "esFormula": false
-        }
+        { "id": "a", "texto": "Tratado de Brest-Litovsk", "esFormula": false },
+        { "id": "b", "texto": "Tratado de Versalles", "esFormula": false },
+        { "id": "c", "texto": "Tratado de Tordesillas", "esFormula": false },
+        { "id": "d", "texto": "Tratado de Utrecht", "esFormula": false }
       ],
       "correcta": "b",
-      "pista": null,
+      "pista": "Se firmó en el famoso palacio francés y responsabilizó a Alemania por los daños de la guerra.",
       "explicacion": {
-        "texto": "📜 Pista: Humillación Alemana\nEl **Tratado de Versalles** fue firmado en Francia. Declaró a Alemania como la única culpable de la guerra, obligándola a pagar deudas impagables. Esto creó el resentimiento que Hitler usaría después."
+        "texto": "El **Tratado de Versalles (1919)** arrebató a Alemania sus colonias y territorios europeos (como Alsacia y Lorena), limitó drásticamente su ejército y la obligó a pagar cuantiosas reparaciones de guerra."
+      }
+    },
+    {
+      "id": "hist-historia-uni-ww1-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Causas Económicas del Imperialismo",
+      "seccionTeoriaId": "el-imperialismo-finales-s-xix",
+      "enunciado": {
+        "texto": "¿Cuál fue la motivación económica principal del **imperialismo europeo** a finales del siglo XIX sobre África y Asia?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Asegurar materias primas baratas, mano de obra y nuevos mercados para colocar la producción de la Segunda Revolución Industrial.", "esFormula": false },
+        { "id": "b", "texto": "Construir democracias independientes y ceder fábricas gratuitas a las poblaciones locales.", "esFormula": false },
+        { "id": "c", "texto": "Abandonar la industria pesada para regresar a la agricultura feudal europea.", "esFormula": false },
+        { "id": "d", "texto": "Evitar cualquier intercambio comercial fuera del continente europeo.", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Relaciona la expansión colonial con las necesidades de las grandes fábricas europeas (caucho, minerales, petróleo y compradores).",
+      "explicacion": {
+        "texto": "El auge industrial europeo impulsó a las potencias a conquistar territorios en África y Asia para garantizar el abastecimiento de **materias primas**, invertir capitales y asegurar **mercados exclusivos** para sus manufacturas."
+      }
+    },
+    {
+      "id": "hist-historia-uni-ww1-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Paz Armada y Triple Alianza",
+      "seccionTeoriaId": "la-paz-armada-y-las-alianzas",
+      "enunciado": {
+        "texto": "¿Qué caracterizó al periodo europeo previo a 1914 conocido como la **Paz Armada**?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "El desarme voluntario y total de todos los ejércitos europeos.", "esFormula": false },
+        { "id": "b", "texto": "La alianza pacífica y definitiva entre Alemania y Francia sin conflictos fronterizos.", "esFormula": false },
+        { "id": "c", "texto": "La ausencia de guerras directas entre grandes potencias europeas acompañada de una intensa carrera armamentista y la formación de bloques militares rivales.", "esFormula": false },
+        { "id": "d", "texto": "La disolución de todos los imperios europeos antes de 1900.", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "Aunque no había guerra abierta en Europa occidental, cada potencia multiplicaba sus arsenales y firmaba pactos defensivos.",
+      "explicacion": {
+        "texto": "Durante la **Paz Armada (1871-1914)** las potencias europeas evitaron enfrentarse directamente entre sí, pero se prepararon para una guerra inevitable mediante el **rearme masivo**, el nacionalismo exacerbado y alianzas rivales (**Triple Alianza** y **Triple Entente**)."
+      }
+    },
+    {
+      "id": "hist-historia-uni-ww1-007",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Tecnología Bélica de la Primera Guerra Mundial",
+      "seccionTeoriaId": "guerra-de-trincheras-1915-1917",
+      "enunciado": {
+        "texto": "La Primera Guerra Mundial inauguró la guerra industrial moderna. ¿Qué innovaciones bélicas se emplearon por primera vez a gran escala durante este conflicto?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Bombas atómicas, satélites espía y misiles intercontinentales", "esFormula": false },
+        { "id": "b", "texto": "Catapultas, ballestas y barcos de remo", "esFormula": false },
+        { "id": "c", "texto": "Drones autónomos, rayos láser y ciberataques", "esFormula": false },
+        { "id": "d", "texto": "Gases tóxicos (como el gas mostaza), tanques blindados, submarinos (U-Boots) y aviación de combate", "esFormula": false }
+      ],
+      "correcta": "d",
+      "pista": "Descarta el armamento nuclear de 1945 y la tecnología digital actual; piensa en armas pensadas para romper el estancamiento de las trincheras y el bloqueo naval.",
+      "explicacion": {
+        "texto": "La Primera Guerra Mundial estrenó armas industriales devastadoras: **gases químicos** (cloro y gas mostaza), **tanques británicos** para cruzar trincheras, **submarinos alemanes**, ametralladoras pesadas y los primeros combates aéreos."
+      }
+    },
+    {
+      "id": "hist-historia-uni-ww1-008",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Guerra de Trincheras",
+      "seccionTeoriaId": "guerra-de-trincheras-1915-1917",
+      "enunciado": {
+        "texto": "¿Por qué la fase de **guerra de trincheras (1915-1917)** en el frente occidental resultó tan mortífera y prolongada?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Porque el poder defensivo de las ametralladoras, el alambre de púas y la artillería estancó los frentes durante años, provocando batallas de desgaste con cientos de miles de bajas por mínimos avances territoriales.", "esFormula": false },
+        { "id": "b", "texto": "Porque ninguno de los dos bandos contaba con artillería ni fusiles modernos.", "esFormula": false },
+        { "id": "c", "texto": "Porque la guerra se libró exclusivamente en el mar sin combates terrestres.", "esFormula": false },
+        { "id": "d", "texto": "Porque los ejércitos avanzaban cientos de kilómetros cada semana sin detenerse.", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "En batallas como Verdún y el Somme, las defensas superaban con creces la capacidad de avance de la infantería.",
+      "explicacion": {
+        "texto": "Al fracasar las ofensivas relámpago de 1914, ambos bandos cavaron redes de zanjas fortificadas desde Suiza hasta el Mar del Norte. El fuego de **ametralladoras y artillería** convirtió la contienda en una brutal **guerra de desgaste** (como Verdún y el Somme)."
+      }
+    },
+    {
+      "id": "hist-historia-uni-ww1-009",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Triple Alianza y Potencias Centrales",
+      "seccionTeoriaId": "la-paz-armada-y-las-alianzas",
+      "enunciado": {
+        "texto": "Aunque **Italia** formaba parte originalmente de la **Triple Alianza** junto con Alemania y el Imperio Austrohúngaro, ¿qué ocurrió con su participación al iniciarse la guerra?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Se mantuvo neutral durante toda la guerra hasta 1919 sin firmar ningún tratado.", "esFormula": false },
+        { "id": "b", "texto": "Permaneció fiel a Alemania y conquistó París en 1915.", "esFormula": false },
+        { "id": "c", "texto": "Se declaró primero neutral y en 1915 cambió de bando para unirse a la Entente, mientras el Imperio Otomano y Bulgaria se sumaron a las Potencias Centrales.", "esFormula": false },
+        { "id": "d", "texto": "Se fusionó políticamente con el Imperio Austrohúngaro para formar un solo país.", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "Italia reclamaba territorios bajo dominio austrohúngaro y negoció en secreto con Gran Bretaña y Francia.",
+      "explicacion": {
+        "texto": "Italia alegó que la Triple Alianza era solo defensiva, se mantuvo neutral en 1914 y en 1915 **cambió de bando** hacia los Aliados tras promesas territoriales (Tratado de Londres). Por su parte, el **Imperio Otomano y Bulgaria** lucharon junto a Alemania y Austria-Hungría como **Potencias Centrales**."
+      }
+    },
+    {
+      "id": "hist-historia-uni-ww1-010",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Los Balcanes y la Escalada de Alianzas",
+      "seccionTeoriaId": "el-detonante-la-chispa",
+      "enunciado": {
+        "texto": "¿Por qué a principios del siglo XX la península de los **Balcanes** era llamada el **'polvorín de Europa'**?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Porque allí se concentraban las únicas minas de carbón del continente europeo.", "esFormula": false },
+        { "id": "b", "texto": "Por el choque entre nacionalismos locales (como Serbia) y las ambiciones rivales de los imperios Austrohúngaro, Ruso y Otomano en la región.", "esFormula": false },
+        { "id": "c", "texto": "Porque en esa región se firmó la Conferencia de Berlín para repartir África.", "esFormula": false },
+        { "id": "d", "texto": "Porque era una zona completamente deshabitada usada para probar submarinos.", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "Combina el auge nacionalista eslavo con el declive otomano y la pugna directa entre Austria-Hungría y Rusia.",
+      "explicacion": {
+        "texto": "En los **Balcanes** chocaban los movimientos nacionalistas (especialmente el paneslavismo impulsado por Serbia con respaldo de Rusia) y el expansionismo del **Imperio Austrohúngaro** sobre antiguos territorios otomanos; bastó el magnicidio de Sarajevo para encender todo el continente."
+      }
+    },
+    {
+      "id": "hist-historia-uni-ww1-011",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Plan Schlieffen e Invasión de Bélgica",
+      "seccionTeoriaId": "el-detonante-la-chispa",
+      "enunciado": {
+        "texto": "En agosto de 1914, para evitar combatir simultáneamente en dos frentes (Francia y Rusia), Alemania aplicó el **Plan Schlieffen** e invadió un país neutral para rodear París rápidamente. ¿Qué país invadió y qué consecuencia inmediata tuvo?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Invadió España, provocando la entrada inmediata de México a la guerra.", "esFormula": false },
+        { "id": "b", "texto": "Invadió Suiza, lo que llevó a la rendición inmediata de Rusia.", "esFormula": false },
+        { "id": "c", "texto": "Invadió Grecia, provocando el cierre inmediato del Canal de Panamá.", "esFormula": false },
+        { "id": "d", "texto": "Invadió Bélgica, lo que provocó que Gran Bretaña le declarara la guerra a Alemania.", "esFormula": false }
+      ],
+      "correcta": "d",
+      "pista": "Gran Bretaña había garantizado por tratado la neutralidad de este pequeño país vecino de Francia.",
+      "explicacion": {
+        "texto": "Al violar la neutralidad de **Bélgica** para atacar Francia por el norte (Plan Schlieffen), Alemania desencadenó la **declaración de guerra de Gran Bretaña** el 4 de agosto de 1914, convirtiendo definitivamente la crisis en una guerra continental y mundial."
+      }
+    },
+    {
+      "id": "hist-historia-uni-ww1-012",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Consecuencias Geopolíticas y Sociedad de Naciones",
+      "seccionTeoriaId": "el-fin-tratado-de-versalles-1919",
+      "enunciado": {
+        "texto": "Al concluir la Primera Guerra Mundial, el mapa de Europa y Medio Oriente cambió drásticamente. ¿Cuál de las siguientes opciones resume correctamente sus consecuencias geopolíticas?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Desaparecieron los imperios Alemán, Austrohúngaro, Otomano y Ruso, surgieron nuevos Estados europeos (como Polonia y Yugoslavia) y se creó la Sociedad de Naciones.", "esFormula": false },
+        { "id": "b", "texto": "El Imperio Austrohúngaro se expandió hasta dominar toda Francia y España.", "esFormula": false },
+        { "id": "c", "texto": "Se instauró la Organización de las Naciones Unidas (ONU) y se dividió Berlín en cuatro zonas en 1919.", "esFormula": false },
+        { "id": "d", "texto": "Todas las fronteras europeas permanecieron exactamente iguales que en 1914.", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "No confundas la Sociedad de Naciones (1919) con la ONU (1945); piensa en los cuatro grandes imperios que colapsaron.",
+      "explicacion": {
+        "texto": "La guerra derribó **cuatro imperios** (Alemán, Austrohúngaro, Otomano y Ruso), dio origen a nuevos países como Polonia, Checoslovaquia y Yugoslavia, consolidó a **Estados Unidos** como potencia económica y fundó la **Sociedad de Naciones** para intentar preservar la paz."
+      }
+    },
+    {
+      "id": "hist-historia-uni-ww1-013",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Rivalidades Estructurales Previas a 1914",
+      "seccionTeoriaId": "el-imperialismo-finales-s-xix",
+      "enunciado": {
+        "texto": "Además del reparto colonial de África, ¿qué dos rivalidades europeas profundas alimentaron el estallido de la Primera Guerra Mundial?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "La disputa marítima y comercial entre Gran Bretaña y la ascendente Alemania, junto con el revanchismo francés por la pérdida de Alsacia y Lorena en 1871.", "esFormula": false },
+        { "id": "b", "texto": "La guerra comercial entre España y Suecia por el control de Siberia.", "esFormula": false },
+        { "id": "c", "texto": "La competencia espacial entre Estados Unidos y la Unión Soviética por llegar a la Luna.", "esFormula": false },
+        { "id": "d", "texto": "El enfrentamiento religioso entre el anglicanismo y el calvinismo en Suiza.", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Piensa en la carrera naval anglo-alemana y en las dos regiones fronterizas que Francia perdió frente a Alemania tras la guerra franco-prusiana.",
+      "explicacion": {
+        "texto": "Al deseo alemán de ampliar su imperio colonial se sumaron dos focos críticos: la **carrera naval y económica entre Gran Bretaña y Alemania** y el **revanchismo francés** por recuperar **Alsacia y Lorena**, anexadas por Alemania en 1871."
+      }
+    },
+    {
+      "id": "hist-historia-uni-ww1-014",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "El Año Decisivo: 1917",
+      "seccionTeoriaId": "guerra-de-trincheras-1915-1917",
+      "enunciado": {
+        "texto": "El año **1917** marcó el giro definitivo de la Primera Guerra Mundial por dos acontecimientos simultáneos. ¿Cuáles fueron?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "El desembarco aliado en Normandía y la rendición de Japón.", "esFormula": false },
+        { "id": "b", "texto": "La conquista alemana de Londres y el ingreso de España a la Triple Alianza.", "esFormula": false },
+        { "id": "c", "texto": "La salida de Rusia tras la Revolución Bolchevique (Tratado de Brest-Litovsk) y la entrada de Estados Unidos a favor de la Entente tras la guerra submarina irrestricta y el Telegrama Zimmermann.", "esFormula": false },
+        { "id": "d", "texto": "La firma del Tratado de Versalles y el inicio de la Crisis de 1929.", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "Un gran aliado salió del frente oriental por su revolución interna, pero una potencia americana inclinó la balanza tras ataques a barcos mercantes y una propuesta secreta alemana a México.",
+      "explicacion": {
+        "texto": "En 1917, la **Revolución Rusa** llevó a la retirada de Rusia (formalizada en **Brest-Litovsk**, 1918), pero el ingreso de **Estados Unidos** —detonado por la **guerra submarina alemana** (como el previo hundimiento del Lusitania) y el **Telegrama Zimmermann** que proponía una alianza a México— aportó recursos decisivos para la victoria aliada."
+      }
+    },
+    {
+      "id": "hist-historia-uni-ww1-015",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "De Versalles a la Segunda Guerra Mundial",
+      "seccionTeoriaId": "el-fin-tratado-de-versalles-1919",
+      "enunciado": {
+        "texto": "¿Por qué diversos historiadores consideran que el **Tratado de Versalles (1919)** y el orden de posguerra sembraron las condiciones para la Segunda Guerra Mundial?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Porque perdonó todas las deudas de Alemania y le entregó las colonias francesas en África.", "esFormula": false },
+        { "id": "b", "texto": "Porque integró de inmediato a Alemania y Estados Unidos como líderes militares de la Sociedad de Naciones.", "esFormula": false },
+        { "id": "c", "texto": "Porque abolió el nacionalismo en Europa y desarmó por completo a Francia y Gran Bretaña.", "esFormula": false },
+        { "id": "d", "texto": "Porque impuso a Alemania una humillante cláusula de culpabilidad y reparaciones económicas asfixiantes, alimentando el revanchismo ultranacionalista ante una Sociedad de Naciones débil sin participación de EE.UU.", "esFormula": false }
+      ],
+      "correcta": "d",
+      "pista": "Analiza el impacto político y económico de la humillación de Versalles en Alemania y la falta de fuerza real de la Sociedad de Naciones.",
+      "explicacion": {
+        "texto": "Pese a los **14 Puntos** moderados de Woodrow Wilson, prevaleció una paz punitiva contra Alemania (**cláusula de culpabilidad**, desmilitarización y reparaciones impagables). Combinado con una **Sociedad de Naciones** débil (a la que el propio EE.UU. no ingresó), ese resentimiento fue capitalizado años después por Adolf Hitler."
       }
     }
   ]

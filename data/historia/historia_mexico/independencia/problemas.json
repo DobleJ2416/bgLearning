@@ -16,38 +16,22 @@
         "admision"
       ],
       "subtema": "Inicio de la Independencia",
-      "seccionTeoriaId": null,
+      "seccionTeoriaId": "etapa-1-inicio-sep-1810-jul-1811",
       "enunciado": {
-        "texto": "¿Qué personaje inició el movimiento de Independencia la madrugada del 16 de septiembre de 1810 con el \"Grito de Dolores\"?",
+        "texto": "¿Qué personaje encabezó el inicio del movimiento de Independencia la madrugada del **16 de septiembre de 1810** con el llamado **Grito de Dolores**?",
         "formula": null,
         "imagen": null
       },
       "opciones": [
-        {
-          "id": "a",
-          "texto": "José María Morelos",
-          "esFormula": false
-        },
-        {
-          "id": "b",
-          "texto": "Ignacio Allende",
-          "esFormula": false
-        },
-        {
-          "id": "c",
-          "texto": "Miguel Hidalgo y Costilla",
-          "esFormula": false
-        },
-        {
-          "id": "d",
-          "texto": "Agustín de Iturbide",
-          "esFormula": false
-        }
+        { "id": "a", "texto": "José María Morelos y Pavón", "esFormula": false },
+        { "id": "b", "texto": "Ignacio Allende", "esFormula": false },
+        { "id": "c", "texto": "Miguel Hidalgo y Costilla", "esFormula": false },
+        { "id": "d", "texto": "Agustín de Iturbide", "esFormula": false }
       ],
       "correcta": "c",
-      "pista": null,
+      "pista": "Era el cura ilustrado del pueblo de Dolores, en Guanajuato, y es reconocido como el Padre de la Patria.",
       "explicacion": {
-        "texto": "🔔 Pista: El Padre de la Patria\nFue el cura **Miguel Hidalgo** quien, al ser descubierta la conspiración de Querétaro, llamó al pueblo a levantarse en armas contra el mal gobierno virreinal."
+        "texto": "Al ser descubierta la Conspiración de Querétaro, el cura **Miguel Hidalgo y Costilla** convocó al pueblo en Dolores (Guanajuato) la madrugada del 16 de septiembre de 1810 para levantarse contra el mal gobierno virreinal."
       }
     },
     {
@@ -64,38 +48,22 @@
         "admision"
       ],
       "subtema": "Pensamiento de Morelos",
-      "seccionTeoriaId": null,
+      "seccionTeoriaId": "etapa-2-organizacion-1811-1815",
       "enunciado": {
-        "texto": "¿Cómo se llama el documento presentado por José María Morelos en 1813, donde declara la independencia absoluta y que la soberanía dimana del pueblo?",
+        "texto": "¿Cómo se llama el documento político presentado por **José María Morelos** en el Congreso de Chilpancingo (1813), donde se declara la independencia absoluta de España, la abolición de la esclavitud y las castas, y que la soberanía dimana del pueblo?",
         "formula": null,
         "imagen": null
       },
       "opciones": [
-        {
-          "id": "a",
-          "texto": "El Plan de Iguala",
-          "esFormula": false
-        },
-        {
-          "id": "b",
-          "texto": "Los Sentimientos de la Nación",
-          "esFormula": false
-        },
-        {
-          "id": "c",
-          "texto": "Los Tratados de Córdoba",
-          "esFormula": false
-        },
-        {
-          "id": "d",
-          "texto": "El Plan de Ayutla",
-          "esFormula": false
-        }
+        { "id": "a", "texto": "El Plan de Iguala", "esFormula": false },
+        { "id": "b", "texto": "Los Sentimientos de la Nación", "esFormula": false },
+        { "id": "c", "texto": "Los Tratados de Córdoba", "esFormula": false },
+        { "id": "d", "texto": "El Plan de Ayutla", "esFormula": false }
       ],
       "correcta": "b",
-      "pista": null,
+      "pista": "Constó de 23 puntos leídos el 14 de septiembre de 1813 y definió por primera vez el ideario político y social de la insurgencia.",
       "explicacion": {
-        "texto": "📝 Pista: Ideología Insurgente\nMorelos presentó los **Sentimientos de la Nación** en el Congreso de Chilpancingo. Es el documento político más importante porque define por primera vez a México como nación libre, aboliendo la esclavitud y las castas."
+        "texto": "En **Los Sentimientos de la Nación** (1813), Morelos planteó la **independencia total** (sin reconocimiento a Fernando VII), la **soberanía popular**, la división de poderes, la abolición de la esclavitud y las castas, y el catolicismo como religión única."
       }
     },
     {
@@ -112,38 +80,22 @@
         "admision"
       ],
       "subtema": "Causa Externa de la Consumación",
-      "seccionTeoriaId": null,
+      "seccionTeoriaId": "el-giro-de-1820-por-que-ganaron-al-final",
       "enunciado": {
-        "texto": "¿Qué suceso en España (1820) obligó a los ricos de la Nueva España (clero y comerciantes) a apoyar la Independencia para proteger sus privilegios?",
+        "texto": "¿Qué acontecimiento político ocurrido en España en **1820** llevó a las élites novohispanas (clero, altos comerciantes y peninsulares conservadores) a respaldar la independencia para proteger sus fueros y privilegios?",
         "formula": null,
         "imagen": null
       },
       "opciones": [
-        {
-          "id": "a",
-          "texto": "La invasión de Napoleón Bonaparte.",
-          "esFormula": false
-        },
-        {
-          "id": "b",
-          "texto": "La muerte del rey Fernando VII.",
-          "esFormula": false
-        },
-        {
-          "id": "c",
-          "texto": "El restablecimiento de la Constitución de Cádiz (Liberal).",
-          "esFormula": false
-        },
-        {
-          "id": "d",
-          "texto": "La expulsión de los moros de Granada.",
-          "esFormula": false
-        }
+        { "id": "a", "texto": "La invasión militar de Napoleón Bonaparte a la península ibérica.", "esFormula": false },
+        { "id": "b", "texto": "La muerte repentina del rey Fernando VII sin herederos.", "esFormula": false },
+        { "id": "c", "texto": "El restablecimiento de la Constitución liberal de Cádiz, que limitaba el poder de la Iglesia y los privilegios tradicionales.", "esFormula": false },
+        { "id": "d", "texto": "La declaración de guerra de Estados Unidos contra España.", "esFormula": false }
       ],
       "correcta": "c",
-      "pista": null,
+      "pista": "Fue una paradoja histórica: las élites conservadoras de Nueva España se separaron de España justamente porque la metrópoli había dado un giro liberal.",
       "explicacion": {
-        "texto": "🇪🇸 Pista: Liberalismo Español\nParadoja histórica: Los conservadores en México se independizaron porque en España se volvieron **Liberales** (Constitución de Cádiz). Temían perder sus fueros y riquezas ante las nuevas leyes españolas, así que pactaron con Iturbide."
+        "texto": "En 1820, la sublevación liberal de Rafael del Riego obligó a Fernando VII a jurar nuevamente la **Constitución de Cádiz** (1812). Al ver amenazados sus fueros, bienes eclesiásticos y privilegios por las reformas liberales españolas, las élites novohispanas optaron por impulsar una independencia conservadora."
       }
     },
     {
@@ -159,39 +111,23 @@
         "escolar",
         "admision"
       ],
-      "subtema": "Consumación",
-      "seccionTeoriaId": null,
+      "subtema": "Plan de Iguala y Ejército Trigarante",
+      "seccionTeoriaId": "etapa-4-consumacion-1821",
       "enunciado": {
-        "texto": "¿Con qué plan político Agustín de Iturbide y Vicente Guerrero sellaron su alianza y formaron el Ejército Trigarante?",
+        "texto": "¿Con qué plan político proclamado el **24 de febrero de 1821** sellaron su alianza **Agustín de Iturbide** y **Vicente Guerrero**, dando origen al **Ejército Trigarante**?",
         "formula": null,
         "imagen": null
       },
       "opciones": [
-        {
-          "id": "a",
-          "texto": "Plan de Iguala",
-          "esFormula": false
-        },
-        {
-          "id": "b",
-          "texto": "Plan de Casa Mata",
-          "esFormula": false
-        },
-        {
-          "id": "c",
-          "texto": "Plan de San Luis",
-          "esFormula": false
-        },
-        {
-          "id": "d",
-          "texto": "Tratados de Guadalupe Hidalgo",
-          "esFormula": false
-        }
+        { "id": "a", "texto": "Plan de Iguala", "esFormula": false },
+        { "id": "b", "texto": "Plan de Casa Mata", "esFormula": false },
+        { "id": "c", "texto": "Plan de San Luis", "esFormula": false },
+        { "id": "d", "texto": "Tratado de Guadalupe Hidalgo", "esFormula": false }
       ],
       "correcta": "a",
-      "pista": null,
+      "pista": "Defendía las Tres Garantías —Religión, Unión e Independencia— representadas por los colores blanco, rojo y verde.",
       "explicacion": {
-        "texto": "🤝 Pista: Las Tres Garantías\nEl **Plan de Iguala** (febrero 1821) unió a realistas e insurgentes bajo tres principios: Religión (Católica), Unión (de todos los grupos) e Independencia. De aquí nacen los colores de la bandera."
+        "texto": "El **Plan de Iguala** (24 de febrero de 1821) unificó a realistas e insurgentes bajo el **Ejército Trigarante** en torno a tres principios: **Religión** católica única, **Independencia** absoluta y **Unión** de todos los grupos sociales."
       }
     },
     {
@@ -208,38 +144,342 @@
         "admision"
       ],
       "subtema": "Personajes de la Resistencia",
-      "seccionTeoriaId": null,
+      "seccionTeoriaId": "etapa-3-resistencia-1815-1820",
       "enunciado": {
-        "texto": "¿Quién fue el militar español que viajó a México para luchar A FAVOR de la independencia y en contra del absolutismo de Fernando VII?",
+        "texto": "¿Quién fue el militar liberal **español** que viajó a Nueva España en 1817 para luchar **a favor de la Independencia de México** y en contra del absolutismo del rey Fernando VII?",
         "formula": null,
         "imagen": null
       },
       "opciones": [
-        {
-          "id": "a",
-          "texto": "Félix María Calleja",
-          "esFormula": false
-        },
-        {
-          "id": "b",
-          "texto": "Juan O'Donojú",
-          "esFormula": false
-        },
-        {
-          "id": "c",
-          "texto": "Francisco Javier Mina",
-          "esFormula": false
-        },
-        {
-          "id": "d",
-          "texto": "Mariano Matamoros",
-          "esFormula": false
-        }
+        { "id": "a", "texto": "Félix María Calleja", "esFormula": false },
+        { "id": "b", "texto": "Juan O'Donojú", "esFormula": false },
+        { "id": "c", "texto": "Francisco Javier Mina", "esFormula": false },
+        { "id": "d", "texto": "Mariano Matamoros", "esFormula": false }
       ],
       "correcta": "c",
-      "pista": null,
+      "pista": "Desembarcó en Soto la Marina (Tamaulipas) junto con fray Servando Teresa de Mier y reavivó temporalmente la insurgencia durante la etapa de Resistencia.",
       "explicacion": {
-        "texto": "⚔️ Pista: El Español Rebelde\n**Francisco Javier Mina**. Aunque era español, era liberal y creía que luchar contra el Rey en América era la mejor forma de combatirlo. Su campaña en la etapa de Resistencia fue breve pero heroica."
+        "texto": "**Francisco Javier Mina**, guerrillero liberal español perseguido por el absolutismo de Fernando VII, desembarcó en 1817 convencido de que combatir a la Corona en América debilitaría la tiranía en España; pese a su breve campaña y fusilamiento, dio nuevo impulso a la etapa de Resistencia."
+      }
+    },
+    {
+      "id": "hist-historia-mex-independencia-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Detonante Externo de 1808",
+      "seccionTeoriaId": "antecedentes-y-causas-el-polvorin",
+      "enunciado": {
+        "texto": "¿Qué acontecimiento externo ocurrido en **1808** provocó un vacío de poder en el Imperio Español y detonó la crisis política que dio paso a la Independencia de México?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "La invasión napoleónica a España y la abdicación forzada del rey Fernando VII en favor de José Bonaparte.", "esFormula": false },
+        { "id": "b", "texto": "La firma del Tratado de Versalles al finalizar la Primera Guerra Mundial.", "esFormula": false },
+        { "id": "c", "texto": "La caída de Constantinopla en manos del Imperio Otomano.", "esFormula": false },
+        { "id": "d", "texto": "La compra del territorio de Luisiana por parte de Estados Unidos.", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Al quedar España sin su monarca legítimo, los criollos en Nueva España plantearon que la soberanía volvía temporalmente al pueblo.",
+      "explicacion": {
+        "texto": "La **invasión de Napoleón Bonaparte a España (1808)** y el cautiverio de **Fernando VII** dejaron acéfala a la monarquía española, generando un debate de legitimidad en el que los criollos propusieron formar juntas autónomas mientras regresaba el rey."
+      }
+    },
+    {
+      "id": "hist-historia-mex-independencia-007",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Constitución de Apatzingán",
+      "seccionTeoriaId": "etapa-2-organizacion-1811-1815",
+      "enunciado": {
+        "texto": "¿Qué texto jurídico promulgado el **22 de octubre de 1814** bajo el impulso de José María Morelos representó la **primera constitución redactada en México**, aunque no pudo entrar plenamente en vigor debido a la guerra?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "La Constitución Federal de 1824", "esFormula": false },
+        { "id": "b", "texto": "La Constitución de 1857", "esFormula": false },
+        { "id": "c", "texto": "La Constitución Política de 1917", "esFormula": false },
+        { "id": "d", "texto": "La Constitución de Apatzingán (Decreto Constitucional para la Libertad de la América Mexicana)", "esFormula": false }
+      ],
+      "correcta": "d",
+      "pista": "Lleva el nombre de la localidad michoacana donde fue sancionada por el Congreso de Anáhuac y recogió los ideales de Los Sentimientos de la Nación.",
+      "explicacion": {
+        "texto": "La **Constitución de Apatzingán (1814)** estableció por primera vez en territorio mexicano la forma de gobierno republicana, la **división de poderes** y la igualdad ciudadana ante la ley, aunque el acoso realista impidió su aplicación efectiva."
+      }
+    },
+    {
+      "id": "hist-historia-mex-independencia-008",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Vicente Guerrero y la Resistencia",
+      "seccionTeoriaId": "etapa-3-resistencia-1815-1820",
+      "enunciado": {
+        "texto": "Tras el fusilamiento de Morelos en 1815, la lucha insurgente se redujo a una **guerra de guerrillas**. ¿Qué caudillo mantuvo viva la resistencia en las montañas del sur y rechazó el indulto del virrey Apodaca con la célebre frase **'La Patria es primero'**?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Vicente Guerrero", "esFormula": false },
+        { "id": "b", "texto": "Agustín de Iturbide", "esFormula": false },
+        { "id": "c", "texto": "Antonio López de Santa Anna", "esFormula": false },
+        { "id": "d", "texto": "Félix María Calleja", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Años después sellaría el Abrazo de Acatempan con Iturbide para consumar la Independencia y llegaría a ser presidente de México.",
+      "explicacion": {
+        "texto": "**Vicente Guerrero** resistió tenazmente mediante guerra de guerrillas en la Sierra del Sur entre 1815 y 1821, negándose a aceptar el indulto virreinal incluso cuando enviaron a su propio padre a persuadirlo."
+      }
+    },
+    {
+      "id": "hist-historia-mex-independencia-009",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Consumación de la Independencia",
+      "seccionTeoriaId": "etapa-4-consumacion-1821",
+      "enunciado": {
+        "texto": "¿Qué fecha marca la **consumación de la Independencia de México**, con la entrada triunfal del **Ejército Trigarante** a la Ciudad de México?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "16 de septiembre de 1810", "esFormula": false },
+        { "id": "b", "texto": "27 de septiembre de 1821", "esFormula": false },
+        { "id": "c", "texto": "5 de febrero de 1857", "esFormula": false },
+        { "id": "d", "texto": "13 de agosto de 1521", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "Ocurrió once años y once días después del Grito de Dolores, encabezada por Agustín de Iturbide y Vicente Guerrero.",
+      "explicacion": {
+        "texto": "El **27 de septiembre de 1821**, el **Ejército Trigarante** entró de forma pacífica y triunfal a la Ciudad de México, y al día siguiente se firmó el Acta de Independencia del Imperio Mexicano."
+      }
+    },
+    {
+      "id": "hist-historia-mex-independencia-010",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Causas Internas del Movimiento",
+      "seccionTeoriaId": "antecedentes-y-causas-el-polvorin",
+      "enunciado": {
+        "texto": "¿Cuál de las siguientes opciones reúne correctamente las principales **causas internas** que impulsaron la Independencia dentro de la Nueva España?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "La invasión napoleónica a España, la Revolución Industrial inglesa y la Independencia de las 13 Colonias.", "esFormula": false },
+        { "id": "b", "texto": "El deseo de los peninsulares de abolir la monarquía y repartir sus haciendas entre las castas.", "esFormula": false },
+        { "id": "c", "texto": "La rivalidad política entre criollos y peninsulares, el auge del nacionalismo criollo, el impacto de las Reformas Borbónicas y la profunda desigualdad de indígenas y castas.", "esFormula": false },
+        { "id": "d", "texto": "El apoyo económico de Inglaterra a los virreyes para fortalecer el monopolio comercial de Sevilla.", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "Distingue lo que ocurría dentro de la sociedad novohispana frente a los sucesos europeos o norteamericanos.",
+      "explicacion": {
+        "texto": "A las influencias externas (Ilustración, EE.UU., Francia y 1808) se sumaron **causas internas** decisivas: el desplazamiento de los **criollos** por los peninsulares, el **nacionalismo criollo**, las presiones fiscales de las **Reformas Borbónicas** y la extrema miseria de indígenas y castas."
+      }
+    },
+    {
+      "id": "hist-historia-mex-independencia-011",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Campaña de Hidalgo (1810-1811)",
+      "seccionTeoriaId": "etapa-1-inicio-sep-1810-jul-1811",
+      "enunciado": {
+        "texto": "Durante la etapa de Inicio (1810-1811), tras la sangrienta **Toma de la Alhóndiga de Granaditas** en Guanajuato y su victoria en la **Batalla del Monte de las Cruces**, ¿qué decisión estratégica tomó Miguel Hidalgo que resultó decisiva para el curso de la campaña?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Decidió no avanzar sobre la Ciudad de México por temor a un saqueo incontrolable y a quedar atrapado por tropas realistas, retirándose hacia el Occidente donde luego sufrió la derrota de Puente de Calderón.", "esFormula": false },
+        { "id": "b", "texto": "Entró inmediatamente a la Ciudad de México y firmó los Tratados de Córdoba con el virrey.", "esFormula": false },
+        { "id": "c", "texto": "Se alió con Agustín de Iturbide para promulgar la Constitución de Cádiz en 1810.", "esFormula": false },
+        { "id": "d", "texto": "Disolvió voluntariamente el movimiento insurgente tras conquistar Guanajuato.", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Hidalgo llegó a las puertas de la capital virreinal en octubre de 1810, pero desoyó la recomendación militar de Ignacio Allende de tomarla.",
+      "explicacion": {
+        "texto": "Pese a vencer en el **Monte de las Cruces** y encontrarse a las puertas de la capital, Hidalgo ordenó la retirada (temiendo otra masacre como la de la Alhóndiga y escaso de municiones). Poco después fue derrotado por Félix María Calleja en **Puente de Calderón** (enero de 1811)."
+      }
+    },
+    {
+      "id": "hist-historia-mex-independencia-012",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Abolición de la Esclavitud y Fin de la Etapa de Inicio",
+      "seccionTeoriaId": "etapa-1-inicio-sep-1810-jul-1811",
+      "enunciado": {
+        "texto": "¿Qué medida social trascendental decretó **Miguel Hidalgo** en Guadalajara (diciembre de 1810) antes de ser derrotado, capturado en el norte y ejecutado en **Chihuahua en 1811**?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "La creación de las Intendencias y la expulsión de los jesuitas.", "esFormula": false },
+        { "id": "b", "texto": "La abolición de la esclavitud y la supresión del tributo indígena (además de fundar el periódico insurgente 'El Despertador Americano').", "esFormula": false },
+        { "id": "c", "texto": "El establecimiento del Primer Imperio Mexicano bajo una corona europea.", "esFormula": false },
+        { "id": "d", "texto": "La instauración del voto femenino y el reparto agrario constitucional.", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "Aunque su levantamiento empezó de forma poco organizada, en Guadalajara proclamó una reforma humanitaria pionera en América.",
+      "explicacion": {
+        "texto": "En Guadalajara (diciembre de 1810), Hidalgo decretó la **abolición de la esclavitud** y del **tributo indígena**, y publicó 'El Despertador Americano'. Tras caer en Puente de Calderón, Hidalgo, Allende, Aldama y Jiménez fueron capturados en Acatita de Baján (Coahuila) y ejecutados en **Chihuahua** (1811)."
+      }
+    },
+    {
+      "id": "hist-historia-mex-independencia-013",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Conspiración de la Profesa (1820)",
+      "seccionTeoriaId": "el-giro-de-1820-por-que-ganaron-al-final",
+      "enunciado": {
+        "texto": "Ante el temor al liberalismo de la Constitución de Cádiz en 1820, grupos conservadores del alto clero y comerciantes se reunieron en la **Conspiración de la Profesa** en la Ciudad de México. ¿A qué militar realista designaron para ejecutar su plan de separación política?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Vicente Guerrero", "esFormula": false },
+        { "id": "b", "texto": "Ignacio Allende", "esFormula": false },
+        { "id": "c", "texto": "José María Morelos", "esFormula": false },
+        { "id": "d", "texto": "Agustín de Iturbide", "esFormula": false }
+      ],
+      "correcta": "d",
+      "pista": "Había combatido con dureza a Morelos años atrás, pero al no poder derrotar a Guerrero en el sur decidió negociar con él.",
+      "explicacion": {
+        "texto": "Los conspiradores de **La Profesa** eligieron a **Agustín de Iturbide** —antiguo oficial realista— para acabar con la guerrilla de Guerrero y separar a Nueva España de la España liberal. Sin embargo, al no lograr vencerlo militarmente, Iturbide pactó con Guerrero el **Abrazo de Acatempan** y el **Plan de Iguala**."
+      }
+    },
+    {
+      "id": "hist-historia-mex-independencia-014",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Causas Externas y Crisis Política de 1808",
+      "seccionTeoriaId": "antecedentes-y-causas-el-polvorin",
+      "enunciado": {
+        "texto": "¿Cómo influyeron en conjunto las **causas externas** (Ilustración, Independencia de las 13 Colonias en 1776, Revolución Francesa en 1789 e invasión napoleónica en 1808) en la crisis política de la Nueva España?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Aportaron el marco ideológico de soberanía popular y derechos ciudadanos, demostraron que las colonias americanas podían emanciparse y, tras el vacío de poder de 1808, detonaron el choque entre el Ayuntamiento criollo y los peninsulares que dio paso a las conspiraciones de 1809 y 1810.", "esFormula": false },
+        { "id": "b", "texto": "Reforzaron el derecho divino de los reyes absolutos y convencieron a los criollos de cerrar todos los ayuntamientos novohispanos.", "esFormula": false },
+        { "id": "c", "texto": "Provocaron que Francia y Estados Unidos invadieran militarmente Nueva España para expulsar a Miguel Hidalgo.", "esFormula": false },
+        { "id": "d", "texto": "Tuvieron efectos exclusivamente en Europa sin llegar a conocerse en América sino hasta después de 1821.", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Conecta las ideas políticas del siglo XVIII con los ejemplos revolucionarios de 1776 y 1789 y el golpe peninsular contra el virrey Iturrigaray en 1808.",
+      "explicacion": {
+        "texto": "La **Ilustración** cuestionó el absolutismo, las **13 Colonias (1776)** y la **Revolución Francesa (1789)** mostraron que era posible derribar el orden colonial y monárquico, y la **crisis de 1808** cerró la vía pacífica criolla (tras el golpe peninsular contra el virrey Iturrigaray), empujando hacia conspiraciones clandestinas como Valladolid (1809) y Querétaro (1810)."
+      }
+    },
+    {
+      "id": "hist-historia-mex-independencia-015",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Tratados de Córdoba y Forma de Gobierno",
+      "seccionTeoriaId": "etapa-4-consumacion-1821",
+      "enunciado": {
+        "texto": "¿Qué trascendencia política tuvieron los **Tratados de Córdoba** firmados el **24 de agosto de 1821** entre Agustín de Iturbide y **Juan O'Donojú** (último jefe político superior enviado por España)?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Establecieron inmediatamente una república federal socialista encabezada por Vicente Guerrero.", "esFormula": false },
+        { "id": "b", "texto": "Ordenaron el regreso de Nueva España al dominio absoluto de Fernando VII por cincuenta años más.", "esFormula": false },
+        { "id": "c", "texto": "Prohibieron la religión católica en el nuevo país y disolvieron el Ejército Trigarante.", "esFormula": false },
+        { "id": "d", "texto": "Reconocieron legalmente la independencia del Imperio Mexicano bajo una monarquía constitucional y modificaron el Plan de Iguala para permitir que las Cortes mexicanas eligieran a un emperador (incluso mexicano) si la familia real española rechazaba el trono.", "esFormula": false }
+      ],
+      "correcta": "d",
+      "pista": "Fíjate en la cláusula clave que modificó el Plan de Iguala y que meses después abriría la puerta a la coronación de Iturbide.",
+      "explicacion": {
+        "texto": "Los **Tratados de Córdoba** (agosto de 1821) ratificaron la independencia ante el enviado español **Juan O'Donojú** y abrieron la puerta para que el Congreso mexicano designara al emperador si Fernando VII o un príncipe europeo rechazaban la corona, lo que facilitó el ascenso posterior de **Agustín de Iturbide** al trono."
       }
     }
   ]

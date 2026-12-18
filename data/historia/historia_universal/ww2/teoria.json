@@ -15,12 +15,19 @@
       "admision"
     ],
     "video": null,
-    "tags": []
+    "tags": [
+      "segunda-guerra-mundial",
+      "eje-aliados",
+      "blitzkrieg",
+      "dia-d",
+      "era-atomica",
+      "onu"
+    ]
   },
   "secciones": [
     {
       "id": "los-equipos-eje-vs-aliados",
-      "titulo": "Los Equipos: Eje vs. Aliados",
+      "titulo": "Los Bloques Enfrentados: Eje vs. Aliados",
       "niveles": [
         "secundaria",
         "prepa",
@@ -33,28 +40,34 @@
       "bloques": [
         {
           "tipo": "parrafo",
-          "texto": "El mundo se dividió en dos bandos irreconciliables."
+          "texto": "La Segunda Guerra Mundial (1939-1945) enfrentó a dos grandes coaliciones internacionales. A pesar de profundas diferencias ideológicas dentro del bando aliado, la amenaza expansionista de los regímenes totalitarios unió a las democracias occidentales con la Unión Soviética."
         },
         {
           "tipo": "comparacion",
+          "titulo": "Principales potencias y líderes",
           "items": [
             {
-              "titulo": "😈 El Eje (RO-BER-TO)",
-              "descripcion": "Dictaduras totalitarias.\n**Ro**ma (Italia - Mussolini)\n**Ber**lín (Alemania - Hitler)\n**To**kio (Japón - Hirohito)",
-              "tono": "principal"
+              "titulo": "⚔️ Potencias del Eje (Roma-Berlín-Tokio)",
+              "descripcion": "Formalizado mediante el Pacto Tripartito (1940), reunió a los regímenes expansionistas de **Alemania** (nazismo — Adolf Hitler), **Italia** (fascismo — Benito Mussolini) y **Japón** (militarismo imperial — emperador Hirohito).",
+              "tono": "alerta"
             },
             {
               "titulo": "🤝 Los Aliados",
-              "descripcion": "Democracias (y la URSS).\n1. Inglaterra (Churchill)\n2. Francia (De Gaulle)\n3. URSS (Stalin - entró en 1941)\n4. EE.UU. (Roosevelt - entró en 1941)",
+              "descripcion": "Núcleo conformado por **Gran Bretaña** (Winston Churchill), **Francia Libre** (Charles de Gaulle), la **Unión Soviética** (Iósif Stalin, integrada tras la invasión de 1941) y **Estados Unidos** (Franklin D. Roosevelt, desde diciembre de 1941), además de **China** y decenas de naciones colaboradoras.",
               "tono": "exito"
             }
           ]
         }
+      ],
+      "puntosClave": [
+        "El **Eje** (Pacto Tripartito) estuvo integrado por **Alemania, Italia y Japón**.",
+        "El núcleo de los **Aliados** reunió a **Gran Bretaña, Francia Libre, la URSS, Estados Unidos y China**.",
+        "La URSS y Estados Unidos ingresaron al bloque aliado en **1941**, inclinando el equilibrio militar e industrial."
       ]
     },
     {
       "id": "el-inicio-la-guerra-relampago-1939",
-      "titulo": "El Inicio: La Guerra Relámpago (1939)",
+      "titulo": "El Inicio, la Guerra Relámpago (1939-1940) y la Batalla de Inglaterra",
       "niveles": [
         "secundaria",
         "prepa",
@@ -67,19 +80,39 @@
       "bloques": [
         {
           "tipo": "parrafo",
-          "texto": "Alemania quería recuperar territorio y expandir su 'Espacio Vital'."
+          "texto": "Antes de lanzar su ofensiva hacia el Este en busca del 'espacio vital', Alemania sorprendió al mundo al firmar en agosto de 1939 el **Pacto Ribbentrop-Mólotov** con la URSS: un acuerdo de no agresión mutua con protocolos secretos para repartirse **Polonia** y zonas de Europa del Este, lo que permitió a Hitler evitar inicialmente combatir en dos frentes."
         },
         {
-          "tipo": "destacado",
-          "variante": "advertencia",
-          "titulo": "1 de Septiembre de 1939",
-          "texto": "Hitler invade **Polonia**. Francia e Inglaterra le declaran la guerra.\n**Estrategia Alemana:** Blitzkrieg (Guerra Relámpago). Ataques rápidos con tanques y aviones para no dar tiempo de reacción. Conquistaron Francia en semanas."
+          "tipo": "pasos",
+          "titulo": "De la invasión de Polonia al freno británico (1939-1940)",
+          "lista": [
+            {
+              "titulo": "1 de septiembre de 1939: Invasión de Polonia",
+              "detalle": "Las tropas alemanas invaden Polonia. Dos días después, **Gran Bretaña y Francia** declaran la guerra a Alemania, dando inicio oficial a la Segunda Guerra Mundial.",
+              "tono": "alerta"
+            },
+            {
+              "titulo": "La táctica Blitzkrieg ('Guerra Relámpago')",
+              "detalle": "Para evitar el estancamiento de las trincheras de 1914, Alemania combinó bombardeos aéreos tácticos (**Luftwaffe**), divisiones acorazadas (**tanques Panzer**) e infantería motorizada. Esta velocidad desarticuló las defensas rivales y provocó la rápida caída de Polonia (1939) y de **Francia** (junio de 1940).",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Batalla de Inglaterra (verano-otoño de 1940)",
+              "detalle": "Con Francia ocupada, Gran Bretaña resistió sola los intensos bombardeos alemanes sobre sus ciudades y aeródromos. Gracias a la **Real Fuerza Aérea británica (RAF)** y el uso del **radar**, Alemania sufrió su **primer revés estratégico** y debió cancelar sus planes de invasión.",
+              "tono": "exito"
+            }
+          ]
         }
+      ],
+      "puntosClave": [
+        "El **Pacto Ribbentrop-Mólotov (agosto de 1939)** acordó la no agresión entre Alemania y la URSS y el reparto secreto de Polonia.",
+        "La **invasión alemana de Polonia (1 de septiembre de 1939)** desató la declaración de guerra de Gran Bretaña y Francia.",
+        "La **Blitzkrieg** combinó aviación, tanques Panzer e infantería motorizada, pero Alemania sufrió su primer gran freno en la **Batalla de Inglaterra (1940)**."
       ]
     },
     {
       "id": "1941-el-ano-que-cambio-todo",
-      "titulo": "1941: El Año que cambió todo",
+      "titulo": "1941 y los Puntos de Inflexión (1942-1943)",
       "niveles": [
         "secundaria",
         "prepa",
@@ -92,28 +125,60 @@
       "bloques": [
         {
           "tipo": "parrafo",
-          "texto": "La guerra se volvió mundial de verdad. Hitler y Japón despertaron a dos gigantes."
+          "texto": "En **1941** el conflicto adquirió escala verdaderamente global cuando las potencias del Eje atacaron a los dos gigantes que terminarían definiendo la guerra: la **Unión Soviética** y **Estados Unidos**."
         },
         {
           "tipo": "comparacion",
+          "titulo": "Los dos giros decisivos de 1941",
           "items": [
             {
-              "titulo": "❄️ Operación Barbarroja",
-              "descripcion": "Hitler traiciona a Stalin e invade la **URSS**. El invierno ruso detiene a los alemanes en la Batalla de Stalingrado (el punto de quiebre).",
+              "titulo": "❄️ Operación Barbarroja (22 de junio de 1941)",
+              "descripcion": "Hitler rompe el pacto de no agresión con Stalin e invade la **URSS** abriendo el frente oriental, el más extenso y sangriento del conflicto. Pese al rápido avance inicial alemán, la resistencia soviética y el crudo invierno ruso detuvieron la ofensiva.",
               "tono": "principal"
             },
             {
-              "titulo": "🚢 Pearl Harbor (7 Dic 1941)",
-              "descripcion": "Japón bombardea la base naval de Hawái. **Estados Unidos** entra a la guerra con toda su potencia industrial.",
+              "titulo": "🚢 Pearl Harbor (7 de diciembre de 1941)",
+              "descripcion": "Japón lanza un ataque aéreo sorpresa contra la base naval estadounidense de **Pearl Harbor (Hawái)** para neutralizar su flota del Pacífico. El bombardeo provocó la entrada inmediata de **Estados Unidos** con todo su poderío industrial y militar.",
               "tono": "alerta"
             }
           ]
+        },
+        {
+          "tipo": "tabla",
+          "titulo": "Las tres batallas de inflexión que frenaron al Eje (1942-1943)",
+          "columnas": [
+            "Batalla",
+            "Escenario",
+            "Importancia estratégica"
+          ],
+          "filas": [
+            [
+              "**Batalla de Stalingrado** (1942-1943)",
+              "Frente Oriental (URSS)",
+              "Derrota y rendición del VI Ejército alemán; marcó el inicio del retroceso definitivo de Alemania en el Este."
+            ],
+            [
+              "**Batalla de Midway** (junio de 1942)",
+              "Océano Pacífico",
+              "Victoria aeronaval de EE.UU. que hundió cuatro portaaviones japoneses y frenó la expansión nipona."
+            ],
+            [
+              "**Batalla de El Alamein** (octubre-noviembre de 1942)",
+              "Norte de África (Egipto)",
+              "Los británicos derrotaron al Afrika Korps, impidiendo el control alemán del Canal de Suez."
+            ]
+          ]
         }
+      ],
+      "puntosClave": [
+        "La **Operación Barbarroja (junio de 1941)** fue la invasión alemana a la URSS rompiendo el pacto de no agresión.",
+        "El ataque japonés a **Pearl Harbor (7 de diciembre de 1941)** detonó el ingreso de **Estados Unidos** a la guerra.",
+        "**Stalingrado, Midway y El Alamein** (1942-1943) fueron los tres puntos de inflexión que quebraron la ofensiva del Eje."
       ]
     },
     {
       "id": "el-contraataque-y-el-fin-en-europa-1944-19",
-      "titulo": "El Contraataque y el Fin en Europa (1944-1945)",
+      "titulo": "El Contraataque Aliado y el Fin en Europa (1944-1945)",
       "niveles": [
         "secundaria",
         "prepa",
@@ -126,78 +191,109 @@
       "bloques": [
         {
           "tipo": "parrafo",
-          "texto": "Alemania es aplastada por dos frentes: los soviéticos por el Este y los aliados por el Oeste."
+          "texto": "Entre 1944 y 1945 Alemania quedó atrapada en una gigantesca pinza militar: el avance aliado occidental tras liberar Francia y la arrolladora ofensiva del Ejército Rojo soviético desde el Este."
         },
         {
-          "tipo": "destacado",
-          "variante": "ejemplo",
-          "titulo": "🌊 Día D (6 Junio 1944)",
-          "texto": "Desembarco de Normandía. Los aliados liberan Francia y avanzan hacia Alemania.\nLa Caída de Berlín (Mayo 1945)\nLos rusos llegan primero a Berlín. Hitler se suicida en su búnker. Alemania se rinde."
-        }
-      ]
-    },
-    {
-      "id": "el-fin-en-el-pacifico-la-era-atomica",
-      "titulo": "El Fin en el Pacífico: La Era Atómica",
-      "niveles": [
-        "secundaria",
-        "prepa",
-        "uni"
-      ],
-      "modos": [
-        "escolar",
-        "admision"
-      ],
-      "bloques": [
-        {
-          "tipo": "parrafo",
-          "texto": "Japón seguía peleando. EE.UU. decidió usar un arma nueva y terrible para terminar rápido."
-        },
-        {
-          "tipo": "destacado",
-          "variante": "ejemplo",
-          "titulo": "🍄 Hiroshima y Nagasaki (Agosto 1945)",
-          "texto": "El presidente Harry S. Truman ordena lanzar dos bombas atómicas. Japón se rinde. La guerra termina con más de 60 millones de muertos."
-        }
-      ]
-    },
-    {
-      "id": "consecuencias-un-nuevo-orden",
-      "titulo": "Consecuencias: Un Nuevo Orden",
-      "niveles": [
-        "secundaria",
-        "prepa",
-        "uni"
-      ],
-      "modos": [
-        "escolar",
-        "admision"
-      ],
-      "bloques": [
-        {
-          "tipo": "parrafo",
-          "texto": "El mundo ya no es dominado por Europa, sino por dos superpotencias."
-        },
-        {
-          "tipo": "comparacion",
-          "items": [
+          "tipo": "pasos",
+          "titulo": "Cronología del colapso nazi en Europa",
+          "lista": [
             {
-              "titulo": "ONU (1945)",
-              "descripcion": "Se crea la Organización de las Naciones Unidas para evitar otra guerra así.",
-              "tono": "principal"
+              "titulo": "Día D: Desembarco de Normandía (6 de junio de 1944)",
+              "detalle": "Conocido como **Operación Overlord**, fue el mayor desembarco anfibio de la historia en las playas del norte de Francia. Abrió el decisivo frente occidental, permitió liberar **París** y avanzar hacia territorio alemán.",
+              "tono": "exito"
             },
             {
-              "titulo": "Guerra Fría",
-              "descripcion": "El mundo se divide entre EE.UU. (Capitalismo) y la URSS (Comunismo).",
-              "tono": "principal"
-            },
-            {
-              "titulo": "Israel",
-              "descripcion": "Se crea el estado judío (1948) tras el Holocausto.",
+              "titulo": "Caída de Berlín y rendición alemana (abril-mayo de 1945)",
+              "detalle": "Las tropas soviéticas del **Ejército Rojo** rodearon y tomaron **Berlín** a finales de abril de 1945. **Adolf Hitler** se suicidó en su búnker el 30 de abril y Alemania firmó su **rendición incondicional el 8 de mayo de 1945** (Día de la Victoria en Europa).",
               "tono": "principal"
             }
           ]
         }
+      ],
+      "puntosClave": [
+        "El **Día D (6 de junio de 1944)** fue el **Desembarco de Normandía (Operación Overlord)** que abrió el frente occidental y liberó Francia.",
+        "El **Ejército Rojo soviético** tomó **Berlín** en 1945, precipitando el suicidio de Hitler (30 de abril).",
+        "Alemania firmó su **rendición incondicional el 8 de mayo de 1945**."
+      ]
+    },
+    {
+      "id": "el-fin-en-el-pacifico-la-era-atomica",
+      "titulo": "El Fin en el Pacífico: Proyecto Manhattan y la Era Atómica",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Pese a la derrota de Alemania en mayo de 1945, **Japón** continuó resistiendo ferozmente en el Pacífico. Para forzar una rendición rápida sin emprender una costosa invasión terrestre del archipiélago japonés —y exhibir su nueva supremacía tecnológica—, Estados Unidos recurrió al armamento nuclear."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "advertencia",
+          "titulo": "☢️ Proyecto Manhattan, Hiroshima y Nagasaki (Agosto de 1945)",
+          "texto": "• **Proyecto Manhattan:** programa científico-militar secreto estadounidense (dirigido científicamente por **J. Robert Oppenheimer**) que desarrolló las primeras bombas atómicas.\n• **Bombardeos atómicos:** por orden del presidente **Harry S. Truman**, EE.UU. lanzó bombas atómicas sobre **Hiroshima** (6 de agosto de 1945) y **Nagasaki** (9 de agosto de 1945), inaugurando la era nuclear.\n• **Fin oficial de la guerra:** tras los bombardeos y la declaración de guerra de la URSS a Japón, el imperio japonés firmó su **rendición incondicional el 2 de septiembre de 1945**, cerrando el conflicto más mortífero de la historia (más de 60 millones de víctimas)."
+        }
+      ],
+      "puntosClave": [
+        "El **Proyecto Manhattan** (dirigido científicamente por J. Robert Oppenheimer) desarrolló las primeras armas nucleares.",
+        "Por orden de **Harry S. Truman**, EE.UU. bombardeó **Hiroshima** (6 de agosto) y **Nagasaki** (9 de agosto de 1945).",
+        "Japón firmó su rendición formal el **2 de septiembre de 1945**, poniendo fin a la Segunda Guerra Mundial."
+      ]
+    },
+    {
+      "id": "consecuencias-un-nuevo-orden",
+      "titulo": "Consecuencias: Holocausto, ONU y Nuevo Orden Mundial",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Al terminar la guerra, Europa quedó devastada y perdió su hegemonía histórica. Los acuerdos aliados y el horror descubierto en los campos de exterminio rediseñaron la política, el derecho internacional y el mapa mundial durante toda la segunda mitad del siglo XX."
+        },
+        {
+          "tipo": "pasos",
+          "titulo": "Cuatro transformaciones estructurales de la posguerra",
+          "lista": [
+            {
+              "titulo": "Holocausto y Juicios de Núremberg (1945-1946)",
+              "detalle": "El mundo conoció la magnitud del **Holocausto** (asesinato sistemático de seis millones de judíos y millones de otras víctimas por el régimen nazi). En los **Juicios de Núremberg** se juzgó por primera vez a altos jerarcas estatales por **crímenes de guerra y crímenes contra la humanidad**, estableciendo que obedecer órdenes no exime de responsabilidad.",
+              "tono": "alerta"
+            },
+            {
+              "titulo": "Conferencias de Yalta y Potsdam (1945)",
+              "detalle": "Los líderes aliados acordaron la desnazificación y la **división de Alemania y de Berlín en cuatro zonas de ocupación** (Estados Unidos, URSS, Gran Bretaña y Francia), germen de la posterior división entre Alemania Occidental y Oriental.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Creación de la ONU (1945)",
+              "detalle": "Fundada en la Conferencia de San Francisco para sustituir a la fallida Sociedad de Naciones, la **Organización de las Naciones Unidas (ONU)** busca preservar la paz, la seguridad internacional y los derechos humanos (consagrados en la Declaración Universal de 1948).",
+              "tono": "exito"
+            },
+            {
+              "titulo": "Mundo Bipolar, Descolonización e Israel (1948)",
+              "detalle": "El liderazgo global pasó a dos superpotencias rivales —**Estados Unidos** (capitalismo) y la **URSS** (socialismo)— dando inicio a la **Guerra Fría**. Paralelamente se aceleró la **descolonización** de Asia y África y se fundó el Estado de **Israel (1948)**.",
+              "tono": "definicion"
+            }
+          ]
+        }
+      ],
+      "puntosClave": [
+        "Los **Juicios de Núremberg (1945-1946)** juzgaron a los jerarcas nazis por el **Holocausto** y sentaron las bases del derecho penal internacional.",
+        "En **Yalta y Potsdam (1945)** se dividió Alemania y Berlín en **cuatro zonas de ocupación**.",
+        "En **1945** se fundó la **ONU**, nació el orden **bipolar de la Guerra Fría**, se aceleró la **descolonización** y en 1948 se creó el Estado de **Israel**."
       ]
     }
   ]

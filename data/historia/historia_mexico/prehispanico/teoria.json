@@ -15,12 +15,22 @@
       "admision"
     ],
     "video": null,
-    "tags": []
+    "tags": [
+      "mesoamerica",
+      "horizontes-culturales",
+      "olmecas",
+      "zapotecas",
+      "teotihuacan",
+      "mayas",
+      "toltecas",
+      "mixtecos",
+      "mexicas"
+    ]
   },
   "secciones": [
     {
       "id": "horizontes-culturales-el-mapa-del-tiempo",
-      "titulo": "Horizontes Culturales: El Mapa del Tiempo",
+      "titulo": "Horizontes Culturales: El Mapa del Tiempo Mesoamericano",
       "niveles": [
         "secundaria",
         "prepa",
@@ -33,38 +43,44 @@
       "bloques": [
         {
           "tipo": "parrafo",
-          "texto": "Para entender las fechas, primero debemos dividir el tiempo en tres grandes eras."
+          "texto": "Para ubicar cronológicamente a las civilizaciones del México antiguo, los historiadores dividen el desarrollo de **Mesoamérica** en tres grandes **horizontes culturales**, cada uno con formas propias de organización política, económica y religiosa."
         },
         {
           "tipo": "tabla",
+          "titulo": "Los tres horizontes de Mesoamérica",
           "columnas": [
             "Horizonte",
-            "Periodo",
-            "Características"
+            "Periodo aproximado",
+            "Rasgos políticos, económicos y culturales"
           ],
           "filas": [
             [
-              "Preclásico",
+              "**Preclásico**",
               "2500 a.C. - 200 d.C.",
-              "Sedentarismo, aldeas agrícolas, culto al jaguar. Inicio de la escritura."
+              "Sedentarismo, consolidación de la agricultura del maíz, aldeas agrícolas, cerámica, culto al jaguar e inicios de la escritura y el calendario (Olmecas)."
             ],
             [
-              "Clásico",
+              "**Clásico**",
               "200 d.C. - 900 d.C.",
-              "Esplendor urbano, Teocracia (gobiernan sacerdotes), grandes pirámides."
+              "**Máximo esplendor urbano**, grandes pirámides, florecimiento científico y artístico, y gobiernos **teocráticos** encabezados por sacerdotes-gobernantes (Teotihuacán, Zapotecas, Mayas clásicos)."
             ],
             [
-              "Posclásico",
+              "**Posclásico**",
               "900 d.C. - 1521 d.C.",
-              "Militarismo, sacrificios masivos, imperios tributarios y metalurgia (oro)."
+              "Desplazamiento del poder sacerdotal hacia **élites militaristas**, Estados expansionistas **tributarios**, intensificación de sacrificios humanos rituales y desarrollo de la **metalurgia** en oro y cobre (Toltecas, Mixtecos, Mexicas)."
             ]
           ]
         }
+      ],
+      "puntosClave": [
+        "El **Preclásico (2500 a.C.-200 d.C.)** marcó el paso a la agricultura sedentaria, las primeras aldeas y el surgimiento de la cultura olmeca.",
+        "El **Clásico (200-900 d.C.)** fue la era del máximo esplendor urbano y los gobiernos **teocráticos** (sacerdotes).",
+        "El **Posclásico (900-1521 d.C.)** se distinguió por el **militarismo**, los Estados **tributarios**, el sacrificio masivo y la **metalurgia**."
       ]
     },
     {
       "id": "cultura-olmeca-cultura-madre",
-      "titulo": "Cultura Olmeca (Cultura Madre)",
+      "titulo": "Cultura Olmeca: La Cultura Madre (1200 - 400 a.C.)",
       "niveles": [
         "secundaria",
         "prepa",
@@ -77,43 +93,44 @@
       "bloques": [
         {
           "tipo": "parrafo",
-          "texto": "Los iniciadores de la civilización en Mesoamérica."
-        },
-        {
-          "tipo": "destacado",
-          "variante": "ejemplo",
-          "texto": "🗿 Olmecas\n1200 a.C. - 400 a.C."
+          "texto": "Los **olmecas** florecieron durante el **Preclásico** y son considerados la **'Cultura Madre'** de Mesoamérica porque fueron los pioneros en construir centros ceremoniales planificados, desarrollar un calendario y una escritura temprana, y difundir símbolos adoptados por casi todas las civilizaciones posteriores."
         },
         {
           "tipo": "pasos",
+          "titulo": "Rasgos fundamentales de la civilización olmeca",
           "lista": [
             {
-              "titulo": "Ubicación",
-              "detalle": "Golfo de México (Sur de Veracruz y Tabasco). Selva húmeda.",
+              "titulo": "Ubicación geográfica",
+              "detalle": "Costa del **Golfo de México** (sur de **Veracruz** y **Tabasco**), en zonas selváticas y pantanosas cercanas a grandes ríos.",
               "tono": "principal"
             },
             {
-              "titulo": "Centros Ceremoniales",
-              "detalle": "San Lorenzo (el más antiguo), La Venta (el más importante), Tres Zapotes.",
+              "titulo": "Centros ceremoniales",
+              "detalle": "**San Lorenzo** (el más antiguo), **La Venta** (el más importante, con pirámides de tierra) y **Tres Zapotes**.",
               "tono": "principal"
             },
             {
-              "titulo": "Aportaciones",
-              "detalle": "- Cabezas Colosales (retratos de gobernantes).\n- Primer calendario y sistema de escritura.\n- Juego de Pelota.",
-              "tono": "principal"
+              "titulo": "Aportaciones culturales",
+              "detalle": "Escultura monumental de **Cabezas Colosales** en basalto (retratos de gobernantes), fina talla en jade, práctica ritual del **Juego de Pelota** y bases del calendario y la escritura.",
+              "tono": "exito"
             },
             {
               "titulo": "Religión",
-              "detalle": "Culto al Jaguar (asociado a la tierra y la lluvia).",
-              "tono": "principal"
+              "detalle": "Culto central al **jaguar**, símbolo de poder, fertilidad, tierra y lluvia.",
+              "tono": "definicion"
             }
           ]
         }
+      ],
+      "puntosClave": [
+        "Los **olmecas (1200-400 a.C.)** son la **Cultura Madre** del Preclásico mesoamericano.",
+        "Habitaron el **Golfo de México** (sur de Veracruz y Tabasco) con centros en **San Lorenzo, La Venta y Tres Zapotes**.",
+        "Destacaron por sus **Cabezas Colosales**, el culto al **jaguar**, el juego de pelota y los primeros sistemas de calendario y escritura."
       ]
     },
     {
       "id": "cultura-zapoteca-pueblo-de-las-nubes",
-      "titulo": "Cultura Zapoteca (Pueblo de las Nubes)",
+      "titulo": "Cultura Zapoteca: El Pueblo de las Nubes (500 a.C. - 800 d.C.)",
       "niveles": [
         "secundaria",
         "prepa",
@@ -126,48 +143,44 @@
       "bloques": [
         {
           "tipo": "parrafo",
-          "texto": "Dominaron los valles de Oaxaca durante el periodo Clásico."
-        },
-        {
-          "tipo": "destacado",
-          "variante": "ejemplo",
-          "texto": "⛰️ Zapotecas\n500 a.C. - 800 d.C."
+          "texto": "Autodenominados 'binnizá' (**Pueblo de las Nubes**), los **zapotecas** dominaron los Valles Centrales de **Oaxaca** desde el Preclásico tardío hasta su apogeo en el periodo **Clásico**, destacando por su arquitectura en montaña y su culto funerario."
         },
         {
           "tipo": "pasos",
+          "titulo": "Características clave de la cultura zapoteca",
           "lista": [
             {
-              "titulo": "Ubicación",
-              "detalle": "Valles Centrales de Oaxaca.",
+              "titulo": "Ubicación y capital: Monte Albán",
+              "detalle": "Asentados en los **Valles Centrales de Oaxaca**, construyeron **Monte Albán** aplanando artificialmente la cima de una montaña para erigir su centro político, religioso y astronómico.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Gobierno teocrático",
+              "detalle": "Dirigido por una élite de sacerdotes-gobernantes que coordinaba la agricultura, el comercio regional y el calendario ritual.",
               "tono": "definicion"
             },
             {
-              "titulo": "Capital",
-              "detalle": "Monte Albán (construida aplanando la cima de una montaña).",
-              "tono": "definicion"
+              "titulo": "Escritura y culto funerario",
+              "detalle": "Desarrollaron una de las escrituras glíficas más antiguas de Mesoamérica —visible en las **Estelas de los Danzantes**— y elaboraron complejas **urnas funerarias** de barro dedicadas al culto de los ancestros.",
+              "tono": "exito"
             },
             {
-              "titulo": "Gobierno",
-              "detalle": "Teocrático (Sacerdotes-Reyes).",
-              "tono": "definicion"
-            },
-            {
-              "titulo": "Aportaciones",
-              "detalle": "- Sistema de escritura glífica (Estelas de los Danzantes).\n- Urnas funerarias muy decoradas (culto a los muertos).",
-              "tono": "definicion"
-            },
-            {
-              "titulo": "Dios Principal",
-              "detalle": "Pitao Cocijo (Lluvia/Trueno).",
+              "titulo": "Deidad principal",
+              "detalle": "**Pitao Cocijo**, dios de la lluvia, el rayo y la fertilidad agrícola.",
               "tono": "definicion"
             }
           ]
         }
+      ],
+      "puntosClave": [
+        "Los **zapotecas** dominaron los Valles Centrales de **Oaxaca** y construyeron **Monte Albán** aplanando la cima de una montaña.",
+        "Desarrollaron escritura glífica temprana (**Estelas de los Danzantes**) y elaboradas **urnas funerarias**.",
+        "Su dios principal era **Pitao Cocijo** (lluvia y trueno) bajo un gobierno **teocrático**."
       ]
     },
     {
       "id": "cultura-teotihuacana-ciudad-de-los-dioses",
-      "titulo": "Cultura Teotihuacana (Ciudad de los Dioses)",
+      "titulo": "Cultura Teotihuacana: La Ciudad de los Dioses (150 a.C. - 650 d.C.)",
       "niveles": [
         "secundaria",
         "prepa",
@@ -180,48 +193,44 @@
       "bloques": [
         {
           "tipo": "parrafo",
-          "texto": "La metrópoli más grande y poderosa del periodo Clásico. Su influencia fue total."
-        },
-        {
-          "tipo": "destacado",
-          "variante": "truco",
-          "texto": "🌞 Teotihuacán\n150 a.C. - 650 d.C."
+          "texto": "**Teotihuacán** fue la metrópoli más grande, poblada e influyente del periodo **Clásico** en el Altiplano Central (actual **Estado de México**). Es fundamental no confundirla con los mexicas: cuando estos llegaron al Valle de México siglos después, la urbe ya estaba en ruinas y ellos la bautizaron como la 'Ciudad de los Dioses'."
         },
         {
           "tipo": "pasos",
+          "titulo": "Pilares de la metrópoli teotihuacana",
           "lista": [
             {
-              "titulo": "Ubicación",
-              "detalle": "Altiplano Central (Estado de México).",
-              "tono": "alerta"
+              "titulo": "Economía y comercio",
+              "detalle": "Sostuvo su poder mediante el monopolio y manufactura de la **obsidiana** (vidrio volcánico de gran filo, como la obsidiana verde de la Sierra de las Navajas) y extensas rutas comerciales hacia toda Mesoamérica.",
+              "tono": "principal"
             },
             {
-              "titulo": "Economía",
-              "detalle": "Monopolio de la **Obsidiana** (vidrio volcánico) y extensas redes de comercio.",
-              "tono": "alerta"
+              "titulo": "Urbanismo y arquitectura",
+              "detalle": "Trazo urbano cuadriculado en torno a la **Calzada de los Muertos**, estilo arquitectónico **talud-tablero** y monumentos colosales como las **Pirámides del Sol y la Luna**.",
+              "tono": "exito"
             },
             {
-              "titulo": "Arquitectura",
-              "detalle": "Urbanismo cuadriculado y estilo **Talud-Tablero**.",
-              "tono": "alerta"
+              "titulo": "Religión y deidades",
+              "detalle": "Culto central a **Quetzalcóatl** (Serpiente Emplumada), **Tláloc** (dios de la lluvia) y **Huehuetéotl** (dios viejo del fuego).",
+              "tono": "definicion"
             },
             {
-              "titulo": "Dioses",
-              "detalle": "Quetzalcóatl (Serpiente Emplumada), Tláloc (Lluvia), Huehuetéotl (Fuego).",
-              "tono": "alerta"
-            },
-            {
-              "titulo": "Colapso",
-              "detalle": "Fue incendiada y saqueada hacia el 650 d.C., posiblemente por rebeliones internas o invasiones norteñas.",
+              "titulo": "Colapso (hacia el 650 d.C.)",
+              "detalle": "El centro ceremonial fue incendiado y saqueado, declive atribuido a rebeliones internas, crisis ecológica y presiones de grupos norteños.",
               "tono": "alerta"
             }
           ]
         }
+      ],
+      "puntosClave": [
+        "Los **teotihuacanos** (periodo **Clásico**, no confundir con mexicas) construyeron las **Pirámides del Sol y la Luna** y el estilo **talud-tablero**.",
+        "Su economía descansó en el control de la **obsidiana** y amplias redes comerciales.",
+        "Veneraron a **Quetzalcóatl, Tláloc y Huehuetéotl** antes de su colapso hacia el **650 d.C.**"
       ]
     },
     {
       "id": "cultura-maya-los-sabios",
-      "titulo": "Cultura Maya (Los Sabios)",
+      "titulo": "Cultura Maya: Ciencia, Astronomía y Ciudades-Estado (250 - 900 d.C.)",
       "niveles": [
         "secundaria",
         "prepa",
@@ -234,43 +243,40 @@
       "bloques": [
         {
           "tipo": "parrafo",
-          "texto": "Desarrollaron el conocimiento científico más avanzado de América."
+          "texto": "Establecidos en las selvas y planicies del sureste mexicano (**Chiapas, Tabasco, Campeche, Yucatán y Quintana Roo**) y Centroamérica (**Guatemala, Belice y Honduras**), los **mayas** alcanzaron el mayor desarrollo matemático, astronómico y epigráfico de América prehispánica durante el **Clásico**, con una importante continuidad posclásica en Yucatán."
         },
         {
-          "tipo": "destacado",
-          "variante": "ejemplo",
-          "texto": "🐆 Mayas\nClásico (250-900 d.C.)"
-        },
-        {
-          "tipo": "pasos",
-          "lista": [
+          "tipo": "comparacion",
+          "titulo": "Política y ciencia en el mundo maya",
+          "items": [
             {
-              "titulo": "Ubicación",
-              "detalle": "Selva (Chiapas, Yucatán, Guatemala, Honduras).",
-              "tono": "exito"
+              "titulo": "🏛️ Ciudades-Estado independientes",
+              "descripcion": "A diferencia del imperio centralizado mexica, los mayas nunca formaron un solo Estado unificado: se organizaron en **ciudades-Estado autónomas** (como **Tikal, Palenque y Calakmul**) con dinastías propias que compartían cultura pero competían y guerreaban constantemente entre sí.",
+              "tono": "principal"
             },
             {
-              "titulo": "Organización",
-              "detalle": "Ciudades-Estado independientes (guerra constante entre ellas). Ej: Tikal, Palenque, Calakmul.",
-              "tono": "exito"
-            },
-            {
-              "titulo": "Ciencia",
-              "detalle": "- Invención del **Cero**.\n- Calendario de Cuenta Larga (más preciso que el gregoriano).\n- Astronomía avanzada (eclipses, ciclos de Venus).",
-              "tono": "exito"
-            },
-            {
-              "titulo": "Dioses",
-              "detalle": "Kukulkán (Viento), Chaac (Lluvia), Itzamná (Sabiduría).",
+              "titulo": "🔢 Matemáticas y astronomía avanzada",
+              "descripcion": "Desarrollaron un sistema de **numeración vigesimal (base 20)** con uso posicional del **concepto del cero** (representado por una concha) siglos antes de su difusión europea, el **calendario de Cuenta Larga** y predicciones precisas de eclipses y ciclos de Venus.",
               "tono": "exito"
             }
           ]
+        },
+        {
+          "tipo": "destacado",
+          "variante": "definicion",
+          "titulo": "Deidades principales del panteón maya",
+          "texto": "Entre sus dioses más venerados destacan **Kukulkán** (serpiente emplumada asociada al viento), **Chaac** (dios de la lluvia) e **Itzamná** (dios creador y de la sabiduría)."
         }
+      ],
+      "puntosClave": [
+        "Los **mayas** no formaron un imperio único, sino **ciudades-Estado independientes y rivales** como **Tikal, Palenque y Calakmul**.",
+        "Aportaron el **concepto del cero**, la **numeración vigesimal (base 20)**, el calendario de **Cuenta Larga** y avanzada astronomía.",
+        "Sus deidades clave incluyeron a **Kukulkán, Chaac e Itzamná**."
       ]
     },
     {
       "id": "cultura-tolteca-los-guerreros",
-      "titulo": "Cultura Tolteca (Los Guerreros)",
+      "titulo": "Cultura Tolteca: Inicio del Posclásico Militarista (900 - 1150 d.C.)",
       "niveles": [
         "secundaria",
         "prepa",
@@ -283,38 +289,34 @@
       "bloques": [
         {
           "tipo": "parrafo",
-          "texto": "Marcan el inicio del Posclásico y la era del militarismo."
-        },
-        {
-          "tipo": "destacado",
-          "variante": "ejemplo",
-          "texto": "🛡️ Toltecas\n900 d.C. - 1150 d.C."
+          "texto": "Asentados en **Tula (actual estado de Hidalgo)**, los **toltecas** inauguraron el horizonte **Posclásico**, marcando la transición hacia sociedades dominadas por órdenes guerreras. Los mexicas posteriores los admiraron como modelo de valor militar y refinamiento artístico."
         },
         {
           "tipo": "pasos",
+          "titulo": "Aportaciones y legado tolteca",
           "lista": [
             {
-              "titulo": "Ubicación",
-              "detalle": "Tula, Hidalgo.",
+              "titulo": "Escultura e innovación técnica",
+              "detalle": "Esculpieron los célebres **Atlantes de Tula** (guerreros colosales que sostenían el techo del templo principal), difundieron la escultura recostada del **Chac Mool** e introdujeron el trabajo temprano de los metales.",
               "tono": "principal"
             },
             {
-              "titulo": "Aportaciones",
-              "detalle": "- Los **Atlantes de Tula** (Guerreros colosales).\n- Figura del **Chac Mool** (piedra de sacrificios).\n- Introducen la metalurgia (aunque básica).",
-              "tono": "principal"
-            },
-            {
-              "titulo": "Leyenda",
-              "detalle": "Su rey Ce Ácatl Topiltzin Quetzalcóatl fue exiliado y prometió regresar (mito clave para la Conquista).",
-              "tono": "principal"
+              "titulo": "La leyenda de Ce Ácatl Topiltzin Quetzalcóatl",
+              "detalle": "La tradición mesoamericana narra que su gobernante-sacerdote **Ce Ácatl Topiltzin Quetzalcóatl** fue expulsado de Tula tras disputas político-religiosas y partió hacia el oriente prometiendo regresar en un año futuro, relato retomado siglos después en las crónicas sobre la Conquista.",
+              "tono": "alerta"
             }
           ]
         }
+      ],
+      "puntosClave": [
+        "Los **toltecas (900-1150 d.C.)** tuvieron su capital en **Tula, Hidalgo**, marcando el inicio del **Posclásico militarista**.",
+        "Sus vestigios emblemáticos son los **Atlantes de Tula** y la figura del **Chac Mool**.",
+        "El mito del exilio y retorno de **Ce Ácatl Topiltzin Quetzalcóatl** perduró hasta la época de la Conquista."
       ]
     },
     {
       "id": "cultura-mixteca-los-orfebres",
-      "titulo": "Cultura Mixteca (Los Orfebres)",
+      "titulo": "Cultura Mixteca: Orfebres y Cronistas (900 - 1521 d.C.)",
       "niveles": [
         "secundaria",
         "prepa",
@@ -327,38 +329,34 @@
       "bloques": [
         {
           "tipo": "parrafo",
-          "texto": "Sucedieron a los Zapotecas en Oaxaca durante el Posclásico."
+          "texto": "Durante el **Posclásico**, los **mixtecos** sucedieron a los zapotecas en el dominio de amplias zonas de **Oaxaca**, además de extenderse hacia **Puebla y Guerrero**, estableciendo importantes centros ceremoniales y señoríos en **Mitla** ('Ciudad de los Muertos') y **Tututepec**."
         },
         {
-          "tipo": "destacado",
-          "variante": "truco",
-          "texto": "💍 Mixtecas\n900 d.C. - 1521 d.C."
-        },
-        {
-          "tipo": "pasos",
-          "lista": [
+          "tipo": "comparacion",
+          "titulo": "Las dos grandes maestrías mixtecas",
+          "items": [
             {
-              "titulo": "Ubicación",
-              "detalle": "La Mixteca (Oaxaca, Puebla, Guerrero).",
-              "tono": "principal"
+              "titulo": "💍 Maestros de la orfebrería",
+              "descripcion": "Alcanzaron el mayor nivel técnico de Mesoamérica en el trabajo del **oro, la plata y la turquesa** (como los célebres tesoros hallados en la Tumba 7 de Monte Albán).",
+              "tono": "exito"
             },
             {
-              "titulo": "Centros",
-              "detalle": "Mitla (Ciudad de los Muertos) y Tututepec.",
-              "tono": "principal"
-            },
-            {
-              "titulo": "Aportaciones",
-              "detalle": "- Maestros de la **Orfebrería** (trabajo en oro y plata).\n- Elaboración de **Códices** históricos (piel de venado) que narran dinastías (Ej: Códice Nuttall).",
+              "titulo": "📜 Códices históricos",
+              "descripcion": "Elaboraron detallados **códices pintados sobre piel de venado** doblada en forma de biombo (como el **Códice Nuttall**), que registran genealogías, alianzas matrimoniales y conquistas de gobernantes como 8 Venado Garra de Jaguar.",
               "tono": "principal"
             }
           ]
         }
+      ],
+      "puntosClave": [
+        "Los **mixtecos** habitaron Oaxaca, Puebla y Guerrero en el **Posclásico** con centros en **Mitla** y **Tututepec**.",
+        "Sobresalieron como los mejores **orfebres** de Mesoamérica (oro y plata).",
+        "Crearon valiosos **códices históricos** en piel de venado (como el **Códice Nuttall**)."
       ]
     },
     {
       "id": "cultura-mexica-el-imperio-azteca",
-      "titulo": "Cultura Mexica (El Imperio Azteca)",
+      "titulo": "Cultura Mexica: El Imperio de Tenochtitlan (1325 - 1521 d.C.)",
       "niveles": [
         "secundaria",
         "prepa",
@@ -371,43 +369,34 @@
       "bloques": [
         {
           "tipo": "parrafo",
-          "texto": "La civilización dominante a la llegada de los españoles."
-        },
-        {
-          "tipo": "destacado",
-          "variante": "advertencia",
-          "texto": "🦅 Mexicas\n1325 d.C. - 1521 d.C."
+          "texto": "Los **mexicas** (también llamados aztecas) fueron la potencia dominante de Mesoamérica al llegar los españoles en 1519. Según su mito fundacional, tras migrar desde Aztlán guiados por su dios **Huitzilopochtli**, encontraron la señal profetizada —un **águila posada sobre un nopal devorando una serpiente**— y fundaron **México-Tenochtitlan** en un islote del **Lago de Texcoco en 1325**."
         },
         {
           "tipo": "pasos",
+          "titulo": "Estructura política, económica y religiosa del Imperio Mexica",
           "lista": [
             {
-              "titulo": "Capital",
-              "detalle": "México-Tenochtitlan (Islote en el Lago de Texcoco).",
-              "tono": "alerta"
+              "titulo": "Gobierno y Triple Alianza",
+              "detalle": "El mando recaía en el **Tlatoani** (gobernante supremo), asistido por el **Cihuacóatl** (consejero principal). Para expandir su dominio militar y político formaron la **Triple Alianza** junto con **Texcoco** y **Tlacopan**.",
+              "tono": "principal"
             },
             {
-              "titulo": "Gobierno",
-              "detalle": "Tlatoani (Emperador) + Cihuacóatl (Consejero).",
-              "tono": "alerta"
+              "titulo": "Tres pilares económicos",
+              "detalle": "Agricultura intensiva en **chinampas** (islotes artificiales de altísima productividad sobre el lago), intercambio comercial en el gigantesco **mercado de Tlatelolco** y cobro sistemático de **tributos** a los pueblos sometidos.",
+              "tono": "exito"
             },
             {
-              "titulo": "Economía",
-              "detalle": "- Agricultura: **Chinampas** (alta tecnología agrícola).\n- Comercio: Mercado de Tlatelolco.\n- Guerra: Cobro de **Tributos** a pueblos sometidos.",
-              "tono": "alerta"
-            },
-            {
-              "titulo": "Religión",
-              "detalle": "\"Pueblo del Sol\". Huitzilopochtli (Guerra) exigía corazones humanos para que el sol saliera a diario.",
-              "tono": "alerta"
-            },
-            {
-              "titulo": "Fin",
-              "detalle": "Caída de Tenochtitlan el **13 de agosto de 1521** ante Hernán Cortés.",
+              "titulo": "Cosmovisión guerrera y fin del imperio",
+              "detalle": "Se asumían como el 'Pueblo del Sol', consagrado a **Huitzilopochtli** (dios del sol y la guerra), lo que impulsó guerras rituales y sacrificios humanos. Su dominio concluyó con la caída de Tenochtitlan el **13 de agosto de 1521** ante Hernán Cortés y sus aliados indígenas.",
               "tono": "alerta"
             }
           ]
         }
+      ],
+      "puntosClave": [
+        "Guiados por la señal del **águila sobre un nopal devorando una serpiente**, los mexicas fundaron **México-Tenochtitlan** en **1325**.",
+        "Su poderío se sostuvo en las **chinampas**, el **mercado de Tlatelolco** y el cobro de **tributos** mediante la **Triple Alianza** (Tenochtitlan, Texcoco y Tlacopan).",
+        "Gobernados por el **Tlatoani** y el **Cihuacóatl**, cayeron el **13 de agosto de 1521**."
       ]
     }
   ]

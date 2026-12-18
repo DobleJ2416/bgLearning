@@ -15,39 +15,23 @@
         "escolar",
         "admision"
       ],
-      "subtema": "Cardenismo",
-      "seccionTeoriaId": null,
+      "subtema": "Cardenismo y Expropiación Petrolera",
+      "seccionTeoriaId": "cardenismo-1934-1940-el-tata-lazaro",
       "enunciado": {
-        "texto": "¿Qué presidente mexicano decretó la **Expropiación Petrolera** el 18 de marzo de 1938, creando PEMEX y nacionalizando la industria?",
+        "texto": "¿Qué presidente mexicano decretó la **Expropiación Petrolera** el **18 de marzo de 1938**, nacionalizando la industria y dando origen a **PEMEX**?",
         "formula": null,
         "imagen": null
       },
       "opciones": [
-        {
-          "id": "a",
-          "texto": "Plutarco Elías Calles",
-          "esFormula": false
-        },
-        {
-          "id": "b",
-          "texto": "Lázaro Cárdenas del Río",
-          "esFormula": false
-        },
-        {
-          "id": "c",
-          "texto": "Manuel Ávila Camacho",
-          "esFormula": false
-        },
-        {
-          "id": "d",
-          "texto": "Porfirio Díaz",
-          "esFormula": false
-        }
+        { "id": "a", "texto": "Plutarco Elías Calles", "esFormula": false },
+        { "id": "b", "texto": "Lázaro Cárdenas del Río", "esFormula": false },
+        { "id": "c", "texto": "Manuel Ávila Camacho", "esFormula": false },
+        { "id": "d", "texto": "Miguel Alemán Valdés", "esFormula": false }
       ],
       "correcta": "b",
-      "pista": null,
+      "pista": "Conocido popularmente como 'Tata Lázaro', gobernó de 1934 a 1940 y respaldó a los trabajadores petroleros frente a las compañías extranjeras.",
       "explicacion": {
-        "texto": "⛽ Pista: El Tata Lázaro\n**Lázaro Cárdenas** es recordado por su nacionalismo. Además del petróleo, impulsó el reparto agrario (Ejidos) y la educación técnica (fundó el IPN), fortaleciendo el estado mexicano."
+        "texto": "**Lázaro Cárdenas del Río** decretó la **Expropiación Petrolera** el 18 de marzo de 1938 aplicando el Artículo 27 constitucional luego de que las compañías extranjeras desacataran un fallo de la Suprema Corte a favor de los trabajadores, creando después **Petróleos Mexicanos (PEMEX)**."
       }
     },
     {
@@ -63,39 +47,23 @@
         "escolar",
         "admision"
       ],
-      "subtema": "El Milagro Mexicano",
-      "seccionTeoriaId": null,
+      "subtema": "Modelo Económico del Milagro Mexicano",
+      "seccionTeoriaId": "el-milagro-mexicano-1940-1970-anos-dorados",
       "enunciado": {
-        "texto": "¿Cómo se llamó el modelo económico aplicado en México entre 1940 y 1970, que consistía en dejar de comprar productos extranjeros para producirlos en el país?",
+        "texto": "¿Cómo se llamó el modelo económico aplicado en México entre **1940 y 1970** —base del llamado **Milagro Mexicano**— que consistía en proteger el mercado interno para producir en el país los bienes manufacturados que antes se compraban en el extranjero?",
         "formula": null,
         "imagen": null
       },
       "opciones": [
-        {
-          "id": "a",
-          "texto": "Neoliberalismo",
-          "esFormula": false
-        },
-        {
-          "id": "b",
-          "texto": "Desarrollo Compartido",
-          "esFormula": false
-        },
-        {
-          "id": "c",
-          "texto": "Sustitución de Importaciones",
-          "esFormula": false
-        },
-        {
-          "id": "d",
-          "texto": "Globalización",
-          "esFormula": false
-        }
+        { "id": "a", "texto": "Neoliberalismo", "esFormula": false },
+        { "id": "b", "texto": "Desarrollo Compartido", "esFormula": false },
+        { "id": "c", "texto": "Sustitución de Importaciones (Modelo ISI)", "esFormula": false },
+        { "id": "d", "texto": "Globalización financiera", "esFormula": false }
       ],
       "correcta": "c",
-      "pista": null,
+      "pista": "Sus siglas son ISI y aprovechó la coyuntura de la Segunda Guerra Mundial para impulsar la industria nacional.",
       "explicacion": {
-        "texto": "🏭 Pista: Hecho en México\nEl modelo de **Sustitución de Importaciones** (Industrialización) aprovechó la Segunda Guerra Mundial para impulsar la industria nacional. Fue la época del \"Milagro Mexicano\" con crecimiento económico alto y sostenido."
+        "texto": "La **Industrialización por Sustitución de Importaciones (ISI)** promovió la producción nacional mediante aranceles y subsidios estatales, logrando durante tres décadas un crecimiento sostenido cercano al 6% anual conocido como el **Milagro Mexicano**."
       }
     },
     {
@@ -111,39 +79,23 @@
         "escolar",
         "admision"
       ],
-      "subtema": "Movimiento del 68",
-      "seccionTeoriaId": null,
+      "subtema": "Movimiento Estudiantil de 1968",
+      "seccionTeoriaId": "el-fin-del-sueno-movimiento-del-68",
       "enunciado": {
-        "texto": "¿Qué suceso marcó el fin de la imagen pacífica del gobierno priísta en 1968, durante el mandato de Gustavo Díaz Ordaz?",
+        "texto": "¿Qué acontecimiento del **2 de octubre de 1968**, ocurrido durante la presidencia de **Gustavo Díaz Ordaz**, exhibió el autoritarismo del régimen priista y marcó un parteaguas político en el México contemporáneo?",
         "formula": null,
         "imagen": null
       },
       "opciones": [
-        {
-          "id": "a",
-          "texto": "El Halconazo",
-          "esFormula": false
-        },
-        {
-          "id": "b",
-          "texto": "La Matanza de Tlatelolco",
-          "esFormula": false
-        },
-        {
-          "id": "c",
-          "texto": "El Error de Diciembre",
-          "esFormula": false
-        },
-        {
-          "id": "d",
-          "texto": "El Terremoto del 85",
-          "esFormula": false
-        }
+        { "id": "a", "texto": "El Halconazo", "esFormula": false },
+        { "id": "b", "texto": "La Matanza de Tlatelolco (Plaza de las Tres Culturas)", "esFormula": false },
+        { "id": "c", "texto": "El Error de Diciembre", "esFormula": false },
+        { "id": "d", "texto": "La nacionalización bancaria", "esFormula": false }
       ],
       "correcta": "b",
-      "pista": null,
+      "pista": "Ocurrió diez días antes de la inauguración de los Juegos Olímpicos de México 1968 durante un mitin estudiantil.",
       "explicacion": {
-        "texto": "🚫 Pista: 2 de Octubre\nLa represión estudiantil en la **Plaza de las Tres Culturas** (Tlatelolco) evidenció el autoritarismo del sistema político. Ocurrió días antes de la inauguración de los Juegos Olímpicos en México."
+        "texto": "La **Matanza de Tlatelolco** (2 de octubre de 1968) en la Plaza de las Tres Culturas reprimió brutalmente al movimiento estudiantil y popular, quebrando la legitimidad política del partido hegemónico e impulsando luchas posteriores por la apertura democrática."
       }
     },
     {
@@ -159,39 +111,23 @@
         "escolar",
         "admision"
       ],
-      "subtema": "Neoliberalismo",
-      "seccionTeoriaId": null,
+      "subtema": "Apertura Comercial y Neoliberalismo",
+      "seccionTeoriaId": "neoliberalismo-y-tecnocracia-1982-2000",
       "enunciado": {
-        "texto": "¿Qué tratado internacional firmó el presidente Carlos Salinas de Gortari, entrando en vigor en 1994, abriendo las fronteras al comercio con EE.UU. y Canadá?",
+        "texto": "¿Qué acuerdo internacional negociado durante el gobierno de **Carlos Salinas de Gortari** entró en vigor el **1 de enero de 1994**, consolidando el giro neoliberal de México al abrir el comercio con Estados Unidos y Canadá?",
         "formula": null,
         "imagen": null
       },
       "opciones": [
-        {
-          "id": "a",
-          "texto": "Plan Puebla Panamá",
-          "esFormula": false
-        },
-        {
-          "id": "b",
-          "texto": "Tratado de Versalles",
-          "esFormula": false
-        },
-        {
-          "id": "c",
-          "texto": "TLCAN (Tratado de Libre Comercio)",
-          "esFormula": false
-        },
-        {
-          "id": "d",
-          "texto": "Pacto de Varsovia",
-          "esFormula": false
-        }
+        { "id": "a", "texto": "Plan Puebla-Panamá", "esFormula": false },
+        { "id": "b", "texto": "Tratado de Guadalupe Hidalgo", "esFormula": false },
+        { "id": "c", "texto": "TLCAN (Tratado de Libre Comercio de América del Norte)", "esFormula": false },
+        { "id": "d", "texto": "Pacto de Varsovia", "esFormula": false }
       ],
       "correcta": "c",
-      "pista": null,
+      "pista": "Eliminó progresivamente aranceles en Norteamérica y en 2020 fue actualizado y sustituido por el T-MEC.",
       "explicacion": {
-        "texto": "💸 Pista: Apertura Comercial\nEl **TLCAN** (hoy T-MEC) marcó la entrada plena de México al **Neoliberalismo** y la Globalización, eliminando aranceles (impuestos) entre los tres países del norte."
+        "texto": "El **TLCAN** (Tratado de Libre Comercio de América del Norte, hoy **T-MEC**) integró a México en el bloque comercial norteamericano junto a EE.UU. y Canadá, acompañando las privatizaciones estatales (como Telmex y la banca) del modelo neoliberal."
       }
     },
     {
@@ -207,39 +143,343 @@
         "escolar",
         "admision"
       ],
-      "subtema": "La Alternancia",
-      "seccionTeoriaId": null,
+      "subtema": "Alternancia Democrática (2000)",
+      "seccionTeoriaId": "neoliberalismo-y-tecnocracia-1982-2000",
       "enunciado": {
-        "texto": "¿Qué candidato de la oposición ganó las elecciones en el año 2000, terminando con 71 años de gobierno ininterrumpido del PRI?",
+        "texto": "¿Qué candidato presidencial de oposición ganó las elecciones del **2 de julio de 2000**, logrando la histórica **alternancia democrática** tras 71 años de gobiernos ininterrumpidos del PRI (y sus antecesores PNR y PRM)?",
         "formula": null,
         "imagen": null
       },
       "opciones": [
-        {
-          "id": "a",
-          "texto": "Cuauhtémoc Cárdenas",
-          "esFormula": false
-        },
-        {
-          "id": "b",
-          "texto": "Vicente Fox Quesada",
-          "esFormula": false
-        },
-        {
-          "id": "c",
-          "texto": "Luis Donaldo Colosio",
-          "esFormula": false
-        },
-        {
-          "id": "d",
-          "texto": "Felipe Calderón",
-          "esFormula": false
-        }
+        { "id": "a", "texto": "Cuauhtémoc Cárdenas Solórzano", "esFormula": false },
+        { "id": "b", "texto": "Vicente Fox Quesada", "esFormula": false },
+        { "id": "c", "texto": "Luis Donaldo Colosio Murrieta", "esFormula": false },
+        { "id": "d", "texto": "Felipe Calderón Hinojosa", "esFormula": false }
       ],
       "correcta": "b",
-      "pista": null,
+      "pista": "Contendió por el Partido Acción Nacional (PAN) y su triunfo fue validado por un órgano electoral ciudadano y autónomo: el IFE.",
       "explicacion": {
-        "texto": "✌️ Pista: El Cambio\n**Vicente Fox** (del PAN) logró la histórica \"Alternancia\". Fue posible gracias a la creación de un árbitro electoral autónomo (IFE, hoy INE) que garantizó el respeto al voto."
+        "texto": "**Vicente Fox Quesada** (PAN) obtuvo la victoria en el año **2000**, cerrando más de siete décadas de hegemonía presidencial del partido oficial gracias a las reformas electorales y a la autonomía del **IFE** (actual INE)."
+      }
+    },
+    {
+      "id": "hist-historia-mex-contemporaneo-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "El Maximato y la Fundación del PNR",
+      "seccionTeoriaId": "el-maximato-1928-1934-el-poder-detras-del-",
+      "enunciado": {
+        "texto": "¿Qué líder político ejerció el poder real detrás de la presidencia durante el **Maximato (1928-1934)** y fundó en **1929** el **Partido Nacional Revolucionario (PNR)**, antecedente directo del PRI?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Plutarco Elías Calles", "esFormula": false },
+        { "id": "b", "texto": "Lázaro Cárdenas del Río", "esFormula": false },
+        { "id": "c", "texto": "Venustiano Carranza", "esFormula": false },
+        { "id": "d", "texto": "Francisco I. Madero", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Tras el asesinato de Álvaro Obregón, anunció el fin de la era de los caudillos y el paso a un 'país de instituciones y leyes', recibiendo el apodo de 'Jefe Máximo'.",
+      "explicacion": {
+        "texto": "**Plutarco Elías Calles** ('El Jefe Máximo de la Revolución') fundó el **PNR en 1929** para dirimir pacíficamente las disputas entre caudillos regionales y mantuvo un enorme control político sobre tres presidentes sucesivos entre 1928 y 1934."
+      }
+    },
+    {
+      "id": "hist-historia-mex-contemporaneo-007",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Urbanización e Instituciones del Milagro Mexicano",
+      "seccionTeoriaId": "el-milagro-mexicano-1940-1970-anos-dorados",
+      "enunciado": {
+        "texto": "Durante el **Milagro Mexicano (1940-1970)**, el país experimentó una rápida urbanización en ciudades como CDMX, Guadalajara y Monterrey, acompañada de grandes instituciones sociales y derechos ciudadanos. ¿Qué logros corresponden a esta etapa?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "La fundación de la Villa Rica de la Veracruz y la Casa de Contratación.", "esFormula": false },
+        { "id": "b", "texto": "La promulgación del Plan de Iguala y la creación del Primer Imperio.", "esFormula": false },
+        { "id": "c", "texto": "La privatización de Telmex y la firma del TLCAN.", "esFormula": false },
+        { "id": "d", "texto": "La creación del IMSS (1943), la construcción de Ciudad Universitaria de la UNAM y el reconocimiento del derecho al voto femenino en elecciones federales (1953).", "esFormula": false }
+      ],
+      "correcta": "d",
+      "pista": "Piensa en el surgimiento de la seguridad social obrera, el gran campus universitario inaugurado en los años cincuenta y la ciudadanía plena de las mujeres bajo Adolfo Ruiz Cortines.",
+      "explicacion": {
+        "texto": "El crecimiento económico de **1940-1970** permitió expandir los servicios públicos y la clase media urbana: se fundaron el **IMSS (1943)** y el ISSSTE (1959), se construyó **Ciudad Universitaria de la UNAM** y en **1953** se reconoció el voto de la mujer a nivel federal."
+      }
+    },
+    {
+      "id": "hist-historia-mex-contemporaneo-008",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Demandas del Movimiento Estudiantil de 1968",
+      "seccionTeoriaId": "el-fin-del-sueno-movimiento-del-68",
+      "enunciado": {
+        "texto": "¿Qué exigía principalmente el **pliego petitorio** del Consejo Nacional de Huelga (CNH) durante el **Movimiento Estudiantil de 1968** en México?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Libertades democráticas, libertad a presos políticos, respeto a la autonomía universitaria, desaparición del cuerpo de granaderos y derogación del delito de disolución social.", "esFormula": false },
+        { "id": "b", "texto": "La cancelación definitiva de la educación pública y la privatización de la UNAM y el IPN.", "esFormula": false },
+        { "id": "c", "texto": "La reelección indefinida del presidente Gustavo Díaz Ordaz.", "esFormula": false },
+        { "id": "d", "texto": "La salida de México de la Organización de las Naciones Unidas.", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "El movimiento agrupó a estudiantes de la UNAM, el IPN y otras escuelas exigiendo democracia y fin a la represión policial.",
+      "explicacion": {
+        "texto": "Lejos de buscar derrocar el orden constitucional, el **Movimiento del 68** demandaba **libertades políticas y democráticas**: liberación de presos políticos, fin de la represión policial (desaparición de granaderos), derogación del artículo 145 sobre disolución social y diálogo público con el gobierno."
+      }
+    },
+    {
+      "id": "hist-historia-mex-contemporaneo-009",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Crisis de 1982 y Nacionalización Bancaria",
+      "seccionTeoriaId": "la-docena-tragica-1970-1982-populismo-y-cr",
+      "enunciado": {
+        "texto": "En septiembre de **1982**, en medio de una grave fuga de capitales, devaluación del peso y quiebra financiera al cierre de la llamada 'Docena Trágica', ¿qué medida extraordinaria decretó el presidente **José López Portillo** durante su último informe de gobierno?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "La entrada de México al Tratado de Libre Comercio (TLCAN).", "esFormula": false },
+        { "id": "b", "texto": "La Expropiación Petrolera y la creación de PEMEX.", "esFormula": false },
+        { "id": "c", "texto": "La fundación del Instituto Federal Electoral (IFE).", "esFormula": false },
+        { "id": "d", "texto": "La nacionalización de la banca privada y el control generalizado de cambios.", "esFormula": false }
+      ],
+      "correcta": "d",
+      "pista": "Culpó a los banqueros de 'saquear' el país con la fuga de dólares y estatizó el sistema bancario poco antes de terminar su sexenio.",
+      "explicacion": {
+        "texto": "El **1 de septiembre de 1982**, tras el desplome petrolero y la crisis de la deuda externa, **José López Portillo** decretó la **nacionalización de la banca privada** y el control de cambios, marcando el agotamiento definitivo del viejo modelo estatalista y abriendo paso al viraje neoliberal."
+      }
+    },
+    {
+      "id": "hist-historia-mex-contemporaneo-010",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Los Tres Presidentes del Maximato",
+      "seccionTeoriaId": "el-maximato-1928-1934-el-poder-detras-del-",
+      "enunciado": {
+        "texto": "¿Qué tres presidentes se sucedieron en el cargo durante el **Maximato (1928-1934)** bajo la fuerte influencia política de Plutarco Elías Calles?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Álvaro Obregón, Venustiano Carranza y Lázaro Cárdenas", "esFormula": false },
+        { "id": "b", "texto": "Manuel Ávila Camacho, Miguel Alemán y Adolfo Ruiz Cortines", "esFormula": false },
+        { "id": "c", "texto": "Emilio Portes Gil, Pascual Ortiz Rubio y Abelardo L. Rodríguez", "esFormula": false },
+        { "id": "d", "texto": "Gustavo Díaz Ordaz, Luis Echeverría y José López Portillo", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "El primero fue interino (1928-1930, quien concedió la autonomía a la UNAM), el segundo renunció ante las presiones de Calles (1930-1932) y el tercero fue sustituto (1932-1934).",
+      "explicacion": {
+        "texto": "Durante el **Maximato** gobernaron **Emilio Portes Gil** (interino, 1928-1930; autonomía de la UNAM y fin de la Guerra Cristera), **Pascual Ortiz Rubio** (1930-1932, quien renunció por choques con Calles) y **Abelardo L. Rodríguez** (sustituto, 1932-1934)."
+      }
+    },
+    {
+      "id": "hist-historia-mex-contemporaneo-011",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Reformas Sociales y Educativas del Cardenismo",
+      "seccionTeoriaId": "cardenismo-1934-1940-el-tata-lazaro",
+      "enunciado": {
+        "texto": "Además de la Expropiación Petrolera (1938), ¿qué conjunto de obras y políticas definió al proyecto nacionalista y social de **Lázaro Cárdenas (1934-1940)**?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "El mayor reparto agrario mediante el impulso al ejido, la fundación del Instituto Politécnico Nacional (IPN, 1936), la nacionalización de ferrocarriles y el asilo a refugiados republicanos españoles.", "esFormula": false },
+        { "id": "b", "texto": "La venta de empresas paraestatales, el fin del reparto agrario y la firma de tratados de libre comercio.", "esFormula": false },
+        { "id": "c", "texto": "La devolución de las haciendas a los antiguos terratenientes porfiristas y el cierre de las escuelas técnicas.", "esFormula": false },
+        { "id": "d", "texto": "La prohibición de sindicatos obreros y la subordinación permanente del Ejecutivo a Plutarco Elías Calles.", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Su gobierno promovió la educación técnica para formar ingenieros nacionales, repartió más de 18 millones de hectáreas y protegió a exiliados de la Guerra Civil Española.",
+      "explicacion": {
+        "texto": "El **Cardenismo** fortaleció el carácter social del Estado posrevolucionario: impulsó el mayor **reparto agrario** (ejidos colectivos), fundó el **IPN (1936)** y el INAH, nacionalizó ferrocarriles, defendió la educación socialista y brindó asilo político a miles de exiliados españoles."
+      }
+    },
+    {
+      "id": "hist-historia-mex-contemporaneo-012",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Boom Petrolero y Quiebra de 1982",
+      "seccionTeoriaId": "la-docena-tragica-1970-1982-populismo-y-cr",
+      "enunciado": {
+        "texto": "Durante la llamada **'Docena Trágica' (1970-1982)** —sexenios de Luis Echeverría y José López Portillo—, el hallazgo de grandes yacimientos petroleros (como **Cantarell**) generó un auge temporal que terminó en bancarrota. ¿Qué desencadenó el colapso económico de **1982**?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "La negativa del gobierno a explotar los yacimientos de petróleo descubiertos en el Golfo de México.", "esFormula": false },
+        { "id": "b", "texto": "Un gasto público desmedido financiado con endeudamiento externo masivo respaldado en precios altos del crudo; al desplomarse el precio internacional del petróleo y subir las tasas de interés, México no pudo pagar su deuda y sufrió devaluación e inflación severas.", "esFormula": false },
+        { "id": "c", "texto": "La eliminación total de la deuda externa mexicana en 1978, lo que paralizó el comercio mundial.", "esFormula": false },
+        { "id": "d", "texto": "La invasión militar extranjera sobre los pozos petroleros de Campeche y Tabasco.", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "López Portillo prometió 'administrar la abundancia' apostando toda la economía nacional a un solo producto de exportación.",
+      "explicacion": {
+        "texto": "La petrolización excesiva de la economía y el **endeudamiento externo acelerado** durante el boom de Cantarell dejaron a México vulnerable: al caer el precio del barril y encarecerse el crédito internacional en 1981-1982, estalló la **crisis de la deuda**, con fuertes devaluaciones y caída del nivel de vida."
+      }
+    },
+    {
+      "id": "hist-historia-mex-contemporaneo-013",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Crisis Política y Económica de 1994",
+      "seccionTeoriaId": "neoliberalismo-y-tecnocracia-1982-2000",
+      "enunciado": {
+        "texto": "El año **1994** resultó particularmente crítico en la historia reciente de México al cerrar el sexenio de Carlos Salinas e iniciar el de Ernesto Zedillo. ¿Qué conjunto de hechos marcó ese año?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "La creación del PNR, la Guerra Cristera y el asesinato de Álvaro Obregón.", "esFormula": false },
+        { "id": "b", "texto": "La Expropiación Petrolera, la fundación del IPN y el inicio de la Segunda Guerra Mundial.", "esFormula": false },
+        { "id": "c", "texto": "El Movimiento Estudiantil de Tlatelolco, los Juegos Olímpicos y la inauguración del Metro.", "esFormula": false },
+        { "id": "d", "texto": "La entrada en vigor del TLCAN, el levantamiento del EZLN en Chiapas, el asesinato de Luis Donaldo Colosio y el estallido de la crisis financiera conocida como el 'Error de Diciembre'.", "esFormula": false }
+      ],
+      "correcta": "d",
+      "pista": "Inició el 1 de enero con el TLCAN y el alzamiento zapatista en el sureste, y cerró en diciembre con una severa devaluación del peso.",
+      "explicacion": {
+        "texto": "**1994** concentró fuertes sacudidas: el 1 de enero entraron en escena el **TLCAN** y el levantamiento indígena del **EZLN** en Chiapas; en marzo fue asesinado el candidato presidencial **Luis Donaldo Colosio**; y en diciembre estalló una aguda crisis financiera y devaluatoria conocida como el **'Error de Diciembre'**."
+      }
+    },
+    {
+      "id": "hist-historia-mex-contemporaneo-014",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Fin del Maximato y Corporativismo Cardenista",
+      "seccionTeoriaId": "cardenismo-1934-1940-el-tata-lazaro",
+      "enunciado": {
+        "texto": "¿Cómo logró **Lázaro Cárdenas** terminar definitivamente con el Maximato y sentar las bases del **presidencialismo** y del **corporativismo** del Estado mexicano del siglo XX?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Exilió a Plutarco Elías Calles en 1936, construyó una base social propia mediante grandes centrales obreras y campesinas (CTM y CNC) y transformó el PNR en el PRM (1938) organizado por sectores (obrero, campesino, popular y militar).", "esFormula": false },
+        { "id": "b", "texto": "Disolvió el partido oficial y prohibió toda organización sindical o campesina en el país.", "esFormula": false },
+        { "id": "c", "texto": "Compartió la presidencia en un triunvirato permanente junto a Calles y Emilio Portes Gil.", "esFormula": false },
+        { "id": "d", "texto": "Entregó el control electoral a un instituto ciudadano autónomo desde 1936.", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Rompió la tutela de Calles expulsándolo del país y reorganizó al partido oficial integrando directamente a las grandes confederaciones de trabajadores y campesinos.",
+      "explicacion": {
+        "texto": "Al **exiliar a Calles en 1936**, Cárdenas reafirmó la autoridad plena del presidente de la República. Además, consolidó el **corporativismo** integrando a las masas organizadas (**CTM** obrera y **CNC** campesina) dentro del renovado **PRM (1938)** —que en 1946 se convertiría en el **PRI**."
+      }
+    },
+    {
+      "id": "hist-historia-mex-contemporaneo-015",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Límites del Desarrollo Estabilizador",
+      "seccionTeoriaId": "el-milagro-mexicano-1940-1970-anos-dorados",
+      "enunciado": {
+        "texto": "Dentro del Milagro Mexicano, la etapa del **Desarrollo Estabilizador (1954-1970)** logró alto crecimiento económico, baja inflación y paridad fija del peso. Sin embargo, ¿qué contradicciones estructurales acumuló este modelo que precipitaron su agotamiento hacia finales de los años sesenta?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Exceso de competencia democrática entre partidos y un abandono total de la industria urbana en favor del campo.", "esFormula": false },
+        { "id": "b", "texto": "Eliminación total de aranceles proteccionistas y privatización inmediata de PEMEX y la CFE.", "esFormula": false },
+        { "id": "c", "texto": "Fuerte dependencia de maquinaria e insumos importados, baja competitividad industrial por el proteccionismo prolongado, rezago del campo, desigualdad social y rigidez autoritaria del sistema de partido hegemónico.", "esFormula": false },
+        { "id": "d", "texto": "Caída drástica de la población urbana y cierre de todas las universidades públicas del país.", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "La industria protegida producía bienes de consumo pero seguía importando tecnología y maquinaria, mientras el campo se empobrecía y el sistema político cerraba espacios a la oposición.",
+      "explicacion": {
+        "texto": "El **Desarrollo Estabilizador** alcanzó notable estabilidad macroeconómica, pero acumuló **rezago agrario**, **desigualdad regional y social**, dependencia tecnológica externa y déficit comercial, sumados al **autoritarismo político** del partido hegemónico que estalló socialmente en 1968."
       }
     }
   ]

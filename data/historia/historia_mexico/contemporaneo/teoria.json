@@ -15,7 +15,18 @@
       "admision"
     ],
     "video": null,
-    "tags": []
+    "tags": [
+      "mexico-contemporaneo",
+      "maximato",
+      "cardenismo",
+      "expropiacion-petrolera",
+      "milagro-mexicano",
+      "movimiento-del-68",
+      "crisis-de-1982",
+      "neoliberalismo",
+      "tlcan",
+      "alternancia-2000"
+    ]
   },
   "secciones": [
     {
@@ -33,19 +44,45 @@
       "bloques": [
         {
           "tipo": "parrafo",
-          "texto": "Tras el asesinato de Obregón, Plutarco Elías Calles controla el país sin ser presidente."
+          "texto": "Tras el asesinato del presidente electo Álvaro Obregón en 1928, el expresidente **Plutarco Elías Calles** anunció el fin de la era de los caudillos y el paso a un 'país de instituciones y leyes'. Sin ocupar la presidencia, ejerció el poder real detrás del trono como el **'Jefe Máximo de la Revolución'**, etapa conocida como el **Maximato (1928-1934)**."
         },
         {
           "tipo": "destacado",
-          "variante": "ejemplo",
-          "titulo": "👴🏻 El Jefe Máximo",
-          "texto": "Calles fundó el **PNR** (abuelo del PRI) en 1929 para acabar con los caudillos y pasar a un \"país de instituciones\". Puso y quitó a 3 presidentes títeres (Pascual Ortiz Rubio, Emilio Portes Gil, Abelardo L. Rodríguez). A este periodo se le llama **Maximato**."
+          "variante": "truco",
+          "titulo": "🏛️ Fundación del PNR (1929)",
+          "texto": "Para canalizar pacíficamente las disputas entre caciques y militares regionales, Calles fundó en **1929** el **Partido Nacional Revolucionario (PNR)**, antecedente directo del PRM y posteriormente del **PRI**, dando origen al sistema de partido hegemónico que gobernaría México durante 71 años."
+        },
+        {
+          "tipo": "pasos",
+          "titulo": "Los tres presidentes del Maximato (en orden cronológico)",
+          "lista": [
+            {
+              "titulo": "1. Emilio Portes Gil (interino, 1928-1930)",
+              "detalle": "Concedió la **autonomía a la Universidad Nacional (UNAM)** en 1929 y negoció los acuerdos que pusieron fin a la **Guerra Cristera**.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "2. Pascual Ortiz Rubio (constitucional, 1930-1932)",
+              "detalle": "Electo en 1929 tras vencer a José Vasconcelos; gobernó bajo constante tutela de Calles y terminó **renunciando** por choques políticos con el Jefe Máximo.",
+              "tono": "alerta"
+            },
+            {
+              "titulo": "3. Abelardo L. Rodríguez (sustituto, 1932-1934)",
+              "detalle": "Concluyó el periodo constitucional, estableció el salario mínimo, inauguró el Palacio de Bellas Artes y preparó el terreno para el primer **Plan Sexenal**.",
+              "tono": "definicion"
+            }
+          ]
         }
+      ],
+      "puntosClave": [
+        "Durante el **Maximato (1928-1934)**, **Plutarco Elías Calles** ('Jefe Máximo') ejerció el poder real detrás de tres presidentes: **Emilio Portes Gil, Pascual Ortiz Rubio y Abelardo L. Rodríguez**.",
+        "En **1929** Calles fundó el **PNR** (antecedente del PRI) para institucionalizar la lucha política tras el fin de los caudillos.",
+        "Bajo Portes Gil se otorgó la **autonomía a la UNAM** y concluyó la **Guerra Cristera**."
       ]
     },
     {
       "id": "cardenismo-1934-1940-el-tata-lazaro",
-      "titulo": "Cardenismo (1934-1940): El Tata Lázaro",
+      "titulo": "El Cardenismo (1934-1940): Nacionalismo, Reforma Social y Corporativismo",
       "niveles": [
         "secundaria",
         "prepa",
@@ -58,43 +95,44 @@
       "bloques": [
         {
           "tipo": "parrafo",
-          "texto": "Lázaro Cárdenas rompe con Calles y transforma a México con una política socialista y nacionalista."
-        },
-        {
-          "tipo": "destacado",
-          "variante": "truco",
-          "texto": "⛽ Hechos Clave"
+          "texto": "Electo con el respaldo inicial de Calles, el general **Lázaro Cárdenas del Río** ('Tata Lázaro') rompió definitivamente con la tutela del Maximato al **exiliar a Plutarco Elías Calles en 1936**. Con ello consolidó el **presidencialismo** mexicano e impulsó las reformas sociales y nacionalistas más profundas derivadas de la Constitución de 1917."
         },
         {
           "tipo": "pasos",
+          "titulo": "Obras y transformaciones clave del Cardenismo",
           "lista": [
             {
-              "titulo": "Expropiación Petrolera (18 Marzo 1938)",
-              "detalle": "Quita el petróleo a empresas extranjeras y crea **PEMEX**.",
+              "titulo": "Expropiación Petrolera (18 de marzo de 1938)",
+              "detalle": "Aplicando el **Artículo 27 constitucional**, luego de que las compañías extranjeras desacataran un fallo de la Suprema Corte a favor de los trabajadores petroleros, Cárdenas nacionalizó la industria y dio origen a **Petróleos Mexicanos (PEMEX)**.",
               "tono": "alerta"
             },
             {
-              "titulo": "Reparto Agrario",
-              "detalle": "Crea el **Ejido** (tierra colectiva para campesinos).",
-              "tono": "alerta"
+              "titulo": "Reparto agrario masivo y ejido",
+              "detalle": "Distribuyó más de 18 millones de hectáreas entre campesinos impulsando el **ejido colectivo** y el Banco de Crédito Ejidal, además de nacionalizar los **ferrocarriles**.",
+              "tono": "exito"
             },
             {
-              "titulo": "Educación",
-              "detalle": "Funda el **IPN** (Politécnico) para crear técnicos nacionales.",
-              "tono": "alerta"
+              "titulo": "Educación técnica, cultura y política exterior",
+              "detalle": "Promovió la educación socialista, fundó el **Instituto Politécnico Nacional (IPN, 1936)** para formar ingenieros y técnicos nacionales y el **INAH**, y brindó **asilo político** a miles de refugiados republicanos de la Guerra Civil Española.",
+              "tono": "principal"
             },
             {
-              "titulo": "Política",
-              "detalle": "Transforma el PNR en **PRM** (Sectorial: obreros, campesinos, militares).",
-              "tono": "alerta"
+              "titulo": "Corporativismo y creación del PRM (1938)",
+              "detalle": "Construyó una sólida base social mediante grandes centrales —la **CTM** (Confederación de Trabajadores de México) y la **CNC** (Confederación Nacional Campesina)— y transformó el PNR en el **PRM (Partido de la Revolución Mexicana)** organizado en cuatro sectores: obrero, campesino, popular y militar (en 1946 se convertiría en el **PRI**).",
+              "tono": "definicion"
             }
           ]
         }
+      ],
+      "puntosClave": [
+        "**Lázaro Cárdenas** terminó el Maximato al **exiliar a Calles (1936)** y consolidó el **corporativismo** mediante la **CTM**, la **CNC** y el **PRM (1938)**.",
+        "El **18 de marzo de 1938** decretó la **Expropiación Petrolera**, dando origen a **PEMEX**.",
+        "Impulsó el mayor **reparto agrario** (ejidos), fundó el **IPN (1936)**, nacionalizó ferrocarriles y dio asilo a republicanos españoles."
       ]
     },
     {
       "id": "el-milagro-mexicano-1940-1970-anos-dorados",
-      "titulo": "El Milagro Mexicano (1940-1970): Años Dorados",
+      "titulo": "El Milagro Mexicano y el Desarrollo Estabilizador (1940-1970)",
       "niveles": [
         "secundaria",
         "prepa",
@@ -107,53 +145,76 @@
       "bloques": [
         {
           "tipo": "parrafo",
-          "texto": "30 años de crecimiento económico sostenido (6% anual) y estabilidad política."
+          "texto": "Entre **1940 y 1970** México vivió tres décadas de crecimiento económico sostenido (cercano al 6% anual), estabilidad política y rápida transformación de un país rural a uno urbano. A este periodo se le conoce como el **Milagro Mexicano**, cuya fase culminante (1954-1970) recibió el nombre de **Desarrollo Estabilizador** por combinar alto crecimiento con baja inflación y paridad fija del peso."
         },
         {
           "tipo": "comparacion",
+          "titulo": "Pilares económicos e instituciones sociales del periodo",
           "items": [
             {
-              "titulo": "🏭 Modelo ISI",
-              "descripcion": "\"Sustitución de Importaciones\". México deja de comprar fuera y produce sus propias cosas. La Segunda Guerra Mundial ayudó mucho a nuestra industria.",
+              "titulo": "🏭 Modelo ISI (Sustitución de Importaciones)",
+              "descripcion": "Aprovechando la demanda de la Segunda Guerra Mundial, el Estado protegió el mercado interno mediante aranceles y subsidios para **producir en México los bienes manufacturados que antes se importaban**, impulsando la industrialización nacional.",
               "tono": "exito"
             },
             {
-              "titulo": "🏙️ Urbanización",
-              "descripcion": "México deja de ser rural. Crecen la CDMX, Guadalajara y Monterrey. Se crea el IMSS y la UNAM (CU).",
+              "titulo": "🏙️ Urbanización, seguridad social y derechos",
+              "descripcion": "Crecieron aceleradamente la Ciudad de México, Guadalajara y Monterrey, ampliándose la clase media urbana. Se fundaron el **IMSS (1943)** y el **ISSSTE (1959)**, se construyó **Ciudad Universitaria de la UNAM** y en **1953** (bajo Adolfo Ruiz Cortines) se reconoció el **voto femenino** en elecciones federales.",
               "tono": "principal"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "el-fin-del-sueno-movimiento-del-68",
-      "titulo": "El Fin del Sueño: Movimiento del 68",
-      "niveles": [
-        "secundaria",
-        "prepa",
-        "uni"
-      ],
-      "modos": [
-        "escolar",
-        "admision"
-      ],
-      "bloques": [
-        {
-          "tipo": "parrafo",
-          "texto": "El autoritarismo del PRI choca con una juventud que quería libertad."
         },
         {
           "tipo": "destacado",
           "variante": "advertencia",
-          "titulo": "🚫 2 de Octubre de 1968",
-          "texto": "En la **Plaza de las Tres Culturas (Tlatelolco)**, el gobierno de **Gustavo Díaz Ordaz** reprime brutalmente una manifestación estudiantil días antes de las Olimpiadas. Es el inicio del fin de la hegemonía del PRI."
+          "titulo": "⚠️ Contradicciones y agotamiento del Desarrollo Estabilizador",
+          "texto": "Pese a su estabilidad macroeconómica, el modelo acumuló graves desequilibrios hacia finales de los años sesenta: **fuerte dependencia de maquinaria e insumos importados**, baja competitividad industrial por el proteccionismo prolongado, **rezago y empobrecimiento del campo**, desigualdad regional y social, y la **rigidez autoritaria del partido hegemónico**, que cerraba espacios a la oposición política."
         }
+      ],
+      "puntosClave": [
+        "El **Milagro Mexicano (1940-1970)** se basó en el modelo de **Sustitución de Importaciones (ISI)**, logrando alto crecimiento económico e industrialización.",
+        "Se crearon el **IMSS (1943)**, **Ciudad Universitaria de la UNAM** y se reconoció el **voto de la mujer (1953)**.",
+        "El **Desarrollo Estabilizador (1954-1970)** se agotó por la **dependencia tecnológica**, el **rezago del campo**, la desigualdad social y el **autoritarismo político**."
+      ]
+    },
+    {
+      "id": "el-fin-del-sueno-movimiento-del-68",
+      "titulo": "El Movimiento Estudiantil de 1968 y la Crisis de Legitimidad",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "En el verano de **1968**, el autoritarismo del régimen priista chocó frontalmente con una amplia movilización juvenil y ciudadana encabezada por estudiantes de la **UNAM, el IPN** y otras instituciones educativas, articulados en el **Consejo Nacional de Huelga (CNH)**."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "definicion",
+          "titulo": "📜 El pliego petitorio del 68",
+          "texto": "Lejos de buscar derrocar el orden constitucional, los estudiantes exigían **libertades democráticas**: libertad a presos políticos, respeto a la autonomía universitaria, desaparición del cuerpo policial de granaderos, derogación del artículo 145 (delito de disolución social) y diálogo público con el gobierno."
+        },
+        {
+          "tipo": "destacado",
+          "variante": "advertencia",
+          "titulo": "🚫 2 de Octubre de 1968: Matanza de Tlatelolco",
+          "texto": "Diez días antes de inaugurarse los Juegos Olímpicos de México 1968, el gobierno de **Gustavo Díaz Ordaz** reprimió brutalmente un mitin pacífico en la **Plaza de las Tres Culturas (Tlatelolco)**. El episodio quebró para siempre la imagen pacífica del régimen e impulsó las luchas posteriores por la apertura democrática."
+        }
+      ],
+      "puntosClave": [
+        "El **Movimiento Estudiantil de 1968** (CNH) exigía **libertades democráticas**, libertad a presos políticos, desaparición de granaderos y derogación del delito de disolución social.",
+        "El **2 de octubre de 1968**, bajo el presidente **Gustavo Díaz Ordaz**, ocurrió la **Matanza de Tlatelolco** en la Plaza de las Tres Culturas.",
+        "La represión exhibió el autoritarismo del sistema de partido hegemónico y marcó un parteaguas hacia la demanda democrática."
       ]
     },
     {
       "id": "la-docena-tragica-1970-1982-populismo-y-cr",
-      "titulo": "La Docena Trágica (1970-1982): Populismo y Crisis",
+      "titulo": "La Docena Trágica (1970-1982): Boom Petrolero y Crisis de la Deuda",
       "niveles": [
         "secundaria",
         "prepa",
@@ -166,19 +227,39 @@
       "bloques": [
         {
           "tipo": "parrafo",
-          "texto": "Echeverría y López Portillo. Mucho gasto, mucha deuda y el boom petrolero que acabó mal."
+          "texto": "Los sexenios de **Luis Echeverría Álvarez (1970-1976)** (Desarrollo Compartido) y **José López Portillo (1976-1982)** intentaron sostener el crecimiento mediante un acelerado gasto público estatal y endeudamiento externo, etapa crítica conocida como la **'Docena Trágica'**."
         },
         {
-          "tipo": "destacado",
-          "variante": "truco",
-          "titulo": "📉 De la Abundancia a la Bancarrota",
-          "texto": "Descubrieron yacimientos gigantes de petróleo (Cantarell). López Portillo dijo: \"Vamos a administrar la abundancia\". Se endeudó y gastó a lo loco. El precio del petróleo cayó y México quebró en 1982. Nacionalizó la banca llorando en su informe."
+          "tipo": "pasos",
+          "titulo": "De la 'administración de la abundancia' a la quiebra de 1982",
+          "lista": [
+            {
+              "titulo": "Boom petrolero de Cantarell y endeudamiento masivo",
+              "detalle": "El descubrimiento de enormes yacimientos de petróleo en el Golfo de México (**Cantarell**) llevó a López Portillo a prometer 'administrar la abundancia'. El gobierno petrolizó la economía y contrató una **deuda externa masiva** confiando en que el precio del crudo seguiría alto.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "Colapso de 1981-1982",
+              "detalle": "Al **desplomarse el precio internacional del petróleo** y subir abruptamente las tasas de interés internacionales, México quedó insolvente para pagar su deuda externa, desatándose una severa **devaluación del peso**, fuga de capitales e inflación.",
+              "tono": "alerta"
+            },
+            {
+              "titulo": "Nacionalización de la banca (1 de septiembre de 1982)",
+              "detalle": "En su último informe de gobierno, López Portillo decretó la **nacionalización de la banca privada** y el control generalizado de cambios, sellando el agotamiento definitivo del viejo modelo estatalista.",
+              "tono": "alerta"
+            }
+          ]
         }
+      ],
+      "puntosClave": [
+        "Entre **1970 y 1982** (Echeverría y López Portillo) el gasto público excesivo y la petrolización (**Cantarell**) dispararon la deuda externa.",
+        "La caída del precio del petróleo y el alza de tasas de interés provocaron la **crisis financiera de 1982**, con fuerte devaluación e inflación.",
+        "El **1 de septiembre de 1982**, **José López Portillo** decretó la **nacionalización de la banca privada**."
       ]
     },
     {
       "id": "neoliberalismo-y-tecnocracia-1982-2000",
-      "titulo": "Neoliberalismo y Tecnocracia (1982-2000)",
+      "titulo": "Neoliberalismo, Crisis de 1994 y Alternancia Democrática (1982-2000)",
       "niveles": [
         "secundaria",
         "prepa",
@@ -191,23 +272,29 @@
       "bloques": [
         {
           "tipo": "parrafo",
-          "texto": "El cambio de rumbo. Venta de empresas estatales y apertura al mundo."
+          "texto": "Tras la quiebra de 1982, los gobiernos encabezados por economistas tecnócratas (Miguel de la Madrid, **Carlos Salinas de Gortari** y **Ernesto Zedillo**) abandonaron el proteccionismo estatal y adoptaron el **modelo neoliberal**: privatización de empresas públicas, disciplina fiscal y apertura comercial al exterior."
         },
         {
           "tipo": "comparacion",
+          "titulo": "Giro económico y transición democrática",
           "items": [
             {
-              "titulo": "💸 Carlos Salinas de Gortari (1988-1994)",
-              "descripcion": "Privatizó Telmex y los bancos. Firmó el **TLCAN** (Tratado de Libre Comercio) con EE.UU. y Canadá.\n**1994 (Año horrible):** Levantamiento zapatista (EZLN), asesinato de Colosio y crisis económica (\"Error de Diciembre\").",
-              "tono": "definicion"
+              "titulo": "💸 Salinas, TLCAN y el año crítico de 1994",
+              "descripcion": "**Carlos Salinas de Gortari (1988-1994)** privatizó empresas estatales (como **Telmex** y los bancos) y negoció el **TLCAN** (Tratado de Libre Comercio de América del Norte, hoy **T-MEC**) con EE.UU. y Canadá, vigente desde el **1 de enero de 1994**.\nEse mismo año **1994** estallaron graves sacudidas: el levantamiento indígena del **EZLN** en Chiapas (1 de enero), el asesinato del candidato presidencial **Luis Donaldo Colosio** (marzo) y, al iniciar el sexenio de Zedillo, la crisis financiera y devaluatoria conocida como el **'Error de Diciembre'**.",
+              "tono": "alerta"
             },
             {
-              "titulo": "🗳️ La Alternancia (2000)",
-              "descripcion": "Tras 71 años del PRI, gana **Vicente Fox** (PAN). Se consolida la democracia electoral con el IFE (hoy INE).",
-              "tono": "principal"
+              "titulo": "🗳️ Reformas electorales y Alternancia (2000)",
+              "descripcion": "La presión ciudadana impulsó reformas que garantizaron un árbitro electoral autónomo y ciudadano: el **IFE** (actual **INE**). El **2 de julio de 2000**, el candidato opositor **Vicente Fox Quesada** (del **PAN**) ganó la presidencia, logrando la histórica **alternancia democrática** tras **71 años** ininterrumpidos de gobiernos del PRI (y sus antecesores PNR y PRM).",
+              "tono": "exito"
             }
           ]
         }
+      ],
+      "puntosClave": [
+        "Desde 1982 México adoptó el **neoliberalismo** (privatizaciones como Telmex y la banca) y entró en vigor el **TLCAN** el **1 de enero de 1994**.",
+        "**1994** concentró el inicio del **TLCAN**, el alzamiento del **EZLN**, el asesinato de **Luis Donaldo Colosio** y la crisis del **'Error de Diciembre'**.",
+        "En el año **2000**, **Vicente Fox (PAN)** ganó las elecciones avaladas por el **IFE**, logrando la **alternancia democrática** tras 71 años del PRI."
       ]
     }
   ]

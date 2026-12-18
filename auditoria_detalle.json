@@ -5,14 +5,14 @@
     "total_teoria": 164,
     "total_problemas": 164,
     "estados": {
-      "V2_OK": 311,
-      "V2_CON_ADVERTENCIAS": 17
+      "V2_OK": 318,
+      "V2_CON_ADVERTENCIAS": 10
     },
     "bloques_html_custom_v1": 0,
     "archivos_con_html_crudo": 0,
     "archivos_con_textcolor": 0,
     "preguntas_v1": 0,
-    "preguntas_v2": 2002,
+    "preguntas_v2": 2139,
     "ids_duplicados_globales": {},
     "carpetas_no_en_temario": []
   },
@@ -31,11 +31,10 @@
       "preg_v2": 177
     },
     "historia": {
-      "V2_OK": 19,
+      "V2_OK": 26,
       "archivos": 26,
       "html_custom": 0,
-      "preg_v2": 58,
-      "V2_CON_ADVERTENCIAS": 7
+      "preg_v2": 195
     },
     "ingles": {
       "V2_OK": 22,
@@ -4306,7 +4305,7 @@
       "errores": [],
       "advertencias": [],
       "metricas": {
-        "total_preguntas": 5,
+        "total_preguntas": 15,
         "ocurrencias_html": 0,
         "ocurrencias_textcolor": 0,
         "ocurrencias_doble_dolar": 0,
@@ -4322,7 +4321,7 @@
       "errores": [],
       "advertencias": [],
       "metricas": {
-        "total_preguntas": 5,
+        "total_preguntas": 15,
         "ocurrencias_html": 0,
         "ocurrencias_textcolor": 0,
         "ocurrencias_doble_dolar": 0,
@@ -4338,7 +4337,7 @@
       "errores": [],
       "advertencias": [],
       "metricas": {
-        "total_preguntas": 5,
+        "total_preguntas": 15,
         "ocurrencias_html": 0,
         "ocurrencias_textcolor": 0,
         "ocurrencias_doble_dolar": 0,
@@ -4354,7 +4353,7 @@
       "errores": [],
       "advertencias": [],
       "metricas": {
-        "total_preguntas": 5,
+        "total_preguntas": 15,
         "ocurrencias_html": 0,
         "ocurrencias_textcolor": 0,
         "ocurrencias_doble_dolar": 0,
@@ -4370,7 +4369,7 @@
       "errores": [],
       "advertencias": [],
       "metricas": {
-        "total_preguntas": 5,
+        "total_preguntas": 15,
         "ocurrencias_html": 0,
         "ocurrencias_textcolor": 0,
         "ocurrencias_doble_dolar": 0,
@@ -4386,7 +4385,7 @@
       "errores": [],
       "advertencias": [],
       "metricas": {
-        "total_preguntas": 5,
+        "total_preguntas": 15,
         "ocurrencias_html": 0,
         "ocurrencias_textcolor": 0,
         "ocurrencias_doble_dolar": 0,
@@ -4398,127 +4397,113 @@
     {
       "archivo": "data/historia/historia_universal/actualidad/problemas.json",
       "tipo": "problemas",
-      "estado": "V2_CON_ADVERTENCIAS",
+      "estado": "V2_OK",
       "errores": [],
-      "advertencias": [
-        "Solo 4 pregunta(s) para modo admisión (mínimo 5)."
-      ],
+      "advertencias": [],
       "metricas": {
-        "total_preguntas": 4,
+        "total_preguntas": 15,
         "ocurrencias_html": 0,
         "ocurrencias_textcolor": 0,
         "ocurrencias_doble_dolar": 0,
         "imagenes_faltantes": 0,
         "apto_escolar_min3": true,
-        "apto_admision_min5": false
+        "apto_admision_min5": true
       }
     },
     {
       "archivo": "data/historia/historia_universal/entreguerras/problemas.json",
       "tipo": "problemas",
-      "estado": "V2_CON_ADVERTENCIAS",
+      "estado": "V2_OK",
       "errores": [],
-      "advertencias": [
-        "Solo 4 pregunta(s) para modo admisión (mínimo 5)."
-      ],
+      "advertencias": [],
       "metricas": {
-        "total_preguntas": 4,
+        "total_preguntas": 15,
         "ocurrencias_html": 0,
         "ocurrencias_textcolor": 0,
         "ocurrencias_doble_dolar": 0,
         "imagenes_faltantes": 0,
         "apto_escolar_min3": true,
-        "apto_admision_min5": false
+        "apto_admision_min5": true
       }
     },
     {
       "archivo": "data/historia/historia_universal/guerra_fria/problemas.json",
       "tipo": "problemas",
-      "estado": "V2_CON_ADVERTENCIAS",
+      "estado": "V2_OK",
       "errores": [],
-      "advertencias": [
-        "Solo 4 pregunta(s) para modo admisión (mínimo 5)."
-      ],
+      "advertencias": [],
       "metricas": {
-        "total_preguntas": 4,
+        "total_preguntas": 15,
         "ocurrencias_html": 0,
         "ocurrencias_textcolor": 0,
         "ocurrencias_doble_dolar": 0,
         "imagenes_faltantes": 0,
         "apto_escolar_min3": true,
-        "apto_admision_min5": false
+        "apto_admision_min5": true
       }
     },
     {
       "archivo": "data/historia/historia_universal/renacimiento/problemas.json",
       "tipo": "problemas",
-      "estado": "V2_CON_ADVERTENCIAS",
+      "estado": "V2_OK",
       "errores": [],
-      "advertencias": [
-        "Solo 4 pregunta(s) para modo admisión (mínimo 5)."
-      ],
+      "advertencias": [],
       "metricas": {
-        "total_preguntas": 4,
+        "total_preguntas": 15,
         "ocurrencias_html": 0,
         "ocurrencias_textcolor": 0,
         "ocurrencias_doble_dolar": 0,
         "imagenes_faltantes": 0,
         "apto_escolar_min3": true,
-        "apto_admision_min5": false
+        "apto_admision_min5": true
       }
     },
     {
       "archivo": "data/historia/historia_universal/revoluciones/problemas.json",
       "tipo": "problemas",
-      "estado": "V2_CON_ADVERTENCIAS",
+      "estado": "V2_OK",
       "errores": [],
-      "advertencias": [
-        "Solo 4 pregunta(s) para modo admisión (mínimo 5)."
-      ],
+      "advertencias": [],
       "metricas": {
-        "total_preguntas": 4,
+        "total_preguntas": 15,
         "ocurrencias_html": 0,
         "ocurrencias_textcolor": 0,
         "ocurrencias_doble_dolar": 0,
         "imagenes_faltantes": 0,
         "apto_escolar_min3": true,
-        "apto_admision_min5": false
+        "apto_admision_min5": true
       }
     },
     {
       "archivo": "data/historia/historia_universal/ww1/problemas.json",
       "tipo": "problemas",
-      "estado": "V2_CON_ADVERTENCIAS",
+      "estado": "V2_OK",
       "errores": [],
-      "advertencias": [
-        "Solo 4 pregunta(s) para modo admisión (mínimo 5)."
-      ],
+      "advertencias": [],
       "metricas": {
-        "total_preguntas": 4,
+        "total_preguntas": 15,
         "ocurrencias_html": 0,
         "ocurrencias_textcolor": 0,
         "ocurrencias_doble_dolar": 0,
         "imagenes_faltantes": 0,
         "apto_escolar_min3": true,
-        "apto_admision_min5": false
+        "apto_admision_min5": true
       }
     },
     {
       "archivo": "data/historia/historia_universal/ww2/problemas.json",
       "tipo": "problemas",
-      "estado": "V2_CON_ADVERTENCIAS",
+      "estado": "V2_OK",
       "errores": [],
-      "advertencias": [
-        "Solo 4 pregunta(s) para modo admisión (mínimo 5)."
-      ],
+      "advertencias": [],
       "metricas": {
-        "total_preguntas": 4,
+        "total_preguntas": 15,
         "ocurrencias_html": 0,
         "ocurrencias_textcolor": 0,
         "ocurrencias_doble_dolar": 0,
         "imagenes_faltantes": 0,
         "apto_escolar_min3": true,
-        "apto_admision_min5": false
+        "apto_admision_min5": true
       }
     },
     {

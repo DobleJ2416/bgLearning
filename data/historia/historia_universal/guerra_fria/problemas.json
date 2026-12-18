@@ -15,39 +15,23 @@
         "escolar",
         "admision"
       ],
-      "subtema": "Concepto",
-      "seccionTeoriaId": null,
+      "subtema": "Concepto de Guerra Fría",
+      "seccionTeoriaId": "el-mundo-bipolar-azul-o-rojo",
       "enunciado": {
-        "texto": "¿Por qué se le llamó \"Guerra Fría\" al conflicto entre Estados Unidos y la Unión Soviética (1945-1991)?",
+        "texto": "¿Por qué se le llamó **Guerra Fría** al prolongado enfrentamiento político, ideológico y militar entre Estados Unidos y la Unión Soviética (1945-1991)?",
         "formula": null,
         "imagen": null
       },
       "opciones": [
-        {
-          "id": "a",
-          "texto": "Porque ocurrió en zonas polares.",
-          "esFormula": false
-        },
-        {
-          "id": "b",
-          "texto": "Porque nunca hubo un enfrentamiento militar directo entre las dos potencias.",
-          "esFormula": false
-        },
-        {
-          "id": "c",
-          "texto": "Porque usaron armas que congelaban al enemigo.",
-          "esFormula": false
-        },
-        {
-          "id": "d",
-          "texto": "Porque duró muy poco tiempo.",
-          "esFormula": false
-        }
+        { "id": "a", "texto": "Porque todas sus batallas ocurrieron exclusivamente en el Polo Norte.", "esFormula": false },
+        { "id": "b", "texto": "Porque nunca estalló un enfrentamiento militar directo a gran escala entre ambas superpotencias.", "esFormula": false },
+        { "id": "c", "texto": "Porque ambos países firmaron un tratado de paz perpetua en 1945.", "esFormula": false },
+        { "id": "d", "texto": "Porque duró únicamente unos cuantos meses de invierno.", "esFormula": false }
       ],
       "correcta": "b",
-      "pista": null,
+      "pista": "El temor a la destrucción mutua nuclear impidió que EE.UU. y la URSS se atacaran directamente, llevando la pugna a otros terrenos.",
       "explicacion": {
-        "texto": "❄️ Pista: Tensión sin disparo\nSe le dice \"Fría\" porque nunca \"se calentó\" hasta llegar a una guerra total directa. Ambas potencias tenían miedo nuclear, así que pelearon mediante espionaje, propaganda y guerras en otros países."
+        "texto": "Se denominó **Guerra Fría** porque el miedo a una guerra nuclear evitó el choque militar directo entre EE.UU. y la URSS; en su lugar, compitieron mediante espionaje, propaganda, carrera armamentista y conflictos indirectos en terceros países."
       }
     },
     {
@@ -63,39 +47,23 @@
         "escolar",
         "admision"
       ],
-      "subtema": "Alianzas Militares",
-      "seccionTeoriaId": null,
+      "subtema": "Alianzas Militares (OTAN)",
+      "seccionTeoriaId": "el-mundo-bipolar-azul-o-rojo",
       "enunciado": {
-        "texto": "¿Cómo se llamaba la alianza militar liderada por Estados Unidos y el bloque capitalista para defenderse del comunismo?",
+        "texto": "¿Cómo se llamó la alianza militar creada en **1949** bajo el liderazgo de Estados Unidos y las potencias capitalistas occidentales para contener el avance soviético?",
         "formula": null,
         "imagen": null
       },
       "opciones": [
-        {
-          "id": "a",
-          "texto": "Pacto de Varsovia",
-          "esFormula": false
-        },
-        {
-          "id": "b",
-          "texto": "La OTAN (Organización del Tratado del Atlántico Norte)",
-          "esFormula": false
-        },
-        {
-          "id": "c",
-          "texto": "La ONU",
-          "esFormula": false
-        },
-        {
-          "id": "d",
-          "texto": "El Eje",
-          "esFormula": false
-        }
+        { "id": "a", "texto": "Pacto de Varsovia", "esFormula": false },
+        { "id": "b", "texto": "La OTAN (Organización del Tratado del Atlántico Norte)", "esFormula": false },
+        { "id": "c", "texto": "La Sociedad de Naciones", "esFormula": false },
+        { "id": "d", "texto": "Las Potencias del Eje", "esFormula": false }
       ],
       "correcta": "b",
-      "pista": null,
+      "pista": "Sus siglas en español aluden al océano que separa a Norteamérica de Europa Occidental.",
       "explicacion": {
-        "texto": "🛡️ Pista: Defensa Occidental\nLa **OTAN** (NATO) fue creada en 1949. Su contraparte soviética (el bloque comunista) creó el **Pacto de Varsovia** años después."
+        "texto": "La **OTAN** (Organización del Tratado del Atlántico Norte) fue fundada en **1949** como pacto de defensa colectiva del bloque capitalista; en respuesta, la URSS y Europa del Este crearon el **Pacto de Varsovia** en 1955."
       }
     },
     {
@@ -111,39 +79,23 @@
         "escolar",
         "admision"
       ],
-      "subtema": "Crisis de los Misiles",
-      "seccionTeoriaId": null,
+      "subtema": "Crisis de los Misiles en Cuba",
+      "seccionTeoriaId": "conflictos-calientes-proxy-wars",
       "enunciado": {
-        "texto": "¿Qué evento de 1962 puso al mundo al borde de una guerra nuclear cuando la URSS intentó instalar bases de misiles en una isla del Caribe?",
+        "texto": "¿Qué episodio de octubre de **1962** colocó al mundo al borde de una guerra nuclear cuando Estados Unidos descubrió bases de misiles soviéticos instaladas en el Caribe?",
         "formula": null,
         "imagen": null
       },
       "opciones": [
-        {
-          "id": "a",
-          "texto": "La invasión de Bahía de Cochinos",
-          "esFormula": false
-        },
-        {
-          "id": "b",
-          "texto": "La Crisis de los Misiles en Cuba",
-          "esFormula": false
-        },
-        {
-          "id": "c",
-          "texto": "La Revolución Cubana",
-          "esFormula": false
-        },
-        {
-          "id": "d",
-          "texto": "El bloqueo de Berlín",
-          "esFormula": false
-        }
+        { "id": "a", "texto": "La invasión de Bahía de Cochinos", "esFormula": false },
+        { "id": "b", "texto": "La Crisis de los Misiles en Cuba", "esFormula": false },
+        { "id": "c", "texto": "La Guerra de Corea", "esFormula": false },
+        { "id": "d", "texto": "El Bloqueo de Berlín", "esFormula": false }
       ],
       "correcta": "b",
-      "pista": null,
+      "pista": "Durante trece días de máxima tensión se enfrentaron diplomáticamente John F. Kennedy y Nikita Jrushchov.",
       "explicacion": {
-        "texto": "☢️ Pista: 13 Días de terror\nFue el momento más tenso. Kennedy (EE.UU.) bloqueó la isla de Cuba para que los barcos soviéticos no entraran. Al final, la URSS retiró los misiles a cambio de que EE.UU. no invadiera Cuba."
+        "texto": "En la **Crisis de los Misiles en Cuba (1962)**, el presidente John F. Kennedy impuso un bloqueo naval a la isla; la tensión se resolvió cuando la URSS (Nikita Jrushchov) retiró sus misiles a cambio de que EE.UU. no invadiera Cuba y retirara misiles de Turquía."
       }
     },
     {
@@ -159,39 +111,375 @@
         "escolar",
         "admision"
       ],
-      "subtema": "Fin de la Guerra Fría",
-      "seccionTeoriaId": null,
+      "subtema": "Reformas de Gorbachov",
+      "seccionTeoriaId": "el-fin-la-caida-1989-1991",
       "enunciado": {
-        "texto": "¿Qué reformas implementadas por Mijaíl Gorbachov intentaron modernizar la URSS pero terminaron acelerando su caída en 1991?",
+        "texto": "¿Qué dos reformas impulsadas por **Mijaíl Gorbachov** a mediados de los años ochenta buscaron modernizar la economía y abrir la política de la URSS, pero terminaron acelerando su colapso en 1991?",
         "formula": null,
         "imagen": null
       },
       "opciones": [
-        {
-          "id": "a",
-          "texto": "El New Deal y el Plan Marshall",
-          "esFormula": false
-        },
-        {
-          "id": "b",
-          "texto": "La Perestroika y el Glasnost",
-          "esFormula": false
-        },
-        {
-          "id": "c",
-          "texto": "El Gran Salto Adelante",
-          "esFormula": false
-        },
-        {
-          "id": "d",
-          "texto": "La Doctrina Truman",
-          "esFormula": false
-        }
+        { "id": "a", "texto": "El New Deal y el Plan Marshall", "esFormula": false },
+        { "id": "b", "texto": "La Perestroika y la Glasnost", "esFormula": false },
+        { "id": "c", "texto": "El Gran Salto Adelante y la Revolución Cultural", "esFormula": false },
+        { "id": "d", "texto": "La Doctrina Truman y la Alianza para el Progreso", "esFormula": false }
       ],
       "correcta": "b",
-      "pista": null,
+      "pista": "Una palabra rusa significa 'reestructuración' (económica) y la otra significa 'transparencia' o apertura informativa.",
       "explicacion": {
-        "texto": "🇷🇺 Pista: Reestructuración\nLa **Perestroika** (reforma económica) y el **Glasnost** (transparencia política) abrieron la puerta a la libertad. Los países controlados por la URSS aprovecharon para independizarse, y el sistema colapsó."
+        "texto": "La **Perestroika** (reestructuración económica) y la **Glasnost** (transparencia y libertad de expresión) intentaron rescatar al sistema soviético, pero al abrir el debate político y reducir el control central aceleraron los movimientos independentistas y la disolución de la URSS."
+      }
+    },
+    {
+      "id": "hist-historia-uni-guerra-fria-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Llegada a la Luna (Apolo 11)",
+      "seccionTeoriaId": "la-carrera-espacial-la-pelea-por-el-cielo",
+      "enunciado": {
+        "texto": "¿Qué hito de julio de **1969** consolidó la victoria de Estados Unidos en la **carrera espacial** frente a la Unión Soviética?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "La misión Apolo 11, que llevó a Neil Armstrong y Buzz Aldrin a caminar sobre la Luna.", "esFormula": false },
+        { "id": "b", "texto": "El lanzamiento del primer satélite artificial llamado Sputnik 1.", "esFormula": false },
+        { "id": "c", "texto": "El primer vuelo orbital tripulado por el cosmonauta Yuri Gagarin.", "esFormula": false },
+        { "id": "d", "texto": "La construcción de la Estación Espacial Internacional.", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Cumplió la meta anunciada por el presidente Kennedy de llevar seres humanos al satélite natural de la Tierra antes de terminar los años sesenta.",
+      "explicacion": {
+        "texto": "El **20 de julio de 1969**, la misión estadounidense **Apolo 11** logró el alunizaje tripulado con **Neil Armstrong** como primer ser humano en pisar la Luna, superando la ventaja inicial que había logrado la URSS."
+      }
+    },
+    {
+      "id": "hist-historia-uni-guerra-fria-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Construcción del Muro de Berlín",
+      "seccionTeoriaId": "el-simbolo-el-muro-de-berlin-1961-1989",
+      "enunciado": {
+        "texto": "¿Por qué las autoridades de Alemania Oriental (respaldadas por la URSS) levantaron el **Muro de Berlín en agosto de 1961**?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Para proteger la ciudad de inundaciones provenientes del río Elba.", "esFormula": false },
+        { "id": "b", "texto": "Para impedir que tropas japonesas invadieran Europa Central.", "esFormula": false },
+        { "id": "c", "texto": "Para detener la fuga masiva de millones de ciudadanos y profesionistas del sector socialista hacia Berlín Occidental capitalista.", "esFormula": false },
+        { "id": "d", "texto": "Para unir políticamente a las dos Alemanias en una sola república federal.", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "Entre 1949 y 1961, millones de alemanes del Este cruzaban por Berlín buscando mejores salarios y libertades en el lado occidental.",
+      "explicacion": {
+        "texto": "El **Muro de Berlín (1961-1989)** fue levantado por la República Democrática Alemana (RDA) con apoyo soviético para frenar el éxodo masivo hacia Berlín Occidental, convirtiéndose en el símbolo físico más visible de la división del mundo bipolar."
+      }
+    },
+    {
+      "id": "hist-historia-uni-guerra-fria-007",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Caída del Muro y Fin de la URSS",
+      "seccionTeoriaId": "el-fin-la-caida-1989-1991",
+      "enunciado": {
+        "texto": "¿Qué dos fechas marcan respectivamente la **caída del Muro de Berlín** y la **disolución oficial de la Unión Soviética**, poniendo fin a la Guerra Fría?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "1945 y 1962", "esFormula": false },
+        { "id": "b", "texto": "1957 y 1969", "esFormula": false },
+        { "id": "c", "texto": "1975 y 1980", "esFormula": false },
+        { "id": "d", "texto": "9 de noviembre de 1989 y diciembre de 1991", "esFormula": false }
+      ],
+      "correcta": "d",
+      "pista": "El muro cayó a finales de los años ochenta y dos años después la URSS se fragmentó en 15 repúblicas independientes.",
+      "explicacion": {
+        "texto": "El **9 de noviembre de 1989** cayó el **Muro de Berlín** (abriendo paso a la reunificación alemana en 1990) y en **diciembre de 1991** se disolvió oficialmente la **URSS**, cerrando definitivamente el orden bipolar de la Guerra Fría."
+      }
+    },
+    {
+      "id": "hist-historia-uni-guerra-fria-008",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Plan Marshall, COMECON y Pacto de Varsovia",
+      "seccionTeoriaId": "el-mundo-bipolar-azul-o-rojo",
+      "enunciado": {
+        "texto": "Para consolidar sus respectivas áreas de influencia económica y militar en Europa tras 1945, ¿qué organismos e instrumentos enfrentaron respectivamente el bloque capitalista y el bloque socialista?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Bloque capitalista: Plan Marshall (reconstrucción económica) y OTAN · Bloque socialista: COMECON (cooperación económica) y Pacto de Varsovia.", "esFormula": false },
+        { "id": "b", "texto": "Bloque capitalista: Pacto de Varsovia y COMECON · Bloque socialista: Plan Marshall y OTAN.", "esFormula": false },
+        { "id": "c", "texto": "Bloque capitalista: Sociedad de Naciones · Bloque socialista: Triple Entente.", "esFormula": false },
+        { "id": "d", "texto": "Ambos bloques compartieron el Plan Marshall y disolvieron sus ejércitos en 1955.", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Asocia a Estados Unidos con los créditos de reconstrucción europea y la alianza atlántica, y a la URSS con su consejo económico y pacto militar en Europa del Este.",
+      "explicacion": {
+        "texto": "Estados Unidos impulsó el **Plan Marshall** (1947) para reconstruir Europa Occidental y frenar al comunismo, respaldado militarmente por la **OTAN** (1949); en contrapartida, la URSS articuló el **COMECON** (1949) y el **Pacto de Varsovia** (1955)."
+      }
+    },
+    {
+      "id": "hist-historia-uni-guerra-fria-009",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Guerra de Corea (1950-1953)",
+      "seccionTeoriaId": "conflictos-calientes-proxy-wars",
+      "enunciado": {
+        "texto": "¿Cómo terminó la **Guerra de Corea (1950-1953)**, primer gran conflicto armado indirecto ('proxy war') de la Guerra Fría en Asia?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Con la unificación de toda la península bajo un solo gobierno democrático capitalista.", "esFormula": false },
+        { "id": "b", "texto": "Con la anexión definitiva de Corea por parte de Japón.", "esFormula": false },
+        { "id": "c", "texto": "Con un armisticio que mantuvo la división de la península en torno al paralelo 38°: Corea del Norte (comunista) y Corea del Sur (capitalista).", "esFormula": false },
+        { "id": "d", "texto": "Con la rendición total de China y la Unión Soviética en 1953.", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "Hasta el día de hoy existe una zona desmilitarizada que separa a los dos Estados coreanos.",
+      "explicacion": {
+        "texto": "Tras la invasión norcoreana al sur y la intervención de fuerzas de la ONU lideradas por EE.UU. frente a China y el respaldo soviético, la guerra concluyó en **1953** con un **armisticio** que consolidó la frontera cerca del **paralelo 38°**, división que persiste hasta hoy."
+      }
+    },
+    {
+      "id": "hist-historia-uni-guerra-fria-010",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Primeros Hitos Soviéticos en el Espacio",
+      "seccionTeoriaId": "la-carrera-espacial-la-pelea-por-el-cielo",
+      "enunciado": {
+        "texto": "Durante la primera etapa de la **carrera espacial**, la Unión Soviética sorprendió al mundo y tomó la delantera sobre Estados Unidos con dos hazañas históricas. ¿Cuáles fueron?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "El alunizaje del Apolo 11 (1969) y el telescopio Hubble.", "esFormula": false },
+        { "id": "b", "texto": "La llegada de robots a Marte en 1955 y la creación de internet.", "esFormula": false },
+        { "id": "c", "texto": "La construcción de la primera base lunar permanente en 1962.", "esFormula": false },
+        { "id": "d", "texto": "El lanzamiento del Sputnik 1 (primer satélite artificial, 1957) y el vuelo orbital de Yuri Gagarin (primer ser humano en el espacio, 1961).", "esFormula": false }
+      ],
+      "correcta": "d",
+      "pista": "Primero enviaron una pequeña esfera metálica que emitía señales de radio desde la órbita y cuatro años después al primer cosmonauta.",
+      "explicacion": {
+        "texto": "La URSS inauguró la era espacial con el satélite **Sputnik 1 (1957)** y volvió a adelantarse en **1961** al poner en órbita a **Yuri Gagarin** (nave Vostok 1), lo que impulsó a EE.UU. a crear la NASA y lanzar el programa Apolo."
+      }
+    },
+    {
+      "id": "hist-historia-uni-guerra-fria-011",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Alemania Dividida y Telón de Acero",
+      "seccionTeoriaId": "el-simbolo-el-muro-de-berlin-1961-1989",
+      "enunciado": {
+        "texto": "En 1949 la ocupación de Alemania desembocó en la creación de dos países distintos, reflejando el llamado **'Telón de Acero'** (expresión popularizada por Winston Churchill). ¿Cuáles eran esos dos Estados alemanes?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "La República Federal de Alemania (RFA, capitalista al Oeste) y la República Democrática Alemana (RDA, socialista al Este).", "esFormula": false },
+        { "id": "b", "texto": "El Imperio Prusiano del Norte y el Reino de Baviera del Sur.", "esFormula": false },
+        { "id": "c", "texto": "Alemania Neutral y Alemania Soviética unificadas bajo una sola capital en Viena.", "esFormula": false },
+        { "id": "d", "texto": "La Confederación del Rin y la República de Weimar.", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "No te dejes engañar por el nombre: la 'Democrática' (RDA) era la del bloque socialista soviético y la 'Federal' (RFA) era la occidental capitalista.",
+      "explicacion": {
+        "texto": "Las tres zonas occidentales formaron la **República Federal de Alemania (RFA)**, aliada de EE.UU., mientras la zona soviética se constituyó en la **República Democrática Alemana (RDA)**, separadas ideológica y físicamente detrás del **Telón de Acero**."
+      }
+    },
+    {
+      "id": "hist-historia-uni-guerra-fria-012",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Causas del Colapso Soviético",
+      "seccionTeoriaId": "el-fin-la-caida-1989-1991",
+      "enunciado": {
+        "texto": "Antes de las reformas de Gorbachov, ¿qué factores estructurales habían sumido a la **Unión Soviética** en una grave crisis durante la década de 1980?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "El desempleo masivo causado por la privatización total de sus fábricas desde 1950.", "esFormula": false },
+        { "id": "b", "texto": "La invasión militar directa de la OTAN a Moscú en 1985.", "esFormula": false },
+        { "id": "c", "texto": "El estancamiento de su economía planificada, el gasto insostenible en la carrera armamentista y el costoso desgaste militar en la guerra de Afganistán (1979-1989).", "esFormula": false },
+        { "id": "d", "texto": "La prohibición de exportar petróleo y gas hacia Europa del Este desde 1945.", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "La economía centralizada no lograba abastecer bienes de consumo básicos mientras destinaba recursos gigantescos a misiles y tropas en Asia Central.",
+      "explicacion": {
+        "texto": "La URSS llegó a los años ochenta con **estancamiento productivo**, desabasto crónico, retraso tecnológico frente a Occidente, un presupuesto asfixiado por la **carrera armamentista** y el desgaste humano y financiero de la **guerra de Afganistán**."
+      }
+    },
+    {
+      "id": "hist-historia-uni-guerra-fria-013",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Guerra de Vietnam y Teoría del Dominó",
+      "seccionTeoriaId": "conflictos-calientes-proxy-wars",
+      "enunciado": {
+        "texto": "¿Qué principio geopolítico llevó a Estados Unidos a intervenir masivamente en la **Guerra de Vietnam (1955-1975)** y cuál fue el desenlace político y militar del conflicto?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "La teoría del dominó (temor a que la caída de un país al comunismo arrastrara a todo el Sudeste Asiático); pese a su superioridad tecnológica, EE.UU. se retiró derrotado estratégicamente y Vietnam se unificó bajo un gobierno comunista en 1975.", "esFormula": false },
+        { "id": "b", "texto": "La Doctrina Monroe; Estados Unidos venció rápidamente en 1965 y dividió Vietnam en cuatro zonas coloniales francesas.", "esFormula": false },
+        { "id": "c", "texto": "El Plan Marshall; la URSS y Estados Unidos lucharon juntos para restaurar la monarquía vietnamita.", "esFormula": false },
+        { "id": "d", "texto": "La política de apaciguamiento; Vietnam adoptó un sistema capitalista tras la retirada de la URSS en 1975.", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Washington temía una reacción en cadena comunista en Asia, pero la guerra de guerrillas del Vietcong y las protestas internas obligaron a su retirada.",
+      "explicacion": {
+        "texto": "Guiado por la **teoría del dominó** (derivada de la política de contención), EE.UU. intervino en Vietnam del Sur. Sin embargo, la resistencia guerrillera del Vietcong y Vietnam del Norte —apoyados por la URSS y China— junto con la fuerte oposición social en EE.UU. condujeron a la retirada estadounidense (1973) y a la **unificación comunista de Vietnam en 1975**."
+      }
+    },
+    {
+      "id": "hist-historia-uni-guerra-fria-014",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Dimensión Estratégica de la Carrera Espacial",
+      "seccionTeoriaId": "la-carrera-espacial-la-pelea-por-el-cielo",
+      "enunciado": {
+        "texto": "Más allá de la exploración científica, ¿por qué tanto Estados Unidos como la URSS invirtieron presupuestos colosales en la **carrera espacial** durante la Guerra Fría?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Porque planeaban trasladar inmediatamente a toda su población civil a colonias en Marte antes de 1970.", "esFormula": false },
+        { "id": "b", "texto": "Porque el tratado de la OTAN obligaba a desmantelar los ejércitos terrestres y reemplazarlos por naves espaciales.", "esFormula": false },
+        { "id": "c", "texto": "Porque la cohetería espacial era directamente aplicable a misiles balísticos intercontinentales (ICBM) y satélites de espionaje y comunicaciones, además de servir como propaganda de superioridad ideológica.", "esFormula": false },
+        { "id": "d", "texto": "Porque deseaban explotar comercialmente el petróleo subterráneo de la Luna.", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "Un cohete capaz de colocar un satélite en órbita también podía transportar una ojiva nuclear al otro lado del planeta.",
+      "explicacion": {
+        "texto": "La **carrera espacial** tuvo un doble propósito estratégico: desarrollar **cohetes balísticos intercontinentales** y **satélites de reconocimiento y telecomunicaciones**, y demostrar ante el mundo la supuesta superioridad científica del modelo capitalista o socialista."
+      }
+    },
+    {
+      "id": "hist-historia-uni-guerra-fria-015",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Bloqueo de Berlín (1948-1949) y Puente Aéreo",
+      "seccionTeoriaId": "el-simbolo-el-muro-de-berlin-1961-1989",
+      "enunciado": {
+        "texto": "Doce años antes de construirse el Muro, la ciudad de Berlín ya había protagonizado la primera gran crisis de la Guerra Fría (**Bloqueo de Berlín, 1948-1949**). ¿En qué consistió este episodio y cómo respondieron las potencias occidentales?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Estados Unidos bombardeó Berlín Oriental obligando a la URSS a abandonar Alemania en 1949.", "esFormula": false },
+        { "id": "b", "texto": "La ONU decidió demoler la ciudad de Berlín y trasladar la capital alemana a París.", "esFormula": false },
+        { "id": "c", "texto": "Alemania Occidental cerró las carreteras hacia Moscú y Stalin respondió enviando tropas a Londres.", "esFormula": false },
+        { "id": "d", "texto": "Stalin bloqueó todos los accesos terrestres y fluviales hacia Berlín Occidental (enclavado en zona soviética); EE.UU. y sus aliados respondieron con un gigantesco puente aéreo de abastecimiento que obligó a la URSS a levantar el bloqueo.", "esFormula": false }
+      ],
+      "correcta": "d",
+      "pista": "Sin disparar un solo tiro contra los soviéticos, aviones aliados aterrizaron cada pocos minutos durante casi un año llevando alimentos y carbón a la ciudad cercada.",
+      "explicacion": {
+        "texto": "Al quedar Berlín Occidental rodeado por la zona soviética, Stalin cortó sus accesos terrestres en junio de 1948 para forzar la salida occidental. El **Puente Aéreo de Berlín** abasteció a más de dos millones de personas durante once meses hasta que la URSS levantó el bloqueo en mayo de 1949, acelerando la división formal de las dos Alemanias y la creación de la OTAN."
       }
     }
   ]

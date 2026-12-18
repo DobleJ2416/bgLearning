@@ -16,38 +16,22 @@
         "admision"
       ],
       "subtema": "Inicio del Conflicto",
-      "seccionTeoriaId": null,
+      "seccionTeoriaId": "el-inicio-la-guerra-relampago-1939",
       "enunciado": {
-        "texto": "¿Qué acción militar alemana el 1 de septiembre de 1939 provocó que Inglaterra y Francia declararan la guerra, iniciando la Segunda Guerra Mundial?",
+        "texto": "¿Qué acción militar alemana ocurrida el **1 de septiembre de 1939** llevó a Gran Bretaña y Francia a declarar la guerra, dando inicio a la Segunda Guerra Mundial?",
         "formula": null,
         "imagen": null
       },
       "opciones": [
-        {
-          "id": "a",
-          "texto": "El bombardeo a Londres",
-          "esFormula": false
-        },
-        {
-          "id": "b",
-          "texto": "La invasión de Polonia",
-          "esFormula": false
-        },
-        {
-          "id": "c",
-          "texto": "La anexión de Austria",
-          "esFormula": false
-        },
-        {
-          "id": "d",
-          "texto": "La invasión de la URSS",
-          "esFormula": false
-        }
+        { "id": "a", "texto": "El bombardeo aéreo sobre Londres", "esFormula": false },
+        { "id": "b", "texto": "La invasión de Polonia", "esFormula": false },
+        { "id": "c", "texto": "La anexión pacífica de Austria", "esFormula": false },
+        { "id": "d", "texto": "La invasión de la Unión Soviética", "esFormula": false }
       ],
       "correcta": "b",
-      "pista": null,
+      "pista": "Tras fracasar la política de apaciguamiento, Londres y París habían prometido defender a este país fronterizo de Alemania.",
       "explicacion": {
-        "texto": "⚔️ Pista: Blitzkrieg\nHitler invadió **Polonia** usando la táctica de \"Guerra Relámpago\". Esto rompió los acuerdos previos y obligó a las potencias democráticas a reaccionar."
+        "texto": "El **1 de septiembre de 1939**, Alemania invadió **Polonia** aplicando la Guerra Relámpago (**Blitzkrieg**). Dos días después, Gran Bretaña y Francia declararon la guerra a Alemania, iniciando oficialmente la Segunda Guerra Mundial."
       }
     },
     {
@@ -63,39 +47,23 @@
         "escolar",
         "admision"
       ],
-      "subtema": "Bloques",
-      "seccionTeoriaId": null,
+      "subtema": "Potencias del Eje",
+      "seccionTeoriaId": "los-equipos-eje-vs-aliados",
       "enunciado": {
-        "texto": "¿Qué países conformaban las potencias del **Eje** durante la Segunda Guerra Mundial?",
+        "texto": "¿Qué tres potencias principales conformaron el bloque del **Eje** (Roma-Berlín-Tokio) durante la Segunda Guerra Mundial?",
         "formula": null,
         "imagen": null
       },
       "opciones": [
-        {
-          "id": "a",
-          "texto": "Alemania, Italia y Japón",
-          "esFormula": false
-        },
-        {
-          "id": "b",
-          "texto": "Inglaterra, Francia y Rusia",
-          "esFormula": false
-        },
-        {
-          "id": "c",
-          "texto": "Alemania, Austria y Turquía",
-          "esFormula": false
-        },
-        {
-          "id": "d",
-          "texto": "Estados Unidos, Inglaterra y China",
-          "esFormula": false
-        }
+        { "id": "a", "texto": "Alemania, Italia y Japón", "esFormula": false },
+        { "id": "b", "texto": "Gran Bretaña, Francia y la Unión Soviética", "esFormula": false },
+        { "id": "c", "texto": "Alemania, Imperio Austrohúngaro e Imperio Otomano", "esFormula": false },
+        { "id": "d", "texto": "Estados Unidos, Gran Bretaña y China", "esFormula": false }
       ],
       "correcta": "a",
-      "pista": null,
+      "pista": "Agrupó a los regímenes expansionistas encabezados por Hitler, Mussolini y el militarismo japonés.",
       "explicacion": {
-        "texto": "😈 Pista: RO-BER-TO\nEl Eje Berlín-Roma-Tokio unió a los regímenes totalitarios de **Alemania (Nazismo), Italia (Fascismo) y Japón (Militarismo)** en su intento por dominar el mundo."
+        "texto": "Las potencias del **Eje** (Pacto Tripartito de 1940) fueron **Alemania** (nazismo), **Italia** (fascismo) y **Japón** (militarismo imperial), unidas por objetivos expansionistas en Europa, África y Asia-Pacífico."
       }
     },
     {
@@ -111,39 +79,23 @@
         "escolar",
         "admision"
       ],
-      "subtema": "Ingreso de EE.UU.",
-      "seccionTeoriaId": null,
+      "subtema": "Ingreso de Estados Unidos",
+      "seccionTeoriaId": "1941-el-ano-que-cambio-todo",
       "enunciado": {
-        "texto": "¿Qué ataque sorpresa japonés el 7 de diciembre de 1941 provocó la entrada de Estados Unidos a la guerra?",
+        "texto": "¿Qué ataque sorpresa japonés perpetrado el **7 de diciembre de 1941** provocó la entrada inmediata de **Estados Unidos** a la Segunda Guerra Mundial?",
         "formula": null,
         "imagen": null
       },
       "opciones": [
-        {
-          "id": "a",
-          "texto": "La invasión de Manchuria",
-          "esFormula": false
-        },
-        {
-          "id": "b",
-          "texto": "El bombardeo de Pearl Harbor",
-          "esFormula": false
-        },
-        {
-          "id": "c",
-          "texto": "La Batalla de Midway",
-          "esFormula": false
-        },
-        {
-          "id": "d",
-          "texto": "La toma de Filipinas",
-          "esFormula": false
-        }
+        { "id": "a", "texto": "La invasión japonesa de Manchuria", "esFormula": false },
+        { "id": "b", "texto": "El bombardeo a la base naval de Pearl Harbor (Hawái)", "esFormula": false },
+        { "id": "c", "texto": "La Batalla aeronaval de Midway", "esFormula": false },
+        { "id": "d", "texto": "La caída de Singapur", "esFormula": false }
       ],
       "correcta": "b",
-      "pista": null,
+      "pista": "Japón atacó por aire a la flota estadounidense del Pacífico estacionada en el archipiélago de Hawái.",
       "explicacion": {
-        "texto": "🚢 Pista: Hawái\nJapón intentó destruir la flota del Pacífico de EE.UU. en **Pearl Harbor**. Esto despertó al gigante industrial americano, inclinando la balanza a favor de los Aliados."
+        "texto": "El ataque japonés a **Pearl Harbor** (7 de diciembre de 1941) buscaba neutralizar la flota estadounidense en el Pacífico, pero provocó la declaración de guerra de **Estados Unidos** y sumó toda su capacidad industrial al bando de los Aliados."
       }
     },
     {
@@ -159,39 +111,375 @@
         "escolar",
         "admision"
       ],
-      "subtema": "Consecuencias Políticas",
-      "seccionTeoriaId": null,
+      "subtema": "Creación de la ONU",
+      "seccionTeoriaId": "consecuencias-un-nuevo-orden",
       "enunciado": {
-        "texto": "¿Qué organismo internacional se fundó en 1945 al finalizar la guerra, con el objetivo principal de mantener la paz y la seguridad mundial?",
+        "texto": "¿Qué organismo internacional se fundó en **1945** (Conferencia de San Francisco) al concluir la Segunda Guerra Mundial para preservar la paz, la seguridad internacional y los derechos humanos?",
         "formula": null,
         "imagen": null
       },
       "opciones": [
-        {
-          "id": "a",
-          "texto": "La Sociedad de Naciones",
-          "esFormula": false
-        },
-        {
-          "id": "b",
-          "texto": "La Organización de las Naciones Unidas (ONU)",
-          "esFormula": false
-        },
-        {
-          "id": "c",
-          "texto": "La OTAN",
-          "esFormula": false
-        },
-        {
-          "id": "d",
-          "texto": "El Pacto de Varsovia",
-          "esFormula": false
-        }
+        { "id": "a", "texto": "La Sociedad de Naciones", "esFormula": false },
+        { "id": "b", "texto": "La Organización de las Naciones Unidas (ONU)", "esFormula": false },
+        { "id": "c", "texto": "La Organización del Tratado del Atlántico Norte (OTAN)", "esFormula": false },
+        { "id": "d", "texto": "El Pacto de Varsovia", "esFormula": false }
       ],
       "correcta": "b",
-      "pista": null,
+      "pista": "Sustituyó a la fallida Sociedad de Naciones de 1919 y cuenta con un Consejo de Seguridad con cinco miembros permanentes.",
       "explicacion": {
-        "texto": "🌍 Pista: Sucesora de la Sociedad de Naciones\nLa **ONU** fue creada en la Conferencia de San Francisco para corregir los fallos de la antigua Sociedad de Naciones y evitar una Tercera Guerra Mundial."
+        "texto": "La **ONU** se creó en **1945** para reemplazar a la ineficaz Sociedad de Naciones, buscando prevenir un nuevo conflicto global mediante la cooperación diplomática, el Consejo de Seguridad y la Declaración Universal de los Derechos Humanos (1948)."
+      }
+    },
+    {
+      "id": "hist-historia-uni-ww2-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Los Aliados y sus Líderes",
+      "seccionTeoriaId": "los-equipos-eje-vs-aliados",
+      "enunciado": {
+        "texto": "¿Qué países conformaron el núcleo principal de los **Aliados** a partir de 1941, encabezados por líderes como Winston Churchill, Franklin D. Roosevelt y Iósif Stalin?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Alemania, España, Italia y Hungría", "esFormula": false },
+        { "id": "b", "texto": "Japón, Finlandia, Rumania y Austria", "esFormula": false },
+        { "id": "c", "texto": "Gran Bretaña, Estados Unidos, la Unión Soviética y la Francia Libre (además de China)", "esFormula": false },
+        { "id": "d", "texto": "Suiza, Suecia, Portugal e Irlanda", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "Unió a las democracias occidentales con la URSS en una gran coalición contra el avance del Eje.",
+      "explicacion": {
+        "texto": "A pesar de sus diferencias ideológicas, **Gran Bretaña** (Churchill), **Estados Unidos** (Roosevelt), la **URSS** (Stalin) y la **Francia Libre** (De Gaulle) —junto con China y otras naciones— integraron el bloque de los **Aliados** para derrotar al Eje."
+      }
+    },
+    {
+      "id": "hist-historia-uni-ww2-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Día D (Normandía)",
+      "seccionTeoriaId": "el-contraataque-y-el-fin-en-europa-1944-19",
+      "enunciado": {
+        "texto": "¿Qué operación militar aliada realizada el **6 de junio de 1944** (conocida como el **Día D**) permitió abrir el frente occidental en Europa y liberar Francia de la ocupación nazi?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "El Desembarco de Normandía (Operación Overlord)", "esFormula": false },
+        { "id": "b", "texto": "La Operación Barbarroja", "esFormula": false },
+        { "id": "c", "texto": "La Batalla de Verdún", "esFormula": false },
+        { "id": "d", "texto": "El bombardeo de Guernica", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Fue el mayor desembarco anfibio de la historia, ejecutado en las playas del norte de Francia.",
+      "explicacion": {
+        "texto": "En el **Día D** (6 de junio de 1944), las fuerzas aliadas desembarcaron en las playas de **Normandía** (Operación Overlord), abriendo un decisivo frente occidental que permitió liberar París y avanzar hacia Alemania."
+      }
+    },
+    {
+      "id": "hist-historia-uni-ww2-007",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Hiroshima y Nagasaki",
+      "seccionTeoriaId": "el-fin-en-el-pacifico-la-era-atomica",
+      "enunciado": {
+        "texto": "¿Sobre qué dos ciudades japonesas ordenó lanzar **bombas atómicas** el presidente estadounidense **Harry S. Truman** en agosto de 1945, precipitando la rendición de Japón?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Tokio y Kioto", "esFormula": false },
+        { "id": "b", "texto": "Osaka y Yokohama", "esFormula": false },
+        { "id": "c", "texto": "Okinawa y Sapporo", "esFormula": false },
+        { "id": "d", "texto": "Hiroshima y Nagasaki", "esFormula": false }
+      ],
+      "correcta": "d",
+      "pista": "Fueron atacadas los días 6 y 9 de agosto de 1945, inaugurando la era nuclear.",
+      "explicacion": {
+        "texto": "Los bombardeos atómicos sobre **Hiroshima** (6 de agosto de 1945) y **Nagasaki** (9 de agosto de 1945), desarrollados en el Proyecto Manhattan, causaron una destrucción sin precedentes y precipitaron la rendición incondicional de Japón."
+      }
+    },
+    {
+      "id": "hist-historia-uni-ww2-008",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Guerra Relámpago (Blitzkrieg)",
+      "seccionTeoriaId": "el-inicio-la-guerra-relampago-1939",
+      "enunciado": {
+        "texto": "¿En qué consistía la táctica militar alemana llamada **Blitzkrieg** ('Guerra Relámpago'), con la cual Alemania derrotó rápidamente a Polonia y Francia entre 1939 y 1940?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Cavar trincheras fijas para desgastar al enemigo durante años sin avanzar.", "esFormula": false },
+        { "id": "b", "texto": "Bloquear exclusivamente los puertos comerciales sin emplear tropas terrestres.", "esFormula": false },
+        { "id": "c", "texto": "Combinar ataques sorpresa y coordinados de aviación (Luftwaffe), divisiones acorazadas (tanques Panzer) e infantería motorizada para desarticular al enemigo antes de que pudiera reaccionar.", "esFormula": false },
+        { "id": "d", "texto": "Negociar tratados diplomáticos sin disparar armas de fuego.", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "Su objetivo era evitar el estancamiento de las trincheras de la Primera Guerra Mundial mediante velocidad y choque coordinado aire-tierra.",
+      "explicacion": {
+        "texto": "La **Blitzkrieg** integró bombardeos aéreos tácticos con el avance veloz de **tanques Panzer** e infantería motorizada para romper líneas enemigas y cercar ejércitos enteros, provocando la rápida caída de Polonia (1939) y Francia (junio de 1940)."
+      }
+    },
+    {
+      "id": "hist-historia-uni-ww2-009",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Operación Barbarroja",
+      "seccionTeoriaId": "1941-el-ano-que-cambio-todo",
+      "enunciado": {
+        "texto": "¿Qué fue la **Operación Barbarroja**, lanzada por Alemania en junio de 1941?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "La invasión alemana a la Unión Soviética, rompiendo el pacto de no agresión firmado con Stalin en 1939.", "esFormula": false },
+        { "id": "b", "texto": "El desembarco estadounidense en las islas del Pacífico sur.", "esFormula": false },
+        { "id": "c", "texto": "La evacuación de soldados británicos desde las playas de Dunkerque.", "esFormula": false },
+        { "id": "d", "texto": "El ataque aéreo alemán contra la ciudad de Londres en 1940.", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Abrió el gigantesco y más sangriento frente de la guerra, en el Este de Europa.",
+      "explicacion": {
+        "texto": "Con la **Operación Barbarroja** (22 de junio de 1941), Hitler traicionó el pacto de no agresión con Stalin e invadió la **URSS** buscando recursos y 'espacio vital'; aunque avanzó rápido al principio, la resistencia soviética y el invierno ruso frenaron la ofensiva."
+      }
+    },
+    {
+      "id": "hist-historia-uni-ww2-010",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Holocausto y Juicios de Núremberg",
+      "seccionTeoriaId": "consecuencias-un-nuevo-orden",
+      "enunciado": {
+        "texto": "Tras el descubrimiento de los campos de exterminio del **Holocausto** (asesinato sistemático de seis millones de judíos y millones de otras víctimas por el régimen nazi), ¿qué proceso judicial histórico se celebró entre 1945 y 1946 para juzgar a los altos jerarcas nazis?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "El Congreso de Viena", "esFormula": false },
+        { "id": "b", "texto": "Los Acuerdos de Múnich", "esFormula": false },
+        { "id": "c", "texto": "El Tratado de Versalles", "esFormula": false },
+        { "id": "d", "texto": "Los Juicios de Núremberg", "esFormula": false }
+      ],
+      "correcta": "d",
+      "pista": "Se celebraron en la ciudad alemana donde antes el nazismo había promulgado sus leyes raciales y sentaron las bases del derecho penal internacional.",
+      "explicacion": {
+        "texto": "Los **Juicios de Núremberg (1945-1946)** juzgaron por primera vez a líderes estatales por **crímenes de guerra y crímenes contra la humanidad** (genocidio del Holocausto), estableciendo que 'obedecer órdenes' no exime de responsabilidad moral ni legal."
+      }
+    },
+    {
+      "id": "hist-historia-uni-ww2-011",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Caída de Berlín y Fin en Europa",
+      "seccionTeoriaId": "el-contraataque-y-el-fin-en-europa-1944-19",
+      "enunciado": {
+        "texto": "Atrapada entre el avance aliado desde el Oeste y la gran ofensiva del Ejército Rojo soviético desde el Este, ¿cómo concluyó la guerra en Europa en **mayo de 1945**?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Alemania firmó un empate territorial y conservó el control de Francia y Polonia.", "esFormula": false },
+        { "id": "b", "texto": "Las tropas soviéticas tomaron Berlín, Adolf Hitler se suicidó en su búnker y Alemania firmó su rendición incondicional el 8 de mayo de 1945.", "esFormula": false },
+        { "id": "c", "texto": "Estados Unidos lanzó una bomba atómica sobre Berlín para obligar a Italia a rendirse.", "esFormula": false },
+        { "id": "d", "texto": "Hitler huyó a Londres y se firmó la paz en la Conferencia de Berlín.", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "El Ejército Rojo llegó primero a la capital alemana a finales de abril de 1945.",
+      "explicacion": {
+        "texto": "El **Ejército Rojo soviético** rodeó y tomó **Berlín** entre abril y mayo de 1945; Adolf Hitler se suicidó el 30 de abril en su búnker y Alemania firmó la **rendición incondicional** (Día de la Victoria en Europa, 8 de mayo de 1945)."
+      }
+    },
+    {
+      "id": "hist-historia-uni-ww2-012",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Guerra en el Pacífico y Proyecto Manhattan",
+      "seccionTeoriaId": "el-fin-en-el-pacifico-la-era-atomica",
+      "enunciado": {
+        "texto": "¿Cómo se llamó el programa científico-militar secreto de Estados Unidos (dirigido científicamente por J. Robert Oppenheimer) que desarrolló las bombas atómicas empleadas para poner fin a la guerra en el Pacífico en 1945?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Proyecto Manhattan", "esFormula": false },
+        { "id": "b", "texto": "Plan Marshall", "esFormula": false },
+        { "id": "c", "texto": "Operación Overlord", "esFormula": false },
+        { "id": "d", "texto": "Programa Apolo", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Llevaba el nombre de un famoso distrito de Nueva York y realizó su primera prueba nuclear en Nuevo México en julio de 1945.",
+      "explicacion": {
+        "texto": "El **Proyecto Manhattan** reunió a destacados físicos para fabricar las primeras armas nucleares antes que Alemania. Tras los bombardeos sobre Hiroshima y Nagasaki y la declaración de guerra soviética a Japón, este firmó su rendición formal el **2 de septiembre de 1945**."
+      }
+    },
+    {
+      "id": "hist-historia-uni-ww2-013",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Pacto Ribbentrop-Mólotov y Batalla de Inglaterra",
+      "seccionTeoriaId": "el-inicio-la-guerra-relampago-1939",
+      "enunciado": {
+        "texto": "Antes de invadir Polonia en septiembre de 1939, Alemania firmó el sorprendente **Pacto Ribbentrop-Mólotov** con la URSS. ¿Qué acordaron ambos países en ese pacto y qué ocurrió después en la **Batalla de Inglaterra (1940)**?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Acordaron la no agresión mutua y el reparto secreto de Polonia y Europa del Este; tras conquistar Francia, Alemania sufrió su primer revés estratégico al no lograr doblegar a la aviación británica (RAF) en la Batalla de Inglaterra.", "esFormula": false },
+        { "id": "b", "texto": "Acordaron una alianza democrática permanente con Francia y Alemania invadió con éxito Londres en agosto de 1940.", "esFormula": false },
+        { "id": "c", "texto": "Acordaron ceder toda Europa a Japón y Gran Bretaña firmó su rendición inmediata en 1940.", "esFormula": false },
+        { "id": "d", "texto": "Acordaron fundar la ONU en 1939 y desarmar por completo a la fuerza aérea alemana.", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Hitler evitó inicialmente combatir en dos frentes pactando con Stalin, pero el radar y la RAF frenaron sus planes de invadir Gran Bretaña.",
+      "explicacion": {
+        "texto": "El **Pacto Ribbentrop-Mólotov** (agosto de 1939) garantizó a Hitler no pelear al principio en dos frentes a cambio de repartirse Polonia y zonas de influencia con la URSS. Luego, en la **Batalla de Inglaterra (1940)**, la Real Fuerza Aérea británica (apoyada en el radar) resistió los bombardeos alemanes e impidió la invasión de Gran Bretaña."
+      }
+    },
+    {
+      "id": "hist-historia-uni-ww2-014",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Puntos de Inflexión (1942-1943)",
+      "seccionTeoriaId": "1941-el-ano-que-cambio-todo",
+      "enunciado": {
+        "texto": "Entre 1942 y 1943, tres batallas decisivas frenaron definitivamente la expansión del Eje y marcaron el punto de inflexión a favor de los Aliados en el frente oriental, el Pacífico y el norte de África. ¿Cuáles fueron?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Waterloo, Trafalgar y Austerlitz", "esFormula": false },
+        { "id": "b", "texto": "Verdún, el Somme y Gallípoli", "esFormula": false },
+        { "id": "c", "texto": "Stalingrado (URSS), Midway (Pacífico) y El Alamein (norte de África)", "esFormula": false },
+        { "id": "d", "texto": "Normandía, Berlín y Pearl Harbor", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "Relaciona la gran derrota del VI Ejército alemán en la URSS, el hundimiento de cuatro portaaviones japoneses y la derrota del Afrika Korps en Egipto.",
+      "explicacion": {
+        "texto": "Las victorias aliadas en **Stalingrado** (frente soviético), **Midway** (frente del Pacífico) y **El Alamein** (norte de África) quebraron la iniciativa militar del Eje y abrieron el camino a la contraofensiva aliada hasta 1945."
+      }
+    },
+    {
+      "id": "hist-historia-uni-ww2-015",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Conferencias de Yalta y Potsdam y Nuevo Orden",
+      "seccionTeoriaId": "consecuencias-un-nuevo-orden",
+      "enunciado": {
+        "texto": "En las **Conferencias de Yalta y Potsdam (1945)**, los líderes aliados definieron el orden de posguerra. ¿Qué transformación geopolítica surgió directamente de estos acuerdos y del desenlace del conflicto?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Europa recuperó el dominio absoluto sobre todas sus colonias africanas y asiáticas durante el siglo XX.", "esFormula": false },
+        { "id": "b", "texto": "Alemania conservó sus fronteras de 1939 y se prohibió la creación de bloques militares.", "esFormula": false },
+        { "id": "c", "texto": "Gran Bretaña y Francia anexaron el territorio completo de la Unión Soviética.", "esFormula": false },
+        { "id": "d", "texto": "Alemania y Berlín quedaron divididas en cuatro zonas de ocupación, el liderazgo mundial pasó a dos superpotencias rivales (EE.UU. y URSS, iniciando la Guerra Fría) y se aceleró la descolonización de Asia y África.", "esFormula": false }
+      ],
+      "correcta": "d",
+      "pista": "Europa quedó exhausta y dividida en zonas de influencia, dando paso al mundo bipolar y al fin de los antiguos imperios coloniales europeos.",
+      "explicacion": {
+        "texto": "En **Yalta y Potsdam (1945)** se acordó la **división de Alemania y Berlín en cuatro zonas de ocupación** (EE.UU., URSS, Gran Bretaña y Francia) y la desnazificación. El agotamiento europeo cedió el liderazgo mundial al orden **bipolar de la Guerra Fría**, impulsó la **descolonización** de Asia y África y llevó a la creación del Estado de **Israel (1948)**."
       }
     }
   ]

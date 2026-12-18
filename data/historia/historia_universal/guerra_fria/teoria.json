@@ -15,12 +15,20 @@
       "admision"
     ],
     "video": null,
-    "tags": []
+    "tags": [
+      "guerra-fria",
+      "mundo-bipolar",
+      "otan",
+      "pacto-de-varsovia",
+      "carrera-espacial",
+      "muro-de-berlin",
+      "perestroika"
+    ]
   },
   "secciones": [
     {
       "id": "el-mundo-bipolar-azul-o-rojo",
-      "titulo": "El Mundo Bipolar: ¿Azul o Rojo?",
+      "titulo": "El Mundo Bipolar: Capitalismo vs. Socialismo",
       "niveles": [
         "secundaria",
         "prepa",
@@ -33,28 +41,34 @@
       "bloques": [
         {
           "tipo": "parrafo",
-          "texto": "El planeta se partió a la mitad. O estabas con uno o estabas con el otro."
+          "texto": "Entre **1945 y 1991**, el mundo quedó dividido en dos bloques antagónicos liderados por **Estados Unidos** y la **Unión Soviética (URSS)**. Se le llamó **Guerra Fría** porque el temor a una destrucción nuclear mutua impidió un enfrentamiento militar directo a gran escala entre ambas superpotencias; en su lugar, compitieron mediante espionaje, propaganda, carrera armamentista y conflictos indirectos en terceros países."
         },
         {
           "tipo": "comparacion",
+          "titulo": "Los dos bloques y sus instrumentos económicos y militares",
           "items": [
             {
-              "titulo": "🇺🇸 Bloque Capitalista",
-              "descripcion": "**Líder:** Estados Unidos.\n**Ideología:** Libertad de mercado, democracia, propiedad privada.\n**Alianza Militar:** OTAN (1949).\n**Plan Económico:** Plan Marshall (Ayuda a Europa).",
+              "titulo": "🇺🇸 Bloque Capitalista (Occidente)",
+              "descripcion": "**Líder:** Estados Unidos.\n**Modelo:** Economía de libre mercado, propiedad privada y democracia liberal.\n**Plan económico:** **Plan Marshall (1947)** para financiar la reconstrucción de Europa Occidental y contener al comunismo.\n**Alianza militar:** **OTAN (1949)** — Organización del Tratado del Atlántico Norte.",
               "tono": "principal"
             },
             {
-              "titulo": "☭ Bloque Socialista",
-              "descripcion": "**Líder:** URSS (Unión Soviética).\n**Ideología:** Igualdad social, economía planificada, partido único.\n**Alianza Militar:** Pacto de Varsovia (1955).\n**Plan Económico:** COMECON.",
+              "titulo": "☭ Bloque Socialista (Oriente)",
+              "descripcion": "**Líder:** Unión Soviética (URSS).\n**Modelo:** Economía planificada estatalmente, propiedad colectiva y gobierno de partido único.\n**Plan económico:** **COMECON (1949)** para la cooperación económica del bloque socialista.\n**Alianza militar:** **Pacto de Varsovia (1955)** en respuesta a la OTAN.",
               "tono": "alerta"
             }
           ]
         }
+      ],
+      "puntosClave": [
+        "Se llamó **Guerra Fría (1945-1991)** porque nunca estalló una guerra militar directa entre **EE.UU. y la URSS** debido a la disuasión nuclear.",
+        "El bloque capitalista se articuló económicamente con el **Plan Marshall (1947)** y militarmente con la **OTAN (1949)**.",
+        "El bloque socialista respondió con el **COMECON (1949)** y la alianza militar del **Pacto de Varsovia (1955)**."
       ]
     },
     {
       "id": "conflictos-calientes-proxy-wars",
-      "titulo": "Conflictos Calientes (Proxy Wars)",
+      "titulo": "Conflictos Calientes ('Proxy Wars') y Crisis Nucleares",
       "niveles": [
         "secundaria",
         "prepa",
@@ -67,33 +81,39 @@
       "bloques": [
         {
           "tipo": "parrafo",
-          "texto": "Aunque ellos no peleaban directo, usaban otros países como tablero de ajedrez."
+          "texto": "Aunque Washington y Moscú evitaron chocarse frontalmente, trasladaron su rivalidad a conflictos regionales en Asia, África y América Latina, financiando o interviniendo en bandos opuestos."
         },
         {
           "tipo": "pasos",
+          "titulo": "Tres episodios críticos de la Guerra Fría",
           "lista": [
             {
-              "titulo": "Guerra de Corea (1950-53)",
-              "detalle": "El Norte (Comunista) invadió al Sur (Capitalista). Terminó en empate. Siguen divididos hoy.",
+              "titulo": "Guerra de Corea (1950-1953)",
+              "detalle": "Corea del Norte (comunista, respaldada por China y la URSS) invadió a Corea del Sur (capitalista, apoyada por fuerzas de la ONU lideradas por EE.UU.). Terminó en **1953** con un **armisticio** que consolidó la división de la península en torno al **paralelo 38°**, separación que persiste hasta hoy.",
               "tono": "principal"
             },
             {
-              "titulo": "Guerra de Vietnam (1955-75)",
-              "detalle": "EE.UU. intentó frenar al comunismo en la selva, pero **perdió**. Vietnam se unificó bajo el comunismo.",
-              "tono": "principal"
+              "titulo": "Guerra de Vietnam (1955-1975)",
+              "detalle": "Guiado por la **teoría del dominó** (el temor a que la caída de un país al comunismo arrastrara a todo el Sudeste Asiático), EE.UU. intervino masivamente en apoyo a Vietnam del Sur. Sin embargo, la guerra de guerrillas del Vietcong y Vietnam del Norte —respaldados por la URSS y China— y las protestas internas obligaron a la retirada estadounidense (1973), culminando con la **unificación comunista de Vietnam en 1975**.",
+              "tono": "alerta"
             },
             {
-              "titulo": "Crisis de los Misiles en Cuba (1962)",
-              "detalle": "El momento más peligroso. La URSS puso misiles nucleares en Cuba apuntando a EE.UU. Casi estalla la 3ª Guerra Mundial.",
-              "tono": "principal"
+              "titulo": "Crisis de los Misiles en Cuba (octubre de 1962)",
+              "detalle": "Fue el momento más cercano a una guerra nuclear total (13 días de máxima tensión). Al descubrir bases de misiles soviéticos en Cuba, el presidente **John F. Kennedy** impuso un bloqueo naval a la isla; la crisis se resolvió cuando **Nikita Jrushchov** aceptó retirar los misiles a cambio del compromiso estadounidense de no invadir Cuba y retirar misiles de Turquía.",
+              "tono": "alerta"
             }
           ]
         }
+      ],
+      "puntosClave": [
+        "La **Guerra de Corea (1950-1953)** terminó en armisticio manteniendo la división en el **paralelo 38°**.",
+        "EE.UU. intervino en **Vietnam (1955-1975)** bajo la **teoría del dominó**, pero se retiró derrotado estratégicamente y el país se unificó bajo el comunismo.",
+        "La **Crisis de los Misiles en Cuba (1962)** enfrentó a **Kennedy y Jrushchov** y llevó al mundo al borde de la guerra nuclear."
       ]
     },
     {
       "id": "la-carrera-espacial-la-pelea-por-el-cielo",
-      "titulo": "La Carrera Espacial: La Pelea por el Cielo",
+      "titulo": "La Carrera Espacial: Ciencia, Propaganda y Estrategia Militar",
       "niveles": [
         "secundaria",
         "prepa",
@@ -106,28 +126,40 @@
       "bloques": [
         {
           "tipo": "parrafo",
-          "texto": "La tecnología era poder. Quien dominara el espacio, dominaba el mundo."
+          "texto": "La conquista del espacio se convirtió en uno de los escaparates tecnológicos más intensos de la Guerra Fría, donde cada logro buscaba demostrar la superioridad científica e ideológica de su sistema."
         },
         {
           "tipo": "comparacion",
+          "titulo": "Hitos principales de la carrera espacial",
           "items": [
             {
-              "titulo": "1. El Primer Golpe (URSS)",
-              "descripcion": "Lanzan el **Sputnik** (primer satélite, 1957) y a **Yuri Gagarin** (primer hombre en el espacio, 1961).",
+              "titulo": "🛰️ Ventaja inicial de la URSS",
+              "descripcion": "La Unión Soviética sorprendió al mundo con el lanzamiento del **Sputnik 1 (1957)**, primer satélite artificial en órbita, y en **1961** puso en el espacio al primer ser humano, el cosmonauta **Yuri Gagarin** (nave Vostok 1). Estos logros impulsaron a EE.UU. a crear la NASA.",
               "tono": "alerta"
             },
             {
-              "titulo": "2. La Victoria Final (EE.UU.)",
-              "descripcion": "La misión **Apolo 11** pone a Neil Armstrong en la **Luna** (1969). EE.UU. gana la carrera.",
-              "tono": "principal"
+              "titulo": "🌕 Victoria lunar de Estados Unidos",
+              "descripcion": "El **20 de julio de 1969**, la misión **Apolo 11** llevó a **Neil Armstrong** y Buzz Aldrin a caminar sobre la **Luna**, cumpliendo la meta trazada por Kennedy y asegurando el triunfo simbólico estadounidense en la carrera espacial.",
+              "tono": "exito"
             }
           ]
+        },
+        {
+          "tipo": "destacado",
+          "variante": "truco",
+          "titulo": "🚀 Más allá de la ciencia: su propósito militar",
+          "texto": "Ambas superpotencias invirtieron presupuestos colosales porque la tecnología espacial tenía aplicación bélica directa: los mismos cohetes capaces de colocar satélites en órbita servían como **misiles balísticos intercontinentales (ICBM)** con ojivas nucleares, mientras los satélites garantizaban **espionaje (reconocimiento) y comunicaciones** estratégicas."
         }
+      ],
+      "puntosClave": [
+        "La URSS tomó la delantera con el **Sputnik 1 (1957)** y el primer vuelo tripulado de **Yuri Gagarin (1961)**.",
+        "Estados Unidos ganó la meta lunar con la misión **Apolo 11 (20 de julio de 1969)** y **Neil Armstrong**.",
+        "La carrera espacial impulsó directamente los **misiles balísticos intercontinentales (ICBM)**, satélites de espionaje y propaganda ideológica."
       ]
     },
     {
       "id": "el-simbolo-el-muro-de-berlin-1961-1989",
-      "titulo": "El Símbolo: El Muro de Berlín (1961-1989)",
+      "titulo": "Alemania Dividida, el Bloqueo y el Muro de Berlín (1948-1989)",
       "niveles": [
         "secundaria",
         "prepa",
@@ -140,19 +172,39 @@
       "bloques": [
         {
           "tipo": "parrafo",
-          "texto": "Alemania estaba dividida. La gente huía del lado comunista (Pobre) al capitalista (Rico)."
+          "texto": "Ningún territorio reflejó con mayor claridad el **'Telón de Acero'** (expresión popularizada por Winston Churchill para describir la frontera ideológica de Europa) que Alemania y su antigua capital, Berlín."
         },
         {
-          "tipo": "destacado",
-          "variante": "ejemplo",
-          "titulo": "🧱 El Telón de Acero",
-          "texto": "Para evitar que la gente escapara, la URSS construyó un muro en Berlín de la noche a la mañana. Separó familias por 28 años. Fue el símbolo físico de la Guerra Fría."
+          "tipo": "pasos",
+          "titulo": "De la primera crisis de Berlín a la construcción del Muro",
+          "lista": [
+            {
+              "titulo": "1. Bloqueo de Berlín y Puente Aéreo (1948-1949)",
+              "detalle": "Al quedar Berlín Occidental rodeado por la zona soviética, **Stalin** cortó en 1948 todos los accesos terrestres y fluviales hacia ese sector. Estados Unidos y sus aliados respondieron con un gigantesco **Puente Aéreo** que abasteció a la ciudad durante once meses, obligando a la URSS a levantar el bloqueo.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "2. Dos Estados alemanes (1949)",
+              "detalle": "La división se formalizó en dos países: al Oeste, la **República Federal de Alemania (RFA)**, capitalista y aliada de EE.UU.; al Este, la **República Democrática Alemana (RDA)**, socialista y alineada con la URSS.",
+              "tono": "definicion"
+            },
+            {
+              "titulo": "3. El Muro de Berlín (agosto de 1961)",
+              "detalle": "Para frenar la fuga masiva de millones de ciudadanos y profesionistas del sector socialista hacia Berlín Occidental, la RDA (con respaldo soviético) levantó el **Muro de Berlín**, que separó familias y se mantuvo en pie durante **28 años** como símbolo físico de la Guerra Fría.",
+              "tono": "alerta"
+            }
+          ]
         }
+      ],
+      "puntosClave": [
+        "Durante el **Bloqueo de Berlín (1948-1949)**, el **Puente Aéreo** aliado abasteció Berlín Occidental sin desatar una guerra directa.",
+        "En **1949** Alemania se dividió en **RFA (capitalista al Oeste)** y **RDA (socialista al Este)** detrás del **Telón de Acero**.",
+        "El **Muro de Berlín (1961)** se construyó para detener el éxodo masivo desde el sector socialista hacia Berlín Occidental."
       ]
     },
     {
       "id": "el-fin-la-caida-1989-1991",
-      "titulo": "El Fin: La Caída (1989-1991)",
+      "titulo": "Crisis Soviética, Reformas de Gorbachov y Fin de la Guerra Fría (1989-1991)",
       "niveles": [
         "secundaria",
         "prepa",
@@ -165,14 +217,35 @@
       "bloques": [
         {
           "tipo": "parrafo",
-          "texto": "La URSS quebró económicamente. No podía mantener el ritmo de gastos militares."
+          "texto": "En la década de 1980 la Unión Soviética enfrentaba una profunda crisis estructural: **estancamiento de su economía planificada**, desabasto crónico, atraso tecnológico frente a Occidente, un gasto insostenible en la **carrera armamentista** y el enorme desgaste militar y financiero de la **guerra de Afganistán (1979-1989)**."
+        },
+        {
+          "tipo": "comparacion",
+          "titulo": "Las dos reformas de Mijaíl Gorbachov (1985)",
+          "items": [
+            {
+              "titulo": "⚙️ Perestroika ('Reestructuración')",
+              "descripcion": "Reforma económica orientada a modernizar el sistema productivo soviético permitiendo cierta autonomía empresarial y apertura limitada al mercado.",
+              "tono": "principal"
+            },
+            {
+              "titulo": "🗣️ Glasnost ('Transparencia')",
+              "descripcion": "Apertura política e informativa que redujo la censura y permitió mayor libertad de expresión y crítica pública hacia el gobierno.",
+              "tono": "exito"
+            }
+          ]
         },
         {
           "tipo": "destacado",
-          "variante": "ejemplo",
-          "titulo": "Mikhail Gorbachov",
-          "texto": "Intentó salvar a la URSS con reformas: **Perestroika** (apertura económica) y **Glasnost** (libertad de expresión).\n**Resultado:** Se le salió de las manos. La gente exigió libertad.\n$\\bullet$ **9 Nov 1989:** Cae el Muro de Berlín.\n$\\bullet$ **1991:** La URSS desaparece. EE.UU. gana la Guerra Fría."
+          "variante": "advertencia",
+          "titulo": "🧱 Desenlace: el colapso del bloque socialista (1989-1991)",
+          "texto": "Lejos de estabilizar al régimen, la apertura desencadenó demandas imparables de democracia e independencia en Europa del Este y dentro de la propia URSS:\n• **9 de noviembre de 1989:** cae el **Muro de Berlín**, abriendo paso a la reunificación alemana en 1990.\n• **Diciembre de 1991:** se disuelve oficialmente la **URSS** en 15 repúblicas independientes, cerrando la Guerra Fría y el orden mundial bipolar."
         }
+      ],
+      "puntosClave": [
+        "El **estancamiento económico**, el gasto de la **carrera armamentista** y la **guerra de Afganistán** debilitaron gravemente a la URSS en los años ochenta.",
+        "**Mijaíl Gorbachov** impulsó la **Perestroika** (reestructuración económica) y la **Glasnost** (transparencia política), acelerando la caída del bloque.",
+        "La **caída del Muro de Berlín (9 de noviembre de 1989)** y la **disolución de la URSS (diciembre de 1991)** pusieron fin a la Guerra Fría."
       ]
     }
   ]

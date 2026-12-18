@@ -15,38 +15,22 @@
         "admision"
       ],
       "subtema": "Crack del 29",
-      "seccionTeoriaId": null,
+      "seccionTeoriaId": "los-felices-anos-20-y-el-crack-del-29",
       "enunciado": {
-        "texto": "¿Qué evento económico ocurrido en octubre de 1929 en Nueva York provocó una crisis mundial conocida como la Gran Depresión?",
+        "texto": "¿Qué suceso económico ocurrido en octubre de 1929 en Nueva York desencadenó la crisis mundial conocida como la Gran Depresión?",
         "formula": null,
         "imagen": null
       },
       "opciones": [
-        {
-          "id": "a",
-          "texto": "La caída del Muro de Berlín",
-          "esFormula": false
-        },
-        {
-          "id": "b",
-          "texto": "La caída de la Bolsa de Valores (Jueves Negro)",
-          "esFormula": false
-        },
-        {
-          "id": "c",
-          "texto": "La devaluación del euro",
-          "esFormula": false
-        },
-        {
-          "id": "d",
-          "texto": "El embargo petrolero",
-          "esFormula": false
-        }
+        { "id": "a", "texto": "La caída del Muro de Berlín", "esFormula": false },
+        { "id": "b", "texto": "La caída de la Bolsa de Valores de Wall Street (Jueves Negro)", "esFormula": false },
+        { "id": "c", "texto": "La creación y devaluación del euro", "esFormula": false },
+        { "id": "d", "texto": "El embargo petrolero de Medio Oriente", "esFormula": false }
       ],
       "correcta": "b",
-      "pista": null,
+      "pista": "Ocurrió en el principal centro financiero estadounidense y provocó el desplome inmediato de millones de inversiones.",
       "explicacion": {
-        "texto": "📉 Pista: Wall Street\nEl colapso financiero en EE.UU. (Jueves Negro) arrastró a la economía mundial, causando desempleo masivo y pobreza, lo que facilitó el ascenso de dictadores en Europa."
+        "texto": "El desplome de la **Bolsa de Valores de Nueva York** en octubre de 1929 (**Jueves Negro** y Martes Negro) destruyó la burbuja especulativa y desató la **Gran Depresión**, propagando el desempleo y la quiebra bancaria por todo el mundo."
       }
     },
     {
@@ -61,39 +45,23 @@
         "escolar",
         "admision"
       ],
-      "subtema": "Revolución Rusa",
-      "seccionTeoriaId": null,
+      "subtema": "Revolución Rusa y Lenin",
+      "seccionTeoriaId": "la-revolucion-rusa-y-la-urss-1917-1922",
       "enunciado": {
-        "texto": "¿Quién fue el líder de los Bolcheviques que encabezó la Revolución Rusa en 1917 y fundó la Unión Soviética (URSS)?",
+        "texto": "¿Quién fue el líder de los **bolcheviques** que encabezó la Revolución de Octubre de 1917 en Rusia y sentó las bases de la Unión Soviética (URSS)?",
         "formula": null,
         "imagen": null
       },
       "opciones": [
-        {
-          "id": "a",
-          "texto": "Iósif Stalin",
-          "esFormula": false
-        },
-        {
-          "id": "b",
-          "texto": "Vladimir Lenin",
-          "esFormula": false
-        },
-        {
-          "id": "c",
-          "texto": "Karl Marx",
-          "esFormula": false
-        },
-        {
-          "id": "d",
-          "texto": "Zar Nicolás II",
-          "esFormula": false
-        }
+        { "id": "a", "texto": "Iósif Stalin", "esFormula": false },
+        { "id": "b", "texto": "Vladímir Lenin", "esFormula": false },
+        { "id": "c", "texto": "Karl Marx", "esFormula": false },
+        { "id": "d", "texto": "Zar Nicolás II", "esFormula": false }
       ],
       "correcta": "b",
-      "pista": null,
+      "pista": "Dirigió el partido bolchevique bajo la consigna 'Paz, pan y tierra' y presidió el primer Estado socialista.",
       "explicacion": {
-        "texto": "☭ Pista: El Padre de la Revolución\n**Vladimir Lenin** lideró el levantamiento que derrocó al Zar y estableció el primer gobierno socialista del mundo, basado en las ideas de Karl Marx."
+        "texto": "**Vladímir Lenin** encabezó la toma del poder por los bolcheviques en octubre de 1917 y fundó el primer Estado socialista de la historia, consolidado en 1922 como la **URSS** (Unión de Repúblicas Socialistas Soviéticas)."
       }
     },
     {
@@ -108,39 +76,23 @@
         "escolar",
         "admision"
       ],
-      "subtema": "Nazismo",
-      "seccionTeoriaId": null,
+      "subtema": "Ascenso del Nazismo",
+      "seccionTeoriaId": "el-ascenso-de-los-totalitarismos",
       "enunciado": {
-        "texto": "¿Qué factor fue determinante para que Adolf Hitler y el partido Nazi llegaran al poder en Alemania en 1933?",
+        "texto": "¿Qué factores fueron determinantes para que **Adolf Hitler** y el Partido Nazi llegaran al poder en Alemania en 1933?",
         "formula": null,
         "imagen": null
       },
       "opciones": [
-        {
-          "id": "a",
-          "texto": "La invasión de Polonia",
-          "esFormula": false
-        },
-        {
-          "id": "b",
-          "texto": "El apoyo de Estados Unidos",
-          "esFormula": false
-        },
-        {
-          "id": "c",
-          "texto": "El resentimiento por el Tratado de Versalles y la crisis económica",
-          "esFormula": false
-        },
-        {
-          "id": "d",
-          "texto": "La alianza con la URSS",
-          "esFormula": false
-        }
+        { "id": "a", "texto": "La invasión alemana de Polonia en 1939", "esFormula": false },
+        { "id": "b", "texto": "El financiamiento militar directo de la Unión Soviética", "esFormula": false },
+        { "id": "c", "texto": "El resentimiento por las sanciones del Tratado de Versalles y el desempleo masivo provocado por la Gran Depresión", "esFormula": false },
+        { "id": "d", "texto": "La prosperidad económica ininterrumpida de la República de Weimar", "esFormula": false }
       ],
       "correcta": "c",
-      "pista": null,
+      "pista": "Combina la humillación nacional tras la Primera Guerra Mundial con la desesperación social tras el colapso de 1929.",
       "explicacion": {
-        "texto": "🇩🇪 Pista: Orgullo Herido\nAlemania estaba humillada por perder la guerra (Versalles) y arruinada por la crisis. Hitler prometió restaurar la grandeza alemana y dar trabajo, ganándose el apoyo desesperado de la gente."
+        "texto": "Hitler capitalizó el **resentimiento por el Tratado de Versalles**, la hiperinflación previa y el **desempleo masivo** desatado tras 1929, prometiendo recuperar el orgullo nacional, reactivar la economía y frenar el avance comunista."
       }
     },
     {
@@ -155,39 +107,364 @@
         "escolar",
         "admision"
       ],
-      "subtema": "Recuperación Económica",
-      "seccionTeoriaId": null,
+      "subtema": "New Deal",
+      "seccionTeoriaId": "los-felices-anos-20-y-el-crack-del-29",
       "enunciado": {
-        "texto": "¿Cómo se llamó el programa económico implementado por el presidente Franklin D. Roosevelt para sacar a Estados Unidos de la Gran Depresión?",
+        "texto": "¿Cómo se llamó el programa económico implementado por el presidente **Franklin D. Roosevelt** a partir de 1933 para sacar a Estados Unidos de la Gran Depresión?",
         "formula": null,
         "imagen": null
       },
       "opciones": [
-        {
-          "id": "a",
-          "texto": "Plan Marshall",
-          "esFormula": false
-        },
-        {
-          "id": "b",
-          "texto": "New Deal (Nuevo Trato)",
-          "esFormula": false
-        },
-        {
-          "id": "c",
-          "texto": "Perestroika",
-          "esFormula": false
-        },
-        {
-          "id": "d",
-          "texto": "Doctrina Monroe",
-          "esFormula": false
-        }
+        { "id": "a", "texto": "Plan Marshall", "esFormula": false },
+        { "id": "b", "texto": "New Deal (Nuevo Trato)", "esFormula": false },
+        { "id": "c", "texto": "Perestroika", "esFormula": false },
+        { "id": "d", "texto": "Doctrina Monroe", "esFormula": false }
       ],
       "correcta": "b",
-      "pista": null,
+      "pista": "Su nombre en español significa 'Nuevo Trato' e incluyó grandes obras públicas, regulación bancaria y seguridad social.",
       "explicacion": {
-        "texto": "🏗️ Pista: Estado Constructor\nEl **New Deal** consistió en que el Estado interviniera en la economía creando obras públicas y dando subsidios para generar empleo y reactivar el consumo."
+        "texto": "El **New Deal** ('Nuevo Trato') rompió con el liberalismo clásico al promover la **intervención del Estado**: impulsó obras públicas (presas, carreteras), reguló bancos y bolsa y creó programas de asistencia para reactivar el empleo y el consumo."
+      }
+    },
+    {
+      "id": "hist-historia-uni-entreguerras-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Modelo Económico Soviético",
+      "seccionTeoriaId": "la-revolucion-rusa-y-la-urss-1917-1922",
+      "enunciado": {
+        "texto": "Tras la Revolución Rusa y la creación de la **URSS (1922)**, ¿qué modelo económico y político se instauró por primera vez a escala estatal?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "El socialismo de Estado, basado en la abolición de la gran propiedad privada y la planificación centralizada bajo un partido único.", "esFormula": false },
+        { "id": "b", "texto": "El capitalismo neoliberal con privatización total de fábricas y bancos.", "esFormula": false },
+        { "id": "c", "texto": "Una monarquía parlamentaria encabezada por la familia Romanov.", "esFormula": false },
+        { "id": "d", "texto": "El sistema feudal basado en señores locales y gremios medievales.", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "El nuevo Estado colectivizó los medios de producción inspirándose en el marxismo.",
+      "explicacion": {
+        "texto": "La **URSS** instauró un modelo **socialista** con control estatal de la industria, la banca y la tierra, economía centralmente planificada y gobierno de partido único (Partido Comunista), provocando fuerte alarma en las potencias capitalistas."
+      }
+    },
+    {
+      "id": "hist-historia-uni-entreguerras-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Fascismo Italiano",
+      "seccionTeoriaId": "el-ascenso-de-los-totalitarismos",
+      "enunciado": {
+        "texto": "¿Qué líder instauró el régimen **fascista** en Italia a partir de 1922, adoptando el título de **'Il Duce'** y sirviendo de modelo inicial para otros autoritarismos europeos?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Francisco Franco", "esFormula": false },
+        { "id": "b", "texto": "Winston Churchill", "esFormula": false },
+        { "id": "c", "texto": "Benito Mussolini", "esFormula": false },
+        { "id": "d", "texto": "Otto von Bismarck", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "Encabezó a los 'Camisas Negras' en la Marcha sobre Roma.",
+      "explicacion": {
+        "texto": "**Benito Mussolini** ('Il Duce') llegó al poder tras la **Marcha sobre Roma (1922)** e instauró el **fascismo italiano**, caracterizado por ultranacionalismo, partido único, violencia paramilitar, censura y control corporativo del Estado."
+      }
+    },
+    {
+      "id": "hist-historia-uni-entreguerras-007",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Los Felices Años 20",
+      "seccionTeoriaId": "los-felices-anos-20-y-el-crack-del-29",
+      "enunciado": {
+        "texto": "¿Por qué se conoció a la década de 1920 en Estados Unidos como los **'Felices Años 20'** (Roaring Twenties) antes del desplome de 1929?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Porque Estados Unidos abolió el uso del dólar y adoptó una economía socialista.", "esFormula": false },
+        { "id": "b", "texto": "Porque el país sufrió diez años continuos de guerra civil interna.", "esFormula": false },
+        { "id": "c", "texto": "Porque se prohibió la fabricación de automóviles y electrodomésticos.", "esFormula": false },
+        { "id": "d", "texto": "Por el auge industrial, el consumo masivo a crédito, la expansión cultural (jazz, cine, radio) y la euforia bursátil tras salir enriquecido de la Primera Guerra Mundial.", "esFormula": false }
+      ],
+      "correcta": "d",
+      "pista": "Fue una época de aparente prosperidad impulsada por el crédito fácil y la producción en cadena.",
+      "explicacion": {
+        "texto": "Al emerger como acreedor mundial tras 1918, Estados Unidos vivió una intensa expansión del consumo (autos, radios, cine, jazz) financiada en gran parte mediante **crédito y especulación bursátil**, creando la burbuja que estalló en 1929."
+      }
+    },
+    {
+      "id": "hist-historia-uni-entreguerras-008",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Causas de la Revolución Rusa",
+      "seccionTeoriaId": "la-revolucion-rusa-y-la-urss-1917-1922",
+      "enunciado": {
+        "texto": "¿Qué combinación de factores precipitó la caída del **zar Nicolás II** y el estallido de la **Revolución Rusa en 1917**?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "El atraso semifeudal, la autocracia zarista, la miseria campesina y obrera, y las catastróficas pérdidas y hambrunas causadas por la Primera Guerra Mundial.", "esFormula": false },
+        { "id": "b", "texto": "La invasión militar de Estados Unidos a Moscú en febrero de 1917.", "esFormula": false },
+        { "id": "c", "texto": "El exceso de riqueza de los campesinos rusos tras el Crack de Wall Street.", "esFormula": false },
+        { "id": "d", "texto": "La decisión voluntaria del zar de entregar el poder a los partidos fascistas europeos.", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Rusia era un imperio mayoritariamente agrario y autocrático que colapsó bajo el peso humano y económico de la Gran Guerra.",
+      "explicacion": {
+        "texto": "La **autocracia del zar Nicolás II**, la pobreza extrema en el campo y las fábricas, y el desgaste devastador de la **Primera Guerra Mundial** (hambre, bajas masivas y deserciones) detonaron primero la Revolución de Febrero (caída del zar) y luego la Revolución Bolchevique de Octubre de 1917."
+      }
+    },
+    {
+      "id": "hist-historia-uni-entreguerras-009",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Guerra Civil Rusa y Estalinismo",
+      "seccionTeoriaId": "la-revolucion-rusa-y-la-urss-1917-1922",
+      "enunciado": {
+        "texto": "Tras la muerte de Lenin en 1924, **Iósif Stalin** consolidó el poder absoluto en la URSS. ¿Qué políticas caracterizaron al **estalinismo** durante los años treinta?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "La apertura de elecciones multipartidistas libres y la privatización de toda la industria pesada.", "esFormula": false },
+        { "id": "b", "texto": "Los Planes Quinquenales de industrialización acelerada, la colectivización forzada del campo y la represión política (purgas y campos Gulag).", "esFormula": false },
+        { "id": "c", "texto": "La disolución inmediata de la Unión Soviética en 15 repúblicas independientes.", "esFormula": false },
+        { "id": "d", "texto": "La adopción del New Deal estadounidense y del libre mercado financiero.", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "Stalin transformó a la URSS en una potencia industrial pesada a un altísimo costo humano y bajo un control totalitario.",
+      "explicacion": {
+        "texto": "El **estalinismo** impulsó la industrialización acelerada mediante **Planes Quinquenales** y la **colectivización agraria forzada**, acompañadas de censura total, culto a la personalidad y las **Grandes Purgas** contra cualquier opositor."
+      }
+    },
+    {
+      "id": "hist-historia-uni-entreguerras-010",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Guerra Civil Española",
+      "seccionTeoriaId": "el-ascenso-de-los-totalitarismos",
+      "enunciado": {
+        "texto": "¿Por qué la **Guerra Civil Española (1936-1939)**, ganada por el general **Francisco Franco**, es considerada el 'ensayo general' de la Segunda Guerra Mundial?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Porque en ella se lanzaron por primera vez armas nucleares en territorio europeo.", "esFormula": false },
+        { "id": "b", "texto": "Porque Estados Unidos invadió España para derrocar al gobierno republicano.", "esFormula": false },
+        { "id": "c", "texto": "Porque enfrentó al bando republicano (apoyado por la URSS y voluntarios internacionales) contra el bando sublevado de Franco, donde Alemania e Italia probaron armamento y bombardeos aéreos (como Guernica).", "esFormula": false },
+        { "id": "d", "texto": "Porque se resolvió pacíficamente en una semana sin intervención de potencias extranjeras.", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "Piensa en el apoyo militar de la Legión Cóndor alemana y de Italia al bando nacionalista, frente al apoyo soviético a la República.",
+      "explicacion": {
+        "texto": "La **Guerra Civil Española** polarizó ideológicamente a Europa: **Alemania e Italia** enviaron tropas y aviación a Franco (probando tácticas como el bombardeo de **Guernica**), mientras la **URSS** y las Brigadas Internacionales apoyaron a la República, anticipando los bloques y tácticas de 1939."
+      }
+    },
+    {
+      "id": "hist-historia-uni-entreguerras-011",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Características Comunes del Totalitarismo",
+      "seccionTeoriaId": "el-ascenso-de-los-totalitarismos",
+      "enunciado": {
+        "texto": "¿Qué rasgos políticos y sociales comparten los regímenes **totalitarios** del periodo de entreguerras (fascismo italiano, nazismo alemán y estalinismo soviético)?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Partido único, culto al líder supremo, control absoluto de la prensa y la propaganda, policía política y supresión de libertades individuales.", "esFormula": false },
+        { "id": "b", "texto": "División estricta de poderes, libertad sindical y alternancia democrática periódica.", "esFormula": false },
+        { "id": "c", "texto": "Desarme unilateral, respeto irrestricto a las minorías y rechazo al nacionalismo.", "esFormula": false },
+        { "id": "d", "texto": "Gobiernos parlamentarios descentralizados sin intervención del Estado en la educación.", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "El término 'totalitarismo' alude a un Estado que controla todos los ámbitos de la vida pública y privada.",
+      "explicacion": {
+        "texto": "Todo régimen **totalitario** concentra el poder en un **partido único** y un líder incuestionable, elimina a la oposición mediante policía secreta y terror, y moldea a la sociedad a través del monopolio de la **propaganda y la educación**."
+      }
+    },
+    {
+      "id": "hist-historia-uni-entreguerras-012",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Sobreproducción y Contagio Global del 29",
+      "seccionTeoriaId": "los-felices-anos-20-y-el-crack-del-29",
+      "enunciado": {
+        "texto": "¿Qué desequilibrio estructural originó el **Crack de 1929** en Estados Unidos y por qué la crisis se extendió con tanta rapidez a Europa y América Latina?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "La escasez absoluta de fábricas en EE.UU. y la caída del comercio marítimo por el cierre del Canal de Suez.", "esFormula": false },
+        { "id": "b", "texto": "La sobreproducción agrícola e industrial frente a salarios rezagados y una especulación bursátil descontrolada; al quebrar los bancos estadounidenses, repatriaron sus créditos de Europa y se desplomaron las compras de materias primas a América Latina.", "esFormula": false },
+        { "id": "c", "texto": "El gasto militar excesivo de Estados Unidos en la Guerra de Vietnam durante 1928.", "esFormula": false },
+        { "id": "d", "texto": "La prohibición impuesta por la ONU al comercio de petróleo y trigo en 1929.", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "Las fábricas producían más de lo que la gente podía comprar y el capital estadounidense sostenía la reconstrucción alemana y las exportaciones latinoamericanas.",
+      "explicacion": {
+        "texto": "La crisis combinó **sobreproducción** con una **burbuja especulativa** financiada a crédito. Al estallar, EE.UU. retiró sus préstamos de Europa (arruinando especialmente a Alemania) y recortó importaciones, hundiendo los precios de materias primas en América Latina."
+      }
+    },
+    {
+      "id": "hist-historia-uni-entreguerras-013",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Keynesianismo y Estado de Bienestar",
+      "seccionTeoriaId": "los-felices-anos-20-y-el-crack-del-29",
+      "enunciado": {
+        "texto": "¿Qué economista británico aportó el sustento teórico que respaldó políticas como el **New Deal**, al sostener que en una depresión profunda el mercado no se corrige solo y el **Estado debe aumentar el gasto público** para reactivar la demanda?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Adam Smith", "esFormula": false },
+        { "id": "b", "texto": "Milton Friedman", "esFormula": false },
+        { "id": "c", "texto": "Friedrich Hayek", "esFormula": false },
+        { "id": "d", "texto": "John Maynard Keynes", "esFormula": false }
+      ],
+      "correcta": "d",
+      "pista": "Su apellido dio nombre a la escuela económica que fundamentó el Estado de Bienestar de mediados del siglo XX.",
+      "explicacion": {
+        "texto": "**John Maynard Keynes** argumentó que en periodos de recesión aguda el sector privado deja de invertir y consumir; por ello el Estado debe intervenir mediante **gasto público e inversión en empleo** para estimular la demanda agregada."
+      }
+    },
+    {
+      "id": "hist-historia-uni-entreguerras-014",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Revolución de Febrero vs Octubre y NEP",
+      "seccionTeoriaId": "la-revolucion-rusa-y-la-urss-1917-1922",
+      "enunciado": {
+        "texto": "En el proceso revolucionario ruso de 1917, ¿cuál fue la diferencia fundamental entre la **Revolución de Febrero** y la **Revolución de Octubre**?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "La de Febrero derrocó al zar Nicolás II e instauró un Gobierno Provisional moderado que mantuvo a Rusia en la guerra, mientras que la de Octubre llevó al poder a los bolcheviques de Lenin, quienes retiraron a Rusia de la guerra.", "esFormula": false },
+        { "id": "b", "texto": "La de Febrero instauró el fascismo en Rusia y la de Octubre restauró al zar Nicolás II en el trono.", "esFormula": false },
+        { "id": "c", "texto": "La de Febrero fue encabezada por Stalin en 1929 y la de Octubre por Gorbachov en 1991.", "esFormula": false },
+        { "id": "d", "texto": "Ambas fueron revueltas campesinas pacíficas que nunca modificaron el gobierno imperial.", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Rusia vivió dos momentos clave en 1917: primero cayó la monarquía zarista y meses después cayó el Gobierno Provisional de Kerenski.",
+      "explicacion": {
+        "texto": "La **Revolución de Febrero (1917)** acabó con la autocracia zarista e instaló un Gobierno Provisional (encabezado luego por Kerenski) que decidió seguir en la Primera Guerra Mundial; la **Revolución de Octubre (1917)** dio el poder a los **bolcheviques de Lenin**, quienes firmaron la paz de Brest-Litovsk."
+      }
+    },
+    {
+      "id": "hist-historia-uni-entreguerras-015",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Ideología Nazi y Política de Apaciguamiento",
+      "seccionTeoriaId": "el-ascenso-de-los-totalitarismos",
+      "enunciado": {
+        "texto": "¿Qué rasgos distinguieron al **nazismo alemán** frente al fascismo italiano original y qué error estratégico cometieron Gran Bretaña y Francia en los **Acuerdos de Múnich (1938)**?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "El nazismo rechazó todo expansionismo militar y Francia invadió Berlín en 1938.", "esFormula": false },
+        { "id": "b", "texto": "El nazismo fue un movimiento exclusivamente religioso sin metas territoriales y Gran Bretaña se alió con Hitler en 1938.", "esFormula": false },
+        { "id": "c", "texto": "El nazismo colocó en su centro el racismo biológico antisemita y la doctrina del 'espacio vital' (Lebensraum); en Múnich las democracias aplicaron la política de apaciguamiento cediendo territorios checoslovacos sin frenar el expansionismo de Hitler.", "esFormula": false },
+        { "id": "d", "texto": "El nazismo abolió el ejército alemán y en Múnich Alemania entregó Austria a Francia.", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "Hitler combinó el antisemitismo radical con el expansionismo hacia el Este, mientras las democracias cedieron los Sudetes esperando evitar otra guerra.",
+      "explicacion": {
+        "texto": "A diferencia del fascismo italiano inicial, el **nazismo** tuvo como eje el **racismo biológico antisemita** (que desembocaría en el Holocausto) y el **Lebensraum** ('espacio vital'). Con la **política de apaciguamiento** en Múnich (1938), Gran Bretaña y Francia cedieron los Sudetes checoslovacos esperando contener a Hitler, lo que solo envalentonó su agresión hacia Polonia."
       }
     }
   ]

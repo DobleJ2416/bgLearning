@@ -15,39 +15,23 @@
         "escolar",
         "admision"
       ],
-      "subtema": "Inicio de la Revolución",
-      "seccionTeoriaId": null,
+      "subtema": "Inicio de la Revolución (Plan de San Luis)",
+      "seccionTeoriaId": "etapa-maderista-el-inicio-1910-1913",
       "enunciado": {
-        "texto": "¿Con qué documento Francisco I. Madero convocó al levantamiento armado para el 20 de noviembre de 1910 bajo el lema \"Sufragio Efectivo, No Reelección\"?",
+        "texto": "¿Con qué documento **Francisco I. Madero** declaró nulas las elecciones de 1910 y convocó al levantamiento armado para el **20 de noviembre de 1910** bajo el lema **'Sufragio Efectivo, No Reelección'**?",
         "formula": null,
         "imagen": null
       },
       "opciones": [
-        {
-          "id": "a",
-          "texto": "Plan de Ayala",
-          "esFormula": false
-        },
-        {
-          "id": "b",
-          "texto": "Plan de Guadalupe",
-          "esFormula": false
-        },
-        {
-          "id": "c",
-          "texto": "Plan de San Luis",
-          "esFormula": false
-        },
-        {
-          "id": "d",
-          "texto": "Plan de Tuxtepec",
-          "esFormula": false
-        }
+        { "id": "a", "texto": "Plan de Ayala", "esFormula": false },
+        { "id": "b", "texto": "Plan de Guadalupe", "esFormula": false },
+        { "id": "c", "texto": "Plan de San Luis", "esFormula": false },
+        { "id": "d", "texto": "Plan de Tuxtepec", "esFormula": false }
       ],
       "correcta": "c",
-      "pista": null,
+      "pista": "Lleva el nombre de la ciudad donde Madero estuvo preso antes de escapar a San Antonio, Texas, donde lo redactó y fechó el 5 de octubre de 1910.",
       "explicacion": {
-        "texto": "🗳️ Pista: El Llamado a las Armas\nMadero redactó el **Plan de San Luis** desde el exilio (San Antonio, Texas). En él declaraba nulas las elecciones de Porfirio Díaz y convocaba al pueblo a levantarse a las 6 de la tarde."
+        "texto": "Con el **Plan de San Luis** (fechado el 5 de octubre de 1910), **Francisco I. Madero** desconoció el fraude electoral de Porfirio Díaz y llamó al pueblo a levantarse en armas el **20 de noviembre de 1910** a las 6 de la tarde."
       }
     },
     {
@@ -63,39 +47,23 @@
         "escolar",
         "admision"
       ],
-      "subtema": "Ideología Zapatista",
-      "seccionTeoriaId": null,
+      "subtema": "Ideología Zapatista (Plan de Ayala)",
+      "seccionTeoriaId": "etapa-maderista-el-inicio-1910-1913",
       "enunciado": {
-        "texto": "¿Qué caudillo del sur proclamó el **Plan de Ayala** desconociendo a Madero por no cumplir con la restitución de tierras a los campesinos?",
+        "texto": "¿Qué caudillo campesino del sur proclamó el **Plan de Ayala (1911)** desconociendo a Madero por no cumplir con la restitución inmediata de tierras a los pueblos?",
         "formula": null,
         "imagen": null
       },
       "opciones": [
-        {
-          "id": "a",
-          "texto": "Pancho Villa",
-          "esFormula": false
-        },
-        {
-          "id": "b",
-          "texto": "Emiliano Zapata",
-          "esFormula": false
-        },
-        {
-          "id": "c",
-          "texto": "Venustiano Carranza",
-          "esFormula": false
-        },
-        {
-          "id": "d",
-          "texto": "Álvaro Obregón",
-          "esFormula": false
-        }
+        { "id": "a", "texto": "Francisco 'Pancho' Villa", "esFormula": false },
+        { "id": "b", "texto": "Emiliano Zapata", "esFormula": false },
+        { "id": "c", "texto": "Venustiano Carranza", "esFormula": false },
+        { "id": "d", "texto": "Álvaro Obregón", "esFormula": false }
       ],
       "correcta": "b",
-      "pista": null,
+      "pista": "Encabezó el Ejército Libertador del Sur en Morelos y defendió el lema 'Tierra y Libertad'.",
       "explicacion": {
-        "texto": "🌾 Pista: Tierra y Libertad\n**Emiliano Zapata** se sintió traicionado porque Madero le pidió que \"esperara\" para la reforma agraria. Con el Plan de Ayala exigió la devolución inmediata de las tierras robadas por los hacendados."
+        "texto": "**Emiliano Zapata** lanzó el **Plan de Ayala** (noviembre de 1911) al considerar que Madero postergaba la reforma agraria; exigió la devolución inmediata de las tierras usurpadas por los hacendados a los pueblos y campesinos."
       }
     },
     {
@@ -111,39 +79,23 @@
         "escolar",
         "admision"
       ],
-      "subtema": "La Traición de Huerta",
-      "seccionTeoriaId": null,
+      "subtema": "La Decena Trágica",
+      "seccionTeoriaId": "la-decena-tragica-y-huerta-el-usurpador",
       "enunciado": {
-        "texto": "¿A qué personaje histórico se le conoce como \"El Usurpador\" por traicionar y ordenar el asesinato de Francisco I. Madero durante la Decena Trágica?",
+        "texto": "¿A qué militar se le conoce en la historia de México como **'El Usurpador'** por traicionar, apresar y ordenar el asesinato del presidente **Francisco I. Madero** y del vicepresidente **José María Pino Suárez** en febrero de 1913?",
         "formula": null,
         "imagen": null
       },
       "opciones": [
-        {
-          "id": "a",
-          "texto": "Porfirio Díaz",
-          "esFormula": false
-        },
-        {
-          "id": "b",
-          "texto": "Félix Díaz",
-          "esFormula": false
-        },
-        {
-          "id": "c",
-          "texto": "Victoriano Huerta",
-          "esFormula": false
-        },
-        {
-          "id": "d",
-          "texto": "Bernardo Reyes",
-          "esFormula": false
-        }
+        { "id": "a", "texto": "Porfirio Díaz", "esFormula": false },
+        { "id": "b", "texto": "Félix Díaz", "esFormula": false },
+        { "id": "c", "texto": "Victoriano Huerta", "esFormula": false },
+        { "id": "d", "texto": "Bernardo Reyes", "esFormula": false }
       ],
       "correcta": "c",
-      "pista": null,
+      "pista": "Madero le había confiado la defensa militar del gobierno durante el golpe de Estado de la Decena Trágica.",
       "explicacion": {
-        "texto": "💀 Pista: El Traidor\n**Victoriano Huerta** era el jefe del ejército de Madero. Se alió con los rebeldes y el embajador de EE.UU. para dar un golpe de estado, apresar al presidente y usurpar el poder en 1913."
+        "texto": "**Victoriano Huerta**, comandante encargado de defender al gobierno maderista, traicionó a Madero pactando con los sublevados durante la **Decena Trágica (febrero de 1913)**, tomó la presidencia por la fuerza y ordenó el asesinato de Madero y Pino Suárez."
       }
     },
     {
@@ -159,44 +111,23 @@
         "escolar",
         "admision"
       ],
-      "subtema": "Constitución de 1917",
-      "seccionTeoriaId": null,
+      "subtema": "Constitución de 1917 (Artículo 3°)",
+      "seccionTeoriaId": "la-constitucion-de-1917-el-triunfo",
       "enunciado": {
-        "texto": "¿Qué artículo de la Constitución de 1917 establece que la educación impartida por el Estado debe ser laica, gratuita y obligatoria?",
+        "texto": "¿Qué artículo de la **Constitución Política de 1917** consagró el derecho a una **educación laica, gratuita y obligatoria** impartida por el Estado?",
         "formula": null,
         "imagen": null
       },
       "opciones": [
-        {
-          "id": "a",
-          "texto": "Artículo 27",
-          "esFormula": false
-        },
-        {
-          "id": "b",
-          "texto": "Artículo 123",
-          "esFormula": false
-        },
-        {
-          "id": "c",
-          "texto": "Artículo 3",
-          "esFormula": false
-        },
-        {
-          "id": "d",
-          "texto": "Artículo 130",
-          "esFormula": false
-        }
+        { "id": "a", "texto": "Artículo 27", "esFormula": false },
+        { "id": "b", "texto": "Artículo 123", "esFormula": false },
+        { "id": "c", "texto": "Artículo 3°", "esFormula": false },
+        { "id": "d", "texto": "Artículo 130", "esFormula": false }
       ],
       "correcta": "c",
-      "pista": null,
+      "pista": "Es uno de los cuatro artículos sociales más preguntados en examen, junto con el 27 (tierra), el 123 (trabajo) y el 130 (Iglesia-Estado).",
       "explicacion": {
-        "texto": "📚 Pista: Educación\nEl **Artículo 3º** es fundamental.",
-        "pasos": [
-          "Art. 27: Tierras y Petróleo.",
-          "Art. 123: Trabajo y Salarios.",
-          "Art. 130: Iglesia y Estado."
-        ]
+        "texto": "El **Artículo 3°** establece la **educación laica, gratuita y obligatoria**. Por su parte, el Art. 27 regula la propiedad de la tierra y el subsuelo, el Art. 123 protege los derechos laborales y el Art. 130 define la separación Iglesia-Estado."
       }
     },
     {
@@ -212,39 +143,343 @@
         "escolar",
         "admision"
       ],
-      "subtema": "Facciones Revolucionarias",
-      "seccionTeoriaId": null,
+      "subtema": "Venustiano Carranza y la Constitución de 1917",
+      "seccionTeoriaId": "la-constitucion-de-1917-el-triunfo",
       "enunciado": {
-        "texto": "¿Quién fue el líder del Ejército Constitucionalista que convocó al Congreso Constituyente y promulgó la Constitución de 1917?",
+        "texto": "¿Qué líder del **Ejército Constitucionalista** convocó al Congreso Constituyente de Querétaro y promulgó la **Constitución de 1917** el 5 de febrero de ese año?",
         "formula": null,
         "imagen": null
       },
       "opciones": [
-        {
-          "id": "a",
-          "texto": "Álvaro Obregón",
-          "esFormula": false
-        },
-        {
-          "id": "b",
-          "texto": "Venustiano Carranza",
-          "esFormula": false
-        },
-        {
-          "id": "c",
-          "texto": "Plutarco Elías Calles",
-          "esFormula": false
-        },
-        {
-          "id": "d",
-          "texto": "Adolfo de la Huerta",
-          "esFormula": false
-        }
+        { "id": "a", "texto": "Álvaro Obregón", "esFormula": false },
+        { "id": "b", "texto": "Venustiano Carranza", "esFormula": false },
+        { "id": "c", "texto": "Plutarco Elías Calles", "esFormula": false },
+        { "id": "d", "texto": "Adolfo de la Huerta", "esFormula": false }
       ],
       "correcta": "b",
-      "pista": null,
+      "pista": "Era gobernador de Coahuila cuando desconoció a Huerta y fue llamado 'Primer Jefe del Ejército Constitucionalista'.",
       "explicacion": {
-        "texto": "⚖️ Pista: El Barón de Cuatro Ciénegas\n**Venustiano Carranza**. Tras derrotar a Huerta y luego a Villa/Zapata, su objetivo principal fue regresar al orden legal mediante una nueva Constitución, convirtiéndose en el primer presidente de la nueva etapa."
+        "texto": "**Venustiano Carranza** encabezó al bando constitucionalista contra Huerta y posteriormente frente a Villa y Zapata; su meta de restaurar la legalidad culminó con la promulgación de la **Constitución de 1917** en Querétaro, primera carta magna en el mundo en incluir garantías sociales."
+      }
+    },
+    {
+      "id": "hist-historia-mex-revolucion-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Contrastes del Porfiriato",
+      "seccionTeoriaId": "antecedentes-el-porfiriato-el-villano",
+      "enunciado": {
+        "texto": "Bajo el lema **'Orden y Progreso'**, el **Porfiriato** (1876-1911) transformó la economía mexicana pero profundizó graves injusticias. ¿Qué opción resume correctamente sus principales contrastes?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Expansión de más de 20,000 km de ferrocarriles, inversión extranjera y estabilidad económica, pero acompañados de latifundios extremos, tiendas de raya, represión y reelección indefinida sin democracia.", "esFormula": false },
+        { "id": "b", "texto": "Reparto equitativo de todas las tierras ejidales y alternancia democrática cada cuatro años sin inversión extranjera.", "esFormula": false },
+        { "id": "c", "texto": "Abolición de las haciendas y nacionalización inmediata de todos los ferrocarriles y compañías petroleras.", "esFormula": false },
+        { "id": "d", "texto": "Aislamiento económico total del exterior y supresión de todas las industrias mineras y textiles.", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Combina el crecimiento material (vías férreas y capital extranjero) con la concentración de la tierra y el endeudamiento perpetuo de los peones.",
+      "explicacion": {
+        "texto": "El **Porfiriato** modernizó infraestructura (**ferrocarriles**, telégrafo, puertos) e impulsó la inversión extranjera, pero concentró la tierra en grandes **latifundios**, sometió a los peones mediante las **tiendas de raya** y canceló las libertades políticas con continuas reelecciones."
+      }
+    },
+    {
+      "id": "hist-historia-mex-revolucion-007",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Artículos 27 y 123 de la Constitución de 1917",
+      "seccionTeoriaId": "la-constitucion-de-1917-el-triunfo",
+      "enunciado": {
+        "texto": "La Constitución de 1917 fue pionera mundial en derechos sociales. ¿Qué establecen respectivamente el **Artículo 27** y el **Artículo 123**?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Art. 27: jornada laboral de 8 horas · Art. 123: educación gratuita.", "esFormula": false },
+        { "id": "b", "texto": "Art. 27: separación Iglesia-Estado · Art. 123: reelección presidencial ilimitada.", "esFormula": false },
+        { "id": "c", "texto": "Art. 27: libre importación de ferrocarriles · Art. 123: abolición de sindicatos.", "esFormula": false },
+        { "id": "d", "texto": "Art. 27: propiedad originaria de la Nación sobre tierras, aguas y recursos del subsuelo (petróleo y minerales), base del reparto agrario · Art. 123: derechos laborales (jornada de 8 horas, salario mínimo, descanso semanal y derecho de huelga).", "esFormula": false }
+      ],
+      "correcta": "d",
+      "pista": "Asocia el 27 con el campo y los recursos naturales (petróleo/ejidos), y el 123 con las demandas de los obreros.",
+      "explicacion": {
+        "texto": "El **Artículo 27** devolvió a la Nación el dominio originario de tierras, aguas y subsuelo (**petróleo** y minería), dando sustento legal al reparto agrario; el **Artículo 123** consagró los **derechos obreros** fundamentales (jornada máxima de 8 horas, salario mínimo, sindicación y huelga)."
+      }
+    },
+    {
+      "id": "hist-historia-mex-revolucion-008",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Destino de los Caudillos Revolucionarios",
+      "seccionTeoriaId": "el-juego-de-tronos-mexicano-final",
+      "enunciado": {
+        "texto": "Entre 1919 y 1928, las luchas por el poder posrevolucionario acabaron trágicamente con los principales caudillos de la Revolución. ¿En qué lugar fue emboscado y asesinado **Emiliano Zapata** el **10 de abril de 1919**?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "En la Hacienda de Chinameca, Morelos", "esFormula": false },
+        { "id": "b", "texto": "En la ciudad de Parral, Chihuahua", "esFormula": false },
+        { "id": "c", "texto": "En Tlaxcalantongo, Puebla", "esFormula": false },
+        { "id": "d", "texto": "En el restaurante La Bombilla, Ciudad de México", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Fue atraído con engaños por el coronel carrancista Jesús Guajardo en una hacienda de su propio estado natal.",
+      "explicacion": {
+        "texto": "**Emiliano Zapata** fue asesinado a traición en la **Hacienda de Chinameca, Morelos** (1919) tras una trampa tendida por Jesús Guajardo. En los años siguientes también fueron asesinados Carranza (Tlaxcalantongo, 1920), Villa (Parral, 1923) y Obregón (La Bombilla, 1928)."
+      }
+    },
+    {
+      "id": "hist-historia-mex-revolucion-009",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Entrevista Díaz-Creelman (1908)",
+      "seccionTeoriaId": "antecedentes-el-porfiriato-el-villano",
+      "enunciado": {
+        "texto": "¿Por qué la **Entrevista Díaz-Creelman (1908)** actuó como la chispa política que detonó la organización electoral contra Porfirio Díaz?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Porque en ella Díaz anunció el reparto inmediato de todas las haciendas del norte.", "esFormula": false },
+        { "id": "b", "texto": "Porque Díaz declaró ante un periodista estadounidense que México ya estaba maduro para la democracia y que se retiraría en 1910; esto impulsó la candidatura de Madero, pero Díaz incumplió su palabra, volvió a reelegirse y lo encarceló.", "esFormula": false },
+        { "id": "c", "texto": "Porque Díaz cedió el mando del ejército federal a Emiliano Zapata y Pancho Villa.", "esFormula": false },
+        { "id": "d", "texto": "Porque el periodista James Creelman financió la compra de armas para el Plan de Ayala.", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "Díaz afirmó que vería con buenos ojos el surgimiento de un partido opositor, pero cuando Madero cobró fuerza real lo mandó arrestar en San Luis Potosí.",
+      "explicacion": {
+        "texto": "En la **Entrevista Díaz-Creelman (1908)**, Porfirio Díaz afirmó que no buscaría otra reelección en 1910. Esto alentó la creación de partidos opositores y la candidatura de **Francisco I. Madero** (autor de 'La sucesión presidencial en 1910'); al incumplir Díaz y encarcelar a Madero, quedó cerrada la vía electoral."
+      }
+    },
+    {
+      "id": "hist-historia-mex-revolucion-010",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Tratados de Ciudad Juárez y Debilidad del Maderismo",
+      "seccionTeoriaId": "etapa-maderista-el-inicio-1910-1913",
+      "enunciado": {
+        "texto": "Tras la toma de **Ciudad Juárez** por Pascual Orozco y Pancho Villa en mayo de 1911, se firmaron los **Tratados de Ciudad Juárez** que obligaron a Porfirio Díaz a renunciar y exiliarse en Francia. ¿Qué decisión política tomada por Madero a partir de ese acuerdo debilitó fatalmente su gobierno?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Disolvió al ejército federal porfirista y repartió inmediatamente todas las tierras en Morelos.", "esFormula": false },
+        { "id": "b", "texto": "Prohibió la libertad de prensa y cerró el Congreso Nacional durante toda su presidencia.", "esFormula": false },
+        { "id": "c", "texto": "Solicitó la intervención militar de Francia para combatir a Pascual Orozco.", "esFormula": false },
+        { "id": "d", "texto": "Aceptó licenciar a las fuerzas revolucionarias mientras mantuvo intactos al ejército federal y a gran parte de la burocracia porfirista, además de postergar el reparto agrario exigido por los campesinos.", "esFormula": false }
+      ],
+      "correcta": "d",
+      "pista": "Al confiar en los antiguos militares porfiristas y pedir paciencia a los zapatistas, Madero quedó atrapado entre la contrarrevolución y sus antiguos aliados.",
+      "explicacion": {
+        "texto": "Los **Tratados de Ciudad Juárez (1911)** lograron la renuncia de Díaz, pero dejaron en pie al **ejército federal porfirista** y a las viejas estructuras mientras se desarmaba a los revolucionarios. Al aplazar las demandas sociales, Madero perdió el respaldo campesino (Zapata) y quedó expuesto al golpe militar de 1913."
+      }
+    },
+    {
+      "id": "hist-historia-mex-revolucion-011",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Guerra de Facciones y Batalla de Celaya",
+      "seccionTeoriaId": "la-guerra-de-facciones-todos-contra-todos-",
+      "enunciado": {
+        "texto": "Tras derrotar a Victoriano Huerta en 1914, los bandos revolucionarios se enfrentaron entre sí: **Convencionalistas** (Villa y Zapata) contra **Constitucionalistas** (Carranza y Obregón). ¿Qué batalla de abril de **1915** definió el triunfo militar constitucionalista sobre la División del Norte de Pancho Villa?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Batalla de Celaya (en Guanajuato, dirigida por Álvaro Obregón)", "esFormula": false },
+        { "id": "b", "texto": "Batalla de Puebla", "esFormula": false },
+        { "id": "c", "texto": "Batalla de San Jacinto", "esFormula": false },
+        { "id": "d", "texto": "Batalla del Monte de las Cruces", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "En los combates del Bajío, Obregón empleó trincheras, alambre de púas y ametralladoras (tácticas de la Primera Guerra Mundial) para frenar las cargas de caballería villistas.",
+      "explicacion": {
+        "texto": "En la **Batalla de Celaya (1915)**, **Álvaro Obregón** aplicó tácticas defensivas modernas (trincheras, alambre de púas y ametralladoras) que destrozaron las cargas de caballería de la **División del Norte** de Pancho Villa, asegurando la victoria militar de los **Constitucionalistas** de Carranza."
+      }
+    },
+    {
+      "id": "hist-historia-mex-revolucion-012",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Plan de Agua Prieta y Ascenso del Grupo Sonora",
+      "seccionTeoriaId": "el-juego-de-tronos-mexicano-final",
+      "enunciado": {
+        "texto": "En 1920, cuando Venustiano Carranza intentó imponer a un sucesor civil (Ignacio Bonillas) bloqueando la candidatura de Álvaro Obregón, los generales sonorenses (**Obregón, Plutarco Elías Calles y Adolfo de la Huerta**) lo desconocieron mediante un plan político. ¿Cuál fue y cómo terminó este episodio?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Plan de Tuxtepec; Carranza se exilió pacíficamente en París junto con Porfirio Díaz.", "esFormula": false },
+        { "id": "b", "texto": "Plan de Agua Prieta (1920); Carranza abandonó la capital rumbo a Veracruz y fue asesinado en Tlaxcalantongo, Puebla, dando inicio a la hegemonía política del grupo Sonora.", "esFormula": false },
+        { "id": "c", "texto": "Plan de Iguala; Carranza firmó un pacto de unidad con Pancho Villa en Querétaro.", "esFormula": false },
+        { "id": "d", "texto": "Plan de Guadalupe; Carranza permaneció como presidente hasta 1928.", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "Lleva el nombre de una ciudad fronteriza de Sonora y fue el último levantamiento armado exitoso que derrocó a un presidente en la historia de México.",
+      "explicacion": {
+        "texto": "Mediante el **Plan de Agua Prieta (abril de 1920)**, el grupo sonorense desconoció a Carranza. Al intentar trasladar su gobierno a Veracruz, **Venustiano Carranza** fue asesinado en **Tlaxcalantongo (Puebla)** en mayo de 1920, abriendo paso a las presidencias de De la Huerta, Obregón y Calles."
+      }
+    },
+    {
+      "id": "hist-historia-mex-revolucion-013",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Precursores Obreros e Ideológicos de la Revolución",
+      "seccionTeoriaId": "antecedentes-el-porfiriato-el-villano",
+      "enunciado": {
+        "texto": "Antes de 1910, el descontento laboral y político contra el Porfiriato ya había estallado en dos célebres huelgas reprimidas con violencia y en un programa político radical que anticipó los derechos sociales de 1917. ¿A qué sucesos y organización nos referimos?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Las huelgas mineras y textiles de Cananea (Sonora, 1906) y Río Blanco (Veracruz, 1907), vinculadas al ideario del Partido Liberal Mexicano (PLM) de los hermanos Flores Magón.", "esFormula": false },
+        { "id": "b", "texto": "Las batallas de Celaya y Zacatecas, organizadas por el Partido Nacional Revolucionario (PNR).", "esFormula": false },
+        { "id": "c", "texto": "El movimiento estudiantil de 1968 y la fundación del Ejército Trigarante.", "esFormula": false },
+        { "id": "d", "texto": "La Guerra Cristera y los Tratados de La Soledad firmados en Veracruz.", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Una huelga fue de mineros del cobre en Sonora y la otra de obreros textiles en Veracruz; sus demandas de jornada de 8 horas y salario justo fueron difundidas en el periódico 'Regeneración'.",
+      "explicacion": {
+        "texto": "Las huelgas de **Cananea (1906)** y **Río Blanco (1907)** exhibieron la brutalidad represiva del Porfiriato y la desigualdad salarial entre trabajadores mexicanos y extranjeros, inspiradas en el **Programa del Partido Liberal Mexicano (1906)** de **Ricardo y Enrique Flores Magón**."
+      }
+    },
+    {
+      "id": "hist-historia-mex-revolucion-014",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Pacto de la Embajada y Plan de Guadalupe (1913)",
+      "seccionTeoriaId": "la-decena-tragica-y-huerta-el-usurpador",
+      "enunciado": {
+        "texto": "¿Qué papel tuvo el **Pacto de la Embajada (o de la Ciudadela)** en la caída de Madero en febrero de 1913, y qué documento proclamó **Venustiano Carranza** en marzo de ese año para encabezar la lucha armada contra Victoriano Huerta?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "El Pacto de la Embajada respaldó militarmente a Madero; Carranza proclamó el Plan de Ayala para reformar el campo.", "esFormula": false },
+        { "id": "b", "texto": "El Pacto de la Embajada entregó la presidencia a Emiliano Zapata; Carranza firmó los Tratados de Ciudad Juárez.", "esFormula": false },
+        { "id": "c", "texto": "El Pacto de la Embajada fue firmado entre Alemania y México en 1917; Carranza respondió con el Plan de Casa Mata.", "esFormula": false },
+        { "id": "d", "texto": "El Pacto de la Embajada selló la traición entre Victoriano Huerta, Félix Díaz y el embajador estadounidense Henry Lane Wilson; en respuesta, Carranza lanzó el Plan de Guadalupe desconociendo a Huerta y creando el Ejército Constitucionalista.", "esFormula": false }
+      ],
+      "correcta": "d",
+      "pista": "El acuerdo golpista se negoció en la embajada de Estados Unidos en México; semanas después, en una hacienda de Coahuila, Carranza convocó a restaurar el orden constitucional.",
+      "explicacion": {
+        "texto": "Con el respaldo del embajador estadounidense **Henry Lane Wilson**, Victoriano Huerta y Félix Díaz firmaron el **Pacto de la Embajada (1913)** para derrocar a Madero. Como respuesta, el gobernador **Venustiano Carranza** proclamó el **Plan de Guadalupe (26 de marzo de 1913)**, desconociendo al usurpador y formando el **Ejército Constitucionalista**."
+      }
+    },
+    {
+      "id": "hist-historia-mex-revolucion-015",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "secundaria",
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Proyectos Políticos en la Convención de Aguascalientes",
+      "seccionTeoriaId": "la-guerra-de-facciones-todos-contra-todos-",
+      "enunciado": {
+        "texto": "¿Qué desacuerdo profundo impidió la unidad revolucionaria en la **Soberana Convención de Aguascalientes (1914)** y dividió a México entre **Convencionalistas** y **Constitucionalistas**?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Los villistas y zapatistas querían reinstalar a Porfirio Díaz, mientras Carranza quería una monarquía europea.", "esFormula": false },
+        { "id": "b", "texto": "Carranza y Obregón rechazaban la existencia de una Constitución escrita, mientras Villa y Zapata se oponían a cualquier reforma agraria.", "esFormula": false },
+        { "id": "c", "texto": "La Convención (dominada por zapatistas y villistas) exigió reformas sociales y agrarias inmediatas basadas en el Plan de Ayala y desconoció a Carranza, mientras el bando constitucionalista (Carranza y Obregón) priorizó restaurar primero el orden jurídico estatal bajo su propio liderazgo.", "esFormula": false },
+        { "id": "d", "texto": "El único motivo de ruptura fue decidir si la capital del país se trasladaba a Guadalajara o a Monterrey.", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "Compara el enfoque popular-agrario inmediato de Villa y Zapata frente al proyecto jurídico-institucional liderado por Carranza.",
+      "explicacion": {
+        "texto": "La **Convención de Aguascalientes (1914)** adoptó los principios agrarios del **Plan de Ayala**, destituyó a Carranza y nombró presidente provisional a Eulalio Gutiérrez. Carranza desconoció a la Convención y se replegó a Veracruz, desatando la **guerra de facciones** (1914-1915), aunque luego el Congreso de 1917 terminaría incorporando demandas sociales de sus rivales derrotados."
       }
     }
   ]

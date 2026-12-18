@@ -15,38 +15,22 @@
         "admision"
       ],
       "subtema": "Globalización",
-      "seccionTeoriaId": null,
+      "seccionTeoriaId": "globalizacion-y-neoliberalismo",
       "enunciado": {
-        "texto": "¿Qué fenómeno económico y cultural define al mundo actual por la interconexión de mercados, la eliminación de barreras comerciales y la inmediatez de la información?",
+        "texto": "¿Qué fenómeno económico, tecnológico y cultural define al mundo actual por la interconexión de mercados, la reducción de barreras comerciales y la circulación inmediata de información?",
         "formula": null,
         "imagen": null
       },
       "opciones": [
-        {
-          "id": "a",
-          "texto": "Imperialismo",
-          "esFormula": false
-        },
-        {
-          "id": "b",
-          "texto": "Globalización",
-          "esFormula": false
-        },
-        {
-          "id": "c",
-          "texto": "Totalitarismo",
-          "esFormula": false
-        },
-        {
-          "id": "d",
-          "texto": "Proteccionismo",
-          "esFormula": false
-        }
+        { "id": "a", "texto": "Imperialismo", "esFormula": false },
+        { "id": "b", "texto": "Globalización", "esFormula": false },
+        { "id": "c", "texto": "Totalitarismo", "esFormula": false },
+        { "id": "d", "texto": "Proteccionismo", "esFormula": false }
       ],
       "correcta": "b",
-      "pista": null,
+      "pista": "Su nombre alude a la integración del planeta entero como una 'aldea global' interdependiente.",
       "explicacion": {
-        "texto": "🌐 Pista: Aldea Global\nLa **Globalización** es el proceso de integración mundial en los ámbitos económico, político, tecnológico, social y cultural, que ha convertido al mundo en un lugar cada vez más interconectado."
+        "texto": "La **globalización** es el proceso histórico de creciente integración económica, financiera, tecnológica y cultural a escala planetaria, que conecta cadenas productivas, mercados y comunicaciones en tiempo real."
       }
     },
     {
@@ -62,38 +46,22 @@
         "admision"
       ],
       "subtema": "Neoliberalismo",
-      "seccionTeoriaId": null,
+      "seccionTeoriaId": "globalizacion-y-neoliberalismo",
       "enunciado": {
-        "texto": "¿Cuál es una característica fundamental del modelo económico **Neoliberal** que predomina en el mundo desde finales del siglo XX?",
+        "texto": "¿Cuál es una característica fundamental del modelo económico **neoliberal** que cobró predominio a escala mundial desde finales del siglo XX?",
         "formula": null,
         "imagen": null
       },
       "opciones": [
-        {
-          "id": "a",
-          "texto": "El control total de la economía por parte del Estado.",
-          "esFormula": false
-        },
-        {
-          "id": "b",
-          "texto": "La privatización de empresas públicas y el libre comercio.",
-          "esFormula": false
-        },
-        {
-          "id": "c",
-          "texto": "La prohibición de las importaciones.",
-          "esFormula": false
-        },
-        {
-          "id": "d",
-          "texto": "La eliminación de la propiedad privada.",
-          "esFormula": false
-        }
+        { "id": "a", "texto": "El control absoluto de la producción y los precios por parte del Estado.", "esFormula": false },
+        { "id": "b", "texto": "La reducción de la intervención estatal, la privatización de empresas públicas y el libre comercio.", "esFormula": false },
+        { "id": "c", "texto": "La prohibición de importaciones y el cierre de fronteras financieras.", "esFormula": false },
+        { "id": "d", "texto": "La eliminación de la propiedad privada en favor de la planificación centralizada.", "esFormula": false }
       ],
       "correcta": "b",
-      "pista": null,
+      "pista": "Se opone al Estado interventor keynesiano bajo la premisa de dar mayor protagonismo al libre mercado.",
       "explicacion": {
-        "texto": "💸 Pista: Menos Estado, Más Mercado\nEl Neoliberalismo propone reducir la intervención del Estado en la economía, vendiendo empresas gubernamentales a particulares y abriendo las fronteras al comercio internacional."
+        "texto": "El **neoliberalismo** promueve limitar el papel económico del Estado mediante la **privatización de empresas públicas**, la desregulación financiera, la apertura comercial y el libre flujo de capitales."
       }
     },
     {
@@ -109,38 +77,22 @@
         "admision"
       ],
       "subtema": "Caída del Bloque Socialista",
-      "seccionTeoriaId": null,
+      "seccionTeoriaId": "el-nuevo-orden-mundial-unipolaridad",
       "enunciado": {
-        "texto": "¿Qué suceso histórico simboliza el fin de la Guerra Fría y el inicio de la hegemonía de Estados Unidos?",
+        "texto": "¿Qué sucesos históricos ocurridos entre **1989 y 1991** simbolizan el fin de la Guerra Fría y el inicio del orden mundial unipolar encabezado por Estados Unidos?",
         "formula": null,
         "imagen": null
       },
       "opciones": [
-        {
-          "id": "a",
-          "texto": "La caída del Muro de Berlín y la disolución de la URSS",
-          "esFormula": false
-        },
-        {
-          "id": "b",
-          "texto": "La llegada del hombre a la Luna",
-          "esFormula": false
-        },
-        {
-          "id": "c",
-          "texto": "El ataque a Pearl Harbor",
-          "esFormula": false
-        },
-        {
-          "id": "d",
-          "texto": "La creación de la ONU",
-          "esFormula": false
-        }
+        { "id": "a", "texto": "La caída del Muro de Berlín y la disolución oficial de la URSS", "esFormula": false },
+        { "id": "b", "texto": "La llegada del ser humano a la Luna con el Apolo 11", "esFormula": false },
+        { "id": "c", "texto": "El ataque japonés a la base de Pearl Harbor", "esFormula": false },
+        { "id": "d", "texto": "La firma del Tratado de Versalles y la creación de la Sociedad de Naciones", "esFormula": false }
       ],
       "correcta": "a",
-      "pista": null,
+      "pista": "Ambos acontecimientos desmantelaron el bloque socialista europeo y dejaron a una sola superpotencia dominante.",
       "explicacion": {
-        "texto": "🧱 Pista: 1989-1991\nLa caída del Muro (1989) y la desintegración oficial de la Unión Soviética (1991) marcaron el fin del mundo bipolar, dejando al capitalismo como el sistema dominante."
+        "texto": "La **caída del Muro de Berlín (1989)** y la **desintegración de la URSS (1991)** cerraron el mundo bipolar, dejando al capitalismo y a Estados Unidos como fuerza hegemónica durante la década de 1990."
       }
     },
     {
@@ -155,39 +107,364 @@
         "escolar",
         "admision"
       ],
-      "subtema": "Bloques Económicos",
-      "seccionTeoriaId": null,
+      "subtema": "Unión Europea",
+      "seccionTeoriaId": "globalizacion-y-neoliberalismo",
       "enunciado": {
-        "texto": "¿Qué organización internacional, consolidada en 1993, es el mayor ejemplo de integración económica y política, contando con una moneda única (el Euro)?",
+        "texto": "¿Qué organización regional, consolidada con el **Tratado de Maastricht (1993)**, representa el mayor grado de integración económica y política contemporánea al contar con libre tránsito ciudadano y una moneda común (el **euro**)?",
         "formula": null,
         "imagen": null
       },
       "opciones": [
-        {
-          "id": "a",
-          "texto": "La OTAN",
-          "esFormula": false
-        },
-        {
-          "id": "b",
-          "texto": "El Mercosur",
-          "esFormula": false
-        },
-        {
-          "id": "c",
-          "texto": "La Unión Europea",
-          "esFormula": false
-        },
-        {
-          "id": "d",
-          "texto": "La OPEP",
-          "esFormula": false
-        }
+        { "id": "a", "texto": "La OTAN", "esFormula": false },
+        { "id": "b", "texto": "El Mercosur", "esFormula": false },
+        { "id": "c", "texto": "La Unión Europea (UE)", "esFormula": false },
+        { "id": "d", "texto": "La OPEP", "esFormula": false }
       ],
       "correcta": "c",
-      "pista": null,
+      "pista": "Además de eliminar aranceles internos, posee instituciones comunes como el Parlamento Europeo y el Banco Central Europeo.",
       "explicacion": {
-        "texto": "🇪🇺 Pista: Viejo Continente\nLa **Unión Europea (UE)** es el bloque más avanzado. No solo eliminaron aranceles, sino que crearon una ciudadanía común y una moneda única para competir con gigantes como EE.UU. y China."
+        "texto": "La **Unión Europea (UE)** evolucionó desde la Comunidad Económica Europea hasta convertirse en 1993 en el bloque regional más integrado del planeta, con mercado único, ciudadanía comunitaria y moneda común (**euro**) en la Eurozona."
+      }
+    },
+    {
+      "id": "hist-historia-uni-actualidad-005",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Hegemonía Unipolar",
+      "seccionTeoriaId": "el-nuevo-orden-mundial-unipolaridad",
+      "enunciado": {
+        "texto": "Tras el colapso de la Unión Soviética en 1991, ¿qué país emergió como la única superpotencia global del llamado **Nuevo Orden Mundial unipolar**, promoviendo la democracia liberal y el capitalismo?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Alemania", "esFormula": false },
+        { "id": "b", "texto": "Japón", "esFormula": false },
+        { "id": "c", "texto": "India", "esFormula": false },
+        { "id": "d", "texto": "Estados Unidos", "esFormula": false }
+      ],
+      "correcta": "d",
+      "pista": "Durante los años noventa concentró el mayor poderío militar, financiero y cultural sin un contrapeso equivalente.",
+      "explicacion": {
+        "texto": "Al desaparecer su rival soviético, **Estados Unidos** ejerció durante la década de 1990 una hegemonía **unipolar** en lo militar, diplomático, financiero y cultural, impulsando la expansión del libre mercado y las democracias liberales."
+      }
+    },
+    {
+      "id": "hist-historia-uni-actualidad-006",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Internet y Revolución Digital",
+      "seccionTeoriaId": "la-revolucion-digital",
+      "enunciado": {
+        "texto": "¿Qué avance tecnológico consolidado y masificado a partir de los años noventa detonó la **Revolución Digital**, transformando radicalmente las comunicaciones, el comercio y el acceso al conocimiento?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Internet y la red mundial de telecomunicaciones digitales (World Wide Web)", "esFormula": false },
+        { "id": "b", "texto": "La máquina de vapor aplicada a los ferrocarriles", "esFormula": false },
+        { "id": "c", "texto": "La imprenta manual de tipos móviles metálicos", "esFormula": false },
+        { "id": "d", "texto": "El telégrafo óptico de señales luminosas", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Conectó computadoras y dispositivos en todo el planeta en cuestión de segundos.",
+      "explicacion": {
+        "texto": "**Internet** (junto con la computación personal y la telefonía móvil) impulsó la **Revolución Digital**, convirtiendo al mundo en una 'aldea global' donde datos, noticias, pagos y servicios viajan instantáneamente."
+      }
+    },
+    {
+      "id": "hist-historia-uni-actualidad-007",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Sociedad del Conocimiento",
+      "seccionTeoriaId": "la-revolucion-digital",
+      "enunciado": {
+        "texto": "A diferencia de la sociedad industrial del siglo XIX centrada en fábricas y carbón, ¿cuál es el motor principal de la **Sociedad del Conocimiento** (o Era de la Información) en el siglo XXI?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "La agricultura de subsistencia basada en feudos cerrados.", "esFormula": false },
+        { "id": "b", "texto": "El comercio exclusivo de especias por rutas terrestres medievales.", "esFormula": false },
+        { "id": "c", "texto": "La generación, procesamiento y difusión de datos, ciencia, software e innovación tecnológica.", "esFormula": false },
+        { "id": "d", "texto": "La sustitución total de las computadoras por trabajo artesanal manual.", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "En esta etapa el valor económico más alto proviene de la información, el diseño y el desarrollo tecnológico.",
+      "explicacion": {
+        "texto": "En la **Sociedad del Conocimiento**, la generación y gestión de **datos, ciencia, software y tecnología digital** se convierten en los principales motores de productividad, riqueza y transformación social."
+      }
+    },
+    {
+      "id": "hist-historia-uni-actualidad-008",
+      "tipo": "opcion_multiple",
+      "dificultad": "basico",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Atentados del 11 de Septiembre de 2001",
+      "seccionTeoriaId": "el-terrorismo-y-el-11-de-septiembre",
+      "enunciado": {
+        "texto": "¿Qué organización extremista internacional, liderada entonces por **Osama bin Laden**, perpetró los atentados del **11 de septiembre de 2001 (9/11)** contra las Torres Gemelas de Nueva York y el Pentágono?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "La OTAN", "esFormula": false },
+        { "id": "b", "texto": "El Pacto de Varsovia", "esFormula": false },
+        { "id": "c", "texto": "La OPEP", "esFormula": false },
+        { "id": "d", "texto": "Al-Qaeda", "esFormula": false }
+      ],
+      "correcta": "d",
+      "pista": "Era una red yihadista transnacional con bases de entrenamiento en el Afganistán gobernado por los talibanes.",
+      "explicacion": {
+        "texto": "Los atentados del **11 de septiembre de 2001** fueron ejecutados por la red terrorista **Al-Qaeda** (dirigida por Osama bin Laden) mediante el secuestro de cuatro aviones comerciales, marcando un parteaguas en la seguridad y geopolítica del siglo XXI."
+      }
+    },
+    {
+      "id": "hist-historia-uni-actualidad-009",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Guerra del Golfo (1990-1991)",
+      "seccionTeoriaId": "el-nuevo-orden-mundial-unipolaridad",
+      "enunciado": {
+        "texto": "¿Qué conflicto inauguró el papel de Estados Unidos como líder militar del Nuevo Orden Mundial en **1990-1991**, tras encabezar una coalición internacional respaldada por la ONU para asegurar la estabilidad petrolera en Medio Oriente?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "La Guerra de Corea contra la Unión Soviética.", "esFormula": false },
+        { "id": "b", "texto": "La Guerra de Vietnam en el Sudeste Asiático.", "esFormula": false },
+        { "id": "c", "texto": "La Guerra del Golfo Pérsico, desencadenada tras la invasión iraquí de Kuwait ordenada por Saddam Hussein.", "esFormula": false },
+        { "id": "d", "texto": "La Guerra Civil Española en Europa Occidental.", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "Ocurrió cuando Irak ocupó a su pequeño vecino petrolero en agosto de 1990 y Estados Unidos lanzó la Operación Tormenta del Desierto.",
+      "explicacion": {
+        "texto": "En la **Guerra del Golfo (1990-1991)**, una coalición encabezada por Estados Unidos expulsó al ejército iraquí de **Kuwait** (Operación Tormenta del Desierto), consolidando el protagonismo militar estadounidense en la posguerra fría y protegiendo el suministro mundial de petróleo."
+      }
+    },
+    {
+      "id": "hist-historia-uni-actualidad-010",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Bloques Económicos en América",
+      "seccionTeoriaId": "globalizacion-y-neoliberalismo",
+      "enunciado": {
+        "texto": "En el marco de la globalización económica, además de la Unión Europea se crearon importantes bloques comerciales en el continente americano para reducir aranceles. ¿Cuál es la correspondencia correcta?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "TLCAN / T-MEC en América del Norte (México, EE.UU. y Canadá) y Mercosur en Sudamérica (Brasil, Argentina, Uruguay y Paraguay, entre otros).", "esFormula": false },
+        { "id": "b", "texto": "Mercosur en América del Norte y TLCAN exclusivamente entre países europeos.", "esFormula": false },
+        { "id": "c", "texto": "COMECON en Sudamérica y Pacto de Varsovia en Norteamérica.", "esFormula": false },
+        { "id": "d", "texto": "T-MEC en África del Norte y Unión Europea en Centroamérica.", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "Distingue el tratado norteamericano que entró en vigor en 1994 (actualizado luego a T-MEC) del Mercado Común del Sur.",
+      "explicacion": {
+        "texto": "El **TLCAN** (1994, renovado como **T-MEC** en 2020) articula el libre comercio en América del Norte, mientras que el **Mercosur** (creado en 1991) impulsa la integración comercial y aduanera en América del Sur."
+      }
+    },
+    {
+      "id": "hist-historia-uni-actualidad-011",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Brecha Digital",
+      "seccionTeoriaId": "la-revolucion-digital",
+      "enunciado": {
+        "texto": "Aunque la Revolución Digital amplió enormemente el acceso a la información, también profundizó una nueva forma de desigualdad contemporánea. ¿Cómo se denomina la disparidad entre quienes cuentan con acceso a internet, dispositivos y competencias tecnológicas y quienes quedan excluidos?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Telón de Acero", "esFormula": false },
+        { "id": "b", "texto": "Paz Armada", "esFormula": false },
+        { "id": "c", "texto": "Balanza comercial", "esFormula": false },
+        { "id": "d", "texto": "Brecha digital", "esFormula": false }
+      ],
+      "correcta": "d",
+      "pista": "Se refiere a la distancia socioeconómica y educativa en el acceso y aprovechamiento de las tecnologías de la información.",
+      "explicacion": {
+        "texto": "La **brecha digital** expresa la desigualdad entre países, regiones o grupos sociales en el acceso a conectividad, infraestructura y habilidades digitales, lo que repercute directamente en oportunidades educativas y laborales."
+      }
+    },
+    {
+      "id": "hist-historia-uni-actualidad-012",
+      "tipo": "opcion_multiple",
+      "dificultad": "intermedio",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Guerra contra el Terror",
+      "seccionTeoriaId": "el-terrorismo-y-el-11-de-septiembre",
+      "enunciado": {
+        "texto": "En respuesta a los atentados del 11 de septiembre de 2001, el gobierno estadounidense de **George W. Bush** declaró la **'Guerra contra el Terror'**. ¿Qué dos países fueron invadidos por fuerzas encabezadas por Estados Unidos en 2001 y 2003 respectivamente?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "Afganistán (2001) e Irak (2003)", "esFormula": false },
+        { "id": "b", "texto": "Vietnam (2001) y Corea del Norte (2003)", "esFormula": false },
+        { "id": "c", "texto": "Cuba (2001) y Yugoslavia (2003)", "esFormula": false },
+        { "id": "d", "texto": "Egipto (2001) y Arabia Saudita (2003)", "esFormula": false }
+      ],
+      "correcta": "a",
+      "pista": "La primera invasión buscó derrocar al régimen talibán que albergaba a Al-Qaeda, y la segunda derrocó al régimen de Saddam Hussein.",
+      "explicacion": {
+        "texto": "Tras el 11-S, Estados Unidos invadió **Afganistán (2001)** para combatir a Al-Qaeda y al régimen talibán, y en **2003** invadió **Irak** derrocando a Saddam Hussein bajo el argumento —luego desmentido— de que poseía armas de destrucción masiva."
+      }
+    },
+    {
+      "id": "hist-historia-uni-actualidad-013",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "De la Unipolaridad a la Multipolaridad",
+      "seccionTeoriaId": "el-nuevo-orden-mundial-unipolaridad",
+      "enunciado": {
+        "texto": "Si bien la década de 1990 estuvo marcada por la **unipolaridad** estadounidense, en las primeras décadas del siglo XXI el sistema internacional transitó hacia un escenario **multipolar**. ¿Qué proceso geopolítico explica principalmente este cambio?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "La restauración del Imperio Británico y del Imperio Otomano en Asia y África.", "esFormula": false },
+        { "id": "b", "texto": "El ascenso económico y tecnológico de China, la consolidación de la Unión Europea, el reposicionamiento de Rusia y el peso creciente de potencias emergentes (como los BRICS).", "esFormula": false },
+        { "id": "c", "texto": "La desaparición de todas las fronteras nacionales bajo un gobierno mundial único de la ONU.", "esFormula": false },
+        { "id": "d", "texto": "El aislamiento comercial total de Asia y Europa respecto a la economía mundial.", "esFormula": false }
+      ],
+      "correcta": "b",
+      "pista": "El poder económico y diplomático dejó de concentrarse en una sola potencia para repartirse entre varios polos de influencia global.",
+      "explicacion": {
+        "texto": "El desgaste de las guerras en Medio Oriente, la crisis financiera de 2008 y el vertiginoso ascenso de **China** (junto con la **Unión Europea**, Rusia y economías emergentes como India y Brasil en el grupo **BRICS**) transformaron el orden unipolar de los años noventa en un mundo **multipolar**."
+      }
+    },
+    {
+      "id": "hist-historia-uni-actualidad-014",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Retos de la Revolución Digital",
+      "seccionTeoriaId": "la-revolucion-digital",
+      "enunciado": {
+        "texto": "Además de agilizar la comunicación y el comercio global, ¿qué transformación estructural y desafío central acompaña a la **Revolución Digital**, las redes sociales y la **inteligencia artificial** en el siglo XXI?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "La desaparición de los servicios digitales y el regreso al correo postal como único medio de comunicación.", "esFormula": false },
+        { "id": "b", "texto": "La eliminación total de la desinformación y la garantía automática de privacidad absoluta para todos los usuarios.", "esFormula": false },
+        { "id": "c", "texto": "La automatización y transformación del mercado laboral, junto con riesgos inéditos en privacidad de datos, ciberseguridad y propagación viral de desinformación.", "esFormula": false },
+        { "id": "d", "texto": "La reducción drástica del comercio electrónico y la prohibición de las cadenas globales de suministro.", "esFormula": false }
+      ],
+      "correcta": "c",
+      "pista": "Piensa en los dilemas contemporáneos que enfrentan los Estados y ciudadanos frente a algoritmos, plataformas digitales y automatización.",
+      "explicacion": {
+        "texto": "La **Revolución Digital** y la **inteligencia artificial** impulsan la economía de plataformas y la automatización laboral, pero también plantean retos críticos: **protección de datos personales**, **ciberseguridad**, polarización algorítmica y **desinformación** masiva."
+      }
+    },
+    {
+      "id": "hist-historia-uni-actualidad-015",
+      "tipo": "opcion_multiple",
+      "dificultad": "avanzado",
+      "niveles": [
+        "prepa",
+        "uni"
+      ],
+      "modos": [
+        "escolar",
+        "admision"
+      ],
+      "subtema": "Seguridad Global y Libertades Civiles tras el 11-S",
+      "seccionTeoriaId": "el-terrorismo-y-el-11-de-septiembre",
+      "enunciado": {
+        "texto": "Más allá de las intervenciones militares en Medio Oriente y Asia Central, ¿qué impacto político y social de alcance global dejaron los atentados del **11 de septiembre de 2001**?",
+        "formula": null,
+        "imagen": null
+      },
+      "opciones": [
+        { "id": "a", "texto": "La eliminación permanente de pasaportes y revisiones de seguridad en todos los aeropuertos internacionales.", "esFormula": false },
+        { "id": "b", "texto": "El fin definitivo de los conflictos armados asimétricos y de los grupos extremistas en el mundo.", "esFormula": false },
+        { "id": "c", "texto": "La disolución inmediata de la OTAN y el cierre de las embajadas estadounidenses en Europa.", "esFormula": false },
+        { "id": "d", "texto": "El endurecimiento de controles aeroportuarios y migratorios, la ampliación de la vigilancia estatal (como la Ley Patriota en EE.UU.) y un debate permanente entre seguridad nacional y libertades civiles.", "esFormula": false }
+      ],
+      "correcta": "d",
+      "pista": "Analiza cómo cambió la vida cotidiana al viajar y qué tensiones surgieron al otorgar mayores poderes de vigilancia a los gobiernos.",
+      "explicacion": {
+        "texto": "El 11-S redefinió la noción de seguridad frente a amenazas asimétricas no estatales: endureció protocolos aeroportuarios y fronterizos en todo el mundo e impulsó legislaciones de vigilancia ampliada (como la **Patriot Act**), abriendo un debate constante sobre el equilibrio entre **seguridad y privacidad o libertades civiles**."
       }
     }
   ]
